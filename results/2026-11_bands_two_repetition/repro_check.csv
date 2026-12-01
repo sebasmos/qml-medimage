@@ -1,0 +1,13 @@
+seeds_set,reference,this_run,stored,metric,rows_this_run,rows_compared,rows_differing,max_abs_diff,max_abs_diff_of_a_cell_mean,mean_this_run,mean_stored
+disc,"tracked band refit, results/2026-11_bands_holm/refit_rerun_v2/all_results.csv",r1_C1,qsvm_bal,f1,150,150,1,0.0027272727272726893,0.00027272727272726894,0.5275485824128952,0.527566764231077
+disc,"tracked band refit, results/2026-11_bands_holm/refit_rerun_v2/all_results.csv",r1_C1,qsvm_bal,auc,150,150,69,0.00025100401606437117,5.8422728457030446e-05,0.6968278625098727,0.6968301010954198
+disc,"tracked band refit, results/2026-11_bands_holm/refit_rerun_v2/all_results.csv",svm_linear_bal,svm_linear_bal,f1,150,150,4,0.008050140877465362,0.0008050140877465361,0.5313730375340314,0.5314489822293756
+disc,"tracked band refit, results/2026-11_bands_holm/refit_rerun_v2/all_results.csv",svm_linear_bal,svm_linear_bal,auc,150,150,85,0.0004943968358601669,6.647300381373844e-05,0.7031561429786835,0.7031507169493358
+disc,"tracked band refit, results/2026-11_bands_holm/refit_rerun_v2/all_results.csv",svm_rbf_bal,svm_rbf_bal,f1,150,150,2,0.0083461736004109,0.00083461736004109,0.527175638310699,0.5272501106776264
+disc,"tracked band refit, results/2026-11_bands_holm/refit_rerun_v2/all_results.csv",svm_rbf_bal,svm_rbf_bal,auc,150,150,81,0.00033938571186165056,6.715206678578056e-05,0.6957436834300011,0.6957497374107906
+disc,"tracked band refit, results/2026-11_bands_holm/refit_rerun_v2/all_results.csv",svm_rbf_cv,svm_rbf_cv,f1,150,150,2,0.0033504419731964497,0.00033504419731964494,0.5334045518892185,0.5333967231465161
+disc,"tracked band refit, results/2026-11_bands_holm/refit_rerun_v2/all_results.csv",svm_rbf_cv,svm_rbf_cv,auc,150,150,60,0.008824028508399695,0.0008825297041111013,0.7016890146554162,0.7017417499886217
+disc,"stored units of results/2026-11_bands_tuned_quantum, band-table preprocessing",r1_C1,q_C1_b1,f1,150,150,1,0.0027272727272726893,0.00027272727272726894,0.5275485824128952,0.527566764231077
+disc,"stored units of results/2026-11_bands_tuned_quantum, band-table preprocessing",r1_C1,q_C1_b1,auc,150,150,29,0.00016969285593071426,3.359883861110413e-05,0.6968278625098727,0.6968189626496673
+disc,"stored units of results/2026-11_bands_tuned_quantum, band-table preprocessing",svm_rbf_cv,rbf_tuned_base,f1,150,150,2,0.00806952203600253,0.000806952203600253,0.5334045518892185,0.5334031110965876
+disc,"stored units of results/2026-11_bands_tuned_quantum, band-table preprocessing",svm_rbf_cv,rbf_tuned_base,auc,150,150,25,0.004385595007168952,0.00043862410116934925,0.7016890146554162,0.701719929459897

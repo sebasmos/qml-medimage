@@ -1,0 +1,5 @@
+python 3.11.14
+numpy 2.2.6
+pandas 3.0.1
+scipy 1.14.1
+interpreter /home/sebasmos/.conda/envs/qml-medimage/bin/python

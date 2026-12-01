@@ -1,0 +1,15 @@
+scope,label_kind,contrasts,families,contrasts_with_p,ahead_on_mean,behind_on_mean,equal_on_mean,no_mean_stored,ahead_raw_p_lt_0_05,behind_raw_p_lt_0_05,ahead_after_holm,behind_after_holm,ahead_after_holm_and_stored_holm,interval_above_0_no_p,interval_below_0_no_p
+count 1: stored rows and every new row,benchmark,729,194,275,219,509,1,0,8,177,6,150,4,143,219
+count 1: stored rows and every new row,engineered,24743,525,24727,18759,5981,3,0,14561,2530,2915,195,2788,0,0
+count 1: stored rows and every new row,permuted,385,47,385,129,256,0,0,6,45,0,17,0,0,0
+count 1: stored rows and every new row,planted,104,20,104,83,21,0,0,55,13,50,11,50,0,0
+count 1: stored rows and every new row,real,53119,2702,49755,16600,36463,56,0,2521,16725,457,6245,429,387,1045
+count 1: stored rows and every new row,stored,10049,422,9857,5123,4819,75,32,2658,2129,462,353,430,40,20
+count 1: stored rows and every new row,synthetic,159,53,159,40,119,0,0,24,92,1,81,1,0,0
+count 2: stored rows and first readings of new cells,benchmark,617,168,245,209,407,1,0,8,154,6,130,4,142,158
+count 2: stored rows and first readings of new cells,engineered,8782,65,8782,6664,2116,2,0,5017,791,100,3,97,0,0
+count 2: stored rows and first readings of new cells,permuted,385,47,385,129,256,0,0,6,45,0,17,0,0,0
+count 2: stored rows and first readings of new cells,planted,104,20,104,83,21,0,0,55,13,50,11,50,0,0
+count 2: stored rows and first readings of new cells,real,11758,1115,9709,3275,8479,4,0,394,3790,91,1515,76,268,852
+count 2: stored rows and first readings of new cells,stored,10049,422,9857,5123,4819,75,32,2658,2129,462,353,430,40,20
+count 2: stored rows and first readings of new cells,synthetic,129,43,129,31,98,0,0,19,74,1,63,1,0,0

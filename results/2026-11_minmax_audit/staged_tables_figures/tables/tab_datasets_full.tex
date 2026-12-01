@@ -1,0 +1,93 @@
+\begin{table}[!htbp]
+\centering\scriptsize
+\caption{Every dataset, one row each: the classical comparator and the quantum kernel SVM by test F$_1$ and AUC, their difference and the result.}
+\label{tab:datasets_full}
+\setlength{\tabcolsep}{1pt}\renewcommand{\arraystretch}{0.8}
+\fit{\begin{tabular}{>{\raggedright\arraybackslash}p{0.12\linewidth}lrrcrrc>{\raggedright\arraybackslash}p{0.14\linewidth}}
+\toprule
+ & & \multicolumn{3}{c}{\textbf{Test F$_1$ (\%)}} & \multicolumn{3}{c}{\textbf{Test AUC (\%)}} & \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+\textbf{Dataset} & \textbf{Encoder or variant} & \shortstack{Tuned\\classical} & QSVM & \shortstack{Difference (points)\\ {[}90\% interval{]}} & \shortstack{Tuned\\classical} & QSVM & \shortstack{Difference\\(points)} & \textbf{Result} \\
+\midrule
+\multirow{9}{=}{\raggedright MIMIC-CXR insurance, nine encoders (Table~\ref{tab:encoders})} & MedSigLIP v2 & \textbf{\pcn{0.527}{52.7}} & \rev{\pcn{0.522}{52.2}} & $-$\pcn{0.005}{0.5} & \pcn{0.693}{69.3} & \textbf{\pcn{0.697}{69.7}} & +\pcn{0.004}{0.4} & inconclusive \\
+ & RAD-DINO & \rev{\pcn{0.536}{53.6}} & \textbf{\pcn{0.539}{53.9}} & \rev{+\pcn{0.003}{0.3}} & \pcn{0.705}{70.5} & \textbf{\pcn{0.709}{70.9}} & +\pcn{0.004}{0.4} & inconclusive \\
+ & ViT-B/32 timm$^{\dagger}$ & \textbf{\pcn{0.548}{54.8}} & \rev{\pcn{0.524}{52.4}} & $-$\pcn{0.023}{2.3} & \textbf{\pcn{0.697}{69.7}} & \pcn{0.691}{69.1} & $-$\pcn{0.007}{0.7} & behind \\
+ & ViT-B/32 in21k, CLS$^{\dagger}$ & \textbf{\pcn{0.540}{54.0}} & \rev{\pcn{0.516}{51.6}} & \rev{$-$\pcn{0.025}{2.5}} & \textbf{\pcn{0.699}{69.9}} & \rev{\pcn{0.679}{67.9}} & $-$\pcn{0.019}{1.9} & \rev{behind} \\
+ & ViT-B/32 in21k, mean$^{\dagger}$ & \textbf{\rev{\pcn{0.508}{50.8}}} & \rev{\pcn{0.497}{49.7}} & $-$\pcn{0.011}{1.1} & \textbf{\pcn{0.671}{67.1}} & \pcn{0.659}{65.9} & $-$\pcn{0.011}{1.1} & inconclusive \\
+ & DINOv2-B, CLS & \textbf{\rev{\pcn{0.530}{53.0}}} & \rev{\pcn{0.528}{52.8}} & $-$\pcn{0.002}{0.2} & \rev{\pcn{0.701}{70.1}} & \textbf{\pcn{0.705}{70.5}} & +\pcn{0.004}{0.4} & inconclusive \\
+ & DINOv2-B, mean & \rev{\pcn{0.525}{52.5}} & \textbf{\rev{\pcn{0.528}{52.8}}} & \rev{+\pcn{0.004}{0.4}} & \rev{\pcn{0.689}{68.9}} & \textbf{\pcn{0.693}{69.3}} & +\pcn{0.003}{0.3} & inconclusive \\
+ & BiomedCLIP$^{\dagger}$ & \textbf{\pcn{0.464}{46.4}} & \pcn{0.450}{45.0} & $-$\pcn{0.014}{1.4} & \textbf{\pcn{0.634}{63.4}} & \pcn{0.633}{63.3} & \rev{$-$\pcn{0.001}{0.1}} & behind \\
+ & XraySigLIP$^{\dagger}$ & \pcn{0.566}{56.6} & \textbf{\pcn{0.568}{56.8}} & +\pcn{0.002}{0.2} & \textbf{\pcn{0.746}{74.6}} & \pcn{0.736}{73.6} & $-$\pcn{0.010}{1.0} & inconclusive \\
+\midrule
+\multirow{6}{=}{\raggedright MIMIC-CXR, six finding labels (Table~\ref{tab:findings})} & Atelectasis & \rev{\pcn{0.437}{43.7}} & \pcn{0.437}{43.7} & \rev{\pcn{0.000}{0.0}} & \textbf{\pcn{0.747}{74.7}} & \pcn{0.746}{74.6} & $-$\pcn{0.001}{0.1} & inconclusive \\
+ & Cardiomegaly & \textbf{\rev{\pcn{0.449}{44.9}}} & \pcn{0.439}{43.9} & \rev{$-$\pcn{0.010}{1.0}} & \textbf{\pcn{0.780}{78.0}} & \pcn{0.772}{77.2} & \rev{$-$\pcn{0.008}{0.8}} & inconclusive \\
+ & Lung Opacity & \textbf{\pcn{0.465}{46.5}} & \pcn{0.461}{46.1} & \rev{$-$\pcn{0.005}{0.5}} & \textbf{\pcn{0.735}{73.5}} & \pcn{0.730}{73.0} & \rev{$-$\pcn{0.005}{0.5}} & inconclusive \\
+ & No Finding & \textbf{\rev{\pcn{0.729}{72.9}}} & \pcn{0.726}{72.6} & \rev{$-$\pcn{0.003}{0.3}} & \textbf{\pcn{0.833}{83.3}} & \pcn{0.828}{82.8} & $-$\pcn{0.005}{0.5} & inconclusive \\
+ & Pleural Effusion & \textbf{\pcn{0.564}{56.4}} & \pcn{0.562}{56.2} & $-$\pcn{0.002}{0.2} & \textbf{\rev{\pcn{0.873}{87.3}}} & \pcn{0.870}{87.0} & \rev{$-$\pcn{0.003}{0.3}} & inconclusive \\
+ & Support Devices & \textbf{\pcn{0.659}{65.9}} & \rev{\pcn{0.656}{65.6}} & \rev{$-$\pcn{0.003}{0.3}} & \rev{\pcn{0.889}{88.9}} & \rev{\pcn{0.889}{88.9}} & \pcn{0.000}{0.0} & inconclusive \\
+\midrule
+\multirow{4}{=}{\raggedright CheXpert, insurance (Table~\ref{tab:chexpert_means})} & MedSigLIP & \rev{\pcn{0.502}{50.2}} & \rev{\pcn{0.502}{50.2}} & \rev{+\pcn{0.001}{0.1} [$-$\pcn{0.085}{8.5}, +\pcn{0.111}{11.1}]} & \textbf{\rev{\pcn{0.555}{55.5}}} & \rev{\pcn{0.534}{53.4}} & \rev{$-$\pcn{0.021}{2.1}} & inconclusive \\
+ & RAD-DINO & \textbf{\pcn{0.527}{52.7}} & \rev{\pcn{0.521}{52.1}} & \rev{$-$\pcn{0.006}{0.6} [$-$\pcn{0.110}{11.0}, +\pcn{0.123}{12.3}]} & \pcn{0.548}{54.8} & \textbf{\pcn{0.551}{55.1}} & +\pcn{0.003}{0.3} & inconclusive \\
+ & XraySigLIP & \rev{\pcn{0.524}{52.4}} & \textbf{\rev{\pcn{0.549}{54.9}}} & \rev{+\pcn{0.025}{2.5} [$-$\pcn{0.075}{7.5}, +\pcn{0.159}{15.9}]} & \rev{\pcn{0.542}{54.2}} & \textbf{\pcn{0.555}{55.5}} & \rev{+\pcn{0.013}{1.3}} & inconclusive \\
+ & ViT-B/32 (timm) & \rev{\pcn{0.538}{53.8}} & \textbf{\pcn{0.554}{55.4}} & \rev{+\pcn{0.015}{1.5} [$-$\pcn{0.073}{7.3}, +\pcn{0.139}{13.9}]} & \textbf{\rev{\pcn{0.542}{54.2}}} & \pcn{0.533}{53.3} & $-$\pcn{0.009}{0.9} & inconclusive \\
+\midrule
+\multirow{4}{=}{\raggedright MIMIC-IV-ECHO (AUC only) (Table~\ref{tab:f4_echo})} & V-JEPA 2, sex & -- & -- & -- & \pcn{0.908}{90.8} & \textbf{\pcn{0.911}{91.1}} & +\pcn{0.0028}{0.28} [\pcn{0.0000}{0.00}, +\pcn{0.0057}{0.57}] & inconclusive \\
+ & V-JEPA 2.1, sex & -- & -- & -- & \pcn{0.923}{92.3} & \pcn{0.923}{92.3} & \pcn{0.0000}{0.00} [$-$\pcn{0.0002}{0.02}, +\pcn{0.0002}{0.02}] & within margin \\
+ & V-JEPA 2, insurance & -- & -- & -- & \pcn{0.696}{69.6} & \textbf{\pcn{0.697}{69.7}} & +\pcn{0.0014}{0.14} [$-$\pcn{0.0024}{0.24}, +\pcn{0.0054}{0.54}] & inconclusive \\
+ & V-JEPA 2.1, insurance & -- & -- & -- & \pcn{0.710}{71.0} & \pcn{0.710}{71.0} & +\pcn{0.0001}{0.01} [\pcn{0.0000}{0.00}, +\pcn{0.0003}{0.03}] & within margin \\
+\midrule
+\multirow{10}{=}{\raggedright Ten public tabular sets; balanced accuracy (Table~\ref{tab:uci})} & Breast cancer & \pcn{0.961}{96.1} & \textbf{\pcn{0.962}{96.2}} & +\pcn{0.001}{0.1} [$-$\pcn{0.007}{0.7}, +\pcn{0.010}{1.0}] & \pcn{0.995}{99.5} & \pcn{0.995}{99.5} & +\pcn{0.001}{0.1} & within margin \\
+ & Ionosphere & \textbf{\pcn{0.907}{90.7}} & \pcn{0.890}{89.0} & $-$\pcn{0.016}{1.6} [$-$\pcn{0.032}{3.2}, $-$\pcn{0.003}{0.3}] & \pcn{0.947}{94.7} & \textbf{\pcn{0.954}{95.4}} & +\pcn{0.007}{0.7} & behind \\
+ & Sonar & \textbf{\pcn{0.788}{78.8}} & \pcn{0.778}{77.8} & $-$\pcn{0.010}{1.0} [$-$\pcn{0.049}{4.9}, +\pcn{0.029}{2.9}] & \textbf{\pcn{0.864}{86.4}} & \pcn{0.863}{86.3} & $-$\pcn{0.001}{0.1} & inconclusive \\
+ & Spambase & \textbf{\pcn{0.905}{90.5}} & \pcn{0.885}{88.5} & $-$\pcn{0.020}{2.0} [$-$\pcn{0.023}{2.3}, $-$\pcn{0.017}{1.7}] & \textbf{\pcn{0.958}{95.8}} & \pcn{0.948}{94.8} & $-$\pcn{0.010}{1.0} & behind \\
+ & Banknote & \pcn{0.999}{99.9} & \pcn{0.999}{99.9} & \pcn{0.000}{0.0} [\pcn{0.000}{0.0}, \pcn{0.000}{0.0}] & \pcn{1.000}{100.0} & \pcn{1.000}{100.0} & \pcn{0.000}{0.0} & within margin \\
+ & Pima diabetes & \pcn{0.724}{72.4} & \textbf{\pcn{0.735}{73.5}} & +\pcn{0.011}{1.1} [$-$\pcn{0.006}{0.6}, +\pcn{0.028}{2.8}] & \pcn{0.816}{81.6} & \textbf{\pcn{0.823}{82.3}} & +\pcn{0.007}{0.7} & inconclusive \\
+ & Statlog heart & \pcn{0.842}{84.2} & \textbf{\pcn{0.848}{84.8}} & +\pcn{0.007}{0.7} [$-$\pcn{0.012}{1.2}, +\pcn{0.027}{2.7}] & \textbf{\pcn{0.918}{91.8}} & \pcn{0.911}{91.1} & $-$\pcn{0.007}{0.7} & inconclusive \\
+ & Statlog Australian & \textbf{\pcn{0.853}{85.3}} & \pcn{0.848}{84.8} & $-$\pcn{0.005}{0.5} [$-$\pcn{0.015}{1.5}, +\pcn{0.004}{0.4}] & \textbf{\pcn{0.932}{93.2}} & \pcn{0.931}{93.1} & \pcn{0.000}{0.0} & within margin \\
+ & Statlog German & \textbf{\pcn{0.706}{70.6}} & \pcn{0.701}{70.1} & $-$\pcn{0.005}{0.5} [$-$\pcn{0.023}{2.3}, +\pcn{0.013}{1.3}] & \textbf{\pcn{0.777}{77.7}} & \pcn{0.769}{76.9} & $-$\pcn{0.008}{0.8} & inconclusive \\
+ & ILPD (liver) & \pcn{0.669}{66.9} & \textbf{\pcn{0.679}{67.9}} & +\pcn{0.009}{0.9} [$-$\pcn{0.003}{0.3}, +\pcn{0.021}{2.1}] & \pcn{0.709}{70.9} & \textbf{\pcn{0.712}{71.2}} & +\pcn{0.004}{0.4} & inconclusive \\
+\midrule
+\multirow{2}{=}{\raggedright Accuracy, ten classes (Table~\ref{tab:mnist})} & MNIST & \textbf{\pcn{0.914}{91.4}} & \pcn{0.900}{90.0} & $-$\pcn{0.015}{1.5} [$-$\pcn{0.018}{1.8}, $-$\pcn{0.011}{1.1}] & -- & -- & -- & within margin \\
+ & Fashion-MNIST & \textbf{\pcn{0.801}{80.1}} & \pcn{0.769}{76.9} & $-$\pcn{0.032}{3.2} [$-$\pcn{0.035}{3.5}, $-$\pcn{0.029}{2.9}] & -- & -- & -- & behind \\
+\midrule
+\multirow{14}{=}{\raggedright Angle encodings (MIMIC-CXR insurance) (Table~\ref{tab:encoding})} & E0, the paper's encoding & \textbf{\pcn{0.532}{53.2}} & \rev{\pcn{0.531}{53.1}} & $-$\pcn{0.001}{0.1} [$-$\pcn{0.006}{0.6}, +\pcn{0.003}{0.3}] & -- & -- & -- & within margin \\
+ & E1 & \textbf{\pcn{0.532}{53.2}} & \pcn{0.457}{45.7} & $-$\pcn{0.075}{7.5} [$-$\pcn{0.098}{9.8}, $-$\pcn{0.053}{5.3}] & -- & -- & -- & behind \\
+ & E2 & \textbf{\pcn{0.532}{53.2}} & \pcn{0.522}{52.2} & \rev{$-$\pcn{0.010}{1.0} [$-$\pcn{0.016}{1.6}, $-$\pcn{0.004}{0.4}]} & -- & -- & -- & within margin \\
+ & E3 n1 & \textbf{\pcn{0.532}{53.2}} & \pcn{0.457}{45.7} & $-$\pcn{0.075}{7.5} [$-$\pcn{0.098}{9.8}, $-$\pcn{0.053}{5.3}] & -- & -- & -- & behind \\
+ & E3 n2 & \textbf{\pcn{0.532}{53.2}} & \pcn{0.504}{50.4} & $-$\pcn{0.027}{2.7} [$-$\pcn{0.036}{3.6}, $-$\pcn{0.019}{1.9}] & -- & -- & -- & behind \\
+ & E3 n3 & \textbf{\pcn{0.532}{53.2}} & \pcn{0.518}{51.8} & $-$\pcn{0.013}{1.3} [$-$\pcn{0.023}{2.3}, $-$\pcn{0.004}{0.4}] & -- & -- & -- & behind \\
+ & E3 n4 & \textbf{\pcn{0.532}{53.2}} & \pcn{0.526}{52.6} & $-$\pcn{0.006}{0.6} [$-$\pcn{0.012}{1.2}, \pcn{0.000}{0.0}] & -- & -- & -- & within margin \\
+ & E4 n2 & \pcn{0.532}{53.2} & \textbf{\rev{\pcn{0.533}{53.3}}} & \rev{+\pcn{0.001}{0.1} [$-$\pcn{0.004}{0.4}, +\pcn{0.006}{0.6}]} & -- & -- & -- & within margin \\
+ & E4 n3 & \textbf{\pcn{0.532}{53.2}} & \pcn{0.531}{53.1} & \rev{$-$\pcn{0.001}{0.1} [$-$\pcn{0.006}{0.6}, +\pcn{0.004}{0.4}]} & -- & -- & -- & within margin \\
+ & E4 n4 & \pcn{0.532}{53.2} & \textbf{\pcn{0.533}{53.3}} & +\pcn{0.001}{0.1} [$-$\pcn{0.002}{0.2}, +\pcn{0.004}{0.4}] & -- & -- & -- & within margin \\
+ & E5 & \textbf{\pcn{0.525}{52.5}} & \pcn{0.306}{30.6} & $-$\pcn{0.219}{21.9} [$-$\pcn{0.340}{34.0}, $-$\pcn{0.106}{10.6}] & -- & -- & -- & behind \\
+ & E6 c1 & \textbf{\pcn{0.528}{52.8}} & \pcn{0.480}{48.0} & $-$\pcn{0.048}{4.8} [$-$\pcn{0.072}{7.2}, $-$\pcn{0.026}{2.6}] & -- & -- & -- & behind \\
+ & E6 c2 & \textbf{\pcn{0.519}{51.9}} & \rev{\pcn{0.438}{43.8}} & $-$\pcn{0.082}{8.2} [$-$\pcn{0.111}{11.1}, $-$\pcn{0.054}{5.4}] & -- & -- & -- & behind \\
+ & E7 & \textbf{\rev{\pcn{0.528}{52.8}}} & \rev{\pcn{0.428}{42.8}} & \rev{$-$\pcn{0.099}{9.9} [$-$\pcn{0.139}{13.9}, $-$\pcn{0.066}{6.6}]} & -- & -- & -- & behind \\
+\midrule
+\multirow{4}{=}{\raggedright DYRK1A molecules (AUC only) (Table~\ref{tab:non_medical})} & Tuned fidelity kernel, $q=4$ & -- & -- & -- & -- & -- & \rev{$-$\pcn{0.038}{3.8}} & behind \\
+ & Tuned fidelity kernel, $q=8$ & -- & -- & -- & -- & -- & \rev{$-$\pcn{0.026}{2.6}} & behind \\
+ & Tuned fidelity kernel, $q=12$ & -- & -- & -- & -- & -- & $-$\pcn{0.003}{0.3} & inconclusive \\
+ & Tuned fidelity kernel, $q=64$ & -- & -- & -- & -- & -- & \rev{$-$\pcn{0.005}{0.5}} & behind \\
+\midrule
+\multirow{11}{=}{\raggedright Largest training size (AUC only) (Table~\ref{tab:s5_scale})} & Insurance, RAD-DINO, $q=16$ & -- & -- & -- & -- & -- & +\pcn{0.0014}{0.14} [+\pcn{0.0004}{0.04}, +\pcn{0.0025}{0.25}] & within margin \\
+ & Insurance, MedSigLIP, $q=16$ & -- & -- & -- & -- & -- & $-$\pcn{0.0003}{0.03} [$-$\pcn{0.0011}{0.11}, +\pcn{0.0005}{0.05}] & within margin \\
+ & Pleural effusion, RAD-DINO, $q=16$ & -- & -- & -- & -- & -- & $-$\pcn{0.0004}{0.04} [$-$\pcn{0.0019}{0.19}, +\pcn{0.0013}{0.13}] & within margin \\
+ & Pleural effusion, MedSigLIP, $q=16$ & -- & -- & -- & -- & -- & $-$\pcn{0.0011}{0.11} [$-$\pcn{0.0018}{0.18}, $-$\pcn{0.0004}{0.04}] & within margin \\
+ & Support devices, RAD-DINO, $q=16$ & -- & -- & -- & -- & -- & $-$\pcn{0.0004}{0.04} [$-$\pcn{0.0013}{0.13}, +\pcn{0.0007}{0.07}] & within margin \\
+ & Support devices, MedSigLIP, $q=16$ & -- & -- & -- & -- & -- & $-$\pcn{0.0003}{0.03} [$-$\pcn{0.0006}{0.06}, \pcn{0.0000}{0.00}] & within margin \\
+ & MNIST parity, $q=16$ & -- & -- & -- & -- & -- & $-$\pcn{0.0004}{0.04} [$-$\pcn{0.0009}{0.09}, +\pcn{0.0001}{0.01}] & within margin \\
+ & Fashion-MNIST parity, $q=12$ & -- & -- & -- & -- & -- & $-$\pcn{0.0006}{0.06} [$-$\pcn{0.0008}{0.08}, $-$\pcn{0.0004}{0.04}] & within margin \\
+ & Covertype, $q=12$ & -- & -- & -- & -- & -- & $-$\pcn{0.0008}{0.08} [$-$\pcn{0.0021}{0.21}, +\pcn{0.0004}{0.04}] & within margin \\
+ & HIGGS, $q=16$ & -- & -- & -- & -- & -- & $-$\pcn{0.0017}{0.17} [$-$\pcn{0.0030}{0.30}, $-$\pcn{0.0003}{0.03}] & within margin \\
+ & Adult, $q=16$ & -- & -- & -- & -- & -- & $-$\pcn{0.0005}{0.05} [$-$\pcn{0.0014}{0.14}, +\pcn{0.0005}{0.05}] & within margin \\
+\midrule
+\multirow{5}{=}{\raggedright MIMIC-CXR, five further labels (Table~\ref{tab:labels_v2})} & Age 65 or over (6 cells) & \textbf{\rev{\pcn{0.735}{73.5}}} & \pcn{0.733}{73.3} & \rev{$-$\pcn{0.002}{0.2}} & \textbf{\pcn{0.807}{80.7}} & \pcn{0.806}{80.6} & \pcn{0.000}{0.0} & 6 inconclusive \\
+ & Mortality (6 cells) & \rev{\pcn{0.267}{26.7}} & \textbf{\rev{\pcn{0.268}{26.8}}} & \rev{+\pcn{0.001}{0.1}} & \pcn{0.847}{84.7} & \textbf{\pcn{0.849}{84.9}} & +\pcn{0.002}{0.2} & 6 inconclusive \\
+ & Race (non-white) (6 cells) & \textbf{\rev{\pcn{0.476}{47.6}}} & \pcn{0.471}{47.1} & $-$\pcn{0.006}{0.6} & \textbf{\rev{\pcn{0.633}{63.3}}} & \pcn{0.630}{63.0} & \rev{$-$\pcn{0.003}{0.3}} & 6 inconclusive \\
+ & Sex (female) (6 cells) & \pcn{0.869}{86.9} & \pcn{0.869}{86.9} & \rev{$-$\pcn{0.001}{0.1}} & \pcn{0.928}{92.8} & \pcn{0.928}{92.8} & \pcn{0.000}{0.0} & 6 inconclusive \\
+ & View (PA) (6 cells) & \textbf{\pcn{0.917}{91.7}} & \pcn{0.915}{91.5} & \rev{$-$\pcn{0.002}{0.2}} & \pcn{0.968}{96.8} & \pcn{0.968}{96.8} & +\pcn{0.001}{0.1} & 6 inconclusive \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Rows grouped as in Table~\ref{tab:datasets}, with the detail table of each group. Encoding variants: MedSigLIP and RAD-DINO, $q=4$, 8 and 11 pooled. Dash: not reported. Proportions in percent; differences in percentage points.}
+\end{table}

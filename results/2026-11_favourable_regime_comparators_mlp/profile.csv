@@ -1,0 +1,346 @@
+stage,feature_set,scope,hyperparameter,value,mean_over_units_of_the_best_cv_acc_at_this_value,n_units
+stage 0,pca,both encoders,alpha (L2 penalty),1e-06,0.94926015,200
+stage 0,pca,both encoders,alpha (L2 penalty),0.0001,0.94929675,200
+stage 0,pca,both encoders,alpha (L2 penalty),0.01,0.9494573299999999,200
+stage 0,pca,both encoders,alpha (L2 penalty),1.0,0.927567365,200
+stage 0,pca,both encoders,hidden layers,64,0.930840285,200
+stage 0,pca,both encoders,hidden layers,256,0.9384615450000001,200
+stage 0,pca,both encoders,hidden layers,128-64,0.948848005,200
+stage 0,pca,both encoders,hidden layers,256-128,0.9499058350000001,200
+stage 0,pca,both encoders,initial learning rate,0.0003,0.941847285,200
+stage 0,pca,both encoders,initial learning rate,0.001,0.9486797,200
+stage 0,pca,both encoders,initial learning rate,0.003,0.9507259049999999,200
+stage 0,pca,both encoders,patience of the early stopping (epochs),10,0.94528036,200
+stage 0,pca,both encoders,patience of the early stopping (epochs),50,0.9511427299999999,200
+stage 0,pca,medsiglip-448-v2,alpha (L2 penalty),1e-06,0.94554233,100
+stage 0,pca,medsiglip-448-v2,alpha (L2 penalty),0.0001,0.9454418600000001,100
+stage 0,pca,medsiglip-448-v2,alpha (L2 penalty),0.01,0.9455522999999999,100
+stage 0,pca,medsiglip-448-v2,alpha (L2 penalty),1.0,0.9199514899999999,100
+stage 0,pca,medsiglip-448-v2,hidden layers,64,0.9241712500000001,100
+stage 0,pca,medsiglip-448-v2,hidden layers,256,0.93250436,100
+stage 0,pca,medsiglip-448-v2,hidden layers,128-64,0.9451040099999999,100
+stage 0,pca,medsiglip-448-v2,hidden layers,256-128,0.94621189,100
+stage 0,pca,medsiglip-448-v2,initial learning rate,0.0003,0.9370036,100
+stage 0,pca,medsiglip-448-v2,initial learning rate,0.001,0.9447401599999999,100
+stage 0,pca,medsiglip-448-v2,initial learning rate,0.003,0.9470294499999998,100
+stage 0,pca,medsiglip-448-v2,patience of the early stopping (epochs),10,0.94086878,100
+stage 0,pca,medsiglip-448-v2,patience of the early stopping (epochs),50,0.9473829299999998,100
+stage 0,pca,rad-dino,alpha (L2 penalty),1e-06,0.9529779700000001,100
+stage 0,pca,rad-dino,alpha (L2 penalty),0.0001,0.95315164,100
+stage 0,pca,rad-dino,alpha (L2 penalty),0.01,0.95336236,100
+stage 0,pca,rad-dino,alpha (L2 penalty),1.0,0.93518324,100
+stage 0,pca,rad-dino,hidden layers,64,0.9375093199999998,100
+stage 0,pca,rad-dino,hidden layers,256,0.94441873,100
+stage 0,pca,rad-dino,hidden layers,128-64,0.9525919999999997,100
+stage 0,pca,rad-dino,hidden layers,256-128,0.9535997799999998,100
+stage 0,pca,rad-dino,initial learning rate,0.0003,0.9466909699999999,100
+stage 0,pca,rad-dino,initial learning rate,0.001,0.9526192399999998,100
+stage 0,pca,rad-dino,initial learning rate,0.003,0.9544223599999998,100
+stage 0,pca,rad-dino,patience of the early stopping (epochs),10,0.9496919399999999,100
+stage 0,pca,rad-dino,patience of the early stopping (epochs),50,0.9549025299999997,100
+stage 0,full,both encoders,alpha (L2 penalty),1e-06,0.85438681,200
+stage 0,full,both encoders,alpha (L2 penalty),0.0001,0.8544073700000001,200
+stage 0,full,both encoders,alpha (L2 penalty),0.01,0.8546716000000001,200
+stage 0,full,both encoders,alpha (L2 penalty),1.0,0.870069065,200
+stage 0,full,both encoders,hidden layers,64,0.851250775,200
+stage 0,full,both encoders,hidden layers,256,0.8553356700000001,200
+stage 0,full,both encoders,hidden layers,128-64,0.86776761,200
+stage 0,full,both encoders,hidden layers,256-128,0.8694064149999999,200
+stage 0,full,both encoders,initial learning rate,0.0003,0.84728737,200
+stage 0,full,both encoders,initial learning rate,0.001,0.8626249149999999,200
+stage 0,full,both encoders,initial learning rate,0.003,0.8723212600000001,200
+stage 0,full,both encoders,patience of the early stopping (epochs),10,0.86124323,200
+stage 0,full,both encoders,patience of the early stopping (epochs),50,0.872576795,200
+stage 0,full,medsiglip-448-v2,alpha (L2 penalty),1e-06,0.9107970300000001,100
+stage 0,full,medsiglip-448-v2,alpha (L2 penalty),0.0001,0.9107542700000001,100
+stage 0,full,medsiglip-448-v2,alpha (L2 penalty),0.01,0.9106129299999999,100
+stage 0,full,medsiglip-448-v2,alpha (L2 penalty),1.0,0.90792779,100
+stage 0,full,medsiglip-448-v2,hidden layers,64,0.8862614100000001,100
+stage 0,full,medsiglip-448-v2,hidden layers,256,0.8877281100000001,100
+stage 0,full,medsiglip-448-v2,hidden layers,128-64,0.91005421,100
+stage 0,full,medsiglip-448-v2,hidden layers,256-128,0.9112659200000001,100
+stage 0,full,medsiglip-448-v2,initial learning rate,0.0003,0.8985821,100
+stage 0,full,medsiglip-448-v2,initial learning rate,0.001,0.90596691,100
+stage 0,full,medsiglip-448-v2,initial learning rate,0.003,0.9125218600000001,100
+stage 0,full,medsiglip-448-v2,patience of the early stopping (epochs),10,0.91217332,100
+stage 0,full,medsiglip-448-v2,patience of the early stopping (epochs),50,0.91285359,100
+stage 0,full,rad-dino,alpha (L2 penalty),1e-06,0.7979765900000001,100
+stage 0,full,rad-dino,alpha (L2 penalty),0.0001,0.79806047,100
+stage 0,full,rad-dino,alpha (L2 penalty),0.01,0.7987302700000001,100
+stage 0,full,rad-dino,alpha (L2 penalty),1.0,0.8322103400000002,100
+stage 0,full,rad-dino,hidden layers,64,0.8162401399999999,100
+stage 0,full,rad-dino,hidden layers,256,0.82294323,100
+stage 0,full,rad-dino,hidden layers,128-64,0.8254810100000001,100
+stage 0,full,rad-dino,hidden layers,256-128,0.8275469100000002,100
+stage 0,full,rad-dino,initial learning rate,0.0003,0.7959926399999999,100
+stage 0,full,rad-dino,initial learning rate,0.001,0.81928292,100
+stage 0,full,rad-dino,initial learning rate,0.003,0.8321206600000001,100
+stage 0,full,rad-dino,patience of the early stopping (epochs),10,0.8103131399999998,100
+stage 0,full,rad-dino,patience of the early stopping (epochs),50,0.8323,100
+stage 1,pca,both encoders,alpha (L2 penalty),0.0,0.9534743,200
+stage 1,pca,both encoders,alpha (L2 penalty),1e-06,0.95360321,200
+stage 1,pca,both encoders,alpha (L2 penalty),0.0001,0.953645335,200
+stage 1,pca,both encoders,alpha (L2 penalty),0.01,0.9542069099999999,200
+stage 1,pca,both encoders,alpha (L2 penalty),1.0,0.9425849150000001,200
+stage 1,pca,both encoders,hidden layers,64,0.930840285,200
+stage 1,pca,both encoders,hidden layers,256,0.9465465599999999,200
+stage 1,pca,both encoders,hidden layers,128-64,0.9517860399999999,200
+stage 1,pca,both encoders,hidden layers,256-128,0.9527224150000001,200
+stage 1,pca,both encoders,hidden layers,512-256,0.9532316900000001,200
+stage 1,pca,both encoders,hidden layers,256-128-64,0.954531045,200
+stage 1,pca,both encoders,initial learning rate,0.0003,0.9514325499999999,200
+stage 1,pca,both encoders,initial learning rate,0.001,0.953637455,200
+stage 1,pca,both encoders,initial learning rate,0.003,0.954620885,200
+stage 1,pca,both encoders,initial learning rate,0.01,0.9541969549999999,200
+stage 1,pca,both encoders,patience of the early stopping (epochs),10,0.951335465,200
+stage 1,pca,both encoders,patience of the early stopping (epochs),50,0.9552303549999999,200
+stage 1,pca,both encoders,patience of the early stopping (epochs),100,0.9558950900000001,200
+stage 1,pca,medsiglip-448-v2,alpha (L2 penalty),0.0,0.9498353999999999,100
+stage 1,pca,medsiglip-448-v2,alpha (L2 penalty),1e-06,0.9499248399999999,100
+stage 1,pca,medsiglip-448-v2,alpha (L2 penalty),0.0001,0.9499567300000001,100
+stage 1,pca,medsiglip-448-v2,alpha (L2 penalty),0.01,0.9506366900000001,100
+stage 1,pca,medsiglip-448-v2,alpha (L2 penalty),1.0,0.9369175400000002,100
+stage 1,pca,medsiglip-448-v2,hidden layers,64,0.9241712500000001,100
+stage 1,pca,medsiglip-448-v2,hidden layers,256,0.9418922099999998,100
+stage 1,pca,medsiglip-448-v2,hidden layers,128-64,0.9483160100000001,100
+stage 1,pca,medsiglip-448-v2,hidden layers,256-128,0.9492869600000003,100
+stage 1,pca,medsiglip-448-v2,hidden layers,512-256,0.9496456800000002,100
+stage 1,pca,medsiglip-448-v2,hidden layers,256-128-64,0.9508791300000001,100
+stage 1,pca,medsiglip-448-v2,initial learning rate,0.0003,0.9473824,100
+stage 1,pca,medsiglip-448-v2,initial learning rate,0.001,0.94983028,100
+stage 1,pca,medsiglip-448-v2,initial learning rate,0.003,0.9510269800000002,100
+stage 1,pca,medsiglip-448-v2,initial learning rate,0.01,0.9508803899999999,100
+stage 1,pca,medsiglip-448-v2,patience of the early stopping (epochs),10,0.9476941300000001,100
+stage 1,pca,medsiglip-448-v2,patience of the early stopping (epochs),50,0.9518133900000001,100
+stage 1,pca,medsiglip-448-v2,patience of the early stopping (epochs),100,0.9523517000000001,100
+stage 1,pca,rad-dino,alpha (L2 penalty),0.0,0.9571132000000001,100
+stage 1,pca,rad-dino,alpha (L2 penalty),1e-06,0.9572815800000001,100
+stage 1,pca,rad-dino,alpha (L2 penalty),0.0001,0.95733394,100
+stage 1,pca,rad-dino,alpha (L2 penalty),0.01,0.9577771300000001,100
+stage 1,pca,rad-dino,alpha (L2 penalty),1.0,0.9482522900000001,100
+stage 1,pca,rad-dino,hidden layers,64,0.9375093199999998,100
+stage 1,pca,rad-dino,hidden layers,256,0.9512009099999998,100
+stage 1,pca,rad-dino,hidden layers,128-64,0.9552560699999999,100
+stage 1,pca,rad-dino,hidden layers,256-128,0.9561578700000003,100
+stage 1,pca,rad-dino,hidden layers,512-256,0.9568177,100
+stage 1,pca,rad-dino,hidden layers,256-128-64,0.95818296,100
+stage 1,pca,rad-dino,initial learning rate,0.0003,0.9554827000000001,100
+stage 1,pca,rad-dino,initial learning rate,0.001,0.9574446299999999,100
+stage 1,pca,rad-dino,initial learning rate,0.003,0.9582147900000001,100
+stage 1,pca,rad-dino,initial learning rate,0.01,0.9575135200000001,100
+stage 1,pca,rad-dino,patience of the early stopping (epochs),10,0.9549768000000001,100
+stage 1,pca,rad-dino,patience of the early stopping (epochs),50,0.9586473200000001,100
+stage 1,pca,rad-dino,patience of the early stopping (epochs),100,0.95943848,100
+stage 1,full,both encoders,alpha (L2 penalty),0.0,0.8675621649999999,200
+stage 1,full,both encoders,alpha (L2 penalty),1e-06,0.8673880500000002,200
+stage 1,full,both encoders,alpha (L2 penalty),0.0001,0.86672021,200
+stage 1,full,both encoders,alpha (L2 penalty),0.01,0.8711046200000001,200
+stage 1,full,both encoders,alpha (L2 penalty),1.0,0.87919828,200
+stage 1,full,both encoders,alpha (L2 penalty),10.0,0.874472935,200
+stage 1,full,both encoders,hidden layers,64,0.86718436,200
+stage 1,full,both encoders,hidden layers,256,0.867376145,200
+stage 1,full,both encoders,hidden layers,128-64,0.87834985,200
+stage 1,full,both encoders,hidden layers,256-128,0.8793985649999999,200
+stage 1,full,both encoders,hidden layers,512-256,0.880440595,200
+stage 1,full,both encoders,hidden layers,256-128-64,0.87992387,200
+stage 1,full,both encoders,initial learning rate,0.0003,0.86769526,200
+stage 1,full,both encoders,initial learning rate,0.001,0.8763139150000001,200
+stage 1,full,both encoders,initial learning rate,0.003,0.8812553249999999,200
+stage 1,full,both encoders,initial learning rate,0.01,0.8825919299999999,200
+stage 1,full,both encoders,patience of the early stopping (epochs),5,0.877745915,200
+stage 1,full,both encoders,patience of the early stopping (epochs),10,0.8797104,200
+stage 1,full,both encoders,patience of the early stopping (epochs),50,0.882581335,200
+stage 1,full,both encoders,patience of the early stopping (epochs),100,0.8836574200000001,200
+stage 1,full,medsiglip-448-v2,alpha (L2 penalty),0.0,0.9160461199999999,100
+stage 1,full,medsiglip-448-v2,alpha (L2 penalty),1e-06,0.9156762800000001,100
+stage 1,full,medsiglip-448-v2,alpha (L2 penalty),0.0001,0.9155010399999999,100
+stage 1,full,medsiglip-448-v2,alpha (L2 penalty),0.01,0.9167928200000002,100
+stage 1,full,medsiglip-448-v2,alpha (L2 penalty),1.0,0.91224219,100
+stage 1,full,medsiglip-448-v2,alpha (L2 penalty),10.0,0.9012250800000001,100
+stage 1,full,medsiglip-448-v2,hidden layers,64,0.8928654899999999,100
+stage 1,full,medsiglip-448-v2,hidden layers,256,0.8932710199999999,100
+stage 1,full,medsiglip-448-v2,hidden layers,128-64,0.91223679,100
+stage 1,full,medsiglip-448-v2,hidden layers,256-128,0.9143670199999998,100
+stage 1,full,medsiglip-448-v2,hidden layers,512-256,0.9150009399999999,100
+stage 1,full,medsiglip-448-v2,hidden layers,256-128-64,0.9158292300000003,100
+stage 1,full,medsiglip-448-v2,initial learning rate,0.0003,0.9055281000000001,100
+stage 1,full,medsiglip-448-v2,initial learning rate,0.001,0.9127866200000001,100
+stage 1,full,medsiglip-448-v2,initial learning rate,0.003,0.91615567,100
+stage 1,full,medsiglip-448-v2,initial learning rate,0.01,0.91630188,100
+stage 1,full,medsiglip-448-v2,patience of the early stopping (epochs),5,0.9162661899999999,100
+stage 1,full,medsiglip-448-v2,patience of the early stopping (epochs),10,0.9170410200000001,100
+stage 1,full,medsiglip-448-v2,patience of the early stopping (epochs),50,0.9175316000000001,100
+stage 1,full,medsiglip-448-v2,patience of the early stopping (epochs),100,0.9178849800000002,100
+stage 1,full,rad-dino,alpha (L2 penalty),0.0,0.8190782100000001,100
+stage 1,full,rad-dino,alpha (L2 penalty),1e-06,0.8190998200000001,100
+stage 1,full,rad-dino,alpha (L2 penalty),0.0001,0.81793938,100
+stage 1,full,rad-dino,alpha (L2 penalty),0.01,0.8254164199999999,100
+stage 1,full,rad-dino,alpha (L2 penalty),1.0,0.84615437,100
+stage 1,full,rad-dino,alpha (L2 penalty),10.0,0.84772079,100
+stage 1,full,rad-dino,hidden layers,64,0.84150323,100
+stage 1,full,rad-dino,hidden layers,256,0.8414812700000001,100
+stage 1,full,rad-dino,hidden layers,128-64,0.8444629100000001,100
+stage 1,full,rad-dino,hidden layers,256-128,0.8444301100000001,100
+stage 1,full,rad-dino,hidden layers,512-256,0.8458802499999999,100
+stage 1,full,rad-dino,hidden layers,256-128-64,0.8440185099999999,100
+stage 1,full,rad-dino,initial learning rate,0.0003,0.82986242,100
+stage 1,full,rad-dino,initial learning rate,0.001,0.83984121,100
+stage 1,full,rad-dino,initial learning rate,0.003,0.8463549800000001,100
+stage 1,full,rad-dino,initial learning rate,0.01,0.8488819799999999,100
+stage 1,full,rad-dino,patience of the early stopping (epochs),5,0.83922564,100
+stage 1,full,rad-dino,patience of the early stopping (epochs),10,0.84237978,100
+stage 1,full,rad-dino,patience of the early stopping (epochs),50,0.84763107,100
+stage 1,full,rad-dino,patience of the early stopping (epochs),100,0.8494298599999999,100
+stage 2,pca,both encoders,alpha (L2 penalty),0.0,0.954705685,200
+stage 2,pca,both encoders,alpha (L2 penalty),1e-06,0.9546551149999999,200
+stage 2,pca,both encoders,alpha (L2 penalty),0.0001,0.95466337,200
+stage 2,pca,both encoders,alpha (L2 penalty),0.01,0.95602097,200
+stage 2,pca,both encoders,alpha (L2 penalty),1.0,0.9459520650000001,200
+stage 2,pca,both encoders,alpha (L2 penalty),10.0,0.7457109900000001,200
+stage 2,pca,both encoders,hidden layers,64,0.930840285,200
+stage 2,pca,both encoders,hidden layers,256,0.9465465599999999,200
+stage 2,pca,both encoders,hidden layers,128-64,0.95304703,200
+stage 2,pca,both encoders,hidden layers,256-128,0.9538139200000001,200
+stage 2,pca,both encoders,hidden layers,512-256,0.9541544949999999,200
+stage 2,pca,both encoders,hidden layers,256-128-64,0.9551561749999999,200
+stage 2,pca,both encoders,hidden layers,768-384,0.954087885,200
+stage 2,pca,both encoders,hidden layers,384-192-96,0.9550083950000001,200
+stage 2,pca,both encoders,initial learning rate,0.0003,0.9543889899999999,200
+stage 2,pca,both encoders,initial learning rate,0.001,0.9554066849999999,200
+stage 2,pca,both encoders,initial learning rate,0.003,0.9559418700000001,200
+stage 2,pca,both encoders,initial learning rate,0.01,0.9552989699999999,200
+stage 2,pca,both encoders,initial learning rate,0.03,0.9536377349999999,200
+stage 2,pca,both encoders,patience of the early stopping (epochs),10,0.9527196600000001,200
+stage 2,pca,both encoders,patience of the early stopping (epochs),50,0.95633256,200
+stage 2,pca,both encoders,patience of the early stopping (epochs),100,0.956896725,200
+stage 2,pca,both encoders,patience of the early stopping (epochs),200,0.957308165,200
+stage 2,pca,medsiglip-448-v2,alpha (L2 penalty),0.0,0.9510116699999999,100
+stage 2,pca,medsiglip-448-v2,alpha (L2 penalty),1e-06,0.95091071,100
+stage 2,pca,medsiglip-448-v2,alpha (L2 penalty),0.0001,0.95090066,100
+stage 2,pca,medsiglip-448-v2,alpha (L2 penalty),0.01,0.95274577,100
+stage 2,pca,medsiglip-448-v2,alpha (L2 penalty),1.0,0.94019218,100
+stage 2,pca,medsiglip-448-v2,alpha (L2 penalty),10.0,0.7475768500000001,100
+stage 2,pca,medsiglip-448-v2,hidden layers,64,0.9241712500000001,100
+stage 2,pca,medsiglip-448-v2,hidden layers,256,0.9418922099999998,100
+stage 2,pca,medsiglip-448-v2,hidden layers,128-64,0.9495612600000001,100
+stage 2,pca,medsiglip-448-v2,hidden layers,256-128,0.9504414699999999,100
+stage 2,pca,medsiglip-448-v2,hidden layers,512-256,0.9505681699999999,100
+stage 2,pca,medsiglip-448-v2,hidden layers,256-128-64,0.9515913400000001,100
+stage 2,pca,medsiglip-448-v2,hidden layers,768-384,0.9504727100000001,100
+stage 2,pca,medsiglip-448-v2,hidden layers,384-192-96,0.9516700800000001,100
+stage 2,pca,medsiglip-448-v2,initial learning rate,0.0003,0.9505735400000002,100
+stage 2,pca,medsiglip-448-v2,initial learning rate,0.001,0.95192877,100
+stage 2,pca,medsiglip-448-v2,initial learning rate,0.003,0.9524982000000002,100
+stage 2,pca,medsiglip-448-v2,initial learning rate,0.01,0.95190284,100
+stage 2,pca,medsiglip-448-v2,initial learning rate,0.03,0.9504420299999999,100
+stage 2,pca,medsiglip-448-v2,patience of the early stopping (epochs),10,0.9489437200000002,100
+stage 2,pca,medsiglip-448-v2,patience of the early stopping (epochs),50,0.95291566,100
+stage 2,pca,medsiglip-448-v2,patience of the early stopping (epochs),100,0.95349035,100
+stage 2,pca,medsiglip-448-v2,patience of the early stopping (epochs),200,0.9539646900000001,100
+stage 2,pca,rad-dino,alpha (L2 penalty),0.0,0.9583997000000001,100
+stage 2,pca,rad-dino,alpha (L2 penalty),1e-06,0.95839952,100
+stage 2,pca,rad-dino,alpha (L2 penalty),0.0001,0.95842608,100
+stage 2,pca,rad-dino,alpha (L2 penalty),0.01,0.9592961699999999,100
+stage 2,pca,rad-dino,alpha (L2 penalty),1.0,0.9517119500000003,100
+stage 2,pca,rad-dino,alpha (L2 penalty),10.0,0.7438451300000001,100
+stage 2,pca,rad-dino,hidden layers,64,0.9375093199999998,100
+stage 2,pca,rad-dino,hidden layers,256,0.9512009099999998,100
+stage 2,pca,rad-dino,hidden layers,128-64,0.9565328000000001,100
+stage 2,pca,rad-dino,hidden layers,256-128,0.9571863700000002,100
+stage 2,pca,rad-dino,hidden layers,512-256,0.95774082,100
+stage 2,pca,rad-dino,hidden layers,256-128-64,0.95872101,100
+stage 2,pca,rad-dino,hidden layers,768-384,0.95770306,100
+stage 2,pca,rad-dino,hidden layers,384-192-96,0.95834671,100
+stage 2,pca,rad-dino,initial learning rate,0.0003,0.95820444,100
+stage 2,pca,rad-dino,initial learning rate,0.001,0.9588846,100
+stage 2,pca,rad-dino,initial learning rate,0.003,0.9593855400000001,100
+stage 2,pca,rad-dino,initial learning rate,0.01,0.9586951,100
+stage 2,pca,rad-dino,initial learning rate,0.03,0.9568334399999999,100
+stage 2,pca,rad-dino,patience of the early stopping (epochs),10,0.9564955999999999,100
+stage 2,pca,rad-dino,patience of the early stopping (epochs),50,0.9597494599999998,100
+stage 2,pca,rad-dino,patience of the early stopping (epochs),100,0.9603031,100
+stage 2,pca,rad-dino,patience of the early stopping (epochs),200,0.9606516400000001,100
+stage 3,pca,both encoders,alpha (L2 penalty),0.0,0.9553862049999999,200
+stage 3,pca,both encoders,alpha (L2 penalty),1e-06,0.955322535,200
+stage 3,pca,both encoders,alpha (L2 penalty),0.0001,0.95549386,200
+stage 3,pca,both encoders,alpha (L2 penalty),0.01,0.95724994,200
+stage 3,pca,both encoders,alpha (L2 penalty),1.0,0.947650485,200
+stage 3,pca,both encoders,alpha (L2 penalty),10.0,0.7496453049999999,200
+stage 3,pca,both encoders,hidden layers,64,0.930840285,200
+stage 3,pca,both encoders,hidden layers,256,0.9465465599999999,200
+stage 3,pca,both encoders,hidden layers,128-64,0.953635025,200
+stage 3,pca,both encoders,hidden layers,256-128,0.9544996299999999,200
+stage 3,pca,both encoders,hidden layers,512-256,0.9547475049999999,200
+stage 3,pca,both encoders,hidden layers,256-128-64,0.955617545,200
+stage 3,pca,both encoders,hidden layers,768-384,0.954649715,200
+stage 3,pca,both encoders,hidden layers,384-192-96,0.95552029,200
+stage 3,pca,both encoders,hidden layers,1024-512,0.95486309,200
+stage 3,pca,both encoders,hidden layers,512-256-128,0.95552269,200
+stage 3,pca,both encoders,initial learning rate,0.0001,0.9545572299999999,200
+stage 3,pca,both encoders,initial learning rate,0.0003,0.9558103099999999,200
+stage 3,pca,both encoders,initial learning rate,0.001,0.95632971,200
+stage 3,pca,both encoders,initial learning rate,0.003,0.956838395,200
+stage 3,pca,both encoders,initial learning rate,0.01,0.9561028949999999,200
+stage 3,pca,both encoders,initial learning rate,0.03,0.954330725,200
+stage 3,pca,both encoders,initial learning rate,0.1,0.9500909350000001,200
+stage 3,pca,both encoders,patience of the early stopping (epochs),10,0.9533261799999999,200
+stage 3,pca,both encoders,patience of the early stopping (epochs),50,0.9567727249999999,200
+stage 3,pca,both encoders,patience of the early stopping (epochs),100,0.957426625,200
+stage 3,pca,both encoders,patience of the early stopping (epochs),200,0.9578224399999999,200
+stage 3,pca,both encoders,patience of the early stopping (epochs),400,0.9580861,200
+stage 3,pca,medsiglip-448-v2,alpha (L2 penalty),0.0,0.9516711899999999,100
+stage 3,pca,medsiglip-448-v2,alpha (L2 penalty),1e-06,0.9515386100000001,100
+stage 3,pca,medsiglip-448-v2,alpha (L2 penalty),0.0001,0.9518079000000002,100
+stage 3,pca,medsiglip-448-v2,alpha (L2 penalty),0.01,0.9539648599999999,100
+stage 3,pca,medsiglip-448-v2,alpha (L2 penalty),1.0,0.9421226700000002,100
+stage 3,pca,medsiglip-448-v2,alpha (L2 penalty),10.0,0.7509416900000001,100
+stage 3,pca,medsiglip-448-v2,hidden layers,64,0.9241712500000001,100
+stage 3,pca,medsiglip-448-v2,hidden layers,256,0.9418922099999998,100
+stage 3,pca,medsiglip-448-v2,hidden layers,128-64,0.9501044799999999,100
+stage 3,pca,medsiglip-448-v2,hidden layers,256-128,0.9511849299999998,100
+stage 3,pca,medsiglip-448-v2,hidden layers,512-256,0.9512165100000002,100
+stage 3,pca,medsiglip-448-v2,hidden layers,256-128-64,0.9520925800000001,100
+stage 3,pca,medsiglip-448-v2,hidden layers,768-384,0.95100049,100
+stage 3,pca,medsiglip-448-v2,hidden layers,384-192-96,0.95211353,100
+stage 3,pca,medsiglip-448-v2,hidden layers,1024-512,0.9510898500000002,100
+stage 3,pca,medsiglip-448-v2,hidden layers,512-256-128,0.9525145099999999,100
+stage 3,pca,medsiglip-448-v2,initial learning rate,0.0001,0.9508998099999999,100
+stage 3,pca,medsiglip-448-v2,initial learning rate,0.0003,0.9522772800000001,100
+stage 3,pca,medsiglip-448-v2,initial learning rate,0.001,0.9528677600000002,100
+stage 3,pca,medsiglip-448-v2,initial learning rate,0.003,0.95333173,100
+stage 3,pca,medsiglip-448-v2,initial learning rate,0.01,0.95266733,100
+stage 3,pca,medsiglip-448-v2,initial learning rate,0.03,0.95116918,100
+stage 3,pca,medsiglip-448-v2,initial learning rate,0.1,0.9477567499999999,100
+stage 3,pca,medsiglip-448-v2,patience of the early stopping (epochs),10,0.9496029800000002,100
+stage 3,pca,medsiglip-448-v2,patience of the early stopping (epochs),50,0.9532740799999999,100
+stage 3,pca,medsiglip-448-v2,patience of the early stopping (epochs),100,0.95398616,100
+stage 3,pca,medsiglip-448-v2,patience of the early stopping (epochs),200,0.95450295,100
+stage 3,pca,medsiglip-448-v2,patience of the early stopping (epochs),400,0.9548194999999999,100
+stage 3,pca,rad-dino,alpha (L2 penalty),0.0,0.9591012199999999,100
+stage 3,pca,rad-dino,alpha (L2 penalty),1e-06,0.95910646,100
+stage 3,pca,rad-dino,alpha (L2 penalty),0.0001,0.9591798199999999,100
+stage 3,pca,rad-dino,alpha (L2 penalty),0.01,0.9605350200000001,100
+stage 3,pca,rad-dino,alpha (L2 penalty),1.0,0.9531783,100
+stage 3,pca,rad-dino,alpha (L2 penalty),10.0,0.7483489200000001,100
+stage 3,pca,rad-dino,hidden layers,64,0.9375093199999998,100
+stage 3,pca,rad-dino,hidden layers,256,0.9512009099999998,100
+stage 3,pca,rad-dino,hidden layers,128-64,0.9571655700000001,100
+stage 3,pca,rad-dino,hidden layers,256-128,0.9578143300000002,100
+stage 3,pca,rad-dino,hidden layers,512-256,0.9582785,100
+stage 3,pca,rad-dino,hidden layers,256-128-64,0.95914251,100
+stage 3,pca,rad-dino,hidden layers,768-384,0.9582989399999999,100
+stage 3,pca,rad-dino,hidden layers,384-192-96,0.9589270499999999,100
+stage 3,pca,rad-dino,hidden layers,1024-512,0.95863633,100
+stage 3,pca,rad-dino,hidden layers,512-256-128,0.95853087,100
+stage 3,pca,rad-dino,initial learning rate,0.0001,0.95821465,100
+stage 3,pca,rad-dino,initial learning rate,0.0003,0.9593433399999999,100
+stage 3,pca,rad-dino,initial learning rate,0.001,0.9597916599999999,100
+stage 3,pca,rad-dino,initial learning rate,0.003,0.96034506,100
+stage 3,pca,rad-dino,initial learning rate,0.01,0.9595384600000001,100
+stage 3,pca,rad-dino,initial learning rate,0.03,0.9574922699999999,100
+stage 3,pca,rad-dino,initial learning rate,0.1,0.9524251199999999,100
+stage 3,pca,rad-dino,patience of the early stopping (epochs),10,0.95704938,100
+stage 3,pca,rad-dino,patience of the early stopping (epochs),50,0.96027137,100
+stage 3,pca,rad-dino,patience of the early stopping (epochs),100,0.9608670899999998,100
+stage 3,pca,rad-dino,patience of the early stopping (epochs),200,0.96114193,100
+stage 3,pca,rad-dino,patience of the early stopping (epochs),400,0.9613527000000001,100

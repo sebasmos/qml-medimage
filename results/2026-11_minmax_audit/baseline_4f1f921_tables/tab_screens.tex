@@ -1,0 +1,29 @@
+% data: data/scr1_gate.csv <- results/2026-11_pos_p1_reservoir/gate.csv (commit ae637970b4, md5 d572fa8e4ba71371656abea112cb023c)
+% data: data/scr2_gate_summary.csv <- results/2026-11_pos_p2_covariant/gate_summary.csv (commit 9f9ccb5115, md5 19b3283a0c4955c97ea6b211671ffae0)
+% data: data/scr3_decision.json <- results/2026-11_pos_p3_residual/decision.json (commit c1cc32df83, md5 010d849ac88471c3fa0638af6fdad0f6)
+% data: data/scr3_gate_cells.csv <- results/2026-11_pos_p3_residual/gate_cells.csv (commit c1cc32df83, md5 895333d14dafc1d2668213f234d079fb)
+% data: data/scr4_gate_status.json <- results/2026-11_pos_p4_bottleneck/gate_status.json (commit ce47ced3c5, md5 44047122a1bd5b0fd56ac7f4640b982d)
+% data: data/scr4_gate_summary.csv <- results/2026-11_pos_p4_bottleneck/gate_summary.csv (commit ce47ced3c5, md5 2b3f4c17bf96045ea5eb13e250d23fad)
+% data: data/scr5_gate_contrasts.csv <- results/2026-11_pos_p5_density/gate_contrasts.csv (commit 897b400d0a, md5 aad793f58fa3bb7c8f1b89b038d70717)
+% data: data/scr5_gate_status.json <- results/2026-11_pos_p5_density/gate_status.json (commit 897b400d0a, md5 e086d469f78681ae957e0b8c7f42d071)
+% data: data/scr5_gate_summary.csv <- results/2026-11_pos_p5_density/gate_summary.csv (commit 897b400d0a, md5 bc6d7f8280b7893c8f149037fafe69a1)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{Exploratory screens of five further designs, each behind a gate of three checks with thresholds fixed before any accuracy was computed (one split per screen, validation rows): cells that pass each check and all three, and the quantum model against the linear model on the full embedding (the two do not read the same input).}
+\label{tab:screens}
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{>{\raggedright\arraybackslash}p{0.24\linewidth}rcrcccr}
+\toprule
+ & & \multicolumn{2}{c}{\textbf{Check 1}} & \textbf{Check 2} & \textbf{Check 3} & & \\
+\cmidrule(lr){3-4}
+\textbf{Design} & Cells & Passes & \shortstack{Gap to the linear\\reference, AUC} & Passes & Passes & \shortstack{All three\\checks} & \shortstack{Quantum model minus the linear\\model on the full embedding, AUC\\(unequal inputs)} \\
+\midrule
+Quantum reservoir, echocardiography sequences & 6 & \tcell{0 of 6} & $-$\pcn{0.080}{8.0} to $-$\pcn{0.025}{2.5} & 6 of 6 & 1 of 6 & \tcell{0 of 6} & $-$\pcn{0.297}{29.7} to $-$\pcn{0.117}{11.7} \\
+Permutation-covariant kernel, clip sets & 6 & \tcell{0 of 6} & $-$\pcn{0.069}{6.9} to $-$\pcn{0.036}{3.6} & 4 of 6 & 0 of 6 & \tcell{0 of 6} & $-$\pcn{0.277}{27.7} to $-$\pcn{0.113}{11.3} \\
+Re-uploading circuits, matched cohorts & 24 & \tcell{0 of 24} & $-$\pcn{0.002}{0.2} to +\pcn{0.003}{0.3} & 0 of 96 & 11 of 96 & \tcell{0 of 24} & $-$\pcn{0.132}{13.2} to $-$\pcn{0.001}{0.1} \\
+Learned projection with a quantum kernel & 44 & \tcell{0 of 44} & $-$\pcn{0.021}{2.1} to +\pcn{0.021}{2.1} & 43 of 44 & 32 of 44 & \tcell{0 of 44} & $-$\pcn{0.123}{12.3} to $-$\pcn{0.029}{2.9} \\
+Density-matrix classifiers & 10 & 4 of 10 & $-$\pcn{0.007}{0.7} to +\pcn{0.002}{0.2} & \tcell{0 of 10} & 2 of 10 & \tcell{0 of 10} & $-$\pcn{0.110}{11.0} to $-$\pcn{0.014}{1.4} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Check 1: the best nonlinear or structured classical model leads the linear reference on the full embedding by at least \pct{0.03}{3} AUC (the gap column gives the range of that difference over the cells; for the density-matrix classifiers over the six classification cells, where the check could also be passed by calibration or selective prediction). Check 2: the quantum kernel differs in geometry from a Gaussian kernel. Check 3: removing the two-qubit gates or couplings costs at least \pct{0.015}{1.5} AUC. Checks 2 and 3 of the matched cohorts are counted over 96 rows (four circuits in 24 cells). Last column: range over the cells, or over the circuit rows, of the validation AUC of the quantum model minus logistic regression on the full embedding (temperature-scaled, six classification cells, for the density-matrix classifiers). The inputs of that column are unequal: the quantum model reads 8 principal components (reservoir), 12 reduced features (covariant kernel, matched cohorts, density-matrix classifiers) or a ten-dimensional projection learned from the full embedding, and the linear model reads the full embedding; in the first two screens the temporal and set-based classical models of Check 1 read at most 64 principal components. No shading: no cell passes. No cell passes all three checks in any screen, so no full comparison was run. Proportions in percent; differences in percentage points.}
+\end{table}

@@ -1,0 +1,188 @@
+{
+  "note": "Part 5 O1 post hoc widening stages inside 2026-11_favourable_regime_controls_ext. Ladder indices follow mlx_grid.py (extended qcp_grid.py ladders). Stage 5 (pca_mlp_s5) and Stage 2 (full_mlp_s2) are derived mechanically by qcp_grid.next_lists hull from Phase 2 pca_mlp_s4 and full_mlp_s1 picks across s20 and g18. Stage 6 (pca_mlp_s6) and Stage 3 (full_mlp_s3) are populated and run ONLY if any non-bound edge share exceeds 10% on s20 or g18.",
+  "ladders": {
+    "alpha": [
+      "0.0",
+      "1e-06",
+      "0.0001",
+      "0.01",
+      "1.0",
+      "10.0",
+      "100.0",
+      "1000.0"
+    ],
+    "net": [
+      "8",
+      "16",
+      "32",
+      "64",
+      "256",
+      "128-64",
+      "256-128",
+      "512-256 and 256-128-64",
+      "768-384 and 384-192-96",
+      "1024-512 and 512-256-128",
+      "1280-640 and 640-320-160",
+      "1536-768 and 768-384-192",
+      "1792-896 and 896-448-224"
+    ],
+    "lr": [
+      "1e-05",
+      "3e-05",
+      "0.0001",
+      "0.0003",
+      "0.001",
+      "0.003",
+      "0.01",
+      "0.03",
+      "0.1"
+    ],
+    "pat": [
+      "1",
+      "2",
+      "5",
+      "10",
+      "50",
+      "100",
+      "200",
+      "400",
+      "800",
+      "1600",
+      "3200"
+    ]
+  },
+  "o1_stages": {
+    "full_mlp_s2": {
+      "fs": "full",
+      "stage_index": 2,
+      "lists": {
+        "alpha": [
+          0,
+          6
+        ],
+        "net": [
+          4,
+          8
+        ],
+        "lr": [
+          4,
+          7
+        ],
+        "pat": [
+          1,
+          6
+        ]
+      },
+      "stage_points": 1176,
+      "stage_trajectories": 196,
+      "cumulative_points": 1392,
+      "cumulative_trajectories": 250,
+      "status": "scheduled"
+    },
+    "pca_mlp_s5": {
+      "fs": "pca",
+      "stage_index": 5,
+      "lists": {
+        "alpha": [
+          0,
+          5
+        ],
+        "net": [
+          6,
+          11
+        ],
+        "lr": [
+          1,
+          7
+        ],
+        "pat": [
+          3,
+          9
+        ]
+      },
+      "stage_points": 3234,
+      "stage_trajectories": 462,
+      "cumulative_points": 3852,
+      "cumulative_trajectories": 590,
+      "status": "scheduled"
+    },
+    "full_mlp_s3": {
+      "fs": "full",
+      "stage_index": 3,
+      "lists": {
+        "alpha": [
+          0,
+          6
+        ],
+        "net": [
+          4,
+          9
+        ],
+        "lr": [
+          4,
+          8
+        ],
+        "pat": [
+          1,
+          7
+        ]
+      },
+      "stage_points": 2205,
+      "stage_trajectories": 315,
+      "status": "triggered_by_full_mlp_s2_edge_gt_10pct",
+      "trigger_edges": {
+        "s20": {
+          "net_hi": 0.365,
+          "lr_hi": 0.15,
+          "pat_hi": 0.325
+        },
+        "g18": {
+          "net_hi": 0.45,
+          "lr_hi": 0.1,
+          "pat_hi": 0.3667
+        }
+      },
+      "cumulative_points": 2421,
+      "cumulative_trajectories": 369
+    },
+    "pca_mlp_s6": {
+      "fs": "pca",
+      "stage_index": 6,
+      "lists": {
+        "alpha": [
+          0,
+          5
+        ],
+        "net": [
+          6,
+          12
+        ],
+        "lr": [
+          1,
+          8
+        ],
+        "pat": [
+          3,
+          10
+        ]
+      },
+      "stage_points": 4992,
+      "stage_trajectories": 624,
+      "status": "triggered_by_pca_mlp_s5_edge_gt_10pct",
+      "trigger_edges": {
+        "s20": {
+          "net_hi": 0.16,
+          "lr_hi": 0.105,
+          "pat_hi": 0.235
+        },
+        "g18": {
+          "net_hi": 0.1444,
+          "lr_hi": 0.0778,
+          "pat_hi": 0.2556
+        }
+      },
+      "cumulative_points": 5286,
+      "cumulative_trajectories": 698
+    }
+  }
+}

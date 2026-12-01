@@ -1,0 +1,17 @@
+{
+ "written": "2026-11-20 10:25:46",
+ "note": "checksums of the tables of seeds 0 to 9; the modes holdout, pooled20 and compare refuse to run if a file differs",
+ "files": {
+  "all_results.csv": "cc22ac1d3c83bf03a2def91fc7b2ea5e",
+  "cells.csv": "a1d2cd2b5e2da51252958ef584196b57",
+  "label_encoder_level.csv": "c8b8fecd7e28c3a4c45a974c9549b4ef",
+  "label_level.csv": "295b5d7696eb4762b0f7b9826a155c62",
+  "overall_level.csv": "bdb7533b9c71bfdd8de6c4c20c140e40",
+  "q_level.csv": "41c6e7e55d0c4e3ec8dba11163d37782",
+  "counts.csv": "b25078d0007fba8ef4a02d4bef3bef14",
+  "edge_shares.csv": "51396867c73e4f49ffc95c6dab33950a",
+  "tuning_summary.csv": "a41a1f5fa77428fee17db69541be429d",
+  "fold_check.csv": "4abf503d769e3e2729c2a82f142e14c2",
+  "repro_check.csv": "b244443d347407b4b348342c27f5e3f4"
+ }
+}

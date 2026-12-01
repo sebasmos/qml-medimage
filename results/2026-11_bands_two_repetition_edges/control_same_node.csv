@@ -1,0 +1,3 @@
+prep,unit,host,host_stored,points_shared,points_with_a_capped_or_stopped_fit,points_compared,points_differing_cv_f1,max_abs_diff_cv_f1,points_differing_test_f1,max_abs_diff_test_f1,max_abs_diff_test_auc,max_abs_diff_cv_f1_all_points,same_best_point_on_the_shared_grid
+train_only,rad-dino_q4_s0,node3000,,42,1,41,0,0.0,0,0.0,0.0,0.0013080159877431052,True
+transductive,rad-dino_q4_s0,node3000,,42,1,41,0,0.0,0,0.0,0.0,0.0013080159877431052,True

@@ -1,0 +1,23 @@
+array_task,job,units,host,cpu,openblas_kernel,numpy_avx512_paths,exit
+0,29773428,0-2,node1629,AMD EPYC 9474F 48-Core Processor,Haswell,off,0
+1,29773428,3-5,node1631,AMD EPYC 9474F 48-Core Processor,Haswell,off,0
+2,29773428,6-8,node1911,AMD EPYC 9654 96-Core Processor,Haswell,off,0
+3,29773428,9-11,node1914,AMD EPYC 9654 96-Core Processor,Haswell,off,0
+4,29773428,12-14,node1915,AMD EPYC 9654 96-Core Processor,Haswell,off,0
+5,29773428,15-17,node2001,AMD EPYC 7763 64-Core Processor,Haswell,none on this node,0
+6,29773428,18-20,node2008,AMD EPYC 7452 32-Core Processor,Haswell,none on this node,0
+7,29773428,21-23,node1463,AMD EPYC 7763 64-Core Processor,Haswell,none on this node,0
+8,29773428,24-26,node2010,AMD EPYC 7452 32-Core Processor,Haswell,none on this node,0
+9,29774566,27-29,node2501,INTEL(R) XEON(R) PLATINUM 8580,Haswell,off,0
+10,29774566,30-32,node2644,INTEL(R) XEON(R) PLATINUM 8562Y+,Haswell,off,0
+11,29773428,33-35,node1917,AMD EPYC 7763 64-Core Processor,Haswell,none on this node,0
+12,29773428,36-38,node2410,AMD EPYC 7542 32-Core Processor,Haswell,none on this node,0
+13,29773428,39-41,node2413,AMD EPYC 7452 32-Core Processor,Haswell,none on this node,0
+14,29773428,42-44,node2426,AMD EPYC 7513 32-Core Processor,Haswell,none on this node,0
+15,29773428,45-47,node1916,AMD EPYC 9654 96-Core Processor,Haswell,off,0
+16,29773428,48-50,node1916,AMD EPYC 9654 96-Core Processor,Haswell,off,0
+17,29774566,51-53,node2644,INTEL(R) XEON(R) PLATINUM 8562Y+,Haswell,off,0
+18,29774566,54-56,node3100,INTEL(R) XEON(R) PLATINUM 8580,Haswell,off,0
+19,29774566,57-59,node3100,INTEL(R) XEON(R) PLATINUM 8580,Haswell,off,0
+20,29773428,60-62,node2306,AMD EPYC 7543 32-Core Processor,Haswell,none on this node,0
+21,29773428,63-65,node2426,AMD EPYC 7513 32-Core Processor,Haswell,none on this node,0

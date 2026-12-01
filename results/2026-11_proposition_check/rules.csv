@@ -1,0 +1,6 @@
+rule,statement,value,limit,holds
+R1,closed form equals the tracked kernels (largest absolute difference of a kernel entry and of its logarithm),2.16005e-12,1e-10,True
+R2,"metric at the origin is diag(5/4, 3/4, ..., 3/4) and the form depends on the difference only (largest deviation of an entry)",7e-07,0.0001,True
+R3,remainder of the second-order form: largest |R| / (eta |D|^2) over all configurations with eta <= 1/2,0.870113,1,True
+R4,remainder after the third-order term: largest |-ln K - Q3| / (eta^2 |D|^2) over all configurations with eta <= 1/2,1.51405,2,True
+R5,"the third-order remainder is of fourth order: largest ratio, over q, of the R4 quantity at bandwidth 1/16 to that at 1/8 (uniform inputs)",1.00211,1.25,True

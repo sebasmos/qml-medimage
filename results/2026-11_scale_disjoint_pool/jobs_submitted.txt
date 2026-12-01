@@ -1,0 +1,13 @@
+2026-11-25T18:59:09Z smoke job 30494781 (mit_quicktest): results/2026-11_scale_disjoint_pool/scale_dp_smoke.sbatch --smoke, commit 97d54634
+2026-11-25T19:33:55Z array wave1 job 30498965 (mit_normal,mit_preemptable): results/2026-11_scale_disjoint_pool/scale_dp_array_2enc.sbatch --array=0-59, commit c33a7e7a
+2026-11-25T19:45:47Z array wave2 job 30500570 (vit-patch32-cls): results/2026-11_scale_disjoint_pool/scale_dp_array_vit.sbatch --array=60-89, commit c33a7e7a
+2026-11-25T21:53:51Z partition check (3enc) job 30514744 (mit_quicktest): results/2026-11_scale_disjoint_pool/scale_dp_unit.sbatch CHECK_ONLY=1, commit c33a7e7a
+2026-11-25T21:59:13Z unit job 30515578 (mit_quicktest): results/2026-11_scale_disjoint_pool/scale_dp_unit.sbatch TASKS=83, commit c33a7e7a
+2026-11-25T21:59:13Z unit job 30515579 (mit_quicktest): results/2026-11_scale_disjoint_pool/scale_dp_unit.sbatch TASKS=85, commit c33a7e7a
+2026-11-25T21:59:13Z unit job 30515580 (mit_quicktest): results/2026-11_scale_disjoint_pool/scale_dp_unit.sbatch TASKS=87, commit c33a7e7a
+2026-11-25T21:59:13Z unit job 30515582 (mit_quicktest): results/2026-11_scale_disjoint_pool/scale_dp_unit.sbatch TASKS=89, commit c33a7e7a
+2026-11-25T22:15:02Z unit job 30518074 (mit_quicktest): results/2026-11_scale_disjoint_pool/scale_dp_unit.sbatch TASKS="85 87 89" (final 3 units), commit c33a7e7a
+2026-11-25T22:57:49Z unit job 30524119 (mit_quicktest): results/2026-11_scale_disjoint_pool/scale_dp_unit.sbatch TASKS=80 (remaining 4 units off slow node3809), commit c33a7e7a
+2026-11-25T22:57:49Z unit job 30524120 (mit_quicktest): results/2026-11_scale_disjoint_pool/scale_dp_unit.sbatch TASKS=81 (remaining 4 units off slow node3809), commit c33a7e7a
+2026-11-25T23:14:02Z unit job 30526391 (mit_quicktest): results/2026-11_scale_disjoint_pool/scale_dp_unit.sbatch TASKS=81 (final 2 units k=16,17), commit c33a7e7a
+2026-11-25T23:14:02Z aggregate job 30526392 (mit_quicktest, afterok:30526391): results/2026-11_scale_disjoint_pool/scale_dp_agg.sbatch, commit c33a7e7a

@@ -1,0 +1,16 @@
+model,quantity,alternative,n_q,spearman_rho,p_one_sided,value_at_smallest_q,value_at_largest_q,min,max
+medsiglip-448,agree_c1_QG,greater,11,0.990909,1.88129e-09,0.979811,0.99958,0.979811,0.99958
+medsiglip-448,agree_cv_QG,greater,11,0.963636,9.2602e-07,0.981491,0.99958,0.974779,0.99958
+medsiglip-448,corr_c1_QG,greater,11,1,0,0.996874,0.999998,0.996874,0.999998
+medsiglip-448,mean_rel_err_exponent,less,11,-1,0,0.0568311,0.000443961,0.000443961,0.0568311
+medsiglip-448,agree_c1_Q_rbfcv,greater,11,0.681818,0.0104214,0.90787,0.980647,0.894823,0.980647
+rad-dino,agree_c1_QG,greater,11,0.954545,2.49445e-06,0.980633,0.999158,0.980633,0.999158
+rad-dino,agree_cv_QG,greater,11,0.936364,1.1041e-05,0.961281,0.999158,0.955354,0.999158
+rad-dino,corr_c1_QG,greater,11,1,0,0.997274,0.999982,0.997274,0.999982
+rad-dino,mean_rel_err_exponent,less,11,-1,0,0.0413288,0.000613535,0.000613535,0.0413288
+rad-dino,agree_c1_Q_rbfcv,greater,11,0.3,0.185042,0.912873,0.953287,0.906143,0.953287
+vit-patch32-cls,agree_c1_QG,greater,11,0.981818,4.20153e-08,0.974778,0.99916,0.974356,0.99916
+vit-patch32-cls,agree_cv_QG,greater,11,0.145455,0.334789,0.98024,0.99958,0.963435,0.99958
+vit-patch32-cls,corr_c1_QG,greater,11,1,0,0.996376,0.999992,0.996376,0.999992
+vit-patch32-cls,mean_rel_err_exponent,less,11,-1,0,0.0415664,0.000672663,0.000672663,0.0415664
+vit-patch32-cls,agree_c1_Q_rbfcv,greater,11,0.945455,5.59152e-06,0.872216,0.947016,0.870964,0.947016

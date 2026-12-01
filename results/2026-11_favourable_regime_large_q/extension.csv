@@ -1,0 +1,5 @@
+q,stage,n_units,C_lowest,C_highest,share_at_lower_end,share_at_upper_end,lower_end_hit,upper_end_hit,stage_read
+20,0,40,1e-06,100000000.0,0.0,0.0,0,0,1
+24,0,40,1e-06,100000000.0,0.0,0.0,0,0,1
+28,0,40,1e-06,100000000.0,0.0,0.0,0,0,1
+32,0,40,1e-06,100000000.0,0.0,0.0,0,0,1

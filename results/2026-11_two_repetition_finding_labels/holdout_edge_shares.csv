@@ -1,0 +1,85 @@
+seeds_set,label,classifier,grid_points,axis,side,edge_value,units,picks_on_edge,share,above_0_5
+holdout,all labels,r2_tuned,30,C,low,0.01,600,10,0.016666666666666666,False
+holdout,all labels,r2_tuned,30,C,high,100,600,142,0.23666666666666666,False
+holdout,all labels,r2_tuned,30,bandwidth,low,0.0625,600,106,0.17666666666666667,False
+holdout,all labels,r2_tuned,30,bandwidth,high,2,600,24,0.04,False
+holdout,all labels,r2_tuned_base,20,C,low,0.01,600,11,0.018333333333333333,False
+holdout,all labels,r2_tuned_base,20,C,high,100,600,57,0.095,False
+holdout,all labels,r2_tuned_base,20,bandwidth,low,0.25,600,279,0.465,False
+holdout,all labels,r2_tuned_base,20,bandwidth,high,2,600,24,0.04,False
+holdout,all labels,svm_rbf_cv,20,C,low,0.01,600,13,0.021666666666666667,False
+holdout,all labels,svm_rbf_cv,20,C,high,100,600,108,0.18,False
+holdout,all labels,svm_rbf_cv,20,bandwidth,low,"min(scale, 0.01)",600,177,0.295,False
+holdout,all labels,svm_rbf_cv,20,bandwidth,high,"max(scale, 1)",600,156,0.26,False
+holdout,Atelectasis,r2_tuned,30,C,low,0.01,100,0,0.0,False
+holdout,Atelectasis,r2_tuned,30,C,high,100,100,26,0.26,False
+holdout,Atelectasis,r2_tuned,30,bandwidth,low,0.0625,100,15,0.15,False
+holdout,Atelectasis,r2_tuned,30,bandwidth,high,2,100,1,0.01,False
+holdout,Atelectasis,r2_tuned_base,20,C,low,0.01,100,1,0.01,False
+holdout,Atelectasis,r2_tuned_base,20,C,high,100,100,9,0.09,False
+holdout,Atelectasis,r2_tuned_base,20,bandwidth,low,0.25,100,43,0.43,False
+holdout,Atelectasis,r2_tuned_base,20,bandwidth,high,2,100,1,0.01,False
+holdout,Atelectasis,svm_rbf_cv,20,C,low,0.01,100,6,0.06,False
+holdout,Atelectasis,svm_rbf_cv,20,C,high,100,100,17,0.17,False
+holdout,Atelectasis,svm_rbf_cv,20,bandwidth,low,"min(scale, 0.01)",100,24,0.24,False
+holdout,Atelectasis,svm_rbf_cv,20,bandwidth,high,"max(scale, 1)",100,27,0.27,False
+holdout,Cardiomegaly,r2_tuned,30,C,low,0.01,100,1,0.01,False
+holdout,Cardiomegaly,r2_tuned,30,C,high,100,100,28,0.28,False
+holdout,Cardiomegaly,r2_tuned,30,bandwidth,low,0.0625,100,16,0.16,False
+holdout,Cardiomegaly,r2_tuned,30,bandwidth,high,2,100,3,0.03,False
+holdout,Cardiomegaly,r2_tuned_base,20,C,low,0.01,100,1,0.01,False
+holdout,Cardiomegaly,r2_tuned_base,20,C,high,100,100,12,0.12,False
+holdout,Cardiomegaly,r2_tuned_base,20,bandwidth,low,0.25,100,46,0.46,False
+holdout,Cardiomegaly,r2_tuned_base,20,bandwidth,high,2,100,3,0.03,False
+holdout,Cardiomegaly,svm_rbf_cv,20,C,low,0.01,100,1,0.01,False
+holdout,Cardiomegaly,svm_rbf_cv,20,C,high,100,100,22,0.22,False
+holdout,Cardiomegaly,svm_rbf_cv,20,bandwidth,low,"min(scale, 0.01)",100,33,0.33,False
+holdout,Cardiomegaly,svm_rbf_cv,20,bandwidth,high,"max(scale, 1)",100,18,0.18,False
+holdout,Lung Opacity,r2_tuned,30,C,low,0.01,100,0,0.0,False
+holdout,Lung Opacity,r2_tuned,30,C,high,100,100,29,0.29,False
+holdout,Lung Opacity,r2_tuned,30,bandwidth,low,0.0625,100,26,0.26,False
+holdout,Lung Opacity,r2_tuned,30,bandwidth,high,2,100,0,0.0,False
+holdout,Lung Opacity,r2_tuned_base,20,C,low,0.01,100,0,0.0,False
+holdout,Lung Opacity,r2_tuned_base,20,C,high,100,100,7,0.07,False
+holdout,Lung Opacity,r2_tuned_base,20,bandwidth,low,0.25,100,68,0.68,True
+holdout,Lung Opacity,r2_tuned_base,20,bandwidth,high,2,100,0,0.0,False
+holdout,Lung Opacity,svm_rbf_cv,20,C,low,0.01,100,1,0.01,False
+holdout,Lung Opacity,svm_rbf_cv,20,C,high,100,100,22,0.22,False
+holdout,Lung Opacity,svm_rbf_cv,20,bandwidth,low,"min(scale, 0.01)",100,45,0.45,False
+holdout,Lung Opacity,svm_rbf_cv,20,bandwidth,high,"max(scale, 1)",100,11,0.11,False
+holdout,No Finding,r2_tuned,30,C,low,0.01,100,4,0.04,False
+holdout,No Finding,r2_tuned,30,C,high,100,100,23,0.23,False
+holdout,No Finding,r2_tuned,30,bandwidth,low,0.0625,100,10,0.1,False
+holdout,No Finding,r2_tuned,30,bandwidth,high,2,100,1,0.01,False
+holdout,No Finding,r2_tuned_base,20,C,low,0.01,100,4,0.04,False
+holdout,No Finding,r2_tuned_base,20,C,high,100,100,13,0.13,False
+holdout,No Finding,r2_tuned_base,20,bandwidth,low,0.25,100,49,0.49,False
+holdout,No Finding,r2_tuned_base,20,bandwidth,high,2,100,1,0.01,False
+holdout,No Finding,svm_rbf_cv,20,C,low,0.01,100,0,0.0,False
+holdout,No Finding,svm_rbf_cv,20,C,high,100,100,25,0.25,False
+holdout,No Finding,svm_rbf_cv,20,bandwidth,low,"min(scale, 0.01)",100,24,0.24,False
+holdout,No Finding,svm_rbf_cv,20,bandwidth,high,"max(scale, 1)",100,20,0.2,False
+holdout,Pleural Effusion,r2_tuned,30,C,low,0.01,100,1,0.01,False
+holdout,Pleural Effusion,r2_tuned,30,C,high,100,100,20,0.2,False
+holdout,Pleural Effusion,r2_tuned,30,bandwidth,low,0.0625,100,21,0.21,False
+holdout,Pleural Effusion,r2_tuned,30,bandwidth,high,2,100,7,0.07,False
+holdout,Pleural Effusion,r2_tuned_base,20,C,low,0.01,100,1,0.01,False
+holdout,Pleural Effusion,r2_tuned_base,20,C,high,100,100,8,0.08,False
+holdout,Pleural Effusion,r2_tuned_base,20,bandwidth,low,0.25,100,34,0.34,False
+holdout,Pleural Effusion,r2_tuned_base,20,bandwidth,high,2,100,7,0.07,False
+holdout,Pleural Effusion,svm_rbf_cv,20,C,low,0.01,100,4,0.04,False
+holdout,Pleural Effusion,svm_rbf_cv,20,C,high,100,100,11,0.11,False
+holdout,Pleural Effusion,svm_rbf_cv,20,bandwidth,low,"min(scale, 0.01)",100,30,0.3,False
+holdout,Pleural Effusion,svm_rbf_cv,20,bandwidth,high,"max(scale, 1)",100,41,0.41,False
+holdout,Support Devices,r2_tuned,30,C,low,0.01,100,4,0.04,False
+holdout,Support Devices,r2_tuned,30,C,high,100,100,16,0.16,False
+holdout,Support Devices,r2_tuned,30,bandwidth,low,0.0625,100,18,0.18,False
+holdout,Support Devices,r2_tuned,30,bandwidth,high,2,100,12,0.12,False
+holdout,Support Devices,r2_tuned_base,20,C,low,0.01,100,4,0.04,False
+holdout,Support Devices,r2_tuned_base,20,C,high,100,100,8,0.08,False
+holdout,Support Devices,r2_tuned_base,20,bandwidth,low,0.25,100,39,0.39,False
+holdout,Support Devices,r2_tuned_base,20,bandwidth,high,2,100,12,0.12,False
+holdout,Support Devices,svm_rbf_cv,20,C,low,0.01,100,1,0.01,False
+holdout,Support Devices,svm_rbf_cv,20,C,high,100,100,11,0.11,False
+holdout,Support Devices,svm_rbf_cv,20,bandwidth,low,"min(scale, 0.01)",100,21,0.21,False
+holdout,Support Devices,svm_rbf_cv,20,bandwidth,high,"max(scale, 1)",100,39,0.39,False

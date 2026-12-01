@@ -1,0 +1,13 @@
+{
+  "status": "REPRODUCED",
+  "export_commit": "6a24ace6059e95e3cd180f420ef039a286592f6d",
+  "coverage_pct": 100.0,
+  "prod_job_id": "30956190",
+  "prod_node": "node1603",
+  "clean_job_id": "30956305",
+  "clean_node": "node1608",
+  "node_disjoint": true,
+  "max_abs_diff": 0.0,
+  "total_string_or_verdict_changes": 0,
+  "tables_checked": 3
+}

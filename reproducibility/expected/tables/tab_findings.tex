@@ -1,0 +1,23 @@
+% data: data/g2_cell_means.csv <- results/2026-11_method_chexpert_labels_train_only/cell_means.csv (commit 49fcc6ac0e, md5 d2763a2e5c4585d5d9e885779c1545b7)
+% data: data/g2_comparison.csv <- results/2026-11_method_chexpert_labels_train_only/comparison.csv (commit 49fcc6ac0e, md5 fefbf97f143cccbea45d8c44bcfc97e1)
+\begin{sidewaystable}[!htbp]
+\centering\footnotesize
+\caption{Six finding labels on the MIMIC-CXR images: mean test F$_1$ of the class-weighted QSVM, linear, RBF and tuned RBF SVMs over three encoders, three qubit counts and ten seeds, and the cells in which the QSVM is ahead after correction.}
+\label{tab:findings}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{lrrrrrcrcrc}
+\toprule
+ & \multicolumn{4}{c}{\textbf{Test F$_1$ (\%)}} & \multicolumn{2}{c}{\textbf{QSVM minus linear}} & \multicolumn{2}{c}{\textbf{QSVM minus RBF}} & \multicolumn{2}{c}{\textbf{QSVM minus tuned RBF}} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(lr){10-11}
+\textbf{Label} & QSVM & Linear & RBF & Tuned RBF & Diff. (points) & Cells ahead & Diff. (points) & Cells ahead & Diff. (points) & Cells ahead \\
+\midrule
+Atelectasis & \pcn{0.437}{43.7} & \pcn{0.433}{43.3} & \best{\pcn{0.439}{43.9}} & \pcn{0.437}{43.7} & +\pcn{0.004}{0.4} & 0 of 9 & $-$\pcn{0.002}{0.2} & 0 of 9 & \pcn{0.000}{0.0} & 0 of 9 \\
+Cardiomegaly & \pcn{0.439}{43.9} & \best{\pcn{0.449}{44.9}} & \pcn{0.442}{44.2} & \best{\pcn{0.449}{44.9}} & $-$\pcn{0.010}{1.0} & 0 of 9 & $-$\pcn{0.003}{0.3} & 0 of 9 & $-$\pcn{0.010}{1.0} & 0 of 9 \\
+Lung Opacity & \pcn{0.461}{46.1} & \best{\pcn{0.468}{46.8}} & \pcn{0.463}{46.3} & \pcn{0.465}{46.5} & $-$\pcn{0.007}{0.7} & 0 of 9 & $-$\pcn{0.002}{0.2} & 0 of 9 & $-$\pcn{0.005}{0.5} & 0 of 9 \\
+No Finding & \pcn{0.726}{72.6} & \best{\pcn{0.729}{72.9}} & \best{\pcn{0.729}{72.9}} & \best{\pcn{0.729}{72.9}} & $-$\pcn{0.003}{0.3} & 0 of 9 & $-$\pcn{0.003}{0.3} & 0 of 9 & $-$\pcn{0.003}{0.3} & 0 of 9 \\
+Pleural Effusion & \pcn{0.562}{56.2} & \pcn{0.561}{56.1} & \best{\pcn{0.564}{56.4}} & \best{\pcn{0.564}{56.4}} & +\pcn{0.002}{0.2} & 0 of 9 & $-$\pcn{0.002}{0.2} & 0 of 9 & $-$\pcn{0.002}{0.2} & 0 of 9 \\
+Support Devices & \pcn{0.656}{65.6} & \pcn{0.638}{63.8} & \best{\pcn{0.660}{66.0}} & \pcn{0.659}{65.9} & +\pcn{0.017}{1.7} & 3 of 9 & $-$\pcn{0.005}{0.5} & 0 of 9 & $-$\pcn{0.003}{0.3} & 0 of 9 \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Encoders MedSigLIP v2, RAD-DINO and XraySigLIP; $q=4$, 8 and 16 (nine cells per label). QSVM: $\beta=1$, $C=1$. Cells ahead: one-sided sign-flip test over ten seeds, Holm-adjusted over the six labels, $p<0.05$. Bold: the best classical model. Proportions in percent; differences in percentage points.}
+\end{sidewaystable}

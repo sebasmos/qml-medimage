@@ -1,0 +1,7 @@
+circuit,model,runs,changed
+hwe2,medsiglip-448-v2,60,0.3
+hwe2,rad-dino,60,0.17
+hwe3,medsiglip-448-v2,60,0.33
+hwe3,rad-dino,60,0.1
+zz2,medsiglip-448-v2,60,0.47
+zz2,rad-dino,60,0.67

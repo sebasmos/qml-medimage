@@ -1,0 +1,8 @@
+2026-11-14_21:19:47 QP4_cohort 29139608
+2026-11-14_21:50:19 QP4_cohort 29139608 cancelled by id (no output for 20 minutes: read of a bytecode file on the pool hung); QP4_cohort 29142260
+2026-11-14_21:55:58 QP4_cohort 29142554 (entry rule 700, amendment 1); QP4_smoke 29142555
+2026-11-14_22:00:51 QP4_gate array 29142817 (0-21)
+2026-11-14_22:31:58 QP4_agg 29145187
+2026-11-14_22:59:20 QP4_gate tasks 2, 8, 12, 19 of 29142817 requeued by id (running 55 minutes with no log file on node1328, node1928, node2416, node4004; these nodes excluded for the requeue)
+2026-11-14_23:38:09 QP4_gate task 6 of 29142817 requeued by id (node1463 ran its units 5 to 10 times slower than the other nodes; resumable, finished units kept)
+2026-11-15_00:28:10 QP4_agg finished; stage 1 closed: SCREENED OUT (gate_status.json); no stage 2 job submitted

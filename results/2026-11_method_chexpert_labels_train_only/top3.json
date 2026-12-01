@@ -1,0 +1,15 @@
+{
+ "r_mean_q8": {
+  "No Finding": 0.8864072989568825,
+  "Atelectasis": 0.8418442254022493,
+  "Pleural Effusion": 0.8399230751948674,
+  "Cardiomegaly": 0.822593753856798,
+  "Lung Opacity": 0.8212228807538974,
+  "Support Devices": 0.7964786780501403
+ },
+ "top3": [
+  "No Finding",
+  "Atelectasis",
+  "Pleural Effusion"
+ ]
+}

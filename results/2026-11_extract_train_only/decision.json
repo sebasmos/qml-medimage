@@ -1,0 +1,94 @@
+{
+  "n_units": 710,
+  "n_cells": 71,
+  "n_vit16_cells": 44,
+  "max_abs_test_angle_overall": 1.9460886716842647,
+  "total_test_rows_outside_unit": 999,
+  "n_verdicts_checked": 70,
+  "n_changed": 1,
+  "overall_status": "CHANGED",
+  "changed_items": [
+    {
+      "group": "tab_encoders_q8",
+      "item": "vit32-in21k-cls:qsvm_vs_lin",
+      "verdict_t": "no difference",
+      "verdict_to": "behind",
+      "value_t": -0.0226291085851576,
+      "value_to": -0.024717821226779447
+    }
+  ],
+  "vit16_readings_to": {
+    "r1_n_qsvm_ahead": 0,
+    "r1_n_rbf_ahead": 0,
+    "r1_verdict": "holds",
+    "r2_vit32": {
+      "mean": -0.0009928616193237282,
+      "lo95": -0.00894192490763674,
+      "hi95": 0.0065652045795988,
+      "min_seed": -0.021111718767578315,
+      "max_seed": 0.018045760243824198,
+      "verdict": "does not matter"
+    },
+    "r2_vit16": {
+      "mean": 0.0027374827644008866,
+      "lo95": 0.000428290949146647,
+      "hi95": 0.005063653779369605,
+      "min_seed": -0.002795823538873244,
+      "max_seed": 0.008150755978210406,
+      "verdict": "does not matter"
+    },
+    "r3_cls": {
+      "mean": -0.0002251952793786323,
+      "lo95": -0.006665412758295887,
+      "hi95": 0.008278605927399475,
+      "min_seed": -0.012170210718915008,
+      "max_seed": 0.031079524105195502,
+      "verdict": "does not matter"
+    },
+    "r3_mean": {
+      "mean": -0.003955539663103248,
+      "lo95": -0.011248445675960981,
+      "hi95": 0.0034948720717532696,
+      "min_seed": -0.022536737840777494,
+      "max_seed": 0.021627454633557763,
+      "verdict": "does not matter"
+    }
+  },
+  "vit16_readings_t": {
+    "r1_n_qsvm_ahead": 0,
+    "r1_n_rbf_ahead": 0,
+    "r1_verdict": "holds",
+    "r2_vit32": {
+      "mean": 0.0004595147324316966,
+      "lo95": -0.007418966357764238,
+      "hi95": 0.008675148595885904,
+      "min_seed": -0.021433382804158095,
+      "max_seed": 0.024972173643373174,
+      "verdict": "does not matter"
+    },
+    "r2_vit16": {
+      "mean": 0.003935277433614075,
+      "lo95": 0.0008095996303111231,
+      "hi95": 0.006998321226705066,
+      "min_seed": -0.004155359624623801,
+      "max_seed": 0.012630546977973136,
+      "verdict": "does not matter"
+    },
+    "r3_cls": {
+      "mean": -0.002084025426719279,
+      "lo95": -0.0075181250746285625,
+      "hi95": 0.0038701782114490563,
+      "min_seed": -0.016323529877105884,
+      "max_seed": 0.017590458889928627,
+      "verdict": "does not matter"
+    },
+    "r3_mean": {
+      "mean": -0.005559788127901659,
+      "lo95": -0.012659661150300146,
+      "hi95": 0.0017106495912491946,
+      "min_seed": -0.02292288972360129,
+      "max_seed": 0.01777652717763556,
+      "verdict": "does not matter"
+    }
+  }
+}

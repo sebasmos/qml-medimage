@@ -1,0 +1,13 @@
+q,arm,n_units,cv_fits,cv_fits_at_the_stored_cap,cv_fits_not_ended_without_cap,scored_fits_ended_without_cap,pick_changed_by_removing_the_cap,selection_B_differs_from_A,fits_below_the_cap_whose_iterations_differ_between_the_passes,longest_fit_without_cap_sec,most_iterations_without_cap
+20,quantum SVM,40,3000,0,0,40,0,0,0,0.23,2361.0
+20,RBF SVM,40,36000,386,0,40,0,0,0,1479.31,1025485328.0
+20,linear SVM,40,2600,0,0,40,0,0,0,0.048,6.0
+24,quantum SVM,40,3000,0,0,40,0,0,0,12.867,2001.0
+24,RBF SVM,40,36000,301,0,40,1,0,0,1833.976,1126032865.0
+24,linear SVM,40,2600,0,0,40,0,0,0,0.049,6.0
+28,quantum SVM,40,3000,0,0,40,0,0,0,0.951,2150.0
+28,RBF SVM,40,36000,140,0,40,0,0,0,1439.387,908613212.0
+28,linear SVM,40,2600,0,0,40,0,0,0,0.053,6.0
+32,quantum SVM,40,3000,0,0,40,0,0,0,5.771,2354.0
+32,RBF SVM,40,36000,91,0,40,0,0,0,2386.636,784307037.0
+32,linear SVM,40,2600,0,0,40,0,0,0,0.099,6.0

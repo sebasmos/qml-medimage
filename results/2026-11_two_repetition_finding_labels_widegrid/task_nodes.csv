@@ -1,0 +1,42 @@
+array_task,job,round,host,cpu,family,limit_sec,start,exit
+0,29808717,r1,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),600,Fri Nov 20 20:25:48 EST 2026,0/0
+1,29808717,r1,node4512,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),600,Fri Nov 20 17:03:07 EST 2026,none
+2,29808717,r1,node2604,AMD EPYC 7513 32-Core Processor,haswell (AVX2),600,Fri Nov 20 23:09:19 EST 2026,0/0
+3,29808717,r1,node4005,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),600,Fri Nov 20 17:15:29 EST 2026,none
+4,29808717,r1,node1709,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),600,Fri Nov 20 17:32:12 EST 2026,none
+5,29808717,r1,node2501,INTEL(R) XEON(R) PLATINUM 8580,cooperlake (AVX-512 with BF16),600,Fri Nov 20 17:40:55 EST 2026,none
+6,29808717,r1,node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),600,Fri Nov 20 17:40:55 EST 2026,none
+7,29808717,r1,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),600,Fri Nov 20 18:07:28 EST 2026,1/1
+8,29808717,r1,node1620,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),600,Fri Nov 20 18:09:48 EST 2026,none
+9,29808717,r1,node2302,AMD EPYC 7763 64-Core Processor,haswell (AVX2),600,Fri Nov 20 18:15:05 EST 2026,none
+10,29808717,r1,node2302,AMD EPYC 7763 64-Core Processor,haswell (AVX2),600,Fri Nov 20 18:15:05 EST 2026,none
+11,29808717,r1,node2319,AMD EPYC 7763 64-Core Processor,haswell (AVX2),600,Fri Nov 20 20:27:48 EST 2026,0/0
+12,29808717,r1,node2634,AMD EPYC 7513 32-Core Processor,haswell (AVX2),600,Fri Nov 20 20:17:33 EST 2026,0/0
+13,29808717,r1,node2300,AMD EPYC 7763 64-Core Processor,haswell (AVX2),600,Fri Nov 20 23:12:08 EST 2026,0/0
+14,29808717,r1,node2516,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),600,Fri Nov 20 23:09:19 EST 2026,0/0
+15,29808717,r1,node2902,INTEL(R) XEON(R) PLATINUM 8568Y+,cooperlake (AVX-512 with BF16),600,Fri Nov 20 20:17:33 EST 2026,0/0
+16,29808717,r1,node3614,INTEL(R) XEON(R) GOLD 6542Y,not surveyed,600,Fri Nov 20 20:17:33 EST 2026,0/0
+17,29808717,r1,node3618,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),600,Fri Nov 20 20:17:33 EST 2026,0/0
+18,29808717,r1,node4003,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),600,Fri Nov 20 20:17:33 EST 2026,0/0
+19,29808717,r1,node2514,AMD EPYC 9554 64-Core Processor,not surveyed,600,Fri Nov 20 22:58:44 EST 2026,0/0
+20,29808717,r1,node1412,AMD EPYC 7542 32-Core Processor,haswell (AVX2),600,Fri Nov 20 20:25:48 EST 2026,0/0
+21,29808717,r1,node1922,AMD EPYC 7513 32-Core Processor,haswell (AVX2),600,Fri Nov 20 20:25:48 EST 2026,none
+22,29808717,r1,node2027,AMD EPYC 7513 32-Core Processor,haswell (AVX2),600,Fri Nov 20 20:25:48 EST 2026,0/0
+23,29808717,r1,node2517,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),600,Fri Nov 20 20:25:48 EST 2026,0/0
+24,29808717,r1,node2524,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),600,Fri Nov 20 23:14:02 EST 2026,0/0
+25,29808717,r1,node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),600,Fri Nov 20 23:22:51 EST 2026,0/0
+26,29808717,r1,node2300,AMD EPYC 7763 64-Core Processor,haswell (AVX2),600,Fri Nov 20 23:12:07 EST 2026,none
+27,29808717,r1,node2806,Intel(R) Xeon(R) Gold 5420+,not surveyed,600,Fri Nov 20 20:25:48 EST 2026,0/0
+28,29808717,r1,node4003,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),600,Fri Nov 20 20:25:48 EST 2026,0/0
+29,29808717,r1,node4408,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),600,Fri Nov 20 20:25:48 EST 2026,0/0
+1,29854751,r1,node1448,AMD EPYC 7542 32-Core Processor,haswell (AVX2),600,Fri Nov 20 20:27:48 EST 2026,0/0
+3,29854751,r1,node1449,AMD EPYC 7542 32-Core Processor,haswell (AVX2),600,Fri Nov 20 20:27:48 EST 2026,0/0
+4,29854751,r1,node1449,AMD EPYC 7542 32-Core Processor,haswell (AVX2),600,Fri Nov 20 20:27:48 EST 2026,0/0
+5,29854751,r1,node1450,AMD EPYC 7542 32-Core Processor,haswell (AVX2),600,Fri Nov 20 20:27:48 EST 2026,0/0
+6,29854751,r1,node1450,AMD EPYC 7542 32-Core Processor,haswell (AVX2),600,Fri Nov 20 20:27:53 EST 2026,0/0
+7,29854751,r1,node1450,AMD EPYC 7542 32-Core Processor,haswell (AVX2),600,Fri Nov 20 20:27:48 EST 2026,0/0
+8,29854751,r1,node1450,AMD EPYC 7542 32-Core Processor,haswell (AVX2),600,Fri Nov 20 20:27:48 EST 2026,0/0
+9,29854751,r1,node1452,AMD EPYC 7542 32-Core Processor,haswell (AVX2),600,Fri Nov 20 20:27:48 EST 2026,0/0
+10,29854751,r1,node1452,AMD EPYC 7542 32-Core Processor,haswell (AVX2),600,Fri Nov 20 20:27:48 EST 2026,0/0
+21,29901670,r1,node1329,AMD EPYC 7352 24-Core Processor,not surveyed,600,Sat Nov 21 00:20:31 EST 2026,0/0
+26,29924321,r1,node2319,AMD EPYC 7763 64-Core Processor,haswell (AVX2),600,Sat Nov 21 04:08:13 EST 2026,0/0

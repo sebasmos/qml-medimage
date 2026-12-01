@@ -1,0 +1,2543 @@
+{
+  "repro_sample_seed": 20261126,
+  "sample_frac": 0.1,
+  "det_frac": 0.05,
+  "folders": [
+    {
+      "folder": "2026-11_bands_disjoint_pool_extra",
+      "commit": "7a78152f",
+      "wave": 2,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "mem": "32G",
+      "n_expected": 1188
+    }
+  ],
+  "n_selected_units": 119,
+  "n_det_5pct_units": 60,
+  "n_tasks": 75,
+  "n_batches": 3,
+  "batches": [
+    {
+      "batch_id": 0,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "n_tasks": 34,
+      "task_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      "orig_nodes_excluded": [
+        "node1296",
+        "node1298",
+        "node1319",
+        "node1335",
+        "node1337",
+        "node1376",
+        "node1392",
+        "node1631",
+        "node1906",
+        "node1907",
+        "node1914",
+        "node1920",
+        "node1921",
+        "node2017",
+        "node2114",
+        "node2414",
+        "node2416",
+        "node2417",
+        "node2423",
+        "node2436",
+        "node2501",
+        "node2519",
+        "node2523",
+        "node2639"
+      ],
+      "exclude_arg": "node1292,node1296,node1298,node1300,node1301,node1312,node1319,node1335,node1337,node1363,node1376,node1379,node1381,node1392,node1404,node1411,node1459,node1600,node1602,node1604,node1605,node1607,node1612,node1616,node1618,node1619,node1622,node1623,node1625,node1631,node1632,node1700,node1704,node1705,node1801,node1902,node1906,node1907,node1914,node1918,node1920,node1921,node1928,node2003,node2006,node2007,node2009,node2017,node2020,node2103,node2104,node2114,node2300,node2301,node2414,node2416,node2417,node2423,node2436,node2501,node2515,node2517,node2519,node2523,node2605,node2608,node2618,node2623,node2633,node2635,node2639,node3103,node3105,node3108,node3207,node3311,node3802,node4200,node4407"
+    },
+    {
+      "batch_id": 1,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "n_tasks": 30,
+      "task_ids": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      "orig_nodes_excluded": [
+        "node2639",
+        "node2644",
+        "node2805",
+        "node2807",
+        "node2810",
+        "node2901",
+        "node2905",
+        "node3205",
+        "node3301",
+        "node3401-c1",
+        "node3409",
+        "node3503",
+        "node3504",
+        "node3510",
+        "node3512",
+        "node3605",
+        "node3606",
+        "node3618",
+        "node3619",
+        "node3621",
+        "node3807",
+        "node3903",
+        "node4003",
+        "node4008"
+      ],
+      "exclude_arg": "node1292,node1300,node1301,node1312,node1363,node1379,node1381,node1404,node1411,node1459,node1600,node1602,node1604,node1605,node1607,node1612,node1616,node1618,node1619,node1622,node1623,node1625,node1632,node1700,node1704,node1705,node1801,node1902,node1918,node1928,node2003,node2006,node2007,node2009,node2020,node2103,node2104,node2300,node2301,node2515,node2517,node2605,node2608,node2618,node2623,node2633,node2635,node2639,node2644,node2805,node2807,node2810,node2901,node2905,node3103,node3105,node3108,node3205,node3207,node3301,node3311,node3401-c1,node3409,node3503,node3504,node3510,node3512,node3605,node3606,node3618,node3619,node3621,node3802,node3807,node3903,node4003,node4008,node4200,node4407"
+    },
+    {
+      "batch_id": 2,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "n_tasks": 11,
+      "task_ids": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "orig_nodes_excluded": [
+        "node4209",
+        "node4210",
+        "node4303",
+        "node4408",
+        "node4414",
+        "node4415",
+        "node4500",
+        "node4701",
+        "node4702",
+        "node4901",
+        "node5201"
+      ],
+      "exclude_arg": "node1292,node1300,node1301,node1312,node1363,node1379,node1381,node1404,node1411,node1459,node1600,node1602,node1604,node1605,node1607,node1612,node1616,node1618,node1619,node1622,node1623,node1625,node1632,node1700,node1704,node1705,node1801,node1902,node1918,node1928,node2003,node2006,node2007,node2009,node2020,node2103,node2104,node2300,node2301,node2515,node2517,node2605,node2608,node2618,node2623,node2633,node2635,node3103,node3105,node3108,node3207,node3311,node3802,node4200,node4209,node4210,node4303,node4407,node4408,node4414,node4415,node4500,node4701,node4702,node4901,node5201"
+    }
+  ],
+  "tasks": [
+    {
+      "task_id": 0,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 660,
+      "orig_nodes": [
+        "node1296",
+        "node1298"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_vit-b32-timm_q6_k01",
+          "is_det_5pct": 1,
+          "orig_node": "node1296",
+          "expected_files": [
+            "unit_train_only_vit-b32-timm_q6_k01.csv",
+            "grid_train_only_vit-b32-timm_q6_k01.csv",
+            "geom_train_only_vit-b32-timm_q6_k01.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_vit-b32-timm_q8_k07",
+          "is_det_5pct": 0,
+          "orig_node": "node1298",
+          "expected_files": [
+            "unit_train_only_vit-b32-timm_q8_k07.csv",
+            "grid_train_only_vit-b32-timm_q8_k07.csv",
+            "geom_train_only_vit-b32-timm_q8_k07.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 1,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 840,
+      "orig_nodes": [
+        "node1319"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_vit-b32-timm_q16_k03",
+          "is_det_5pct": 1,
+          "orig_node": "node1319",
+          "expected_files": [
+            "unit_transductive_vit-b32-timm_q16_k03.csv",
+            "grid_transductive_vit-b32-timm_q16_k03.csv",
+            "geom_transductive_vit-b32-timm_q16_k03.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 2,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 660,
+      "orig_nodes": [
+        "node1335"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_medsiglip-v2_q6_k17",
+          "is_det_5pct": 1,
+          "orig_node": "node1335",
+          "expected_files": [
+            "unit_train_only_medsiglip-v2_q6_k17.csv",
+            "grid_train_only_medsiglip-v2_q6_k17.csv",
+            "geom_train_only_medsiglip-v2_q6_k17.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_medsiglip-v2_q6_k17",
+          "is_det_5pct": 0,
+          "orig_node": "node1335",
+          "expected_files": [
+            "unit_transductive_medsiglip-v2_q6_k17.csv",
+            "grid_transductive_medsiglip-v2_q6_k17.csv",
+            "geom_transductive_medsiglip-v2_q6_k17.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 3,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 660,
+      "orig_nodes": [
+        "node1337"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_medsiglip-v2_q3_k00",
+          "is_det_5pct": 1,
+          "orig_node": "node1337",
+          "expected_files": [
+            "unit_train_only_medsiglip-v2_q3_k00.csv",
+            "grid_train_only_medsiglip-v2_q3_k00.csv",
+            "geom_train_only_medsiglip-v2_q3_k00.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_medsiglip-v2_q5_k00",
+          "is_det_5pct": 0,
+          "orig_node": "node1337",
+          "expected_files": [
+            "unit_train_only_medsiglip-v2_q5_k00.csv",
+            "grid_train_only_medsiglip-v2_q5_k00.csv",
+            "geom_train_only_medsiglip-v2_q5_k00.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 4,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 440,
+      "orig_nodes": [
+        "node1376"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_medsiglip-v2_q4_k01",
+          "is_det_5pct": 1,
+          "orig_node": "node1376",
+          "expected_files": [
+            "unit_train_only_medsiglip-v2_q4_k01.csv",
+            "grid_train_only_medsiglip-v2_q4_k01.csv",
+            "geom_train_only_medsiglip-v2_q4_k01.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 5,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 660,
+      "orig_nodes": [
+        "node1392",
+        "node1631"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_medsiglip-v2_q12_k08",
+          "is_det_5pct": 1,
+          "orig_node": "node1392",
+          "expected_files": [
+            "unit_train_only_medsiglip-v2_q12_k08.csv",
+            "grid_train_only_medsiglip-v2_q12_k08.csv",
+            "geom_train_only_medsiglip-v2_q12_k08.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_vit-b32-timm_q2_k08",
+          "is_det_5pct": 0,
+          "orig_node": "node1631",
+          "expected_files": [
+            "unit_transductive_vit-b32-timm_q2_k08.csv",
+            "grid_transductive_vit-b32-timm_q2_k08.csv",
+            "geom_transductive_vit-b32-timm_q2_k08.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 6,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 440,
+      "orig_nodes": [
+        "node1631"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_vit-b32-timm_q5_k08",
+          "is_det_5pct": 1,
+          "orig_node": "node1631",
+          "expected_files": [
+            "unit_transductive_vit-b32-timm_q5_k08.csv",
+            "grid_transductive_vit-b32-timm_q5_k08.csv",
+            "geom_transductive_vit-b32-timm_q5_k08.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 7,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 440,
+      "orig_nodes": [
+        "node1631"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_vit-b32-timm_q6_k07",
+          "is_det_5pct": 1,
+          "orig_node": "node1631",
+          "expected_files": [
+            "unit_transductive_vit-b32-timm_q6_k07.csv",
+            "grid_transductive_vit-b32-timm_q6_k07.csv",
+            "geom_transductive_vit-b32-timm_q6_k07.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 8,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 440,
+      "orig_nodes": [
+        "node1906"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_vit-b32-timm_q6_k10",
+          "is_det_5pct": 1,
+          "orig_node": "node1906",
+          "expected_files": [
+            "unit_train_only_vit-b32-timm_q6_k10.csv",
+            "grid_train_only_vit-b32-timm_q6_k10.csv",
+            "geom_train_only_vit-b32-timm_q6_k10.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 9,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 660,
+      "orig_nodes": [
+        "node1906"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_vit-b32-timm_q3_k10",
+          "is_det_5pct": 1,
+          "orig_node": "node1906",
+          "expected_files": [
+            "unit_transductive_vit-b32-timm_q3_k10.csv",
+            "grid_transductive_vit-b32-timm_q3_k10.csv",
+            "geom_transductive_vit-b32-timm_q3_k10.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_vit-b32-timm_q4_k09",
+          "is_det_5pct": 0,
+          "orig_node": "node1906",
+          "expected_files": [
+            "unit_transductive_vit-b32-timm_q4_k09.csv",
+            "grid_transductive_vit-b32-timm_q4_k09.csv",
+            "geom_transductive_vit-b32-timm_q4_k09.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 10,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 440,
+      "orig_nodes": [
+        "node1907"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_rad-dino_q6_k13",
+          "is_det_5pct": 0,
+          "orig_node": "node1907",
+          "expected_files": [
+            "unit_train_only_rad-dino_q6_k13.csv",
+            "grid_train_only_rad-dino_q6_k13.csv",
+            "geom_train_only_rad-dino_q6_k13.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_rad-dino_q2_k13",
+          "is_det_5pct": 0,
+          "orig_node": "node1907",
+          "expected_files": [
+            "unit_transductive_rad-dino_q2_k13.csv",
+            "grid_transductive_rad-dino_q2_k13.csv",
+            "geom_transductive_rad-dino_q2_k13.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 11,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 840,
+      "orig_nodes": [
+        "node1914"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_medsiglip-v2_q16_k13",
+          "is_det_5pct": 1,
+          "orig_node": "node1914",
+          "expected_files": [
+            "unit_train_only_medsiglip-v2_q16_k13.csv",
+            "grid_train_only_medsiglip-v2_q16_k13.csv",
+            "geom_train_only_medsiglip-v2_q16_k13.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 12,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 660,
+      "orig_nodes": [
+        "node1914"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_rad-dino_q2_k08",
+          "is_det_5pct": 0,
+          "orig_node": "node1914",
+          "expected_files": [
+            "unit_train_only_rad-dino_q2_k08.csv",
+            "grid_train_only_rad-dino_q2_k08.csv",
+            "geom_train_only_rad-dino_q2_k08.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_rad-dino_q5_k08",
+          "is_det_5pct": 1,
+          "orig_node": "node1914",
+          "expected_files": [
+            "unit_train_only_rad-dino_q5_k08.csv",
+            "grid_train_only_rad-dino_q5_k08.csv",
+            "geom_train_only_rad-dino_q5_k08.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 13,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 660,
+      "orig_nodes": [
+        "node1914"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_medsiglip-v2_q11_k11",
+          "is_det_5pct": 1,
+          "orig_node": "node1914",
+          "expected_files": [
+            "unit_transductive_medsiglip-v2_q11_k11.csv",
+            "grid_transductive_medsiglip-v2_q11_k11.csv",
+            "geom_transductive_medsiglip-v2_q11_k11.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_medsiglip-v2_q8_k11",
+          "is_det_5pct": 0,
+          "orig_node": "node1914",
+          "expected_files": [
+            "unit_transductive_medsiglip-v2_q8_k11.csv",
+            "grid_transductive_medsiglip-v2_q8_k11.csv",
+            "geom_transductive_medsiglip-v2_q8_k11.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 14,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 440,
+      "orig_nodes": [
+        "node1920"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_medsiglip-v2_q10_k15",
+          "is_det_5pct": 1,
+          "orig_node": "node1920",
+          "expected_files": [
+            "unit_train_only_medsiglip-v2_q10_k15.csv",
+            "grid_train_only_medsiglip-v2_q10_k15.csv",
+            "geom_train_only_medsiglip-v2_q10_k15.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 15,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 660,
+      "orig_nodes": [
+        "node1920"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_medsiglip-v2_q11_k13",
+          "is_det_5pct": 1,
+          "orig_node": "node1920",
+          "expected_files": [
+            "unit_train_only_medsiglip-v2_q11_k13.csv",
+            "grid_train_only_medsiglip-v2_q11_k13.csv",
+            "geom_train_only_medsiglip-v2_q11_k13.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_medsiglip-v2_q8_k15",
+          "is_det_5pct": 0,
+          "orig_node": "node1920",
+          "expected_files": [
+            "unit_train_only_medsiglip-v2_q8_k15.csv",
+            "grid_train_only_medsiglip-v2_q8_k15.csv",
+            "geom_train_only_medsiglip-v2_q8_k15.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 16,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 660,
+      "orig_nodes": [
+        "node1920",
+        "node1921"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_medsiglip-v2_q10_k12",
+          "is_det_5pct": 0,
+          "orig_node": "node1920",
+          "expected_files": [
+            "unit_transductive_medsiglip-v2_q10_k12.csv",
+            "grid_transductive_medsiglip-v2_q10_k12.csv",
+            "geom_transductive_medsiglip-v2_q10_k12.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_medsiglip-v2_q11_k14",
+          "is_det_5pct": 0,
+          "orig_node": "node1920",
+          "expected_files": [
+            "unit_transductive_medsiglip-v2_q11_k14.csv",
+            "grid_transductive_medsiglip-v2_q11_k14.csv",
+            "geom_transductive_medsiglip-v2_q11_k14.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_medsiglip-v2_q2_k02",
+          "is_det_5pct": 0,
+          "orig_node": "node1921",
+          "expected_files": [
+            "unit_train_only_medsiglip-v2_q2_k02.csv",
+            "grid_train_only_medsiglip-v2_q2_k02.csv",
+            "geom_train_only_medsiglip-v2_q2_k02.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 17,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 660,
+      "orig_nodes": [
+        "node1921"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_medsiglip-v2_q2_k05",
+          "is_det_5pct": 0,
+          "orig_node": "node1921",
+          "expected_files": [
+            "unit_train_only_medsiglip-v2_q2_k05.csv",
+            "grid_train_only_medsiglip-v2_q2_k05.csv",
+            "geom_train_only_medsiglip-v2_q2_k05.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_medsiglip-v2_q2_k07",
+          "is_det_5pct": 0,
+          "orig_node": "node1921",
+          "expected_files": [
+            "unit_train_only_medsiglip-v2_q2_k07.csv",
+            "grid_train_only_medsiglip-v2_q2_k07.csv",
+            "geom_train_only_medsiglip-v2_q2_k07.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_medsiglip-v2_q4_k06",
+          "is_det_5pct": 0,
+          "orig_node": "node1921",
+          "expected_files": [
+            "unit_train_only_medsiglip-v2_q4_k06.csv",
+            "grid_train_only_medsiglip-v2_q4_k06.csv",
+            "geom_train_only_medsiglip-v2_q4_k06.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 18,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 660,
+      "orig_nodes": [
+        "node1921"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_medsiglip-v2_q6_k02",
+          "is_det_5pct": 1,
+          "orig_node": "node1921",
+          "expected_files": [
+            "unit_train_only_medsiglip-v2_q6_k02.csv",
+            "grid_train_only_medsiglip-v2_q6_k02.csv",
+            "geom_train_only_medsiglip-v2_q6_k02.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_medsiglip-v2_q3_k06",
+          "is_det_5pct": 0,
+          "orig_node": "node1921",
+          "expected_files": [
+            "unit_transductive_medsiglip-v2_q3_k06.csv",
+            "grid_transductive_medsiglip-v2_q3_k06.csv",
+            "geom_transductive_medsiglip-v2_q3_k06.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 19,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 440,
+      "orig_nodes": [
+        "node1921"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_medsiglip-v2_q4_k04",
+          "is_det_5pct": 1,
+          "orig_node": "node1921",
+          "expected_files": [
+            "unit_transductive_medsiglip-v2_q4_k04.csv",
+            "grid_transductive_medsiglip-v2_q4_k04.csv",
+            "geom_transductive_medsiglip-v2_q4_k04.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 20,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 440,
+      "orig_nodes": [
+        "node1921"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_medsiglip-v2_q5_k02",
+          "is_det_5pct": 1,
+          "orig_node": "node1921",
+          "expected_files": [
+            "unit_transductive_medsiglip-v2_q5_k02.csv",
+            "grid_transductive_medsiglip-v2_q5_k02.csv",
+            "geom_transductive_medsiglip-v2_q5_k02.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 21,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 440,
+      "orig_nodes": [
+        "node1921"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_medsiglip-v2_q6_k02",
+          "is_det_5pct": 1,
+          "orig_node": "node1921",
+          "expected_files": [
+            "unit_transductive_medsiglip-v2_q6_k02.csv",
+            "grid_transductive_medsiglip-v2_q6_k02.csv",
+            "geom_transductive_medsiglip-v2_q6_k02.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 22,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 640,
+      "orig_nodes": [
+        "node1921",
+        "node2017"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_vit-b32-timm_q16_k15",
+          "is_det_5pct": 0,
+          "orig_node": "node1921",
+          "expected_files": [
+            "unit_transductive_vit-b32-timm_q16_k15.csv",
+            "grid_transductive_vit-b32-timm_q16_k15.csv",
+            "geom_transductive_vit-b32-timm_q16_k15.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_vit-b32-timm_q12_k08",
+          "is_det_5pct": 0,
+          "orig_node": "node2017",
+          "expected_files": [
+            "unit_train_only_vit-b32-timm_q12_k08.csv",
+            "grid_train_only_vit-b32-timm_q12_k08.csv",
+            "geom_train_only_vit-b32-timm_q12_k08.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 23,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 660,
+      "orig_nodes": [
+        "node2114",
+        "node2414"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_medsiglip-v2_q9_k16",
+          "is_det_5pct": 0,
+          "orig_node": "node2114",
+          "expected_files": [
+            "unit_train_only_medsiglip-v2_q9_k16.csv",
+            "grid_train_only_medsiglip-v2_q9_k16.csv",
+            "geom_train_only_medsiglip-v2_q9_k16.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_medsiglip-v2_q8_k16",
+          "is_det_5pct": 0,
+          "orig_node": "node2114",
+          "expected_files": [
+            "unit_transductive_medsiglip-v2_q8_k16.csv",
+            "grid_transductive_medsiglip-v2_q8_k16.csv",
+            "geom_transductive_medsiglip-v2_q8_k16.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_vit-b32-timm_q3_k11",
+          "is_det_5pct": 0,
+          "orig_node": "node2414",
+          "expected_files": [
+            "unit_transductive_vit-b32-timm_q3_k11.csv",
+            "grid_transductive_vit-b32-timm_q3_k11.csv",
+            "geom_transductive_vit-b32-timm_q3_k11.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 24,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 660,
+      "orig_nodes": [
+        "node2416"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_vit-b32-timm_q9_k11",
+          "is_det_5pct": 1,
+          "orig_node": "node2416",
+          "expected_files": [
+            "unit_train_only_vit-b32-timm_q9_k11.csv",
+            "grid_train_only_vit-b32-timm_q9_k11.csv",
+            "geom_train_only_vit-b32-timm_q9_k11.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_vit-b32-timm_q10_k10",
+          "is_det_5pct": 0,
+          "orig_node": "node2416",
+          "expected_files": [
+            "unit_transductive_vit-b32-timm_q10_k10.csv",
+            "grid_transductive_vit-b32-timm_q10_k10.csv",
+            "geom_transductive_vit-b32-timm_q10_k10.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 25,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 440,
+      "orig_nodes": [
+        "node2416"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_vit-b32-timm_q10_k11",
+          "is_det_5pct": 1,
+          "orig_node": "node2416",
+          "expected_files": [
+            "unit_transductive_vit-b32-timm_q10_k11.csv",
+            "grid_transductive_vit-b32-timm_q10_k11.csv",
+            "geom_transductive_vit-b32-timm_q10_k11.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 26,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 440,
+      "orig_nodes": [
+        "node2417"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_vit-b32-timm_q4_k12",
+          "is_det_5pct": 1,
+          "orig_node": "node2417",
+          "expected_files": [
+            "unit_train_only_vit-b32-timm_q4_k12.csv",
+            "grid_train_only_vit-b32-timm_q4_k12.csv",
+            "geom_train_only_vit-b32-timm_q4_k12.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 27,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 660,
+      "orig_nodes": [
+        "node2423",
+        "node2436"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_rad-dino_q4_k16",
+          "is_det_5pct": 1,
+          "orig_node": "node2423",
+          "expected_files": [
+            "unit_transductive_rad-dino_q4_k16.csv",
+            "grid_transductive_rad-dino_q4_k16.csv",
+            "geom_transductive_rad-dino_q4_k16.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_vit-b32-timm_q10_k03",
+          "is_det_5pct": 0,
+          "orig_node": "node2436",
+          "expected_files": [
+            "unit_transductive_vit-b32-timm_q10_k03.csv",
+            "grid_transductive_vit-b32-timm_q10_k03.csv",
+            "geom_transductive_vit-b32-timm_q10_k03.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 28,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 660,
+      "orig_nodes": [
+        "node2501",
+        "node2519"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_medsiglip-v2_q12_k02",
+          "is_det_5pct": 1,
+          "orig_node": "node2501",
+          "expected_files": [
+            "unit_train_only_medsiglip-v2_q12_k02.csv",
+            "grid_train_only_medsiglip-v2_q12_k02.csv",
+            "geom_train_only_medsiglip-v2_q12_k02.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_vit-b32-timm_q3_k14",
+          "is_det_5pct": 0,
+          "orig_node": "node2519",
+          "expected_files": [
+            "unit_train_only_vit-b32-timm_q3_k14.csv",
+            "grid_train_only_vit-b32-timm_q3_k14.csv",
+            "geom_train_only_vit-b32-timm_q3_k14.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 29,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 220,
+      "orig_nodes": [
+        "node2519"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_vit-b32-timm_q4_k14",
+          "is_det_5pct": 0,
+          "orig_node": "node2519",
+          "expected_files": [
+            "unit_transductive_vit-b32-timm_q4_k14.csv",
+            "grid_transductive_vit-b32-timm_q4_k14.csv",
+            "geom_transductive_vit-b32-timm_q4_k14.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 30,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 840,
+      "orig_nodes": [
+        "node2523"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_vit-b32-timm_q16_k08",
+          "is_det_5pct": 1,
+          "orig_node": "node2523",
+          "expected_files": [
+            "unit_transductive_vit-b32-timm_q16_k08.csv",
+            "grid_transductive_vit-b32-timm_q16_k08.csv",
+            "geom_transductive_vit-b32-timm_q16_k08.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 31,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 840,
+      "orig_nodes": [
+        "node2639"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_medsiglip-v2_q16_k07",
+          "is_det_5pct": 1,
+          "orig_node": "node2639",
+          "expected_files": [
+            "unit_train_only_medsiglip-v2_q16_k07.csv",
+            "grid_train_only_medsiglip-v2_q16_k07.csv",
+            "geom_train_only_medsiglip-v2_q16_k07.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 32,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 660,
+      "orig_nodes": [
+        "node2639"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_rad-dino_q3_k12",
+          "is_det_5pct": 0,
+          "orig_node": "node2639",
+          "expected_files": [
+            "unit_train_only_rad-dino_q3_k12.csv",
+            "grid_train_only_rad-dino_q3_k12.csv",
+            "geom_train_only_rad-dino_q3_k12.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_rad-dino_q5_k11",
+          "is_det_5pct": 1,
+          "orig_node": "node2639",
+          "expected_files": [
+            "unit_train_only_rad-dino_q5_k11.csv",
+            "grid_train_only_rad-dino_q5_k11.csv",
+            "geom_train_only_rad-dino_q5_k11.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 33,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 840,
+      "orig_nodes": [
+        "node2639"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_medsiglip-v2_q16_k08",
+          "is_det_5pct": 1,
+          "orig_node": "node2639",
+          "expected_files": [
+            "unit_transductive_medsiglip-v2_q16_k08.csv",
+            "grid_transductive_medsiglip-v2_q16_k08.csv",
+            "geom_transductive_medsiglip-v2_q16_k08.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 34,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 660,
+      "orig_nodes": [
+        "node2639",
+        "node2644"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_rad-dino_q2_k11",
+          "is_det_5pct": 0,
+          "orig_node": "node2639",
+          "expected_files": [
+            "unit_transductive_rad-dino_q2_k11.csv",
+            "grid_transductive_rad-dino_q2_k11.csv",
+            "geom_transductive_rad-dino_q2_k11.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_vit-b32-timm_q11_k17",
+          "is_det_5pct": 1,
+          "orig_node": "node2644",
+          "expected_files": [
+            "unit_train_only_vit-b32-timm_q11_k17.csv",
+            "grid_train_only_vit-b32-timm_q11_k17.csv",
+            "geom_train_only_vit-b32-timm_q11_k17.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 35,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 440,
+      "orig_nodes": [
+        "node2805"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_vit-b32-timm_q4_k16",
+          "is_det_5pct": 1,
+          "orig_node": "node2805",
+          "expected_files": [
+            "unit_train_only_vit-b32-timm_q4_k16.csv",
+            "grid_train_only_vit-b32-timm_q4_k16.csv",
+            "geom_train_only_vit-b32-timm_q4_k16.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 36,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 660,
+      "orig_nodes": [
+        "node2807"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_vit-b32-timm_q4_k17",
+          "is_det_5pct": 1,
+          "orig_node": "node2807",
+          "expected_files": [
+            "unit_train_only_vit-b32-timm_q4_k17.csv",
+            "grid_train_only_vit-b32-timm_q4_k17.csv",
+            "geom_train_only_vit-b32-timm_q4_k17.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_vit-b32-timm_q2_k17",
+          "is_det_5pct": 0,
+          "orig_node": "node2807",
+          "expected_files": [
+            "unit_transductive_vit-b32-timm_q2_k17.csv",
+            "grid_transductive_vit-b32-timm_q2_k17.csv",
+            "geom_transductive_vit-b32-timm_q2_k17.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 37,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 660,
+      "orig_nodes": [
+        "node2810",
+        "node2901"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_rad-dino_q10_k01",
+          "is_det_5pct": 0,
+          "orig_node": "node2810",
+          "expected_files": [
+            "unit_transductive_rad-dino_q10_k01.csv",
+            "grid_transductive_rad-dino_q10_k01.csv",
+            "geom_transductive_rad-dino_q10_k01.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_medsiglip-v2_q2_k09",
+          "is_det_5pct": 0,
+          "orig_node": "node2901",
+          "expected_files": [
+            "unit_train_only_medsiglip-v2_q2_k09.csv",
+            "grid_train_only_medsiglip-v2_q2_k09.csv",
+            "geom_train_only_medsiglip-v2_q2_k09.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_medsiglip-v2_q4_k09",
+          "is_det_5pct": 0,
+          "orig_node": "node2901",
+          "expected_files": [
+            "unit_transductive_medsiglip-v2_q4_k09.csv",
+            "grid_transductive_medsiglip-v2_q4_k09.csv",
+            "geom_transductive_medsiglip-v2_q4_k09.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 38,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 440,
+      "orig_nodes": [
+        "node2905"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_rad-dino_q11_k10",
+          "is_det_5pct": 0,
+          "orig_node": "node2905",
+          "expected_files": [
+            "unit_train_only_rad-dino_q11_k10.csv",
+            "grid_train_only_rad-dino_q11_k10.csv",
+            "geom_train_only_rad-dino_q11_k10.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_rad-dino_q12_k10",
+          "is_det_5pct": 0,
+          "orig_node": "node2905",
+          "expected_files": [
+            "unit_transductive_rad-dino_q12_k10.csv",
+            "grid_transductive_rad-dino_q12_k10.csv",
+            "geom_transductive_rad-dino_q12_k10.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 39,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 440,
+      "orig_nodes": [
+        "node3205"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_rad-dino_q10_k02",
+          "is_det_5pct": 1,
+          "orig_node": "node3205",
+          "expected_files": [
+            "unit_train_only_rad-dino_q10_k02.csv",
+            "grid_train_only_rad-dino_q10_k02.csv",
+            "geom_train_only_rad-dino_q10_k02.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 40,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 660,
+      "orig_nodes": [
+        "node3301"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_rad-dino_q12_k03",
+          "is_det_5pct": 1,
+          "orig_node": "node3301",
+          "expected_files": [
+            "unit_train_only_rad-dino_q12_k03.csv",
+            "grid_train_only_rad-dino_q12_k03.csv",
+            "geom_train_only_rad-dino_q12_k03.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_rad-dino_q10_k03",
+          "is_det_5pct": 0,
+          "orig_node": "node3301",
+          "expected_files": [
+            "unit_transductive_rad-dino_q10_k03.csv",
+            "grid_transductive_rad-dino_q10_k03.csv",
+            "geom_transductive_rad-dino_q10_k03.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 41,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 440,
+      "orig_nodes": [
+        "node3301",
+        "node3401-c1"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_rad-dino_q8_k03",
+          "is_det_5pct": 0,
+          "orig_node": "node3301",
+          "expected_files": [
+            "unit_transductive_rad-dino_q8_k03.csv",
+            "grid_transductive_rad-dino_q8_k03.csv",
+            "geom_transductive_rad-dino_q8_k03.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_medsiglip-v2_q11_k03",
+          "is_det_5pct": 0,
+          "orig_node": "node3401-c1",
+          "expected_files": [
+            "unit_train_only_medsiglip-v2_q11_k03.csv",
+            "grid_train_only_medsiglip-v2_q11_k03.csv",
+            "geom_train_only_medsiglip-v2_q11_k03.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 42,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 660,
+      "orig_nodes": [
+        "node3401-c1"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_medsiglip-v2_q12_k04",
+          "is_det_5pct": 1,
+          "orig_node": "node3401-c1",
+          "expected_files": [
+            "unit_train_only_medsiglip-v2_q12_k04.csv",
+            "grid_train_only_medsiglip-v2_q12_k04.csv",
+            "geom_train_only_medsiglip-v2_q12_k04.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_medsiglip-v2_q9_k04",
+          "is_det_5pct": 0,
+          "orig_node": "node3401-c1",
+          "expected_files": [
+            "unit_train_only_medsiglip-v2_q9_k04.csv",
+            "grid_train_only_medsiglip-v2_q9_k04.csv",
+            "geom_train_only_medsiglip-v2_q9_k04.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 43,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 660,
+      "orig_nodes": [
+        "node3401-c1"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_medsiglip-v2_q12_k06",
+          "is_det_5pct": 0,
+          "orig_node": "node3401-c1",
+          "expected_files": [
+            "unit_transductive_medsiglip-v2_q12_k06.csv",
+            "grid_transductive_medsiglip-v2_q12_k06.csv",
+            "geom_transductive_medsiglip-v2_q12_k06.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_rad-dino_q4_k03",
+          "is_det_5pct": 1,
+          "orig_node": "node3401-c1",
+          "expected_files": [
+            "unit_transductive_rad-dino_q4_k03.csv",
+            "grid_transductive_rad-dino_q4_k03.csv",
+            "geom_transductive_rad-dino_q4_k03.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 44,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 440,
+      "orig_nodes": [
+        "node3401-c1",
+        "node3409"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_vit-b32-timm_q11_k13",
+          "is_det_5pct": 0,
+          "orig_node": "node3401-c1",
+          "expected_files": [
+            "unit_transductive_vit-b32-timm_q11_k13.csv",
+            "grid_transductive_vit-b32-timm_q11_k13.csv",
+            "geom_transductive_vit-b32-timm_q11_k13.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_rad-dino_q3_k00",
+          "is_det_5pct": 0,
+          "orig_node": "node3409",
+          "expected_files": [
+            "unit_train_only_rad-dino_q3_k00.csv",
+            "grid_train_only_rad-dino_q3_k00.csv",
+            "geom_train_only_rad-dino_q3_k00.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 45,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 440,
+      "orig_nodes": [
+        "node3409"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_rad-dino_q2_k00",
+          "is_det_5pct": 1,
+          "orig_node": "node3409",
+          "expected_files": [
+            "unit_transductive_rad-dino_q2_k00.csv",
+            "grid_transductive_rad-dino_q2_k00.csv",
+            "geom_transductive_rad-dino_q2_k00.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 46,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 440,
+      "orig_nodes": [
+        "node3409"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_rad-dino_q3_k00",
+          "is_det_5pct": 1,
+          "orig_node": "node3409",
+          "expected_files": [
+            "unit_transductive_rad-dino_q3_k00.csv",
+            "grid_transductive_rad-dino_q3_k00.csv",
+            "geom_transductive_rad-dino_q3_k00.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 47,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 440,
+      "orig_nodes": [
+        "node3503"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_medsiglip-v2_q4_k11",
+          "is_det_5pct": 1,
+          "orig_node": "node3503",
+          "expected_files": [
+            "unit_train_only_medsiglip-v2_q4_k11.csv",
+            "grid_train_only_medsiglip-v2_q4_k11.csv",
+            "geom_train_only_medsiglip-v2_q4_k11.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 48,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 660,
+      "orig_nodes": [
+        "node3503",
+        "node3504"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_medsiglip-v2_q6_k11",
+          "is_det_5pct": 1,
+          "orig_node": "node3503",
+          "expected_files": [
+            "unit_transductive_medsiglip-v2_q6_k11.csv",
+            "grid_transductive_medsiglip-v2_q6_k11.csv",
+            "geom_transductive_medsiglip-v2_q6_k11.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_rad-dino_q9_k05",
+          "is_det_5pct": 0,
+          "orig_node": "node3504",
+          "expected_files": [
+            "unit_train_only_rad-dino_q9_k05.csv",
+            "grid_train_only_rad-dino_q9_k05.csv",
+            "geom_train_only_rad-dino_q9_k05.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 49,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 440,
+      "orig_nodes": [
+        "node3510"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_medsiglip-v2_q9_k00",
+          "is_det_5pct": 1,
+          "orig_node": "node3510",
+          "expected_files": [
+            "unit_transductive_medsiglip-v2_q9_k00.csv",
+            "grid_transductive_medsiglip-v2_q9_k00.csv",
+            "geom_transductive_medsiglip-v2_q9_k00.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 50,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 660,
+      "orig_nodes": [
+        "node3512"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_rad-dino_q12_k06",
+          "is_det_5pct": 1,
+          "orig_node": "node3512",
+          "expected_files": [
+            "unit_train_only_rad-dino_q12_k06.csv",
+            "grid_train_only_rad-dino_q12_k06.csv",
+            "geom_train_only_rad-dino_q12_k06.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_rad-dino_q9_k06",
+          "is_det_5pct": 0,
+          "orig_node": "node3512",
+          "expected_files": [
+            "unit_transductive_rad-dino_q9_k06.csv",
+            "grid_transductive_rad-dino_q9_k06.csv",
+            "geom_transductive_rad-dino_q9_k06.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 51,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 440,
+      "orig_nodes": [
+        "node3605"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_rad-dino_q2_k09",
+          "is_det_5pct": 1,
+          "orig_node": "node3605",
+          "expected_files": [
+            "unit_train_only_rad-dino_q2_k09.csv",
+            "grid_train_only_rad-dino_q2_k09.csv",
+            "geom_train_only_rad-dino_q2_k09.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 52,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 440,
+      "orig_nodes": [
+        "node3605"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_vit-b32-timm_q8_k05",
+          "is_det_5pct": 1,
+          "orig_node": "node3605",
+          "expected_files": [
+            "unit_train_only_vit-b32-timm_q8_k05.csv",
+            "grid_train_only_vit-b32-timm_q8_k05.csv",
+            "geom_train_only_vit-b32-timm_q8_k05.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 53,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 640,
+      "orig_nodes": [
+        "node3605",
+        "node3606"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_rad-dino_q16_k14",
+          "is_det_5pct": 0,
+          "orig_node": "node3605",
+          "expected_files": [
+            "unit_transductive_rad-dino_q16_k14.csv",
+            "grid_transductive_rad-dino_q16_k14.csv",
+            "geom_transductive_rad-dino_q16_k14.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_medsiglip-v2_q4_k12",
+          "is_det_5pct": 0,
+          "orig_node": "node3606",
+          "expected_files": [
+            "unit_train_only_medsiglip-v2_q4_k12.csv",
+            "grid_train_only_medsiglip-v2_q4_k12.csv",
+            "geom_train_only_medsiglip-v2_q4_k12.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 54,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 440,
+      "orig_nodes": [
+        "node3606"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_medsiglip-v2_q5_k12",
+          "is_det_5pct": 1,
+          "orig_node": "node3606",
+          "expected_files": [
+            "unit_transductive_medsiglip-v2_q5_k12.csv",
+            "grid_transductive_medsiglip-v2_q5_k12.csv",
+            "geom_transductive_medsiglip-v2_q5_k12.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 55,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 840,
+      "orig_nodes": [
+        "node3618"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_rad-dino_q16_k16",
+          "is_det_5pct": 1,
+          "orig_node": "node3618",
+          "expected_files": [
+            "unit_train_only_rad-dino_q16_k16.csv",
+            "grid_train_only_rad-dino_q16_k16.csv",
+            "geom_train_only_rad-dino_q16_k16.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 56,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 440,
+      "orig_nodes": [
+        "node3618"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_vit-b32-timm_q8_k04",
+          "is_det_5pct": 1,
+          "orig_node": "node3618",
+          "expected_files": [
+            "unit_train_only_vit-b32-timm_q8_k04.csv",
+            "grid_train_only_vit-b32-timm_q8_k04.csv",
+            "geom_train_only_vit-b32-timm_q8_k04.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 57,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 840,
+      "orig_nodes": [
+        "node3618"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_vit-b32-timm_q16_k10",
+          "is_det_5pct": 1,
+          "orig_node": "node3618",
+          "expected_files": [
+            "unit_transductive_vit-b32-timm_q16_k10.csv",
+            "grid_transductive_vit-b32-timm_q16_k10.csv",
+            "geom_transductive_vit-b32-timm_q16_k10.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 58,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 440,
+      "orig_nodes": [
+        "node3619"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_vit-b32-timm_q8_k15",
+          "is_det_5pct": 0,
+          "orig_node": "node3619",
+          "expected_files": [
+            "unit_train_only_vit-b32-timm_q8_k15.csv",
+            "grid_train_only_vit-b32-timm_q8_k15.csv",
+            "geom_train_only_vit-b32-timm_q8_k15.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_vit-b32-timm_q8_k15",
+          "is_det_5pct": 0,
+          "orig_node": "node3619",
+          "expected_files": [
+            "unit_transductive_vit-b32-timm_q8_k15.csv",
+            "grid_transductive_vit-b32-timm_q8_k15.csv",
+            "geom_transductive_vit-b32-timm_q8_k15.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 59,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 640,
+      "orig_nodes": [
+        "node3621",
+        "node3807"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_rad-dino_q16_k17",
+          "is_det_5pct": 0,
+          "orig_node": "node3621",
+          "expected_files": [
+            "unit_train_only_rad-dino_q16_k17.csv",
+            "grid_train_only_rad-dino_q16_k17.csv",
+            "geom_train_only_rad-dino_q16_k17.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_vit-b32-timm_q11_k01",
+          "is_det_5pct": 0,
+          "orig_node": "node3807",
+          "expected_files": [
+            "unit_transductive_vit-b32-timm_q11_k01.csv",
+            "grid_transductive_vit-b32-timm_q11_k01.csv",
+            "geom_transductive_vit-b32-timm_q11_k01.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 60,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 660,
+      "orig_nodes": [
+        "node3807",
+        "node3903"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_vit-b32-timm_q9_k01",
+          "is_det_5pct": 0,
+          "orig_node": "node3807",
+          "expected_files": [
+            "unit_transductive_vit-b32-timm_q9_k01.csv",
+            "grid_transductive_vit-b32-timm_q9_k01.csv",
+            "geom_transductive_vit-b32-timm_q9_k01.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_rad-dino_q4_k10",
+          "is_det_5pct": 1,
+          "orig_node": "node3903",
+          "expected_files": [
+            "unit_train_only_rad-dino_q4_k10.csv",
+            "grid_train_only_rad-dino_q4_k10.csv",
+            "geom_train_only_rad-dino_q4_k10.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 61,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 660,
+      "orig_nodes": [
+        "node3903"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_vit-b32-timm_q9_k02",
+          "is_det_5pct": 0,
+          "orig_node": "node3903",
+          "expected_files": [
+            "unit_train_only_vit-b32-timm_q9_k02.csv",
+            "grid_train_only_vit-b32-timm_q9_k02.csv",
+            "geom_train_only_vit-b32-timm_q9_k02.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_rad-dino_q5_k10",
+          "is_det_5pct": 1,
+          "orig_node": "node3903",
+          "expected_files": [
+            "unit_transductive_rad-dino_q5_k10.csv",
+            "grid_transductive_rad-dino_q5_k10.csv",
+            "geom_transductive_rad-dino_q5_k10.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 62,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 440,
+      "orig_nodes": [
+        "node3903",
+        "node4003"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_vit-b32-timm_q12_k02",
+          "is_det_5pct": 0,
+          "orig_node": "node3903",
+          "expected_files": [
+            "unit_transductive_vit-b32-timm_q12_k02.csv",
+            "grid_transductive_vit-b32-timm_q12_k02.csv",
+            "geom_transductive_vit-b32-timm_q12_k02.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_vit-b32-timm_q11_k06",
+          "is_det_5pct": 0,
+          "orig_node": "node4003",
+          "expected_files": [
+            "unit_train_only_vit-b32-timm_q11_k06.csv",
+            "grid_train_only_vit-b32-timm_q11_k06.csv",
+            "geom_train_only_vit-b32-timm_q11_k06.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 63,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 660,
+      "orig_nodes": [
+        "node4003",
+        "node4008"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_vit-b32-timm_q8_k00",
+          "is_det_5pct": 1,
+          "orig_node": "node4003",
+          "expected_files": [
+            "unit_transductive_vit-b32-timm_q8_k00.csv",
+            "grid_transductive_vit-b32-timm_q8_k00.csv",
+            "geom_transductive_vit-b32-timm_q8_k00.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_rad-dino_q3_k01",
+          "is_det_5pct": 0,
+          "orig_node": "node4008",
+          "expected_files": [
+            "unit_transductive_rad-dino_q3_k01.csv",
+            "grid_transductive_rad-dino_q3_k01.csv",
+            "geom_transductive_rad-dino_q3_k01.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 64,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 660,
+      "orig_nodes": [
+        "node4209",
+        "node4210"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_rad-dino_q4_k04",
+          "is_det_5pct": 0,
+          "orig_node": "node4209",
+          "expected_files": [
+            "unit_train_only_rad-dino_q4_k04.csv",
+            "grid_train_only_rad-dino_q4_k04.csv",
+            "geom_train_only_rad-dino_q4_k04.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_rad-dino_q6_k05",
+          "is_det_5pct": 1,
+          "orig_node": "node4210",
+          "expected_files": [
+            "unit_transductive_rad-dino_q6_k05.csv",
+            "grid_transductive_rad-dino_q6_k05.csv",
+            "geom_transductive_rad-dino_q6_k05.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 65,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 440,
+      "orig_nodes": [
+        "node4303"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_vit-b32-timm_q2_k02",
+          "is_det_5pct": 1,
+          "orig_node": "node4303",
+          "expected_files": [
+            "unit_transductive_vit-b32-timm_q2_k02.csv",
+            "grid_transductive_vit-b32-timm_q2_k02.csv",
+            "geom_transductive_vit-b32-timm_q2_k02.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 66,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 660,
+      "orig_nodes": [
+        "node4408"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_rad-dino_q8_k13",
+          "is_det_5pct": 1,
+          "orig_node": "node4408",
+          "expected_files": [
+            "unit_transductive_rad-dino_q8_k13.csv",
+            "grid_transductive_rad-dino_q8_k13.csv",
+            "geom_transductive_rad-dino_q8_k13.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_rad-dino_q8_k14",
+          "is_det_5pct": 0,
+          "orig_node": "node4408",
+          "expected_files": [
+            "unit_transductive_rad-dino_q8_k14.csv",
+            "grid_transductive_rad-dino_q8_k14.csv",
+            "geom_transductive_rad-dino_q8_k14.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 67,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 440,
+      "orig_nodes": [
+        "node4408"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_rad-dino_q9_k16",
+          "is_det_5pct": 1,
+          "orig_node": "node4408",
+          "expected_files": [
+            "unit_transductive_rad-dino_q9_k16.csv",
+            "grid_transductive_rad-dino_q9_k16.csv",
+            "geom_transductive_rad-dino_q9_k16.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 68,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 440,
+      "orig_nodes": [
+        "node4414"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_rad-dino_q10_k07",
+          "is_det_5pct": 1,
+          "orig_node": "node4414",
+          "expected_files": [
+            "unit_transductive_rad-dino_q10_k07.csv",
+            "grid_transductive_rad-dino_q10_k07.csv",
+            "geom_transductive_rad-dino_q10_k07.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 69,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 660,
+      "orig_nodes": [
+        "node4414",
+        "node4415"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_rad-dino_q12_k07",
+          "is_det_5pct": 1,
+          "orig_node": "node4414",
+          "expected_files": [
+            "unit_transductive_rad-dino_q12_k07.csv",
+            "grid_transductive_rad-dino_q12_k07.csv",
+            "geom_transductive_rad-dino_q12_k07.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_rad-dino_q12_k17",
+          "is_det_5pct": 0,
+          "orig_node": "node4415",
+          "expected_files": [
+            "unit_train_only_rad-dino_q12_k17.csv",
+            "grid_train_only_rad-dino_q12_k17.csv",
+            "geom_train_only_rad-dino_q12_k17.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 70,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 660,
+      "orig_nodes": [
+        "node4415",
+        "node4500"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_rad-dino_q2_k13",
+          "is_det_5pct": 0,
+          "orig_node": "node4415",
+          "expected_files": [
+            "unit_train_only_rad-dino_q2_k13.csv",
+            "grid_train_only_rad-dino_q2_k13.csv",
+            "geom_train_only_rad-dino_q2_k13.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_vit-b32-timm_q12_k16",
+          "is_det_5pct": 1,
+          "orig_node": "node4500",
+          "expected_files": [
+            "unit_train_only_vit-b32-timm_q12_k16.csv",
+            "grid_train_only_vit-b32-timm_q12_k16.csv",
+            "geom_train_only_vit-b32-timm_q12_k16.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 71,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 440,
+      "orig_nodes": [
+        "node4701"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_vit-b32-timm_q4_k03",
+          "is_det_5pct": 1,
+          "orig_node": "node4701",
+          "expected_files": [
+            "unit_train_only_vit-b32-timm_q4_k03.csv",
+            "grid_train_only_vit-b32-timm_q4_k03.csv",
+            "geom_train_only_vit-b32-timm_q4_k03.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 72,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 440,
+      "orig_nodes": [
+        "node4702"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "transductive_rad-dino_q12_k08",
+          "is_det_5pct": 1,
+          "orig_node": "node4702",
+          "expected_files": [
+            "unit_transductive_rad-dino_q12_k08.csv",
+            "grid_transductive_rad-dino_q12_k08.csv",
+            "geom_transductive_rad-dino_q12_k08.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 73,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 440,
+      "orig_nodes": [
+        "node4901"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_rad-dino_q9_k09",
+          "is_det_5pct": 1,
+          "orig_node": "node4901",
+          "expected_files": [
+            "unit_train_only_rad-dino_q9_k09.csv",
+            "grid_train_only_rad-dino_q9_k09.csv",
+            "geom_train_only_rad-dino_q9_k09.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 74,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 420,
+      "orig_nodes": [
+        "node5201"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_extra",
+          "commit": "7a78152f",
+          "unit_id": "train_only_medsiglip-v2_q16_k14",
+          "is_det_5pct": 0,
+          "orig_node": "node5201",
+          "expected_files": [
+            "unit_train_only_medsiglip-v2_q16_k14.csv",
+            "grid_train_only_medsiglip-v2_q16_k14.csv",
+            "geom_train_only_medsiglip-v2_q16_k14.csv"
+          ]
+        }
+      ]
+    }
+  ]
+}

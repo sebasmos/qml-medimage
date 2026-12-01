@@ -1,0 +1,18 @@
+% data: data/f2a_tasks.csv <- results/2026-11_round8_followups/F2/f2a_tasks.csv (commit b86f09c56b, md5 1ace3150a766696c97b95e022442a98e)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{Single against double precision: the quantum kernel SVM of the interpretability round refit in complex double precision and compared with the original single-precision decision function: tasks that pass each of the three conditions set in the protocol, and the largest deviations.}
+\label{tab:f2_precision}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{lrccccrrr}
+\toprule
+\textbf{Encoder} & Tasks & AUC & Sign flips & Disagreement set & All three & Largest $|$AUC diff.$|$ & Largest sign-flip share, \% & Smallest overlap \\
+\midrule
+MedSigLIP & 30 & \wcell{30 of 30} & \wcell{30 of 30} & \wcell{30 of 30} & \wcell{30 of 30} & $7.6\times10^{-5}$ & 0.27 & 0.88 \\
+RAD-DINO & 30 & \wcell{30 of 30} & \lcell{29 of 30} & \lcell{29 of 30} & \lcell{29 of 30} & $1.2\times10^{-4}$ & 0.87 & 0.50 \\
+\midrule
+\textbf{Both} & 60 & \wcell{60 of 60} & \lcell{59 of 60} & \lcell{59 of 60} & \lcell{59 of 60} & $1.2\times10^{-4}$ & 0.87 & 0.50 \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Conditions: absolute AUC difference at most $5\times10^{-4}$; at most \pts{0.5}{50} percent of the 6,000 test decisions change sign; Jaccard overlap of the sets on which the quantum and RBF models disagree at least 0.8. Green: every task passes. Proportions in percent; differences in percentage points.}
+\end{table}

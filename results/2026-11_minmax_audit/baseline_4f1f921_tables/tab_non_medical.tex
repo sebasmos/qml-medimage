@@ -1,0 +1,24 @@
+% src: results/2026-11_method_hybrid_kernels_pqk/ (b01_cells.csv, README_B01.md)
+% data: data/b01_cells.csv <- results/2026-11_method_hybrid_kernels_pqk/b01_cells.csv (commit cd1786a237, md5 4eecd8564bbe77349361538ad9b56430)
+\begin{sidewaystable}[!htbp]
+\centering\footnotesize
+\caption{The tuned, bandwidth-matched and hybrid comparisons on public non-medical data: difference in test AUC (mean over 100 seeds; the planted-signal column also gives the 90\% interval) of the tuned fidelity kernel and of the tuned projected kernel against the tuned RBF, and of the two hybrid sets (average and alignment rules) against the matched classical set; last column: labels planted from the projected kernel (10 percent flipped), the positive control.}
+\label{tab:non_medical}
+\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{llrrrrr}
+\toprule
+\textbf{Data set} & $q$ & Fidelity $-$ RBF & Projected $-$ RBF & Hybrid (average) $-$ matched classical & Hybrid (alignment) $-$ matched classical & Planted signal: projected $-$ RBF \\
+\midrule
+DYRK1A molecules & 4 & \slcell{$-$\pcn{0.039}{3.9}} & \lcell{$-$\pcn{0.002}{0.2}} & \wcell{+\pcn{0.002}{0.2}} & \wcell{+\pcn{0.003}{0.3}} & -- \\
+ & 8 & \slcell{$-$\pcn{0.027}{2.7}} & \wcell{+\pcn{0.002}{0.2}} & \slcell{$-$\pcn{0.007}{0.7}} & \lcell{$-$\pcn{0.005}{0.5}} & \scell{+\pcn{0.009}{0.9} [+\pcn{0.007}{0.7}, +\pcn{0.011}{1.1}]} \\
+ & 12 & \lcell{$-$\pcn{0.003}{0.3}} & \wcell{+\pcn{0.003}{0.3}} & \tcell{\pcn{0.000}{0.0}} & \slcell{$-$\pcn{0.005}{0.5}} & -- \\
+ & 64 & \slcell{$-$\pcn{0.004}{0.4}} & \lcell{$-$\pcn{0.004}{0.4}} & \wcell{+\pcn{0.003}{0.3}} & \tcell{\pcn{0.000}{0.0}} & \scell{+\pcn{0.011}{1.1} [+\pcn{0.009}{0.9}, +\pcn{0.013}{1.3}]} \\
+\midrule
+Fashion-MNIST coat/pullover & 4 & \slcell{$-$\pcn{0.013}{1.3}} & \lcell{$-$\pcn{0.003}{0.3}} & \slcell{$-$\pcn{0.003}{0.3}} & \slcell{$-$\pcn{0.004}{0.4}} & -- \\
+ & 8 & \slcell{$-$\pcn{0.017}{1.7}} & \lcell{$-$\pcn{0.001}{0.1}} & \slcell{$-$\pcn{0.004}{0.4}} & \slcell{$-$\pcn{0.015}{1.5}} & \wcell{+\pcn{0.001}{0.1} [$-$\pcn{0.001}{0.1}, +\pcn{0.003}{0.3}]} \\
+ & 12 & \slcell{$-$\pcn{0.007}{0.7}} & \slcell{$-$\pcn{0.003}{0.3}} & \slcell{$-$\pcn{0.004}{0.4}} & \slcell{$-$\pcn{0.011}{1.1}} & -- \\
+ & 64 & \slcell{$-$\pcn{0.002}{0.2}} & \lcell{$-$\pcn{0.001}{0.1}} & \scell{+\pcn{0.006}{0.6}} & \wcell{+\pcn{0.003}{0.3}} & \scell{+\pcn{0.007}{0.7} [+\pcn{0.005}{0.5}, +\pcn{0.009}{0.9}]} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Green: ahead and significant after Holm correction over 80 cells (the planted column: interval above zero), red: behind and significant, light shades: sign only, no shading: within 0.0005. Two cells are ahead by the pre-specified rule: the hybrid sets at 64 qubits on Fashion-MNIST (average rule $+\pts{0.006}{0.6}$, CKA selection $+\pts{0.004}{0.4}$, the latter not shown), but only because their matched classical sets are weak: against the tuned RBF itself the two are $-\pcn{0.003}{0.3}$ and $+\pts{0.001}{0.1}$. The planted signal is detected in three of four cells and not on Fashion-MNIST at 8 qubits. The 100 seeds of one data set overlap (re-splits of 1,036 molecules, draws from a pool of 14,000 images), so the intervals are optimistic (on DYRK1A, correcting for the overlap widens the bounds of the projected-kernel contrast to \pct{0.013}{1.3} to \pct{0.021}{2.1}). Proportions in percent; differences in percentage points. A dash marks a cell that was not run or does not apply.}
+\end{sidewaystable}

@@ -1,0 +1,10 @@
+c603a1fa6eb85272f22aed02911c7d9b  exact.csv
+a87aafb6bbe53b29130b042e25f39c44  extreme.csv
+25a2ced210aaf933751661e333e05c32  metric.csv
+b35f21d39fb5af2f55fd28ebbc5e9d02  prop_check.py
+e623acd1067634942903d24690a39b23  prop_check.sbatch
+a3beea2f386555671afefcca87106eac  real.csv
+1c914df3b136ce57c023845f26f3bd93  rules.csv
+4ba39b46c4d749346e074d5458ebe51f  summary.csv
+7408e83abd47687e1cfffe8ab30dd511  synthetic.csv
+7ca4deb55169af3ce1940792745991c8  write_result.py

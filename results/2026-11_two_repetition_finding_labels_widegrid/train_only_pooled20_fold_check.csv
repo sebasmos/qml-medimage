@@ -1,0 +1,19 @@
+label,model,seeds,max_fold_signatures_per_seed,cpu_types_overall
+Atelectasis,medsiglip-v2,20,1,15
+Atelectasis,rad-dino,20,1,15
+Atelectasis,vit-b32-timm,20,1,15
+Cardiomegaly,medsiglip-v2,20,1,15
+Cardiomegaly,rad-dino,20,1,15
+Cardiomegaly,vit-b32-timm,20,1,15
+Lung Opacity,medsiglip-v2,20,1,15
+Lung Opacity,rad-dino,20,1,15
+Lung Opacity,vit-b32-timm,20,1,15
+No Finding,medsiglip-v2,20,1,15
+No Finding,rad-dino,20,1,15
+No Finding,vit-b32-timm,20,1,15
+Pleural Effusion,medsiglip-v2,20,1,15
+Pleural Effusion,rad-dino,20,1,15
+Pleural Effusion,vit-b32-timm,20,1,15
+Support Devices,medsiglip-v2,20,1,15
+Support Devices,rad-dino,20,1,15
+Support Devices,vit-b32-timm,20,1,15

@@ -1,0 +1,12 @@
+4fb3eab2f71efa77bcb8249ac29e78e6  ./all_results.csv
+e8eb9a143f563194d7924d8792c7092a  ./cell_means.csv
+2dc9f4bd41222db59a5bebfc9dad141d  ./comparison.csv
+b75f7230128232803a9b4fc1b850f47b  ./environment-qml-medimage.txt
+3207f7589a6be98b2850b42c334eb981  ./reading.csv
+6f9303e35ebe00a7050d3e43b0dfa545  ./reference_band_a_2370.csv
+f289a1aa976917e0189c5c81d2384f6a  ./step0_patient_overlap.json
+9b26fe15e36787856602a9d2812ea434  ./summary.md
+c5a59669f08f9c9682959d8ae358524d  ./x8_aggregate.py
+5d407b7d6f0f8b84949701e12523af99  ./x8_agg.sbatch
+5541dcf5966eda6c780e909996540907  ./x8_array.sbatch
+78f2a5d36a0557ab60daa9fc0488708a  ./x8_run.py

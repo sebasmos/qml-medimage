@@ -1,0 +1,44 @@
+[
+ {
+  "draw": 0,
+  "status": "finished",
+  "n_exact": 16000,
+  "n_production": 16000,
+  "overlap_share_exact_vs_production": 0.6775625,
+  "rows_differing_from_production": 5159,
+  "passes_098": false,
+  "n_fast_cpu": 16000,
+  "overlap_share_exact_vs_fast_same_gradients": 1.0,
+  "rows_differing_exact_vs_fast": 0,
+  "overlap_share_fast_cpu_vs_production": 0.6775625,
+  "shortcut_used_per_class": [
+   true,
+   true
+  ],
+  "exact_nnls_seconds_per_class": [
+   14925.082239151001,
+   10907.998564243317
+  ]
+ },
+ {
+  "draw": 1,
+  "status": "finished",
+  "n_exact": 16000,
+  "n_production": 16000,
+  "overlap_share_exact_vs_production": 0.7038125,
+  "rows_differing_from_production": 4739,
+  "passes_098": false,
+  "n_fast_cpu": 16000,
+  "overlap_share_exact_vs_fast_same_gradients": 1.0,
+  "rows_differing_exact_vs_fast": 0,
+  "overlap_share_fast_cpu_vs_production": 0.7038125,
+  "shortcut_used_per_class": [
+   true,
+   true
+  ],
+  "exact_nnls_seconds_per_class": [
+   11188.020969867706,
+   6187.807123422623
+  ]
+ }
+]

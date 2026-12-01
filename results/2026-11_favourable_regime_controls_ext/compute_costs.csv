@@ -1,0 +1,15 @@
+design,stage,machine,backend,n_units,n_hosts,wall_hours,cpu_hours,gpu_hours
+s20,full_hgb_rt,mit-critical-data-1,cpu_sklearn,190,1,1472.92,1472.92,0.0
+s20,full_hgb_rt,orcd,cpu_sklearn,10,10,2.91,23.283,0.0
+s20,full_mlp_s1,orcd,cpu_sklearn,200,82,233.522,500.14,0.0
+s20,pca_mlp_s2,orcd,cpu_sklearn,200,64,132.299,759.676,0.0
+s20,pca_mlp_s3,orcd,cpu_sklearn,200,80,577.007,4743.675,0.0
+s20,pca_mlp_s4,mit-critical-data-1,gpu_fp64,122,1,84.449,84.449,84.449
+s20,pca_mlp_s4,orcd,cpu_sklearn,78,51,526.262,5083.284,0.0
+g18,full_hgb_rt,mit-critical-data-1,cpu_sklearn,170,1,1241.885,1241.885,0.0
+g18,full_hgb_rt,orcd,cpu_sklearn,10,10,2.661,21.285,0.0
+g18,full_mlp_s1,orcd,cpu_sklearn,180,70,224.547,518.033,0.0
+g18,pca_mlp_s2,orcd,cpu_sklearn,180,59,110.58,814.346,0.0
+g18,pca_mlp_s3,orcd,cpu_sklearn,180,63,503.128,4121.382,0.0
+g18,pca_mlp_s4,mit-critical-data-1,gpu_fp64,60,1,35.283,35.283,35.283
+g18,pca_mlp_s4,orcd,cpu_sklearn,120,66,713.894,8964.045,0.0

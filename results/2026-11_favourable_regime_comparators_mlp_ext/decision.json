@@ -1,0 +1,117 @@
+{
+ "post_hoc": true,
+ "units": 200,
+ "extended_ladders": {
+  "hidden layers, three further steps": [
+   "1280-640 and 640-320-160",
+   "1536-768 and 768-384-192",
+   "1792-896 and 896-448-224"
+  ],
+  "patience, three further steps": [
+   "800",
+   "1600",
+   "3200"
+  ]
+ },
+ "stage_limit": 6,
+ "stage4_grid_by_the_rule": "alpha (L2 penalty): 0.0, 1e-06, 0.0001, 0.01, 1.0, 10.0; hidden layers: 256-128, 512-256, 256-128-64, 768-384, 384-192-96, 1024-512, 512-256-128, 1280-640, 640-320-160; initial learning rate: 0.0001, 0.0003, 0.001, 0.003, 0.01, 0.03, 0.1; patience of the early stopping (epochs): 10, 50, 100, 200, 400, 800 [2268 points, 378 fits per fold]",
+ "stage4_points": 2268,
+ "stage4_new_points": 798,
+ "stage4_fits_per_fold": 378,
+ "ceiling_cpu_hours_per_stage": 3000.0,
+ "stage4_cpu_hours_lower_bound": 14485.271688027684,
+ "stage4_cpu_hours_with_profile_epochs": 15749.430814812044,
+ "stage4_over_the_ceiling": true,
+ "stages_run_in_this_folder": [],
+ "how_the_ladder_stopped": {
+  "reduced features": "clause (e) of the runbook of this folder at stage 4: the rule asks for stage 4, its cost is above the ceiling, the stage is not run",
+  "full embedding": "clause (d) of the stored runbook, unchanged: stopped at stage 1, the perceptron pick in 0.000 of the units at stage 3"
+ },
+ "widest_stage": 3,
+ "widest_stage_folder": "2026-11_favourable_regime_comparators_mlp",
+ "criterion_10_percent_rule_met_at_the_last_stage": {
+  "reduced features": false,
+  "full embedding": false
+ },
+ "ends_above_10_percent_at_the_last_stage_reduced_features": [
+  "hidden layers: upper end 1024-512 and 512-256-128, share 0.295",
+  "patience of the early stopping (epochs): upper end 400, share 0.315"
+ ],
+ "ends_above_10_percent_at_the_last_stage_full_embedding": [
+  "alpha (L2 penalty): upper end 10.0, share 0.315",
+  "hidden layers: upper end 512-256 and 256-128-64, share 0.580",
+  "initial learning rate: upper end 0.01, share 0.570",
+  "patience of the early stopping (epochs): lower end 5, share 0.170",
+  "patience of the early stopping (epochs): upper end 100, share 0.410"
+ ],
+ "rule": "section 6 of the stored runbook, read at the widest stage: ahead = mean D above 0 and adjusted p (12 x p) below 0.05 against the best classical model of the enlarged set with the perceptron of the widest stage; both encoders; seeds 0 to 9 and 10 to 19; lead ratio at least 0.5",
+ "outcome": "LEAD SURVIVES",
+ "outcome_is_the_stored_one": true,
+ "stored_outcome": "LEAD SURVIVES",
+ "cells_against_the_best_classical_model": {
+  "medsiglip-448-v2 s0-9": {
+   "reading": "ahead",
+   "lead": 0.02372513562386982,
+   "p_adjusted": 0.0234375,
+   "seeds_ahead": 10,
+   "seeds_tied": 0,
+   "seeds_behind": 0
+  },
+  "medsiglip-448-v2 s10-19": {
+   "reading": "ahead",
+   "lead": 0.016397191788107744,
+   "p_adjusted": 0.0234375,
+   "seeds_ahead": 10,
+   "seeds_tied": 0,
+   "seeds_behind": 0
+  },
+  "medsiglip-448-v2 s0-19": {
+   "reading": "ahead",
+   "lead": 0.02006116370598878,
+   "p_adjusted": 2.288818359375e-05,
+   "seeds_ahead": 20,
+   "seeds_tied": 0,
+   "seeds_behind": 0
+  },
+  "rad-dino s0-9": {
+   "reading": "ahead",
+   "lead": 0.014472219267453868,
+   "p_adjusted": 0.0234375,
+   "seeds_ahead": 10,
+   "seeds_tied": 0,
+   "seeds_behind": 0
+  },
+  "rad-dino s10-19": {
+   "reading": "ahead",
+   "lead": 0.01178420735382769,
+   "p_adjusted": 0.0234375,
+   "seeds_ahead": 10,
+   "seeds_tied": 0,
+   "seeds_behind": 0
+  },
+  "rad-dino s0-19": {
+   "reading": "ahead",
+   "lead": 0.01312821331064078,
+   "p_adjusted": 2.288818359375e-05,
+   "seeds_ahead": 20,
+   "seeds_tied": 0,
+   "seeds_behind": 0
+  }
+ },
+ "lead_original_run": {
+  "medsiglip-448-v2": 0.0323887529695423,
+  "rad-dino": 0.0199019607843137
+ },
+ "ratio_to_the_original_lead": {
+  "medsiglip-448-v2": 0.6193867273881731,
+  "rad-dino": 0.6596442156085524
+ },
+ "stored_trend_of_the_perceptron_at_stage_3": "flat",
+ "smoke_stage3": {
+  "units": 10,
+  "picks_equal": 10,
+  "test_accuracy_equal_1e-12": 10,
+  "largest_abs_diff_test_accuracy": 0.0,
+  "largest_abs_diff_cv_accuracy": 0.0
+ }
+}

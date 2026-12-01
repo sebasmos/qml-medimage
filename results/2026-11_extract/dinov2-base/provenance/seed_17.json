@@ -1,0 +1,80 @@
+{
+ "encoder": "dinov2-base",
+ "seed": 17,
+ "model_id": "facebook/dinov2-base",
+ "revision": "f9e44c814b77203eaa57a6bdbbd535f21ede1415",
+ "library": "transformers 5.3.0",
+ "torch": "2.6.0+cu124",
+ "preprocessing": "BitImageProcessor: resize short side 256 bicubic, centre crop 224, /255, ImageNet mean/std",
+ "preprocessing_params": {
+  "crop_size": {
+   "height": 224,
+   "width": 224
+  },
+  "do_center_crop": true,
+  "do_normalize": true,
+  "do_rescale": true,
+  "do_resize": true,
+  "image_mean": [
+   0.485,
+   0.456,
+   0.406
+  ],
+  "image_std": [
+   0.229,
+   0.224,
+   0.225
+  ],
+  "resample": 3,
+  "rescale_factor": 0.00392156862745098,
+  "size": {
+   "shortest_edge": 256
+  }
+ },
+ "pooling": {
+  "cls": "last_hidden_state[:, 0] (CLS token after the final LayerNorm = pooler_output, 768-d)",
+  "mean": "last_hidden_state[:, 1:].mean(1) (mean of the 256 patch tokens after the final LayerNorm, 768-d)"
+ },
+ "dtype": "float32 weights and activations, stored as float64 (list<double>)",
+ "batch": 32,
+ "image_mode": "PIL .convert('RGB')",
+ "rows_reference": "medsiglip-448-embeddings-v2/20-seeds/seed_17/data_type9_n2372.parquet",
+ "n_rows_reference": 2372,
+ "n_images_found": 2372,
+ "n_images_missing": 0,
+ "n_rows_written": 2372,
+ "n_cols": 49,
+ "out_files": [
+  "data_type9_n2372_cls_embedding.parquet",
+  "data_type9_n2372_mean_embedding.parquet"
+ ],
+ "stats": {
+  "cls": {
+   "dim": 768,
+   "norm_mean": 48.678925695955826,
+   "norm_std": 0.14082713631867147,
+   "vmin": -6.814538955688477,
+   "vmax": 6.935810089111328
+  },
+  "mean": {
+   "dim": 768,
+   "norm_mean": 39.692325106439284,
+   "norm_std": 1.6140774744181738,
+   "vmin": -8.229320526123047,
+   "vmax": 5.298519611358643
+  }
+ },
+ "date": "2026-10-31 11:34",
+ "script": "/orcd/pool/005/sebasmos/code/quantum/_baselines_branch_worktree/scripts/extraction/extract_embeddings.py",
+ "script_sha256": "10d2f1e925bf55392216804afca2825f89f0b66f782ebb8f2f400fe578a1639f",
+ "git_commit": "c982a43dcd2053b68e88a07e3345aa5774b730be",
+ "git_dirty": false,
+ "env": "/home/sebasmos/orcd/pool/envs/qml-embed",
+ "device": "cpu",
+ "gpu": "",
+ "host": "node1338",
+ "slurm_job": "27454854",
+ "t_extract_s": 452.1,
+ "t_total_s": 460.1,
+ "data_use": "PhysioNet DUA (MIMIC-CXR-JPG 2.0.0): embeddings stay on ORCD / the gated HF repo"
+}

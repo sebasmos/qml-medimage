@@ -1,0 +1,43 @@
+{
+  "export_commit": "c0cd8dbd",
+  "check_seeds": [
+    0
+  ],
+  "n_units_checked": 16,
+  "n_different_nodes": 16,
+  "prod_nodes": [
+    "node1336",
+    "node1337",
+    "node1338"
+  ],
+  "clean_nodes": [
+    "node1617"
+  ],
+  "tolerance": 0.0042,
+  "mean_abs_diff_f1_by_classifier": {
+    "logreg_bal": 0.0,
+    "qsvm_bal": 0.0005379499217527325,
+    "qsvm_bal_b0.25": 0.0,
+    "qsvm_unbal": 0.0,
+    "svm_linear_bal": 0.0,
+    "svm_linear_unbal": 0.0,
+    "svm_rbf_bal": 0.0,
+    "svm_rbf_cv": 0.0,
+    "svm_rbf_unbal": 0.0
+  },
+  "max_abs_diff_f1_by_classifier": {
+    "logreg_bal": 0.0,
+    "qsvm_bal": 0.00860719874804372,
+    "qsvm_bal_b0.25": 0.0,
+    "qsvm_unbal": 0.0,
+    "svm_linear_bal": 0.0,
+    "svm_linear_unbal": 0.0,
+    "svm_rbf_bal": 0.0,
+    "svm_rbf_cv": 0.0,
+    "svm_rbf_unbal": 0.0
+  },
+  "deterministic_fixed_c_max_abs_diff_f1": 0.00860719874804372,
+  "max_mean_abs_diff": 0.0005379499217527325,
+  "substituted_verdict_changes": [],
+  "verdict": "REPRODUCED"
+}

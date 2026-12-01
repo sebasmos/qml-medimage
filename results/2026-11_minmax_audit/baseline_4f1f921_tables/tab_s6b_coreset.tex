@@ -1,0 +1,25 @@
+% data: data/s6b_gaps.csv <- results/2026-11_method_larger_n/S6b_medsiglip/gaps_s6b.csv (commit 86162070b3, md5 907cc522f3479370b84d44363828194b)
+% data: data/s6b_sel_summary.csv <- results/2026-11_method_larger_n/S6b_medsiglip/sel_summary.csv (commit 86162070b3, md5 7d08f3a09b61f009b49ae6b405e86e24)
+% data: data/s6b_verdict.csv <- results/2026-11_method_larger_n/S6b_medsiglip/verdict_s6b.csv (commit 86162070b3, md5 51b0cd96fbb437ee1b514c7576fdc994)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{Does the choice of training rows matter? The rerun of the selection code repeated with the selection made on MedSigLIP v2 embeddings (five selection seeds per method and size; GradMatch with the faster solver at every size): change of the quantum-minus-tuned-RBF difference in test AUC (coreset minus random), over six cells (two encoders, 8, 12 and 16 qubits), the cells whose 90\% interval excludes zero, and the share of rows in common with the RAD-DINO selection of the same method, size and seed.}
+\label{tab:s6b_coreset}
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{lrrccrrrccc}
+\toprule
+\textbf{Selection} & \shortstack{\textbf{Training}\\\textbf{rows}} & Cells & \shortstack{Cells\\higher} & \shortstack{Cells\\lower} & \shortstack{Mean\\change} & Smallest & Largest & \shortstack{Excludes zero:\\lower / higher} & \shortstack{Shared with\\first selection} & \shortstack{By\\chance} \\
+\midrule
+GradMatch & 2,000 & 6 & \tcell{0} & \tcell{0} & \pcn{0.0000}{0.00} & $-$\pcn{0.0007}{0.07} & +\pcn{0.0008}{0.08} & 0 / 1 & \pcn{0.23}{23} & \pcn{0.05}{5} \\
+ & 2,370 & 6 & \tcell{0} & \tcell{0} & $-$\pcn{0.0002}{0.02} & $-$\pcn{0.0015}{0.15} & +\pcn{0.0009}{0.09} & 1 / 1 & \pcn{0.25}{25} & \pcn{0.06}{6} \\
+ & 8,000 & 6 & \tcell{0} & \tcell{0} & $-$\pcn{0.0006}{0.06} & $-$\pcn{0.0011}{0.11} & +\pcn{0.0002}{0.02} & 4 / 0 & \pcn{0.49}{49} & \pcn{0.22}{22} \\
+ & 16,000 & 6 & \tcell{0} & \tcell{0} & +\pcn{0.0001}{0.01} & $-$\pcn{0.0005}{0.05} & +\pcn{0.0013}{0.13} & 0 / 1 & \pcn{0.65}{65} & \pcn{0.43}{43} \\
+\midrule
+Uncertainty & 2,000 & 6 & \tcell{0} & \tcell{0} & $-$\pcn{0.0007}{0.07} & $-$\pcn{0.0029}{0.29} & +\pcn{0.0029}{0.29} & 4 / 1 & \pcn{0.10}{10} & \pcn{0.05}{5} \\
+ & 2,370 & 6 & \tcell{0} & \tcell{0} & $-$\pcn{0.0015}{0.15} & $-$\pcn{0.0027}{0.27} & +\pcn{0.0007}{0.07} & 5 / 0 & \pcn{0.11}{11} & \pcn{0.06}{6} \\
+ & 8,000 & 6 & \tcell{0} & \tcell{0} & $-$\pcn{0.0010}{0.10} & $-$\pcn{0.0023}{0.23} & +\pcn{0.0003}{0.03} & 4 / 0 & \pcn{0.36}{36} & \pcn{0.22}{22} \\
+ & 16,000 & 6 & \tcell{0} & \tcell{0} & $-$\pcn{0.0001}{0.01} & $-$\pcn{0.0013}{0.13} & +\pcn{0.0014}{0.14} & 3 / 1 & \pcn{0.60}{60} & \pcn{0.43}{43} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Cells higher and lower: the change exceeds \ptsu{0.005}{0.5}{AUC} in absolute value and its 90\% interval excludes zero (set in the protocol); no shading: none. Excludes zero: cells with a negative / positive change whose 90\% interval excludes zero; all of these changes are below the margin. Shared with first selection: share of rows in common with the RAD-DINO selection, mean over the five selection seeds, beside the share expected by chance for two random draws of that size. The random reference scores are the original ones of the earlier runs. At 8,000 and 16,000 rows the models of the coreset arms were tuned on selected rows without a pathology finding (see the text). Proportions in percent; differences in percentage points.}
+\end{table}

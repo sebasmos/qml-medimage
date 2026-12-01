@@ -1,0 +1,40 @@
+{
+ "part_files": 200,
+ "units": 1500,
+ "units_in_the_unit_list": 1500,
+ "units_by_draw_set_scaling_and_family": {
+  "-|source|pub": 100,
+  "-|train_only|pub": 100,
+  "A20|source|b": 280,
+  "A20|train_only|b": 280,
+  "B7|source|b": 203,
+  "B7|source|fs": 7,
+  "B7|train_only|b": 203,
+  "B7|train_only|fs": 7,
+  "C20|source|b": 300,
+  "C20|source|fs": 20
+ },
+ "unit_wall_seconds_total": 85461.7,
+ "cpus_per_job": 4,
+ "cpu_hours_of_the_units": 94.95744444444445,
+ "code_commits_of_the_units": [
+  "473aac6a",
+  "980c0889",
+  "b42625e6",
+  "c56ce664",
+  "f02aef01"
+ ],
+ "nodes": 52,
+ "verdicts_primary": {
+  "A primary": {
+   "replicated": 2,
+   "not replicated": 2
+  },
+  "B primary": {
+   "no verdict for single cells of this reading": 10
+  },
+  "public primary": {
+   "not replicated": 2
+  }
+ }
+}

@@ -1,0 +1,23 @@
+{
+  "n_tasks": 60,
+  "n_contrasts_compared": 348,
+  "n1_device_f1_unchanged_counts": {
+    "base": 6,
+    "double": 6,
+    "half": 6,
+    "noiseless": 6
+  },
+  "n2_device_f1_behind_counts": {
+    "base_shots": 0,
+    "double_shots": 0,
+    "half_shots": 0,
+    "noiseless_exp": 0,
+    "noiseless_shots": 0
+  },
+  "n3_min_affine_r2": 0.9991795125672454,
+  "total_test_rows_outside_range": 56,
+  "max_abs_test_angle": 1.1924116611480713,
+  "n_changed": 0,
+  "overall_status": "SAME",
+  "changed_items": []
+}

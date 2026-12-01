@@ -1,0 +1,13 @@
+44124dccbc28a0033effc3536cd380aa  all_results.csv
+6237c30c28c404f31c898b350d2f3e27  comparison.csv
+d51bf076fefcf855eac901b4d4e5c552  parts/medsiglip-448-v2_fs16.csv
+5a4e1f4ec003c00e27360ed130babbc2  parts/medsiglip-448-v2_fs4.csv
+a747b1f70d1779b626302d68f0fbc9b7  parts/medsiglip-448-v2_fs8.csv
+45dd000bda0ce5adc45b7880bb34acdc  parts/medsiglip-448-v2_fsfull.csv
+b5f107954e5f8fc7aa8f3a1a2a7206ff  parts/rad-dino_fs16.csv
+b6ecd7e640500b90a8f2ee235c4cec15  parts/rad-dino_fs4.csv
+a0f29012411938b8f523a16955be82f3  parts/rad-dino_fs8.csv
+4b3aade86001ea23d49725ceac14dde0  parts/rad-dino_fsfull.csv
+785dbf021fb20a940f486d327d323ef0  run.py
+41282b989c3c8e97b773ab24de43e64a  run_r1.sbatch
+2af4ace833dc1475f6267a16039a7bdc  summary.md

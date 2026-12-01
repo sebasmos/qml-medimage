@@ -1,0 +1,27 @@
+% data: data/ba_cells.csv <- results/2026-11_minmax_audit/paper_data_to/ba_cells.csv (commit c4dcda9585, md5 79f8836b443ef45cff3f239b2057eb69)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{Band A by the number of qubits: mean test AUC of the unweighted linear SVM and of the unweighted quantum kernel SVM (mean over three encoders and ten seeds), their difference, the test AUC of the class-weighted linear SVM on the same features, and the Band A difference in test F$_1$.}
+\label{tab:bands_auc_q}
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{rrrrrrrrrrr}
+\toprule
+ & \multicolumn{5}{c}{\textbf{Seeds 0 to 9}} & \multicolumn{5}{c}{\textbf{Seeds 10 to 19}} \\
+\cmidrule(lr){2-6}\cmidrule(lr){7-11}
+$q$ & \shortstack{Linear,\\unweighted} & \shortstack{Quantum,\\unweighted} & \shortstack{Diff.\\in AUC} & \shortstack{Linear,\\weighted} & \shortstack{Diff.\\in F$_1$} & \shortstack{Linear,\\unweighted} & \shortstack{Quantum,\\unweighted} & \shortstack{Diff.\\in AUC} & \shortstack{Linear,\\weighted} & \shortstack{Diff.\\in F$_1$} \\
+\midrule
+2 & \rev{\pcn{0.519}{51.9}} & \rev{\pcn{0.596}{59.6}} & \wcell{\rev{+\pcn{0.077}{7.7}}} & \pcn{0.652}{65.2} & +\pcn{0.002}{0.2} & \rev{\pcn{0.467}{46.7}} & \rev{\pcn{0.572}{57.2}} & \wcell{\rev{+\pcn{0.105}{10.5}}} & \pcn{0.659}{65.9} & \pcn{0.000}{0.0} \\
+3 & \rev{\pcn{0.554}{55.4}} & \rev{\pcn{0.609}{60.9}} & \wcell{\rev{+\pcn{0.056}{5.6}}} & \pcn{0.666}{66.6} & +\pcn{0.038}{3.8} & \rev{\pcn{0.517}{51.7}} & \rev{\pcn{0.605}{60.5}} & \wcell{\rev{+\pcn{0.088}{8.8}}} & \pcn{0.669}{66.9} & \rev{+\pcn{0.013}{1.3}} \\
+4 & \rev{\pcn{0.562}{56.2}} & \pcn{0.635}{63.5} & \wcell{\rev{+\pcn{0.073}{7.3}}} & \pcn{0.674}{67.4} & +\pcn{0.145}{14.5} & \rev{\pcn{0.593}{59.3}} & \rev{\pcn{0.642}{64.2}} & \wcell{\rev{+\pcn{0.049}{4.9}}} & \pcn{0.681}{68.1} & \rev{+\pcn{0.089}{8.9}} \\
+5 & \rev{\pcn{0.601}{60.1}} & \rev{\pcn{0.654}{65.4}} & \wcell{\rev{+\pcn{0.053}{5.3}}} & \pcn{0.686}{68.6} & \rev{+\pcn{0.169}{16.9}} & \rev{\pcn{0.623}{62.3}} & \pcn{0.673}{67.3} & \wcell{\rev{+\pcn{0.051}{5.1}}} & \pcn{0.701}{70.1} & +\pcn{0.152}{15.2} \\
+6 & \rev{\pcn{0.636}{63.6}} & \pcn{0.665}{66.5} & \wcell{\rev{+\pcn{0.030}{3.0}}} & \pcn{0.692}{69.2} & +\pcn{0.216}{21.6} & \rev{\pcn{0.639}{63.9}} & \rev{\pcn{0.679}{67.9}} & \wcell{\rev{+\pcn{0.039}{3.9}}} & \pcn{0.705}{70.5} & \rev{+\pcn{0.169}{16.9}} \\
+8 & \rev{\pcn{0.677}{67.7}} & \pcn{0.676}{67.6} & \lcell{\rev{$-$\pcn{0.001}{0.1}}} & \pcn{0.704}{70.4} & \rev{+\pcn{0.270}{27.0}} & \rev{\pcn{0.694}{69.4}} & \pcn{0.692}{69.2} & \lcell{\rev{$-$\pcn{0.001}{0.1}}} & \pcn{0.719}{71.9} & +\pcn{0.257}{25.7} \\
+9 & \rev{\pcn{0.690}{69.0}} & \pcn{0.682}{68.2} & \lcell{\rev{$-$\pcn{0.009}{0.9}}} & \pcn{0.708}{70.8} & \rev{+\pcn{0.288}{28.8}} & \rev{\pcn{0.689}{68.9}} & \pcn{0.694}{69.4} & \wcell{\rev{+\pcn{0.005}{0.5}}} & \pcn{0.722}{72.2} & \rev{+\pcn{0.265}{26.5}} \\
+10 & \pcn{0.705}{70.5} & \rev{\pcn{0.689}{68.9}} & \lcell{\rev{$-$\pcn{0.015}{1.5}}} & \pcn{0.718}{71.8} & \rev{+\pcn{0.208}{20.8}} & \rev{\pcn{0.712}{71.2}} & \pcn{0.701}{70.1} & \lcell{\rev{$-$\pcn{0.011}{1.1}}} & \pcn{0.730}{73.0} & \rev{+\pcn{0.219}{21.9}} \\
+11 & \rev{\pcn{0.709}{70.9}} & \rev{\pcn{0.689}{68.9}} & \lcell{\rev{$-$\pcn{0.020}{2.0}}} & \pcn{0.721}{72.1} & \rev{+\pcn{0.231}{23.1}} & \rev{\pcn{0.710}{71.0}} & \pcn{0.705}{70.5} & \lcell{\rev{$-$\pcn{0.005}{0.5}}} & \pcn{0.731}{73.1} & +\pcn{0.212}{21.2} \\
+12 & \rev{\pcn{0.705}{70.5}} & \pcn{0.694}{69.4} & \lcell{$-$\pcn{0.011}{1.1}} & \pcn{0.721}{72.1} & \rev{+\pcn{0.224}{22.4}} & \rev{\pcn{0.719}{71.9}} & \pcn{0.707}{70.7} & \lcell{\rev{$-$\pcn{0.012}{1.2}}} & \pcn{0.732}{73.2} & +\pcn{0.220}{22.0} \\
+16 & \rev{\pcn{0.715}{71.5}} & \pcn{0.694}{69.4} & \lcell{\rev{$-$\pcn{0.021}{2.1}}} & \rev{\pcn{0.724}{72.4}} & \rev{+\pcn{0.198}{19.8}} & \rev{\pcn{0.723}{72.3}} & \pcn{0.708}{70.8} & \lcell{\rev{$-$\pcn{0.015}{1.5}}} & \pcn{0.733}{73.3} & \rev{+\pcn{0.221}{22.1}} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Light green: quantum kernel higher on the mean; light red: lower; no test per row. The AUC lead of the unweighted quantum kernel SVM is confined to few qubits, where the unweighted linear SVM ranks near chance; the class-weighted linear SVM ranks above the unweighted quantum kernel SVM at every number of qubits. Proportions in percent; differences in percentage points.}
+\end{table}

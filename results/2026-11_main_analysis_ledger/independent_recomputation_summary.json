@@ -1,0 +1,24 @@
+{
+  "timestamp_utc": "2026-11-28T03:36:02.080749Z",
+  "ast_zero_repo_imports_verified": true,
+  "parts_root": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/results",
+  "imports_used": [
+    "argparse",
+    "ast",
+    "csv",
+    "datetime",
+    "glob",
+    "json",
+    "math",
+    "numpy",
+    "os",
+    "pandas",
+    "scipy",
+    "sys"
+  ],
+  "checks_pass": 35,
+  "checks_fail": 0,
+  "checks_pending": 0,
+  "total_scalar_items_verified": 29137,
+  "overall_status": "PASS_ALL"
+}

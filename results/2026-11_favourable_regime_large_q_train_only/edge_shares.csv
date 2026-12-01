@@ -1,0 +1,5 @@
+q,n_units,q_A_C_lo_share,q_A_C_hi_share,rbf_A_C_lo_share,rbf_A_C_hi_share,rbf_A_gamma_lo_share,rbf_A_gamma_hi_share,lin_A_C_lo_share,lin_A_C_hi_share,quantum_grid_stage_read_after_the_widening_rule,quantum_pick_changed_by_the_widening_rule,ladder_stage_0_pick_equals_stored_grid_pick
+20,40,0.0,0.0,0.0,0.0,0.025,0.0,0.0,0.0,0,0,40
+24,40,0.0,0.0,0.0,0.025,0.025,0.0,0.0,0.0,0,0,40
+28,40,0.0,0.0,0.0,0.0,0.025,0.0,0.025,0.0,0,0,40
+32,40,0.0,0.0,0.0,0.0,0.0,0.0,0.025,0.0,0,0,40

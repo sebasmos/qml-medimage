@@ -1,0 +1,147 @@
+version,experiment,comparator_class,contrasts,families,contrasts_with_p,ahead_on_mean,behind_on_mean,equal_on_mean,no_mean_stored,ahead_raw_p_lt_0_05,behind_raw_p_lt_0_05,ahead_after_holm,behind_after_holm,ahead_after_holm_and_stored_holm,interval_above_0_no_p,interval_below_0_no_p
+V1 all stored contrasts,"MIMIC insurance, bands A and B","untuned, unweighted",242,10,242,215,23,4,0,197,11,43,0,43,0,0
+V1 all stored contrasts,"MIMIC insurance, bands A and B",untuned,363,15,363,96,267,0,0,5,153,0,32,0,0,0
+V1 all stored contrasts,"MIMIC insurance, bands A and B",tuned or matched classical,121,5,121,20,101,0,0,1,53,0,11,0,0,0
+V1 all stored contrasts,"MIMIC insurance, band C",best tuned classical set,72,12,72,7,65,0,0,2,48,0,38,0,0,0
+V1 all stored contrasts,"Encoder screen, insurance",untuned,142,2,142,57,85,0,0,5,14,0,0,0,0,0
+V1 all stored contrasts,"MIMIC, CheXpert finding labels",untuned,216,4,216,91,125,0,0,6,23,0,0,0,0,0
+V1 all stored contrasts,"MIMIC, CheXpert finding labels",tuned or matched classical,108,2,108,34,74,0,0,0,14,0,0,0,0,0
+V1 all stored contrasts,"MIMIC, comorbidity labels",untuned,108,4,108,53,55,0,0,4,4,0,0,0,0,0
+V1 all stored contrasts,"MIMIC, comorbidity labels",tuned or matched classical,54,2,54,20,34,0,0,1,1,0,0,0,0,0
+V1 all stored contrasts,"MIMIC, demographic labels (v1 folder)",untuned,60,2,60,30,30,0,0,0,0,0,0,0,0,0
+V1 all stored contrasts,"MIMIC insurance, tuned quantum (v1 folder)",tuned or matched classical,45,3,45,20,25,0,0,1,2,0,0,0,0,0
+V1 all stored contrasts,CheXpert insurance,"untuned, unweighted",68,4,68,31,37,0,0,7,7,0,0,0,0,0
+V1 all stored contrasts,CheXpert insurance,untuned,204,12,204,99,105,0,0,13,18,0,2,0,0,0
+V1 all stored contrasts,CheXpert insurance,tuned or matched classical,68,4,68,41,27,0,0,1,0,0,0,0,0,0
+V1 all stored contrasts,Ten public tabular datasets,untuned,192,12,192,96,92,4,0,24,41,7,23,7,0,0
+V1 all stored contrasts,Ten public tabular datasets,tuned or matched classical,96,6,96,31,61,4,0,1,25,0,14,0,0,0
+V1 all stored contrasts,MNIST and Fashion-MNIST,untuned,2880,72,2880,2189,654,37,0,1483,104,195,11,195,0,0
+V1 all stored contrasts,MNIST and Fashion-MNIST,tuned or matched classical,960,24,960,205,734,21,0,9,320,0,41,0,0,0
+V1 all stored contrasts,"MNIST and Fashion-MNIST, larger N",untuned,1620,36,1620,745,873,2,0,548,673,69,41,69,0,0
+V1 all stored contrasts,"MNIST and Fashion-MNIST, larger N",tuned or matched classical,540,12,540,55,482,3,0,4,373,0,27,0,0,0
+V1 all stored contrasts,"Hybrid study, main table",tuned or matched classical,450,75,450,237,213,0,0,47,38,23,17,0,0,0
+V1 all stored contrasts,"Hybrid study, main table",untuned,24,4,24,0,24,0,0,0,20,0,20,0,0,0
+V1 all stored contrasts,"Hybrid study, C1 planted-signal controls",untuned,72,4,72,37,35,0,0,29,27,26,25,26,0,0
+V1 all stored contrasts,"Hybrid study, C1 planted-signal controls",tuned or matched classical,180,10,180,159,21,0,0,91,0,79,0,75,0,0
+V1 all stored contrasts,"Hybrid study, C2 small training sets",tuned or matched classical,160,16,160,85,75,0,0,23,23,3,17,1,0,0
+V1 all stored contrasts,"Hybrid study, C2c small training sets, fresh draws",tuned or matched classical,24,2,24,12,12,0,0,4,3,1,0,1,0,0
+V1 all stored contrasts,"Hybrid study, C2c small training sets, fresh draws",untuned,12,1,12,12,0,0,0,6,0,3,0,3,0,0
+V1 all stored contrasts,"Hybrid study, C3 six finding labels at q 4 to 12",tuned or matched classical,216,18,216,72,144,0,0,14,32,6,24,4,0,0
+V1 all stored contrasts,"Hybrid study, B02 six finding labels at q 64 to 256",tuned or matched classical,72,6,72,40,32,0,0,14,9,4,0,3,0,0
+V1 all stored contrasts,"Hybrid study, B01b Fashion-MNIST 64 qubits",tuned or matched classical,8,8,8,5,3,0,0,3,0,3,0,3,0,0
+V1 all stored contrasts,"Hybrid study, L56b supervised (PLS) reduction",tuned or matched classical,36,6,0,23,13,0,0,0,0,0,0,0,16,5
+V1 all stored contrasts,"Hybrid study, L56c random projection and PCA reduction",tuned or matched classical,54,9,0,28,26,0,0,0,0,0,0,0,19,9
+V1 all stored contrasts,S9 echo cohort,tuned or matched classical,64,2,0,33,31,0,0,0,0,0,0,0,5,4
+V1 all stored contrasts,S9 Covertype,tuned or matched classical,4,1,0,2,2,0,0,0,0,0,0,0,0,1
+V1 all stored contrasts,"S9 insurance, full embedding, 36,837-row pool",best tuned classical set,2,1,0,1,1,0,0,0,0,0,0,0,0,1
+V1 all stored contrasts,"Larger cohorts (PE and echo labels, N up to 8,000)",untuned,384,12,384,216,168,0,0,113,66,0,0,0,0,0
+V1 all stored contrasts,"Larger cohorts (PE and echo labels, N up to 8,000)",tuned or matched classical,128,4,96,26,70,0,32,2,25,0,8,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"MIMIC insurance, bands A and B","untuned, unweighted",66,2,66,39,23,4,0,22,11,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"MIMIC insurance, bands A and B",untuned,198,6,198,92,106,0,0,5,14,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"MIMIC insurance, bands A and B",tuned or matched classical,66,2,66,18,48,0,0,1,5,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"MIMIC insurance, band C",best tuned classical set,72,12,72,7,65,0,0,2,48,0,38,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Encoder screen, insurance",untuned,142,2,142,57,85,0,0,5,14,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"MIMIC, CheXpert finding labels",untuned,216,4,216,91,125,0,0,6,23,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"MIMIC, CheXpert finding labels",tuned or matched classical,108,2,108,34,74,0,0,0,14,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"MIMIC, comorbidity labels",untuned,108,4,108,53,55,0,0,4,4,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"MIMIC, comorbidity labels",tuned or matched classical,54,2,54,20,34,0,0,1,1,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"MIMIC, demographic labels (v1 folder)",untuned,60,2,60,30,30,0,0,0,0,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"MIMIC insurance, tuned quantum (v1 folder)",tuned or matched classical,45,3,45,20,25,0,0,1,2,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,CheXpert insurance,"untuned, unweighted",68,4,68,31,37,0,0,7,7,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,CheXpert insurance,untuned,204,12,204,99,105,0,0,13,18,0,2,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,CheXpert insurance,tuned or matched classical,68,4,68,41,27,0,0,1,0,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,Ten public tabular datasets,untuned,192,12,192,96,92,4,0,24,41,7,23,7,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,Ten public tabular datasets,tuned or matched classical,96,6,96,31,61,4,0,1,25,0,14,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,MNIST and Fashion-MNIST,untuned,2880,72,2880,2189,654,37,0,1483,104,195,11,195,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,MNIST and Fashion-MNIST,tuned or matched classical,960,24,960,205,734,21,0,9,320,0,41,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"MNIST and Fashion-MNIST, larger N",untuned,1620,36,1620,745,873,2,0,548,673,69,41,69,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"MNIST and Fashion-MNIST, larger N",tuned or matched classical,540,12,540,55,482,3,0,4,373,0,27,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, main table",tuned or matched classical,450,75,450,237,213,0,0,47,38,23,17,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, main table",untuned,24,4,24,0,24,0,0,0,20,0,20,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, C1 planted-signal controls",untuned,72,4,72,37,35,0,0,29,27,26,25,26,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, C1 planted-signal controls",tuned or matched classical,180,10,180,159,21,0,0,91,0,79,0,75,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, C2 small training sets",tuned or matched classical,160,16,160,85,75,0,0,23,23,3,17,1,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, C2c small training sets, fresh draws",tuned or matched classical,24,2,24,12,12,0,0,4,3,1,0,1,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, C2c small training sets, fresh draws",untuned,12,1,12,12,0,0,0,6,0,3,0,3,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, C3 six finding labels at q 4 to 12",tuned or matched classical,216,18,216,72,144,0,0,14,32,6,24,4,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, B02 six finding labels at q 64 to 256",tuned or matched classical,72,6,72,40,32,0,0,14,9,4,0,3,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, B01b Fashion-MNIST 64 qubits",tuned or matched classical,8,8,8,5,3,0,0,3,0,3,0,3,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, L56b supervised (PLS) reduction",tuned or matched classical,36,6,0,23,13,0,0,0,0,0,0,0,16,5
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, L56c random projection and PCA reduction",tuned or matched classical,54,9,0,28,26,0,0,0,0,0,0,0,19,9
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,S9 echo cohort,tuned or matched classical,64,2,0,33,31,0,0,0,0,0,0,0,5,4
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,S9 Covertype,tuned or matched classical,4,1,0,2,2,0,0,0,0,0,0,0,0,1
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"S9 insurance, full embedding, 36,837-row pool",best tuned classical set,2,1,0,1,1,0,0,0,0,0,0,0,0,1
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Larger cohorts (PE and echo labels, N up to 8,000)",untuned,384,12,384,216,168,0,0,113,66,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Larger cohorts (PE and echo labels, N up to 8,000)",tuned or matched classical,128,4,96,26,70,0,32,2,25,0,8,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"MIMIC insurance, bands A and B","untuned, unweighted",66,2,66,39,23,4,0,22,11,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"MIMIC insurance, bands A and B",untuned,198,6,198,92,106,0,0,5,14,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"MIMIC insurance, bands A and B",tuned or matched classical,66,2,66,18,48,0,0,1,5,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"MIMIC insurance, band C",best tuned classical set,72,12,72,7,65,0,0,2,48,0,38,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Encoder screen, insurance",untuned,142,2,142,57,85,0,0,5,14,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"MIMIC, CheXpert finding labels",untuned,216,4,216,91,125,0,0,6,23,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"MIMIC, CheXpert finding labels",tuned or matched classical,108,2,108,34,74,0,0,0,14,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"MIMIC, comorbidity labels",untuned,108,4,108,53,55,0,0,4,4,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"MIMIC, comorbidity labels",tuned or matched classical,54,2,54,20,34,0,0,1,1,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,CheXpert insurance,"untuned, unweighted",68,4,68,31,37,0,0,7,7,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,CheXpert insurance,untuned,204,12,204,99,105,0,0,13,18,0,2,0,0,0
+V3 additionally without the experiments on the earlier embedding files,CheXpert insurance,tuned or matched classical,68,4,68,41,27,0,0,1,0,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,Ten public tabular datasets,untuned,192,12,192,96,92,4,0,24,41,7,23,7,0,0
+V3 additionally without the experiments on the earlier embedding files,Ten public tabular datasets,tuned or matched classical,96,6,96,31,61,4,0,1,25,0,14,0,0,0
+V3 additionally without the experiments on the earlier embedding files,MNIST and Fashion-MNIST,untuned,2880,72,2880,2189,654,37,0,1483,104,195,11,195,0,0
+V3 additionally without the experiments on the earlier embedding files,MNIST and Fashion-MNIST,tuned or matched classical,960,24,960,205,734,21,0,9,320,0,41,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"MNIST and Fashion-MNIST, larger N",untuned,1620,36,1620,745,873,2,0,548,673,69,41,69,0,0
+V3 additionally without the experiments on the earlier embedding files,"MNIST and Fashion-MNIST, larger N",tuned or matched classical,540,12,540,55,482,3,0,4,373,0,27,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, main table",tuned or matched classical,450,75,450,237,213,0,0,47,38,23,17,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, main table",untuned,24,4,24,0,24,0,0,0,20,0,20,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, C1 planted-signal controls",untuned,72,4,72,37,35,0,0,29,27,26,25,26,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, C1 planted-signal controls",tuned or matched classical,180,10,180,159,21,0,0,91,0,79,0,75,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, C2 small training sets",tuned or matched classical,160,16,160,85,75,0,0,23,23,3,17,1,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, C2c small training sets, fresh draws",tuned or matched classical,24,2,24,12,12,0,0,4,3,1,0,1,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, C2c small training sets, fresh draws",untuned,12,1,12,12,0,0,0,6,0,3,0,3,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, C3 six finding labels at q 4 to 12",tuned or matched classical,216,18,216,72,144,0,0,14,32,6,24,4,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, B02 six finding labels at q 64 to 256",tuned or matched classical,72,6,72,40,32,0,0,14,9,4,0,3,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, B01b Fashion-MNIST 64 qubits",tuned or matched classical,8,8,8,5,3,0,0,3,0,3,0,3,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, L56b supervised (PLS) reduction",tuned or matched classical,36,6,0,23,13,0,0,0,0,0,0,0,16,5
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, L56c random projection and PCA reduction",tuned or matched classical,54,9,0,28,26,0,0,0,0,0,0,0,19,9
+V3 additionally without the experiments on the earlier embedding files,S9 echo cohort,tuned or matched classical,64,2,0,33,31,0,0,0,0,0,0,0,5,4
+V3 additionally without the experiments on the earlier embedding files,S9 Covertype,tuned or matched classical,4,1,0,2,2,0,0,0,0,0,0,0,0,1
+V3 additionally without the experiments on the earlier embedding files,"S9 insurance, full embedding, 36,837-row pool",best tuned classical set,2,1,0,1,1,0,0,0,0,0,0,0,0,1
+V3 additionally without the experiments on the earlier embedding files,"Larger cohorts (PE and echo labels, N up to 8,000)",untuned,384,12,384,216,168,0,0,113,66,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Larger cohorts (PE and echo labels, N up to 8,000)",tuned or matched classical,128,4,96,26,70,0,32,2,25,0,8,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"MIMIC insurance, bands A and B","untuned, unweighted",66,2,66,39,23,4,0,22,11,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"MIMIC insurance, bands A and B",untuned,198,6,198,92,106,0,0,5,14,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"MIMIC insurance, bands A and B",tuned or matched classical,66,2,66,18,48,0,0,1,5,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"MIMIC insurance, band C",best tuned classical set,72,12,72,7,65,0,0,2,48,0,38,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Encoder screen, insurance",untuned,142,2,142,57,85,0,0,5,14,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"MIMIC, CheXpert finding labels",untuned,216,4,216,91,125,0,0,6,23,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"MIMIC, CheXpert finding labels",tuned or matched classical,108,2,108,34,74,0,0,0,14,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"MIMIC, comorbidity labels",untuned,108,4,108,53,55,0,0,4,4,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"MIMIC, comorbidity labels",tuned or matched classical,54,2,54,20,34,0,0,1,1,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"MIMIC, demographic labels (v1 folder)",untuned,30,2,30,14,16,0,0,0,0,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"MIMIC insurance, tuned quantum (v1 folder)",tuned or matched classical,30,3,30,17,13,0,0,1,1,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,CheXpert insurance,"untuned, unweighted",68,4,68,31,37,0,0,7,7,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,CheXpert insurance,untuned,204,12,204,99,105,0,0,13,18,0,2,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,CheXpert insurance,tuned or matched classical,68,4,68,41,27,0,0,1,0,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,Ten public tabular datasets,untuned,192,12,192,96,92,4,0,24,41,7,23,7,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,Ten public tabular datasets,tuned or matched classical,96,6,96,31,61,4,0,1,25,0,14,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,MNIST and Fashion-MNIST,untuned,2880,72,2880,2189,654,37,0,1483,104,195,11,195,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,MNIST and Fashion-MNIST,tuned or matched classical,960,24,960,205,734,21,0,9,320,0,41,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"MNIST and Fashion-MNIST, larger N",untuned,1620,36,1620,745,873,2,0,548,673,69,41,69,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"MNIST and Fashion-MNIST, larger N",tuned or matched classical,540,12,540,55,482,3,0,4,373,0,27,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, main table",tuned or matched classical,450,75,450,237,213,0,0,47,38,23,17,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, main table",untuned,24,4,24,0,24,0,0,0,20,0,20,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, C1 planted-signal controls",untuned,72,4,72,37,35,0,0,29,27,26,25,26,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, C1 planted-signal controls",tuned or matched classical,180,10,180,159,21,0,0,91,0,79,0,75,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, C2 small training sets",tuned or matched classical,160,16,160,85,75,0,0,23,23,3,17,1,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, C2c small training sets, fresh draws",tuned or matched classical,24,2,24,12,12,0,0,4,3,1,0,1,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, C2c small training sets, fresh draws",untuned,12,1,12,12,0,0,0,6,0,3,0,3,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, C3 six finding labels at q 4 to 12",tuned or matched classical,216,18,216,72,144,0,0,14,32,6,24,4,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, B02 six finding labels at q 64 to 256",tuned or matched classical,72,6,72,40,32,0,0,14,9,4,0,3,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, B01b Fashion-MNIST 64 qubits",tuned or matched classical,8,8,8,5,3,0,0,3,0,3,0,3,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, L56b supervised (PLS) reduction",tuned or matched classical,36,6,0,23,13,0,0,0,0,0,0,0,16,5
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, L56c random projection and PCA reduction",tuned or matched classical,54,9,0,28,26,0,0,0,0,0,0,0,19,9
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,S9 echo cohort,tuned or matched classical,64,2,0,33,31,0,0,0,0,0,0,0,5,4
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,S9 Covertype,tuned or matched classical,4,1,0,2,2,0,0,0,0,0,0,0,0,1
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"S9 insurance, full embedding, 36,837-row pool",best tuned classical set,2,1,0,1,1,0,0,0,0,0,0,0,0,1
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Larger cohorts (PE and echo labels, N up to 8,000)",untuned,384,12,384,216,168,0,0,113,66,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Larger cohorts (PE and echo labels, N up to 8,000)",tuned or matched classical,128,4,96,26,70,0,32,2,25,0,8,0,0,0

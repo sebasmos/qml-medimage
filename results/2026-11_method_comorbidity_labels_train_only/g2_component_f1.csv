@@ -1,0 +1,1621 @@
+model,q,label,seed,classifier,test_f1
+medsiglip-448-v2,16,Atelectasis,0,qsvm_bal,0.4912280701754385
+medsiglip-448-v2,16,Atelectasis,0,svm_linear_bal,0.4375
+medsiglip-448-v2,16,Atelectasis,0,svm_rbf_bal,0.4695652173913043
+medsiglip-448-v2,16,Atelectasis,1,qsvm_bal,0.4230769230769231
+medsiglip-448-v2,16,Atelectasis,1,svm_linear_bal,0.4426229508196721
+medsiglip-448-v2,16,Atelectasis,1,svm_rbf_bal,0.4299065420560747
+medsiglip-448-v2,16,Atelectasis,2,qsvm_bal,0.419047619047619
+medsiglip-448-v2,16,Atelectasis,2,svm_linear_bal,0.4262295081967213
+medsiglip-448-v2,16,Atelectasis,2,svm_rbf_bal,0.4310344827586206
+medsiglip-448-v2,16,Atelectasis,3,qsvm_bal,0.4793388429752066
+medsiglip-448-v2,16,Atelectasis,3,svm_linear_bal,0.4878048780487805
+medsiglip-448-v2,16,Atelectasis,3,svm_rbf_bal,0.4878048780487805
+medsiglip-448-v2,16,Atelectasis,4,qsvm_bal,0.4745762711864407
+medsiglip-448-v2,16,Atelectasis,4,svm_linear_bal,0.4571428571428571
+medsiglip-448-v2,16,Atelectasis,4,svm_rbf_bal,0.4793388429752066
+medsiglip-448-v2,16,Atelectasis,5,qsvm_bal,0.5178571428571429
+medsiglip-448-v2,16,Atelectasis,5,svm_linear_bal,0.5
+medsiglip-448-v2,16,Atelectasis,5,svm_rbf_bal,0.5084745762711864
+medsiglip-448-v2,16,Atelectasis,6,qsvm_bal,0.5631067961165048
+medsiglip-448-v2,16,Atelectasis,6,svm_linear_bal,0.5
+medsiglip-448-v2,16,Atelectasis,6,svm_rbf_bal,0.5740740740740741
+medsiglip-448-v2,16,Atelectasis,7,qsvm_bal,0.4601769911504424
+medsiglip-448-v2,16,Atelectasis,7,svm_linear_bal,0.4444444444444444
+medsiglip-448-v2,16,Atelectasis,7,svm_rbf_bal,0.5203252032520326
+medsiglip-448-v2,16,Atelectasis,8,qsvm_bal,0.5042016806722689
+medsiglip-448-v2,16,Atelectasis,8,svm_linear_bal,0.5076923076923077
+medsiglip-448-v2,16,Atelectasis,8,svm_rbf_bal,0.5
+medsiglip-448-v2,16,Atelectasis,9,qsvm_bal,0.3738317757009345
+medsiglip-448-v2,16,Atelectasis,9,svm_linear_bal,0.4603174603174603
+medsiglip-448-v2,16,Atelectasis,9,svm_rbf_bal,0.3963963963963964
+medsiglip-448-v2,16,Cardiomegaly,0,qsvm_bal,0.5043478260869565
+medsiglip-448-v2,16,Cardiomegaly,0,svm_linear_bal,0.496
+medsiglip-448-v2,16,Cardiomegaly,0,svm_rbf_bal,0.4915254237288136
+medsiglip-448-v2,16,Cardiomegaly,1,qsvm_bal,0.4536082474226804
+medsiglip-448-v2,16,Cardiomegaly,1,svm_linear_bal,0.4424778761061947
+medsiglip-448-v2,16,Cardiomegaly,1,svm_rbf_bal,0.4807692307692308
+medsiglip-448-v2,16,Cardiomegaly,2,qsvm_bal,0.5
+medsiglip-448-v2,16,Cardiomegaly,2,svm_linear_bal,0.4963503649635036
+medsiglip-448-v2,16,Cardiomegaly,2,svm_rbf_bal,0.5203252032520326
+medsiglip-448-v2,16,Cardiomegaly,3,qsvm_bal,0.5192307692307693
+medsiglip-448-v2,16,Cardiomegaly,3,svm_linear_bal,0.48
+medsiglip-448-v2,16,Cardiomegaly,3,svm_rbf_bal,0.5272727272727272
+medsiglip-448-v2,16,Cardiomegaly,4,qsvm_bal,0.4615384615384615
+medsiglip-448-v2,16,Cardiomegaly,4,svm_linear_bal,0.4552845528455284
+medsiglip-448-v2,16,Cardiomegaly,4,svm_rbf_bal,0.4869565217391304
+medsiglip-448-v2,16,Cardiomegaly,5,qsvm_bal,0.4
+medsiglip-448-v2,16,Cardiomegaly,5,svm_linear_bal,0.4545454545454545
+medsiglip-448-v2,16,Cardiomegaly,5,svm_rbf_bal,0.4210526315789473
+medsiglip-448-v2,16,Cardiomegaly,6,qsvm_bal,0.5132743362831859
+medsiglip-448-v2,16,Cardiomegaly,6,svm_linear_bal,0.5238095238095238
+medsiglip-448-v2,16,Cardiomegaly,6,svm_rbf_bal,0.5040650406504065
+medsiglip-448-v2,16,Cardiomegaly,7,qsvm_bal,0.4827586206896552
+medsiglip-448-v2,16,Cardiomegaly,7,svm_linear_bal,0.5038167938931297
+medsiglip-448-v2,16,Cardiomegaly,7,svm_rbf_bal,0.5081967213114754
+medsiglip-448-v2,16,Cardiomegaly,8,qsvm_bal,0.3809523809523809
+medsiglip-448-v2,16,Cardiomegaly,8,svm_linear_bal,0.4107142857142857
+medsiglip-448-v2,16,Cardiomegaly,8,svm_rbf_bal,0.3518518518518518
+medsiglip-448-v2,16,Cardiomegaly,9,qsvm_bal,0.4324324324324324
+medsiglip-448-v2,16,Cardiomegaly,9,svm_linear_bal,0.5116279069767442
+medsiglip-448-v2,16,Cardiomegaly,9,svm_rbf_bal,0.4444444444444444
+medsiglip-448-v2,16,Lung Opacity,0,qsvm_bal,0.464
+medsiglip-448-v2,16,Lung Opacity,0,svm_linear_bal,0.4592592592592592
+medsiglip-448-v2,16,Lung Opacity,0,svm_rbf_bal,0.4461538461538462
+medsiglip-448-v2,16,Lung Opacity,1,qsvm_bal,0.4705882352941176
+medsiglip-448-v2,16,Lung Opacity,1,svm_linear_bal,0.4428571428571428
+medsiglip-448-v2,16,Lung Opacity,1,svm_rbf_bal,0.4769230769230769
+medsiglip-448-v2,16,Lung Opacity,2,qsvm_bal,0.4962406015037593
+medsiglip-448-v2,16,Lung Opacity,2,svm_linear_bal,0.5352112676056338
+medsiglip-448-v2,16,Lung Opacity,2,svm_rbf_bal,0.4822695035460992
+medsiglip-448-v2,16,Lung Opacity,3,qsvm_bal,0.4754098360655737
+medsiglip-448-v2,16,Lung Opacity,3,svm_linear_bal,0.5648854961832062
+medsiglip-448-v2,16,Lung Opacity,3,svm_rbf_bal,0.5116279069767442
+medsiglip-448-v2,16,Lung Opacity,4,qsvm_bal,0.4897959183673469
+medsiglip-448-v2,16,Lung Opacity,4,svm_linear_bal,0.4794520547945205
+medsiglip-448-v2,16,Lung Opacity,4,svm_rbf_bal,0.5369127516778524
+medsiglip-448-v2,16,Lung Opacity,5,qsvm_bal,0.4962406015037593
+medsiglip-448-v2,16,Lung Opacity,5,svm_linear_bal,0.5441176470588235
+medsiglip-448-v2,16,Lung Opacity,5,svm_rbf_bal,0.5109489051094891
+medsiglip-448-v2,16,Lung Opacity,6,qsvm_bal,0.4696969696969697
+medsiglip-448-v2,16,Lung Opacity,6,svm_linear_bal,0.4520547945205479
+medsiglip-448-v2,16,Lung Opacity,6,svm_rbf_bal,0.4511278195488721
+medsiglip-448-v2,16,Lung Opacity,7,qsvm_bal,0.4225352112676056
+medsiglip-448-v2,16,Lung Opacity,7,svm_linear_bal,0.4605263157894737
+medsiglip-448-v2,16,Lung Opacity,7,svm_rbf_bal,0.4551724137931034
+medsiglip-448-v2,16,Lung Opacity,8,qsvm_bal,0.4148148148148148
+medsiglip-448-v2,16,Lung Opacity,8,svm_linear_bal,0.4383561643835616
+medsiglip-448-v2,16,Lung Opacity,8,svm_rbf_bal,0.4316546762589928
+medsiglip-448-v2,16,Lung Opacity,9,qsvm_bal,0.4482758620689655
+medsiglip-448-v2,16,Lung Opacity,9,svm_linear_bal,0.4539007092198581
+medsiglip-448-v2,16,Lung Opacity,9,svm_rbf_bal,0.4566929133858268
+medsiglip-448-v2,16,No Finding,0,qsvm_bal,0.746268656716418
+medsiglip-448-v2,16,No Finding,0,svm_linear_bal,0.751219512195122
+medsiglip-448-v2,16,No Finding,0,svm_rbf_bal,0.746268656716418
+medsiglip-448-v2,16,No Finding,1,qsvm_bal,0.7358490566037735
+medsiglip-448-v2,16,No Finding,1,svm_linear_bal,0.7692307692307693
+medsiglip-448-v2,16,No Finding,1,svm_rbf_bal,0.7272727272727273
+medsiglip-448-v2,16,No Finding,2,qsvm_bal,0.7219512195121951
+medsiglip-448-v2,16,No Finding,2,svm_linear_bal,0.7439613526570048
+medsiglip-448-v2,16,No Finding,2,svm_rbf_bal,0.7475728155339806
+medsiglip-448-v2,16,No Finding,3,qsvm_bal,0.7766990291262136
+medsiglip-448-v2,16,No Finding,3,svm_linear_bal,0.7586206896551724
+medsiglip-448-v2,16,No Finding,3,svm_rbf_bal,0.7596153846153846
+medsiglip-448-v2,16,No Finding,4,qsvm_bal,0.7942583732057417
+medsiglip-448-v2,16,No Finding,4,svm_linear_bal,0.7428571428571429
+medsiglip-448-v2,16,No Finding,4,svm_rbf_bal,0.7735849056603774
+medsiglip-448-v2,16,No Finding,5,qsvm_bal,0.7487684729064039
+medsiglip-448-v2,16,No Finding,5,svm_linear_bal,0.7272727272727273
+medsiglip-448-v2,16,No Finding,5,svm_rbf_bal,0.7549019607843137
+medsiglip-448-v2,16,No Finding,6,qsvm_bal,0.719626168224299
+medsiglip-448-v2,16,No Finding,6,svm_linear_bal,0.7393364928909952
+medsiglip-448-v2,16,No Finding,6,svm_rbf_bal,0.719626168224299
+medsiglip-448-v2,16,No Finding,7,qsvm_bal,0.7208121827411168
+medsiglip-448-v2,16,No Finding,7,svm_linear_bal,0.77
+medsiglip-448-v2,16,No Finding,7,svm_rbf_bal,0.73
+medsiglip-448-v2,16,No Finding,8,qsvm_bal,0.7010309278350515
+medsiglip-448-v2,16,No Finding,8,svm_linear_bal,0.7586206896551724
+medsiglip-448-v2,16,No Finding,8,svm_rbf_bal,0.7076923076923077
+medsiglip-448-v2,16,No Finding,9,qsvm_bal,0.7614678899082569
+medsiglip-448-v2,16,No Finding,9,svm_linear_bal,0.7222222222222222
+medsiglip-448-v2,16,No Finding,9,svm_rbf_bal,0.7614678899082569
+medsiglip-448-v2,16,Pleural Effusion,0,qsvm_bal,0.7216494845360825
+medsiglip-448-v2,16,Pleural Effusion,0,svm_linear_bal,0.6355140186915887
+medsiglip-448-v2,16,Pleural Effusion,0,svm_rbf_bal,0.6862745098039216
+medsiglip-448-v2,16,Pleural Effusion,1,qsvm_bal,0.691358024691358
+medsiglip-448-v2,16,Pleural Effusion,1,svm_linear_bal,0.6976744186046512
+medsiglip-448-v2,16,Pleural Effusion,1,svm_rbf_bal,0.6436781609195402
+medsiglip-448-v2,16,Pleural Effusion,2,qsvm_bal,0.6153846153846154
+medsiglip-448-v2,16,Pleural Effusion,2,svm_linear_bal,0.6336633663366337
+medsiglip-448-v2,16,Pleural Effusion,2,svm_rbf_bal,0.6170212765957447
+medsiglip-448-v2,16,Pleural Effusion,3,qsvm_bal,0.6233766233766234
+medsiglip-448-v2,16,Pleural Effusion,3,svm_linear_bal,0.6190476190476191
+medsiglip-448-v2,16,Pleural Effusion,3,svm_rbf_bal,0.6075949367088608
+medsiglip-448-v2,16,Pleural Effusion,4,qsvm_bal,0.6588235294117647
+medsiglip-448-v2,16,Pleural Effusion,4,svm_linear_bal,0.6451612903225806
+medsiglip-448-v2,16,Pleural Effusion,4,svm_rbf_bal,0.6741573033707865
+medsiglip-448-v2,16,Pleural Effusion,5,qsvm_bal,0.673469387755102
+medsiglip-448-v2,16,Pleural Effusion,5,svm_linear_bal,0.6666666666666666
+medsiglip-448-v2,16,Pleural Effusion,5,svm_rbf_bal,0.66
+medsiglip-448-v2,16,Pleural Effusion,6,qsvm_bal,0.6363636363636364
+medsiglip-448-v2,16,Pleural Effusion,6,svm_linear_bal,0.5714285714285714
+medsiglip-448-v2,16,Pleural Effusion,6,svm_rbf_bal,0.6222222222222222
+medsiglip-448-v2,16,Pleural Effusion,7,qsvm_bal,0.6019417475728155
+medsiglip-448-v2,16,Pleural Effusion,7,svm_linear_bal,0.6055045871559633
+medsiglip-448-v2,16,Pleural Effusion,7,svm_rbf_bal,0.616822429906542
+medsiglip-448-v2,16,Pleural Effusion,8,qsvm_bal,0.5957446808510638
+medsiglip-448-v2,16,Pleural Effusion,8,svm_linear_bal,0.5882352941176471
+medsiglip-448-v2,16,Pleural Effusion,8,svm_rbf_bal,0.625
+medsiglip-448-v2,16,Pleural Effusion,9,qsvm_bal,0.5909090909090909
+medsiglip-448-v2,16,Pleural Effusion,9,svm_linear_bal,0.6464646464646465
+medsiglip-448-v2,16,Pleural Effusion,9,svm_rbf_bal,0.5714285714285714
+medsiglip-448-v2,16,Support Devices,0,qsvm_bal,0.7727272727272727
+medsiglip-448-v2,16,Support Devices,0,svm_linear_bal,0.74
+medsiglip-448-v2,16,Support Devices,0,svm_rbf_bal,0.7391304347826086
+medsiglip-448-v2,16,Support Devices,1,qsvm_bal,0.6981132075471698
+medsiglip-448-v2,16,Support Devices,1,svm_linear_bal,0.7207207207207207
+medsiglip-448-v2,16,Support Devices,1,svm_rbf_bal,0.7102803738317757
+medsiglip-448-v2,16,Support Devices,2,qsvm_bal,0.8076923076923077
+medsiglip-448-v2,16,Support Devices,2,svm_linear_bal,0.7857142857142857
+medsiglip-448-v2,16,Support Devices,2,svm_rbf_bal,0.7962962962962963
+medsiglip-448-v2,16,Support Devices,3,qsvm_bal,0.7037037037037037
+medsiglip-448-v2,16,Support Devices,3,svm_linear_bal,0.7027027027027027
+medsiglip-448-v2,16,Support Devices,3,svm_rbf_bal,0.7155963302752294
+medsiglip-448-v2,16,Support Devices,4,qsvm_bal,0.6788990825688074
+medsiglip-448-v2,16,Support Devices,4,svm_linear_bal,0.6956521739130435
+medsiglip-448-v2,16,Support Devices,4,svm_rbf_bal,0.6915887850467289
+medsiglip-448-v2,16,Support Devices,5,qsvm_bal,0.7478260869565218
+medsiglip-448-v2,16,Support Devices,5,svm_linear_bal,0.7642276422764228
+medsiglip-448-v2,16,Support Devices,5,svm_rbf_bal,0.7288135593220338
+medsiglip-448-v2,16,Support Devices,6,qsvm_bal,0.8118811881188119
+medsiglip-448-v2,16,Support Devices,6,svm_linear_bal,0.8
+medsiglip-448-v2,16,Support Devices,6,svm_rbf_bal,0.7961165048543689
+medsiglip-448-v2,16,Support Devices,7,qsvm_bal,0.7142857142857143
+medsiglip-448-v2,16,Support Devices,7,svm_linear_bal,0.7413793103448276
+medsiglip-448-v2,16,Support Devices,7,svm_rbf_bal,0.7321428571428571
+medsiglip-448-v2,16,Support Devices,8,qsvm_bal,0.7027027027027027
+medsiglip-448-v2,16,Support Devices,8,svm_linear_bal,0.743801652892562
+medsiglip-448-v2,16,Support Devices,8,svm_rbf_bal,0.7008547008547008
+medsiglip-448-v2,16,Support Devices,9,qsvm_bal,0.7
+medsiglip-448-v2,16,Support Devices,9,svm_linear_bal,0.7358490566037735
+medsiglip-448-v2,16,Support Devices,9,svm_rbf_bal,0.693069306930693
+medsiglip-448-v2,4,Atelectasis,0,qsvm_bal,0.417910447761194
+medsiglip-448-v2,4,Atelectasis,0,svm_linear_bal,0.417910447761194
+medsiglip-448-v2,4,Atelectasis,0,svm_rbf_bal,0.4274809160305343
+medsiglip-448-v2,4,Atelectasis,1,qsvm_bal,0.3225806451612903
+medsiglip-448-v2,4,Atelectasis,1,svm_linear_bal,0.3442622950819672
+medsiglip-448-v2,4,Atelectasis,1,svm_rbf_bal,0.3361344537815126
+medsiglip-448-v2,4,Atelectasis,2,qsvm_bal,0.3661971830985915
+medsiglip-448-v2,4,Atelectasis,2,svm_linear_bal,0.3862068965517241
+medsiglip-448-v2,4,Atelectasis,2,svm_rbf_bal,0.3941605839416058
+medsiglip-448-v2,4,Atelectasis,3,qsvm_bal,0.48
+medsiglip-448-v2,4,Atelectasis,3,svm_linear_bal,0.4615384615384615
+medsiglip-448-v2,4,Atelectasis,3,svm_rbf_bal,0.4732824427480916
+medsiglip-448-v2,4,Atelectasis,4,qsvm_bal,0.4105960264900662
+medsiglip-448-v2,4,Atelectasis,4,svm_linear_bal,0.4305555555555556
+medsiglip-448-v2,4,Atelectasis,4,svm_rbf_bal,0.4027777777777778
+medsiglip-448-v2,4,Atelectasis,5,qsvm_bal,0.4558823529411764
+medsiglip-448-v2,4,Atelectasis,5,svm_linear_bal,0.4615384615384615
+medsiglip-448-v2,4,Atelectasis,5,svm_rbf_bal,0.4580152671755725
+medsiglip-448-v2,4,Atelectasis,6,qsvm_bal,0.4963503649635036
+medsiglip-448-v2,4,Atelectasis,6,svm_linear_bal,0.4848484848484848
+medsiglip-448-v2,4,Atelectasis,6,svm_rbf_bal,0.5147058823529411
+medsiglip-448-v2,4,Atelectasis,7,qsvm_bal,0.4571428571428571
+medsiglip-448-v2,4,Atelectasis,7,svm_linear_bal,0.4475524475524475
+medsiglip-448-v2,4,Atelectasis,7,svm_rbf_bal,0.4571428571428571
+medsiglip-448-v2,4,Atelectasis,8,qsvm_bal,0.4383561643835616
+medsiglip-448-v2,4,Atelectasis,8,svm_linear_bal,0.4697986577181208
+medsiglip-448-v2,4,Atelectasis,8,svm_rbf_bal,0.4615384615384615
+medsiglip-448-v2,4,Atelectasis,9,qsvm_bal,0.4153846153846154
+medsiglip-448-v2,4,Atelectasis,9,svm_linear_bal,0.4172661870503597
+medsiglip-448-v2,4,Atelectasis,9,svm_rbf_bal,0.4307692307692308
+medsiglip-448-v2,4,Cardiomegaly,0,qsvm_bal,0.4460431654676259
+medsiglip-448-v2,4,Cardiomegaly,0,svm_linear_bal,0.4328358208955223
+medsiglip-448-v2,4,Cardiomegaly,0,svm_rbf_bal,0.4615384615384615
+medsiglip-448-v2,4,Cardiomegaly,1,qsvm_bal,0.3307086614173228
+medsiglip-448-v2,4,Cardiomegaly,1,svm_linear_bal,0.3225806451612903
+medsiglip-448-v2,4,Cardiomegaly,1,svm_rbf_bal,0.3414634146341463
+medsiglip-448-v2,4,Cardiomegaly,2,qsvm_bal,0.4444444444444444
+medsiglip-448-v2,4,Cardiomegaly,2,svm_linear_bal,0.4341085271317829
+medsiglip-448-v2,4,Cardiomegaly,2,svm_rbf_bal,0.4492753623188406
+medsiglip-448-v2,4,Cardiomegaly,3,qsvm_bal,0.4655172413793103
+medsiglip-448-v2,4,Cardiomegaly,3,svm_linear_bal,0.4793388429752066
+medsiglip-448-v2,4,Cardiomegaly,3,svm_rbf_bal,0.4297520661157025
+medsiglip-448-v2,4,Cardiomegaly,4,qsvm_bal,0.4615384615384615
+medsiglip-448-v2,4,Cardiomegaly,4,svm_linear_bal,0.46875
+medsiglip-448-v2,4,Cardiomegaly,4,svm_rbf_bal,0.4566929133858268
+medsiglip-448-v2,4,Cardiomegaly,5,qsvm_bal,0.4383561643835616
+medsiglip-448-v2,4,Cardiomegaly,5,svm_linear_bal,0.4285714285714285
+medsiglip-448-v2,4,Cardiomegaly,5,svm_rbf_bal,0.4428571428571428
+medsiglip-448-v2,4,Cardiomegaly,6,qsvm_bal,0.4225352112676056
+medsiglip-448-v2,4,Cardiomegaly,6,svm_linear_bal,0.4316546762589928
+medsiglip-448-v2,4,Cardiomegaly,6,svm_rbf_bal,0.4473684210526316
+medsiglip-448-v2,4,Cardiomegaly,7,qsvm_bal,0.4900662251655629
+medsiglip-448-v2,4,Cardiomegaly,7,svm_linear_bal,0.5
+medsiglip-448-v2,4,Cardiomegaly,7,svm_rbf_bal,0.4743589743589743
+medsiglip-448-v2,4,Cardiomegaly,8,qsvm_bal,0.4227642276422764
+medsiglip-448-v2,4,Cardiomegaly,8,svm_linear_bal,0.4333333333333333
+medsiglip-448-v2,4,Cardiomegaly,8,svm_rbf_bal,0.4132231404958678
+medsiglip-448-v2,4,Cardiomegaly,9,qsvm_bal,0.4427480916030534
+medsiglip-448-v2,4,Cardiomegaly,9,svm_linear_bal,0.4461538461538462
+medsiglip-448-v2,4,Cardiomegaly,9,svm_rbf_bal,0.4427480916030534
+medsiglip-448-v2,4,Lung Opacity,0,qsvm_bal,0.4503311258278146
+medsiglip-448-v2,4,Lung Opacity,0,svm_linear_bal,0.4429530201342282
+medsiglip-448-v2,4,Lung Opacity,0,svm_rbf_bal,0.4533333333333333
+medsiglip-448-v2,4,Lung Opacity,1,qsvm_bal,0.4625850340136054
+medsiglip-448-v2,4,Lung Opacity,1,svm_linear_bal,0.4647887323943662
+medsiglip-448-v2,4,Lung Opacity,1,svm_rbf_bal,0.4729729729729729
+medsiglip-448-v2,4,Lung Opacity,2,qsvm_bal,0.4968152866242038
+medsiglip-448-v2,4,Lung Opacity,2,svm_linear_bal,0.5165562913907285
+medsiglip-448-v2,4,Lung Opacity,2,svm_rbf_bal,0.4903225806451612
+medsiglip-448-v2,4,Lung Opacity,3,qsvm_bal,0.5100671140939598
+medsiglip-448-v2,4,Lung Opacity,3,svm_linear_bal,0.5234899328859061
+medsiglip-448-v2,4,Lung Opacity,3,svm_rbf_bal,0.5131578947368421
+medsiglip-448-v2,4,Lung Opacity,4,qsvm_bal,0.490566037735849
+medsiglip-448-v2,4,Lung Opacity,4,svm_linear_bal,0.4675324675324675
+medsiglip-448-v2,4,Lung Opacity,4,svm_rbf_bal,0.4713375796178344
+medsiglip-448-v2,4,Lung Opacity,5,qsvm_bal,0.4935064935064935
+medsiglip-448-v2,4,Lung Opacity,5,svm_linear_bal,0.5034013605442177
+medsiglip-448-v2,4,Lung Opacity,5,svm_rbf_bal,0.4836601307189542
+medsiglip-448-v2,4,Lung Opacity,6,qsvm_bal,0.4528301886792453
+medsiglip-448-v2,4,Lung Opacity,6,svm_linear_bal,0.4697986577181208
+medsiglip-448-v2,4,Lung Opacity,6,svm_rbf_bal,0.4472049689440994
+medsiglip-448-v2,4,Lung Opacity,7,qsvm_bal,0.4512195121951219
+medsiglip-448-v2,4,Lung Opacity,7,svm_linear_bal,0.4720496894409938
+medsiglip-448-v2,4,Lung Opacity,7,svm_rbf_bal,0.4567901234567901
+medsiglip-448-v2,4,Lung Opacity,8,qsvm_bal,0.4497041420118343
+medsiglip-448-v2,4,Lung Opacity,8,svm_linear_bal,0.4387096774193548
+medsiglip-448-v2,4,Lung Opacity,8,svm_rbf_bal,0.4444444444444444
+medsiglip-448-v2,4,Lung Opacity,9,qsvm_bal,0.4285714285714285
+medsiglip-448-v2,4,Lung Opacity,9,svm_linear_bal,0.4295302013422818
+medsiglip-448-v2,4,Lung Opacity,9,svm_rbf_bal,0.4605263157894737
+medsiglip-448-v2,4,No Finding,0,qsvm_bal,0.7236180904522613
+medsiglip-448-v2,4,No Finding,0,svm_linear_bal,0.7236180904522613
+medsiglip-448-v2,4,No Finding,0,svm_rbf_bal,0.7373737373737373
+medsiglip-448-v2,4,No Finding,1,qsvm_bal,0.7358490566037735
+medsiglip-448-v2,4,No Finding,1,svm_linear_bal,0.7605633802816901
+medsiglip-448-v2,4,No Finding,1,svm_rbf_bal,0.7417840375586855
+medsiglip-448-v2,4,No Finding,2,qsvm_bal,0.7289719626168224
+medsiglip-448-v2,4,No Finding,2,svm_linear_bal,0.7339449541284404
+medsiglip-448-v2,4,No Finding,2,svm_rbf_bal,0.7358490566037735
+medsiglip-448-v2,4,No Finding,3,qsvm_bal,0.75
+medsiglip-448-v2,4,No Finding,3,svm_linear_bal,0.7559808612440191
+medsiglip-448-v2,4,No Finding,3,svm_rbf_bal,0.7414634146341463
+medsiglip-448-v2,4,No Finding,4,qsvm_bal,0.7596153846153846
+medsiglip-448-v2,4,No Finding,4,svm_linear_bal,0.7238095238095238
+medsiglip-448-v2,4,No Finding,4,svm_rbf_bal,0.75
+medsiglip-448-v2,4,No Finding,5,qsvm_bal,0.6976744186046512
+medsiglip-448-v2,4,No Finding,5,svm_linear_bal,0.7136150234741784
+medsiglip-448-v2,4,No Finding,5,svm_rbf_bal,0.6985645933014354
+medsiglip-448-v2,4,No Finding,6,qsvm_bal,0.7476635514018691
+medsiglip-448-v2,4,No Finding,6,svm_linear_bal,0.7547169811320755
+medsiglip-448-v2,4,No Finding,6,svm_rbf_bal,0.7488151658767772
+medsiglip-448-v2,4,No Finding,7,qsvm_bal,0.746268656716418
+medsiglip-448-v2,4,No Finding,7,svm_linear_bal,0.7208121827411168
+medsiglip-448-v2,4,No Finding,7,svm_rbf_bal,0.7572815533980582
+medsiglip-448-v2,4,No Finding,8,qsvm_bal,0.7352941176470589
+medsiglip-448-v2,4,No Finding,8,svm_linear_bal,0.7487684729064039
+medsiglip-448-v2,4,No Finding,8,svm_rbf_bal,0.74
+medsiglip-448-v2,4,No Finding,9,qsvm_bal,0.7264150943396226
+medsiglip-448-v2,4,No Finding,9,svm_linear_bal,0.7047619047619048
+medsiglip-448-v2,4,No Finding,9,svm_rbf_bal,0.7348837209302326
+medsiglip-448-v2,4,Pleural Effusion,0,qsvm_bal,0.5076923076923077
+medsiglip-448-v2,4,Pleural Effusion,0,svm_linear_bal,0.5384615384615384
+medsiglip-448-v2,4,Pleural Effusion,0,svm_rbf_bal,0.5112781954887218
+medsiglip-448-v2,4,Pleural Effusion,1,qsvm_bal,0.6095238095238096
+medsiglip-448-v2,4,Pleural Effusion,1,svm_linear_bal,0.5904761904761905
+medsiglip-448-v2,4,Pleural Effusion,1,svm_rbf_bal,0.5904761904761905
+medsiglip-448-v2,4,Pleural Effusion,2,qsvm_bal,0.5254237288135594
+medsiglip-448-v2,4,Pleural Effusion,2,svm_linear_bal,0.5081967213114754
+medsiglip-448-v2,4,Pleural Effusion,2,svm_rbf_bal,0.5172413793103449
+medsiglip-448-v2,4,Pleural Effusion,3,qsvm_bal,0.5225225225225225
+medsiglip-448-v2,4,Pleural Effusion,3,svm_linear_bal,0.5185185185185185
+medsiglip-448-v2,4,Pleural Effusion,3,svm_rbf_bal,0.5272727272727272
+medsiglip-448-v2,4,Pleural Effusion,4,qsvm_bal,0.5039370078740157
+medsiglip-448-v2,4,Pleural Effusion,4,svm_linear_bal,0.4958677685950413
+medsiglip-448-v2,4,Pleural Effusion,4,svm_rbf_bal,0.5210084033613446
+medsiglip-448-v2,4,Pleural Effusion,5,qsvm_bal,0.6299212598425197
+medsiglip-448-v2,4,Pleural Effusion,5,svm_linear_bal,0.6451612903225806
+medsiglip-448-v2,4,Pleural Effusion,5,svm_rbf_bal,0.625
+medsiglip-448-v2,4,Pleural Effusion,6,qsvm_bal,0.4793388429752066
+medsiglip-448-v2,4,Pleural Effusion,6,svm_linear_bal,0.5254237288135594
+medsiglip-448-v2,4,Pleural Effusion,6,svm_rbf_bal,0.4873949579831932
+medsiglip-448-v2,4,Pleural Effusion,7,qsvm_bal,0.5076923076923077
+medsiglip-448-v2,4,Pleural Effusion,7,svm_linear_bal,0.5116279069767442
+medsiglip-448-v2,4,Pleural Effusion,7,svm_rbf_bal,0.5151515151515151
+medsiglip-448-v2,4,Pleural Effusion,8,qsvm_bal,0.5178571428571429
+medsiglip-448-v2,4,Pleural Effusion,8,svm_linear_bal,0.5523809523809524
+medsiglip-448-v2,4,Pleural Effusion,8,svm_rbf_bal,0.5225225225225225
+medsiglip-448-v2,4,Pleural Effusion,9,qsvm_bal,0.4827586206896552
+medsiglip-448-v2,4,Pleural Effusion,9,svm_linear_bal,0.5172413793103449
+medsiglip-448-v2,4,Pleural Effusion,9,svm_rbf_bal,0.4821428571428571
+medsiglip-448-v2,4,Support Devices,0,qsvm_bal,0.6666666666666666
+medsiglip-448-v2,4,Support Devices,0,svm_linear_bal,0.6122448979591837
+medsiglip-448-v2,4,Support Devices,0,svm_rbf_bal,0.6736842105263158
+medsiglip-448-v2,4,Support Devices,1,qsvm_bal,0.6666666666666666
+medsiglip-448-v2,4,Support Devices,1,svm_linear_bal,0.6868686868686869
+medsiglip-448-v2,4,Support Devices,1,svm_rbf_bal,0.6868686868686869
+medsiglip-448-v2,4,Support Devices,2,qsvm_bal,0.6666666666666666
+medsiglip-448-v2,4,Support Devices,2,svm_linear_bal,0.6868686868686869
+medsiglip-448-v2,4,Support Devices,2,svm_rbf_bal,0.6857142857142857
+medsiglip-448-v2,4,Support Devices,3,qsvm_bal,0.6226415094339622
+medsiglip-448-v2,4,Support Devices,3,svm_linear_bal,0.6476190476190476
+medsiglip-448-v2,4,Support Devices,3,svm_rbf_bal,0.6296296296296297
+medsiglip-448-v2,4,Support Devices,4,qsvm_bal,0.6785714285714286
+medsiglip-448-v2,4,Support Devices,4,svm_linear_bal,0.7037037037037037
+medsiglip-448-v2,4,Support Devices,4,svm_rbf_bal,0.6608695652173913
+medsiglip-448-v2,4,Support Devices,5,qsvm_bal,0.6833333333333333
+medsiglip-448-v2,4,Support Devices,5,svm_linear_bal,0.7068965517241379
+medsiglip-448-v2,4,Support Devices,5,svm_rbf_bal,0.6885245901639344
+medsiglip-448-v2,4,Support Devices,6,qsvm_bal,0.7254901960784313
+medsiglip-448-v2,4,Support Devices,6,svm_linear_bal,0.7692307692307693
+medsiglip-448-v2,4,Support Devices,6,svm_rbf_bal,0.7450980392156863
+medsiglip-448-v2,4,Support Devices,7,qsvm_bal,0.7079646017699115
+medsiglip-448-v2,4,Support Devices,7,svm_linear_bal,0.7192982456140351
+medsiglip-448-v2,4,Support Devices,7,svm_rbf_bal,0.7321428571428571
+medsiglip-448-v2,4,Support Devices,8,qsvm_bal,0.6324786324786325
+medsiglip-448-v2,4,Support Devices,8,svm_linear_bal,0.6428571428571429
+medsiglip-448-v2,4,Support Devices,8,svm_rbf_bal,0.6491228070175439
+medsiglip-448-v2,4,Support Devices,9,qsvm_bal,0.6346153846153846
+medsiglip-448-v2,4,Support Devices,9,svm_linear_bal,0.6170212765957447
+medsiglip-448-v2,4,Support Devices,9,svm_rbf_bal,0.6666666666666666
+medsiglip-448-v2,8,Atelectasis,0,qsvm_bal,0.4696969696969697
+medsiglip-448-v2,8,Atelectasis,0,svm_linear_bal,0.4427480916030534
+medsiglip-448-v2,8,Atelectasis,0,svm_rbf_bal,0.46875
+medsiglip-448-v2,8,Atelectasis,1,qsvm_bal,0.4107142857142857
+medsiglip-448-v2,8,Atelectasis,1,svm_linear_bal,0.4094488188976378
+medsiglip-448-v2,8,Atelectasis,1,svm_rbf_bal,0.4035087719298245
+medsiglip-448-v2,8,Atelectasis,2,qsvm_bal,0.432
+medsiglip-448-v2,8,Atelectasis,2,svm_linear_bal,0.3759398496240601
+medsiglip-448-v2,8,Atelectasis,2,svm_rbf_bal,0.4201680672268907
+medsiglip-448-v2,8,Atelectasis,3,qsvm_bal,0.4812030075187969
+medsiglip-448-v2,8,Atelectasis,3,svm_linear_bal,0.46875
+medsiglip-448-v2,8,Atelectasis,3,svm_rbf_bal,0.4962406015037593
+medsiglip-448-v2,8,Atelectasis,4,qsvm_bal,0.4558823529411764
+medsiglip-448-v2,8,Atelectasis,4,svm_linear_bal,0.4603174603174603
+medsiglip-448-v2,8,Atelectasis,4,svm_rbf_bal,0.4411764705882353
+medsiglip-448-v2,8,Atelectasis,5,qsvm_bal,0.45
+medsiglip-448-v2,8,Atelectasis,5,svm_linear_bal,0.4516129032258064
+medsiglip-448-v2,8,Atelectasis,5,svm_rbf_bal,0.4516129032258064
+medsiglip-448-v2,8,Atelectasis,6,qsvm_bal,0.55
+medsiglip-448-v2,8,Atelectasis,6,svm_linear_bal,0.5039370078740157
+medsiglip-448-v2,8,Atelectasis,6,svm_rbf_bal,0.559322033898305
+medsiglip-448-v2,8,Atelectasis,7,qsvm_bal,0.4776119402985074
+medsiglip-448-v2,8,Atelectasis,7,svm_linear_bal,0.4740740740740741
+medsiglip-448-v2,8,Atelectasis,7,svm_rbf_bal,0.4848484848484848
+medsiglip-448-v2,8,Atelectasis,8,qsvm_bal,0.4885496183206106
+medsiglip-448-v2,8,Atelectasis,8,svm_linear_bal,0.5294117647058824
+medsiglip-448-v2,8,Atelectasis,8,svm_rbf_bal,0.5
+medsiglip-448-v2,8,Atelectasis,9,qsvm_bal,0.4603174603174603
+medsiglip-448-v2,8,Atelectasis,9,svm_linear_bal,0.4511278195488721
+medsiglip-448-v2,8,Atelectasis,9,svm_rbf_bal,0.4262295081967213
+medsiglip-448-v2,8,Cardiomegaly,0,qsvm_bal,0.4724409448818897
+medsiglip-448-v2,8,Cardiomegaly,0,svm_linear_bal,0.4516129032258064
+medsiglip-448-v2,8,Cardiomegaly,0,svm_rbf_bal,0.4878048780487805
+medsiglip-448-v2,8,Cardiomegaly,1,qsvm_bal,0.4363636363636363
+medsiglip-448-v2,8,Cardiomegaly,1,svm_linear_bal,0.4247787610619469
+medsiglip-448-v2,8,Cardiomegaly,1,svm_rbf_bal,0.4380952380952381
+medsiglip-448-v2,8,Cardiomegaly,2,qsvm_bal,0.4511278195488721
+medsiglip-448-v2,8,Cardiomegaly,2,svm_linear_bal,0.4696969696969697
+medsiglip-448-v2,8,Cardiomegaly,2,svm_rbf_bal,0.4651162790697674
+medsiglip-448-v2,8,Cardiomegaly,3,qsvm_bal,0.4615384615384615
+medsiglip-448-v2,8,Cardiomegaly,3,svm_linear_bal,0.5210084033613446
+medsiglip-448-v2,8,Cardiomegaly,3,svm_rbf_bal,0.4590163934426229
+medsiglip-448-v2,8,Cardiomegaly,4,qsvm_bal,0.4496124031007752
+medsiglip-448-v2,8,Cardiomegaly,4,svm_linear_bal,0.4409448818897638
+medsiglip-448-v2,8,Cardiomegaly,4,svm_rbf_bal,0.4615384615384615
+medsiglip-448-v2,8,Cardiomegaly,5,qsvm_bal,0.4027777777777778
+medsiglip-448-v2,8,Cardiomegaly,5,svm_linear_bal,0.4671532846715328
+medsiglip-448-v2,8,Cardiomegaly,5,svm_rbf_bal,0.3943661971830985
+medsiglip-448-v2,8,Cardiomegaly,6,qsvm_bal,0.4525547445255474
+medsiglip-448-v2,8,Cardiomegaly,6,svm_linear_bal,0.4817518248175182
+medsiglip-448-v2,8,Cardiomegaly,6,svm_rbf_bal,0.4393939393939394
+medsiglip-448-v2,8,Cardiomegaly,7,qsvm_bal,0.4732824427480916
+medsiglip-448-v2,8,Cardiomegaly,7,svm_linear_bal,0.5441176470588235
+medsiglip-448-v2,8,Cardiomegaly,7,svm_rbf_bal,0.4511278195488721
+medsiglip-448-v2,8,Cardiomegaly,8,qsvm_bal,0.3928571428571428
+medsiglip-448-v2,8,Cardiomegaly,8,svm_linear_bal,0.4363636363636363
+medsiglip-448-v2,8,Cardiomegaly,8,svm_rbf_bal,0.4107142857142857
+medsiglip-448-v2,8,Cardiomegaly,9,qsvm_bal,0.4496124031007752
+medsiglip-448-v2,8,Cardiomegaly,9,svm_linear_bal,0.4806201550387597
+medsiglip-448-v2,8,Cardiomegaly,9,svm_rbf_bal,0.448
+medsiglip-448-v2,8,Lung Opacity,0,qsvm_bal,0.4459459459459459
+medsiglip-448-v2,8,Lung Opacity,0,svm_linear_bal,0.4812030075187969
+medsiglip-448-v2,8,Lung Opacity,0,svm_rbf_bal,0.4489795918367347
+medsiglip-448-v2,8,Lung Opacity,1,qsvm_bal,0.4492753623188406
+medsiglip-448-v2,8,Lung Opacity,1,svm_linear_bal,0.4558823529411764
+medsiglip-448-v2,8,Lung Opacity,1,svm_rbf_bal,0.460431654676259
+medsiglip-448-v2,8,Lung Opacity,2,qsvm_bal,0.5103448275862069
+medsiglip-448-v2,8,Lung Opacity,2,svm_linear_bal,0.5068493150684932
+medsiglip-448-v2,8,Lung Opacity,2,svm_rbf_bal,0.5294117647058824
+medsiglip-448-v2,8,Lung Opacity,3,qsvm_bal,0.5294117647058824
+medsiglip-448-v2,8,Lung Opacity,3,svm_linear_bal,0.5481481481481482
+medsiglip-448-v2,8,Lung Opacity,3,svm_rbf_bal,0.5217391304347826
+medsiglip-448-v2,8,Lung Opacity,4,qsvm_bal,0.4645161290322581
+medsiglip-448-v2,8,Lung Opacity,4,svm_linear_bal,0.4697986577181208
+medsiglip-448-v2,8,Lung Opacity,4,svm_rbf_bal,0.4743589743589743
+medsiglip-448-v2,8,Lung Opacity,5,qsvm_bal,0.5034965034965035
+medsiglip-448-v2,8,Lung Opacity,5,svm_linear_bal,0.5373134328358209
+medsiglip-448-v2,8,Lung Opacity,5,svm_rbf_bal,0.5103448275862069
+medsiglip-448-v2,8,Lung Opacity,6,qsvm_bal,0.4697986577181208
+medsiglip-448-v2,8,Lung Opacity,6,svm_linear_bal,0.4563758389261745
+medsiglip-448-v2,8,Lung Opacity,6,svm_rbf_bal,0.4774193548387097
+medsiglip-448-v2,8,Lung Opacity,7,qsvm_bal,0.4487179487179487
+medsiglip-448-v2,8,Lung Opacity,7,svm_linear_bal,0.4697986577181208
+medsiglip-448-v2,8,Lung Opacity,7,svm_rbf_bal,0.4266666666666667
+medsiglip-448-v2,8,Lung Opacity,8,qsvm_bal,0.4675324675324675
+medsiglip-448-v2,8,Lung Opacity,8,svm_linear_bal,0.4794520547945205
+medsiglip-448-v2,8,Lung Opacity,8,svm_rbf_bal,0.4503311258278146
+medsiglip-448-v2,8,Lung Opacity,9,qsvm_bal,0.4788732394366197
+medsiglip-448-v2,8,Lung Opacity,9,svm_linear_bal,0.463768115942029
+medsiglip-448-v2,8,Lung Opacity,9,svm_rbf_bal,0.5038167938931297
+medsiglip-448-v2,8,No Finding,0,qsvm_bal,0.73
+medsiglip-448-v2,8,No Finding,0,svm_linear_bal,0.7414634146341463
+medsiglip-448-v2,8,No Finding,0,svm_rbf_bal,0.72
+medsiglip-448-v2,8,No Finding,1,qsvm_bal,0.7307692307692307
+medsiglip-448-v2,8,No Finding,1,svm_linear_bal,0.7488151658767772
+medsiglip-448-v2,8,No Finding,1,svm_rbf_bal,0.7211538461538461
+medsiglip-448-v2,8,No Finding,2,qsvm_bal,0.7464114832535885
+medsiglip-448-v2,8,No Finding,2,svm_linear_bal,0.7373271889400922
+medsiglip-448-v2,8,No Finding,2,svm_rbf_bal,0.7378640776699029
+medsiglip-448-v2,8,No Finding,3,qsvm_bal,0.7342995169082126
+medsiglip-448-v2,8,No Finding,3,svm_linear_bal,0.7407407407407407
+medsiglip-448-v2,8,No Finding,3,svm_rbf_bal,0.7389162561576355
+medsiglip-448-v2,8,No Finding,4,qsvm_bal,0.75
+medsiglip-448-v2,8,No Finding,4,svm_linear_bal,0.7488151658767772
+medsiglip-448-v2,8,No Finding,4,svm_rbf_bal,0.7663551401869159
+medsiglip-448-v2,8,No Finding,5,qsvm_bal,0.7129629629629629
+medsiglip-448-v2,8,No Finding,5,svm_linear_bal,0.7255813953488373
+medsiglip-448-v2,8,No Finding,5,svm_rbf_bal,0.7162790697674418
+medsiglip-448-v2,8,No Finding,6,qsvm_bal,0.7333333333333333
+medsiglip-448-v2,8,No Finding,6,svm_linear_bal,0.7488151658767772
+medsiglip-448-v2,8,No Finding,6,svm_rbf_bal,0.7428571428571429
+medsiglip-448-v2,8,No Finding,7,qsvm_bal,0.7389162561576355
+medsiglip-448-v2,8,No Finding,7,svm_linear_bal,0.7596153846153846
+medsiglip-448-v2,8,No Finding,7,svm_rbf_bal,0.7439613526570048
+medsiglip-448-v2,8,No Finding,8,qsvm_bal,0.71
+medsiglip-448-v2,8,No Finding,8,svm_linear_bal,0.7246376811594203
+medsiglip-448-v2,8,No Finding,8,svm_rbf_bal,0.736318407960199
+medsiglip-448-v2,8,No Finding,9,qsvm_bal,0.7339449541284404
+medsiglip-448-v2,8,No Finding,9,svm_linear_bal,0.7330316742081447
+medsiglip-448-v2,8,No Finding,9,svm_rbf_bal,0.7373271889400922
+medsiglip-448-v2,8,Pleural Effusion,0,qsvm_bal,0.6296296296296297
+medsiglip-448-v2,8,Pleural Effusion,0,svm_linear_bal,0.6306306306306306
+medsiglip-448-v2,8,Pleural Effusion,0,svm_rbf_bal,0.6542056074766355
+medsiglip-448-v2,8,Pleural Effusion,1,qsvm_bal,0.6521739130434783
+medsiglip-448-v2,8,Pleural Effusion,1,svm_linear_bal,0.651685393258427
+medsiglip-448-v2,8,Pleural Effusion,1,svm_rbf_bal,0.6593406593406593
+medsiglip-448-v2,8,Pleural Effusion,2,qsvm_bal,0.6213592233009708
+medsiglip-448-v2,8,Pleural Effusion,2,svm_linear_bal,0.5769230769230769
+medsiglip-448-v2,8,Pleural Effusion,2,svm_rbf_bal,0.6407766990291263
+medsiglip-448-v2,8,Pleural Effusion,3,qsvm_bal,0.5882352941176471
+medsiglip-448-v2,8,Pleural Effusion,3,svm_linear_bal,0.6067415730337079
+medsiglip-448-v2,8,Pleural Effusion,3,svm_rbf_bal,0.5609756097560976
+medsiglip-448-v2,8,Pleural Effusion,4,qsvm_bal,0.6526315789473685
+medsiglip-448-v2,8,Pleural Effusion,4,svm_linear_bal,0.6458333333333334
+medsiglip-448-v2,8,Pleural Effusion,4,svm_rbf_bal,0.6595744680851063
+medsiglip-448-v2,8,Pleural Effusion,5,qsvm_bal,0.6730769230769231
+medsiglip-448-v2,8,Pleural Effusion,5,svm_linear_bal,0.7047619047619048
+medsiglip-448-v2,8,Pleural Effusion,5,svm_rbf_bal,0.7070707070707071
+medsiglip-448-v2,8,Pleural Effusion,6,qsvm_bal,0.6185567010309279
+medsiglip-448-v2,8,Pleural Effusion,6,svm_linear_bal,0.5979381443298969
+medsiglip-448-v2,8,Pleural Effusion,6,svm_rbf_bal,0.6021505376344086
+medsiglip-448-v2,8,Pleural Effusion,7,qsvm_bal,0.5862068965517241
+medsiglip-448-v2,8,Pleural Effusion,7,svm_linear_bal,0.5789473684210527
+medsiglip-448-v2,8,Pleural Effusion,7,svm_rbf_bal,0.584070796460177
+medsiglip-448-v2,8,Pleural Effusion,8,qsvm_bal,0.6153846153846154
+medsiglip-448-v2,8,Pleural Effusion,8,svm_linear_bal,0.5742574257425742
+medsiglip-448-v2,8,Pleural Effusion,8,svm_rbf_bal,0.6153846153846154
+medsiglip-448-v2,8,Pleural Effusion,9,qsvm_bal,0.5576923076923077
+medsiglip-448-v2,8,Pleural Effusion,9,svm_linear_bal,0.5714285714285714
+medsiglip-448-v2,8,Pleural Effusion,9,svm_rbf_bal,0.5686274509803921
+medsiglip-448-v2,8,Support Devices,0,qsvm_bal,0.6938775510204082
+medsiglip-448-v2,8,Support Devices,0,svm_linear_bal,0.7058823529411765
+medsiglip-448-v2,8,Support Devices,0,svm_rbf_bal,0.6862745098039216
+medsiglip-448-v2,8,Support Devices,1,qsvm_bal,0.6915887850467289
+medsiglip-448-v2,8,Support Devices,1,svm_linear_bal,0.6796116504854369
+medsiglip-448-v2,8,Support Devices,1,svm_rbf_bal,0.6857142857142857
+medsiglip-448-v2,8,Support Devices,2,qsvm_bal,0.7272727272727273
+medsiglip-448-v2,8,Support Devices,2,svm_linear_bal,0.7155963302752294
+medsiglip-448-v2,8,Support Devices,2,svm_rbf_bal,0.7037037037037037
+medsiglip-448-v2,8,Support Devices,3,qsvm_bal,0.6782608695652174
+medsiglip-448-v2,8,Support Devices,3,svm_linear_bal,0.6782608695652174
+medsiglip-448-v2,8,Support Devices,3,svm_rbf_bal,0.6666666666666666
+medsiglip-448-v2,8,Support Devices,4,qsvm_bal,0.6909090909090909
+medsiglip-448-v2,8,Support Devices,4,svm_linear_bal,0.6724137931034483
+medsiglip-448-v2,8,Support Devices,4,svm_rbf_bal,0.6846846846846847
+medsiglip-448-v2,8,Support Devices,5,qsvm_bal,0.7288135593220338
+medsiglip-448-v2,8,Support Devices,5,svm_linear_bal,0.7166666666666667
+medsiglip-448-v2,8,Support Devices,5,svm_rbf_bal,0.7130434782608696
+medsiglip-448-v2,8,Support Devices,6,qsvm_bal,0.7692307692307693
+medsiglip-448-v2,8,Support Devices,6,svm_linear_bal,0.7962962962962963
+medsiglip-448-v2,8,Support Devices,6,svm_rbf_bal,0.8
+medsiglip-448-v2,8,Support Devices,7,qsvm_bal,0.7192982456140351
+medsiglip-448-v2,8,Support Devices,7,svm_linear_bal,0.6942148760330579
+medsiglip-448-v2,8,Support Devices,7,svm_rbf_bal,0.7079646017699115
+medsiglip-448-v2,8,Support Devices,8,qsvm_bal,0.6611570247933884
+medsiglip-448-v2,8,Support Devices,8,svm_linear_bal,0.7
+medsiglip-448-v2,8,Support Devices,8,svm_rbf_bal,0.6666666666666666
+medsiglip-448-v2,8,Support Devices,9,qsvm_bal,0.7037037037037037
+medsiglip-448-v2,8,Support Devices,9,svm_linear_bal,0.7155963302752294
+medsiglip-448-v2,8,Support Devices,9,svm_rbf_bal,0.7037037037037037
+rad-dino,16,Atelectasis,0,qsvm_bal,0.3934426229508196
+rad-dino,16,Atelectasis,0,svm_linear_bal,0.3823529411764705
+rad-dino,16,Atelectasis,0,svm_rbf_bal,0.4031007751937984
+rad-dino,16,Atelectasis,1,qsvm_bal,0.3846153846153846
+rad-dino,16,Atelectasis,1,svm_linear_bal,0.348993288590604
+rad-dino,16,Atelectasis,1,svm_rbf_bal,0.3768115942028985
+rad-dino,16,Atelectasis,2,qsvm_bal,0.3759398496240601
+rad-dino,16,Atelectasis,2,svm_linear_bal,0.4341085271317829
+rad-dino,16,Atelectasis,2,svm_rbf_bal,0.3703703703703703
+rad-dino,16,Atelectasis,3,qsvm_bal,0.432
+rad-dino,16,Atelectasis,3,svm_linear_bal,0.4761904761904761
+rad-dino,16,Atelectasis,3,svm_rbf_bal,0.4375
+rad-dino,16,Atelectasis,4,qsvm_bal,0.496
+rad-dino,16,Atelectasis,4,svm_linear_bal,0.4680851063829787
+rad-dino,16,Atelectasis,4,svm_rbf_bal,0.5116279069767442
+rad-dino,16,Atelectasis,5,qsvm_bal,0.4571428571428571
+rad-dino,16,Atelectasis,5,svm_linear_bal,0.4516129032258064
+rad-dino,16,Atelectasis,5,svm_rbf_bal,0.4347826086956521
+rad-dino,16,Atelectasis,6,qsvm_bal,0.4126984126984127
+rad-dino,16,Atelectasis,6,svm_linear_bal,0.3943661971830985
+rad-dino,16,Atelectasis,6,svm_rbf_bal,0.4060150375939849
+rad-dino,16,Atelectasis,7,qsvm_bal,0.4122137404580153
+rad-dino,16,Atelectasis,7,svm_linear_bal,0.3823529411764705
+rad-dino,16,Atelectasis,7,svm_rbf_bal,0.4274809160305343
+rad-dino,16,Atelectasis,8,qsvm_bal,0.4961240310077519
+rad-dino,16,Atelectasis,8,svm_linear_bal,0.4511278195488721
+rad-dino,16,Atelectasis,8,svm_rbf_bal,0.4696969696969697
+rad-dino,16,Atelectasis,9,qsvm_bal,0.3252032520325203
+rad-dino,16,Atelectasis,9,svm_linear_bal,0.3428571428571428
+rad-dino,16,Atelectasis,9,svm_rbf_bal,0.3387096774193548
+rad-dino,16,Cardiomegaly,0,qsvm_bal,0.453125
+rad-dino,16,Cardiomegaly,0,svm_linear_bal,0.4615384615384615
+rad-dino,16,Cardiomegaly,0,svm_rbf_bal,0.4661654135338345
+rad-dino,16,Cardiomegaly,1,qsvm_bal,0.3970588235294117
+rad-dino,16,Cardiomegaly,1,svm_linear_bal,0.3815789473684211
+rad-dino,16,Cardiomegaly,1,svm_rbf_bal,0.3947368421052631
+rad-dino,16,Cardiomegaly,2,qsvm_bal,0.3064516129032258
+rad-dino,16,Cardiomegaly,2,svm_linear_bal,0.3676470588235294
+rad-dino,16,Cardiomegaly,2,svm_rbf_bal,0.328125
+rad-dino,16,Cardiomegaly,3,qsvm_bal,0.34375
+rad-dino,16,Cardiomegaly,3,svm_linear_bal,0.3537414965986394
+rad-dino,16,Cardiomegaly,3,svm_rbf_bal,0.3692307692307692
+rad-dino,16,Cardiomegaly,4,qsvm_bal,0.3779527559055118
+rad-dino,16,Cardiomegaly,4,svm_linear_bal,0.4117647058823529
+rad-dino,16,Cardiomegaly,4,svm_rbf_bal,0.3692307692307692
+rad-dino,16,Cardiomegaly,5,qsvm_bal,0.417910447761194
+rad-dino,16,Cardiomegaly,5,svm_linear_bal,0.4117647058823529
+rad-dino,16,Cardiomegaly,5,svm_rbf_bal,0.3829787234042553
+rad-dino,16,Cardiomegaly,6,qsvm_bal,0.4296296296296296
+rad-dino,16,Cardiomegaly,6,svm_linear_bal,0.4324324324324324
+rad-dino,16,Cardiomegaly,6,svm_rbf_bal,0.4397163120567376
+rad-dino,16,Cardiomegaly,7,qsvm_bal,0.4
+rad-dino,16,Cardiomegaly,7,svm_linear_bal,0.4161073825503356
+rad-dino,16,Cardiomegaly,7,svm_rbf_bal,0.3857142857142857
+rad-dino,16,Cardiomegaly,8,qsvm_bal,0.3865546218487395
+rad-dino,16,Cardiomegaly,8,svm_linear_bal,0.4055944055944055
+rad-dino,16,Cardiomegaly,8,svm_rbf_bal,0.3937007874015748
+rad-dino,16,Cardiomegaly,9,qsvm_bal,0.4964539007092198
+rad-dino,16,Cardiomegaly,9,svm_linear_bal,0.4697986577181208
+rad-dino,16,Cardiomegaly,9,svm_rbf_bal,0.4755244755244755
+rad-dino,16,Lung Opacity,0,qsvm_bal,0.3714285714285714
+rad-dino,16,Lung Opacity,0,svm_linear_bal,0.423841059602649
+rad-dino,16,Lung Opacity,0,svm_rbf_bal,0.3866666666666666
+rad-dino,16,Lung Opacity,1,qsvm_bal,0.3870967741935484
+rad-dino,16,Lung Opacity,1,svm_linear_bal,0.3973509933774834
+rad-dino,16,Lung Opacity,1,svm_rbf_bal,0.4025974025974026
+rad-dino,16,Lung Opacity,2,qsvm_bal,0.4545454545454545
+rad-dino,16,Lung Opacity,2,svm_linear_bal,0.4337349397590361
+rad-dino,16,Lung Opacity,2,svm_rbf_bal,0.4294478527607362
+rad-dino,16,Lung Opacity,3,qsvm_bal,0.4195804195804196
+rad-dino,16,Lung Opacity,3,svm_linear_bal,0.4528301886792453
+rad-dino,16,Lung Opacity,3,svm_rbf_bal,0.4353741496598639
+rad-dino,16,Lung Opacity,4,qsvm_bal,0.4180790960451977
+rad-dino,16,Lung Opacity,4,svm_linear_bal,0.4530386740331492
+rad-dino,16,Lung Opacity,4,svm_rbf_bal,0.4044943820224719
+rad-dino,16,Lung Opacity,5,qsvm_bal,0.4411764705882353
+rad-dino,16,Lung Opacity,5,svm_linear_bal,0.457516339869281
+rad-dino,16,Lung Opacity,5,svm_rbf_bal,0.4366197183098591
+rad-dino,16,Lung Opacity,6,qsvm_bal,0.4155844155844156
+rad-dino,16,Lung Opacity,6,svm_linear_bal,0.4327485380116959
+rad-dino,16,Lung Opacity,6,svm_rbf_bal,0.4235294117647059
+rad-dino,16,Lung Opacity,7,qsvm_bal,0.4615384615384615
+rad-dino,16,Lung Opacity,7,svm_linear_bal,0.4772727272727273
+rad-dino,16,Lung Opacity,7,svm_rbf_bal,0.4720496894409938
+rad-dino,16,Lung Opacity,8,qsvm_bal,0.3764705882352941
+rad-dino,16,Lung Opacity,8,svm_linear_bal,0.4320987654320987
+rad-dino,16,Lung Opacity,8,svm_rbf_bal,0.3932584269662921
+rad-dino,16,Lung Opacity,9,qsvm_bal,0.4366197183098591
+rad-dino,16,Lung Opacity,9,svm_linear_bal,0.4266666666666667
+rad-dino,16,Lung Opacity,9,svm_rbf_bal,0.4533333333333333
+rad-dino,16,No Finding,0,qsvm_bal,0.6834170854271356
+rad-dino,16,No Finding,0,svm_linear_bal,0.700507614213198
+rad-dino,16,No Finding,0,svm_rbf_bal,0.6733668341708543
+rad-dino,16,No Finding,1,qsvm_bal,0.7254901960784313
+rad-dino,16,No Finding,1,svm_linear_bal,0.7121951219512195
+rad-dino,16,No Finding,1,svm_rbf_bal,0.7317073170731707
+rad-dino,16,No Finding,2,qsvm_bal,0.7109004739336493
+rad-dino,16,No Finding,2,svm_linear_bal,0.6956521739130435
+rad-dino,16,No Finding,2,svm_rbf_bal,0.6985645933014354
+rad-dino,16,No Finding,3,qsvm_bal,0.6903553299492385
+rad-dino,16,No Finding,3,svm_linear_bal,0.6974358974358974
+rad-dino,16,No Finding,3,svm_rbf_bal,0.6965174129353234
+rad-dino,16,No Finding,4,qsvm_bal,0.6666666666666666
+rad-dino,16,No Finding,4,svm_linear_bal,0.6631578947368421
+rad-dino,16,No Finding,4,svm_rbf_bal,0.6772486772486772
+rad-dino,16,No Finding,5,qsvm_bal,0.6965174129353234
+rad-dino,16,No Finding,5,svm_linear_bal,0.6903553299492385
+rad-dino,16,No Finding,5,svm_rbf_bal,0.71
+rad-dino,16,No Finding,6,qsvm_bal,0.6759259259259259
+rad-dino,16,No Finding,6,svm_linear_bal,0.6919431279620853
+rad-dino,16,No Finding,6,svm_rbf_bal,0.6976744186046512
+rad-dino,16,No Finding,7,qsvm_bal,0.6976744186046512
+rad-dino,16,No Finding,7,svm_linear_bal,0.69
+rad-dino,16,No Finding,7,svm_rbf_bal,0.676056338028169
+rad-dino,16,No Finding,8,qsvm_bal,0.7437185929648241
+rad-dino,16,No Finding,8,svm_linear_bal,0.7115384615384616
+rad-dino,16,No Finding,8,svm_rbf_bal,0.736318407960199
+rad-dino,16,No Finding,9,qsvm_bal,0.6984126984126984
+rad-dino,16,No Finding,9,svm_linear_bal,0.6881720430107527
+rad-dino,16,No Finding,9,svm_rbf_bal,0.7096774193548387
+rad-dino,16,Pleural Effusion,0,qsvm_bal,0.5045045045045045
+rad-dino,16,Pleural Effusion,0,svm_linear_bal,0.4881889763779528
+rad-dino,16,Pleural Effusion,0,svm_rbf_bal,0.4958677685950413
+rad-dino,16,Pleural Effusion,1,qsvm_bal,0.4915254237288136
+rad-dino,16,Pleural Effusion,1,svm_linear_bal,0.4761904761904761
+rad-dino,16,Pleural Effusion,1,svm_rbf_bal,0.4677419354838709
+rad-dino,16,Pleural Effusion,2,qsvm_bal,0.4521739130434782
+rad-dino,16,Pleural Effusion,2,svm_linear_bal,0.4590163934426229
+rad-dino,16,Pleural Effusion,2,svm_rbf_bal,0.4666666666666667
+rad-dino,16,Pleural Effusion,3,qsvm_bal,0.5242718446601942
+rad-dino,16,Pleural Effusion,3,svm_linear_bal,0.4521739130434782
+rad-dino,16,Pleural Effusion,3,svm_rbf_bal,0.5523809523809524
+rad-dino,16,Pleural Effusion,4,qsvm_bal,0.5
+rad-dino,16,Pleural Effusion,4,svm_linear_bal,0.5037037037037037
+rad-dino,16,Pleural Effusion,4,svm_rbf_bal,0.5072463768115942
+rad-dino,16,Pleural Effusion,5,qsvm_bal,0.5426356589147286
+rad-dino,16,Pleural Effusion,5,svm_linear_bal,0.5151515151515151
+rad-dino,16,Pleural Effusion,5,svm_rbf_bal,0.549618320610687
+rad-dino,16,Pleural Effusion,6,qsvm_bal,0.4869565217391304
+rad-dino,16,Pleural Effusion,6,svm_linear_bal,0.5203252032520326
+rad-dino,16,Pleural Effusion,6,svm_rbf_bal,0.5333333333333333
+rad-dino,16,Pleural Effusion,7,qsvm_bal,0.5
+rad-dino,16,Pleural Effusion,7,svm_linear_bal,0.4812030075187969
+rad-dino,16,Pleural Effusion,7,svm_rbf_bal,0.5303030303030303
+rad-dino,16,Pleural Effusion,8,qsvm_bal,0.495575221238938
+rad-dino,16,Pleural Effusion,8,svm_linear_bal,0.4776119402985074
+rad-dino,16,Pleural Effusion,8,svm_rbf_bal,0.5081967213114754
+rad-dino,16,Pleural Effusion,9,qsvm_bal,0.460431654676259
+rad-dino,16,Pleural Effusion,9,svm_linear_bal,0.4696969696969697
+rad-dino,16,Pleural Effusion,9,svm_rbf_bal,0.4671532846715328
+rad-dino,16,Support Devices,0,qsvm_bal,0.5378151260504201
+rad-dino,16,Support Devices,0,svm_linear_bal,0.4806201550387597
+rad-dino,16,Support Devices,0,svm_rbf_bal,0.5333333333333333
+rad-dino,16,Support Devices,1,qsvm_bal,0.5255474452554745
+rad-dino,16,Support Devices,1,svm_linear_bal,0.4967320261437908
+rad-dino,16,Support Devices,1,svm_rbf_bal,0.524822695035461
+rad-dino,16,Support Devices,2,qsvm_bal,0.5454545454545454
+rad-dino,16,Support Devices,2,svm_linear_bal,0.5035971223021583
+rad-dino,16,Support Devices,2,svm_rbf_bal,0.5942028985507246
+rad-dino,16,Support Devices,3,qsvm_bal,0.5271317829457365
+rad-dino,16,Support Devices,3,svm_linear_bal,0.5112781954887218
+rad-dino,16,Support Devices,3,svm_rbf_bal,0.5190839694656488
+rad-dino,16,Support Devices,4,qsvm_bal,0.5925925925925926
+rad-dino,16,Support Devices,4,svm_linear_bal,0.5179856115107914
+rad-dino,16,Support Devices,4,svm_rbf_bal,0.583941605839416
+rad-dino,16,Support Devices,5,qsvm_bal,0.6046511627906976
+rad-dino,16,Support Devices,5,svm_linear_bal,0.6015037593984962
+rad-dino,16,Support Devices,5,svm_rbf_bal,0.5801526717557252
+rad-dino,16,Support Devices,6,qsvm_bal,0.624113475177305
+rad-dino,16,Support Devices,6,svm_linear_bal,0.5866666666666667
+rad-dino,16,Support Devices,6,svm_rbf_bal,0.6153846153846154
+rad-dino,16,Support Devices,7,qsvm_bal,0.5217391304347826
+rad-dino,16,Support Devices,7,svm_linear_bal,0.4755244755244755
+rad-dino,16,Support Devices,7,svm_rbf_bal,0.5070422535211268
+rad-dino,16,Support Devices,8,qsvm_bal,0.5416666666666666
+rad-dino,16,Support Devices,8,svm_linear_bal,0.524390243902439
+rad-dino,16,Support Devices,8,svm_rbf_bal,0.5540540540540541
+rad-dino,16,Support Devices,9,qsvm_bal,0.5492957746478874
+rad-dino,16,Support Devices,9,svm_linear_bal,0.4507042253521127
+rad-dino,16,Support Devices,9,svm_rbf_bal,0.5540540540540541
+rad-dino,4,Atelectasis,0,qsvm_bal,0.3396226415094339
+rad-dino,4,Atelectasis,0,svm_linear_bal,0.3170731707317073
+rad-dino,4,Atelectasis,0,svm_rbf_bal,0.3178807947019867
+rad-dino,4,Atelectasis,1,qsvm_bal,0.3313609467455621
+rad-dino,4,Atelectasis,1,svm_linear_bal,0.3272727272727272
+rad-dino,4,Atelectasis,1,svm_rbf_bal,0.326797385620915
+rad-dino,4,Atelectasis,2,qsvm_bal,0.3698630136986301
+rad-dino,4,Atelectasis,2,svm_linear_bal,0.3378378378378378
+rad-dino,4,Atelectasis,2,svm_rbf_bal,0.36
+rad-dino,4,Atelectasis,3,qsvm_bal,0.380281690140845
+rad-dino,4,Atelectasis,3,svm_linear_bal,0.417910447761194
+rad-dino,4,Atelectasis,3,svm_rbf_bal,0.4057971014492754
+rad-dino,4,Atelectasis,4,qsvm_bal,0.4
+rad-dino,4,Atelectasis,4,svm_linear_bal,0.3878787878787879
+rad-dino,4,Atelectasis,4,svm_rbf_bal,0.4093567251461988
+rad-dino,4,Atelectasis,5,qsvm_bal,0.3676470588235294
+rad-dino,4,Atelectasis,5,svm_linear_bal,0.3555555555555555
+rad-dino,4,Atelectasis,5,svm_rbf_bal,0.3623188405797101
+rad-dino,4,Atelectasis,6,qsvm_bal,0.3668639053254438
+rad-dino,4,Atelectasis,6,svm_linear_bal,0.3452380952380952
+rad-dino,4,Atelectasis,6,svm_rbf_bal,0.3571428571428571
+rad-dino,4,Atelectasis,7,qsvm_bal,0.389937106918239
+rad-dino,4,Atelectasis,7,svm_linear_bal,0.3648648648648648
+rad-dino,4,Atelectasis,7,svm_rbf_bal,0.3821656050955414
+rad-dino,4,Atelectasis,8,qsvm_bal,0.3870967741935484
+rad-dino,4,Atelectasis,8,svm_linear_bal,0.3947368421052631
+rad-dino,4,Atelectasis,8,svm_rbf_bal,0.3870967741935484
+rad-dino,4,Atelectasis,9,qsvm_bal,0.3333333333333333
+rad-dino,4,Atelectasis,9,svm_linear_bal,0.3310344827586207
+rad-dino,4,Atelectasis,9,svm_rbf_bal,0.3120567375886525
+rad-dino,4,Cardiomegaly,0,qsvm_bal,0.3891891891891892
+rad-dino,4,Cardiomegaly,0,svm_linear_bal,0.375
+rad-dino,4,Cardiomegaly,0,svm_rbf_bal,0.3976608187134502
+rad-dino,4,Cardiomegaly,1,qsvm_bal,0.3396226415094339
+rad-dino,4,Cardiomegaly,1,svm_linear_bal,0.3417721518987341
+rad-dino,4,Cardiomegaly,1,svm_rbf_bal,0.3483870967741935
+rad-dino,4,Cardiomegaly,2,qsvm_bal,0.3615819209039548
+rad-dino,4,Cardiomegaly,2,svm_linear_bal,0.3592814371257485
+rad-dino,4,Cardiomegaly,2,svm_rbf_bal,0.3625730994152046
+rad-dino,4,Cardiomegaly,3,qsvm_bal,0.3736263736263736
+rad-dino,4,Cardiomegaly,3,svm_linear_bal,0.3803680981595092
+rad-dino,4,Cardiomegaly,3,svm_rbf_bal,0.3820224719101123
+rad-dino,4,Cardiomegaly,4,qsvm_bal,0.3289473684210526
+rad-dino,4,Cardiomegaly,4,svm_linear_bal,0.3670886075949367
+rad-dino,4,Cardiomegaly,4,svm_rbf_bal,0.3376623376623376
+rad-dino,4,Cardiomegaly,5,qsvm_bal,0.3798882681564245
+rad-dino,4,Cardiomegaly,5,svm_linear_bal,0.4049079754601227
+rad-dino,4,Cardiomegaly,5,svm_rbf_bal,0.388235294117647
+rad-dino,4,Cardiomegaly,6,qsvm_bal,0.4023668639053254
+rad-dino,4,Cardiomegaly,6,svm_linear_bal,0.4024390243902439
+rad-dino,4,Cardiomegaly,6,svm_rbf_bal,0.3952095808383233
+rad-dino,4,Cardiomegaly,7,qsvm_bal,0.4150943396226415
+rad-dino,4,Cardiomegaly,7,svm_linear_bal,0.4025157232704403
+rad-dino,4,Cardiomegaly,7,svm_rbf_bal,0.4342105263157895
+rad-dino,4,Cardiomegaly,8,qsvm_bal,0.3380281690140845
+rad-dino,4,Cardiomegaly,8,svm_linear_bal,0.3529411764705882
+rad-dino,4,Cardiomegaly,8,svm_rbf_bal,0.3733333333333333
+rad-dino,4,Cardiomegaly,9,qsvm_bal,0.4588235294117647
+rad-dino,4,Cardiomegaly,9,svm_linear_bal,0.4417177914110429
+rad-dino,4,Cardiomegaly,9,svm_rbf_bal,0.4561403508771929
+rad-dino,4,Lung Opacity,0,qsvm_bal,0.369047619047619
+rad-dino,4,Lung Opacity,0,svm_linear_bal,0.3793103448275862
+rad-dino,4,Lung Opacity,0,svm_rbf_bal,0.3850931677018633
+rad-dino,4,Lung Opacity,1,qsvm_bal,0.3715846994535519
+rad-dino,4,Lung Opacity,1,svm_linear_bal,0.3910614525139664
+rad-dino,4,Lung Opacity,1,svm_rbf_bal,0.3825136612021858
+rad-dino,4,Lung Opacity,2,qsvm_bal,0.4408602150537634
+rad-dino,4,Lung Opacity,2,svm_linear_bal,0.4318181818181818
+rad-dino,4,Lung Opacity,2,svm_rbf_bal,0.4555555555555555
+rad-dino,4,Lung Opacity,3,qsvm_bal,0.4393063583815029
+rad-dino,4,Lung Opacity,3,svm_linear_bal,0.4142011834319526
+rad-dino,4,Lung Opacity,3,svm_rbf_bal,0.4342857142857143
+rad-dino,4,Lung Opacity,4,qsvm_bal,0.4676616915422885
+rad-dino,4,Lung Opacity,4,svm_linear_bal,0.4565217391304347
+rad-dino,4,Lung Opacity,4,svm_rbf_bal,0.4536082474226804
+rad-dino,4,Lung Opacity,5,qsvm_bal,0.484472049689441
+rad-dino,4,Lung Opacity,5,svm_linear_bal,0.4635761589403973
+rad-dino,4,Lung Opacity,5,svm_rbf_bal,0.4691358024691358
+rad-dino,4,Lung Opacity,6,qsvm_bal,0.4245810055865922
+rad-dino,4,Lung Opacity,6,svm_linear_bal,0.4269662921348314
+rad-dino,4,Lung Opacity,6,svm_rbf_bal,0.4395604395604395
+rad-dino,4,Lung Opacity,7,qsvm_bal,0.4597701149425287
+rad-dino,4,Lung Opacity,7,svm_linear_bal,0.4556962025316455
+rad-dino,4,Lung Opacity,7,svm_rbf_bal,0.4727272727272727
+rad-dino,4,Lung Opacity,8,qsvm_bal,0.4171122994652406
+rad-dino,4,Lung Opacity,8,svm_linear_bal,0.4065934065934066
+rad-dino,4,Lung Opacity,8,svm_rbf_bal,0.4145077720207253
+rad-dino,4,Lung Opacity,9,qsvm_bal,0.3670886075949367
+rad-dino,4,Lung Opacity,9,svm_linear_bal,0.3837209302325581
+rad-dino,4,Lung Opacity,9,svm_rbf_bal,0.3660130718954248
+rad-dino,4,No Finding,0,qsvm_bal,0.6354166666666666
+rad-dino,4,No Finding,0,svm_linear_bal,0.6470588235294118
+rad-dino,4,No Finding,0,svm_rbf_bal,0.6464646464646465
+rad-dino,4,No Finding,1,qsvm_bal,0.7236180904522613
+rad-dino,4,No Finding,1,svm_linear_bal,0.7135678391959799
+rad-dino,4,No Finding,1,svm_rbf_bal,0.7272727272727273
+rad-dino,4,No Finding,2,qsvm_bal,0.6732673267326733
+rad-dino,4,No Finding,2,svm_linear_bal,0.66
+rad-dino,4,No Finding,2,svm_rbf_bal,0.6764705882352942
+rad-dino,4,No Finding,3,qsvm_bal,0.7142857142857143
+rad-dino,4,No Finding,3,svm_linear_bal,0.7096774193548387
+rad-dino,4,No Finding,3,svm_rbf_bal,0.7120418848167539
+rad-dino,4,No Finding,4,qsvm_bal,0.6521739130434783
+rad-dino,4,No Finding,4,svm_linear_bal,0.6813186813186813
+rad-dino,4,No Finding,4,svm_rbf_bal,0.6810810810810811
+rad-dino,4,No Finding,5,qsvm_bal,0.6565656565656566
+rad-dino,4,No Finding,5,svm_linear_bal,0.6701030927835051
+rad-dino,4,No Finding,5,svm_rbf_bal,0.6700507614213198
+rad-dino,4,No Finding,6,qsvm_bal,0.6886792452830188
+rad-dino,4,No Finding,6,svm_linear_bal,0.6634615384615384
+rad-dino,4,No Finding,6,svm_rbf_bal,0.6859903381642513
+rad-dino,4,No Finding,7,qsvm_bal,0.6826923076923077
+rad-dino,4,No Finding,7,svm_linear_bal,0.6732673267326733
+rad-dino,4,No Finding,7,svm_rbf_bal,0.6851851851851852
+rad-dino,4,No Finding,8,qsvm_bal,0.6934673366834171
+rad-dino,4,No Finding,8,svm_linear_bal,0.696969696969697
+rad-dino,4,No Finding,8,svm_rbf_bal,0.7058823529411765
+rad-dino,4,No Finding,9,qsvm_bal,0.6333333333333333
+rad-dino,4,No Finding,9,svm_linear_bal,0.6378378378378379
+rad-dino,4,No Finding,9,svm_rbf_bal,0.6292134831460674
+rad-dino,4,Pleural Effusion,0,qsvm_bal,0.4680851063829787
+rad-dino,4,Pleural Effusion,0,svm_linear_bal,0.4817518248175182
+rad-dino,4,Pleural Effusion,0,svm_rbf_bal,0.4680851063829787
+rad-dino,4,Pleural Effusion,1,qsvm_bal,0.4129032258064516
+rad-dino,4,Pleural Effusion,1,svm_linear_bal,0.3790849673202614
+rad-dino,4,Pleural Effusion,1,svm_rbf_bal,0.4155844155844156
+rad-dino,4,Pleural Effusion,2,qsvm_bal,0.3926380368098159
+rad-dino,4,Pleural Effusion,2,svm_linear_bal,0.4133333333333333
+rad-dino,4,Pleural Effusion,2,svm_rbf_bal,0.4025974025974026
+rad-dino,4,Pleural Effusion,3,qsvm_bal,0.4347826086956521
+rad-dino,4,Pleural Effusion,3,svm_linear_bal,0.4251968503937008
+rad-dino,4,Pleural Effusion,3,svm_rbf_bal,0.4153846153846154
+rad-dino,4,Pleural Effusion,4,qsvm_bal,0.425
+rad-dino,4,Pleural Effusion,4,svm_linear_bal,0.4520547945205479
+rad-dino,4,Pleural Effusion,4,svm_rbf_bal,0.4276729559748428
+rad-dino,4,Pleural Effusion,5,qsvm_bal,0.4822695035460992
+rad-dino,4,Pleural Effusion,5,svm_linear_bal,0.5037037037037037
+rad-dino,4,Pleural Effusion,5,svm_rbf_bal,0.4657534246575342
+rad-dino,4,Pleural Effusion,6,qsvm_bal,0.48
+rad-dino,4,Pleural Effusion,6,svm_linear_bal,0.492063492063492
+rad-dino,4,Pleural Effusion,6,svm_rbf_bal,0.4918032786885246
+rad-dino,4,Pleural Effusion,7,qsvm_bal,0.4592592592592592
+rad-dino,4,Pleural Effusion,7,svm_linear_bal,0.4153846153846154
+rad-dino,4,Pleural Effusion,7,svm_rbf_bal,0.4705882352941176
+rad-dino,4,Pleural Effusion,8,qsvm_bal,0.423841059602649
+rad-dino,4,Pleural Effusion,8,svm_linear_bal,0.4295302013422818
+rad-dino,4,Pleural Effusion,8,svm_rbf_bal,0.4324324324324324
+rad-dino,4,Pleural Effusion,9,qsvm_bal,0.4276729559748428
+rad-dino,4,Pleural Effusion,9,svm_linear_bal,0.4055944055944055
+rad-dino,4,Pleural Effusion,9,svm_rbf_bal,0.4177215189873418
+rad-dino,4,Support Devices,0,qsvm_bal,0.4492753623188406
+rad-dino,4,Support Devices,0,svm_linear_bal,0.4615384615384615
+rad-dino,4,Support Devices,0,svm_rbf_bal,0.4477611940298507
+rad-dino,4,Support Devices,1,qsvm_bal,0.4545454545454545
+rad-dino,4,Support Devices,1,svm_linear_bal,0.4387096774193548
+rad-dino,4,Support Devices,1,svm_rbf_bal,0.4489795918367347
+rad-dino,4,Support Devices,2,qsvm_bal,0.4897959183673469
+rad-dino,4,Support Devices,2,svm_linear_bal,0.4929577464788732
+rad-dino,4,Support Devices,2,svm_rbf_bal,0.5
+rad-dino,4,Support Devices,3,qsvm_bal,0.5223880597014925
+rad-dino,4,Support Devices,3,svm_linear_bal,0.5112781954887218
+rad-dino,4,Support Devices,3,svm_rbf_bal,0.5185185185185185
+rad-dino,4,Support Devices,4,qsvm_bal,0.4832214765100671
+rad-dino,4,Support Devices,4,svm_linear_bal,0.4370860927152318
+rad-dino,4,Support Devices,4,svm_rbf_bal,0.5035971223021583
+rad-dino,4,Support Devices,5,qsvm_bal,0.5815602836879432
+rad-dino,4,Support Devices,5,svm_linear_bal,0.5925925925925926
+rad-dino,4,Support Devices,5,svm_rbf_bal,0.5899280575539568
+rad-dino,4,Support Devices,6,qsvm_bal,0.5534591194968553
+rad-dino,4,Support Devices,6,svm_linear_bal,0.5359477124183006
+rad-dino,4,Support Devices,6,svm_rbf_bal,0.569620253164557
+rad-dino,4,Support Devices,7,qsvm_bal,0.4864864864864865
+rad-dino,4,Support Devices,7,svm_linear_bal,0.5
+rad-dino,4,Support Devices,7,svm_rbf_bal,0.4897959183673469
+rad-dino,4,Support Devices,8,qsvm_bal,0.4875
+rad-dino,4,Support Devices,8,svm_linear_bal,0.5030674846625767
+rad-dino,4,Support Devices,8,svm_rbf_bal,0.5161290322580645
+rad-dino,4,Support Devices,9,qsvm_bal,0.4875
+rad-dino,4,Support Devices,9,svm_linear_bal,0.4429530201342282
+rad-dino,4,Support Devices,9,svm_rbf_bal,0.527027027027027
+rad-dino,8,Atelectasis,0,qsvm_bal,0.380281690140845
+rad-dino,8,Atelectasis,0,svm_linear_bal,0.3333333333333333
+rad-dino,8,Atelectasis,0,svm_rbf_bal,0.3428571428571428
+rad-dino,8,Atelectasis,1,qsvm_bal,0.3943661971830985
+rad-dino,8,Atelectasis,1,svm_linear_bal,0.3809523809523809
+rad-dino,8,Atelectasis,1,svm_rbf_bal,0.3714285714285714
+rad-dino,8,Atelectasis,2,qsvm_bal,0.3857142857142857
+rad-dino,8,Atelectasis,2,svm_linear_bal,0.3888888888888889
+rad-dino,8,Atelectasis,2,svm_rbf_bal,0.3884892086330935
+rad-dino,8,Atelectasis,3,qsvm_bal,0.4285714285714285
+rad-dino,8,Atelectasis,3,svm_linear_bal,0.4603174603174603
+rad-dino,8,Atelectasis,3,svm_rbf_bal,0.4426229508196721
+rad-dino,8,Atelectasis,4,qsvm_bal,0.4594594594594595
+rad-dino,8,Atelectasis,4,svm_linear_bal,0.4324324324324324
+rad-dino,8,Atelectasis,4,svm_rbf_bal,0.460431654676259
+rad-dino,8,Atelectasis,5,qsvm_bal,0.4117647058823529
+rad-dino,8,Atelectasis,5,svm_linear_bal,0.391304347826087
+rad-dino,8,Atelectasis,5,svm_rbf_bal,0.4060150375939849
+rad-dino,8,Atelectasis,6,qsvm_bal,0.4084507042253521
+rad-dino,8,Atelectasis,6,svm_linear_bal,0.3660130718954248
+rad-dino,8,Atelectasis,6,svm_rbf_bal,0.391304347826087
+rad-dino,8,Atelectasis,7,qsvm_bal,0.4
+rad-dino,8,Atelectasis,7,svm_linear_bal,0.3673469387755102
+rad-dino,8,Atelectasis,7,svm_rbf_bal,0.4028776978417266
+rad-dino,8,Atelectasis,8,qsvm_bal,0.4161073825503356
+rad-dino,8,Atelectasis,8,svm_linear_bal,0.3947368421052631
+rad-dino,8,Atelectasis,8,svm_rbf_bal,0.423841059602649
+rad-dino,8,Atelectasis,9,qsvm_bal,0.3221476510067114
+rad-dino,8,Atelectasis,9,svm_linear_bal,0.3443708609271523
+rad-dino,8,Atelectasis,9,svm_rbf_bal,0.3172413793103448
+rad-dino,8,Cardiomegaly,0,qsvm_bal,0.4266666666666667
+rad-dino,8,Cardiomegaly,0,svm_linear_bal,0.4050632911392405
+rad-dino,8,Cardiomegaly,0,svm_rbf_bal,0.4133333333333333
+rad-dino,8,Cardiomegaly,1,qsvm_bal,0.389937106918239
+rad-dino,8,Cardiomegaly,1,svm_linear_bal,0.3636363636363636
+rad-dino,8,Cardiomegaly,1,svm_rbf_bal,0.3703703703703703
+rad-dino,8,Cardiomegaly,2,qsvm_bal,0.3291139240506329
+rad-dino,8,Cardiomegaly,2,svm_linear_bal,0.3614457831325301
+rad-dino,8,Cardiomegaly,2,svm_rbf_bal,0.3129251700680272
+rad-dino,8,Cardiomegaly,3,qsvm_bal,0.3809523809523809
+rad-dino,8,Cardiomegaly,3,svm_linear_bal,0.3670886075949367
+rad-dino,8,Cardiomegaly,3,svm_rbf_bal,0.3862068965517241
+rad-dino,8,Cardiomegaly,4,qsvm_bal,0.358974358974359
+rad-dino,8,Cardiomegaly,4,svm_linear_bal,0.3821656050955414
+rad-dino,8,Cardiomegaly,4,svm_rbf_bal,0.3741935483870968
+rad-dino,8,Cardiomegaly,5,qsvm_bal,0.4102564102564102
+rad-dino,8,Cardiomegaly,5,svm_linear_bal,0.4026845637583892
+rad-dino,8,Cardiomegaly,5,svm_rbf_bal,0.4155844155844156
+rad-dino,8,Cardiomegaly,6,qsvm_bal,0.4203821656050955
+rad-dino,8,Cardiomegaly,6,svm_linear_bal,0.4121212121212121
+rad-dino,8,Cardiomegaly,6,svm_rbf_bal,0.3974358974358974
+rad-dino,8,Cardiomegaly,7,qsvm_bal,0.4210526315789473
+rad-dino,8,Cardiomegaly,7,svm_linear_bal,0.4230769230769231
+rad-dino,8,Cardiomegaly,7,svm_rbf_bal,0.4155844155844156
+rad-dino,8,Cardiomegaly,8,qsvm_bal,0.3724137931034483
+rad-dino,8,Cardiomegaly,8,svm_linear_bal,0.36
+rad-dino,8,Cardiomegaly,8,svm_rbf_bal,0.3888888888888889
+rad-dino,8,Cardiomegaly,9,qsvm_bal,0.4276729559748428
+rad-dino,8,Cardiomegaly,9,svm_linear_bal,0.4472049689440994
+rad-dino,8,Cardiomegaly,9,svm_rbf_bal,0.4358974358974359
+rad-dino,8,Lung Opacity,0,qsvm_bal,0.4025157232704403
+rad-dino,8,Lung Opacity,0,svm_linear_bal,0.3821656050955414
+rad-dino,8,Lung Opacity,0,svm_rbf_bal,0.3821656050955414
+rad-dino,8,Lung Opacity,1,qsvm_bal,0.3516483516483517
+rad-dino,8,Lung Opacity,1,svm_linear_bal,0.3756906077348066
+rad-dino,8,Lung Opacity,1,svm_rbf_bal,0.3636363636363636
+rad-dino,8,Lung Opacity,2,qsvm_bal,0.4269662921348314
+rad-dino,8,Lung Opacity,2,svm_linear_bal,0.4117647058823529
+rad-dino,8,Lung Opacity,2,svm_rbf_bal,0.4367816091954023
+rad-dino,8,Lung Opacity,3,qsvm_bal,0.4216867469879518
+rad-dino,8,Lung Opacity,3,svm_linear_bal,0.4311377245508982
+rad-dino,8,Lung Opacity,3,svm_rbf_bal,0.4268292682926829
+rad-dino,8,Lung Opacity,4,qsvm_bal,0.4536082474226804
+rad-dino,8,Lung Opacity,4,svm_linear_bal,0.4361702127659574
+rad-dino,8,Lung Opacity,4,svm_rbf_bal,0.4607329842931937
+rad-dino,8,Lung Opacity,5,qsvm_bal,0.4487179487179487
+rad-dino,8,Lung Opacity,5,svm_linear_bal,0.4720496894409938
+rad-dino,8,Lung Opacity,5,svm_rbf_bal,0.4489795918367347
+rad-dino,8,Lung Opacity,6,qsvm_bal,0.4285714285714285
+rad-dino,8,Lung Opacity,6,svm_linear_bal,0.4134078212290503
+rad-dino,8,Lung Opacity,6,svm_rbf_bal,0.425287356321839
+rad-dino,8,Lung Opacity,7,qsvm_bal,0.4705882352941176
+rad-dino,8,Lung Opacity,7,svm_linear_bal,0.4705882352941176
+rad-dino,8,Lung Opacity,7,svm_rbf_bal,0.4705882352941176
+rad-dino,8,Lung Opacity,8,qsvm_bal,0.4111111111111111
+rad-dino,8,Lung Opacity,8,svm_linear_bal,0.4088397790055249
+rad-dino,8,Lung Opacity,8,svm_rbf_bal,0.4043715846994535
+rad-dino,8,Lung Opacity,9,qsvm_bal,0.3945578231292517
+rad-dino,8,Lung Opacity,9,svm_linear_bal,0.4067796610169492
+rad-dino,8,Lung Opacity,9,svm_rbf_bal,0.3892617449664429
+rad-dino,8,No Finding,0,qsvm_bal,0.6534653465346535
+rad-dino,8,No Finding,0,svm_linear_bal,0.6567164179104478
+rad-dino,8,No Finding,0,svm_rbf_bal,0.6237623762376238
+rad-dino,8,No Finding,1,qsvm_bal,0.7254901960784313
+rad-dino,8,No Finding,1,svm_linear_bal,0.7121951219512195
+rad-dino,8,No Finding,1,svm_rbf_bal,0.7093596059113301
+rad-dino,8,No Finding,2,qsvm_bal,0.6532663316582915
+rad-dino,8,No Finding,2,svm_linear_bal,0.6568627450980392
+rad-dino,8,No Finding,2,svm_rbf_bal,0.6567164179104478
+rad-dino,8,No Finding,3,qsvm_bal,0.7052631578947368
+rad-dino,8,No Finding,3,svm_linear_bal,0.7263157894736842
+rad-dino,8,No Finding,3,svm_rbf_bal,0.711340206185567
+rad-dino,8,No Finding,4,qsvm_bal,0.6844919786096256
+rad-dino,8,No Finding,4,svm_linear_bal,0.6739130434782609
+rad-dino,8,No Finding,4,svm_rbf_bal,0.6918918918918919
+rad-dino,8,No Finding,5,qsvm_bal,0.6903553299492385
+rad-dino,8,No Finding,5,svm_linear_bal,0.6865671641791045
+rad-dino,8,No Finding,5,svm_rbf_bal,0.7156862745098039
+rad-dino,8,No Finding,6,qsvm_bal,0.6854460093896714
+rad-dino,8,No Finding,6,svm_linear_bal,0.6826923076923077
+rad-dino,8,No Finding,6,svm_rbf_bal,0.7014218009478673
+rad-dino,8,No Finding,7,qsvm_bal,0.660377358490566
+rad-dino,8,No Finding,7,svm_linear_bal,0.6666666666666666
+rad-dino,8,No Finding,7,svm_rbf_bal,0.6602870813397129
+rad-dino,8,No Finding,8,qsvm_bal,0.6896551724137931
+rad-dino,8,No Finding,8,svm_linear_bal,0.6834170854271356
+rad-dino,8,No Finding,8,svm_rbf_bal,0.7
+rad-dino,8,No Finding,9,qsvm_bal,0.6737967914438503
+rad-dino,8,No Finding,9,svm_linear_bal,0.6631578947368421
+rad-dino,8,No Finding,9,svm_rbf_bal,0.6666666666666666
+rad-dino,8,Pleural Effusion,0,qsvm_bal,0.4881889763779528
+rad-dino,8,Pleural Effusion,0,svm_linear_bal,0.4776119402985074
+rad-dino,8,Pleural Effusion,0,svm_rbf_bal,0.5039370078740157
+rad-dino,8,Pleural Effusion,1,qsvm_bal,0.4225352112676056
+rad-dino,8,Pleural Effusion,1,svm_linear_bal,0.437956204379562
+rad-dino,8,Pleural Effusion,1,svm_rbf_bal,0.4195804195804196
+rad-dino,8,Pleural Effusion,2,qsvm_bal,0.4615384615384615
+rad-dino,8,Pleural Effusion,2,svm_linear_bal,0.4427480916030534
+rad-dino,8,Pleural Effusion,2,svm_rbf_bal,0.4341085271317829
+rad-dino,8,Pleural Effusion,3,qsvm_bal,0.4873949579831932
+rad-dino,8,Pleural Effusion,3,svm_linear_bal,0.4552845528455284
+rad-dino,8,Pleural Effusion,3,svm_rbf_bal,0.5172413793103449
+rad-dino,8,Pleural Effusion,4,qsvm_bal,0.4429530201342282
+rad-dino,8,Pleural Effusion,4,svm_linear_bal,0.4489795918367347
+rad-dino,8,Pleural Effusion,4,svm_rbf_bal,0.4413793103448276
+rad-dino,8,Pleural Effusion,5,qsvm_bal,0.4927536231884058
+rad-dino,8,Pleural Effusion,5,svm_linear_bal,0.5185185185185185
+rad-dino,8,Pleural Effusion,5,svm_rbf_bal,0.4929577464788732
+rad-dino,8,Pleural Effusion,6,qsvm_bal,0.4769230769230769
+rad-dino,8,Pleural Effusion,6,svm_linear_bal,0.46875
+rad-dino,8,Pleural Effusion,6,svm_rbf_bal,0.4545454545454545
+rad-dino,8,Pleural Effusion,7,qsvm_bal,0.4888888888888889
+rad-dino,8,Pleural Effusion,7,svm_linear_bal,0.4592592592592592
+rad-dino,8,Pleural Effusion,7,svm_rbf_bal,0.4852941176470588
+rad-dino,8,Pleural Effusion,8,qsvm_bal,0.4571428571428571
+rad-dino,8,Pleural Effusion,8,svm_linear_bal,0.4489795918367347
+rad-dino,8,Pleural Effusion,8,svm_rbf_bal,0.4539007092198581
+rad-dino,8,Pleural Effusion,9,qsvm_bal,0.4366197183098591
+rad-dino,8,Pleural Effusion,9,svm_linear_bal,0.4113475177304964
+rad-dino,8,Pleural Effusion,9,svm_rbf_bal,0.4397163120567376
+rad-dino,8,Support Devices,0,qsvm_bal,0.4732824427480916
+rad-dino,8,Support Devices,0,svm_linear_bal,0.4812030075187969
+rad-dino,8,Support Devices,0,svm_rbf_bal,0.4881889763779528
+rad-dino,8,Support Devices,1,qsvm_bal,0.5068493150684932
+rad-dino,8,Support Devices,1,svm_linear_bal,0.4563758389261745
+rad-dino,8,Support Devices,1,svm_rbf_bal,0.5103448275862069
+rad-dino,8,Support Devices,2,qsvm_bal,0.5531914893617021
+rad-dino,8,Support Devices,2,svm_linear_bal,0.4963503649635036
+rad-dino,8,Support Devices,2,svm_rbf_bal,0.5777777777777777
+rad-dino,8,Support Devices,3,qsvm_bal,0.5323741007194245
+rad-dino,8,Support Devices,3,svm_linear_bal,0.5294117647058824
+rad-dino,8,Support Devices,3,svm_rbf_bal,0.5390070921985816
+rad-dino,8,Support Devices,4,qsvm_bal,0.5352112676056338
+rad-dino,8,Support Devices,4,svm_linear_bal,0.5
+rad-dino,8,Support Devices,4,svm_rbf_bal,0.5547445255474452
+rad-dino,8,Support Devices,5,qsvm_bal,0.5864661654135338
+rad-dino,8,Support Devices,5,svm_linear_bal,0.6013986013986014
+rad-dino,8,Support Devices,5,svm_rbf_bal,0.6015037593984962
+rad-dino,8,Support Devices,6,qsvm_bal,0.5540540540540541
+rad-dino,8,Support Devices,6,svm_linear_bal,0.5316455696202531
+rad-dino,8,Support Devices,6,svm_rbf_bal,0.56
+rad-dino,8,Support Devices,7,qsvm_bal,0.5492957746478874
+rad-dino,8,Support Devices,7,svm_linear_bal,0.4592592592592592
+rad-dino,8,Support Devices,7,svm_rbf_bal,0.5454545454545454
+rad-dino,8,Support Devices,8,qsvm_bal,0.5095541401273885
+rad-dino,8,Support Devices,8,svm_linear_bal,0.524390243902439
+rad-dino,8,Support Devices,8,svm_rbf_bal,0.5189873417721519
+rad-dino,8,Support Devices,9,qsvm_bal,0.5333333333333333
+rad-dino,8,Support Devices,9,svm_linear_bal,0.4246575342465753
+rad-dino,8,Support Devices,9,svm_rbf_bal,0.5298013245033113
+xraysiglip,16,Atelectasis,0,qsvm_bal,0.4181818181818181
+xraysiglip,16,Atelectasis,0,svm_linear_bal,0.484375
+xraysiglip,16,Atelectasis,0,svm_rbf_bal,0.4247787610619469
+xraysiglip,16,Atelectasis,1,qsvm_bal,0.4271844660194174
+xraysiglip,16,Atelectasis,1,svm_linear_bal,0.4035087719298245
+xraysiglip,16,Atelectasis,1,svm_rbf_bal,0.4339622641509434
+xraysiglip,16,Atelectasis,2,qsvm_bal,0.4504504504504504
+xraysiglip,16,Atelectasis,2,svm_linear_bal,0.4035087719298245
+xraysiglip,16,Atelectasis,2,svm_rbf_bal,0.4587155963302752
+xraysiglip,16,Atelectasis,3,qsvm_bal,0.4838709677419355
+xraysiglip,16,Atelectasis,3,svm_linear_bal,0.4961240310077519
+xraysiglip,16,Atelectasis,3,svm_rbf_bal,0.48
+xraysiglip,16,Atelectasis,4,qsvm_bal,0.4915254237288136
+xraysiglip,16,Atelectasis,4,svm_linear_bal,0.484375
+xraysiglip,16,Atelectasis,4,svm_rbf_bal,0.512396694214876
+xraysiglip,16,Atelectasis,5,qsvm_bal,0.45
+xraysiglip,16,Atelectasis,5,svm_linear_bal,0.5038167938931297
+xraysiglip,16,Atelectasis,5,svm_rbf_bal,0.4566929133858268
+xraysiglip,16,Atelectasis,6,qsvm_bal,0.5925925925925926
+xraysiglip,16,Atelectasis,6,svm_linear_bal,0.5663716814159292
+xraysiglip,16,Atelectasis,6,svm_rbf_bal,0.6071428571428571
+xraysiglip,16,Atelectasis,7,qsvm_bal,0.5217391304347826
+xraysiglip,16,Atelectasis,7,svm_linear_bal,0.5396825396825397
+xraysiglip,16,Atelectasis,7,svm_rbf_bal,0.5254237288135594
+xraysiglip,16,Atelectasis,8,qsvm_bal,0.5454545454545454
+xraysiglip,16,Atelectasis,8,svm_linear_bal,0.5546218487394958
+xraysiglip,16,Atelectasis,8,svm_rbf_bal,0.5619834710743802
+xraysiglip,16,Atelectasis,9,qsvm_bal,0.4838709677419355
+xraysiglip,16,Atelectasis,9,svm_linear_bal,0.4881889763779528
+xraysiglip,16,Atelectasis,9,svm_rbf_bal,0.496
+xraysiglip,16,Cardiomegaly,0,qsvm_bal,0.5161290322580645
+xraysiglip,16,Cardiomegaly,0,svm_linear_bal,0.5384615384615384
+xraysiglip,16,Cardiomegaly,0,svm_rbf_bal,0.5238095238095238
+xraysiglip,16,Cardiomegaly,1,qsvm_bal,0.5142857142857142
+xraysiglip,16,Cardiomegaly,1,svm_linear_bal,0.4761904761904761
+xraysiglip,16,Cardiomegaly,1,svm_rbf_bal,0.5225225225225225
+xraysiglip,16,Cardiomegaly,2,qsvm_bal,0.4666666666666667
+xraysiglip,16,Cardiomegaly,2,svm_linear_bal,0.5040650406504065
+xraysiglip,16,Cardiomegaly,2,svm_rbf_bal,0.4666666666666667
+xraysiglip,16,Cardiomegaly,3,qsvm_bal,0.4545454545454545
+xraysiglip,16,Cardiomegaly,3,svm_linear_bal,0.5254237288135594
+xraysiglip,16,Cardiomegaly,3,svm_rbf_bal,0.4814814814814814
+xraysiglip,16,Cardiomegaly,4,qsvm_bal,0.4672897196261682
+xraysiglip,16,Cardiomegaly,4,svm_linear_bal,0.5373134328358209
+xraysiglip,16,Cardiomegaly,4,svm_rbf_bal,0.4545454545454545
+xraysiglip,16,Cardiomegaly,5,qsvm_bal,0.4958677685950413
+xraysiglip,16,Cardiomegaly,5,svm_linear_bal,0.4929577464788732
+xraysiglip,16,Cardiomegaly,5,svm_rbf_bal,0.4918032786885246
+xraysiglip,16,Cardiomegaly,6,qsvm_bal,0.5299145299145299
+xraysiglip,16,Cardiomegaly,6,svm_linear_bal,0.5853658536585366
+xraysiglip,16,Cardiomegaly,6,svm_rbf_bal,0.5454545454545454
+xraysiglip,16,Cardiomegaly,7,qsvm_bal,0.5185185185185185
+xraysiglip,16,Cardiomegaly,7,svm_linear_bal,0.5190839694656488
+xraysiglip,16,Cardiomegaly,7,svm_rbf_bal,0.5321100917431193
+xraysiglip,16,Cardiomegaly,8,qsvm_bal,0.404040404040404
+xraysiglip,16,Cardiomegaly,8,svm_linear_bal,0.4339622641509434
+xraysiglip,16,Cardiomegaly,8,svm_rbf_bal,0.42
+xraysiglip,16,Cardiomegaly,9,qsvm_bal,0.4881889763779528
+xraysiglip,16,Cardiomegaly,9,svm_linear_bal,0.4888888888888889
+xraysiglip,16,Cardiomegaly,9,svm_rbf_bal,0.4961240310077519
+xraysiglip,16,Lung Opacity,0,qsvm_bal,0.4833333333333333
+xraysiglip,16,Lung Opacity,0,svm_linear_bal,0.5112781954887218
+xraysiglip,16,Lung Opacity,0,svm_rbf_bal,0.5
+xraysiglip,16,Lung Opacity,1,qsvm_bal,0.4915254237288136
+xraysiglip,16,Lung Opacity,1,svm_linear_bal,0.5211267605633803
+xraysiglip,16,Lung Opacity,1,svm_rbf_bal,0.4715447154471545
+xraysiglip,16,Lung Opacity,2,qsvm_bal,0.515625
+xraysiglip,16,Lung Opacity,2,svm_linear_bal,0.5285714285714286
+xraysiglip,16,Lung Opacity,2,svm_rbf_bal,0.5074626865671642
+xraysiglip,16,Lung Opacity,3,qsvm_bal,0.556390977443609
+xraysiglip,16,Lung Opacity,3,svm_linear_bal,0.5
+xraysiglip,16,Lung Opacity,3,svm_rbf_bal,0.5454545454545454
+xraysiglip,16,Lung Opacity,4,qsvm_bal,0.5147058823529411
+xraysiglip,16,Lung Opacity,4,svm_linear_bal,0.5135135135135135
+xraysiglip,16,Lung Opacity,4,svm_rbf_bal,0.4852941176470588
+xraysiglip,16,Lung Opacity,5,qsvm_bal,0.4806201550387597
+xraysiglip,16,Lung Opacity,5,svm_linear_bal,0.5294117647058824
+xraysiglip,16,Lung Opacity,5,svm_rbf_bal,0.4962406015037593
+xraysiglip,16,Lung Opacity,6,qsvm_bal,0.5100671140939598
+xraysiglip,16,Lung Opacity,6,svm_linear_bal,0.4794520547945205
+xraysiglip,16,Lung Opacity,6,svm_rbf_bal,0.5135135135135135
+xraysiglip,16,Lung Opacity,7,qsvm_bal,0.4305555555555556
+xraysiglip,16,Lung Opacity,7,svm_linear_bal,0.484472049689441
+xraysiglip,16,Lung Opacity,7,svm_rbf_bal,0.4563758389261745
+xraysiglip,16,Lung Opacity,8,qsvm_bal,0.4545454545454545
+xraysiglip,16,Lung Opacity,8,svm_linear_bal,0.4666666666666667
+xraysiglip,16,Lung Opacity,8,svm_rbf_bal,0.4511278195488721
+xraysiglip,16,Lung Opacity,9,qsvm_bal,0.4715447154471545
+xraysiglip,16,Lung Opacity,9,svm_linear_bal,0.4923076923076923
+xraysiglip,16,Lung Opacity,9,svm_rbf_bal,0.4958677685950413
+xraysiglip,16,No Finding,0,qsvm_bal,0.729064039408867
+xraysiglip,16,No Finding,0,svm_linear_bal,0.7605633802816901
+xraysiglip,16,No Finding,0,svm_rbf_bal,0.7389162561576355
+xraysiglip,16,No Finding,1,qsvm_bal,0.7821782178217822
+xraysiglip,16,No Finding,1,svm_linear_bal,0.8115942028985508
+xraysiglip,16,No Finding,1,svm_rbf_bal,0.7902439024390244
+xraysiglip,16,No Finding,2,qsvm_bal,0.7314814814814815
+xraysiglip,16,No Finding,2,svm_linear_bal,0.7339449541284404
+xraysiglip,16,No Finding,2,svm_rbf_bal,0.7417840375586855
+xraysiglip,16,No Finding,3,qsvm_bal,0.76
+xraysiglip,16,No Finding,3,svm_linear_bal,0.7864077669902912
+xraysiglip,16,No Finding,3,svm_rbf_bal,0.7745098039215687
+xraysiglip,16,No Finding,4,qsvm_bal,0.7884615384615384
+xraysiglip,16,No Finding,4,svm_linear_bal,0.7904761904761904
+xraysiglip,16,No Finding,4,svm_rbf_bal,0.7904761904761904
+xraysiglip,16,No Finding,5,qsvm_bal,0.7475728155339806
+xraysiglip,16,No Finding,5,svm_linear_bal,0.7632850241545893
+xraysiglip,16,No Finding,5,svm_rbf_bal,0.7572815533980582
+xraysiglip,16,No Finding,6,qsvm_bal,0.7476635514018691
+xraysiglip,16,No Finding,6,svm_linear_bal,0.7417840375586855
+xraysiglip,16,No Finding,6,svm_rbf_bal,0.7511737089201878
+xraysiglip,16,No Finding,7,qsvm_bal,0.7301587301587301
+xraysiglip,16,No Finding,7,svm_linear_bal,0.7474747474747475
+xraysiglip,16,No Finding,7,svm_rbf_bal,0.7395833333333334
+xraysiglip,16,No Finding,8,qsvm_bal,0.7537688442211056
+xraysiglip,16,No Finding,8,svm_linear_bal,0.7677725118483413
+xraysiglip,16,No Finding,8,svm_rbf_bal,0.7474747474747475
+xraysiglip,16,No Finding,9,qsvm_bal,0.7547169811320755
+xraysiglip,16,No Finding,9,svm_linear_bal,0.7623318385650224
+xraysiglip,16,No Finding,9,svm_rbf_bal,0.7476635514018691
+xraysiglip,16,Pleural Effusion,0,qsvm_bal,0.723404255319149
+xraysiglip,16,Pleural Effusion,0,svm_linear_bal,0.6862745098039216
+xraysiglip,16,Pleural Effusion,0,svm_rbf_bal,0.7083333333333334
+xraysiglip,16,Pleural Effusion,1,qsvm_bal,0.6736842105263158
+xraysiglip,16,Pleural Effusion,1,svm_linear_bal,0.6451612903225806
+xraysiglip,16,Pleural Effusion,1,svm_rbf_bal,0.6947368421052632
+xraysiglip,16,Pleural Effusion,2,qsvm_bal,0.6451612903225806
+xraysiglip,16,Pleural Effusion,2,svm_linear_bal,0.6530612244897959
+xraysiglip,16,Pleural Effusion,2,svm_rbf_bal,0.6041666666666666
+xraysiglip,16,Pleural Effusion,3,qsvm_bal,0.625
+xraysiglip,16,Pleural Effusion,3,svm_linear_bal,0.6818181818181818
+xraysiglip,16,Pleural Effusion,3,svm_rbf_bal,0.6172839506172839
+xraysiglip,16,Pleural Effusion,4,qsvm_bal,0.6813186813186813
+xraysiglip,16,Pleural Effusion,4,svm_linear_bal,0.6666666666666666
+xraysiglip,16,Pleural Effusion,4,svm_rbf_bal,0.6593406593406593
+xraysiglip,16,Pleural Effusion,5,qsvm_bal,0.6534653465346535
+xraysiglip,16,Pleural Effusion,5,svm_linear_bal,0.72
+xraysiglip,16,Pleural Effusion,5,svm_rbf_bal,0.6534653465346535
+xraysiglip,16,Pleural Effusion,6,qsvm_bal,0.6526315789473685
+xraysiglip,16,Pleural Effusion,6,svm_linear_bal,0.6597938144329897
+xraysiglip,16,Pleural Effusion,6,svm_rbf_bal,0.6458333333333334
+xraysiglip,16,Pleural Effusion,7,qsvm_bal,0.6382978723404256
+xraysiglip,16,Pleural Effusion,7,svm_linear_bal,0.6666666666666666
+xraysiglip,16,Pleural Effusion,7,svm_rbf_bal,0.6336633663366337
+xraysiglip,16,Pleural Effusion,8,qsvm_bal,0.6526315789473685
+xraysiglip,16,Pleural Effusion,8,svm_linear_bal,0.6262626262626263
+xraysiglip,16,Pleural Effusion,8,svm_rbf_bal,0.6451612903225806
+xraysiglip,16,Pleural Effusion,9,qsvm_bal,0.6304347826086957
+xraysiglip,16,Pleural Effusion,9,svm_linear_bal,0.6236559139784946
+xraysiglip,16,Pleural Effusion,9,svm_rbf_bal,0.6304347826086957
+xraysiglip,16,Support Devices,0,qsvm_bal,0.7608695652173914
+xraysiglip,16,Support Devices,0,svm_linear_bal,0.7551020408163265
+xraysiglip,16,Support Devices,0,svm_rbf_bal,0.7692307692307693
+xraysiglip,16,Support Devices,1,qsvm_bal,0.75
+xraysiglip,16,Support Devices,1,svm_linear_bal,0.7256637168141593
+xraysiglip,16,Support Devices,1,svm_rbf_bal,0.7238095238095238
+xraysiglip,16,Support Devices,2,qsvm_bal,0.8269230769230769
+xraysiglip,16,Support Devices,2,svm_linear_bal,0.7818181818181819
+xraysiglip,16,Support Devices,2,svm_rbf_bal,0.8380952380952381
+xraysiglip,16,Support Devices,3,qsvm_bal,0.7407407407407407
+xraysiglip,16,Support Devices,3,svm_linear_bal,0.7387387387387387
+xraysiglip,16,Support Devices,3,svm_rbf_bal,0.7547169811320755
+xraysiglip,16,Support Devices,4,qsvm_bal,0.75
+xraysiglip,16,Support Devices,4,svm_linear_bal,0.6607142857142857
+xraysiglip,16,Support Devices,4,svm_rbf_bal,0.75
+xraysiglip,16,Support Devices,5,qsvm_bal,0.7068965517241379
+xraysiglip,16,Support Devices,5,svm_linear_bal,0.72
+xraysiglip,16,Support Devices,5,svm_rbf_bal,0.717948717948718
+xraysiglip,16,Support Devices,6,qsvm_bal,0.8679245283018868
+xraysiglip,16,Support Devices,6,svm_linear_bal,0.8108108108108109
+xraysiglip,16,Support Devices,6,svm_rbf_bal,0.8761904761904762
+xraysiglip,16,Support Devices,7,qsvm_bal,0.8571428571428571
+xraysiglip,16,Support Devices,7,svm_linear_bal,0.7863247863247863
+xraysiglip,16,Support Devices,7,svm_rbf_bal,0.8490566037735849
+xraysiglip,16,Support Devices,8,qsvm_bal,0.7610619469026548
+xraysiglip,16,Support Devices,8,svm_linear_bal,0.7479674796747967
+xraysiglip,16,Support Devices,8,svm_rbf_bal,0.7543859649122807
+xraysiglip,16,Support Devices,9,qsvm_bal,0.8333333333333334
+xraysiglip,16,Support Devices,9,svm_linear_bal,0.780952380952381
+xraysiglip,16,Support Devices,9,svm_rbf_bal,0.845360824742268
+xraysiglip,4,Atelectasis,0,qsvm_bal,0.4189189189189189
+xraysiglip,4,Atelectasis,0,svm_linear_bal,0.4057971014492754
+xraysiglip,4,Atelectasis,0,svm_rbf_bal,0.4027777777777778
+xraysiglip,4,Atelectasis,1,qsvm_bal,0.3357664233576642
+xraysiglip,4,Atelectasis,1,svm_linear_bal,0.3333333333333333
+xraysiglip,4,Atelectasis,1,svm_rbf_bal,0.3308270676691729
+xraysiglip,4,Atelectasis,2,qsvm_bal,0.3835616438356164
+xraysiglip,4,Atelectasis,2,svm_linear_bal,0.3708609271523179
+xraysiglip,4,Atelectasis,2,svm_rbf_bal,0.3809523809523809
+xraysiglip,4,Atelectasis,3,qsvm_bal,0.4492753623188406
+xraysiglip,4,Atelectasis,3,svm_linear_bal,0.4615384615384615
+xraysiglip,4,Atelectasis,3,svm_rbf_bal,0.4460431654676259
+xraysiglip,4,Atelectasis,4,qsvm_bal,0.4285714285714285
+xraysiglip,4,Atelectasis,4,svm_linear_bal,0.4230769230769231
+xraysiglip,4,Atelectasis,4,svm_rbf_bal,0.44
+xraysiglip,4,Atelectasis,5,qsvm_bal,0.4375
+xraysiglip,4,Atelectasis,5,svm_linear_bal,0.4251968503937008
+xraysiglip,4,Atelectasis,5,svm_rbf_bal,0.453125
+xraysiglip,4,Atelectasis,6,qsvm_bal,0.4397163120567376
+xraysiglip,4,Atelectasis,6,svm_linear_bal,0.4411764705882353
+xraysiglip,4,Atelectasis,6,svm_rbf_bal,0.4477611940298507
+xraysiglip,4,Atelectasis,7,qsvm_bal,0.4444444444444444
+xraysiglip,4,Atelectasis,7,svm_linear_bal,0.4460431654676259
+xraysiglip,4,Atelectasis,7,svm_rbf_bal,0.4397163120567376
+xraysiglip,4,Atelectasis,8,qsvm_bal,0.4539007092198581
+xraysiglip,4,Atelectasis,8,svm_linear_bal,0.4525547445255474
+xraysiglip,4,Atelectasis,8,svm_rbf_bal,0.463768115942029
+xraysiglip,4,Atelectasis,9,qsvm_bal,0.4057971014492754
+xraysiglip,4,Atelectasis,9,svm_linear_bal,0.366412213740458
+xraysiglip,4,Atelectasis,9,svm_rbf_bal,0.4341085271317829
+xraysiglip,4,Cardiomegaly,0,qsvm_bal,0.4805194805194805
+xraysiglip,4,Cardiomegaly,0,svm_linear_bal,0.4836601307189542
+xraysiglip,4,Cardiomegaly,0,svm_rbf_bal,0.5135135135135135
+xraysiglip,4,Cardiomegaly,1,qsvm_bal,0.373134328358209
+xraysiglip,4,Cardiomegaly,1,svm_linear_bal,0.366412213740458
+xraysiglip,4,Cardiomegaly,1,svm_rbf_bal,0.366412213740458
+xraysiglip,4,Cardiomegaly,2,qsvm_bal,0.4444444444444444
+xraysiglip,4,Cardiomegaly,2,svm_linear_bal,0.4025974025974026
+xraysiglip,4,Cardiomegaly,2,svm_rbf_bal,0.4324324324324324
+xraysiglip,4,Cardiomegaly,3,qsvm_bal,0.4966442953020134
+xraysiglip,4,Cardiomegaly,3,svm_linear_bal,0.5103448275862069
+xraysiglip,4,Cardiomegaly,3,svm_rbf_bal,0.5034013605442177
+xraysiglip,4,Cardiomegaly,4,qsvm_bal,0.4563758389261745
+xraysiglip,4,Cardiomegaly,4,svm_linear_bal,0.4520547945205479
+xraysiglip,4,Cardiomegaly,4,svm_rbf_bal,0.4507042253521127
+xraysiglip,4,Cardiomegaly,5,qsvm_bal,0.4189189189189189
+xraysiglip,4,Cardiomegaly,5,svm_linear_bal,0.4605263157894737
+xraysiglip,4,Cardiomegaly,5,svm_rbf_bal,0.4189189189189189
+xraysiglip,4,Cardiomegaly,6,qsvm_bal,0.4705882352941176
+xraysiglip,4,Cardiomegaly,6,svm_linear_bal,0.4444444444444444
+xraysiglip,4,Cardiomegaly,6,svm_rbf_bal,0.4729729729729729
+xraysiglip,4,Cardiomegaly,7,qsvm_bal,0.4871794871794871
+xraysiglip,4,Cardiomegaly,7,svm_linear_bal,0.4836601307189542
+xraysiglip,4,Cardiomegaly,7,svm_rbf_bal,0.5
+xraysiglip,4,Cardiomegaly,8,qsvm_bal,0.4369747899159664
+xraysiglip,4,Cardiomegaly,8,svm_linear_bal,0.4033613445378151
+xraysiglip,4,Cardiomegaly,8,svm_rbf_bal,0.4065040650406504
+xraysiglip,4,Cardiomegaly,9,qsvm_bal,0.4666666666666667
+xraysiglip,4,Cardiomegaly,9,svm_linear_bal,0.4722222222222222
+xraysiglip,4,Cardiomegaly,9,svm_rbf_bal,0.4625850340136054
+xraysiglip,4,Lung Opacity,0,qsvm_bal,0.4666666666666667
+xraysiglip,4,Lung Opacity,0,svm_linear_bal,0.4539007092198581
+xraysiglip,4,Lung Opacity,0,svm_rbf_bal,0.4774193548387097
+xraysiglip,4,Lung Opacity,1,qsvm_bal,0.4774193548387097
+xraysiglip,4,Lung Opacity,1,svm_linear_bal,0.4657534246575342
+xraysiglip,4,Lung Opacity,1,svm_rbf_bal,0.4743589743589743
+xraysiglip,4,Lung Opacity,2,qsvm_bal,0.5149700598802395
+xraysiglip,4,Lung Opacity,2,svm_linear_bal,0.5490196078431373
+xraysiglip,4,Lung Opacity,2,svm_rbf_bal,0.5
+xraysiglip,4,Lung Opacity,3,qsvm_bal,0.5032258064516129
+xraysiglip,4,Lung Opacity,3,svm_linear_bal,0.5138888888888888
+xraysiglip,4,Lung Opacity,3,svm_rbf_bal,0.5032258064516129
+xraysiglip,4,Lung Opacity,4,qsvm_bal,0.4819277108433735
+xraysiglip,4,Lung Opacity,4,svm_linear_bal,0.4713375796178344
+xraysiglip,4,Lung Opacity,4,svm_rbf_bal,0.4907975460122699
+xraysiglip,4,Lung Opacity,5,qsvm_bal,0.5
+xraysiglip,4,Lung Opacity,5,svm_linear_bal,0.5211267605633803
+xraysiglip,4,Lung Opacity,5,svm_rbf_bal,0.5228758169934641
+xraysiglip,4,Lung Opacity,6,qsvm_bal,0.4556962025316455
+xraysiglip,4,Lung Opacity,6,svm_linear_bal,0.4342105263157895
+xraysiglip,4,Lung Opacity,6,svm_rbf_bal,0.4358974358974359
+xraysiglip,4,Lung Opacity,7,qsvm_bal,0.4727272727272727
+xraysiglip,4,Lung Opacity,7,svm_linear_bal,0.4683544303797468
+xraysiglip,4,Lung Opacity,7,svm_rbf_bal,0.4567901234567901
+xraysiglip,4,Lung Opacity,8,qsvm_bal,0.4337349397590361
+xraysiglip,4,Lung Opacity,8,svm_linear_bal,0.44
+xraysiglip,4,Lung Opacity,8,svm_rbf_bal,0.4125
+xraysiglip,4,Lung Opacity,9,qsvm_bal,0.445859872611465
+xraysiglip,4,Lung Opacity,9,svm_linear_bal,0.4166666666666667
+xraysiglip,4,Lung Opacity,9,svm_rbf_bal,0.4605263157894737
+xraysiglip,4,No Finding,0,qsvm_bal,0.7619047619047619
+xraysiglip,4,No Finding,0,svm_linear_bal,0.7559808612440191
+xraysiglip,4,No Finding,0,svm_rbf_bal,0.7632850241545893
+xraysiglip,4,No Finding,1,qsvm_bal,0.7692307692307693
+xraysiglip,4,No Finding,1,svm_linear_bal,0.7677725118483413
+xraysiglip,4,No Finding,1,svm_rbf_bal,0.7766990291262136
+xraysiglip,4,No Finding,2,qsvm_bal,0.751219512195122
+xraysiglip,4,No Finding,2,svm_linear_bal,0.7586206896551724
+xraysiglip,4,No Finding,2,svm_rbf_bal,0.751219512195122
+xraysiglip,4,No Finding,3,qsvm_bal,0.74
+xraysiglip,4,No Finding,3,svm_linear_bal,0.77
+xraysiglip,4,No Finding,3,svm_rbf_bal,0.75
+xraysiglip,4,No Finding,4,qsvm_bal,0.7669902912621359
+xraysiglip,4,No Finding,4,svm_linear_bal,0.7864077669902912
+xraysiglip,4,No Finding,4,svm_rbf_bal,0.7729468599033816
+xraysiglip,4,No Finding,5,qsvm_bal,0.7605633802816901
+xraysiglip,4,No Finding,5,svm_linear_bal,0.7609756097560976
+xraysiglip,4,No Finding,5,svm_rbf_bal,0.7534883720930232
+xraysiglip,4,No Finding,6,qsvm_bal,0.7582938388625592
+xraysiglip,4,No Finding,6,svm_linear_bal,0.7582938388625592
+xraysiglip,4,No Finding,6,svm_rbf_bal,0.7488151658767772
+xraysiglip,4,No Finding,7,qsvm_bal,0.73
+xraysiglip,4,No Finding,7,svm_linear_bal,0.7254901960784313
+xraysiglip,4,No Finding,7,svm_rbf_bal,0.7326732673267327
+xraysiglip,4,No Finding,8,qsvm_bal,0.7549019607843137
+xraysiglip,4,No Finding,8,svm_linear_bal,0.7475728155339806
+xraysiglip,4,No Finding,8,svm_rbf_bal,0.7684729064039408
+xraysiglip,4,No Finding,9,qsvm_bal,0.7121951219512195
+xraysiglip,4,No Finding,9,svm_linear_bal,0.7272727272727273
+xraysiglip,4,No Finding,9,svm_rbf_bal,0.7219512195121951
+xraysiglip,4,Pleural Effusion,0,qsvm_bal,0.5833333333333334
+xraysiglip,4,Pleural Effusion,0,svm_linear_bal,0.5932203389830508
+xraysiglip,4,Pleural Effusion,0,svm_rbf_bal,0.5882352941176471
+xraysiglip,4,Pleural Effusion,1,qsvm_bal,0.6296296296296297
+xraysiglip,4,Pleural Effusion,1,svm_linear_bal,0.5981308411214953
+xraysiglip,4,Pleural Effusion,1,svm_rbf_bal,0.6153846153846154
+xraysiglip,4,Pleural Effusion,2,qsvm_bal,0.5161290322580645
+xraysiglip,4,Pleural Effusion,2,svm_linear_bal,0.5378151260504201
+xraysiglip,4,Pleural Effusion,2,svm_rbf_bal,0.5333333333333333
+xraysiglip,4,Pleural Effusion,3,qsvm_bal,0.5185185185185185
+xraysiglip,4,Pleural Effusion,3,svm_linear_bal,0.5523809523809524
+xraysiglip,4,Pleural Effusion,3,svm_rbf_bal,0.5370370370370371
+xraysiglip,4,Pleural Effusion,4,qsvm_bal,0.6
+xraysiglip,4,Pleural Effusion,4,svm_linear_bal,0.6126126126126126
+xraysiglip,4,Pleural Effusion,4,svm_rbf_bal,0.6111111111111112
+xraysiglip,4,Pleural Effusion,5,qsvm_bal,0.6451612903225806
+xraysiglip,4,Pleural Effusion,5,svm_linear_bal,0.65
+xraysiglip,4,Pleural Effusion,5,svm_rbf_bal,0.6557377049180327
+xraysiglip,4,Pleural Effusion,6,qsvm_bal,0.6055045871559633
+xraysiglip,4,Pleural Effusion,6,svm_linear_bal,0.5871559633027523
+xraysiglip,4,Pleural Effusion,6,svm_rbf_bal,0.6153846153846154
+xraysiglip,4,Pleural Effusion,7,qsvm_bal,0.5409836065573771
+xraysiglip,4,Pleural Effusion,7,svm_linear_bal,0.559322033898305
+xraysiglip,4,Pleural Effusion,7,svm_rbf_bal,0.5409836065573771
+xraysiglip,4,Pleural Effusion,8,qsvm_bal,0.5871559633027523
+xraysiglip,4,Pleural Effusion,8,svm_linear_bal,0.5660377358490566
+xraysiglip,4,Pleural Effusion,8,svm_rbf_bal,0.5740740740740741
+xraysiglip,4,Pleural Effusion,9,qsvm_bal,0.5178571428571429
+xraysiglip,4,Pleural Effusion,9,svm_linear_bal,0.5370370370370371
+xraysiglip,4,Pleural Effusion,9,svm_rbf_bal,0.5523809523809524
+xraysiglip,4,Support Devices,0,qsvm_bal,0.6363636363636364
+xraysiglip,4,Support Devices,0,svm_linear_bal,0.5470085470085471
+xraysiglip,4,Support Devices,0,svm_rbf_bal,0.6486486486486487
+xraysiglip,4,Support Devices,1,qsvm_bal,0.5909090909090909
+xraysiglip,4,Support Devices,1,svm_linear_bal,0.5757575757575758
+xraysiglip,4,Support Devices,1,svm_rbf_bal,0.6
+xraysiglip,4,Support Devices,2,qsvm_bal,0.6548672566371682
+xraysiglip,4,Support Devices,2,svm_linear_bal,0.6206896551724138
+xraysiglip,4,Support Devices,2,svm_rbf_bal,0.711864406779661
+xraysiglip,4,Support Devices,3,qsvm_bal,0.6268656716417911
+xraysiglip,4,Support Devices,3,svm_linear_bal,0.6341463414634146
+xraysiglip,4,Support Devices,3,svm_rbf_bal,0.631578947368421
+xraysiglip,4,Support Devices,4,qsvm_bal,0.6218487394957983
+xraysiglip,4,Support Devices,4,svm_linear_bal,0.6129032258064516
+xraysiglip,4,Support Devices,4,svm_rbf_bal,0.6611570247933884
+xraysiglip,4,Support Devices,5,qsvm_bal,0.6521739130434783
+xraysiglip,4,Support Devices,5,svm_linear_bal,0.6222222222222222
+xraysiglip,4,Support Devices,5,svm_rbf_bal,0.6474820143884892
+xraysiglip,4,Support Devices,6,qsvm_bal,0.7288135593220338
+xraysiglip,4,Support Devices,6,svm_linear_bal,0.6890756302521008
+xraysiglip,4,Support Devices,6,svm_rbf_bal,0.7130434782608696
+xraysiglip,4,Support Devices,7,qsvm_bal,0.676923076923077
+xraysiglip,4,Support Devices,7,svm_linear_bal,0.6423357664233577
+xraysiglip,4,Support Devices,7,svm_rbf_bal,0.6875
+xraysiglip,4,Support Devices,8,qsvm_bal,0.6474820143884892
+xraysiglip,4,Support Devices,8,svm_linear_bal,0.639344262295082
+xraysiglip,4,Support Devices,8,svm_rbf_bal,0.6330935251798561
+xraysiglip,4,Support Devices,9,qsvm_bal,0.6229508196721312
+xraysiglip,4,Support Devices,9,svm_linear_bal,0.5833333333333334
+xraysiglip,4,Support Devices,9,svm_rbf_bal,0.6324786324786325
+xraysiglip,8,Atelectasis,0,qsvm_bal,0.4715447154471545
+xraysiglip,8,Atelectasis,0,svm_linear_bal,0.4628099173553719
+xraysiglip,8,Atelectasis,0,svm_rbf_bal,0.4552845528455284
+xraysiglip,8,Atelectasis,1,qsvm_bal,0.3888888888888889
+xraysiglip,8,Atelectasis,1,svm_linear_bal,0.4273504273504273
+xraysiglip,8,Atelectasis,1,svm_rbf_bal,0.3853211009174312
+xraysiglip,8,Atelectasis,2,qsvm_bal,0.4186046511627907
+xraysiglip,8,Atelectasis,2,svm_linear_bal,0.4603174603174603
+xraysiglip,8,Atelectasis,2,svm_rbf_bal,0.4227642276422764
+xraysiglip,8,Atelectasis,3,qsvm_bal,0.4962406015037593
+xraysiglip,8,Atelectasis,3,svm_linear_bal,0.4881889763779528
+xraysiglip,8,Atelectasis,3,svm_rbf_bal,0.4812030075187969
+xraysiglip,8,Atelectasis,4,qsvm_bal,0.4961240310077519
+xraysiglip,8,Atelectasis,4,svm_linear_bal,0.4878048780487805
+xraysiglip,8,Atelectasis,4,svm_rbf_bal,0.4885496183206106
+xraysiglip,8,Atelectasis,5,qsvm_bal,0.484375
+xraysiglip,8,Atelectasis,5,svm_linear_bal,0.484375
+xraysiglip,8,Atelectasis,5,svm_rbf_bal,0.5
+xraysiglip,8,Atelectasis,6,qsvm_bal,0.492063492063492
+xraysiglip,8,Atelectasis,6,svm_linear_bal,0.532258064516129
+xraysiglip,8,Atelectasis,6,svm_rbf_bal,0.5196850393700787
+xraysiglip,8,Atelectasis,7,qsvm_bal,0.5196850393700787
+xraysiglip,8,Atelectasis,7,svm_linear_bal,0.4962406015037593
+xraysiglip,8,Atelectasis,7,svm_rbf_bal,0.5040650406504065
+xraysiglip,8,Atelectasis,8,qsvm_bal,0.496
+xraysiglip,8,Atelectasis,8,svm_linear_bal,0.5161290322580645
+xraysiglip,8,Atelectasis,8,svm_rbf_bal,0.5289256198347108
+xraysiglip,8,Atelectasis,9,qsvm_bal,0.4724409448818897
+xraysiglip,8,Atelectasis,9,svm_linear_bal,0.4354838709677419
+xraysiglip,8,Atelectasis,9,svm_rbf_bal,0.4918032786885246
+xraysiglip,8,Cardiomegaly,0,qsvm_bal,0.4857142857142857
+xraysiglip,8,Cardiomegaly,0,svm_linear_bal,0.5354330708661418
+xraysiglip,8,Cardiomegaly,0,svm_rbf_bal,0.4962406015037593
+xraysiglip,8,Cardiomegaly,1,qsvm_bal,0.4915254237288136
+xraysiglip,8,Cardiomegaly,1,svm_linear_bal,0.4754098360655737
+xraysiglip,8,Cardiomegaly,1,svm_rbf_bal,0.4561403508771929
+xraysiglip,8,Cardiomegaly,2,qsvm_bal,0.4732824427480916
+xraysiglip,8,Cardiomegaly,2,svm_linear_bal,0.4477611940298507
+xraysiglip,8,Cardiomegaly,2,svm_rbf_bal,0.4615384615384615
+xraysiglip,8,Cardiomegaly,3,qsvm_bal,0.5254237288135594
+xraysiglip,8,Cardiomegaly,3,svm_linear_bal,0.559322033898305
+xraysiglip,8,Cardiomegaly,3,svm_rbf_bal,0.5378151260504201
+xraysiglip,8,Cardiomegaly,4,qsvm_bal,0.4732824427480916
+xraysiglip,8,Cardiomegaly,4,svm_linear_bal,0.4671532846715328
+xraysiglip,8,Cardiomegaly,4,svm_rbf_bal,0.4881889763779528
+xraysiglip,8,Cardiomegaly,5,qsvm_bal,0.4761904761904761
+xraysiglip,8,Cardiomegaly,5,svm_linear_bal,0.4722222222222222
+xraysiglip,8,Cardiomegaly,5,svm_rbf_bal,0.4594594594594595
+xraysiglip,8,Cardiomegaly,6,qsvm_bal,0.546875
+xraysiglip,8,Cardiomegaly,6,svm_linear_bal,0.5669291338582677
+xraysiglip,8,Cardiomegaly,6,svm_rbf_bal,0.5511811023622047
+xraysiglip,8,Cardiomegaly,7,qsvm_bal,0.5538461538461539
+xraysiglip,8,Cardiomegaly,7,svm_linear_bal,0.5846153846153846
+xraysiglip,8,Cardiomegaly,7,svm_rbf_bal,0.549618320610687
+xraysiglip,8,Cardiomegaly,8,qsvm_bal,0.417391304347826
+xraysiglip,8,Cardiomegaly,8,svm_linear_bal,0.4629629629629629
+xraysiglip,8,Cardiomegaly,8,svm_rbf_bal,0.4247787610619469
+xraysiglip,8,Cardiomegaly,9,qsvm_bal,0.4961240310077519
+xraysiglip,8,Cardiomegaly,9,svm_linear_bal,0.512
+xraysiglip,8,Cardiomegaly,9,svm_rbf_bal,0.5230769230769231
+xraysiglip,8,Lung Opacity,0,qsvm_bal,0.5179856115107914
+xraysiglip,8,Lung Opacity,0,svm_linear_bal,0.5303030303030303
+xraysiglip,8,Lung Opacity,0,svm_rbf_bal,0.5185185185185185
+xraysiglip,8,Lung Opacity,1,qsvm_bal,0.5467625899280576
+xraysiglip,8,Lung Opacity,1,svm_linear_bal,0.5076923076923077
+xraysiglip,8,Lung Opacity,1,svm_rbf_bal,0.5255474452554745
+xraysiglip,8,Lung Opacity,2,qsvm_bal,0.5369127516778524
+xraysiglip,8,Lung Opacity,2,svm_linear_bal,0.5314685314685315
+xraysiglip,8,Lung Opacity,2,svm_rbf_bal,0.547945205479452
+xraysiglip,8,Lung Opacity,3,qsvm_bal,0.5217391304347826
+xraysiglip,8,Lung Opacity,3,svm_linear_bal,0.5588235294117647
+xraysiglip,8,Lung Opacity,3,svm_rbf_bal,0.5185185185185185
+xraysiglip,8,Lung Opacity,4,qsvm_bal,0.5205479452054794
+xraysiglip,8,Lung Opacity,4,svm_linear_bal,0.4868421052631579
+xraysiglip,8,Lung Opacity,4,svm_rbf_bal,0.5234899328859061
+xraysiglip,8,Lung Opacity,5,qsvm_bal,0.5103448275862069
+xraysiglip,8,Lung Opacity,5,svm_linear_bal,0.556390977443609
+xraysiglip,8,Lung Opacity,5,svm_rbf_bal,0.5103448275862069
+xraysiglip,8,Lung Opacity,6,qsvm_bal,0.4810126582278481
+xraysiglip,8,Lung Opacity,6,svm_linear_bal,0.4397163120567376
+xraysiglip,8,Lung Opacity,6,svm_rbf_bal,0.4387096774193548
+xraysiglip,8,Lung Opacity,7,qsvm_bal,0.484472049689441
+xraysiglip,8,Lung Opacity,7,svm_linear_bal,0.5
+xraysiglip,8,Lung Opacity,7,svm_rbf_bal,0.4871794871794871
+xraysiglip,8,Lung Opacity,8,qsvm_bal,0.4571428571428571
+xraysiglip,8,Lung Opacity,8,svm_linear_bal,0.4647887323943662
+xraysiglip,8,Lung Opacity,8,svm_rbf_bal,0.4539007092198581
+xraysiglip,8,Lung Opacity,9,qsvm_bal,0.4857142857142857
+xraysiglip,8,Lung Opacity,9,svm_linear_bal,0.5072463768115942
+xraysiglip,8,Lung Opacity,9,svm_rbf_bal,0.5074626865671642
+xraysiglip,8,No Finding,0,qsvm_bal,0.75
+xraysiglip,8,No Finding,0,svm_linear_bal,0.7582938388625592
+xraysiglip,8,No Finding,0,svm_rbf_bal,0.7549019607843137
+xraysiglip,8,No Finding,1,qsvm_bal,0.7864077669902912
+xraysiglip,8,No Finding,1,svm_linear_bal,0.7904761904761904
+xraysiglip,8,No Finding,1,svm_rbf_bal,0.7864077669902912
+xraysiglip,8,No Finding,2,qsvm_bal,0.7452830188679245
+xraysiglip,8,No Finding,2,svm_linear_bal,0.7407407407407407
+xraysiglip,8,No Finding,2,svm_rbf_bal,0.7441860465116279
+xraysiglip,8,No Finding,3,qsvm_bal,0.7804878048780488
+xraysiglip,8,No Finding,3,svm_linear_bal,0.8
+xraysiglip,8,No Finding,3,svm_rbf_bal,0.7804878048780488
+xraysiglip,8,No Finding,4,qsvm_bal,0.7788461538461539
+xraysiglip,8,No Finding,4,svm_linear_bal,0.7641509433962265
+xraysiglip,8,No Finding,4,svm_rbf_bal,0.7751196172248804
+xraysiglip,8,No Finding,5,qsvm_bal,0.7751196172248804
+xraysiglip,8,No Finding,5,svm_linear_bal,0.7596153846153846
+xraysiglip,8,No Finding,5,svm_rbf_bal,0.782608695652174
+xraysiglip,8,No Finding,6,qsvm_bal,0.7641509433962265
+xraysiglip,8,No Finding,6,svm_linear_bal,0.7677725118483413
+xraysiglip,8,No Finding,6,svm_rbf_bal,0.7692307692307693
+xraysiglip,8,No Finding,7,qsvm_bal,0.7537688442211056
+xraysiglip,8,No Finding,7,svm_linear_bal,0.7609756097560976
+xraysiglip,8,No Finding,7,svm_rbf_bal,0.7551020408163265
+xraysiglip,8,No Finding,8,qsvm_bal,0.751269035532995
+xraysiglip,8,No Finding,8,svm_linear_bal,0.7488151658767772
+xraysiglip,8,No Finding,8,svm_rbf_bal,0.7589743589743589
+xraysiglip,8,No Finding,9,qsvm_bal,0.7671232876712328
+xraysiglip,8,No Finding,9,svm_linear_bal,0.7631578947368421
+xraysiglip,8,No Finding,9,svm_rbf_bal,0.7545454545454545
+xraysiglip,8,Pleural Effusion,0,qsvm_bal,0.6538461538461539
+xraysiglip,8,Pleural Effusion,0,svm_linear_bal,0.6732673267326733
+xraysiglip,8,Pleural Effusion,0,svm_rbf_bal,0.6666666666666666
+xraysiglip,8,Pleural Effusion,1,qsvm_bal,0.6138613861386139
+xraysiglip,8,Pleural Effusion,1,svm_linear_bal,0.6326530612244898
+xraysiglip,8,Pleural Effusion,1,svm_rbf_bal,0.6526315789473685
+xraysiglip,8,Pleural Effusion,2,qsvm_bal,0.6037735849056604
+xraysiglip,8,Pleural Effusion,2,svm_linear_bal,0.6095238095238096
+xraysiglip,8,Pleural Effusion,2,svm_rbf_bal,0.6019417475728155
+xraysiglip,8,Pleural Effusion,3,qsvm_bal,0.6436781609195402
+xraysiglip,8,Pleural Effusion,3,svm_linear_bal,0.6222222222222222
+xraysiglip,8,Pleural Effusion,3,svm_rbf_bal,0.6588235294117647
+xraysiglip,8,Pleural Effusion,4,qsvm_bal,0.6597938144329897
+xraysiglip,8,Pleural Effusion,4,svm_linear_bal,0.6813186813186813
+xraysiglip,8,Pleural Effusion,4,svm_rbf_bal,0.6458333333333334
+xraysiglip,8,Pleural Effusion,5,qsvm_bal,0.6923076923076923
+xraysiglip,8,Pleural Effusion,5,svm_linear_bal,0.68
+xraysiglip,8,Pleural Effusion,5,svm_rbf_bal,0.68
+xraysiglip,8,Pleural Effusion,6,qsvm_bal,0.6226415094339622
+xraysiglip,8,Pleural Effusion,6,svm_linear_bal,0.64
+xraysiglip,8,Pleural Effusion,6,svm_rbf_bal,0.6274509803921569
+xraysiglip,8,Pleural Effusion,7,qsvm_bal,0.6355140186915887
+xraysiglip,8,Pleural Effusion,7,svm_linear_bal,0.6017699115044248
+xraysiglip,8,Pleural Effusion,7,svm_rbf_bal,0.6346153846153846
+xraysiglip,8,Pleural Effusion,8,qsvm_bal,0.6857142857142857
+xraysiglip,8,Pleural Effusion,8,svm_linear_bal,0.6476190476190476
+xraysiglip,8,Pleural Effusion,8,svm_rbf_bal,0.6542056074766355
+xraysiglip,8,Pleural Effusion,9,qsvm_bal,0.58
+xraysiglip,8,Pleural Effusion,9,svm_linear_bal,0.5918367346938775
+xraysiglip,8,Pleural Effusion,9,svm_rbf_bal,0.6138613861386139
+xraysiglip,8,Support Devices,0,qsvm_bal,0.7524752475247525
+xraysiglip,8,Support Devices,0,svm_linear_bal,0.7169811320754716
+xraysiglip,8,Support Devices,0,svm_rbf_bal,0.7450980392156863
+xraysiglip,8,Support Devices,1,qsvm_bal,0.7619047619047619
+xraysiglip,8,Support Devices,1,svm_linear_bal,0.7387387387387387
+xraysiglip,8,Support Devices,1,svm_rbf_bal,0.7692307692307693
+xraysiglip,8,Support Devices,2,qsvm_bal,0.7962962962962963
+xraysiglip,8,Support Devices,2,svm_linear_bal,0.717948717948718
+xraysiglip,8,Support Devices,2,svm_rbf_bal,0.8037383177570093
+xraysiglip,8,Support Devices,3,qsvm_bal,0.7368421052631579
+xraysiglip,8,Support Devices,3,svm_linear_bal,0.7521367521367521
+xraysiglip,8,Support Devices,3,svm_rbf_bal,0.7321428571428571
+xraysiglip,8,Support Devices,4,qsvm_bal,0.7256637168141593
+xraysiglip,8,Support Devices,4,svm_linear_bal,0.6666666666666666
+xraysiglip,8,Support Devices,4,svm_rbf_bal,0.7256637168141593
+xraysiglip,8,Support Devices,5,qsvm_bal,0.7272727272727273
+xraysiglip,8,Support Devices,5,svm_linear_bal,0.7419354838709677
+xraysiglip,8,Support Devices,5,svm_rbf_bal,0.7333333333333333
+xraysiglip,8,Support Devices,6,qsvm_bal,0.8411214953271028
+xraysiglip,8,Support Devices,6,svm_linear_bal,0.8181818181818182
+xraysiglip,8,Support Devices,6,svm_rbf_bal,0.8301886792452831
+xraysiglip,8,Support Devices,7,qsvm_bal,0.8288288288288288
+xraysiglip,8,Support Devices,7,svm_linear_bal,0.7719298245614035
+xraysiglip,8,Support Devices,7,svm_rbf_bal,0.8363636363636363
+xraysiglip,8,Support Devices,8,qsvm_bal,0.7413793103448276
+xraysiglip,8,Support Devices,8,svm_linear_bal,0.7301587301587301
+xraysiglip,8,Support Devices,8,svm_rbf_bal,0.7610619469026548
+xraysiglip,8,Support Devices,9,qsvm_bal,0.7884615384615384
+xraysiglip,8,Support Devices,9,svm_linear_bal,0.7619047619047619
+xraysiglip,8,Support Devices,9,svm_rbf_bal,0.7884615384615384

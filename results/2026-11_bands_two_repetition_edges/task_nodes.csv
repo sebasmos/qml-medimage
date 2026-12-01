@@ -1,0 +1,19 @@
+array_task,job,round,host,cpu,family,limit_sec,start,exit
+0,29808716,r1,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),600,Fri Nov 20 16:45:31 EST 2026,0/0
+1,29808716,r1,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),600,Fri Nov 20 16:45:31 EST 2026,0/0
+2,29808716,r1,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),600,Fri Nov 20 20:25:48 EST 2026,0/0
+3,29808716,r1,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),600,Fri Nov 20 20:25:48 EST 2026,0/0
+4,29808716,r1,node2020,AMD EPYC 7513 32-Core Processor,haswell (AVX2),600,Fri Nov 20 22:09:01 EST 2026,0/0
+5,29808716,r1,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),600,Fri Nov 20 20:25:48 EST 2026,0/0
+6,29808716,r1,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),600,Fri Nov 20 17:22:48 EST 2026,0/0
+7,29808716,r1,node1908,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),600,Fri Nov 20 17:32:12 EST 2026,none
+9,29808716,r1,node1621,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),600,Fri Nov 20 18:03:22 EST 2026,none
+10,29808716,r1,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),600,Fri Nov 20 20:17:33 EST 2026,0/0
+11,29808716,r1,node1709,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),600,Fri Nov 20 20:17:33 EST 2026,0/0
+12,29808716,r1,node1804,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),600,Fri Nov 20 20:17:33 EST 2026,none
+14,29808716,r1,node2011,AMD EPYC 7452 32-Core Processor,haswell (AVX2),600,Fri Nov 20 20:17:33 EST 2026,0/0
+7,29854750,r1,node1428,AMD EPYC 7542 32-Core Processor,haswell (AVX2),600,Fri Nov 20 20:27:48 EST 2026,0/0
+8,29854750,r1,node1429,AMD EPYC 7542 32-Core Processor,haswell (AVX2),600,Fri Nov 20 20:27:48 EST 2026,0/0
+9,29854750,r1,node1430,AMD EPYC 7542 32-Core Processor,haswell (AVX2),600,Fri Nov 20 20:27:48 EST 2026,0/0
+13,29870079,r1,node1363,Intel(R) Xeon(R) Gold 6238R CPU @ 2.20GHz,not surveyed,600,Fri Nov 20 23:39:09 EST 2026,0/0
+12,29871825,r1,node1393,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,600,Fri Nov 20 23:39:09 EST 2026,0/0

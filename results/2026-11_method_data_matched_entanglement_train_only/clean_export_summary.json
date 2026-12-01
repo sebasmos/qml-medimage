@@ -1,0 +1,27 @@
+{
+  "gap_id": "GAP-10a",
+  "export_commit": "df92c4bacdc08429f35e4caddc71110a4b0890e3",
+  "check_seeds": [
+    0
+  ],
+  "n_units_checked": 6,
+  "n_different_nodes": 6,
+  "prod_nodes": [
+    "node1703",
+    "node1709",
+    "node1805",
+    "node1911"
+  ],
+  "clean_nodes": [
+    "node1921"
+  ],
+  "tolerance": 0.0042,
+  "mean_abs_diff_f1": 2.6394368589324337e-05,
+  "max_abs_diff_f1": 0.0034840566537908124,
+  "mean_abs_diff_auc": 4.6409236579008685e-05,
+  "max_abs_diff_auc": 0.0002525252525251709,
+  "max_mean_abs_diff": 4.6409236579008685e-05,
+  "substituted_criterion_verdict_changes": 0,
+  "substituted_contrast_verdict_changes": 0,
+  "verdict": "REPRODUCED"
+}

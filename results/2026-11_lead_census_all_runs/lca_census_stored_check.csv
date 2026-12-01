@@ -1,0 +1,66 @@
+check,item,stored,here,agree
+stored lead_census.py run again: md5 of the file it writes,census_by_comparator_class.csv,95e7056dbcb4ae8e08efa9fd2640b4b2,95e7056dbcb4ae8e08efa9fd2640b4b2,1
+stored lead_census.py run again: md5 of the file it writes,census_by_experiment.csv,e82a2ca176941cee120374b33bac48d7,e82a2ca176941cee120374b33bac48d7,1
+stored lead_census.py run again: md5 of the file it writes,census_families_flags.csv,b876866047856a5a0b340c6a53548ae0,b876866047856a5a0b340c6a53548ae0,1
+stored lead_census.py run again: md5 of the file it writes,census_full_size_mimic.csv,b1cc565e469e16bb9edb64dbb032cb70,b1cc565e469e16bb9edb64dbb032cb70,1
+stored lead_census.py run again: md5 of the file it writes,census_removed.csv,6296a80c9a636afe2a997cfef3610fd4,6296a80c9a636afe2a997cfef3610fd4,1
+stored lead_census.py run again: md5 of the file it writes,census_subsets.csv,87288d2a40a3914bfb68dd01d6801aec,87288d2a40a3914bfb68dd01d6801aec,1
+stored lead_census.py run again: md5 of the file it writes,census_versions.csv,a2e134e6b0874d59c2f1e175ec97cca0,a2e134e6b0874d59c2f1e175ec97cca0,1
+stored lead_census.py run again: md5 of the file it writes,summary.md,762bf8ca691a6e637d2f4a8b28d361e1,762bf8ca691a6e637d2f4a8b28d361e1,1
+stored rows of the extended table equal the stored advantages_cells.csv,rows that differ,0,0,1
+stored census_versions.csv against the stored rows here,V1 contrasts,10049,10049,1
+stored census_versions.csv against the stored rows here,V1 families,422,422,1
+stored census_versions.csv against the stored rows here,V1 contrasts_with_p,9857,9857,1
+stored census_versions.csv against the stored rows here,V1 ahead_on_mean,5123,5123,1
+stored census_versions.csv against the stored rows here,V1 behind_on_mean,4819,4819,1
+stored census_versions.csv against the stored rows here,V1 equal_on_mean,75,75,1
+stored census_versions.csv against the stored rows here,V1 no_mean_stored,32,32,1
+stored census_versions.csv against the stored rows here,V1 ahead_raw_p_lt_0_05,2658,2658,1
+stored census_versions.csv against the stored rows here,V1 behind_raw_p_lt_0_05,2127,2127,1
+stored census_versions.csv against the stored rows here,V1 ahead_after_holm,462,462,1
+stored census_versions.csv against the stored rows here,V1 behind_after_holm,351,351,1
+stored census_versions.csv against the stored rows here,V1 ahead_after_holm_and_stored_holm,430,430,1
+stored census_versions.csv against the stored rows here,V1 interval_above_0_no_p,40,40,1
+stored census_versions.csv against the stored rows here,V1 interval_below_0_no_p,20,20,1
+stored census_versions.csv against the stored rows here,V2 contrasts,9653,9653,1
+stored census_versions.csv against the stored rows here,V2 families,402,402,1
+stored census_versions.csv against the stored rows here,V2 contrasts_with_p,9461,9461,1
+stored census_versions.csv against the stored rows here,V2 ahead_on_mean,4941,4941,1
+stored census_versions.csv against the stored rows here,V2 behind_on_mean,4605,4605,1
+stored census_versions.csv against the stored rows here,V2 equal_on_mean,75,75,1
+stored census_versions.csv against the stored rows here,V2 no_mean_stored,32,32,1
+stored census_versions.csv against the stored rows here,V2 ahead_raw_p_lt_0_05,2483,2483,1
+stored census_versions.csv against the stored rows here,V2 behind_raw_p_lt_0_05,1940,1940,1
+stored census_versions.csv against the stored rows here,V2 ahead_after_holm,419,419,1
+stored census_versions.csv against the stored rows here,V2 behind_after_holm,308,308,1
+stored census_versions.csv against the stored rows here,V2 ahead_after_holm_and_stored_holm,387,387,1
+stored census_versions.csv against the stored rows here,V2 interval_above_0_no_p,40,40,1
+stored census_versions.csv against the stored rows here,V2 interval_below_0_no_p,20,20,1
+stored census_versions.csv against the stored rows here,V3 contrasts,9548,9548,1
+stored census_versions.csv against the stored rows here,V3 families,397,397,1
+stored census_versions.csv against the stored rows here,V3 contrasts_with_p,9356,9356,1
+stored census_versions.csv against the stored rows here,V3 ahead_on_mean,4891,4891,1
+stored census_versions.csv against the stored rows here,V3 behind_on_mean,4550,4550,1
+stored census_versions.csv against the stored rows here,V3 equal_on_mean,75,75,1
+stored census_versions.csv against the stored rows here,V3 no_mean_stored,32,32,1
+stored census_versions.csv against the stored rows here,V3 ahead_raw_p_lt_0_05,2482,2482,1
+stored census_versions.csv against the stored rows here,V3 behind_raw_p_lt_0_05,1938,1938,1
+stored census_versions.csv against the stored rows here,V3 ahead_after_holm,419,419,1
+stored census_versions.csv against the stored rows here,V3 behind_after_holm,308,308,1
+stored census_versions.csv against the stored rows here,V3 ahead_after_holm_and_stored_holm,387,387,1
+stored census_versions.csv against the stored rows here,V3 interval_above_0_no_p,40,40,1
+stored census_versions.csv against the stored rows here,V3 interval_below_0_no_p,20,20,1
+stored census_versions.csv against the stored rows here,V3r contrasts,9608,9608,1
+stored census_versions.csv against the stored rows here,V3r families,402,402,1
+stored census_versions.csv against the stored rows here,V3r contrasts_with_p,9416,9416,1
+stored census_versions.csv against the stored rows here,V3r ahead_on_mean,4922,4922,1
+stored census_versions.csv against the stored rows here,V3r behind_on_mean,4579,4579,1
+stored census_versions.csv against the stored rows here,V3r equal_on_mean,75,75,1
+stored census_versions.csv against the stored rows here,V3r no_mean_stored,32,32,1
+stored census_versions.csv against the stored rows here,V3r ahead_raw_p_lt_0_05,2483,2483,1
+stored census_versions.csv against the stored rows here,V3r behind_raw_p_lt_0_05,1939,1939,1
+stored census_versions.csv against the stored rows here,V3r ahead_after_holm,419,419,1
+stored census_versions.csv against the stored rows here,V3r behind_after_holm,308,308,1
+stored census_versions.csv against the stored rows here,V3r ahead_after_holm_and_stored_holm,387,387,1
+stored census_versions.csv against the stored rows here,V3r interval_above_0_no_p,40,40,1
+stored census_versions.csv against the stored rows here,V3r interval_below_0_no_p,20,20,1

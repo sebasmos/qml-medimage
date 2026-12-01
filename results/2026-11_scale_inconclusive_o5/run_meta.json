@@ -1,0 +1,9 @@
+{
+  "slurm_job_id": "30956190",
+  "slurm_node": "node1603",
+  "python": "/home/sebasmos/.conda/envs/qml-medimage/bin/python",
+  "max_abs_diff_vs_stored": 1.1102230246251565e-16,
+  "rows_inconc11": 11,
+  "rows_prim33": 33,
+  "rows_secondary": 198
+}

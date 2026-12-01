@@ -1,0 +1,5 @@
+scope,rows,rows_left_out,contrasts,families,cells,ahead_on_mean,behind_on_mean,ahead_after_holm,behind_after_holm,cells_ahead_after_holm,cells_behind_after_holm
+count 1: stored rows and every new row,with the rows,0,89288,3821,31824,40953,48168,3891,7052,1977,3809
+count 1: stored rows and every new row,without the rows,18,89270,3821,31824,40937,48166,3882,7052,1977,3809
+count 2: stored rows and first readings of new cells,with the rows,0,31824,1770,31824,15514,16196,710,2092,710,2092
+count 2: stored rows and first readings of new cells,without the rows,0,31824,1770,31824,15514,16196,710,2092,710,2092

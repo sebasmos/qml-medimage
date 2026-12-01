@@ -1,0 +1,10 @@
+model,q,seed,n_pairs,exact_pairs_maxabs,exact_pairs_meanabs,exact_pairs_n_gt_1e6,exact_full_train_maxabs,exact_full_test_maxabs,stored_pairs_maxabs,stored_pairs_meanabs,stored_train_maxabs,stored_train_meanabs,stored_test_maxabs,stored_test_meanabs,stored_vs_exact_maxabs,symmetric,unit_diag,feat_maxdiff_lin_data_prepare_vs_paper,job
+medsiglip-448,4,0,500,0.0,0.0,0,0.0,0.0,0.00024242999999996018,3.011681999999974e-05,0.00043660999999994843,2.789603829514496e-05,0.0004228600000000249,2.7386360604368396e-05,0.00043660999999994843,True,True,0.00047091394662857056,27436652
+medsiglip-448,4,1,500,0.0,0.0,0,0.0,1.0000000022492017e-08,,,n/a,,n/a,,,True,True,1.0877847671508789e-05,27436653
+medsiglip-448,4,5,500,0.0,0.0,0,0.0,0.0,,,n/a,,n/a,,,True,True,2.658367156982422e-05,27436654
+medsiglip-448,8,0,500,0.0,0.0,0,0.0,0.0,,,n/a,,n/a,,,True,True,0.000619053840637207,27436655
+medsiglip-448,8,1,500,0.0,0.0,0,0.0,0.0,,,n/a,,n/a,,,True,True,0.00032283365726470947,27436656
+medsiglip-448,8,5,500,0.0,0.0,0,0.0,0.0,,,n/a,,n/a,,,True,True,0.0,27436657
+rad-dino,8,0,500,0.0,0.0,0,0.0,0.0,,,n/a,,n/a,,,True,True,0.0,27436658
+rad-dino,8,1,500,0.0,0.0,0,0.0,0.0,,,n/a,,n/a,,,True,True,0.0,27436659
+rad-dino,8,5,500,0.0,0.0,0,0.0,0.0,,,n/a,,n/a,,,True,True,0.0,27436587

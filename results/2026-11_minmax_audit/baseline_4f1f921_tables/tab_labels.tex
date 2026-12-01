@@ -1,0 +1,66 @@
+% src: results/2026-11_rerun_v2/comparison.csv (insurance, qsvm_bal)
+% src: results/2026-11_tier3_labels/labels_comparison.csv (sex, age, view, race, mortality; 5 seeds; MedSigLIP v1 folder)
+% src: results/2026-11_method_chexpert_labels/comparison.csv (CheXpert findings, 10 seeds)
+% src: results/2026-11_method_comorbidity_labels/comparison.csv (composites C2, C3, C6, 10 seeds)
+% data: data/a_comparison.csv <- results/2026-11_rerun_v2/comparison.csv (commit eeea02566d, md5 1eecef17ba461cb9d0d72902606f7c99)
+% data: data/g2_comparison.csv <- results/2026-11_method_chexpert_labels/comparison.csv (commit 9847278ddc, md5 99d3eba6a4e7d0911fb17a175b2d7a51)
+% data: data/g_labels_comparison.csv <- results/2026-11_tier3_labels/labels_comparison.csv (commit 85e226d2cb, md5 4fe7e28312203b92bf67cf648edc9ac0)
+% data: data/n3_comparison.csv <- results/2026-11_method_comorbidity_labels/comparison.csv (commit dfc9e462ef, md5 08b7cc5976757a98cd0fe2f91b17cc93)
+\begin{table}[!htbp]
+\centering\scriptsize
+\caption{Other labels at $q=8$: balanced QSVM against the balanced linear and RBF SVMs, mean test F1 over seeds and the paired difference.}
+\label{tab:labels}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{0.95}
+\fit{\begin{tabular}{llcccccrcr}
+\toprule
+\multirow{2}{*}{\textbf{Label}} & \multirow{2}{*}{\textbf{Encoder}} & \multirow{2}{*}{\textbf{Seeds}} & \multicolumn{3}{c}{\textbf{Test F1}} & \multicolumn{2}{c}{\textbf{QSVM $-$ linear}} & \multicolumn{2}{c}{\textbf{QSVM $-$ RBF}} \\
+\cmidrule(lr){4-6}\cmidrule(lr){7-8}\cmidrule(lr){9-10}
+ & & & QSVM & Linear & RBF & $\Delta$ F1 & $p$ & $\Delta$ F1 & $p$ \\
+\midrule
+\rowcolor{subtotal}\multicolumn{10}{l}{\textbf{Insurance}} \\
+Insurance (Private) & MedSigLIP & 10 & \pcn{0.523}{52.3} & \pcn{0.526}{52.6} & \best{\pcn{0.527}{52.7}} & \lcell{$-$\pcn{0.003}{0.3}} & \lcell{0.695} & \lcell{$-$\pcn{0.005}{0.5}} & \lcell{0.311} \\
+ & RAD-DINO & 10 & \best{\pcn{0.539}{53.9}} & \pcn{0.525}{52.5} & \pcn{0.535}{53.5} & \wcell{+\pcn{0.014}{1.4}} & \wcell{0.086} & \wcell{+\pcn{0.004}{0.4}} & \wcell{0.451} \\
+\rowcolor{subtotal}\multicolumn{10}{l}{\textbf{Metadata and outcome}} \\
+Sex (F) & MedSigLIP$^\dagger$ & 5 & \pcn{0.691}{69.1} & \pcn{0.632}{63.2} & \best{\pcn{0.696}{69.6}} & \wcell{+\pcn{0.059}{5.9}} & \wcell{0.250} & \lcell{$-$\pcn{0.005}{0.5}} & \lcell{0.875} \\
+ & RAD-DINO & 5 & \best{\pcn{0.915}{91.5}} & \pcn{0.914}{91.4} & \pcn{0.908}{90.8} & \wcell{+\pcn{0.001}{0.1}} & \wcell{0.812} & \wcell{+\pcn{0.006}{0.6}} & \wcell{0.250} \\
+Age $\geq$ 65 & MedSigLIP$^\dagger$ & 5 & \best{\pcn{0.702}{70.2}} & \pcn{0.683}{68.3} & \pcn{0.698}{69.8} & \wcell{+\pcn{0.019}{1.9}} & \wcell{0.062} & \wcell{+\pcn{0.004}{0.4}} & \wcell{0.250} \\
+ & RAD-DINO & 5 & \pcn{0.713}{71.3} & \best{\pcn{0.725}{72.5}} & \pcn{0.712}{71.2} & \lcell{$-$\pcn{0.012}{1.2}} & \lcell{0.375} & \wcell{+\pcn{0.001}{0.1}} & \wcell{0.875} \\
+View (PA) & MedSigLIP$^\dagger$ & 5 & \best{\pcn{0.932}{93.2}} & \pcn{0.922}{92.2} & \pcn{0.928}{92.8} & \wcell{+\pcn{0.010}{1.0}} & \wcell{0.500} & \wcell{+\pcn{0.003}{0.3}} & \wcell{0.500} \\
+ & RAD-DINO & 5 & \pcn{0.966}{96.6} & \pcn{0.960}{96.0} & \best{\pcn{0.970}{97.0}} & \wcell{+\pcn{0.006}{0.6}} & \wcell{0.188} & \lcell{$-$\pcn{0.003}{0.3}} & \lcell{0.250} \\
+Race (non-white) & MedSigLIP$^\dagger$ & 5 & \best{\pcn{0.455}{45.5}} & \pcn{0.453}{45.3} & \pcn{0.453}{45.3} & \wcell{+\pcn{0.002}{0.2}} & \wcell{1.000} & \wcell{+\pcn{0.002}{0.2}} & \wcell{0.750} \\
+ & RAD-DINO & 5 & \pcn{0.426}{42.6} & \pcn{0.384}{38.4} & \best{\pcn{0.438}{43.8}} & \wcell{+\pcn{0.042}{4.2}} & \wcell{0.062} & \lcell{$-$\pcn{0.012}{1.2}} & \lcell{0.500} \\
+Mortality & MedSigLIP$^\dagger$ & 5 & \pcn{0.231}{23.1} & \pcn{0.231}{23.1} & \best{\pcn{0.251}{25.1}} & \wcell{\pcn{0.000}{0.0}} & \wcell{1.000} & \lcell{$-$\pcn{0.020}{2.0}} & \lcell{0.062} \\
+ & RAD-DINO & 5 & \pcn{0.250}{25.0} & \pcn{0.224}{22.4} & \best{\pcn{0.253}{25.3}} & \wcell{+\pcn{0.026}{2.6}} & \wcell{0.125} & \lcell{$-$\pcn{0.004}{0.4}} & \lcell{0.750} \\
+\rowcolor{subtotal}\multicolumn{10}{l}{\textbf{CheXpert findings}} \\
+Atelectasis & MedSigLIP & 10 & \best{\pcn{0.470}{47.0}} & \pcn{0.457}{45.7} & \pcn{0.465}{46.5} & \wcell{+\pcn{0.013}{1.3}} & \wcell{0.156} & \wcell{+\pcn{0.005}{0.5}} & \wcell{0.289} \\
+ & RAD-DINO & 10 & \best{\pcn{0.399}{39.9}} & \pcn{0.386}{38.6} & \pcn{0.394}{39.4} & \wcell{+\pcn{0.013}{1.3}} & \wcell{0.158} & \wcell{+\pcn{0.005}{0.5}} & \wcell{0.316} \\
+ & XraySigLIP & 10 & \pcn{0.473}{47.3} & \best{\pcn{0.479}{47.9}} & \pcn{0.479}{47.9} & \lcell{$-$\pcn{0.006}{0.6}} & \lcell{0.514} & \lcell{$-$\pcn{0.005}{0.5}} & \lcell{0.400} \\
+Cardiomegaly & MedSigLIP & 10 & \pcn{0.444}{44.4} & \best{\pcn{0.471}{47.1}} & \pcn{0.444}{44.4} & \slcell{$-$\pcn{0.028}{2.8}} & \slcell{0.031} & \lcell{$-$\pcn{0.001}{0.1}} & \lcell{0.836} \\
+ & RAD-DINO & 10 & \best{\pcn{0.394}{39.4}} & \pcn{0.392}{39.2} & \pcn{0.390}{39.0} & \wcell{+\pcn{0.002}{0.2}} & \wcell{0.799} & \wcell{+\pcn{0.004}{0.4}} & \wcell{0.367} \\
+ & XraySigLIP & 10 & \pcn{0.495}{49.5} & \best{\pcn{0.508}{50.8}} & \pcn{0.494}{49.4} & \lcell{$-$\pcn{0.013}{1.3}} & \lcell{0.152} & \wcell{+\pcn{0.002}{0.2}} & \wcell{0.805} \\
+Lung Opacity & MedSigLIP & 10 & \pcn{0.477}{47.7} & \best{\pcn{0.487}{48.7}} & \pcn{0.482}{48.2} & \lcell{$-$\pcn{0.009}{0.9}} & \lcell{0.131} & \lcell{$-$\pcn{0.005}{0.5}} & \lcell{0.355} \\
+ & RAD-DINO & 10 & \best{\pcn{0.421}{42.1}} & \pcn{0.421}{42.1} & \pcn{0.420}{42.0} & \wcell{\pcn{0.000}{0.0}} & \wcell{0.996} & \wcell{+\pcn{0.001}{0.1}} & \wcell{0.840} \\
+ & XraySigLIP & 10 & \pcn{0.505}{50.5} & \best{\pcn{0.508}{50.8}} & \pcn{0.502}{50.2} & \lcell{$-$\pcn{0.003}{0.3}} & \lcell{0.764} & \wcell{+\pcn{0.003}{0.3}} & \wcell{0.668} \\
+No Finding & MedSigLIP & 10 & \pcn{0.733}{73.3} & \best{\pcn{0.741}{74.1}} & \pcn{0.736}{73.6} & \slcell{$-$\pcn{0.008}{0.8}} & \slcell{0.029} & \lcell{$-$\pcn{0.003}{0.3}} & \lcell{0.383} \\
+ & RAD-DINO & 10 & \pcn{0.682}{68.2} & \pcn{0.681}{68.1} & \best{\pcn{0.684}{68.4}} & \wcell{+\pcn{0.001}{0.1}} & \wcell{0.773} & \lcell{$-$\pcn{0.002}{0.2}} & \lcell{0.678} \\
+ & XraySigLIP & 10 & \pcn{0.766}{76.6} & \pcn{0.765}{76.5} & \best{\pcn{0.766}{76.6}} & \wcell{+\pcn{0.001}{0.1}} & \wcell{0.887} & \lcell{\pcn{0.000}{0.0}} & \lcell{0.906} \\
+Pleural Effusion & MedSigLIP & 10 & \pcn{0.620}{62.0} & \pcn{0.614}{61.4} & \best{\pcn{0.623}{62.3}} & \wcell{+\pcn{0.006}{0.6}} & \wcell{0.459} & \lcell{$-$\pcn{0.002}{0.2}} & \lcell{0.680} \\
+ & RAD-DINO & 10 & \pcn{0.464}{46.4} & \pcn{0.457}{45.7} & \best{\pcn{0.464}{46.4}} & \wcell{+\pcn{0.007}{0.7}} & \wcell{0.230} & \lcell{\pcn{0.000}{0.0}} & \lcell{0.945} \\
+ & XraySigLIP & 10 & \pcn{0.640}{64.0} & \pcn{0.638}{63.8} & \best{\pcn{0.644}{64.4}} & \wcell{+\pcn{0.002}{0.2}} & \wcell{0.734} & \lcell{$-$\pcn{0.003}{0.3}} & \lcell{0.641} \\
+Support Devices & MedSigLIP & 10 & \pcn{0.705}{70.5} & \best{\pcn{0.708}{70.8}} & \pcn{0.702}{70.2} & \lcell{$-$\pcn{0.003}{0.3}} & \lcell{0.678} & \wcell{+\pcn{0.003}{0.3}} & \wcell{0.521} \\
+ & RAD-DINO & 10 & \pcn{0.533}{53.3} & \pcn{0.500}{50.0} & \best{\pcn{0.542}{54.2}} & \scell{+\pcn{0.033}{3.3}} & \scell{0.043} & \slcell{$-$\pcn{0.008}{0.8}} & \slcell{0.031} \\
+ & XraySigLIP & 10 & \pcn{0.770}{77.0} & \pcn{0.742}{74.2} & \best{\pcn{0.773}{77.3}} & \scell{+\pcn{0.028}{2.8}} & \scell{0.020} & \lcell{$-$\pcn{0.003}{0.3}} & \lcell{0.438} \\
+\rowcolor{subtotal}\multicolumn{10}{l}{\textbf{Composites}} \\
+C2: Edema or Effusion & MedSigLIP & 10 & \best{\pcn{0.676}{67.6}} & \pcn{0.672}{67.2} & \pcn{0.674}{67.4} & \wcell{+\pcn{0.003}{0.3}} & \wcell{0.787} & \wcell{+\pcn{0.001}{0.1}} & \wcell{0.627} \\
+ & RAD-DINO & 10 & \pcn{0.525}{52.5} & \pcn{0.516}{51.6} & \best{\pcn{0.538}{53.8}} & \wcell{+\pcn{0.009}{0.9}} & \wcell{0.281} & \lcell{$-$\pcn{0.013}{1.3}} & \lcell{0.078} \\
+ & XraySigLIP & 10 & \best{\pcn{0.689}{68.9}} & \pcn{0.689}{68.9} & \pcn{0.685}{68.5} & \wcell{\pcn{0.000}{0.0}} & \wcell{0.996} & \wcell{+\pcn{0.003}{0.3}} & \wcell{0.582} \\
+C3: Atelect. xor Effusion & MedSigLIP & 10 & \pcn{0.481}{48.1} & \pcn{0.469}{46.9} & \best{\pcn{0.483}{48.3}} & \wcell{+\pcn{0.012}{1.2}} & \wcell{0.107} & \lcell{$-$\pcn{0.002}{0.2}} & \lcell{0.734} \\
+ & RAD-DINO & 10 & \pcn{0.435}{43.5} & \best{\pcn{0.437}{43.7}} & \pcn{0.434}{43.4} & \lcell{$-$\pcn{0.003}{0.3}} & \lcell{0.625} & \wcell{+\pcn{0.001}{0.1}} & \wcell{0.850} \\
+ & XraySigLIP & 10 & \pcn{0.491}{49.1} & \best{\pcn{0.498}{49.8}} & \pcn{0.491}{49.1} & \lcell{$-$\pcn{0.007}{0.7}} & \lcell{0.424} & \lcell{\pcn{0.000}{0.0}} & \lcell{0.955} \\
+C6: Opacity xor Cardiomeg. & MedSigLIP & 10 & \best{\pcn{0.568}{56.8}} & \pcn{0.562}{56.2} & \pcn{0.566}{56.6} & \wcell{+\pcn{0.006}{0.6}} & \wcell{0.469} & \wcell{+\pcn{0.002}{0.2}} & \wcell{0.672} \\
+ & RAD-DINO & 10 & \pcn{0.520}{52.0} & \best{\pcn{0.525}{52.5}} & \pcn{0.516}{51.6} & \lcell{$-$\pcn{0.005}{0.5}} & \lcell{0.352} & \wcell{+\pcn{0.005}{0.5}} & \wcell{0.422} \\
+ & XraySigLIP & 10 & \best{\pcn{0.593}{59.3}} & \pcn{0.583}{58.3} & \pcn{0.591}{59.1} & \wcell{+\pcn{0.010}{1.0}} & \wcell{0.299} & \wcell{+\pcn{0.002}{0.2}} & \wcell{0.488} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{\keyall{} $^\dagger$ saved MedSigLIP folder (not v2), 5 seeds, so the smallest attainable two-sided $p$ is 0.0625. Bold F1: best of the three. Untestable composites C1, C4, C5 (fewer than 40 test positives) are omitted. Proportions in percent; differences in percentage points.}
+\end{table}

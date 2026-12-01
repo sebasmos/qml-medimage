@@ -1,0 +1,17 @@
+% data: data/f5_patient_overlap.json <- results/2026-11_round8_followups/F5/patient_overlap_counts.json (commit 34d0d53fb6, md5 a9a718fce3f9e05bee5bb88757fdf80e)
+% data: data/s9_fairness.csv <- results/2026-11_method_larger_n/S9/C_fairness.csv (commit 957fe6db1e, md5 ad081e2b1cc82d8eadacd8da8162c258)
+\begin{sidewaystable}[!htbp]
+\centering\footnotesize
+\caption{The full embedding with the same tuning effort on both sides (insurance label, 36,837 training rows, 6,000 test rows): test AUC of the tuned quantum kernel SVM, the tuned RBF SVM and logistic regression, and the difference to the best classical model with its 90\% interval.}
+\label{tab:s9_fairness}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{lrrrrlrccc}
+\toprule
+\textbf{Encoder} & Quantum & RBF SVM & Logistic, weighted & Logistic & \textbf{Best classical} & Diff. & 90\% interval & Within 0.5 points & Exceeds \\
+\midrule
+RAD-DINO & \pcn{0.7844}{78.44} & \pcn{0.7844}{78.44} & \pcn{0.7837}{78.37} & \pcn{0.7839}{78.39} & RBF SVM & \tcell{$-$\pcn{0.00009}{0.009}} & [$-$\pcn{0.00018}{0.018}, \pcn{0.00000}{0.000}] & \tcell{yes} & \tcell{no} \\
+MedSigLIP & \pcn{0.7810}{78.10} & \pcn{0.7810}{78.10} & \pcn{0.7768}{77.68} & \pcn{0.7768}{77.68} & RBF SVM & \tcell{\pcn{0.00000}{0.000}} & [$-$\pcn{0.00002}{0.002}, +\pcn{0.00003}{0.003}] & \tcell{yes} & \tcell{no} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Within \pts{0.005}{0.5}: the interval of the difference lies inside $\pm$\ptsu{0.005}{0.5}{AUC}; exceeds: its lower end is above zero. Interval over test rows grouped by patient. Patients: RAD-DINO 36,837 training rows from 36,837 patients, 6,000 test rows from 6,000 patients, 0 test patients in the training pool; MedSigLIP 36,837 training rows from 36,837 patients, 6,000 test rows from 6,000 patients, 0 test patients in the training pool, so folds grouped by patient would be the same folds. Proportions in percent; differences in percentage points.}
+\end{sidewaystable}

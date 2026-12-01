@@ -1,0 +1,1779 @@
+{
+ "about": "What the README files, the RUNBOOK and the dated notes of each source folder say about replication of each cell of the status table (amendment 7, point 3): quoted by the three second readers. A quote is evidence of what the folder claims, not a result of the census. cell_key and reader were added at the merge.",
+ "claims": [
+  {
+   "cell_id": "C01",
+   "claim": "describes a later run without saying whether it replicates this cell",
+   "quotes": [
+    {
+     "text": "Seven MedSigLIP contrasts move by more than 0.002 or change sign above 0.001: `HB_cka_select` minus `C7t_cka_select` +0.0044 to +0.0015, `HB_avg` minus `C7t_avg` -0.0010 to -0.0032, `HB_alignf` minus `C7t_alignf` +0.0018 to -0.0000, `H7_alignf` minus `C7_alignf` +0.0011 to -0.0014, and the `C7` analogues; for RAD-DINO no shift exceeds 0.0012.",
+     "where": "RUNBOOK.md line 46"
+    },
+    {
+     "text": "**B29, degenerate kernels at 64 to 256 qubits: robust.** Dropping the runs with many near-zero Gram entries removes none of the 120 runs, and removing the degenerate members from each set before the rules changes no contrast by more than 0.001.",
+     "where": "README.md line 435"
+    },
+    {
+     "text": "Seeds 0 to 19 (the existing seeds; no fresh seeds exist, the test rows are shared across the seeds).",
+     "where": "README_R4.md line 3"
+    }
+   ],
+   "which_run": "B30a (C chosen by cross-validation, q = 8, 12, 64, same 20 seeds, AUC) and B29a (64 to 256 qubits with degenerate members removed, same runs, AUC)",
+   "note": "The quoted reruns recompute the AUC of this contrast on the same 20 seeds under a changed setting and in other q cells; no document reruns or discusses the F1 of this cell in the pooled 4 to 256 regime, and the last quote is general.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/b_contrasts.csv|insurance|medsiglip-448-v2|regime=q 4-256 pooled||H7_alignf|C7_alignf|f1",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C02",
+   "claim": "describes a later run without saying whether it replicates this cell",
+   "quotes": [
+    {
+     "text": "Seven MedSigLIP contrasts move by more than 0.002 or change sign above 0.001: `HB_cka_select` minus `C7t_cka_select` +0.0044 to +0.0015, `HB_avg` minus `C7t_avg` -0.0010 to -0.0032, `HB_alignf` minus `C7t_alignf` +0.0018 to -0.0000, `H7_alignf` minus `C7_alignf` +0.0011 to -0.0014, and the `C7` analogues; for RAD-DINO no shift exceeds 0.0012.",
+     "where": "RUNBOOK.md line 46"
+    },
+    {
+     "text": "**B29, degenerate kernels at 64 to 256 qubits: robust.** Dropping the runs with many near-zero Gram entries removes none of the 120 runs, and removing the degenerate members from each set before the rules changes no contrast by more than 0.001.",
+     "where": "README.md line 435"
+    },
+    {
+     "text": "Seeds 0 to 19 (the existing seeds; no fresh seeds exist, the test rows are shared across the seeds).",
+     "where": "README_R4.md line 3"
+    }
+   ],
+   "which_run": "B30a (C chosen by cross-validation, q = 8, 12, 64, same 20 seeds, AUC) and B29a (64 to 256 qubits with degenerate members removed, same runs, AUC)",
+   "note": "The quoted reruns recompute the AUC of this contrast on the same 20 seeds under a changed setting and in other q cells; no document reruns or discusses the F1 of this cell in the pooled 4 to 256 regime, and the last quote is general.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/b_contrasts.csv|insurance|rad-dino|regime=q 4-256 pooled||H7_alignf|C7_alignf|f1",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C03",
+   "claim": "no statement about replication of this cell",
+   "quotes": [
+    {
+     "text": "Seeds 0 to 19 (the existing seeds; no fresh seeds exist, the test rows are shared across the seeds).",
+     "where": "README_R4.md line 3"
+    }
+   ],
+   "which_run": "",
+   "note": "No document reruns or names H7 against C7t (B29a and B30a carry H7 against C7 only); the quote is the general statement of the folder that no fresh seeds exist.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/b_contrasts.csv|insurance|medsiglip-448-v2|regime=q 4-256 pooled||H7_alignf|C7t_alignf|f1",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C04",
+   "claim": "no statement about replication of this cell",
+   "quotes": [
+    {
+     "text": "Seeds 0 to 19 (the existing seeds; no fresh seeds exist, the test rows are shared across the seeds).",
+     "where": "README_R4.md line 3"
+    }
+   ],
+   "which_run": "",
+   "note": "No document reruns or names H7 against C7t (B29a and B30a carry H7 against C7 only); the quote is the general statement of the folder that no fresh seeds exist.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/b_contrasts.csv|insurance|rad-dino|regime=q 4-256 pooled||H7_alignf|C7t_alignf|f1",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C05",
+   "claim": "describes a later run without saying whether it replicates this cell",
+   "quotes": [
+    {
+     "text": "Seven MedSigLIP contrasts move by more than 0.002 or change sign above 0.001: `HB_cka_select` minus `C7t_cka_select` +0.0044 to +0.0015, `HB_avg` minus `C7t_avg` -0.0010 to -0.0032, `HB_alignf` minus `C7t_alignf` +0.0018 to -0.0000, `H7_alignf` minus `C7_alignf` +0.0011 to -0.0014, and the `C7` analogues; for RAD-DINO no shift exceeds 0.0012.",
+     "where": "RUNBOOK.md line 46"
+    },
+    {
+     "text": "**B29, degenerate kernels at 64 to 256 qubits: robust.** Dropping the runs with many near-zero Gram entries removes none of the 120 runs, and removing the degenerate members from each set before the rules changes no contrast by more than 0.001.",
+     "where": "README.md line 435"
+    },
+    {
+     "text": "medsiglip-448-v2 HB_cka_select minus C7_cka_select: +0.0044 to +0.0015",
+     "where": "b30_summary.md line 5"
+    }
+   ],
+   "which_run": "B30a (C chosen by cross-validation, q = 8, 12, 64, same 20 seeds, AUC) and B29a (64 to 256 qubits with degenerate members removed, same runs, AUC)",
+   "note": "The quoted reruns recompute the AUC of this contrast on the same 20 seeds under a changed setting and in other q cells; no document reruns or discusses this cell in the pooled 4 to 256 regime.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/b_contrasts.csv|insurance|medsiglip-448-v2|regime=q 4-256 pooled||HB_cka_select|C7_cka_select|auc",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C06",
+   "claim": "describes a later run without saying whether it replicates this cell",
+   "quotes": [
+    {
+     "text": "**Reading: the headline conclusions transfer under temporal shift** (0 of 36 cell contrasts differ in class and by more than 0.005).",
+     "where": "README_R4.md line 20"
+    },
+    {
+     "text": "**Reading: the transductive step is immaterial** (0 of 24 regime contrasts change by more than 0.002 or flip sign above 0.001); largest absolute change among regime contrasts 0.0007, among per-q contrasts 0.0015. The pinned results of B are kept as reported.",
+     "where": "README_R4.md line 19"
+    },
+    {
+     "text": "with C chosen by cross-validation inside the training split seven MedSigLIP contrasts shift by more than 0.002 or change sign (`HB_cka_select` minus `C7t_cka_select` +0.0044 to +0.0015, `HB_alignf` minus `C7t_alignf` +0.0018 to -0.0000), while the RAD-DINO contrasts stay within 0.0012 of their C = 1 values",
+     "where": "README.md line 344"
+    }
+   ],
+   "which_run": "X03 (temporal split, q = 8, 12, 64, AUC), M22b (full rerun of B with the MinMax step fitted on the training rows, AUC by regime) and B30a (C chosen by cross-validation, q = 8, 12, 64, AUC)",
+   "note": "These runs report the AUC of the contrast per q or per regime on the same 20 seed files (another split, another MinMax fit, another choice of C); none reruns or discusses this cell in the pooled 4 to 256 regime.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/b_contrasts.csv|insurance|medsiglip-448-v2|regime=q 4-256 pooled||HB_cka_select|C7t_cka_select|auc",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C07",
+   "claim": "describes a later run without saying whether it replicates this cell",
+   "quotes": [
+    {
+     "text": "Seven MedSigLIP contrasts move by more than 0.002 or change sign above 0.001: `HB_cka_select` minus `C7t_cka_select` +0.0044 to +0.0015, `HB_avg` minus `C7t_avg` -0.0010 to -0.0032, `HB_alignf` minus `C7t_alignf` +0.0018 to -0.0000, `H7_alignf` minus `C7_alignf` +0.0011 to -0.0014, and the `C7` analogues; for RAD-DINO no shift exceeds 0.0012.",
+     "where": "RUNBOOK.md line 46"
+    },
+    {
+     "text": "**B29, degenerate kernels at 64 to 256 qubits: robust.** Dropping the runs with many near-zero Gram entries removes none of the 120 runs, and removing the degenerate members from each set before the rules changes no contrast by more than 0.001.",
+     "where": "README.md line 435"
+    },
+    {
+     "text": "Seeds 0 to 19 (the existing seeds; no fresh seeds exist, the test rows are shared across the seeds).",
+     "where": "README_R4.md line 3"
+    }
+   ],
+   "which_run": "B30a (C chosen by cross-validation, q = 8, 12, 64, same 20 seeds, AUC) and B29a (64 to 256 qubits with degenerate members removed, same runs, AUC)",
+   "note": "The quoted reruns recompute the AUC of this contrast on the same 20 seeds under a changed setting and in other q cells; no document reruns or discusses the F1 of this cell in the pooled 4 to 256 regime, and the last quote is general.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/b_contrasts.csv|insurance|medsiglip-448-v2|regime=q 4-256 pooled||HB_alignf|C7_alignf|f1",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C08",
+   "claim": "describes a later run without saying whether it replicates this cell",
+   "quotes": [
+    {
+     "text": "Seven MedSigLIP contrasts move by more than 0.002 or change sign above 0.001: `HB_cka_select` minus `C7t_cka_select` +0.0044 to +0.0015, `HB_avg` minus `C7t_avg` -0.0010 to -0.0032, `HB_alignf` minus `C7t_alignf` +0.0018 to -0.0000, `H7_alignf` minus `C7_alignf` +0.0011 to -0.0014, and the `C7` analogues; for RAD-DINO no shift exceeds 0.0012.",
+     "where": "RUNBOOK.md line 46"
+    },
+    {
+     "text": "**B29, degenerate kernels at 64 to 256 qubits: robust.** Dropping the runs with many near-zero Gram entries removes none of the 120 runs, and removing the degenerate members from each set before the rules changes no contrast by more than 0.001.",
+     "where": "README.md line 435"
+    },
+    {
+     "text": "Seeds 0 to 19 (the existing seeds; no fresh seeds exist, the test rows are shared across the seeds).",
+     "where": "README_R4.md line 3"
+    }
+   ],
+   "which_run": "B30a (C chosen by cross-validation, q = 8, 12, 64, same 20 seeds, AUC) and B29a (64 to 256 qubits with degenerate members removed, same runs, AUC)",
+   "note": "The quoted reruns recompute the AUC of this contrast on the same 20 seeds under a changed setting and in other q cells; no document reruns or discusses the F1 of this cell in the pooled 4 to 256 regime, and the last quote is general.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/b_contrasts.csv|insurance|rad-dino|regime=q 4-256 pooled||HB_alignf|C7_alignf|f1",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C09",
+   "claim": "describes a later run without saying whether it replicates this cell",
+   "quotes": [
+    {
+     "text": "**Reading: the headline conclusions transfer under temporal shift** (0 of 36 cell contrasts differ in class and by more than 0.005).",
+     "where": "README_R4.md line 20"
+    },
+    {
+     "text": "**Reading: the transductive step is immaterial** (0 of 24 regime contrasts change by more than 0.002 or flip sign above 0.001); largest absolute change among regime contrasts 0.0007, among per-q contrasts 0.0015. The pinned results of B are kept as reported.",
+     "where": "README_R4.md line 19"
+    },
+    {
+     "text": "with C chosen by cross-validation inside the training split seven MedSigLIP contrasts shift by more than 0.002 or change sign (`HB_cka_select` minus `C7t_cka_select` +0.0044 to +0.0015, `HB_alignf` minus `C7t_alignf` +0.0018 to -0.0000), while the RAD-DINO contrasts stay within 0.0012 of their C = 1 values",
+     "where": "README.md line 344"
+    }
+   ],
+   "which_run": "X03 (temporal split, q = 8, 12, 64, AUC), M22b (full rerun of B with the MinMax step fitted on the training rows, AUC by regime) and B30a (C chosen by cross-validation, q = 8, 12, 64, AUC)",
+   "note": "These runs report the AUC of the contrast per q or per regime on the same 20 seed files (another split, another MinMax fit, another choice of C); none reruns or discusses the F1 of this cell in the pooled 4 to 256 regime.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/b_contrasts.csv|insurance|medsiglip-448-v2|regime=q 4-256 pooled||HB_alignf|C7t_alignf|f1",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C10",
+   "claim": "describes a later run without saying whether it replicates this cell",
+   "quotes": [
+    {
+     "text": "**Reading: the headline conclusions transfer under temporal shift** (0 of 36 cell contrasts differ in class and by more than 0.005).",
+     "where": "README_R4.md line 20"
+    },
+    {
+     "text": "**Reading: the transductive step is immaterial** (0 of 24 regime contrasts change by more than 0.002 or flip sign above 0.001); largest absolute change among regime contrasts 0.0007, among per-q contrasts 0.0015. The pinned results of B are kept as reported.",
+     "where": "README_R4.md line 19"
+    },
+    {
+     "text": "the per-seed RAD-DINO effect of `HB_alignf` minus `C7t_alignf` is correlated across them (B at 4 to 12 qubits with C2 at 400 and 600 rows: 0.78 and 0.63; between the six labels of C3 0.14 on average), so the cells are not independent confirmations.",
+     "where": "README.md line 200"
+    }
+   ],
+   "which_run": "X03 (temporal split, q = 8, 12, 64, AUC), M22b (full rerun of B with the MinMax step fitted on the training rows, AUC by regime) and B30a (C chosen by cross-validation, q = 8, 12, 64, AUC)",
+   "note": "These runs report the AUC of the contrast per q or per regime on the same 20 seed files (another split, another MinMax fit, another choice of C); none reruns or discusses the F1 of this cell in the pooled 4 to 256 regime; the third quote is about the per-seed RAD-DINO effect at 4 to 12 qubits, in C2 and in C3.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/b_contrasts.csv|insurance|rad-dino|regime=q 4-256 pooled||HB_alignf|C7t_alignf|f1",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C11",
+   "claim": "no statement about replication of this cell",
+   "quotes": [
+    {
+     "text": "Seeds 0 to 19 (the existing seeds; no fresh seeds exist, the test rows are shared across the seeds).",
+     "where": "README_R4.md line 3"
+    }
+   ],
+   "which_run": "",
+   "note": "No document reruns or names this contrast (the later runs carry HB_cv_select against the bar only); the quote is the general statement of the folder that no fresh seeds exist.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/b_contrasts.csv|insurance|rad-dino|regime=q 64-256||H7_avg|bar_cvsel|auc",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C12",
+   "claim": "no statement about replication of this cell",
+   "quotes": [
+    {
+     "text": "**Candidates (three per stage, the highest pooled difference to the bar on seeds 0 to 9):** stage 1: `Q8_cv_select`, `H_cv_select`, `H_cka_weight`; stage 2: `H7_cv_select`, `pqk_rule_cv`, `H7_cka_select`.",
+     "where": "README.md line 146"
+    },
+    {
+     "text": "**Stage 2 (q = 64, 128, 256):** nothing significant (smallest Holm p 0.81 on seeds 10 to 19); every 90 percent CI lies inside +-0.02 F1 and 6 of 12 inside +-0.01.",
+     "where": "README.md line 156"
+    },
+    {
+     "text": "Seeds 0 to 19 (the existing seeds; no fresh seeds exist, the test rows are shared across the seeds).",
+     "where": "README_R4.md line 3"
+    }
+   ],
+   "which_run": "Follow-up A, seeds 10 to 19 of stage 2 (the arm against a pre-registered classical bar in the earlier pipeline; not this contrast)",
+   "note": "The first two quotes are about the arm H7_cka_select in the earlier stage 2 design (F1 against a fixed classical bar, seeds 10 to 19), not about its contrast against C7t in the version 3 runs; no document reruns H7 against C7t.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/b_contrasts.csv|insurance|rad-dino|regime=q 64-256||H7_cka_select|C7t_cka_select|f1",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C13",
+   "claim": "describes a later run without saying whether it replicates this cell",
+   "quotes": [
+    {
+     "text": "Seven MedSigLIP contrasts move by more than 0.002 or change sign above 0.001: `HB_cka_select` minus `C7t_cka_select` +0.0044 to +0.0015, `HB_avg` minus `C7t_avg` -0.0010 to -0.0032, `HB_alignf` minus `C7t_alignf` +0.0018 to -0.0000, `H7_alignf` minus `C7_alignf` +0.0011 to -0.0014, and the `C7` analogues; for RAD-DINO no shift exceeds 0.0012.",
+     "where": "RUNBOOK.md line 46"
+    },
+    {
+     "text": "**B29, degenerate kernels at 64 to 256 qubits: robust.** Dropping the runs with many near-zero Gram entries removes none of the 120 runs, and removing the degenerate members from each set before the rules changes no contrast by more than 0.001.",
+     "where": "README.md line 435"
+    },
+    {
+     "text": "Seeds 0 to 19 (the existing seeds; no fresh seeds exist, the test rows are shared across the seeds).",
+     "where": "README_R4.md line 3"
+    }
+   ],
+   "which_run": "B30a (C chosen by cross-validation, q = 8, 12, 64, same 20 seeds, AUC) and B29a (64 to 256 qubits with degenerate members removed, same runs, AUC)",
+   "note": "The quoted reruns recompute the AUC of this contrast on the same 20 seeds under a changed setting and in other q cells; no document reruns or discusses the F1 of this cell in the 64 to 256 regime, and the last quote is general.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/b_contrasts.csv|insurance|medsiglip-448-v2|regime=q 64-256||H7_alignf|C7_alignf|f1",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C14",
+   "claim": "describes a later run without saying whether it replicates this cell",
+   "quotes": [
+    {
+     "text": "Seven MedSigLIP contrasts move by more than 0.002 or change sign above 0.001: `HB_cka_select` minus `C7t_cka_select` +0.0044 to +0.0015, `HB_avg` minus `C7t_avg` -0.0010 to -0.0032, `HB_alignf` minus `C7t_alignf` +0.0018 to -0.0000, `H7_alignf` minus `C7_alignf` +0.0011 to -0.0014, and the `C7` analogues; for RAD-DINO no shift exceeds 0.0012.",
+     "where": "RUNBOOK.md line 46"
+    },
+    {
+     "text": "**B29, degenerate kernels at 64 to 256 qubits: robust.** Dropping the runs with many near-zero Gram entries removes none of the 120 runs, and removing the degenerate members from each set before the rules changes no contrast by more than 0.001.",
+     "where": "README.md line 435"
+    },
+    {
+     "text": "Seeds 0 to 19 (the existing seeds; no fresh seeds exist, the test rows are shared across the seeds).",
+     "where": "README_R4.md line 3"
+    }
+   ],
+   "which_run": "B30a (C chosen by cross-validation, q = 8, 12, 64, same 20 seeds, AUC) and B29a (64 to 256 qubits with degenerate members removed, same runs, AUC)",
+   "note": "The quoted reruns recompute the AUC of this contrast on the same 20 seeds under a changed setting and in other q cells; no document reruns or discusses the F1 of this cell in the 64 to 256 regime, and the last quote is general.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/b_contrasts.csv|insurance|rad-dino|regime=q 64-256||H7_alignf|C7_alignf|f1",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C15",
+   "claim": "no statement about replication of this cell",
+   "quotes": [
+    {
+     "text": "Seeds 0 to 19 (the existing seeds; no fresh seeds exist, the test rows are shared across the seeds).",
+     "where": "README_R4.md line 3"
+    }
+   ],
+   "which_run": "",
+   "note": "No document reruns or names H7 against C7t (B29a and B30a carry H7 against C7 only); the quote is the general statement of the folder that no fresh seeds exist.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/b_contrasts.csv|insurance|medsiglip-448-v2|regime=q 64-256||H7_alignf|C7t_alignf|f1",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C16",
+   "claim": "no statement about replication of this cell",
+   "quotes": [
+    {
+     "text": "Seeds 0 to 19 (the existing seeds; no fresh seeds exist, the test rows are shared across the seeds).",
+     "where": "README_R4.md line 3"
+    }
+   ],
+   "which_run": "",
+   "note": "No document reruns or names H7 against C7t (B29a and B30a carry H7 against C7 only); the quote is the general statement of the folder that no fresh seeds exist.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/b_contrasts.csv|insurance|rad-dino|regime=q 64-256||H7_alignf|C7t_alignf|f1",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C17",
+   "claim": "no statement about replication of this cell",
+   "quotes": [
+    {
+     "text": "Seeds 0 to 19 (the existing seeds; no fresh seeds exist, the test rows are shared across the seeds).",
+     "where": "README_R4.md line 3"
+    }
+   ],
+   "which_run": "",
+   "note": "No document reruns or names this contrast (the later runs carry HB_cv_select against the bar only); the quote is the general statement of the folder that no fresh seeds exist.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/b_contrasts.csv|insurance|rad-dino|regime=q 64-256||HB_avg|bar_cvsel|auc",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C18",
+   "claim": "describes a later run without saying whether it replicates this cell",
+   "quotes": [
+    {
+     "text": "Seven MedSigLIP contrasts move by more than 0.002 or change sign above 0.001: `HB_cka_select` minus `C7t_cka_select` +0.0044 to +0.0015, `HB_avg` minus `C7t_avg` -0.0010 to -0.0032, `HB_alignf` minus `C7t_alignf` +0.0018 to -0.0000, `H7_alignf` minus `C7_alignf` +0.0011 to -0.0014, and the `C7` analogues; for RAD-DINO no shift exceeds 0.0012.",
+     "where": "RUNBOOK.md line 46"
+    },
+    {
+     "text": "**B29, degenerate kernels at 64 to 256 qubits: robust.** Dropping the runs with many near-zero Gram entries removes none of the 120 runs, and removing the degenerate members from each set before the rules changes no contrast by more than 0.001.",
+     "where": "README.md line 435"
+    },
+    {
+     "text": "Seeds 0 to 19 (the existing seeds; no fresh seeds exist, the test rows are shared across the seeds).",
+     "where": "README_R4.md line 3"
+    }
+   ],
+   "which_run": "B30a (C chosen by cross-validation, q = 8, 12, 64, same 20 seeds, AUC) and B29a (64 to 256 qubits with degenerate members removed, same runs, AUC)",
+   "note": "The quoted reruns recompute the AUC of this contrast on the same 20 seeds under a changed setting and in other q cells; no document reruns or discusses the F1 of this cell in the 64 to 256 regime, and the last quote is general.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/b_contrasts.csv|insurance|rad-dino|regime=q 64-256||HB_cka_select|C7_cka_select|f1",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C19",
+   "claim": "describes a later run without saying whether it replicates this cell",
+   "quotes": [
+    {
+     "text": "**Reading: the headline conclusions transfer under temporal shift** (0 of 36 cell contrasts differ in class and by more than 0.005).",
+     "where": "README_R4.md line 20"
+    },
+    {
+     "text": "**Reading: the transductive step is immaterial** (0 of 24 regime contrasts change by more than 0.002 or flip sign above 0.001); largest absolute change among regime contrasts 0.0007, among per-q contrasts 0.0015. The pinned results of B are kept as reported.",
+     "where": "README_R4.md line 19"
+    },
+    {
+     "text": "with C chosen by cross-validation inside the training split seven MedSigLIP contrasts shift by more than 0.002 or change sign (`HB_cka_select` minus `C7t_cka_select` +0.0044 to +0.0015, `HB_alignf` minus `C7t_alignf` +0.0018 to -0.0000), while the RAD-DINO contrasts stay within 0.0012 of their C = 1 values",
+     "where": "README.md line 344"
+    }
+   ],
+   "which_run": "X03 (temporal split, q = 8, 12, 64, AUC), M22b (full rerun of B with the MinMax step fitted on the training rows, AUC by regime) and B30a (C chosen by cross-validation, q = 8, 12, 64, AUC)",
+   "note": "These runs report the AUC of the contrast per q or per regime on the same 20 seed files (another split, another MinMax fit, another choice of C); none reruns or discusses the F1 of this cell in the 64 to 256 regime.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/b_contrasts.csv|insurance|rad-dino|regime=q 64-256||HB_cka_select|C7t_cka_select|f1",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C20",
+   "claim": "describes a later run without saying whether it replicates this cell",
+   "quotes": [
+    {
+     "text": "Seven MedSigLIP contrasts move by more than 0.002 or change sign above 0.001: `HB_cka_select` minus `C7t_cka_select` +0.0044 to +0.0015, `HB_avg` minus `C7t_avg` -0.0010 to -0.0032, `HB_alignf` minus `C7t_alignf` +0.0018 to -0.0000, `H7_alignf` minus `C7_alignf` +0.0011 to -0.0014, and the `C7` analogues; for RAD-DINO no shift exceeds 0.0012.",
+     "where": "RUNBOOK.md line 46"
+    },
+    {
+     "text": "**B29, degenerate kernels at 64 to 256 qubits: robust.** Dropping the runs with many near-zero Gram entries removes none of the 120 runs, and removing the degenerate members from each set before the rules changes no contrast by more than 0.001.",
+     "where": "README.md line 435"
+    },
+    {
+     "text": "Seeds 0 to 19 (the existing seeds; no fresh seeds exist, the test rows are shared across the seeds).",
+     "where": "README_R4.md line 3"
+    }
+   ],
+   "which_run": "B30a (C chosen by cross-validation, q = 8, 12, 64, same 20 seeds, AUC) and B29a (64 to 256 qubits with degenerate members removed, same runs, AUC)",
+   "note": "The quoted reruns recompute the AUC of this contrast on the same 20 seeds under a changed setting and in other q cells; no document reruns or discusses the F1 of this cell in the 64 to 256 regime, and the last quote is general.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/b_contrasts.csv|insurance|medsiglip-448-v2|regime=q 64-256||HB_alignf|C7_alignf|f1",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C21",
+   "claim": "describes a later run without saying whether it replicates this cell",
+   "quotes": [
+    {
+     "text": "Seven MedSigLIP contrasts move by more than 0.002 or change sign above 0.001: `HB_cka_select` minus `C7t_cka_select` +0.0044 to +0.0015, `HB_avg` minus `C7t_avg` -0.0010 to -0.0032, `HB_alignf` minus `C7t_alignf` +0.0018 to -0.0000, `H7_alignf` minus `C7_alignf` +0.0011 to -0.0014, and the `C7` analogues; for RAD-DINO no shift exceeds 0.0012.",
+     "where": "RUNBOOK.md line 46"
+    },
+    {
+     "text": "**B29, degenerate kernels at 64 to 256 qubits: robust.** Dropping the runs with many near-zero Gram entries removes none of the 120 runs, and removing the degenerate members from each set before the rules changes no contrast by more than 0.001.",
+     "where": "README.md line 435"
+    },
+    {
+     "text": "Seeds 0 to 19 (the existing seeds; no fresh seeds exist, the test rows are shared across the seeds).",
+     "where": "README_R4.md line 3"
+    }
+   ],
+   "which_run": "B30a (C chosen by cross-validation, q = 8, 12, 64, same 20 seeds, AUC) and B29a (64 to 256 qubits with degenerate members removed, same runs, AUC)",
+   "note": "The quoted reruns recompute the AUC of this contrast on the same 20 seeds under a changed setting and in other q cells; no document reruns or discusses the F1 of this cell in the 64 to 256 regime, and the last quote is general.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/b_contrasts.csv|insurance|rad-dino|regime=q 64-256||HB_alignf|C7_alignf|f1",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C22",
+   "claim": "describes a later run without saying whether it replicates this cell",
+   "quotes": [
+    {
+     "text": "**Reading: the headline conclusions transfer under temporal shift** (0 of 36 cell contrasts differ in class and by more than 0.005).",
+     "where": "README_R4.md line 20"
+    },
+    {
+     "text": "**Reading: the transductive step is immaterial** (0 of 24 regime contrasts change by more than 0.002 or flip sign above 0.001); largest absolute change among regime contrasts 0.0007, among per-q contrasts 0.0015. The pinned results of B are kept as reported.",
+     "where": "README_R4.md line 19"
+    },
+    {
+     "text": "with C chosen by cross-validation inside the training split seven MedSigLIP contrasts shift by more than 0.002 or change sign (`HB_cka_select` minus `C7t_cka_select` +0.0044 to +0.0015, `HB_alignf` minus `C7t_alignf` +0.0018 to -0.0000), while the RAD-DINO contrasts stay within 0.0012 of their C = 1 values",
+     "where": "README.md line 344"
+    }
+   ],
+   "which_run": "X03 (temporal split, q = 8, 12, 64, AUC), M22b (full rerun of B with the MinMax step fitted on the training rows, AUC by regime) and B30a (C chosen by cross-validation, q = 8, 12, 64, AUC)",
+   "note": "These runs report the AUC of the contrast per q or per regime on the same 20 seed files (another split, another MinMax fit, another choice of C); none reruns or discusses the F1 of this cell in the 64 to 256 regime.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/b_contrasts.csv|insurance|medsiglip-448-v2|regime=q 64-256||HB_alignf|C7t_alignf|f1",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C23",
+   "claim": "describes a later run without saying whether it replicates this cell",
+   "quotes": [
+    {
+     "text": "**Reading: the headline conclusions transfer under temporal shift** (0 of 36 cell contrasts differ in class and by more than 0.005).",
+     "where": "README_R4.md line 20"
+    },
+    {
+     "text": "**Reading: the transductive step is immaterial** (0 of 24 regime contrasts change by more than 0.002 or flip sign above 0.001); largest absolute change among regime contrasts 0.0007, among per-q contrasts 0.0015. The pinned results of B are kept as reported.",
+     "where": "README_R4.md line 19"
+    },
+    {
+     "text": "the per-seed RAD-DINO effect of `HB_alignf` minus `C7t_alignf` is correlated across them (B at 4 to 12 qubits with C2 at 400 and 600 rows: 0.78 and 0.63; between the six labels of C3 0.14 on average), so the cells are not independent confirmations.",
+     "where": "README.md line 200"
+    }
+   ],
+   "which_run": "X03 (temporal split, q = 8, 12, 64, AUC), M22b (full rerun of B with the MinMax step fitted on the training rows, AUC by regime) and B30a (C chosen by cross-validation, q = 8, 12, 64, AUC)",
+   "note": "These runs report the AUC of the contrast per q or per regime on the same 20 seed files (another split, another MinMax fit, another choice of C); none reruns or discusses the F1 of this cell in the 64 to 256 regime; the third quote is about the per-seed RAD-DINO effect at 4 to 12 qubits, in C2 and in C3.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/b_contrasts.csv|insurance|rad-dino|regime=q 64-256||HB_alignf|C7t_alignf|f1",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C24",
+   "claim": "says exploratory, no replication claimed",
+   "quotes": [
+    {
+     "text": "**C2 small n:** 100, 200, 283, 400, 600 labelled training rows (stratified subsample), q = 4 and 8, seeds 0 to 19 (exploratory).",
+     "where": "README.md line 169"
+    },
+    {
+     "text": "This is the clearest positive result for a single quantum kernel against its tuned classical counterpart (the hybrid-set effect under alignment weights is the other one, see C3, H1 and H2) and it was picked out of ten cells, so it was replicated on new training subsamples (C2c, next).",
+     "where": "README.md line 191"
+    },
+    {
+     "text": "**Primary result: confirmed for MedSigLIP, not confirmed for RAD-DINO.** `fid_cv` minus `rbf_cv` on draws 1 to 4: +0.0069 (+0.0032 to +0.0108) / +0.0035 (+0.0006 to +0.0065) (14 / 13 of 20 seeds); unadjusted p 0.0075 / 0.0747, Holm over the two encoders 0.015 / 0.075.",
+     "where": "README.md line 195"
+    }
+   ],
+   "which_run": "C2c: draws 1 to 4, four new training subsamples of the same 20 splits with the same test rows (AUC only)",
+   "note": "The replication C2c and its outcome (confirmed for MedSigLIP, not confirmed for RAD-DINO) are for the AUC of the contrast pooled over 100 and 200 rows; the F1 of this cell was not rerun or discussed, and C2 itself is labelled exploratory.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv|insurance|medsiglip-448-v2|ntrain=100||fid_cv|rbf_cv|f1",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C25",
+   "claim": "says exploratory, no replication claimed",
+   "quotes": [
+    {
+     "text": "**C2 small n:** 100, 200, 283, 400, 600 labelled training rows (stratified subsample), q = 4 and 8, seeds 0 to 19 (exploratory).",
+     "where": "README.md line 169"
+    },
+    {
+     "text": "This is the clearest positive result for a single quantum kernel against its tuned classical counterpart (the hybrid-set effect under alignment weights is the other one, see C3, H1 and H2) and it was picked out of ten cells, so it was replicated on new training subsamples (C2c, next).",
+     "where": "README.md line 191"
+    },
+    {
+     "text": "**Primary result: confirmed for MedSigLIP, not confirmed for RAD-DINO.** `fid_cv` minus `rbf_cv` on draws 1 to 4: +0.0069 (+0.0032 to +0.0108) / +0.0035 (+0.0006 to +0.0065) (14 / 13 of 20 seeds); unadjusted p 0.0075 / 0.0747, Holm over the two encoders 0.015 / 0.075.",
+     "where": "README.md line 195"
+    }
+   ],
+   "which_run": "C2c: draws 1 to 4, four new training subsamples of the same 20 splits with the same test rows (AUC only)",
+   "note": "The replication C2c and its outcome (confirmed for MedSigLIP, not confirmed for RAD-DINO) are for the AUC of the contrast pooled over 100 and 200 rows; the F1 of this cell was not rerun or discussed, and C2 itself is labelled exploratory.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv|insurance|rad-dino|ntrain=100||fid_cv|rbf_cv|f1",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C26",
+   "claim": "says exploratory, no replication claimed",
+   "quotes": [
+    {
+     "text": "In C2 and C3 the contrasts of `HB_cka_select` and `HB_alignf` against `C7t` were added after the unmatched contrast `HB_alignf` minus `C7_alignf` had shown the largest hybrid differences of the study; they are exploratory.",
+     "where": "README.md line 167"
+    },
+    {
+     "text": "The C3 table showed a hybrid signal under alignment weights that the README had not reported; the matched contrasts `HB_alignf` and `HB_cka_select` against `C7t` were then added to the C2 and C3 tables (exploratory, stated as such)",
+     "where": "RUNBOOK.md line 24"
+    },
+    {
+     "text": "The matched-set contrasts of C2 and C3 were added after earlier results and are labelled exploratory; the replication of the small-n signal shares its test rows; fresh seeds do not exist (the embedding splits cover seeds 0 to 19).",
+     "where": "README.md line 392"
+    }
+   ],
+   "which_run": "",
+   "note": "The quotes are about the C2 and C3 contrasts of the hybrid set against C7t in general; the F1 of this cell (200 rows, RAD-DINO) is not discussed, and the replication C2c holds no hybrid contrast (c2c_contrasts.csv).",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv|insurance|rad-dino|ntrain=200||HB_alignf|C7t_alignf|f1",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C27",
+   "claim": "says replicated or confirmed",
+   "quotes": [
+    {
+     "text": "**Primary result: confirmed for MedSigLIP, not confirmed for RAD-DINO.** `fid_cv` minus `rbf_cv` on draws 1 to 4: +0.0069 (+0.0032 to +0.0108) / +0.0035 (+0.0006 to +0.0065) (14 / 13 of 20 seeds); unadjusted p 0.0075 / 0.0747, Holm over the two encoders 0.015 / 0.075.",
+     "where": "README.md line 195"
+    },
+    {
+     "text": "Limits: the replication shares its test rows with the exploratory run, so it replicates over training samples only and the confirmation for MedSigLIP is marginal (Holm-adjusted p 0.015 / 0.075, MedSigLIP / RAD-DINO)",
+     "where": "README.md line 197"
+    },
+    {
+     "text": "All other rows are secondary and carry no confirmatory claim.",
+     "where": "b_summary.md line 2960"
+    }
+   ],
+   "which_run": "C2c (draws 1 to 4); this cell is the 100-row part of that replication run",
+   "note": "The confirmed wording is for the pre-specified contrast pooled over 100 and 200 rows; this 100-row row is reported by size (README.md line 195: 100 rows +0.0089 / +0.0041) without a test of its own.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/c2c_contrasts.csv|insurance|medsiglip-448-v2|sample=draws 1-4 ntrain=100||fid_cv|rbf_cv|auc",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C28",
+   "claim": "describes a later run without saying whether it replicates this cell",
+   "quotes": [
+    {
+     "text": "C1, C3 and the tuned entangling kernels were first run on seeds 0 to 9 and extended to seeds 10 to 19 afterwards with the same code",
+     "where": "README.md line 170"
+    },
+    {
+     "text": "Analysis unchanged: all 20 seeds pooled; the two batches compared as a consistency check. **Outcome:** C1 and C3 keep their picture",
+     "where": "RUNBOOK.md line 24"
+    },
+    {
+     "text": "In C2 and C3 the contrasts of `HB_cka_select` and `HB_alignf` against `C7t` were added after the unmatched contrast `HB_alignf` minus `C7_alignf` had shown the largest hybrid differences of the study; they are exploratory.",
+     "where": "README.md line 167"
+    }
+   ],
+   "which_run": "X1: seeds 10 to 19 of C3, run with the same code and pooled with seeds 0 to 9",
+   "note": "The quotes are about the C3 experiment as a whole: no sentence says whether this contrast on this label held in both seed batches; the follow-up contrasts against C7t are the ones labelled exploratory.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv|Lung Opacity|rad-dino|label=Lung Opacity||HB_alignf|C7_alignf|auc",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C29",
+   "claim": "describes a later run without saying whether it replicates this cell",
+   "quotes": [
+    {
+     "text": "C1, C3 and the tuned entangling kernels were first run on seeds 0 to 9 and extended to seeds 10 to 19 afterwards with the same code",
+     "where": "README.md line 170"
+    },
+    {
+     "text": "Analysis unchanged: all 20 seeds pooled; the two batches compared as a consistency check. **Outcome:** C1 and C3 keep their picture",
+     "where": "RUNBOOK.md line 24"
+    },
+    {
+     "text": "In C2 and C3 the contrasts of `HB_cka_select` and `HB_alignf` against `C7t` were added after the unmatched contrast `HB_alignf` minus `C7_alignf` had shown the largest hybrid differences of the study; they are exploratory.",
+     "where": "README.md line 167"
+    }
+   ],
+   "which_run": "X1: seeds 10 to 19 of C3, run with the same code and pooled with seeds 0 to 9",
+   "note": "The quotes are about the C3 experiment as a whole: no sentence says whether this contrast on this label held in both seed batches, nor is its F1 discussed; the follow-up contrasts against C7t are the ones labelled exploratory.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv|Lung Opacity|rad-dino|label=Lung Opacity||HB_alignf|C7_alignf|f1",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C30",
+   "claim": "says exploratory, no replication claimed",
+   "quotes": [
+    {
+     "text": "In C2 and C3 the contrasts of `HB_cka_select` and `HB_alignf` against `C7t` were added after the unmatched contrast `HB_alignf` minus `C7_alignf` had shown the largest hybrid differences of the study; they are exploratory.",
+     "where": "README.md line 167"
+    },
+    {
+     "text": "the per-seed RAD-DINO effect of `HB_alignf` minus `C7t_alignf` is correlated across them (B at 4 to 12 qubits with C2 at 400 and 600 rows: 0.78 and 0.63; between the six labels of C3 0.14 on average), so the cells are not independent confirmations.",
+     "where": "README.md line 200"
+    },
+    {
+     "text": "Reading 3 (alignment-weight lead of C3): persists for MedSigLIP (mean over the six labels +0.0027, positive in 5 of 6), inconclusive for RAD-DINO (+0.0015, positive in 3 of 6); at 4 to 12 qubits C3 had about 0 and +0.0033.",
+     "where": "README_B02.md line 8"
+    }
+   ],
+   "which_run": "B02a: the same six labels at 64, 128 and 256 qubits on the same 20 seeds",
+   "note": "B02a is another regime (64 to 256 qubits) and reads the mean over the six labels in AUC, not this label at 4 to 12 qubits; the first two quotes are about the contrast in C2 and C3 in general.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv|Lung Opacity|rad-dino|label=Lung Opacity||HB_alignf|C7t_alignf|auc",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C31",
+   "claim": "says exploratory, no replication claimed",
+   "quotes": [
+    {
+     "text": "In C2 and C3 the contrasts of `HB_cka_select` and `HB_alignf` against `C7t` were added after the unmatched contrast `HB_alignf` minus `C7_alignf` had shown the largest hybrid differences of the study; they are exploratory.",
+     "where": "README.md line 167"
+    },
+    {
+     "text": "the per-seed RAD-DINO effect of `HB_alignf` minus `C7t_alignf` is correlated across them (B at 4 to 12 qubits with C2 at 400 and 600 rows: 0.78 and 0.63; between the six labels of C3 0.14 on average), so the cells are not independent confirmations.",
+     "where": "README.md line 200"
+    },
+    {
+     "text": "Reading 3 (alignment-weight lead of C3): persists for MedSigLIP (mean over the six labels +0.0027, positive in 5 of 6), inconclusive for RAD-DINO (+0.0015, positive in 3 of 6); at 4 to 12 qubits C3 had about 0 and +0.0033.",
+     "where": "README_B02.md line 8"
+    }
+   ],
+   "which_run": "B02a: the same six labels at 64, 128 and 256 qubits on the same 20 seeds",
+   "note": "B02a is another regime (64 to 256 qubits) and reads the mean over the six labels in AUC, not this label at 4 to 12 qubits and not its F1; the first two quotes are about the contrast in C2 and C3 in general.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv|Lung Opacity|rad-dino|label=Lung Opacity||HB_alignf|C7t_alignf|f1",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C32",
+   "claim": "describes a later run without saying whether it replicates this cell",
+   "quotes": [
+    {
+     "text": "C1, C3 and the tuned entangling kernels were first run on seeds 0 to 9 and extended to seeds 10 to 19 afterwards with the same code",
+     "where": "README.md line 170"
+    },
+    {
+     "text": "Analysis unchanged: all 20 seeds pooled; the two batches compared as a consistency check. **Outcome:** C1 and C3 keep their picture",
+     "where": "RUNBOOK.md line 24"
+    },
+    {
+     "text": "In C2 and C3 the contrasts of `HB_cka_select` and `HB_alignf` against `C7t` were added after the unmatched contrast `HB_alignf` minus `C7_alignf` had shown the largest hybrid differences of the study; they are exploratory.",
+     "where": "README.md line 167"
+    }
+   ],
+   "which_run": "X1: seeds 10 to 19 of C3, run with the same code and pooled with seeds 0 to 9",
+   "note": "The quotes are about the C3 experiment as a whole: no sentence says whether this contrast on this label held in both seed batches; the follow-up contrasts against C7t are the ones labelled exploratory.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv|Support Devices|rad-dino|label=Support Devices||HB_alignf|C7_alignf|auc",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C33",
+   "claim": "says exploratory, no replication claimed",
+   "quotes": [
+    {
+     "text": "In C2 and C3 the contrasts of `HB_cka_select` and `HB_alignf` against `C7t` were added after the unmatched contrast `HB_alignf` minus `C7_alignf` had shown the largest hybrid differences of the study; they are exploratory.",
+     "where": "README.md line 167"
+    },
+    {
+     "text": "the per-seed RAD-DINO effect of `HB_alignf` minus `C7t_alignf` is correlated across them (B at 4 to 12 qubits with C2 at 400 and 600 rows: 0.78 and 0.63; between the six labels of C3 0.14 on average), so the cells are not independent confirmations.",
+     "where": "README.md line 200"
+    },
+    {
+     "text": "Reading 3 (alignment-weight lead of C3): persists for MedSigLIP (mean over the six labels +0.0027, positive in 5 of 6), inconclusive for RAD-DINO (+0.0015, positive in 3 of 6); at 4 to 12 qubits C3 had about 0 and +0.0033.",
+     "where": "README_B02.md line 8"
+    }
+   ],
+   "which_run": "B02a: the same six labels at 64, 128 and 256 qubits on the same 20 seeds",
+   "note": "B02a is another regime (64 to 256 qubits) and reads the mean over the six labels in AUC, not this label at 4 to 12 qubits; the first two quotes are about the contrast in C2 and C3 in general.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv|Support Devices|rad-dino|label=Support Devices||HB_alignf|C7t_alignf|auc",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C56",
+   "claim": "describes a later run without saying whether it replicates this cell",
+   "quotes": [
+    {
+     "text": "A second pass over a wider grid is declared now: max_depth 1, 2, 4; 50, 100 or 300 trees; learning rate 0.05 or 0.1 (18 configurations, a superset of the first grid), same cells, folds and seeds, results in `parts_xgb_wide/`",
+     "where": "RUNBOOK.md line 38"
+    },
+    {
+     "text": "XGB1 (specified in `RUNBOOK.md`, with its decision rule, before any run) tunes XGBoost 2.1.4 by 5-fold cross-validated AUC on the training rows",
+     "where": "README.md line 268"
+    },
+    {
+     "text": "Aggregators re-run in place on the stored parts: `aggregate_rm1.py`, `aggregate_xgb.py` and `run_entangling_tfi.py aggregate` rewrite every output file with the same checksums as before",
+     "where": "REPRODUCE.md line 45"
+    }
+   ],
+   "which_run": "second pass of XGB1 (wider grid of 18 configurations, xgb_pca_wide; same cells, folds and seeds)",
+   "note": "No sentence says whether the lead of the quantum arm over XGBoost holds in the second pass (README.md line 278 reports the first-pass lead only); the quotes are about XGB1 as a whole, and the checks of the replication in REPRODUCE.md are a re-run of the aggregator on stored parts, not new draws.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/b_contrasts.csv|insurance|medsiglip-448-v2|regime=q 4-12||fid_cv|xgb_pca_tuned|auc",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C57",
+   "claim": "describes a later run without saying whether it replicates this cell",
+   "quotes": [
+    {
+     "text": "A second pass over a wider grid is declared now: max_depth 1, 2, 4; 50, 100 or 300 trees; learning rate 0.05 or 0.1 (18 configurations, a superset of the first grid), same cells, folds and seeds, results in `parts_xgb_wide/`",
+     "where": "RUNBOOK.md line 38"
+    },
+    {
+     "text": "XGB1 (specified in `RUNBOOK.md`, with its decision rule, before any run) tunes XGBoost 2.1.4 by 5-fold cross-validated AUC on the training rows",
+     "where": "README.md line 268"
+    },
+    {
+     "text": "Aggregators re-run in place on the stored parts: `aggregate_rm1.py`, `aggregate_xgb.py` and `run_entangling_tfi.py aggregate` rewrite every output file with the same checksums as before",
+     "where": "REPRODUCE.md line 45"
+    }
+   ],
+   "which_run": "second pass of XGB1 (wider grid of 18 configurations, xgb_pca_wide; same cells, folds and seeds)",
+   "note": "No sentence says whether the lead of the quantum arm over XGBoost holds in the second pass (README.md line 278 reports the first-pass lead only); the quotes are about XGB1 as a whole, and the checks of the replication in REPRODUCE.md are a re-run of the aggregator on stored parts, not new draws.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/b_contrasts.csv|insurance|rad-dino|regime=q 4-12||fid_cv|xgb_pca_tuned|auc",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C58",
+   "claim": "describes a later run without saying whether it replicates this cell",
+   "quotes": [
+    {
+     "text": "A second pass over a wider grid is declared now: max_depth 1, 2, 4; 50, 100 or 300 trees; learning rate 0.05 or 0.1 (18 configurations, a superset of the first grid), same cells, folds and seeds, results in `parts_xgb_wide/`",
+     "where": "RUNBOOK.md line 38"
+    },
+    {
+     "text": "XGB1 (specified in `RUNBOOK.md`, with its decision rule, before any run) tunes XGBoost 2.1.4 by 5-fold cross-validated AUC on the training rows",
+     "where": "README.md line 268"
+    },
+    {
+     "text": "Aggregators re-run in place on the stored parts: `aggregate_rm1.py`, `aggregate_xgb.py` and `run_entangling_tfi.py aggregate` rewrite every output file with the same checksums as before",
+     "where": "REPRODUCE.md line 45"
+    }
+   ],
+   "which_run": "second pass of XGB1 (wider grid of 18 configurations, xgb_pca_wide; same cells, folds and seeds)",
+   "note": "No sentence says whether the lead of the quantum arm over XGBoost holds in the second pass (README.md line 278 reports the first-pass lead only); the quotes are about XGB1 as a whole, and the checks of the replication in REPRODUCE.md are a re-run of the aggregator on stored parts, not new draws.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/b_contrasts.csv|insurance|medsiglip-448-v2|regime=q 64-256||fid_cv|xgb_pca_tuned|auc",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C59",
+   "claim": "describes a later run without saying whether it replicates this cell",
+   "quotes": [
+    {
+     "text": "A second pass over a wider grid is declared now: max_depth 1, 2, 4; 50, 100 or 300 trees; learning rate 0.05 or 0.1 (18 configurations, a superset of the first grid), same cells, folds and seeds, results in `parts_xgb_wide/`",
+     "where": "RUNBOOK.md line 38"
+    },
+    {
+     "text": "XGB1 (specified in `RUNBOOK.md`, with its decision rule, before any run) tunes XGBoost 2.1.4 by 5-fold cross-validated AUC on the training rows",
+     "where": "README.md line 268"
+    },
+    {
+     "text": "Aggregators re-run in place on the stored parts: `aggregate_rm1.py`, `aggregate_xgb.py` and `run_entangling_tfi.py aggregate` rewrite every output file with the same checksums as before",
+     "where": "REPRODUCE.md line 45"
+    }
+   ],
+   "which_run": "second pass of XGB1 (wider grid of 18 configurations, xgb_pca_wide; same cells, folds and seeds)",
+   "note": "No sentence says whether the lead of the quantum arm over XGBoost holds in the second pass (README.md line 278 reports the first-pass lead only); the quotes are about XGB1 as a whole, and the checks of the replication in REPRODUCE.md are a re-run of the aggregator on stored parts, not new draws.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/b_contrasts.csv|insurance|rad-dino|regime=q 64-256||fid_cv|xgb_pca_tuned|auc",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C60",
+   "claim": "describes a later run without saying whether it replicates this cell",
+   "quotes": [
+    {
+     "text": "A second pass over a wider grid is declared now: max_depth 1, 2, 4; 50, 100 or 300 trees; learning rate 0.05 or 0.1 (18 configurations, a superset of the first grid), same cells, folds and seeds, results in `parts_xgb_wide/`",
+     "where": "RUNBOOK.md line 38"
+    },
+    {
+     "text": "XGB1 (specified in `RUNBOOK.md`, with its decision rule, before any run) tunes XGBoost 2.1.4 by 5-fold cross-validated AUC on the training rows",
+     "where": "README.md line 268"
+    },
+    {
+     "text": "Aggregators re-run in place on the stored parts: `aggregate_rm1.py`, `aggregate_xgb.py` and `run_entangling_tfi.py aggregate` rewrite every output file with the same checksums as before",
+     "where": "REPRODUCE.md line 45"
+    }
+   ],
+   "which_run": "second pass of XGB1 (wider grid of 18 configurations, xgb_pca_wide; same cells, folds and seeds)",
+   "note": "No sentence says whether the lead of the quantum arm over XGBoost holds in the second pass (README.md line 278 reports the first-pass lead only); the quotes are about XGB1 as a whole, and the checks of the replication in REPRODUCE.md are a re-run of the aggregator on stored parts, not new draws.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/b_contrasts.csv|insurance|medsiglip-448-v2|regime=q 4-12||pqk_cv|xgb_pca_tuned|auc",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C61",
+   "claim": "describes a later run without saying whether it replicates this cell",
+   "quotes": [
+    {
+     "text": "A second pass over a wider grid is declared now: max_depth 1, 2, 4; 50, 100 or 300 trees; learning rate 0.05 or 0.1 (18 configurations, a superset of the first grid), same cells, folds and seeds, results in `parts_xgb_wide/`",
+     "where": "RUNBOOK.md line 38"
+    },
+    {
+     "text": "XGB1 (specified in `RUNBOOK.md`, with its decision rule, before any run) tunes XGBoost 2.1.4 by 5-fold cross-validated AUC on the training rows",
+     "where": "README.md line 268"
+    },
+    {
+     "text": "Aggregators re-run in place on the stored parts: `aggregate_rm1.py`, `aggregate_xgb.py` and `run_entangling_tfi.py aggregate` rewrite every output file with the same checksums as before",
+     "where": "REPRODUCE.md line 45"
+    }
+   ],
+   "which_run": "second pass of XGB1 (wider grid of 18 configurations, xgb_pca_wide; same cells, folds and seeds)",
+   "note": "No sentence says whether the lead of the quantum arm over XGBoost holds in the second pass (README.md line 278 reports the first-pass lead only); the quotes are about XGB1 as a whole, and the checks of the replication in REPRODUCE.md are a re-run of the aggregator on stored parts, not new draws.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/b_contrasts.csv|insurance|rad-dino|regime=q 4-12||pqk_cv|xgb_pca_tuned|auc",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C62",
+   "claim": "describes a later run without saying whether it replicates this cell",
+   "quotes": [
+    {
+     "text": "A second pass over a wider grid is declared now: max_depth 1, 2, 4; 50, 100 or 300 trees; learning rate 0.05 or 0.1 (18 configurations, a superset of the first grid), same cells, folds and seeds, results in `parts_xgb_wide/`",
+     "where": "RUNBOOK.md line 38"
+    },
+    {
+     "text": "XGB1 (specified in `RUNBOOK.md`, with its decision rule, before any run) tunes XGBoost 2.1.4 by 5-fold cross-validated AUC on the training rows",
+     "where": "README.md line 268"
+    },
+    {
+     "text": "Aggregators re-run in place on the stored parts: `aggregate_rm1.py`, `aggregate_xgb.py` and `run_entangling_tfi.py aggregate` rewrite every output file with the same checksums as before",
+     "where": "REPRODUCE.md line 45"
+    }
+   ],
+   "which_run": "second pass of XGB1 (wider grid of 18 configurations, xgb_pca_wide; same cells, folds and seeds)",
+   "note": "No sentence says whether the lead of the quantum arm over XGBoost holds in the second pass (README.md line 278 reports the first-pass lead only); the quotes are about XGB1 as a whole, and the checks of the replication in REPRODUCE.md are a re-run of the aggregator on stored parts, not new draws.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/b_contrasts.csv|insurance|medsiglip-448-v2|regime=q 64-256||pqk_cv|xgb_pca_tuned|auc",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C63",
+   "claim": "describes a later run without saying whether it replicates this cell",
+   "quotes": [
+    {
+     "text": "A second pass over a wider grid is declared now: max_depth 1, 2, 4; 50, 100 or 300 trees; learning rate 0.05 or 0.1 (18 configurations, a superset of the first grid), same cells, folds and seeds, results in `parts_xgb_wide/`",
+     "where": "RUNBOOK.md line 38"
+    },
+    {
+     "text": "XGB1 (specified in `RUNBOOK.md`, with its decision rule, before any run) tunes XGBoost 2.1.4 by 5-fold cross-validated AUC on the training rows",
+     "where": "README.md line 268"
+    },
+    {
+     "text": "Aggregators re-run in place on the stored parts: `aggregate_rm1.py`, `aggregate_xgb.py` and `run_entangling_tfi.py aggregate` rewrite every output file with the same checksums as before",
+     "where": "REPRODUCE.md line 45"
+    }
+   ],
+   "which_run": "second pass of XGB1 (wider grid of 18 configurations, xgb_pca_wide; same cells, folds and seeds)",
+   "note": "No sentence says whether the lead of the quantum arm over XGBoost holds in the second pass (README.md line 278 reports the first-pass lead only); the quotes are about XGB1 as a whole, and the checks of the replication in REPRODUCE.md are a re-run of the aggregator on stored parts, not new draws.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/b_contrasts.csv|insurance|rad-dino|regime=q 64-256||pqk_cv|xgb_pca_tuned|auc",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C64",
+   "claim": "describes a later run without saying whether it replicates this cell",
+   "quotes": [
+    {
+     "text": "A second pass over a wider grid is declared now: max_depth 1, 2, 4; 50, 100 or 300 trees; learning rate 0.05 or 0.1 (18 configurations, a superset of the first grid), same cells, folds and seeds, results in `parts_xgb_wide/`",
+     "where": "RUNBOOK.md line 38"
+    },
+    {
+     "text": "XGB1 (specified in `RUNBOOK.md`, with its decision rule, before any run) tunes XGBoost 2.1.4 by 5-fold cross-validated AUC on the training rows",
+     "where": "README.md line 268"
+    },
+    {
+     "text": "Aggregators re-run in place on the stored parts: `aggregate_rm1.py`, `aggregate_xgb.py` and `run_entangling_tfi.py aggregate` rewrite every output file with the same checksums as before",
+     "where": "REPRODUCE.md line 45"
+    }
+   ],
+   "which_run": "second pass of XGB1 (wider grid of 18 configurations, xgb_pca_wide; same cells, folds and seeds)",
+   "note": "No sentence says whether the lead of the quantum arm over XGBoost holds in the second pass (README.md line 278 reports the first-pass lead only); the quotes are about XGB1 as a whole, and the checks of the replication in REPRODUCE.md are a re-run of the aggregator on stored parts, not new draws.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/b_contrasts.csv|insurance|rad-dino|regime=q 4-12||HB_alignf|xgb_pca_tuned|auc",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C65",
+   "claim": "describes a later run without saying whether it replicates this cell",
+   "quotes": [
+    {
+     "text": "A second pass over a wider grid is declared now: max_depth 1, 2, 4; 50, 100 or 300 trees; learning rate 0.05 or 0.1 (18 configurations, a superset of the first grid), same cells, folds and seeds, results in `parts_xgb_wide/`",
+     "where": "RUNBOOK.md line 38"
+    },
+    {
+     "text": "XGB1 (specified in `RUNBOOK.md`, with its decision rule, before any run) tunes XGBoost 2.1.4 by 5-fold cross-validated AUC on the training rows",
+     "where": "README.md line 268"
+    },
+    {
+     "text": "Aggregators re-run in place on the stored parts: `aggregate_rm1.py`, `aggregate_xgb.py` and `run_entangling_tfi.py aggregate` rewrite every output file with the same checksums as before",
+     "where": "REPRODUCE.md line 45"
+    }
+   ],
+   "which_run": "second pass of XGB1 (wider grid of 18 configurations, xgb_pca_wide; same cells, folds and seeds)",
+   "note": "No sentence says whether the lead of the quantum arm over XGBoost holds in the second pass (README.md line 278 reports the first-pass lead only); the quotes are about XGB1 as a whole, and the checks of the replication in REPRODUCE.md are a re-run of the aggregator on stored parts, not new draws.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/b_contrasts.csv|insurance|medsiglip-448-v2|regime=q 64-256||HB_alignf|xgb_pca_tuned|auc",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C66",
+   "claim": "describes a later run without saying whether it replicates this cell",
+   "quotes": [
+    {
+     "text": "A second pass over a wider grid is declared now: max_depth 1, 2, 4; 50, 100 or 300 trees; learning rate 0.05 or 0.1 (18 configurations, a superset of the first grid), same cells, folds and seeds, results in `parts_xgb_wide/`",
+     "where": "RUNBOOK.md line 38"
+    },
+    {
+     "text": "XGB1 (specified in `RUNBOOK.md`, with its decision rule, before any run) tunes XGBoost 2.1.4 by 5-fold cross-validated AUC on the training rows",
+     "where": "README.md line 268"
+    },
+    {
+     "text": "Aggregators re-run in place on the stored parts: `aggregate_rm1.py`, `aggregate_xgb.py` and `run_entangling_tfi.py aggregate` rewrite every output file with the same checksums as before",
+     "where": "REPRODUCE.md line 45"
+    }
+   ],
+   "which_run": "second pass of XGB1 (wider grid of 18 configurations, xgb_pca_wide; same cells, folds and seeds)",
+   "note": "No sentence says whether the lead of the quantum arm over XGBoost holds in the second pass (README.md line 278 reports the first-pass lead only); the quotes are about XGB1 as a whole, and the checks of the replication in REPRODUCE.md are a re-run of the aggregator on stored parts, not new draws.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/b_contrasts.csv|insurance|rad-dino|regime=q 64-256||HB_alignf|xgb_pca_tuned|auc",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C67",
+   "claim": "describes a later run without saying whether it replicates this cell",
+   "quotes": [
+    {
+     "text": "A second pass over a wider grid is declared now: max_depth 1, 2, 4; 50, 100 or 300 trees; learning rate 0.05 or 0.1 (18 configurations, a superset of the first grid), same cells, folds and seeds, results in `parts_xgb_wide/`",
+     "where": "RUNBOOK.md line 38"
+    },
+    {
+     "text": "XGB1 (specified in `RUNBOOK.md`, with its decision rule, before any run) tunes XGBoost 2.1.4 by 5-fold cross-validated AUC on the training rows",
+     "where": "README.md line 268"
+    },
+    {
+     "text": "Aggregators re-run in place on the stored parts: `aggregate_rm1.py`, `aggregate_xgb.py` and `run_entangling_tfi.py aggregate` rewrite every output file with the same checksums as before",
+     "where": "REPRODUCE.md line 45"
+    }
+   ],
+   "which_run": "this cell is the second pass of XGB1 (xgb_full_wide); the first pass (xgb_full, four configurations) is the earlier run of the same contrast",
+   "note": "The quotes are about XGB1 as a whole: no sentence compares the two passes for the quantum arm against whole-embedding XGBoost, and the checks of the replication in REPRODUCE.md are a re-run of the aggregator on stored parts, not new draws.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/b_contrasts.csv|insurance|rad-dino|regime=q 64-256||fid_cv|xgb_full_tuned|auc",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C68",
+   "claim": "describes a later run without saying whether it replicates this cell",
+   "quotes": [
+    {
+     "text": "A second pass over a wider grid is declared now: max_depth 1, 2, 4; 50, 100 or 300 trees; learning rate 0.05 or 0.1 (18 configurations, a superset of the first grid), same cells, folds and seeds, results in `parts_xgb_wide/`",
+     "where": "RUNBOOK.md line 38"
+    },
+    {
+     "text": "XGB1 (specified in `RUNBOOK.md`, with its decision rule, before any run) tunes XGBoost 2.1.4 by 5-fold cross-validated AUC on the training rows",
+     "where": "README.md line 268"
+    },
+    {
+     "text": "Aggregators re-run in place on the stored parts: `aggregate_rm1.py`, `aggregate_xgb.py` and `run_entangling_tfi.py aggregate` rewrite every output file with the same checksums as before",
+     "where": "REPRODUCE.md line 45"
+    }
+   ],
+   "which_run": "this cell is the second pass of XGB1 (xgb_full_wide); the first pass (xgb_full, four configurations) is the earlier run of the same contrast",
+   "note": "The quotes are about XGB1 as a whole: no sentence compares the two passes for the quantum arm against whole-embedding XGBoost, and the checks of the replication in REPRODUCE.md are a re-run of the aggregator on stored parts, not new draws.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/b_contrasts.csv|insurance|rad-dino|regime=q 64-256||pqk_cv|xgb_full_tuned|auc",
+   "reader": "R1"
+  },
+  {
+   "cell_id": "C34",
+   "claim": "says not replicated or not confirmed",
+   "quotes": [
+    {
+     "text": "**Design (committed before the runs, RUNBOOK row B02a).** `run_b.py` unchanged (`--label`, kernels at q >= 13 are the exact matrix product state kernels): six labels x two encoders x q = 64, 128, 256 x seeds 0 to 19 = 720 runs, folder `parts_b02/`.",
+     "where": "README_B02.md:4"
+    },
+    {
+     "text": "Limits as stated in advance: the 20 seeds are the embedding splits (the test rows of C3, no fresh seeds exist), one dataset, one circuit, labels correlated across findings.",
+     "where": "README_B02.md:10"
+    }
+   ],
+   "which_run": "",
+   "note": "The limit sentence is about the whole B02a run (registered in advance, run on the 20 existing seeds, test rows shared with C3), not about this cell; no sentence says in so many words that this cell was or was not replicated, and no run follows B02a. This cell is not one of the three cells the README lists as ahead.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/b02_contrasts.csv|Cardiomegaly|rad-dino|q64-256||HB_cka_select|C7t_cka_select|auc",
+   "reader": "R2"
+  },
+  {
+   "cell_id": "C35",
+   "claim": "says not replicated or not confirmed",
+   "quotes": [
+    {
+     "text": "Limits as stated in advance: the 20 seeds are the embedding splits (the test rows of C3, no fresh seeds exist), one dataset, one circuit, labels correlated across findings.",
+     "where": "README_B02.md:10"
+    },
+    {
+     "text": "The three cells that are ahead are also three of 72 selected by a rule tested over a family of 72 (Holm accounts for that), and the matched classical set is the weak one (the tuned RBF itself is not beaten by any quantum kernel).",
+     "where": "README_B02.md:10"
+    },
+    {
+     "text": "**Design (committed before the runs, RUNBOOK row B02a).** `run_b.py` unchanged (`--label`, kernels at q >= 13 are the exact matrix product state kernels): six labels x two encoders x q = 64, 128, 256 x seeds 0 to 19 = 720 runs, folder `parts_b02/`.",
+     "where": "README_B02.md:4"
+    }
+   ],
+   "which_run": "",
+   "note": "The limit sentence is about the whole B02a run (registered in advance, run on the 20 existing seeds, test rows shared with C3), not about this cell; no sentence says in so many words that this cell was or was not replicated, and no run follows B02a.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/b02_contrasts.csv|Lung Opacity|rad-dino|q64-256||HB_cka_select|C7t_cka_select|auc",
+   "reader": "R2"
+  },
+  {
+   "cell_id": "C36",
+   "claim": "says not replicated or not confirmed",
+   "quotes": [
+    {
+     "text": "Limits as stated in advance: the 20 seeds are the embedding splits (the test rows of C3, no fresh seeds exist), one dataset, one circuit, labels correlated across findings.",
+     "where": "README_B02.md:10"
+    },
+    {
+     "text": "The three cells that are ahead are also three of 72 selected by a rule tested over a family of 72 (Holm accounts for that), and the matched classical set is the weak one (the tuned RBF itself is not beaten by any quantum kernel).",
+     "where": "README_B02.md:10"
+    },
+    {
+     "text": "Reading 3 (alignment-weight lead of C3): persists for MedSigLIP (mean over the six labels +0.0027, positive in 5 of 6), inconclusive for RAD-DINO (+0.0015, positive in 3 of 6); at 4 to 12 qubits C3 had about 0 and +0.0033.",
+     "where": "README_B02.md:8"
+    }
+   ],
+   "which_run": "B02a itself (the cell's own run), read as the follow-up of C3 at 64 to 256 qubits; no run follows B02a",
+   "note": "The limit sentence is about the whole B02a run (registered in advance, run on the 20 existing seeds, test rows shared with C3), not about this cell; no sentence says in so many words that this cell was or was not replicated, and no run follows B02a. Reading 3 is about the mean over the six labels per encoder and compares with C3 at 4 to 12 qubits, where MedSigLIP had about 0; it is not a sentence about this label.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/b02_contrasts.csv|No Finding|medsiglip-448-v2|q64-256||HB_alignf|C7t_alignf|auc",
+   "reader": "R2"
+  },
+  {
+   "cell_id": "C37",
+   "claim": "says not replicated or not confirmed",
+   "quotes": [
+    {
+     "text": "Limits as stated in advance: the 20 seeds are the embedding splits (the test rows of C3, no fresh seeds exist), one dataset, one circuit, labels correlated across findings.",
+     "where": "README_B02.md:10"
+    },
+    {
+     "text": "The three cells that are ahead are also three of 72 selected by a rule tested over a family of 72 (Holm accounts for that), and the matched classical set is the weak one (the tuned RBF itself is not beaten by any quantum kernel).",
+     "where": "README_B02.md:10"
+    },
+    {
+     "text": "**Design (committed before the runs, RUNBOOK row B02a).** `run_b.py` unchanged (`--label`, kernels at q >= 13 are the exact matrix product state kernels): six labels x two encoders x q = 64, 128, 256 x seeds 0 to 19 = 720 runs, folder `parts_b02/`.",
+     "where": "README_B02.md:4"
+    }
+   ],
+   "which_run": "",
+   "note": "The limit sentence is about the whole B02a run (registered in advance, run on the 20 existing seeds, test rows shared with C3), not about this cell; no sentence says in so many words that this cell was or was not replicated, and no run follows B02a. Reading 3 of the same README (alignment weights) does not cover CKA selection.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/b02_contrasts.csv|No Finding|medsiglip-448-v2|q64-256||HB_cka_select|C7t_cka_select|auc",
+   "reader": "R2"
+  },
+  {
+   "cell_id": "C38",
+   "claim": "no statement about replication of this cell",
+   "quotes": [
+    {
+     "text": "**Design (committed before the runs, RUNBOOK row B01b).** `run_b01b.py` imports `run_b_public` (only the data loader of `run_b.py` is replaced) and calls `run_c12.py` and `run_c7m.py` unchanged: same Fashion-MNIST draws, seeds 0 to 99, splits and folds as B01, 200 runs, classical kernels only.",
+     "where": "README_B01.md:109"
+    },
+    {
+     "text": "**Validity.** The recomputed `C7t` rules and `rbf_cv` reproduce the stored B01 values exactly (largest AUC difference 0 over 10 checks).",
+     "where": "README_B01.md:110"
+    },
+    {
+     "text": "Limits as stated in advance: one image pair, one cell, raw pixels, 150 test images per seed, overlapping draws.",
+     "where": "README_B01.md:120"
+    }
+   ],
+   "which_run": "",
+   "note": "The run was registered in advance and reuses the draws, seeds, splits and folds of B01 (not fresh draws); no sentence speaks about replication of this contrast and no run follows B01b.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/b01b_cells.csv|fashion-mnist|none (pixels)|q64|registered|HB_avg|C12_avg|auc",
+   "reader": "R2"
+  },
+  {
+   "cell_id": "C39",
+   "claim": "no statement about replication of this cell",
+   "quotes": [
+    {
+     "text": "**Design (committed before the runs, RUNBOOK row B01b).** `run_b01b.py` imports `run_b_public` (only the data loader of `run_b.py` is replaced) and calls `run_c12.py` and `run_c7m.py` unchanged: same Fashion-MNIST draws, seeds 0 to 99, splits and folds as B01, 200 runs, classical kernels only.",
+     "where": "README_B01.md:109"
+    },
+    {
+     "text": "**Validity.** The recomputed `C7t` rules and `rbf_cv` reproduce the stored B01 values exactly (largest AUC difference 0 over 10 checks).",
+     "where": "README_B01.md:110"
+    },
+    {
+     "text": "Limits as stated in advance: one image pair, one cell, raw pixels, 150 test images per seed, overlapping draws.",
+     "where": "README_B01.md:120"
+    }
+   ],
+   "which_run": "",
+   "note": "The run was registered in advance and reuses the draws, seeds, splits and folds of B01 (not fresh draws); no sentence speaks about replication of this contrast and no run follows B01b.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/b01b_cells.csv|fashion-mnist|none (pixels)|q64|registered|HB_cka_select|C12_cka_select|auc",
+   "reader": "R2"
+  },
+  {
+   "cell_id": "C40",
+   "claim": "no statement about replication of this cell",
+   "quotes": [
+    {
+     "text": "(3) Reported beside, outside the readings: the same two contrasts for `alignf` and `cv_select`, and `C12_<rule>` and `C7m_<rule>` minus `rbf_cv`.",
+     "where": "RUNBOOK.md:42"
+    },
+    {
+     "text": "**Design (committed before the runs, RUNBOOK row B01b).** `run_b01b.py` imports `run_b_public` (only the data loader of `run_b.py` is replaced) and calls `run_c12.py` and `run_c7m.py` unchanged: same Fashion-MNIST draws, seeds 0 to 99, splits and folds as B01, 200 runs, classical kernels only.",
+     "where": "README_B01.md:109"
+    },
+    {
+     "text": "Limits as stated in advance: one image pair, one cell, raw pixels, 150 test images per seed, overlapping draws.",
+     "where": "README_B01.md:120"
+    }
+   ],
+   "which_run": "",
+   "note": "The run was registered in advance and reuses the draws, seeds, splits and folds of B01 (not fresh draws); no sentence speaks about replication of this contrast and no run follows B01b. This contrast (alignment weights against C12) was written in advance as a side report outside the readings; the README text gives the arm against C7m only.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/b01b_cells.csv|fashion-mnist|none (pixels)|q64|beside|HB_alignf|C12_alignf|auc",
+   "reader": "R2"
+  },
+  {
+   "cell_id": "C45",
+   "claim": "says not replicated or not confirmed",
+   "quotes": [
+    {
+     "text": "Same split, preprocessing, balanced SVC, tuning criterion (5-fold CV-AUC) and baselines as C4; the angle-scale grid runs from 1 to 1/1024 from the start (C4 stopped at 1/128 and E2 extended it); the hybrid sets of C4 are not repeated.",
+     "where": "README.md:260"
+    },
+    {
+     "text": "The rule-scale and classical results of seeds 10 to 19 were computed twice, first without the tuned block and then with it, on different nodes: 2159 of the 2160 (cell, seed, method) AUC values agree to within 0.001",
+     "where": "README.md:252"
+    },
+    {
+     "text": "the README reports a lead (cell, size, exact sign-flip p, 8 cells looked at, not replicated because no unused seeds exist) and adds it to the register as a signal to replicate",
+     "where": "RUNBOOK.md:37"
+    }
+   ],
+   "which_run": "F1 (Ising-chain circuits at 64, 128, 256 qubits), the later run on the C4 design, which leaves the hybrid sets out",
+   "note": "The first quote is about the hybrid sets of C4 in general, in the design of the later run F1; the README text on these sets is on AUC pooled over q, and no sentence speaks about the F1 metric at one q. The second quote is a recomputation of the same seeds (AUC values), not a replication; the third is the rule of the later run F1 for a lead of that run.",
+   "cell_key": "hybrid study, per q grid|insurance|medsiglip-448-v2|q64||HE_cka_select|C9_cka_select (matched classical set; tuned-or-matched class)|f1",
+   "reader": "R2"
+  },
+  {
+   "cell_id": "C46",
+   "claim": "says not replicated or not confirmed",
+   "quotes": [
+    {
+     "text": "Same split, preprocessing, balanced SVC, tuning criterion (5-fold CV-AUC) and baselines as C4; the angle-scale grid runs from 1 to 1/1024 from the start (C4 stopped at 1/128 and E2 extended it); the hybrid sets of C4 are not repeated.",
+     "where": "README.md:260"
+    },
+    {
+     "text": "The rule-scale and classical results of seeds 10 to 19 were computed twice, first without the tuned block and then with it, on different nodes: 2159 of the 2160 (cell, seed, method) AUC values agree to within 0.001",
+     "where": "README.md:252"
+    },
+    {
+     "text": "the README reports a lead (cell, size, exact sign-flip p, 8 cells looked at, not replicated because no unused seeds exist) and adds it to the register as a signal to replicate",
+     "where": "RUNBOOK.md:37"
+    }
+   ],
+   "which_run": "F1 (Ising-chain circuits at 64, 128, 256 qubits), the later run on the C4 design, which leaves the hybrid sets out",
+   "note": "The first quote is about the hybrid sets of C4 in general, in the design of the later run F1; the README text on these sets is on AUC pooled over q, and no sentence speaks about the F1 metric at one q. The second quote is a recomputation of the same seeds (AUC values), not a replication; the third is the rule of the later run F1 for a lead of that run.",
+   "cell_key": "hybrid study, per q grid|insurance|medsiglip-448-v2|q64||HEx_cka_select|C9_cka_select (matched classical set; tuned-or-matched class)|f1",
+   "reader": "R2"
+  },
+  {
+   "cell_id": "C47",
+   "claim": "says not replicated or not confirmed",
+   "quotes": [
+    {
+     "text": "Same split, preprocessing, balanced SVC, tuning criterion (5-fold CV-AUC) and baselines as C4; the angle-scale grid runs from 1 to 1/1024 from the start (C4 stopped at 1/128 and E2 extended it); the hybrid sets of C4 are not repeated.",
+     "where": "README.md:260"
+    },
+    {
+     "text": "The rule-scale and classical results of seeds 10 to 19 were computed twice, first without the tuned block and then with it, on different nodes: 2159 of the 2160 (cell, seed, method) AUC values agree to within 0.001",
+     "where": "README.md:252"
+    },
+    {
+     "text": "the README reports a lead (cell, size, exact sign-flip p, 8 cells looked at, not replicated because no unused seeds exist) and adds it to the register as a signal to replicate",
+     "where": "RUNBOOK.md:37"
+    }
+   ],
+   "which_run": "F1 (Ising-chain circuits at 64, 128, 256 qubits), the later run on the C4 design, which leaves the hybrid sets out",
+   "note": "The first quote is about the hybrid sets of C4 in general, in the design of the later run F1; the README text on these sets is on AUC pooled over q, and no sentence speaks about the F1 metric at one q. The second quote is a recomputation of the same seeds (AUC values), not a replication; the third is the rule of the later run F1 for a lead of that run.",
+   "cell_key": "hybrid study, per q grid|insurance|rad-dino|q128||HEx_cka_select|C9_cka_select (matched classical set; tuned-or-matched class)|f1",
+   "reader": "R2"
+  },
+  {
+   "cell_id": "C48",
+   "claim": "says not replicated or not confirmed",
+   "quotes": [
+    {
+     "text": "Same split, preprocessing, balanced SVC, tuning criterion (5-fold CV-AUC) and baselines as C4; the angle-scale grid runs from 1 to 1/1024 from the start (C4 stopped at 1/128 and E2 extended it); the hybrid sets of C4 are not repeated.",
+     "where": "README.md:260"
+    },
+    {
+     "text": "The rule-scale and classical results of seeds 10 to 19 were computed twice, first without the tuned block and then with it, on different nodes: 2159 of the 2160 (cell, seed, method) AUC values agree to within 0.001",
+     "where": "README.md:252"
+    },
+    {
+     "text": "the README reports a lead (cell, size, exact sign-flip p, 8 cells looked at, not replicated because no unused seeds exist) and adds it to the register as a signal to replicate",
+     "where": "RUNBOOK.md:37"
+    }
+   ],
+   "which_run": "F1 (Ising-chain circuits at 64, 128, 256 qubits), the later run on the C4 design, which leaves the hybrid sets out",
+   "note": "The first quote is about the hybrid sets of C4 in general, in the design of the later run F1; the README text on these sets is on AUC pooled over q, and no sentence speaks about the F1 metric at one q. The second quote is a recomputation of the same seeds (AUC values), not a replication; the third is the rule of the later run F1 for a lead of that run.",
+   "cell_key": "hybrid study, per q grid|insurance|rad-dino|q256||HE_cka_select|C9_cka_select (matched classical set; tuned-or-matched class)|f1",
+   "reader": "R2"
+  },
+  {
+   "cell_id": "C49",
+   "claim": "says not replicated or not confirmed",
+   "quotes": [
+    {
+     "text": "Same split, preprocessing, balanced SVC, tuning criterion (5-fold CV-AUC) and baselines as C4; the angle-scale grid runs from 1 to 1/1024 from the start (C4 stopped at 1/128 and E2 extended it); the hybrid sets of C4 are not repeated.",
+     "where": "README.md:260"
+    },
+    {
+     "text": "The rule-scale and classical results of seeds 10 to 19 were computed twice, first without the tuned block and then with it, on different nodes: 2159 of the 2160 (cell, seed, method) AUC values agree to within 0.001",
+     "where": "README.md:252"
+    },
+    {
+     "text": "the README reports a lead (cell, size, exact sign-flip p, 8 cells looked at, not replicated because no unused seeds exist) and adds it to the register as a signal to replicate",
+     "where": "RUNBOOK.md:37"
+    }
+   ],
+   "which_run": "F1 (Ising-chain circuits at 64, 128, 256 qubits), the later run on the C4 design, which leaves the hybrid sets out",
+   "note": "The first quote is about the hybrid sets of C4 in general, in the design of the later run F1; the README text on these sets is on AUC pooled over q, and no sentence speaks about the F1 metric at one q. The second quote is a recomputation of the same seeds (AUC values), not a replication; the third is the rule of the later run F1 for a lead of that run.",
+   "cell_key": "hybrid study, per q grid|insurance|rad-dino|q256||HEx_cka_select|C9_cka_select (matched classical set; tuned-or-matched class)|f1",
+   "reader": "R2"
+  },
+  {
+   "cell_id": "C50",
+   "claim": "says replicated or confirmed",
+   "quotes": [
+    {
+     "text": "**Stage 1 (q = 4, 8, 12), confirmatory:** one of the six tests holds up. For RAD-DINO the quantum-only set with CV selection (`Q8_cv_select`) is +0.0094 F1 above the pre-registered bar (90 percent CI +0.0055 to +0.0134, 9 of 10 seeds, exact p 0.0039, Holm 0.023).",
+     "where": "README.md:154"
+    },
+    {
+     "text": "**Secondary (exploratory):** all 20 seeds pooled with the exact sign-flip over $`2^{20}`$ patterns (floor $`1.9 \\times 10^{-6}`$), per-cell results, AUC.",
+     "where": "README.md:149"
+    },
+    {
+     "text": "So the confirmatory F1 edge reflects a fixed classical bar being beaten by a model-selection rule, and it does not appear in ranking quality or against matched classical selection.",
+     "where": "README.md:155"
+    }
+   ],
+   "which_run": "Follow-up A, seeds 10 to 19 (confirmatory test; bar and candidates fixed on seeds 0 to 9 in prereg_confirmatory.json)",
+   "note": "The cell's own row is the pooled 20-seed view, which the README calls secondary and exploratory; the confirmation is the 10-seed test on seeds 10 to 19 of the same contrast, encoder, q cells and metric, and the README adds that the edge does not appear against matched classical selection.",
+   "cell_key": "hybrid study, per q grid|insurance|rad-dino|mean over q 4, 8, 12||Q8_cv_select|best classical (bar fixed on seeds 0 to 9)|f1",
+   "reader": "R2"
+  },
+  {
+   "cell_id": "C51",
+   "claim": "no statement about replication of this cell",
+   "quotes": [
+    {
+     "text": "**Design (committed before the runs, RUNBOOK row B01).** `run_b_public.py` replaces only the data loader of `run_b.py`.",
+     "where": "README_B01.md:4"
+    },
+    {
+     "text": "the DYRK1A seeds are re-splits of one fixed set of 1,036 molecules (see the sensitivity above) and the Fashion-MNIST draws share a pool of 14,000 images",
+     "where": "README_B01.md:103"
+    },
+    {
+     "text": "In the chest X-ray study the corresponding small lead shrank or reversed against a classical set built the same way (controls `C12` and `H2`); those controls were not run here.",
+     "where": "README_B01.md:100"
+    }
+   ],
+   "which_run": "",
+   "note": "The quotes are about the whole B01 run and about the hybrid lead in general; no sentence names HB_avg on DYRK1A, and B01b later ran the controls C12 and C7m on the Fashion-MNIST cell only.",
+   "cell_key": "hybrid study, public data B01|DYRK1A activity (ChEMBL)|none (descriptors)|q64||HB_avg|C7t_avg|auc",
+   "reader": "R2"
+  },
+  {
+   "cell_id": "C52",
+   "claim": "says exploratory, no replication claimed",
+   "quotes": [
+    {
+     "text": "## Added after the independent review of 4 Nov (not part of any pre-registered reading)",
+     "where": "README_B01.md:66"
+    },
+    {
+     "text": "**The two hybrid cells against the tuned RBF itself** (Fashion-MNIST, 64 qubits; contrasts added after the review): the hybrid sets are ahead of their matched classical sets because those sets sit below the tuned RBF.",
+     "where": "README_B01.md:70"
+    },
+    {
+     "text": "added 4 Nov after an independent review, not part of any reading",
+     "where": "aggregate_b01.py:21"
+    }
+   ],
+   "which_run": "",
+   "note": "The wording is 'not part of any pre-registered reading' and 'added after the review', not the word exploratory; the README table under that heading lists the Fashion-MNIST rows only, and the DYRK1A row of this contrast is marked only by family = added_after_review in b01_cells.csv and by the comment in the aggregation script (third quote, a code comment, not a README).",
+   "cell_key": "hybrid study, public data B01|DYRK1A activity (ChEMBL)|none (descriptors)|q64||HB_avg|rbf_cv|auc",
+   "reader": "R2"
+  },
+  {
+   "cell_id": "C53",
+   "claim": "describes a later run without saying whether it replicates this cell",
+   "quotes": [
+    {
+     "text": "**Question.** The two hybrid cells of B01 that were ahead (Fashion-MNIST, 64 qubits, average rule +0.0064 and CKA selection +0.0039 over the matched classical set `C7t`) were ahead of weak classical sets only.",
+     "where": "README_B01.md:108"
+    },
+    {
+     "text": "**Design (committed before the runs, RUNBOOK row B01b).** `run_b01b.py` imports `run_b_public` (only the data loader of `run_b.py` is replaced) and calls `run_c12.py` and `run_c7m.py` unchanged: same Fashion-MNIST draws, seeds 0 to 99, splits and folds as B01, 200 runs, classical kernels only.",
+     "where": "README_B01.md:109"
+    },
+    {
+     "text": "Reading: the lead over `C7t` is not explained by RBF width flexibility alone (it survives `C12`), but it is not there once the classical side has the structure of the hybrid set (`C7m` is ahead under the average rule and ties under CKA selection).",
+     "where": "README_B01.md:120"
+    }
+   ],
+   "which_run": "B01b (controls C12 and C7m on the Fashion-MNIST 64-qubit cell, same draws and seeds as B01)",
+   "note": "B01b reuses the Fashion-MNIST draws and seeds of B01 and changes the classical comparator; the stored hybrid values are not rerun, and the README says the lead survives C12 and is not there against C7m, which is a statement about comparators, not about replication on other draws.",
+   "cell_key": "hybrid study, public data B01|fashion-mnist|none (pixels)|q64||HB_avg|C7t_avg|auc",
+   "reader": "R2"
+  },
+  {
+   "cell_id": "C54",
+   "claim": "describes a later run without saying whether it replicates this cell",
+   "quotes": [
+    {
+     "text": "**Design (committed before the runs, RUNBOOK row B01b).** `run_b01b.py` imports `run_b_public` (only the data loader of `run_b.py` is replaced) and calls `run_c12.py` and `run_c7m.py` unchanged: same Fashion-MNIST draws, seeds 0 to 99, splits and folds as B01, 200 runs, classical kernels only.",
+     "where": "README_B01.md:109"
+    },
+    {
+     "text": "Beside the readings: `HB_alignf` minus `C7m_alignf` -0.0005 [-0.0022, +0.0012], `HB_cv_select` minus `C7m_cv_select` -0.0019 [-0.0034, -0.0005]; `C7m_cv_select` minus the tuned RBF +0.0032 [+0.0011, +0.0055].",
+     "where": "README_B01.md:120"
+    },
+    {
+     "text": "**Design (committed before the runs, RUNBOOK row B01).** `run_b_public.py` replaces only the data loader of `run_b.py`.",
+     "where": "README_B01.md:4"
+    }
+   ],
+   "which_run": "B01b (controls C12 and C7m on the Fashion-MNIST 64-qubit cell, same draws and seeds as B01)",
+   "note": "B01b reports this arm beside its readings and against another comparator (C7m) on the draws of B01; the contrast of the cell (against C7t) is a headline contrast of the registered reading 2 of B01 and is not rerun.",
+   "cell_key": "hybrid study, public data B01|fashion-mnist|none (pixels)|q64||HB_alignf|C7t_alignf|auc",
+   "reader": "R2"
+  },
+  {
+   "cell_id": "C55",
+   "claim": "describes a later run without saying whether it replicates this cell",
+   "quotes": [
+    {
+     "text": "**Question.** The two hybrid cells of B01 that were ahead (Fashion-MNIST, 64 qubits, average rule +0.0064 and CKA selection +0.0039 over the matched classical set `C7t`) were ahead of weak classical sets only.",
+     "where": "README_B01.md:108"
+    },
+    {
+     "text": "**Design (committed before the runs, RUNBOOK row B01b).** `run_b01b.py` imports `run_b_public` (only the data loader of `run_b.py` is replaced) and calls `run_c12.py` and `run_c7m.py` unchanged: same Fashion-MNIST draws, seeds 0 to 99, splits and folds as B01, 200 runs, classical kernels only.",
+     "where": "README_B01.md:109"
+    },
+    {
+     "text": "Reading: the lead over `C7t` is not explained by RBF width flexibility alone (it survives `C12`), but it is not there once the classical side has the structure of the hybrid set (`C7m` is ahead under the average rule and ties under CKA selection).",
+     "where": "README_B01.md:120"
+    }
+   ],
+   "which_run": "B01b (controls C12 and C7m on the Fashion-MNIST 64-qubit cell, same draws and seeds as B01)",
+   "note": "B01b reuses the Fashion-MNIST draws and seeds of B01 and changes the classical comparator; the stored hybrid values are not rerun, and the README says the lead survives C12 and is not there against C7m, which is a statement about comparators, not about replication on other draws.",
+   "cell_key": "hybrid study, public data B01|fashion-mnist|none (pixels)|q64||HB_cka_select|C7t_cka_select|auc",
+   "reader": "R2"
+  },
+  {
+   "cell_id": "C69",
+   "claim": "says exploratory, no replication claimed",
+   "quotes": [
+    {
+     "text": "Result: C2, small labelled sets (exploratory, 20 seeds, q = 4 and 8; 100, 200, 283, 400 and 600 training rows; MedSigLIP and RAD-DINO)",
+     "where": "README.md:190"
+    },
+    {
+     "text": "The matched-set contrasts of C2 and C3 were added after earlier results and are labelled exploratory; the replication of the small-n signal shares its test rows; fresh seeds do not exist (the embedding splits cover seeds 0 to 19).",
+     "where": "README.md:392"
+    },
+    {
+     "text": "**Primary contrast (pre-specified):** `fid_cv` minus `rbf_cv`, AUC, per-seed mean over q = 4, 8, n = 100, 200 and the four draws",
+     "where": "README.md:194"
+    }
+   ],
+   "which_run": "C2c (four new training subsamples of the same 20 splits), presented as the replication of another contrast, fid_cv minus rbf_cv at 100 and 200 rows",
+   "note": "The exploratory label is on the whole C2 experiment and, in the register, on the matched-set contrasts of C2 and C3; the comparator of this cell is the control set C12, specified before it was run on the same seeds (README.md:203). C2c, the one replication run of C2, pre-specified another contrast (fid_cv minus rbf_cv at 100 and 200 rows) and does not cover this contrast or this training size.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv|insurance|rad-dino|ntrain=283||HB_cka_select|C12_cka_select|auc",
+   "reader": "R2"
+  },
+  {
+   "cell_id": "C70",
+   "claim": "says exploratory, no replication claimed",
+   "quotes": [
+    {
+     "text": "Result: C2, small labelled sets (exploratory, 20 seeds, q = 4 and 8; 100, 200, 283, 400 and 600 training rows; MedSigLIP and RAD-DINO)",
+     "where": "README.md:190"
+    },
+    {
+     "text": "The matched-set contrasts of C2 and C3 were added after earlier results and are labelled exploratory; the replication of the small-n signal shares its test rows; fresh seeds do not exist (the embedding splits cover seeds 0 to 19).",
+     "where": "README.md:392"
+    },
+    {
+     "text": "**Primary contrast (pre-specified):** `fid_cv` minus `rbf_cv`, AUC, per-seed mean over q = 4, 8, n = 100, 200 and the four draws",
+     "where": "README.md:194"
+    }
+   ],
+   "which_run": "C2c (four new training subsamples of the same 20 splits), presented as the replication of another contrast, fid_cv minus rbf_cv at 100 and 200 rows",
+   "note": "The exploratory label is on the whole C2 experiment and, in the register, on the matched-set contrasts of C2 and C3; the comparator of this cell is the control set C12, specified before it was run on the same seeds (README.md:203). C2c, the one replication run of C2, pre-specified another contrast (fid_cv minus rbf_cv at 100 and 200 rows) and does not cover this contrast or this training size.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv|insurance|rad-dino|ntrain=400||HB_cka_select|C12_cka_select|auc",
+   "reader": "R2"
+  },
+  {
+   "cell_id": "C71",
+   "claim": "says exploratory, no replication claimed",
+   "quotes": [
+    {
+     "text": "The matched-set contrasts of C2 and C3 were added after earlier results and are labelled exploratory; the replication of the small-n signal shares its test rows; fresh seeds do not exist (the embedding splits cover seeds 0 to 19).",
+     "where": "README.md:392"
+    },
+    {
+     "text": "In C2 and C3 the contrasts of `HB_cka_select` and `HB_alignf` against `C7t` were added after the unmatched contrast `HB_alignf` minus `C7_alignf` had shown the largest hybrid differences of the study; they are exploratory.",
+     "where": "README.md:167"
+    },
+    {
+     "text": "under the same four rules, on the same cells, seeds, splits and folds as B, C2 (draw 0) and C3; classical kernels only (`run_c12.py`, `aggregate_c12.py`).",
+     "where": "README.md:203"
+    }
+   ],
+   "which_run": "",
+   "note": "The exploratory label is written for the matched-set contrasts of C2 and C3 and names HB against C7t; the comparator of this cell is the control set C12, specified before it was run on the same cells, seeds, splits and folds; no sentence speaks about this label under CKA selection.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv|Support Devices|rad-dino|label=Support Devices||HB_cka_select|C12_cka_select|auc",
+   "reader": "R2"
+  },
+  {
+   "cell_id": "C72",
+   "claim": "says exploratory, no replication claimed",
+   "quotes": [
+    {
+     "text": "The matched-set contrasts of C2 and C3 were added after earlier results and are labelled exploratory; the replication of the small-n signal shares its test rows; fresh seeds do not exist (the embedding splits cover seeds 0 to 19).",
+     "where": "README.md:392"
+    },
+    {
+     "text": "the per-seed RAD-DINO effect of `HB_alignf` minus `C7t_alignf` is correlated across them (B at 4 to 12 qubits with C2 at 400 and 600 rows: 0.78 and 0.63; between the six labels of C3 0.14 on average), so the cells are not independent confirmations.",
+     "where": "README.md:200"
+    },
+    {
+     "text": "Reading 3 (alignment-weight lead of C3): persists for MedSigLIP (mean over the six labels +0.0027, positive in 5 of 6), inconclusive for RAD-DINO (+0.0015, positive in 3 of 6); at 4 to 12 qubits C3 had about 0 and +0.0033.",
+     "where": "README_B02.md:8"
+    }
+   ],
+   "which_run": "B02a (the six other labels at 64, 128, 256 qubits), the registered follow-up of the C3 alignment-weight lead",
+   "note": "The exploratory label and 'not independent confirmations' are written about HB_alignf against C7t; the comparator of this cell is the control set C12, specified before it was run on the same cells, seeds, splits and folds (README.md:203). B02a is another regime (64 to 256 qubits) against C7t, read on the mean over the six labels, so it does not decide the claim for this cell.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv|Support Devices|rad-dino|label=Support Devices||HB_alignf|C12_alignf|auc",
+   "reader": "R2"
+  },
+  {
+   "cell_id": "C73",
+   "claim": "says exploratory, no replication claimed",
+   "quotes": [
+    {
+     "text": "The matched-set contrasts of C2 and C3 were added after earlier results and are labelled exploratory; the replication of the small-n signal shares its test rows; fresh seeds do not exist (the embedding splits cover seeds 0 to 19).",
+     "where": "README.md:392"
+    },
+    {
+     "text": "reverses for MedSigLIP when neither set has a pre-tuned member (`H7` against `C7`, now tabulated), rests on cells that share the 20 splits (correlations reported), and its Holm statement referred to a family of 12 cells chosen after the contrast was singled out",
+     "where": "README.md:425"
+    },
+    {
+     "text": "With no pre-tuned member on either side (`H7` against `C7`) the sign depends on the encoder: -0.0070 / +0.0028 under alignment weights and -0.0079 / +0.0041 under CKA selection (MedSigLIP / RAD-DINO); the two sets differ in more than their quantum members, so this is a statement about the sets.",
+     "where": "README.md:200"
+    }
+   ],
+   "which_run": "",
+   "note": "The exploratory label is written for the matched-set contrasts of C2 and C3 in general and, at README.md:167, names HB against C7t; the H7 against C7 table was added after the final audit ('now tabulated') and carries no label of its own. The quotes give encoder means over the six labels, not this label; B02a did not run this contrast.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv|Lung Opacity|rad-dino|label=Lung Opacity||H7_cka_select|C7_cka_select|auc",
+   "reader": "R2"
+  },
+  {
+   "cell_id": "C74",
+   "claim": "says exploratory, no replication claimed",
+   "quotes": [
+    {
+     "text": "The matched-set contrasts of C2 and C3 were added after earlier results and are labelled exploratory; the replication of the small-n signal shares its test rows; fresh seeds do not exist (the embedding splits cover seeds 0 to 19).",
+     "where": "README.md:392"
+    },
+    {
+     "text": "reverses for MedSigLIP when neither set has a pre-tuned member (`H7` against `C7`, now tabulated), rests on cells that share the 20 splits (correlations reported), and its Holm statement referred to a family of 12 cells chosen after the contrast was singled out",
+     "where": "README.md:425"
+    },
+    {
+     "text": "With no pre-tuned member on either side (`H7` against `C7`) the sign depends on the encoder: -0.0070 / +0.0028 under alignment weights and -0.0079 / +0.0041 under CKA selection (MedSigLIP / RAD-DINO); the two sets differ in more than their quantum members, so this is a statement about the sets.",
+     "where": "README.md:200"
+    }
+   ],
+   "which_run": "",
+   "note": "The exploratory label is written for the matched-set contrasts of C2 and C3 in general and, at README.md:167, names HB against C7t; the H7 against C7 table was added after the final audit ('now tabulated') and carries no label of its own. The quotes give encoder means over the six labels, not this label; B02a did not run this contrast.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv|Lung Opacity|rad-dino|label=Lung Opacity||H7_alignf|C7_alignf|auc",
+   "reader": "R2"
+  },
+  {
+   "cell_id": "C75",
+   "claim": "says exploratory, no replication claimed",
+   "quotes": [
+    {
+     "text": "The matched-set contrasts of C2 and C3 were added after earlier results and are labelled exploratory; the replication of the small-n signal shares its test rows; fresh seeds do not exist (the embedding splits cover seeds 0 to 19).",
+     "where": "README.md:392"
+    },
+    {
+     "text": "the per-seed RAD-DINO effect of `HB_alignf` minus `C7t_alignf` is correlated across them (B at 4 to 12 qubits with C2 at 400 and 600 rows: 0.78 and 0.63; between the six labels of C3 0.14 on average), so the cells are not independent confirmations.",
+     "where": "README.md:200"
+    },
+    {
+     "text": "Reading 3 (alignment-weight lead of C3): persists for MedSigLIP (mean over the six labels +0.0027, positive in 5 of 6), inconclusive for RAD-DINO (+0.0015, positive in 3 of 6); at 4 to 12 qubits C3 had about 0 and +0.0033.",
+     "where": "README_B02.md:8"
+    }
+   ],
+   "which_run": "B02a (the six other labels at 64, 128, 256 qubits), the registered follow-up of the C3 alignment-weight lead",
+   "note": "The exploratory label and 'not independent confirmations' are written about HB_alignf against C7t; the comparator of this cell is the control set C7m, specified before it was run on the same cells, seeds, splits and folds (README.md:209). B02a is another regime (64 to 256 qubits) against C7t, read on the mean over the six labels, so it does not decide the claim for this cell.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv|Pleural Effusion|rad-dino|label=Pleural Effusion||HB_alignf|C7m_alignf|auc",
+   "reader": "R2"
+  },
+  {
+   "cell_id": "C76",
+   "claim": "says exploratory, no replication claimed",
+   "quotes": [
+    {
+     "text": "The matched-set contrasts of C2 and C3 were added after earlier results and are labelled exploratory; the replication of the small-n signal shares its test rows; fresh seeds do not exist (the embedding splits cover seeds 0 to 19).",
+     "where": "README.md:392"
+    },
+    {
+     "text": "the per-seed RAD-DINO effect of `HB_alignf` minus `C7t_alignf` is correlated across them (B at 4 to 12 qubits with C2 at 400 and 600 rows: 0.78 and 0.63; between the six labels of C3 0.14 on average), so the cells are not independent confirmations.",
+     "where": "README.md:200"
+    },
+    {
+     "text": "Reading 3 (alignment-weight lead of C3): persists for MedSigLIP (mean over the six labels +0.0027, positive in 5 of 6), inconclusive for RAD-DINO (+0.0015, positive in 3 of 6); at 4 to 12 qubits C3 had about 0 and +0.0033.",
+     "where": "README_B02.md:8"
+    }
+   ],
+   "which_run": "B02a (the six other labels at 64, 128, 256 qubits), the registered follow-up of the C3 alignment-weight lead",
+   "note": "The exploratory label and 'not independent confirmations' are written about HB_alignf against C7t; the comparator of this cell is the control set C7m, specified before it was run on the same cells, seeds, splits and folds (README.md:209). B02a is another regime (64 to 256 qubits) against C7t, read on the mean over the six labels, so it does not decide the claim for this cell.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv|Support Devices|rad-dino|label=Support Devices||HB_alignf|C7m_alignf|auc",
+   "reader": "R2"
+  },
+  {
+   "cell_id": "C77",
+   "claim": "says exploratory, no replication claimed",
+   "quotes": [
+    {
+     "text": "The matched-set contrasts of C2 and C3 were added after earlier results and are labelled exploratory; the replication of the small-n signal shares its test rows; fresh seeds do not exist (the embedding splits cover seeds 0 to 19).",
+     "where": "README.md:392"
+    },
+    {
+     "text": "reverses for MedSigLIP when neither set has a pre-tuned member (`H7` against `C7`, now tabulated), rests on cells that share the 20 splits (correlations reported), and its Holm statement referred to a family of 12 cells chosen after the contrast was singled out",
+     "where": "README.md:425"
+    },
+    {
+     "text": "With no pre-tuned member on either side (`H7` against `C7`) the sign depends on the encoder: -0.0070 / +0.0028 under alignment weights and -0.0079 / +0.0041 under CKA selection (MedSigLIP / RAD-DINO); the two sets differ in more than their quantum members, so this is a statement about the sets.",
+     "where": "README.md:200"
+    }
+   ],
+   "which_run": "",
+   "note": "The exploratory label is written for the matched-set contrasts of C2 and C3 in general and, at README.md:167, names HB against C7t; the H7 against C7 table was added after the final audit ('now tabulated') and carries no label of its own. The quotes give encoder means over the six labels, not this label; B02a did not run this contrast.",
+   "cell_key": "stored:2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv|Support Devices|rad-dino|label=Support Devices||H7_alignf|C7_alignf|auc",
+   "reader": "R2"
+  },
+  {
+   "cell_id": "C41",
+   "claim": "says exploratory, no replication claimed",
+   "quotes": [
+    {
+     "text": "Post hoc. The stored verdicts stay the reported result; the sides here are further computations of the same design on the same seeds.",
+     "where": "results/2026-11_scale_v3_cpu_check/README.md line 304"
+    },
+    {
+     "text": "Consequence, stated in advance: looking at 10 seeds and then at 20 is a second look that was not planned, and the 20-seed test is not adjusted for the first look.",
+     "where": "results/2026-11_scale_v3_seeds10to19/RUNBOOK.md lines 27 to 28"
+    },
+    {
+     "text": "Agreement between readings A and B therefore shows that a verdict is stable over resampled splits of one cohort; it is not a replication on new patients.",
+     "where": "results/2026-11_scale_v3_seeds10to19/RUNBOOK.md lines 193 to 194"
+    }
+   ],
+   "which_run": "2026-11_scale_v3_cpu_check itself: the stored design computed again on the same 20 seeds, once per CPU family; its 20 seeds pool the stored seeds 0 to 9 (2026-11_scale_v3) with the post hoc extension to seeds 10 to 19 (2026-11_scale_v3_seeds10to19). No run on other seeds is presented for this cell.",
+   "note": "All three quotes are about the folder and about the pooled 20-seed reading in general; no sentence of the folder or of its two parent folders names the jointly tuned contrast by AUC on this cell, and the folder README has no row for this contrast on the transductive arm.",
+   "cell_key": "scale v3|insurance|rad-dino|q128|transductive|qsvm_sel|tuned RBF SVM|auc",
+   "reader": "R3"
+  },
+  {
+   "cell_id": "C42",
+   "claim": "says exploratory, no replication claimed",
+   "quotes": [
+    {
+     "text": "Post hoc. The stored verdicts stay the reported result; the sides here are further computations of the same design on the same seeds.",
+     "where": "results/2026-11_scale_v3_cpu_check/README.md line 304"
+    },
+    {
+     "text": "Consequence, stated in advance: looking at 10 seeds and then at 20 is a second look that was not planned, and the 20-seed test is not adjusted for the first look.",
+     "where": "results/2026-11_scale_v3_seeds10to19/RUNBOOK.md lines 27 to 28"
+    },
+    {
+     "text": "Agreement between readings A and B therefore shows that a verdict is stable over resampled splits of one cohort; it is not a replication on new patients.",
+     "where": "results/2026-11_scale_v3_seeds10to19/RUNBOOK.md lines 193 to 194"
+    }
+   ],
+   "which_run": "2026-11_scale_v3_cpu_check itself: the stored design computed again on the same 20 seeds, once per CPU family; its 20 seeds pool the stored seeds 0 to 9 (2026-11_scale_v3) with the post hoc extension to seeds 10 to 19 (2026-11_scale_v3_seeds10to19). No run on other seeds is presented for this cell.",
+   "note": "All three quotes are about the folder and about the pooled 20-seed reading in general; for this contrast and arm the folder README only tabulates that 0 of 33 verdicts differ between CPU sides (README.md lines 96, 138, 180), the verdict of the cell being a tie by the rule of the folder.",
+   "cell_key": "scale v3|insurance|rad-dino|q128|train_only|qsvm_sel|tuned RBF SVM|auc",
+   "reader": "R3"
+  },
+  {
+   "cell_id": "C43",
+   "claim": "says exploratory, no replication claimed",
+   "quotes": [
+    {
+     "text": "Finding labels, one repetition, C = 1, seeds 0 to 9, q in {4, 8, 16}, three encoders of which two are the encoders of this run (`results/2026-11_method_chexpert_labels`): 0 quantum-favourable labels, 0 of 54 cells significant against the class-weighted RBF SVM or the tuned RBF SVM.",
+     "where": "results/2026-11_two_repetition_finding_labels/RUNBOOK.md lines 35 to 37"
+    },
+    {
+     "text": "The 20 pooled seeds are analysed last, as secondary.",
+     "where": "results/2026-11_two_repetition_finding_labels/RUNBOOK.md lines 225 to 226"
+    },
+    {
+     "text": "**Post hoc**: the run was specified on 20 Nov 2026, after the results listed in `RUNBOOK.md` section 1 were known; it is not a blind pre-registration.",
+     "where": "results/2026-11_two_repetition_finding_labels/README.md lines 3 to 4"
+    }
+   ],
+   "which_run": "2026-11_two_repetition_finding_labels itself, as the follow-up of the stored finding-label run 2026-11_method_chexpert_labels (one repetition, seeds 0 to 9, F1), with seeds 10 to 19 added and pooled; no run is presented as a replication of this cell.",
+   "note": "The quotes are about the earlier run of the same contrast (read on F1), the pooled seed set and the status of the run in general; no sentence names this cell, whose contrast O-rbf is headed \"reference: no reading\" and whose metric is headed \"secondary, same statistics, no reading\" (README.md lines 160 and 266).",
+   "cell_key": "two-repetition finding labels|Support Devices|rad-dino|q8||r1_C1|svm_rbf_cv|auc",
+   "reader": "R3"
+  },
+  {
+   "cell_id": "C44",
+   "claim": "says not replicated or not confirmed",
+   "quotes": [
+    {
+     "text": "On seeds 10 to 19 the difference is +0.0017 [-0.0032, +0.0066], PARITY (transductive arm) and +0.0013 [-0.0037, +0.0062], PARITY (primary arm): the interval includes zero, so the lead of seeds 0 to 9 is not repeated.",
+     "where": "results/2026-11_finite_shot_large_q/README.md line 241"
+    },
+    {
+     "text": "Post hoc extension of `results/2026-11_finite_shot` (specified on 20 Nov 2026, after the results of the stored sweep and of the scale experiment were known; not a confirmation on fresh data).",
+     "where": "results/2026-11_finite_shot_large_q/README.md line 3"
+    },
+    {
+     "text": "Limits: one cell of ten, found after the results were seen; seeds 0 to 9 are the seeds of the reported tables; the AUC difference is under 0.01 and the F1 reading of the same cell shows no detectable difference.",
+     "where": "results/2026-11_finite_shot_large_q/README.md line 247"
+    }
+   ],
+   "which_run": "Seeds 10 to 19 of the scale experiment (results/2026-11_scale_v3_seeds10to19/paired_tests_s10to19.csv), the same cell and the same comparison, copied into followup_auc_cell_readings.csv of the folder.",
+   "note": "",
+   "cell_key": "finite-shot sweep|insurance|rad-dino|q128||qsvm_rule (exact)|tuned RBF SVM|auc",
+   "reader": "R3"
+  },
+  {
+   "cell_id": "C78",
+   "claim": "no statement about replication of this cell",
+   "quotes": [
+    {
+     "text": "Design, decision rules and readings: `RUNBOOK.md`, committed and pushed before the first production job.",
+     "where": "results/2026-11_issues_55_56_57_exact/README.md lines 7 to 8"
+    },
+    {
+     "text": "Ten stored seeds; no fresh seeds exist and rows are shared between seeds, so the intervals are over seeds, as the issues ask, not over independent patient samples (round 4, row C13, found patient-clustered intervals 0.54 to 1.24 times as wide).",
+     "where": "results/2026-11_issues_55_56_57_exact/README.md lines 876 to 878"
+    },
+    {
+     "text": "Here, with the fidelity kernel at beta = 1, C = 1, F1 and q up to 16, the same direction shows only as the pooled MedSigLIP row above and does not hold against a tuned RBF on the same features.",
+     "where": "results/2026-11_issues_55_56_57_exact/README.md lines 369 to 371"
+    }
+   ],
+   "which_run": "2026-11_issues_55_56_57_exact itself, as the exact-design follow-up of round 4 (2026-11_method_hybrid_kernels_pqk, rows L56, L56b, L56c); no run is presented as a replication of this cell.",
+   "note": "The quotes are about the status of the runbook, the seeds and the PLS arm against the RBF on the same features; the contrast of the cell (PLS quantum kernel against the bar on PCA features) is listed in the runbook written before the run (RUNBOOK.md lines 112 to 114) and nothing is said about repeating it.",
+   "cell_key": "issues 55 to 57|insurance|medsiglip-448-v2|q4|pls|quantum SVM at C = 1 (beta 1)|tuned RBF SVM on PCA features|f1",
+   "reader": "R3"
+  },
+  {
+   "cell_id": "C79",
+   "claim": "says exploratory, no replication claimed",
+   "quotes": [
+    {
+     "text": "Pooled rows, AUC and accuracy are secondary; they are listed in full so that nothing favourable or unfavourable to the quantum kernel is left out.",
+     "where": "results/2026-11_issues_55_56_57_exact/README.md lines 880 to 881"
+    },
+    {
+     "text": "Ten stored seeds; no fresh seeds exist and rows are shared between seeds, so the intervals are over seeds, as the issues ask, not over independent patient samples (round 4, row C13, found patient-clustered intervals 0.54 to 1.24 times as wide).",
+     "where": "results/2026-11_issues_55_56_57_exact/README.md lines 876 to 878"
+    },
+    {
+     "text": "Here, with the fidelity kernel at beta = 1, C = 1, F1 and q up to 16, the same direction shows only as the pooled MedSigLIP row above and does not hold against a tuned RBF on the same features.",
+     "where": "results/2026-11_issues_55_56_57_exact/README.md lines 369 to 371"
+    }
+   ],
+   "which_run": "2026-11_issues_55_56_57_exact itself, as the exact-design follow-up of round 4 (2026-11_method_hybrid_kernels_pqk, rows L56, L56b, L56c); no run is presented as a replication of this cell.",
+   "note": "The quotes are about AUC rows, the seeds and the PLS arm in general, and the word of the folder for AUC rows is \"secondary\" (its readings were fixed for F1), not \"exploratory\"; no sentence addresses a repetition of this contrast on this cell.",
+   "cell_key": "issues 55 to 57|insurance|medsiglip-448-v2|q4|pls|quantum SVM at C = 1 (beta 1)|tuned RBF SVM on PCA features|auc",
+   "reader": "R3"
+  },
+  {
+   "cell_id": "C80",
+   "claim": "says exploratory, no replication claimed",
+   "quotes": [
+    {
+     "text": "Pooled rows, AUC and accuracy are secondary; they are listed in full so that nothing favourable or unfavourable to the quantum kernel is left out.",
+     "where": "results/2026-11_issues_55_56_57_exact/README.md lines 880 to 881"
+    },
+    {
+     "text": "0 of 6 cells have fid_ard or pqk_ard ahead of the RBF with the same rule; every contrast is tied.",
+     "where": "results/2026-11_method_hybrid_kernels_pqk/README_R4.md line 52"
+    },
+    {
+     "text": "The answers of round 4 do not change.",
+     "where": "results/2026-11_issues_55_56_57_exact/README.md line 16"
+    }
+   ],
+   "which_run": "2026-11_issues_55_56_57_exact itself, as the exact-design follow-up of round 4b row L57b (2026-11_method_hybrid_kernels_pqk: CV-F1 rule, q = 4, 8, 12, 20 seeds, AUC); no run is presented as a replication of this cell.",
+   "note": "The quotes are about AUC rows (the word of the folder is \"secondary\") and about the per-feature contrast in general, in this folder and in the earlier round 4b run with another design, where q = 11 was not run; the README names the cell only to explain it (README.md lines 611 to 612).",
+   "cell_key": "issues 55 to 57|insurance|rad-dino|q11||quantum SVM at C = 1, per-feature bandwidth by CV-F1|RBF SVM at C = 1, per-feature scales by CV-F1|auc",
+   "reader": "R3"
+  },
+  {
+   "cell_id": "C81",
+   "claim": "says exploratory, no replication claimed",
+   "quotes": [
+    {
+     "text": "Pooled rows, AUC and accuracy are secondary; they are listed in full so that nothing favourable or unfavourable to the quantum kernel is left out.",
+     "where": "results/2026-11_issues_55_56_57_exact/README.md lines 880 to 881"
+    },
+    {
+     "text": "**Reading: no lift** (0 of 6 cells ahead for a quantum kernel against rbf_ard).",
+     "where": "results/2026-11_method_hybrid_kernels_pqk/README_R4.md line 9"
+    },
+    {
+     "text": "The answers of round 4 do not change.",
+     "where": "results/2026-11_issues_55_56_57_exact/README.md line 16"
+    }
+   ],
+   "which_run": "2026-11_issues_55_56_57_exact itself, as the exact-design follow-up of round 4 row L57 (2026-11_method_hybrid_kernels_pqk: alignment rule, q = 4, 8, 12, 20 seeds, AUC); no run is presented as a replication of this cell.",
+   "note": "The quotes are about AUC rows (the word of the folder is \"secondary\") and about the per-feature contrast in general, in this folder and in the earlier round 4 run with another design, where q = 11 was not run; the cell is named only in the generated outcome line (README.md line 629).",
+   "cell_key": "issues 55 to 57|insurance|medsiglip-448-v2|q11||quantum SVM at C = 1, per-feature bandwidth by alignment|RBF SVM at C = 1, per-feature scales by alignment|auc",
+   "reader": "R3"
+  },
+  {
+   "cell_id": "C82",
+   "claim": "says exploratory, no replication claimed",
+   "quotes": [
+    {
+     "text": "Pooled rows, AUC and accuracy are secondary; they are listed in full so that nothing favourable or unfavourable to the quantum kernel is left out.",
+     "where": "results/2026-11_issues_55_56_57_exact/README.md lines 880 to 881"
+    },
+    {
+     "text": "**Reading: no lift** (0 of 6 cells ahead for a quantum kernel against rbf_ard).",
+     "where": "results/2026-11_method_hybrid_kernels_pqk/README_R4.md line 9"
+    },
+    {
+     "text": "The answers of round 4 do not change.",
+     "where": "results/2026-11_issues_55_56_57_exact/README.md line 16"
+    }
+   ],
+   "which_run": "2026-11_issues_55_56_57_exact itself, as the exact-design follow-up of round 4 row L57 (2026-11_method_hybrid_kernels_pqk: alignment rule, q = 4, 8, 12, 20 seeds, AUC); no run is presented as a replication of this cell.",
+   "note": "The quotes are about AUC rows (the word of the folder is \"secondary\") and about the per-feature contrast in general, in this folder and in the earlier round 4 run with another design, where q = 16 was not run; the cell is named only in the generated outcome line (README.md line 629).",
+   "cell_key": "issues 55 to 57|insurance|medsiglip-448-v2|q16||quantum SVM at C = 1, per-feature bandwidth by alignment|RBF SVM at C = 1, per-feature scales by alignment|auc",
+   "reader": "R3"
+  },
+  {
+   "cell_id": "C83",
+   "claim": "says exploratory, no replication claimed",
+   "quotes": [
+    {
+     "text": "Contrasts marked \"(post hoc)\" were added after the first results were seen (amendment 3).",
+     "where": "results/2026-11_issues_55_56_57_exact/README.md line 77"
+    },
+    {
+     "text": "Reason: the first aggregation showed rows in which a quantum kernel is ahead of the class-weighted RBF at its default bandwidth, in a pooled row or by AUC; these contrasts tell whether the default bandwidth of the comparator explains them.",
+     "where": "results/2026-11_issues_55_56_57_exact/RUNBOOK.md lines 263 to 265"
+    },
+    {
+     "text": "Pooled rows, AUC and accuracy are secondary; they are listed in full so that nothing favourable or unfavourable to the quantum kernel is left out.",
+     "where": "results/2026-11_issues_55_56_57_exact/README.md lines 880 to 881"
+    }
+   ],
+   "which_run": "2026-11_issues_55_56_57_exact itself: the contrast was added in this folder after its results were seen (RUNBOOK.md amendment 3) and no further run on it is described.",
+   "note": "The quotes are about the post hoc contrasts and the AUC rows in general; the cell is named at README.md lines 614 to 616, which say the lead remains against this comparator where the rule left the RBF at its default scale, not that it was repeated.",
+   "cell_key": "issues 55 to 57|insurance|medsiglip-448-v2|q11||quantum SVM at C = 1, per-feature bandwidth by alignment|RBF SVM at C = 1, one scale by alignment|auc",
+   "reader": "R3"
+  }
+ ]
+}

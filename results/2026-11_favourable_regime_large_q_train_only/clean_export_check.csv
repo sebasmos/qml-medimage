@@ -1,0 +1,17 @@
+model,q,seed,prod_node,clean_node,different_node,abs_diff_q_A_acc,abs_diff_best_all_acc,abs_diff_lead_best,max_det_arm_abs_diff
+medsiglip-448-v2,20,0,node2437,node3606,1,0.0,0.0,0.0,0.0
+medsiglip-448-v2,20,10,node4704,node4302,1,0.0,0.0,0.0,0.0
+medsiglip-448-v2,24,0,node3622,node4600,1,0.0,0.0,0.0,0.0
+medsiglip-448-v2,24,10,node4110,node4900,1,0.0,0.0,0.0,0.0
+medsiglip-448-v2,28,0,node4416,node1419,1,0.0,0.02941176470588236,0.02941176470588236,1.6544646166960497e-08
+medsiglip-448-v2,28,10,node3603,node1430,1,0.0,0.050420168067226934,0.050420168067226934,3.161495475134668e-10
+medsiglip-448-v2,32,0,node2012,node1430,1,0.0,0.0,0.0,0.0
+medsiglip-448-v2,32,10,node3614,node2519,1,0.0,0.008403361344537896,0.008403361344537896,1.8535341751030332e-09
+rad-dino,20,0,node2437,node3606,1,0.0,0.0,0.0,0.0
+rad-dino,20,10,node4704,node4302,1,0.0,0.0,0.0,0.0
+rad-dino,24,0,node3622,node4600,1,0.0,0.0,0.0,0.0
+rad-dino,24,10,node4110,node4900,1,0.0,0.0,0.0,0.0
+rad-dino,28,0,node4416,node1419,1,0.0,0.0,0.0,6.709166360668872e-08
+rad-dino,28,10,node3603,node1430,1,0.0,0.0,0.0,7.351034255614897e-08
+rad-dino,32,0,node2012,node1430,1,0.0,0.0,0.0,0.0
+rad-dino,32,10,node3614,node1907,1,0.0,0.0,0.0,0.0

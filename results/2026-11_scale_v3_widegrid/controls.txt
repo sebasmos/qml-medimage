@@ -1,0 +1,7 @@
+Controls of aggregate_wide.py (written by the script)
+
+1. Rows: 126720 grid-point rows from 132 files (126,720 from 132 expected), 2640 stored-design rows from 132 files (2,640 from 132 expected), 660 fits (660 expected). Grid points with a fit that reached the solver cap, not eligible for selection: 0.
+2. Stage 0 (stored grid) picks derived from the grid-point table against the picks of the stored code in the same run, 660 fits each (selected values, test F1 and test AUC): differences Q_sel 0, RBF_wide 0, RBF_cv 0.
+3. The verdict code of this script on the stored per-seed rows of seeds 0 to 19 against the stored verdict tables (two contrasts, F1 and AUC, three readings): 396 verdicts, 0 differ, largest difference of a mean or adjusted p value 1.1e-16.
+
+Status: COMPLETE

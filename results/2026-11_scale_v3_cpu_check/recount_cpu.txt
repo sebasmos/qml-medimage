@@ -1,0 +1,66 @@
+Independent recount of the CPU-type check (written by recount_cpu.py from the part files)
+
+Primary contrast; counts are tie / quantum lower / quantum higher / not settled.
+
+side haswell: 264 part files, 1320 cell-seed rows at the rule beta (264 and 1,320 for a complete side)
+side cooperlake: 264 part files, 1320 cell-seed rows at the rule beta (264 and 1,320 for a complete side)
+side skylakex: 264 part files, 1320 cell-seed rows at the rule beta (264 and 1,320 for a complete side)
+
+haswell, A, test F1: train_only (12, 4, 0, 17); transductive (11, 3, 0, 19)
+haswell, A, test AUC: train_only (30, 0, 0, 3); transductive (33, 0, 0, 0)
+haswell, B, test F1: train_only (10, 2, 0, 21); transductive (9, 1, 0, 23)
+haswell, B, test AUC: train_only (32, 0, 0, 1); transductive (32, 0, 0, 1)
+haswell, C, test F1: train_only (15, 7, 0, 11); transductive (15, 6, 0, 12)
+haswell, C, test AUC: train_only (32, 1, 0, 0); transductive (32, 0, 0, 1)
+cooperlake, A, test F1: train_only (12, 4, 0, 17); transductive (11, 3, 0, 19)
+cooperlake, A, test AUC: train_only (30, 0, 0, 3); transductive (33, 0, 0, 0)
+cooperlake, B, test F1: train_only (10, 2, 0, 21); transductive (9, 1, 0, 23)
+cooperlake, B, test AUC: train_only (32, 0, 0, 1); transductive (32, 0, 0, 1)
+cooperlake, C, test F1: train_only (15, 7, 0, 11); transductive (15, 6, 0, 12)
+cooperlake, C, test AUC: train_only (32, 1, 0, 0); transductive (32, 0, 0, 1)
+skylakex, A, test F1: train_only (12, 4, 0, 17); transductive (11, 3, 0, 19)
+skylakex, A, test AUC: train_only (30, 0, 0, 3); transductive (33, 0, 0, 0)
+skylakex, B, test F1: train_only (10, 2, 0, 21); transductive (9, 1, 0, 23)
+skylakex, B, test AUC: train_only (32, 0, 0, 1); transductive (32, 0, 0, 1)
+skylakex, C, test F1: train_only (15, 7, 0, 11); transductive (18, 5, 0, 10)
+skylakex, C, test AUC: train_only (32, 1, 0, 0); transductive (32, 0, 0, 1)
+
+Pairs of sides: verdicts that differ and seed-level differences that are not exactly equal (recount, then the table):
+  haswell against cooperlake, A, f1, train_only: 0 verdicts differ, 11 of 330 seed values not exactly equal, 9 by more than 1e-9; table (0, 11, 9, 330) ok
+  haswell against cooperlake, A, f1, transductive: 0 verdicts differ, 11 of 330 seed values not exactly equal, 11 by more than 1e-9; table (0, 11, 11, 330) ok
+  haswell against cooperlake, A, auc, train_only: 0 verdicts differ, 184 of 330 seed values not exactly equal, 170 by more than 1e-9; table (0, 184, 170, 330) ok
+  haswell against cooperlake, A, auc, transductive: 0 verdicts differ, 185 of 330 seed values not exactly equal, 171 by more than 1e-9; table (0, 185, 171, 330) ok
+  haswell against cooperlake, B, f1, train_only: 0 verdicts differ, 5 of 330 seed values not exactly equal, 4 by more than 1e-9; table (0, 5, 4, 330) ok
+  haswell against cooperlake, B, f1, transductive: 0 verdicts differ, 9 of 330 seed values not exactly equal, 8 by more than 1e-9; table (0, 9, 8, 330) ok
+  haswell against cooperlake, B, auc, train_only: 0 verdicts differ, 175 of 330 seed values not exactly equal, 158 by more than 1e-9; table (0, 175, 158, 330) ok
+  haswell against cooperlake, B, auc, transductive: 0 verdicts differ, 191 of 330 seed values not exactly equal, 177 by more than 1e-9; table (0, 191, 177, 330) ok
+  haswell against cooperlake, C, f1, train_only: 0 verdicts differ, 16 of 660 seed values not exactly equal, 13 by more than 1e-9; table (0, 16, 13, 660) ok
+  haswell against cooperlake, C, f1, transductive: 0 verdicts differ, 20 of 660 seed values not exactly equal, 19 by more than 1e-9; table (0, 20, 19, 660) ok
+  haswell against cooperlake, C, auc, train_only: 0 verdicts differ, 359 of 660 seed values not exactly equal, 328 by more than 1e-9; table (0, 359, 328, 660) ok
+  haswell against cooperlake, C, auc, transductive: 0 verdicts differ, 376 of 660 seed values not exactly equal, 348 by more than 1e-9; table (0, 376, 348, 660) ok
+  haswell against skylakex, A, f1, train_only: 0 verdicts differ, 13 of 330 seed values not exactly equal, 11 by more than 1e-9; table (0, 13, 11, 330) ok
+  haswell against skylakex, A, f1, transductive: 0 verdicts differ, 8 of 330 seed values not exactly equal, 8 by more than 1e-9; table (0, 8, 8, 330) ok
+  haswell against skylakex, A, auc, train_only: 0 verdicts differ, 176 of 330 seed values not exactly equal, 163 by more than 1e-9; table (0, 176, 163, 330) ok
+  haswell against skylakex, A, auc, transductive: 0 verdicts differ, 193 of 330 seed values not exactly equal, 179 by more than 1e-9; table (0, 193, 179, 330) ok
+  haswell against skylakex, B, f1, train_only: 0 verdicts differ, 11 of 330 seed values not exactly equal, 6 by more than 1e-9; table (0, 11, 6, 330) ok
+  haswell against skylakex, B, f1, transductive: 0 verdicts differ, 9 of 330 seed values not exactly equal, 9 by more than 1e-9; table (0, 9, 9, 330) ok
+  haswell against skylakex, B, auc, train_only: 0 verdicts differ, 192 of 330 seed values not exactly equal, 170 by more than 1e-9; table (0, 192, 170, 330) ok
+  haswell against skylakex, B, auc, transductive: 0 verdicts differ, 189 of 330 seed values not exactly equal, 171 by more than 1e-9; table (0, 189, 171, 330) ok
+  haswell against skylakex, C, f1, train_only: 0 verdicts differ, 24 of 660 seed values not exactly equal, 17 by more than 1e-9; table (0, 24, 17, 660) ok
+  haswell against skylakex, C, f1, transductive: 3 verdicts differ, 17 of 660 seed values not exactly equal, 17 by more than 1e-9; table (3, 17, 17, 660) ok
+  haswell against skylakex, C, auc, train_only: 0 verdicts differ, 368 of 660 seed values not exactly equal, 333 by more than 1e-9; table (0, 368, 333, 660) ok
+  haswell against skylakex, C, auc, transductive: 0 verdicts differ, 382 of 660 seed values not exactly equal, 350 by more than 1e-9; table (0, 382, 350, 660) ok
+  cooperlake against skylakex, A, f1, train_only: 0 verdicts differ, 8 of 330 seed values not exactly equal, 8 by more than 1e-9; table (0, 8, 8, 330) ok
+  cooperlake against skylakex, A, f1, transductive: 0 verdicts differ, 9 of 330 seed values not exactly equal, 9 by more than 1e-9; table (0, 9, 9, 330) ok
+  cooperlake against skylakex, A, auc, train_only: 0 verdicts differ, 159 of 330 seed values not exactly equal, 148 by more than 1e-9; table (0, 159, 148, 330) ok
+  cooperlake against skylakex, A, auc, transductive: 0 verdicts differ, 170 of 330 seed values not exactly equal, 154 by more than 1e-9; table (0, 170, 154, 330) ok
+  cooperlake against skylakex, B, f1, train_only: 0 verdicts differ, 12 of 330 seed values not exactly equal, 8 by more than 1e-9; table (0, 12, 8, 330) ok
+  cooperlake against skylakex, B, f1, transductive: 0 verdicts differ, 10 of 330 seed values not exactly equal, 9 by more than 1e-9; table (0, 10, 9, 330) ok
+  cooperlake against skylakex, B, auc, train_only: 0 verdicts differ, 166 of 330 seed values not exactly equal, 160 by more than 1e-9; table (0, 166, 160, 330) ok
+  cooperlake against skylakex, B, auc, transductive: 0 verdicts differ, 182 of 330 seed values not exactly equal, 168 by more than 1e-9; table (0, 182, 168, 330) ok
+  cooperlake against skylakex, C, f1, train_only: 0 verdicts differ, 20 of 660 seed values not exactly equal, 16 by more than 1e-9; table (0, 20, 16, 660) ok
+  cooperlake against skylakex, C, f1, transductive: 3 verdicts differ, 19 of 660 seed values not exactly equal, 18 by more than 1e-9; table (3, 19, 18, 660) ok
+  cooperlake against skylakex, C, auc, train_only: 0 verdicts differ, 325 of 660 seed values not exactly equal, 308 by more than 1e-9; table (0, 325, 308, 660) ok
+  cooperlake against skylakex, C, auc, transductive: 0 verdicts differ, 352 of 660 seed values not exactly equal, 322 by more than 1e-9; table (0, 352, 322, 660) ok
+
+Result: 1188 verdicts recomputed, 0 differ from the tables (largest difference of a mean 2.8e-17); 36 pair summaries compared, 0 differ. ALL AGREE

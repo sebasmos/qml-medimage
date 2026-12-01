@@ -1,0 +1,7 @@
+source_file,quantum_arm,comparator,rows_ahead,cells
+2026-11_candidate_leads_new_data/qrp_cells.csv,fid_cv,rbf_cv,4,4
+2026-11_candidate_leads_new_data/qrp_cells.csv,HB_alignf,C7t_alignf,8,5
+2026-11_candidate_leads_new_data/qrp_cells.csv,HB_cka_select,C7t_cka_select,3,2
+2026-11_candidate_leads_new_data/qrp_cells.csv,HB_alignf,C7_alignf,1,1
+2026-11_candidate_leads_new_data/qrp_cells.csv,H7_cka_select,C7_cka_select,1,1
+2026-11_candidate_leads_new_data/qrp_cells.csv,HB_avg,C7t_avg,1,1

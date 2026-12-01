@@ -1,0 +1,7 @@
+smoke 30834783 units=rad-dino:4:0,medsiglip-448:16:0 commit=c92b990b 2026-11-28T14:18:04Z
+array 30835231 seeds=0-19 commit=c92b990b 2026-11-28T14:24:29Z
+clean_export 30837433 seeds=0,10 export_commit=63e270b3fb7611bef8cf8e830a7ab77ca8870fdf exclude_prod=node1339,node1615,node2525 2026-11-28T14:50:22Z
+clean_export_resubmit 30839260 seed=10 export_commit=63e270b3fb7611bef8cf8e830a7ab77ca8870fdf exclude_extra=node1332 (cancelled slow 30837433_10 on node1332 after 1/10 in 736s) 2026-11-28T15:10:46Z
+agg_prelim 30839769 prod=200/200 2026-11-28T15:15:33Z
+agg_prelim_fixed 30840019 prod=200/200 2026-11-28T15:18:57Z
+agg_final 30841574 prod=200/200 clean_export=20/20 2026-11-28T15:37:17Z

@@ -1,0 +1,16 @@
+% data: data/f3_results.csv <- results/2026-11_round8_followups/F3/results_f3.csv (commit 80c8514057, md5 13c7a22557b4e0c98539d782247b4904)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{Check of the faster solver against the original solver of the selection code, GradMatch selection at 16,000 rows: rows selected by the original solver in a rerun on CPU that are also in the original selection (made on GPU with the faster solver), and the control with both solvers on identical gradients.}
+\label{tab:f3_solver}
+\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{crrrcrrr}
+\toprule
+\textbf{Selection seed} & Rows & \shortstack{Share with the\\saved selection} & \shortstack{Stored rows\\not selected} & \shortstack{At least\\0.98} & \shortstack{Original against faster solver,\\identical gradients: share} & \shortstack{Rows that\\differ} & \shortstack{Faster solver on CPU\\against saved selection} \\
+\midrule
+0 & 16,000 & \pcn{0.6776}{67.76} & 5,159 & \lcell{no} & \pcn{1.0000}{100.00} & 0 & \pcn{0.6776}{67.76} \\
+1 & 16,000 & \pcn{0.7038}{70.38} & 4,739 & \lcell{no} & \pcn{1.0000}{100.00} & 0 & \pcn{0.7038}{70.38} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Threshold set in the protocol: a share of at least \pct{0.98}{98} with the original selection in every selection seed checked; below it the arm is labelled a non-exact-solver result. Both selection seeds of the check are finished. Proportions in percent; differences in percentage points.}
+\end{table}

@@ -1,0 +1,22 @@
+check,value,of,seed,encoder,n_enc,n_raddino,n_common,only_enc,only_raddino,label_disagree,coreset_list_n,coreset_overlap_enc,coreset_overlap_raddino
+rad-dino all seeds: dicom_ids with >1 distinct label,0.0,27176.0,,,,,,,,,,,
+seed 0 medsiglip-448 vs rad-dino,,,0.0,medsiglip-448,2371.0,2370.0,2370.0,1.0,0.0,0.0,2371.0,2371.0,2370.0
+seed 0 vit-base-patch32-224 vs rad-dino,,,0.0,vit-base-patch32-224,2371.0,2370.0,2370.0,1.0,0.0,0.0,2371.0,2371.0,2370.0
+seed 1 medsiglip-448 vs rad-dino,,,1.0,medsiglip-448,2369.0,2369.0,2369.0,0.0,0.0,0.0,2371.0,2369.0,2369.0
+seed 1 vit-base-patch32-224 vs rad-dino,,,1.0,vit-base-patch32-224,2369.0,2369.0,2369.0,0.0,0.0,0.0,2371.0,2369.0,2369.0
+seed 2 medsiglip-448 vs rad-dino,,,2.0,medsiglip-448,2372.0,2372.0,2372.0,0.0,0.0,0.0,2372.0,2372.0,2372.0
+seed 2 vit-base-patch32-224 vs rad-dino,,,2.0,vit-base-patch32-224,2372.0,2372.0,2372.0,0.0,0.0,0.0,2372.0,2372.0,2372.0
+seed 3 medsiglip-448 vs rad-dino,,,3.0,medsiglip-448,2371.0,2371.0,2371.0,0.0,0.0,0.0,2371.0,2371.0,2371.0
+seed 3 vit-base-patch32-224 vs rad-dino,,,3.0,vit-base-patch32-224,2371.0,2371.0,2371.0,0.0,0.0,0.0,2371.0,2371.0,2371.0
+seed 4 medsiglip-448 vs rad-dino,,,4.0,medsiglip-448,2371.0,2371.0,2371.0,0.0,0.0,0.0,2371.0,2371.0,2371.0
+seed 4 vit-base-patch32-224 vs rad-dino,,,4.0,vit-base-patch32-224,2371.0,2371.0,2371.0,0.0,0.0,0.0,2371.0,2371.0,2371.0
+seed 5 medsiglip-448 vs rad-dino,,,5.0,medsiglip-448,2371.0,2370.0,2370.0,1.0,0.0,0.0,2372.0,2371.0,2370.0
+seed 5 vit-base-patch32-224 vs rad-dino,,,5.0,vit-base-patch32-224,2371.0,2370.0,2370.0,1.0,0.0,0.0,2372.0,2371.0,2370.0
+seed 6 medsiglip-448 vs rad-dino,,,6.0,medsiglip-448,2371.0,2371.0,2371.0,0.0,0.0,0.0,2372.0,2371.0,2371.0
+seed 6 vit-base-patch32-224 vs rad-dino,,,6.0,vit-base-patch32-224,2371.0,2371.0,2371.0,0.0,0.0,0.0,2372.0,2371.0,2371.0
+seed 7 medsiglip-448 vs rad-dino,,,7.0,medsiglip-448,2371.0,2371.0,2371.0,0.0,0.0,0.0,2371.0,2371.0,2371.0
+seed 7 vit-base-patch32-224 vs rad-dino,,,7.0,vit-base-patch32-224,2371.0,2371.0,2371.0,0.0,0.0,0.0,2371.0,2371.0,2371.0
+seed 8 medsiglip-448 vs rad-dino,,,8.0,medsiglip-448,2372.0,2372.0,2372.0,0.0,0.0,0.0,2372.0,2372.0,2372.0
+seed 8 vit-base-patch32-224 vs rad-dino,,,8.0,vit-base-patch32-224,2372.0,2372.0,2372.0,0.0,0.0,0.0,2372.0,2372.0,2372.0
+seed 9 medsiglip-448 vs rad-dino,,,9.0,medsiglip-448,2371.0,2369.0,2369.0,2.0,0.0,0.0,2372.0,2371.0,2369.0
+seed 9 vit-base-patch32-224 vs rad-dino,,,9.0,vit-base-patch32-224,2371.0,2369.0,2369.0,2.0,0.0,0.0,2372.0,2371.0,2369.0

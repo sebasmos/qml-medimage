@@ -1,0 +1,8 @@
+prep,unit,host,host_stored,points_shared,points_with_a_capped_or_stopped_fit,points_compared,points_differing_cv_f1,max_abs_diff_cv_f1,points_differing_test_f1,max_abs_diff_test_f1,max_abs_diff_test_auc,max_abs_diff_cv_f1_all_points,same_best_point_on_the_shared_grid
+train_only,medsiglip-v2_q11_s15,node3000,,42,0,42,0,0.0,0,0.0,0.0,0.0,True
+train_only,rad-dino_q4_s10,node3000,,42,1,41,12,0.0032490323207073346,6,0.009661835748792313,0.0011713520749664363,0.003252492542170693,True
+train_only,vit-b32-timm_q6_s1,node3000,,42,0,42,14,0.001559035311468504,3,0.009315925472596298,0.0017817749872729438,0.001559035311468504,True
+transductive,medsiglip-v2_q11_s15,node3000,,42,0,42,0,0.0,0,0.0,0.0,0.0,True
+transductive,medsiglip-v2_q16_s0,node3000,,42,0,42,0,0.0,0,0.0,0.0,0.0,True
+transductive,rad-dino_q4_s10,node3000,,42,1,41,12,0.0032490323207073346,6,0.009661835748792313,0.0011713520749664363,0.003252492542170693,True
+transductive,vit-b32-timm_q6_s1,node3000,,42,0,42,14,0.001559035311468504,3,0.009315925472596298,0.0017817749872729438,0.001559035311468504,True

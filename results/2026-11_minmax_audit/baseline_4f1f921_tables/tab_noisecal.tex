@@ -1,0 +1,26 @@
+% data: data/ncal_rule.csv <- results/2026-11_pos_p6_noise_model/rule.csv (commit 44d7738a69, md5 9e34b85e4682cc1e8ee35c9f6a7fafd8)
+% data: data/ncal_wide_rule.csv <- results/2026-11_pos_p6_noise_model/sensitivity_widegrid/rule.csv (commit f379be4151, md5 47b201d2f9da8dfa5937fc047f1ad1be)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{Exploratory simulation with gate and readout errors from a device calibration table at 12, 16 and 20 qubits (1,024 shots, 400 training rows, 10 seeds, 12 cells): a kernel of one-qubit expectations and connected neighbour correlators against the fidelity kernel and against the tuned RBF SVM, test AUC.}
+\label{tab:noisecal}
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{>{\raggedright\arraybackslash}p{0.3\linewidth}lrrrrrll}
+\toprule
+\textbf{Contrast} & \textbf{Device errors} & Ahead & Behind & \shortstack{Tie within\\0.02} & \shortstack{Not\\resolved} & \shortstack{Mean\\difference} & \shortstack{Result by\\the rule} & \shortstack{With wider\\quantum grids} \\
+\midrule
+Change against the noiseless value: local kernel minus fidelity kernel & none (shots only) & \scell{1} & 0 & 10 & 1 & +\pcn{0.0050}{0.50} & tie & tie \\
+ & calibration table & \scell{3} & 0 & 8 & 1 & +\pcn{0.0081}{0.81} & tie & mixed \\
+ & three times the table & \scell{5} & 0 & 1 & 6 & +\pcn{0.0205}{2.05} & mixed & mixed \\
+\midrule
+Local kernel minus fidelity kernel & none (shots only) & 0 & 0 & 11 & 1 & +\pcn{0.0044}{0.44} & tie & tie \\
+ & calibration table & \scell{3} & 0 & 8 & 1 & +\pcn{0.0075}{0.75} & tie & mixed \\
+ & three times the table & \scell{5} & 0 & 2 & 5 & +\pcn{0.0199}{1.99} & mixed & mixed \\
+\midrule
+Local kernel minus tuned RBF SVM & none (shots only) & 0 & \slcell{1} & 10 & 1 & $-$\pcn{0.0056}{0.56} & tie & tie \\
+ & calibration table & 0 & 0 & 11 & 1 & $-$\pcn{0.0060}{0.60} & tie & tie \\
+ & three times the table & 0 & \slcell{2} & 7 & 3 & $-$\pcn{0.0084}{0.84} & mixed & mixed \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Cells: two MNIST tasks and the MIMIC-CXR insurance label with two encoders, at 12, 16 and 20 qubits. Both quantum kernels are measured with 1,024 shots per circuit. A cell is ahead or behind when the mean difference over 10 seeds is at least \ptsu{0.01}{1}{AUC} with a Holm-adjusted $p$ below 0.05, tied when its 90\% interval lies within \pts{0.02}{2}, and not resolved otherwise; an outcome is a tie when at least 8 of 12 cells tie and mixed when no outcome reaches 8. The rule was fixed before the run; the column with wider grids for the quantum arms was added after the result was known. The sampled fidelity matrix is projected to the nearest positive semidefinite matrix on the training rows and used as measured on the test rows. Proportions in percent; differences in percentage points.}
+\end{table}

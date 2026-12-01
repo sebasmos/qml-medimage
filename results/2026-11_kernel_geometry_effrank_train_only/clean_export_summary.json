@@ -1,0 +1,31 @@
+{
+  "export_commit": "e2c7cf57",
+  "n_geometry_units_checked": 33,
+  "n_effrank_v2_units_checked": 5,
+  "n_different_nodes": 33,
+  "prod_nodes": [
+    "node1316",
+    "node1338",
+    "node1405",
+    "node1414",
+    "node1620",
+    "node1702",
+    "node1703",
+    "node1907"
+  ],
+  "clean_nodes": [
+    "node3110"
+  ],
+  "tolerance_spectral": 1e-10,
+  "tolerance_learning_curve": 0.0042,
+  "max_abs_diff_spectral": 0.008321988412539616,
+  "max_abs_diff_g": 6.099317722885189e-05,
+  "max_abs_diff_sK": 1.8937354147929852e-05,
+  "max_abs_diff_effrank": 7.52131362098396e-05,
+  "mean_abs_diff_lc_f1": 1.352430361646215e-05,
+  "mean_abs_diff_lc_auc": 0.00048218321902547545,
+  "max_abs_diff_lc_f1": 0.008910546467107594,
+  "substituted_verdict_changes": 0,
+  "verdict_changes_detail": [],
+  "verdict": "VERDICTS REPRODUCED, TOLERANCE EXCEEDED"
+}

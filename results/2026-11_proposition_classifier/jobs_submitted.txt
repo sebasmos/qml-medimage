@@ -1,0 +1,20 @@
+2026-11-25T12:50:24Z smoke job 30460140 (mit_quicktest): pc_unit.sbatch INDEX="0 21" SEEDS=0 OUT=smoke, commit 3674a1f6
+2026-11-25T12:53:06Z production array 30460481 (mit_normal,mit_preemptable): pc_job.sbatch, array 0-32, commit e3875140
+2026-11-25T12:56:16Z quick job 30460764 (mit_quicktest): pc_unit.sbatch INDEX="32" SEEDS=0-9 OUT=parts, commit e3875140
+2026-11-25T12:56:16Z quick job 30460766 (mit_quicktest): pc_unit.sbatch INDEX="31 30" SEEDS=0-9 OUT=parts, commit e3875140
+2026-11-25T12:56:17Z quick job 30460767 (mit_quicktest): pc_unit.sbatch INDEX="29 28 27 26" SEEDS=0-9 OUT=parts, commit e3875140
+2026-11-25T12:56:19Z quick job 30460768 (mit_quicktest): pc_unit.sbatch INDEX="25 24 23 22" SEEDS=0-9 OUT=parts, commit e3875140
+2026-11-25T12:56:19Z quick job 30460770 (mit_quicktest): pc_unit.sbatch INDEX="21" SEEDS=0-9 OUT=parts, commit e3875140
+2026-11-25T12:56:21Z quick job 30460771 (mit_quicktest): pc_unit.sbatch INDEX="20 19 18" SEEDS=0-9 OUT=parts, commit e3875140
+2026-11-25T13:07:35Z aggregation job 30461292 (mit_quicktest): pc_agg.sbatch, commit e3875140; array task 30460481_31 cancelled after all 330 units existed (its units were written by the quick jobs)
+2026-11-25T13:13:25Z entry pass (amendment 2), quick job 30461699 (mit_quicktest): pc_entry.sbatch INDEX="10", commit 8701f9f6
+2026-11-25T13:13:25Z entry pass (amendment 2), quick job 30461700 (mit_quicktest): pc_entry.sbatch INDEX="21 9", commit 8701f9f6
+2026-11-25T13:13:26Z entry pass (amendment 2), quick job 30461701 (mit_quicktest): pc_entry.sbatch INDEX="32 20", commit 8701f9f6
+2026-11-25T13:13:28Z entry pass (amendment 2), quick job 30461703 (mit_quicktest): pc_entry.sbatch INDEX="31 8 19 30", commit 8701f9f6
+2026-11-25T13:13:28Z entry pass (amendment 2), job 30461705 (mit_normal,mit_preemptable): pc_entry.sbatch INDEX="0 1 2 3 4 5 6 7", commit 8701f9f6
+2026-11-25T13:13:29Z entry pass (amendment 2), job 30461706 (mit_normal,mit_preemptable): pc_entry.sbatch INDEX="11 12 13 14 15 16 17 18", commit 8701f9f6
+2026-11-25T13:13:30Z entry pass (amendment 2), job 30461707 (mit_normal,mit_preemptable): pc_entry.sbatch INDEX="22 23 24 25 26 27 28 29", commit 8701f9f6
+2026-11-25T13:14:23Z entry pass: pending job 30461705 cancelled and resubmitted as quick job 30461831 (mit_quicktest, 4 CPUs): pc_entry.sbatch INDEX="0 1 2 3 4 5 6 7"
+2026-11-25T13:14:25Z entry pass: pending job 30461706 cancelled and resubmitted as quick job 30461841 (mit_quicktest, 4 CPUs): pc_entry.sbatch INDEX="11 12 13 14 15 16 17 18"
+2026-11-25T13:14:28Z entry pass: pending job 30461707 cancelled and resubmitted as quick job 30461843 (mit_quicktest, 4 CPUs): pc_entry.sbatch INDEX="22 23 24 25 26 27 28 29"
+2026-11-25T13:21:03Z aggregation job 30462211 (mit_quicktest): pc_agg.sbatch with the entry pass of amendment 2, commit 8701f9f6

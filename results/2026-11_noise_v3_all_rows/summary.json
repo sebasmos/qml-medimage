@@ -1,0 +1,116 @@
+{
+ "complete": true,
+ "n_M_parts": 20,
+ "n_K_parts": 20,
+ "n_expected": 20,
+ "levels": [
+  "base"
+ ],
+ "n_cells": 2,
+ "n_train_min": 1895,
+ "n_train_max": 1897,
+ "n_train_mean": 1896.05,
+ "n_test_min": 237,
+ "n_test_max": 238,
+ "n_replicate_rows": 1780,
+ "base": {
+  "n1_counts": {
+   "degraded": 0,
+   "improved": 0,
+   "unchanged within 0.02": 2,
+   "not resolved": 0
+  },
+  "n1_cells": {
+   "RAD-DINO q 8": {
+    "delta": -0.005878054806659349,
+    "t90_low": -0.015922682108841287,
+    "t90_high": 0.004166572495522589,
+    "p_holm": 0.6171875,
+    "reading": "unchanged within 0.02"
+   },
+   "MedSigLIP q 8": {
+    "delta": -0.0015979890308105205,
+    "t90_low": -0.008873074216953446,
+    "t90_high": 0.005677096155332406,
+    "p_holm": 0.638671875,
+    "reading": "unchanged within 0.02"
+   }
+  },
+  "n1_auc_counts": {
+   "degraded": 0,
+   "improved": 0,
+   "unchanged within 0.02": 2,
+   "not resolved": 0
+  },
+  "n1_auc_cells": {
+   "RAD-DINO q 8": {
+    "delta": -0.009485100894190546,
+    "t90_low": -0.01274109158779517,
+    "t90_high": -0.006229110200585923,
+    "p_holm": 0.00390625,
+    "reading": "unchanged within 0.02"
+   },
+   "MedSigLIP q 8": {
+    "delta": -0.005329441078836894,
+    "t90_low": -0.008190040912936236,
+    "t90_high": -0.0024688412447375517,
+    "p_holm": 0.015625,
+    "reading": "unchanged within 0.02"
+   }
+  },
+  "n1_exp_counts": {
+   "degraded": 0,
+   "improved": 0,
+   "unchanged within 0.02": 2,
+   "not resolved": 0
+  },
+  "n2_counts": {
+   "behind": 0,
+   "ahead": 0,
+   "no detectable difference": 2
+  },
+  "n2_cells": {
+   "RAD-DINO q 8": {
+    "delta": 0.0031349470276863024,
+    "t90_low": -0.00820256141767881,
+    "t90_high": 0.014472455473051414,
+    "p_holm": 0.654296875,
+    "reading": "no detectable difference"
+   },
+   "MedSigLIP q 8": {
+    "delta": -0.00872858935679367,
+    "t90_low": -0.02168571592596865,
+    "t90_high": 0.004228537212381311,
+    "p_holm": 0.45703125,
+    "reading": "no detectable difference"
+   }
+  }
+ },
+ "noiseless": {
+  "n2_counts": {
+   "behind": 0,
+   "ahead": 0,
+   "no detectable difference": 2
+  },
+  "n2_cells": {
+   "RAD-DINO q 8": {
+    "delta": 0.009013001834345651,
+    "t90_low": -0.00016559442221238813,
+    "t90_high": 0.01819159809090369,
+    "p_holm": 0.20703125,
+    "reading": "no detectable difference",
+    "f1_quantum": 0.5387017763724097,
+    "f1_rbf": 0.5296887745380638
+   },
+   "MedSigLIP q 8": {
+    "delta": -0.007130600325983149,
+    "t90_low": -0.018828422702662096,
+    "t90_high": 0.0045672220506957975,
+    "p_holm": 0.30078125,
+    "reading": "no detectable difference",
+    "f1_quantum": 0.5225399408593502,
+    "f1_rbf": 0.5296705411853332
+   }
+  }
+ }
+}

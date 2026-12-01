@@ -1,0 +1,36 @@
+{
+  "export_commit": "92007b5f9fe0816e3e88f18155f29ed991788348",
+  "check_draw": 0,
+  "n_units_checked": 10,
+  "fraction_of_production_units": 0.1429,
+  "n_different_nodes": 10,
+  "prod_nodes": [
+    "node1366",
+    "node1383",
+    "node2108",
+    "node2115"
+  ],
+  "clean_nodes": [
+    "node1917",
+    "node2024",
+    "node2524",
+    "node3613",
+    "node3622"
+  ],
+  "tolerance_mean_abs_diff": 0.005,
+  "mean_abs_diffs": {
+    "abs_diff_q_nc_acc": 0.0,
+    "abs_diff_best_acc": 0.009282700421940914,
+    "abs_diff_lead": 0.009282700421940914
+  },
+  "max_abs_diffs": {
+    "abs_diff_q_nc_acc": 0.0,
+    "abs_diff_best_acc": 0.03375527426160341,
+    "abs_diff_lead": 0.03375527426160341
+  },
+  "max_mean_abs_diff": 0.009282700421940914,
+  "max_deterministic_arm_abs_diff": 0.016877637130801704,
+  "substituted_verdict_changes": 0,
+  "verdict_changes_detail": [],
+  "verdict": "VERDICTS REPRODUCED, TOLERANCE EXCEEDED"
+}

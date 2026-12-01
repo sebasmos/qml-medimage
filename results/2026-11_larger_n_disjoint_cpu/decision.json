@@ -1,0 +1,16 @@
+{
+  "status": "post hoc",
+  "folder": "results/2026-11_larger_n_disjoint_cpu",
+  "units_completed": 270,
+  "units_expected": 270,
+  "shuffle_seed": 20261125,
+  "margin_auc": 0.005,
+  "cpu_coreset_reproduced_16k": true,
+  "cpu_coreset_min_repeat_overlap": 1.0,
+  "cpu_coreset_cells_mattering_0005": 0,
+  "verdict_16k_cpu": "EQUIVALENT AT 16K CPU",
+  "arm_b_16k_equivalent_cells": "6 of 6",
+  "arm_a_16k_equivalent_cells": "6 of 6",
+  "arm_c_gradmatch_16k_equivalent_cells": "6 of 6",
+  "arm_c_uncertainty_16k_equivalent_cells": "6 of 6"
+}

@@ -1,0 +1,42 @@
+{
+  "experiment": "2026-11_method_trained_kernel_train_only",
+  "gap_id": "GAP-10g",
+  "paper_tags": [
+    "ABL-kta",
+    "tab_methods"
+  ],
+  "post_hoc": true,
+  "runs_completed": {
+    "main": 80,
+    "null": 60,
+    "main_l2": 40,
+    "total": 180
+  },
+  "untrained_vs_baselines_qsvm_bal_maxdiff": 0.0,
+  "test_rows_outside_minus1_plus1_main80": 114,
+  "max_abs_test_angle": 1.2136800289154053,
+  "primary_verdict_status": "SAME",
+  "folder_verdict_status": "CHANGED",
+  "ahead_of_svm_rbf_cv_holm8_to": 0,
+  "ahead_of_svm_rbf_cv_holm8_t": 0,
+  "ahead_of_svm_rbf_cv_raw_to": 0,
+  "ahead_of_svm_rbf_cv_raw_t": 1,
+  "wins_raw_40_to": 3,
+  "losses_raw_40_to": 1,
+  "wins_raw_40_t": 3,
+  "losses_raw_40_t": 2,
+  "cell_holm_40_same": 40,
+  "cell_holm_40_changed": 0,
+  "cell_raw_40_same": 35,
+  "cell_raw_40_changed": 5,
+  "mean_trained_f1_to": 0.5392951258941612,
+  "mean_trained_f1_t": 0.5393617803173807,
+  "mean_svm_rbf_cv_f1_to": 0.5396322214853928,
+  "mean_svm_rbf_cv_f1_t": 0.5393287954393524,
+  "layer2_minus_layer1_mean_f1_to": -0.0020836967473172917,
+  "layer2_mean_f1_to": 0.5416720624874225,
+  "layer2_mean_f1_t": 0.5404495988633083,
+  "null_trained_minus_untrained_mean_f1_to": -0.09304208895294268,
+  "null_trained_mean_f1_to": 0.2750275653109949,
+  "clean_export_verdict": "REPRODUCED"
+}

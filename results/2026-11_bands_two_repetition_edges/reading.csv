@@ -1,0 +1,49 @@
+prep,metric,role,grid,extended_grid,bandwidth_from,C_up_to,family,seeds_0_9,seeds_10_19,word,wide_grid_run_seeds_0_9,wide_grid_run_seeds_10_19
+train_only,f1,primary,k0j0,False,0.0625,10000.0,W-rbf,"+0.0001 (-0.0032, +0.0033) p_holm 0.8789 level","+0.0002 (-0.0043, +0.0046) p_holm 0.9316 level",level,"+0.0001 (-0.0032, +0.0033) level","+0.0001 (-0.0046, +0.0047) level"
+train_only,f1,primary,k0j0,False,0.0625,10000.0,W-pool,"-0.0291 (-0.0439, -0.0143) p_holm 0.0098 behind","-0.0270 (-0.0412, -0.0131) p_holm 0.0156 behind",behind,"-0.0291 (-0.0441, -0.0143) behind","-0.0271 (-0.0412, -0.0132) behind"
+train_only,f1,primary,k1j0,False,0.03125,10000.0,W-rbf,"-0.0001 (-0.0036, +0.0033) p_holm 0.9238 level","+0.0016 (-0.0023, +0.0055) p_holm 0.6602 level",level,"+0.0001 (-0.0032, +0.0033) level","+0.0001 (-0.0046, +0.0047) level"
+train_only,f1,primary,k1j0,False,0.03125,10000.0,W-pool,"-0.0293 (-0.0437, -0.0146) p_holm 0.0098 behind","-0.0256 (-0.0401, -0.0116) p_holm 0.0234 behind",behind,"-0.0291 (-0.0441, -0.0143) behind","-0.0271 (-0.0412, -0.0132) behind"
+train_only,f1,primary,k2j0,False,0.015625,10000.0,W-rbf,"-0.0005 (-0.0039, +0.0028) p_holm 0.6328 level","+0.0015 (-0.0021, +0.0052) p_holm 0.5938 level",level,"+0.0001 (-0.0032, +0.0033) level","+0.0001 (-0.0046, +0.0047) level"
+train_only,f1,primary,k2j0,False,0.015625,10000.0,W-pool,"-0.0297 (-0.0442, -0.0147) p_holm 0.0098 behind","-0.0257 (-0.0397, -0.0122) p_holm 0.0156 behind",behind,"-0.0291 (-0.0441, -0.0143) behind","-0.0271 (-0.0412, -0.0132) behind"
+train_only,f1,primary,k3j0,True,0.0078125,10000.0,W-rbf,"-0.0001 (-0.0034, +0.0033) p_holm 0.9355 level","+0.0023 (-0.0017, +0.0062) p_holm 0.4453 level",level,"+0.0001 (-0.0032, +0.0033) level","+0.0001 (-0.0046, +0.0047) level"
+train_only,f1,primary,k3j0,True,0.0078125,10000.0,W-pool,"-0.0293 (-0.0439, -0.0144) p_holm 0.0098 behind","-0.0249 (-0.0391, -0.0115) p_holm 0.0234 behind",behind,"-0.0291 (-0.0441, -0.0143) behind","-0.0271 (-0.0412, -0.0132) behind"
+train_only,f1,primary,k0j0,False,0.0625,10000.0,outcome,,,unchanged,,
+train_only,f1,primary,k1j0,False,0.03125,10000.0,outcome,,,unchanged,,
+train_only,f1,primary,k2j0,False,0.015625,10000.0,outcome,,,unchanged,,
+train_only,f1,primary,k3j0,True,0.0078125,10000.0,outcome,,,unchanged,,
+train_only,auc,sensitivity,k0j0,False,0.0625,10000.0,W-rbf,"+0.0011 (-0.0008, +0.0030) p_holm 0.3223 not separated","-0.0005 (-0.0031, +0.0020) p_holm 1.0000 not separated",not separated,"+0.0011 (-0.0008, +0.0030) not separated","-0.0006 (-0.0032, +0.0018) not separated"
+train_only,auc,sensitivity,k0j0,False,0.0625,10000.0,W-pool,"-0.0381 (-0.0482, -0.0284) p_holm 0.0098 behind","-0.0396 (-0.0489, -0.0305) p_holm 0.0098 behind",behind,"-0.0381 (-0.0481, -0.0285) behind","-0.0397 (-0.0490, -0.0306) behind"
+train_only,auc,sensitivity,k1j0,False,0.03125,10000.0,W-rbf,"+0.0008 (-0.0010, +0.0026) p_holm 0.2539 not separated","+0.0001 (-0.0021, +0.0023) p_holm 1.0000 not separated",not separated,"+0.0011 (-0.0008, +0.0030) not separated","-0.0006 (-0.0032, +0.0018) not separated"
+train_only,auc,sensitivity,k1j0,False,0.03125,10000.0,W-pool,"-0.0384 (-0.0484, -0.0287) p_holm 0.0098 behind","-0.0390 (-0.0480, -0.0302) p_holm 0.0098 behind",behind,"-0.0381 (-0.0481, -0.0285) behind","-0.0397 (-0.0490, -0.0306) behind"
+train_only,auc,sensitivity,k2j0,False,0.015625,10000.0,W-rbf,"+0.0009 (-0.0011, +0.0028) p_holm 0.3223 not separated","+0.0001 (-0.0021, +0.0023) p_holm 1.0000 not separated",not separated,"+0.0011 (-0.0008, +0.0030) not separated","-0.0006 (-0.0032, +0.0018) not separated"
+train_only,auc,sensitivity,k2j0,False,0.015625,10000.0,W-pool,"-0.0383 (-0.0484, -0.0286) p_holm 0.0098 behind","-0.0390 (-0.0480, -0.0301) p_holm 0.0098 behind",behind,"-0.0381 (-0.0481, -0.0285) behind","-0.0397 (-0.0490, -0.0306) behind"
+train_only,auc,sensitivity,k3j0,True,0.0078125,10000.0,W-rbf,"+0.0010 (-0.0010, +0.0029) p_holm 0.3477 not separated","+0.0003 (-0.0019, +0.0024) p_holm 1.0000 not separated",not separated,"+0.0011 (-0.0008, +0.0030) not separated","-0.0006 (-0.0032, +0.0018) not separated"
+train_only,auc,sensitivity,k3j0,True,0.0078125,10000.0,W-pool,"-0.0382 (-0.0484, -0.0285) p_holm 0.0098 behind","-0.0388 (-0.0478, -0.0299) p_holm 0.0098 behind",behind,"-0.0381 (-0.0481, -0.0285) behind","-0.0397 (-0.0490, -0.0306) behind"
+train_only,auc,sensitivity,k0j0,False,0.0625,10000.0,outcome,,,,,
+train_only,auc,sensitivity,k1j0,False,0.03125,10000.0,outcome,,,,,
+train_only,auc,sensitivity,k2j0,False,0.015625,10000.0,outcome,,,,,
+train_only,auc,sensitivity,k3j0,True,0.0078125,10000.0,outcome,,,,,
+transductive,f1,sensitivity,k0j0,False,0.0625,10000.0,W-rbf,"+0.0007 (-0.0028, +0.0042) p_holm 0.9727 level","+0.0016 (-0.0023, +0.0056) p_holm 0.6562 level",level,"+0.0006 (-0.0031, +0.0041) level","+0.0014 (-0.0025, +0.0053) level"
+transductive,f1,sensitivity,k0j0,False,0.0625,10000.0,W-pool,"-0.0287 (-0.0438, -0.0139) p_holm 0.0098 behind","-0.0267 (-0.0413, -0.0126) p_holm 0.0234 behind",behind,"-0.0289 (-0.0439, -0.0140) behind","-0.0270 (-0.0414, -0.0130) behind"
+transductive,f1,sensitivity,k1j0,False,0.03125,10000.0,W-rbf,"+0.0007 (-0.0029, +0.0044) p_holm 1.0000 level","+0.0021 (-0.0013, +0.0057) p_holm 0.5742 level",level,"+0.0006 (-0.0031, +0.0041) level","+0.0014 (-0.0025, +0.0053) level"
+transductive,f1,sensitivity,k1j0,False,0.03125,10000.0,W-pool,"-0.0287 (-0.0432, -0.0141) p_holm 0.0098 behind","-0.0262 (-0.0404, -0.0129) p_holm 0.0234 behind",behind,"-0.0289 (-0.0439, -0.0140) behind","-0.0270 (-0.0414, -0.0130) behind"
+transductive,f1,sensitivity,k2j0,False,0.015625,10000.0,W-rbf,"+0.0009 (-0.0026, +0.0043) p_holm 0.8320 level","+0.0026 (-0.0008, +0.0061) p_holm 0.2578 level",level,"+0.0006 (-0.0031, +0.0041) level","+0.0014 (-0.0025, +0.0053) level"
+transductive,f1,sensitivity,k2j0,False,0.015625,10000.0,W-pool,"-0.0285 (-0.0434, -0.0139) p_holm 0.0098 behind","-0.0257 (-0.0397, -0.0127) p_holm 0.0234 behind",behind,"-0.0289 (-0.0439, -0.0140) behind","-0.0270 (-0.0414, -0.0130) behind"
+transductive,f1,sensitivity,k3j0,True,0.0078125,10000.0,W-rbf,"+0.0007 (-0.0029, +0.0042) p_holm 1.0000 level","+0.0031 (-0.0004, +0.0066) p_holm 0.1582 level",level,"+0.0006 (-0.0031, +0.0041) level","+0.0014 (-0.0025, +0.0053) level"
+transductive,f1,sensitivity,k3j0,True,0.0078125,10000.0,W-pool,"-0.0288 (-0.0436, -0.0141) p_holm 0.0098 behind","-0.0252 (-0.0395, -0.0119) p_holm 0.0234 behind",behind,"-0.0289 (-0.0439, -0.0140) behind","-0.0270 (-0.0414, -0.0130) behind"
+transductive,f1,sensitivity,k0j0,False,0.0625,10000.0,outcome,,,unchanged,,
+transductive,f1,sensitivity,k1j0,False,0.03125,10000.0,outcome,,,unchanged,,
+transductive,f1,sensitivity,k2j0,False,0.015625,10000.0,outcome,,,unchanged,,
+transductive,f1,sensitivity,k3j0,True,0.0078125,10000.0,outcome,,,unchanged,,
+transductive,auc,sensitivity,k0j0,False,0.0625,10000.0,W-rbf,"+0.0011 (-0.0005, +0.0027) p_holm 0.1055 not separated","-0.0000 (-0.0020, +0.0018) p_holm 1.0000 not separated",not separated,"+0.0010 (-0.0006, +0.0027) not separated","+0.0000 (-0.0020, +0.0020) not separated"
+transductive,auc,sensitivity,k0j0,False,0.0625,10000.0,W-pool,"-0.0380 (-0.0484, -0.0283) p_holm 0.0098 behind","-0.0397 (-0.0489, -0.0305) p_holm 0.0098 behind",behind,"-0.0381 (-0.0485, -0.0283) behind","-0.0396 (-0.0489, -0.0304) behind"
+transductive,auc,sensitivity,k1j0,False,0.03125,10000.0,W-rbf,"+0.0011 (-0.0005, +0.0028) p_holm 0.1641 not separated","+0.0002 (-0.0016, +0.0020) p_holm 1.0000 not separated",not separated,"+0.0010 (-0.0006, +0.0027) not separated","+0.0000 (-0.0020, +0.0020) not separated"
+transductive,auc,sensitivity,k1j0,False,0.03125,10000.0,W-pool,"-0.0380 (-0.0482, -0.0282) p_holm 0.0098 behind","-0.0394 (-0.0485, -0.0305) p_holm 0.0098 behind",behind,"-0.0381 (-0.0485, -0.0283) behind","-0.0396 (-0.0489, -0.0304) behind"
+transductive,auc,sensitivity,k2j0,False,0.015625,10000.0,W-rbf,"+0.0011 (-0.0006, +0.0030) p_holm 0.3398 not separated","+0.0005 (-0.0014, +0.0023) p_holm 1.0000 not separated",not separated,"+0.0010 (-0.0006, +0.0027) not separated","+0.0000 (-0.0020, +0.0020) not separated"
+transductive,auc,sensitivity,k2j0,False,0.015625,10000.0,W-pool,"-0.0380 (-0.0483, -0.0282) p_holm 0.0098 behind","-0.0392 (-0.0483, -0.0303) p_holm 0.0098 behind",behind,"-0.0381 (-0.0485, -0.0283) behind","-0.0396 (-0.0489, -0.0304) behind"
+transductive,auc,sensitivity,k3j0,True,0.0078125,10000.0,W-rbf,"+0.0010 (-0.0007, +0.0029) p_holm 0.5449 not separated","+0.0006 (-0.0012, +0.0025) p_holm 0.9648 not separated",not separated,"+0.0010 (-0.0006, +0.0027) not separated","+0.0000 (-0.0020, +0.0020) not separated"
+transductive,auc,sensitivity,k3j0,True,0.0078125,10000.0,W-pool,"-0.0381 (-0.0483, -0.0283) p_holm 0.0098 behind","-0.0390 (-0.0480, -0.0302) p_holm 0.0098 behind",behind,"-0.0381 (-0.0485, -0.0283) behind","-0.0396 (-0.0489, -0.0304) behind"
+transductive,auc,sensitivity,k0j0,False,0.0625,10000.0,outcome,,,,,
+transductive,auc,sensitivity,k1j0,False,0.03125,10000.0,outcome,,,,,
+transductive,auc,sensitivity,k2j0,False,0.015625,10000.0,outcome,,,,,
+transductive,auc,sensitivity,k3j0,True,0.0078125,10000.0,outcome,,,,,

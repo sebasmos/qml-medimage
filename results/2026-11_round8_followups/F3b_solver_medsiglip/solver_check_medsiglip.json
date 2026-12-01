@@ -1,0 +1,74 @@
+{
+ "results": [
+  {
+   "N": 2000,
+   "draw": 0,
+   "selection_encoder": "medsiglip",
+   "n_original": 2000,
+   "n_fast": 2000,
+   "overlap_share_original_vs_fast_identical_gradients": 1.0,
+   "rows_differing_original_vs_fast": 0,
+   "nnls_shortcut_used_per_class": [
+    true,
+    true
+   ],
+   "budget_per_class": [
+    1020,
+    980
+   ],
+   "gradient_dim": 258,
+   "max_abs_weight_difference": 1.7171259969472885e-09,
+   "seconds_original_per_class": [
+    10.8,
+    7.0
+   ],
+   "seconds_fast_per_class": [
+    1.1,
+    0.5
+   ],
+   "seconds_total": 26.8,
+   "host": "node3206",
+   "gpu": "NVIDIA L40S",
+   "torch": "2.6.0+cu124",
+   "n_stored_s6b": 2000,
+   "overlap_share_fast_rerun_vs_stored_s6b": 0.925,
+   "overlap_share_original_vs_stored_s6b": 0.925
+  },
+  {
+   "N": 8000,
+   "draw": 0,
+   "selection_encoder": "medsiglip",
+   "n_original": 8000,
+   "n_fast": 8000,
+   "overlap_share_original_vs_fast_identical_gradients": 1.0,
+   "rows_differing_original_vs_fast": 0,
+   "nnls_shortcut_used_per_class": [
+    true,
+    true
+   ],
+   "budget_per_class": [
+    4079,
+    3921
+   ],
+   "gradient_dim": 258,
+   "max_abs_weight_difference": 1.6661942936480045e-09,
+   "seconds_original_per_class": [
+    579.8,
+    503.3
+   ],
+   "seconds_fast_per_class": [
+    5.3,
+    4.8
+   ],
+   "seconds_total": 1097.7,
+   "host": "node3206",
+   "gpu": "NVIDIA L40S",
+   "torch": "2.6.0+cu124",
+   "n_stored_s6b": 8000,
+   "overlap_share_fast_rerun_vs_stored_s6b": 0.93925,
+   "overlap_share_original_vs_stored_s6b": 0.93925
+  }
+ ],
+ "rule": "pass if overlap_share_original_vs_fast_identical_gradients >= 0.98 at N = 2000 and N = 8000 (RUNBOOK_F3b.md)",
+ "pass": true
+}

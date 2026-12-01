@@ -1,0 +1,38 @@
+% src: results/2026-11_scale_gpu/crosscheck_mps/README.md (per (encoder, q, beta) table; crosscheck.csv, timing.csv; all 60 tasks, 2026-11-02 17:15; commit 372c185a on exp/baselines-2026-11)
+% data: data/xcheck_README.md <- results/2026-11_scale_gpu/crosscheck_mps/README.md (commit 2bd791691a, md5 1344239076fd8dcd1ee372418c6282e9)
+\begin{table}[!htbp]
+\centering\scriptsize
+\caption{cuTensorNet kernels against the exact MPS kernel: absolute differences by encoder, $q$ and $\beta$ (seeds 0 to 2), all 60 GPU tasks.}
+\label{tab:crosscheck}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.06}
+\fit{\begin{tabular}{llcccccccc}
+\toprule
+\multirow{2}{*}{\textbf{Encoder}} & \multirow{2}{*}{\textbf{$q$}} & \multirow{2}{*}{\textbf{$\beta$}} & \multirow{2}{*}{\textbf{Tasks}} & \multicolumn{2}{c}{\textbf{Train kernel}} & \multicolumn{2}{c}{\textbf{Test kernel}} & \multirow{2}{*}{\textbf{\shortstack{Max diff,\\same features}}} & \multirow{2}{*}{\textbf{Max $|\Delta$F1|}} \\
+\cmidrule(lr){5-6}\cmidrule(lr){7-8}
+ & & & & Max diff & Mean diff & Max diff & Mean diff & & \\
+\midrule
+MedSigLIP & 16 & 1 & 3 & $1.5\!\times\!10^{-5}$ & $2.2\!\times\!10^{-7}$ & $1.0\!\times\!10^{-5}$ & $2.2\!\times\!10^{-7}$ & \scell{$1.5\!\times\!10^{-5}$} & \tcell{0.0000} \\
+ & 16 & $\frac14$ & 3 & $2.5\!\times\!10^{-6}$ & $1.0\!\times\!10^{-7}$ & $2.5\!\times\!10^{-6}$ & $1.0\!\times\!10^{-7}$ & \scell{$2.5\!\times\!10^{-6}$} & \tcell{0.0000} \\
+ & 32 & 1 & 3 & $4.6\!\times\!10^{-6}$ & $1.1\!\times\!10^{-7}$ & $4.0\!\times\!10^{-6}$ & $1.1\!\times\!10^{-7}$ & \scell{$4.6\!\times\!10^{-6}$} & \tcell{0.0000} \\
+ & 32 & $\frac14$ & 3 & $2.1\!\times\!10^{-6}$ & $1.7\!\times\!10^{-7}$ & $2.1\!\times\!10^{-6}$ & $1.7\!\times\!10^{-7}$ & \scell{$2.1\!\times\!10^{-6}$} & \tcell{0.0000} \\
+ & 64 & 1 & 3 & $5.8\!\times\!10^{-6}$ & $4.2\!\times\!10^{-8}$ & $4.1\!\times\!10^{-6}$ & $4.2\!\times\!10^{-8}$ & \scell{$5.8\!\times\!10^{-6}$} & \tcell{0.0000} \\
+ & 64 & $\frac14$ & 3 & $4.8\!\times\!10^{-6}$ & $4.1\!\times\!10^{-7}$ & $5.8\!\times\!10^{-6}$ & $4.1\!\times\!10^{-7}$ & \scell{$5.8\!\times\!10^{-6}$} & \tcell{0.0000} \\
+ & 128 & 1 & 3 & $1.8\!\times\!10^{-6}$ & $4.2\!\times\!10^{-9}$ & $1.7\!\times\!10^{-6}$ & $4.3\!\times\!10^{-9}$ & \scell{$1.8\!\times\!10^{-6}$} & \tcell{0.0000} \\
+ & 128 & $\frac14$ & 3 & $9.6\!\times\!10^{-6}$ & $7.3\!\times\!10^{-7}$ & $8.7\!\times\!10^{-6}$ & $7.2\!\times\!10^{-7}$ & \scell{$9.6\!\times\!10^{-6}$} & \tcell{0.0000} \\
+ & 256 & 1 & 3 & $1.0\!\times\!10^{-7}$ & $3.5\!\times\!10^{-11}$ & $7.0\!\times\!10^{-8}$ & $3.1\!\times\!10^{-11}$ & \scell{$1.0\!\times\!10^{-7}$} & \tcell{0.0000} \\
+ & 256 & $\frac14$ & 3 & $1.2\!\times\!10^{-5}$ & $9.8\!\times\!10^{-7}$ & $1.2\!\times\!10^{-5}$ & $1.0\!\times\!10^{-6}$ & \scell{$1.2\!\times\!10^{-5}$} & \tcell{0.0000} \\
+\midrule
+RAD-DINO & 16 & 1 & 3 & $2.8\!\times\!10^{-5}$ & $1.7\!\times\!10^{-6}$ & $2.9\!\times\!10^{-5}$ & $1.8\!\times\!10^{-6}$ & \scell{$2.9\!\times\!10^{-5}$} & \tcell{0.0000} \\
+ & 16 & $\frac14$ & 3 & $1.0\!\times\!10^{-5}$ & $7.0\!\times\!10^{-7}$ & $9.7\!\times\!10^{-6}$ & $6.6\!\times\!10^{-7}$ & \scell{$1.0\!\times\!10^{-5}$} & \tcell{0.0000} \\
+ & 32 & 1 & 3 & $2.4\!\times\!10^{-5}$ & $6.4\!\times\!10^{-7}$ & $2.1\!\times\!10^{-5}$ & $7.3\!\times\!10^{-7}$ & \scell{$2.4\!\times\!10^{-5}$} & \tcell{0.0000} \\
+ & 32 & $\frac14$ & 3 & $2.2\!\times\!10^{-5}$ & $1.0\!\times\!10^{-6}$ & $2.1\!\times\!10^{-5}$ & $9.6\!\times\!10^{-7}$ & \scell{$2.2\!\times\!10^{-5}$} & \tcell{0.0000} \\
+ & 64 & 1 & 3 & $5.1\!\times\!10^{-6}$ & $4.6\!\times\!10^{-8}$ & $4.5\!\times\!10^{-6}$ & $6.9\!\times\!10^{-8}$ & \scell{$5.1\!\times\!10^{-6}$} & \tcell{0.0000} \\
+ & 64 & $\frac14$ & 3 & $1.4\!\times\!10^{-5}$ & $1.2\!\times\!10^{-6}$ & $1.1\!\times\!10^{-5}$ & $1.1\!\times\!10^{-6}$ & \scell{$1.4\!\times\!10^{-5}$} & \tcell{0.0000} \\
+ & 128 & 1 & 3 & $1.7\!\times\!10^{-6}$ & $3.2\!\times\!10^{-10}$ & $1.5\!\times\!10^{-6}$ & $6.4\!\times\!10^{-10}$ & \scell{$1.7\!\times\!10^{-6}$} & \tcell{0.0000} \\
+ & 128 & $\frac14$ & 3 & $1.2\!\times\!10^{-5}$ & $1.3\!\times\!10^{-6}$ & $1.0\!\times\!10^{-5}$ & $1.3\!\times\!10^{-6}$ & \scell{$1.2\!\times\!10^{-5}$} & \tcell{0.0000} \\
+ & 256 & 1 & 3 & $9.3\!\times\!10^{-7}$ & $2.7\!\times\!10^{-12}$ & $1.0\!\times\!10^{-6}$ & $6.3\!\times\!10^{-12}$ & \scell{$1.0\!\times\!10^{-6}$} & \tcell{0.0000} \\
+ & 256 & $\frac14$ & 3 & $1.8\!\times\!10^{-5}$ & $1.1\!\times\!10^{-6}$ & $2.2\!\times\!10^{-5}$ & $1.2\!\times\!10^{-6}$ & \scell{$2.2\!\times\!10^{-5}$} & \tcell{0.0000} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Every block was computed from identical, seeded-PCA features, so every difference is a kernel difference; green: below $10^{-3}$. The MedSigLIP rows read the original embedding files (the legacy mixed files). \tieswatch{}\,no F1 change in any task.}
+\end{table}

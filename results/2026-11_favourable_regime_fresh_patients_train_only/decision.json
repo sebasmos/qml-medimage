@@ -1,0 +1,144 @@
+{
+  "post_hoc": true,
+  "prep": "train_only",
+  "complete": true,
+  "units": 70,
+  "units_expected": 70,
+  "draws": 7,
+  "degenerate_units": 0,
+  "unclipped_angle_audit": {
+    "max_abs_train_angle": 1.000000238418579,
+    "max_abs_test_angle": 1.2380847930908203,
+    "units_with_test_outside_range": 54,
+    "total_test_rows_outside_range": 112
+  },
+  "outcome_train_only_primary_matched_to_ref": "LEAD PRESENT ON FRESH PATIENTS AT A SIZE INSIDE THE STORED RANGE",
+  "outcome_train_only_vs_stored_t_ref": "LEAD PRESENT ON FRESH PATIENTS AT A SIZE INSIDE THE STORED RANGE",
+  "outcome_stored_transductive": "LEAD PRESENT ON FRESH PATIENTS AT A SIZE INSIDE THE STORED RANGE",
+  "headline_same_or_changed": "SAME",
+  "encoder_contrasts_changed": 0,
+  "per_encoder": {
+    "medsiglip-448-v2": {
+      "n_draws": 7,
+      "lead_mean": 0.019650391802290525,
+      "lead_sd_over_draws": 0.005308508464449432,
+      "lead_min": 0.01350210970464134,
+      "lead_max": 0.0278481012658228,
+      "draws_ahead": 7,
+      "draws_tied": 0,
+      "draws_behind": 0,
+      "p_two_sided": 0.015625,
+      "smallest_attainable_p": 0.015625,
+      "p_adjusted_two_encoders": 0.03125,
+      "smallest_attainable_adjusted_p": 0.03125,
+      "reading": "ahead",
+      "p_times_12_as_in_the_stored_tables": 0.1875,
+      "smallest_attainable_p_times_12": 0.1875,
+      "quantum_svm_test_acc_mean": 0.9701024713682942,
+      "best_classical_test_acc_mean": 0.9504520795660035,
+      "stored_to_lead_20_seeds_m3": 0.021108392724178297,
+      "ratio_to_stored_to_lead_m3": 0.9309279043203642,
+      "stored_to_range_low": 0.016700857558213184,
+      "stored_to_range_high": 0.025583397916128518,
+      "position_in_stored_to_range": "inside",
+      "stored_t_lead_20_seeds_svc": 0.02014590646385136,
+      "ratio_to_stored_t_lead_svc": 0.9754037048444577,
+      "stored_t_range_low": 0.01549379245369035,
+      "stored_t_range_high": 0.02486513592778883,
+      "position_in_stored_t_range": "inside"
+    },
+    "rad-dino": {
+      "n_draws": 7,
+      "lead_mean": 0.018806509945750456,
+      "lead_sd_over_draws": 0.005441004989220862,
+      "lead_min": 0.01350210970464134,
+      "lead_max": 0.027848101265822777,
+      "draws_ahead": 7,
+      "draws_tied": 0,
+      "draws_behind": 0,
+      "p_two_sided": 0.015625,
+      "smallest_attainable_p": 0.015625,
+      "p_adjusted_two_encoders": 0.03125,
+      "smallest_attainable_adjusted_p": 0.03125,
+      "reading": "ahead",
+      "p_times_12_as_in_the_stored_tables": 0.1875,
+      "smallest_attainable_p_times_12": 0.1875,
+      "quantum_svm_test_acc_mean": 0.9691380349608198,
+      "best_classical_test_acc_mean": 0.9503315250150693,
+      "stored_to_lead_20_seeds_m3": 0.01393007836045812,
+      "ratio_to_stored_to_lead_m3": 1.3500649069666801,
+      "stored_to_range_low": 0.00889267099244762,
+      "stored_to_range_high": 0.01888198317301606,
+      "position_in_stored_to_range": "inside",
+      "stored_t_lead_20_seeds_svc": 0.013212424210190397,
+      "ratio_to_stored_t_lead_svc": 1.4233958618468734,
+      "stored_t_range_low": 0.009376358138191973,
+      "stored_t_range_high": 0.017066573464828955,
+      "position_in_stored_t_range": "above"
+    }
+  },
+  "lead_by_qubit_count": {
+    "medsiglip-448-v2": {
+      "4": 0.009041591320072349,
+      "6": 0.016274864376130176,
+      "8": 0.023508137432188048,
+      "11": 0.021097046413502074,
+      "16": 0.028330319469559977
+    },
+    "rad-dino": {
+      "4": 0.004219409282700418,
+      "6": 0.00783604581072937,
+      "8": 0.01989150090415916,
+      "11": 0.02471368294153101,
+      "16": 0.037371910789632326
+    }
+  },
+  "best_classical_pick_counts": {
+    "pca:mlp_stage_grids": 56,
+    "pca:svm_rbf": 14
+  },
+  "pool_counts": {
+    "training_pool_rows_outside_all_stored_subsets": 13437,
+    "test_rows_outside_all_stored_subsets": 2224,
+    "disjoint_training_draws_that_fit": 7,
+    "disjoint_test_draws_that_fit": 9,
+    "draws_used": 7
+  },
+  "code_versions": 1,
+  "clean_export_check": {
+    "export_commit": "92007b5f9fe0816e3e88f18155f29ed991788348",
+    "check_draw": 0,
+    "n_units_checked": 10,
+    "fraction_of_production_units": 0.1429,
+    "n_different_nodes": 10,
+    "prod_nodes": [
+      "node1366",
+      "node1383",
+      "node2108",
+      "node2115"
+    ],
+    "clean_nodes": [
+      "node1917",
+      "node2024",
+      "node2524",
+      "node3613",
+      "node3622"
+    ],
+    "tolerance_mean_abs_diff": 0.005,
+    "mean_abs_diffs": {
+      "abs_diff_q_nc_acc": 0.0,
+      "abs_diff_best_acc": 0.009282700421940914,
+      "abs_diff_lead": 0.009282700421940914
+    },
+    "max_abs_diffs": {
+      "abs_diff_q_nc_acc": 0.0,
+      "abs_diff_best_acc": 0.03375527426160341,
+      "abs_diff_lead": 0.03375527426160341
+    },
+    "max_mean_abs_diff": 0.009282700421940914,
+    "max_deterministic_arm_abs_diff": 0.016877637130801704,
+    "substituted_verdict_changes": 0,
+    "verdict_changes_detail": [],
+    "verdict": "VERDICTS REPRODUCED, TOLERANCE EXCEEDED"
+  }
+}

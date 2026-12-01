@@ -1,0 +1,11 @@
+2026-11-25T12:50:24Z smoke job 30460138 (mit_quicktest): fst_unit.sbatch TASKS="0 40" EXTRA=--smoke, commit 3674a1f6
+2026-11-25T12:53:06Z production array 30460480 (mit_normal,mit_preemptable): fst_job.sbatch, array 0-31, commit e3875140
+2026-11-25T13:02:01Z quick job 30461022 (mit_quicktest): fst_unit.sbatch TASKS="44 77 109" (units of preempted array tasks), commit e3875140
+2026-11-25T13:02:02Z quick job 30461023 (mit_quicktest): fst_unit.sbatch TASKS="76 108" (units of preempted array tasks), commit e3875140
+2026-11-25T13:08:09Z array task 30460480_12 cancelled: requeued after preemption onto node1625, RUNNING for 4 minutes with no log line (node added to work/qrp_candidates/exclude_nodes.txt); its units 44, 76 and 108 were run by quick jobs 30461022 and 30461023
+2026-11-25T13:10:36Z array tasks 30460480_8 and 30460480_9 cancelled: RUNNING for 15 minutes on node3311 and node1292 with no log file (nodes added to work/qrp_candidates/exclude_nodes.txt); their units go to quick jobs
+2026-11-25T13:10:37Z quick job 30461527 (mit_quicktest): fst_unit.sbatch TASKS="8 40", commit e3875140
+2026-11-25T13:10:38Z quick job 30461528 (mit_quicktest): fst_unit.sbatch TASKS="72 104", commit e3875140
+2026-11-25T13:10:38Z quick job 30461529 (mit_quicktest): fst_unit.sbatch TASKS="9 41", commit e3875140
+2026-11-25T13:10:39Z quick job 30461530 (mit_quicktest): fst_unit.sbatch TASKS="73 105", commit e3875140
+2026-11-25T13:14:10Z aggregation job 30461786 (mit_quicktest): fst_agg.sbatch, commit 8701f9f6

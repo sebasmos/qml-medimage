@@ -1,0 +1,5 @@
+metric,contrast,comparator,labels,labels_ahead,labels_ahead_disc,labels_ahead_hold,labels_level,labels_level_disc,labels_level_hold,labels_behind,labels_behind_disc,labels_behind_hold,labels_not_settled,labels_not_settled_disc,labels_not_settled_hold,labels_lead,labels_not_separated,labels_not_separated_disc,labels_not_separated_hold
+f1,T-rbf,"tuned RBF SVM, same PCA features",6,0,0,0,5.0,5.0,6.0,0,0,0,1,1,0,0,,,
+f1,T-best,best classical model (ten tuned candidates),6,0,0,0,0.0,0.0,0.0,5,5,5,1,1,1,0,,,
+auc,T-rbf,"tuned RBF SVM, same PCA features",6,0,0,0,,,,0,0,0,0,0,0,0,6.0,6.0,6.0
+auc,T-best,best classical model (ten tuned candidates),6,0,0,0,,,,6,6,6,0,0,0,0,0.0,0.0,0.0

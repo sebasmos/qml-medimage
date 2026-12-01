@@ -1,0 +1,1167 @@
+file,kind,bytes,modified,in_window,status
+prod/GO,other,105,2026-11-20 15:25:35,0,ok
+prod/claims/medsiglip-448-v2_bsp_r2_q20_s0__mlp_pca/owner,other,11,2026-11-20 15:25:54,0,ok
+prod/claims/medsiglip-448-v2_bsp_r2_q20_s10__cmp_full/owner,other,11,2026-11-20 18:19:32,1,ok
+prod/claims/medsiglip-448-v2_bsp_r2_q20_s10__mlp_full/owner,other,11,2026-11-20 18:20:06,1,ok
+prod/claims/medsiglip-448-v2_bsp_r2_q20_s10__mlp_pca/owner,other,10,2026-11-20 18:20:17,1,ok
+prod/claims/medsiglip-448-v2_bsp_r2_q20_s10__svm/owner,other,10,2026-11-20 18:17:41,1,ok
+prod/claims/medsiglip-448-v2_bsp_r2_q20_s11__cmp_full/owner,other,10,2026-11-20 18:24:13,1,ok
+prod/claims/medsiglip-448-v2_bsp_r2_q20_s11__mlp_full/owner,other,10,2026-11-20 18:24:17,1,ok
+prod/claims/medsiglip-448-v2_bsp_r2_q20_s11__mlp_pca/owner,other,11,2026-11-20 18:24:27,1,ok
+prod/claims/medsiglip-448-v2_bsp_r2_q20_s11__svm/owner,other,10,2026-11-20 18:22:38,1,ok
+prod/claims/medsiglip-448-v2_bsp_r2_q20_s2__mlp_pca.old.29806672_12.1795210475/owner,other,10,2026-11-20 15:41:24,0,ok
+prod/claims/medsiglip-448-v2_bsp_r2_q20_s2__mlp_pca/owner,other,11,2026-11-20 16:34:35,0,ok
+prod/claims/medsiglip-448-v2_bsp_r2_q20_s9__mlp_full/owner,other,10,2026-11-20 18:14:50,0,ok
+prod/claims/medsiglip-448-v2_bsp_r2_q20_s9__mlp_pca/owner,other,11,2026-11-20 18:15:21,1,ok
+prod/claims/medsiglip-448-v2_bsp_r2_q24_s4__mlp_pca/owner,other,10,2026-11-20 17:38:29,0,ok
+prod/claims/medsiglip-448-v2_bsp_r2_q24_s5__mlp_pca/owner,other,11,2026-11-20 17:46:19,0,ok
+prod/claims/medsiglip-448-v2_bsp_r2_q24_s7__mlp_pca/owner,other,10,2026-11-20 18:01:29,0,ok
+prod/claims/medsiglip-448-v2_bsp_r2_q24_s8__mlp_pca/owner,other,10,2026-11-20 18:10:13,0,ok
+prod/claims/rad-dino_bsp_r2_q20_s10__cmp_full/owner,other,11,2026-11-20 18:21:37,1,ok
+prod/claims/rad-dino_bsp_r2_q20_s10__mlp_full/owner,other,11,2026-11-20 18:21:41,1,ok
+prod/claims/rad-dino_bsp_r2_q20_s10__mlp_pca/owner,other,11,2026-11-20 18:22:32,1,ok
+prod/claims/rad-dino_bsp_r2_q20_s10__svm/owner,other,10,2026-11-20 18:20:51,1,ok
+prod/claims/rad-dino_bsp_r2_q20_s11__cmp_full/owner,other,11,2026-11-20 18:26:07,1,ok
+prod/claims/rad-dino_bsp_r2_q20_s11__cmp_pca/owner,other,10,2026-11-20 18:30:52,1,ok
+prod/claims/rad-dino_bsp_r2_q20_s11__mlp_full/owner,other,10,2026-11-20 18:31:19,1,ok
+prod/claims/rad-dino_bsp_r2_q20_s11__orig/owner,other,10,2026-11-20 18:25:36,1,ok
+prod/claims/rad-dino_bsp_r2_q20_s11__svm/owner,other,10,2026-11-20 18:24:34,1,ok
+prod/claims/rad-dino_bsp_r2_q20_s11__wg2x/owner,other,10,2026-11-20 18:28:30,1,ok
+prod/claims/rad-dino_bsp_r2_q20_s15__build/owner,other,10,2026-11-20 18:26:46,1,ok
+prod/claims/rad-dino_bsp_r2_q20_s9__mlp_pca/owner,other,11,2026-11-20 18:17:31,1,ok
+prod/claims/rad-dino_bsp_r2_q24_s1__mlp_pca/owner,other,11,2026-11-20 16:53:20,0,ok
+prod/claims/rad-dino_bsp_r2_q24_s2__mlp_pca/owner,other,10,2026-11-20 17:22:55,0,ok
+prod/claims/rad-dino_bsp_r2_q24_s3__mlp_pca/owner,other,10,2026-11-20 17:32:20,0,ok
+prod/claims/rad-dino_bsp_r2_q24_s6__mlp_pca/owner,other,11,2026-11-20 17:58:26,0,ok
+prod/claims/rad-dino_bsp_r2_q24_s7__mlp_pca/owner,other,11,2026-11-20 18:05:52,0,ok
+prod/kernels/medsiglip-448-v2_bsp_r2_q20_s0_Kq.npy,kernel,36431776,2026-11-20 15:01:28,0,ok
+prod/kernels/medsiglip-448-v2_bsp_r2_q20_s10_Kq.npy,kernel,36431776,2026-11-20 18:14:40,0,ok
+prod/kernels/medsiglip-448-v2_bsp_r2_q20_s11_Kq.npy,kernel,36431776,2026-11-20 18:20:37,1,ok
+prod/kernels/medsiglip-448-v2_bsp_r2_q20_s12_Kq.npy,kernel,36431776,2026-11-20 18:18:36,1,ok
+prod/kernels/medsiglip-448-v2_bsp_r2_q20_s13_Kq.npy,kernel,36397640,2026-11-20 18:21:15,1,ok
+prod/kernels/medsiglip-448-v2_bsp_r2_q20_s15_Kq.npy,kernel,36431776,2026-11-20 18:26:46,1,ok
+prod/kernels/medsiglip-448-v2_bsp_r2_q20_s1_Kq.npy,kernel,36363520,2026-11-20 15:31:29,0,ok
+prod/kernels/medsiglip-448-v2_bsp_r2_q20_s2_Kq.npy,kernel,36465928,2026-11-20 15:35:25,0,ok
+prod/kernels/medsiglip-448-v2_bsp_r2_q20_s3_Kq.npy,kernel,36431776,2026-11-20 15:31:19,0,ok
+prod/kernels/medsiglip-448-v2_bsp_r2_q20_s4_Kq.npy,kernel,36431776,2026-11-20 15:41:24,0,ok
+prod/kernels/medsiglip-448-v2_bsp_r2_q20_s5_Kq.npy,kernel,36397640,2026-11-20 15:53:25,0,ok
+prod/kernels/medsiglip-448-v2_bsp_r2_q20_s6_Kq.npy,kernel,36431776,2026-11-20 15:54:40,0,ok
+prod/kernels/medsiglip-448-v2_bsp_r2_q20_s7_Kq.npy,kernel,36431776,2026-11-20 15:55:44,0,ok
+prod/kernels/medsiglip-448-v2_bsp_r2_q20_s8_Kq.npy,kernel,36465928,2026-11-20 15:55:41,0,ok
+prod/kernels/medsiglip-448-v2_bsp_r2_q20_s9_Kq.npy,kernel,36397640,2026-11-20 18:11:41,0,ok
+prod/kernels/medsiglip-448-v2_bsp_r2_q24_s0_Kq.npy,kernel,36431776,2026-11-20 16:26:28,0,ok
+prod/kernels/medsiglip-448-v2_bsp_r2_q24_s10_Kq.npy,kernel,36431776,2026-11-20 17:28:09,0,ok
+prod/kernels/medsiglip-448-v2_bsp_r2_q24_s11_Kq.npy,kernel,36431776,2026-11-20 17:28:35,0,ok
+prod/kernels/medsiglip-448-v2_bsp_r2_q24_s12_Kq.npy,kernel,36431776,2026-11-20 17:32:00,0,ok
+prod/kernels/medsiglip-448-v2_bsp_r2_q24_s13_Kq.npy,kernel,36397640,2026-11-20 17:37:32,0,ok
+prod/kernels/medsiglip-448-v2_bsp_r2_q24_s14_Kq.npy,kernel,36431776,2026-11-20 17:40:21,0,ok
+prod/kernels/medsiglip-448-v2_bsp_r2_q24_s15_Kq.npy,kernel,36431776,2026-11-20 17:42:32,0,ok
+prod/kernels/medsiglip-448-v2_bsp_r2_q24_s16_Kq.npy,kernel,36465928,2026-11-20 17:43:59,0,ok
+prod/kernels/medsiglip-448-v2_bsp_r2_q24_s17_Kq.npy,kernel,36465928,2026-11-20 17:46:56,0,ok
+prod/kernels/medsiglip-448-v2_bsp_r2_q24_s18_Kq.npy,kernel,36397640,2026-11-20 17:49:05,0,ok
+prod/kernels/medsiglip-448-v2_bsp_r2_q24_s19_Kq.npy,kernel,36431776,2026-11-20 17:52:20,0,ok
+prod/kernels/medsiglip-448-v2_bsp_r2_q24_s1_Kq.npy,kernel,36363520,2026-11-20 16:57:54,0,ok
+prod/kernels/medsiglip-448-v2_bsp_r2_q24_s2_Kq.npy,kernel,36465928,2026-11-20 16:58:33,0,ok
+prod/kernels/medsiglip-448-v2_bsp_r2_q24_s3_Kq.npy,kernel,36431776,2026-11-20 16:45:26,0,ok
+prod/kernels/medsiglip-448-v2_bsp_r2_q24_s4_Kq.npy,kernel,36431776,2026-11-20 17:01:07,0,ok
+prod/kernels/medsiglip-448-v2_bsp_r2_q24_s5_Kq.npy,kernel,36397640,2026-11-20 17:04:14,0,ok
+prod/kernels/medsiglip-448-v2_bsp_r2_q24_s6_Kq.npy,kernel,36431776,2026-11-20 17:07:24,0,ok
+prod/kernels/medsiglip-448-v2_bsp_r2_q24_s7_Kq.npy,kernel,36431776,2026-11-20 17:17:20,0,ok
+prod/kernels/medsiglip-448-v2_bsp_r2_q24_s8_Kq.npy,kernel,36465928,2026-11-20 17:20:57,0,ok
+prod/kernels/medsiglip-448-v2_bsp_r2_q24_s9_Kq.npy,kernel,36397640,2026-11-20 17:24:29,0,ok
+prod/kernels/rad-dino_bsp_r2_q20_s0_Kq.npy,kernel,36397640,2026-11-20 15:01:43,0,ok
+prod/kernels/rad-dino_bsp_r2_q20_s10_Kq.npy,kernel,36431776,2026-11-20 18:15:51,1,ok
+prod/kernels/rad-dino_bsp_r2_q20_s11_Kq.npy,kernel,36431776,2026-11-20 18:17:38,1,ok
+prod/kernels/rad-dino_bsp_r2_q20_s12_Kq.npy,kernel,36431776,2026-11-20 18:20:41,1,ok
+prod/kernels/rad-dino_bsp_r2_q20_s14_Kq.npy,kernel,36397640,2026-11-20 18:24:02,1,ok
+prod/kernels/rad-dino_bsp_r2_q20_s1_Kq.npy,kernel,36363520,2026-11-20 15:31:37,0,ok
+prod/kernels/rad-dino_bsp_r2_q20_s2_Kq.npy,kernel,36465928,2026-11-20 17:00:42,0,ok
+prod/kernels/rad-dino_bsp_r2_q20_s3_Kq.npy,kernel,36431776,2026-11-20 15:32:22,0,ok
+prod/kernels/rad-dino_bsp_r2_q20_s4_Kq.npy,kernel,36431776,2026-11-20 15:55:48,0,ok
+prod/kernels/rad-dino_bsp_r2_q20_s5_Kq.npy,kernel,36397640,2026-11-20 15:53:49,0,ok
+prod/kernels/rad-dino_bsp_r2_q20_s6_Kq.npy,kernel,36431776,2026-11-20 18:07:18,0,ok
+prod/kernels/rad-dino_bsp_r2_q20_s7_Kq.npy,kernel,36431776,2026-11-20 15:56:04,0,ok
+prod/kernels/rad-dino_bsp_r2_q20_s8_Kq.npy,kernel,36465928,2026-11-20 16:30:20,0,ok
+prod/kernels/rad-dino_bsp_r2_q20_s9_Kq.npy,kernel,36363520,2026-11-20 18:14:17,0,ok
+prod/kernels/rad-dino_bsp_r2_q24_s0_Kq.npy,kernel,36397640,2026-11-20 16:33:02,0,ok
+prod/kernels/rad-dino_bsp_r2_q24_s10_Kq.npy,kernel,36431776,2026-11-20 17:34:18,0,ok
+prod/kernels/rad-dino_bsp_r2_q24_s11_Kq.npy,kernel,36431776,2026-11-20 17:36:59,0,ok
+prod/kernels/rad-dino_bsp_r2_q24_s12_Kq.npy,kernel,36431776,2026-11-20 17:35:24,0,ok
+prod/kernels/rad-dino_bsp_r2_q24_s13_Kq.npy,kernel,36397640,2026-11-20 17:59:22,0,ok
+prod/kernels/rad-dino_bsp_r2_q24_s14_Kq.npy,kernel,36397640,2026-11-20 17:40:47,0,ok
+prod/kernels/rad-dino_bsp_r2_q24_s15_Kq.npy,kernel,36397640,2026-11-20 17:43:40,0,ok
+prod/kernels/rad-dino_bsp_r2_q24_s16_Kq.npy,kernel,36465928,2026-11-20 17:45:50,0,ok
+prod/kernels/rad-dino_bsp_r2_q24_s17_Kq.npy,kernel,36465928,2026-11-20 18:00:18,0,ok
+prod/kernels/rad-dino_bsp_r2_q24_s18_Kq.npy,kernel,36397640,2026-11-20 18:02:23,0,ok
+prod/kernels/rad-dino_bsp_r2_q24_s19_Kq.npy,kernel,36431776,2026-11-20 18:03:17,0,ok
+prod/kernels/rad-dino_bsp_r2_q24_s1_Kq.npy,kernel,36363520,2026-11-20 16:39:02,0,ok
+prod/kernels/rad-dino_bsp_r2_q24_s2_Kq.npy,kernel,36465928,2026-11-20 16:42:14,0,ok
+prod/kernels/rad-dino_bsp_r2_q24_s3_Kq.npy,kernel,36431776,2026-11-20 16:48:35,0,ok
+prod/kernels/rad-dino_bsp_r2_q24_s4_Kq.npy,kernel,36431776,2026-11-20 17:02:09,0,ok
+prod/kernels/rad-dino_bsp_r2_q24_s5_Kq.npy,kernel,36397640,2026-11-20 17:05:40,0,ok
+prod/kernels/rad-dino_bsp_r2_q24_s6_Kq.npy,kernel,36431776,2026-11-20 17:09:26,0,ok
+prod/kernels/rad-dino_bsp_r2_q24_s7_Kq.npy,kernel,36431776,2026-11-20 17:19:17,0,ok
+prod/kernels/rad-dino_bsp_r2_q24_s8_Kq.npy,kernel,36465928,2026-11-20 17:25:05,0,ok
+prod/kernels/rad-dino_bsp_r2_q24_s9_Kq.npy,kernel,36363520,2026-11-20 17:25:15,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s0__build.log,log,596,2026-11-20 15:01:28,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s0__cmp_full.log,log,232,2026-11-20 15:40:17,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s0__cmp_pca.log,log,229,2026-11-20 15:26:54,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s0__mlp_full.log,log,908,2026-11-20 16:10:48,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s0__mlp_pca.log,log,1718,2026-11-20 18:25:39,1,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s0__orig.log,log,390,2026-11-20 15:27:46,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s0__qx.log,log,217,2026-11-20 15:01:51,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s0__svm.log,log,386,2026-11-20 15:32:01,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s0__wg2x.log,log,224,2026-11-20 15:04:21,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s10__cmp_full.log,log,171,2026-11-20 18:19:36,1,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s10__cmp_pca.log,log,231,2026-11-20 18:20:46,1,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s10__mlp_full.log,log,312,2026-11-20 18:26:46,1,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s10__mlp_pca.log,log,3845,2026-11-20 18:31:12,1,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s10__orig.log,log,226,2026-11-20 18:21:17,1,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s10__qx.log,log,219,2026-11-20 18:18:01,1,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s10__svm.log,log,165,2026-11-20 18:17:46,1,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s10__wg2x.log,log,226,2026-11-20 18:20:02,1,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s11__cmp_full.log,log,172,2026-11-20 18:24:16,1,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s11__cmp_pca.log,log,231,2026-11-20 18:25:29,1,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s11__mlp_full.log,log,171,2026-11-20 18:24:20,1,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s11__mlp_pca.log,log,91513,2026-11-20 18:31:21,1,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s11__orig.log,log,226,2026-11-20 18:25:31,1,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s11__qx.log,log,219,2026-11-20 18:22:52,1,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s11__svm.log,log,166,2026-11-20 18:22:41,1,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s11__wg2x.log,log,226,2026-11-20 18:24:12,1,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s1__build.log,log,593,2026-11-20 15:31:29,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s1__cmp_full.log,log,232,2026-11-20 15:48:29,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s1__cmp_pca.log,log,229,2026-11-20 15:33:37,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s1__mlp_full.log,log,907,2026-11-20 15:46:55,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s1__mlp_pca.log,log,2138,2026-11-20 18:01:12,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s1__orig.log,log,224,2026-11-20 15:33:58,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s1__qx.log,log,217,2026-11-20 15:31:45,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s1__svm.log,log,221,2026-11-20 15:39:58,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s1__wg2x.log,log,224,2026-11-20 15:34:47,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s2__build.log,log,594,2026-11-20 15:35:26,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s2__cmp_full.log,log,228,2026-11-20 15:50:19,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s2__cmp_pca.log,log,230,2026-11-20 15:42:11,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s2__mlp_full.log,log,908,2026-11-20 16:22:32,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s2__mlp_pca.log,log,2259,2026-11-20 18:25:10,1,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s2__orig.log,log,224,2026-11-20 15:42:32,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s2__qx.log,log,217,2026-11-20 15:40:06,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s2__svm.log,log,221,2026-11-20 15:52:10,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s2__wg2x.log,log,390,2026-11-20 15:45:05,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s3__build.log,log,591,2026-11-20 15:31:19,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s3__cmp_full.log,log,233,2026-11-20 15:52:35,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s3__cmp_pca.log,log,230,2026-11-20 15:44:51,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s3__mlp_full.log,log,908,2026-11-20 15:57:43,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s3__mlp_pca.log,log,2131,2026-11-20 17:25:16,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s3__orig.log,log,224,2026-11-20 15:46:15,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s3__qx.log,log,217,2026-11-20 15:32:08,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s3__svm.log,log,222,2026-11-20 15:48:17,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s3__wg2x.log,log,224,2026-11-20 15:43:51,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s4__build.log,log,615,2026-11-20 15:41:24,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s4__cmp_full.log,log,233,2026-11-20 15:59:51,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s4__cmp_pca.log,log,230,2026-11-20 15:50:52,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s4__mlp_full.log,log,908,2026-11-20 16:02:46,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s4__mlp_pca.log,log,2132,2026-11-20 17:12:56,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s4__orig.log,log,224,2026-11-20 15:51:51,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s4__qx.log,log,218,2026-11-20 15:49:02,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s4__svm.log,log,222,2026-11-20 16:05:44,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s4__wg2x.log,log,225,2026-11-20 15:50:47,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s5__build.log,log,583,2026-11-20 15:53:25,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s5__cmp_full.log,log,233,2026-11-20 16:04:28,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s5__cmp_pca.log,log,229,2026-11-20 15:56:31,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s5__mlp_full.log,log,908,2026-11-20 16:08:34,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s5__mlp_pca.log,log,2130,2026-11-20 18:09:39,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s5__orig.log,log,225,2026-11-20 15:56:32,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s5__qx.log,log,218,2026-11-20 15:53:57,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s5__svm.log,log,217,2026-11-20 15:58:34,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s5__wg2x.log,log,224,2026-11-20 15:55:30,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s6__build.log,log,593,2026-11-20 15:54:40,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s6__cmp_full.log,log,402,2026-11-20 16:33:52,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s6__cmp_pca.log,log,230,2026-11-20 16:03:49,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s6__mlp_full.log,log,1067,2026-11-20 16:23:17,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s6__mlp_pca.log,log,1971,2026-11-20 17:38:20,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s6__orig.log,log,224,2026-11-20 16:05:57,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s6__qx.log,log,217,2026-11-20 16:02:51,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s6__svm.log,log,222,2026-11-20 16:19:02,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s6__wg2x.log,log,224,2026-11-20 16:05:15,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s7__build.log,log,591,2026-11-20 15:55:45,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s7__cmp_full.log,log,404,2026-11-20 16:27:17,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s7__cmp_pca.log,log,229,2026-11-20 16:07:03,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s7__mlp_full.log,log,1074,2026-11-20 16:28:44,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s7__mlp_pca.log,log,1970,2026-11-20 18:21:27,1,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s7__orig.log,log,224,2026-11-20 16:07:54,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s7__qx.log,log,217,2026-11-20 16:05:21,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s7__svm.log,log,221,2026-11-20 16:12:26,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s7__wg2x.log,log,224,2026-11-20 16:09:21,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s8__build.log,log,593,2026-11-20 15:55:41,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s8__cmp_full.log,log,232,2026-11-20 16:26:22,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s8__cmp_pca.log,log,229,2026-11-20 16:13:35,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s8__mlp_full.log,log,908,2026-11-20 16:30:53,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s8__mlp_pca.log,log,2136,2026-11-20 18:06:08,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s8__orig.log,log,224,2026-11-20 16:13:45,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s8__qx.log,log,217,2026-11-20 16:11:28,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s8__svm.log,log,222,2026-11-20 16:29:33,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s8__wg2x.log,log,224,2026-11-20 16:14:41,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s9__cmp_full.log,log,233,2026-11-20 18:24:23,1,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s9__cmp_pca.log,log,230,2026-11-20 18:15:35,1,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s9__mlp_full.log,log,24483,2026-11-20 18:31:18,1,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s9__mlp_pca.log,log,71127,2026-11-20 18:31:18,1,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s9__orig.log,log,225,2026-11-20 18:15:18,1,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s9__qx.log,log,218,2026-11-20 18:13:16,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s9__svm.log,log,222,2026-11-20 18:24:29,1,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q20_s9__wg2x.log,log,224,2026-11-20 18:14:38,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s0__cmp_full.log,log,233,2026-11-20 16:38:09,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s0__cmp_pca.log,log,230,2026-11-20 16:30:38,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s0__mlp_full.log,log,908,2026-11-20 16:49:48,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s0__mlp_pca.log,log,1971,2026-11-20 18:13:07,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s0__orig.log,log,224,2026-11-20 16:34:33,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s0__qx.log,log,218,2026-11-20 16:28:54,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s0__svm.log,log,222,2026-11-20 16:34:48,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s0__wg2x.log,log,224,2026-11-20 16:30:28,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s1__cmp_full.log,log,233,2026-11-20 17:21:43,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s1__cmp_pca.log,log,229,2026-11-20 17:11:49,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s1__mlp_full.log,log,516,2026-11-20 17:22:31,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s1__mlp_pca.log,log,1414,2026-11-20 18:09:49,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s1__orig.log,log,224,2026-11-20 17:12:59,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s1__qx.log,log,218,2026-11-20 17:09:35,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s1__svm.log,log,221,2026-11-20 17:13:04,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s1__wg2x.log,log,224,2026-11-20 17:15:49,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s2__cmp_full.log,log,233,2026-11-20 17:38:58,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s2__cmp_pca.log,log,229,2026-11-20 17:17:58,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s2__mlp_full.log,log,469,2026-11-20 17:31:43,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s2__mlp_pca.log,log,1365,2026-11-20 18:16:33,1,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s2__orig.log,log,225,2026-11-20 18:06:02,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s2__qx.log,log,217,2026-11-20 17:13:10,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s2__svm.log,log,222,2026-11-20 17:30:47,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s2__wg2x.log,log,224,2026-11-20 17:16:57,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s3__cmp_full.log,log,228,2026-11-20 17:37:14,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s3__cmp_pca.log,log,229,2026-11-20 17:25:37,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s3__mlp_full.log,log,562,2026-11-20 17:39:18,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s3__mlp_pca.log,log,1367,2026-11-20 18:17:05,1,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s3__orig.log,log,225,2026-11-20 17:25:57,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s3__qx.log,log,218,2026-11-20 17:23:53,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s3__svm.log,log,223,2026-11-20 17:48:38,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s3__wg2x.log,log,224,2026-11-20 17:28:17,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s4__cmp_full.log,log,232,2026-11-20 17:50:39,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s4__cmp_pca.log,log,225,2026-11-20 17:38:26,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s4__mlp_full.log,log,469,2026-11-20 17:47:47,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s4__mlp_pca.log,log,1107,2026-11-20 18:25:14,1,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s4__orig.log,log,225,2026-11-20 17:39:18,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s4__qx.log,log,217,2026-11-20 17:35:01,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s4__svm.log,log,223,2026-11-20 17:59:19,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s4__wg2x.log,log,224,2026-11-20 17:37:27,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s5__cmp_full.log,log,233,2026-11-20 17:54:13,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s5__cmp_pca.log,log,229,2026-11-20 17:46:08,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s5__mlp_full.log,log,561,2026-11-20 18:00:22,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s5__mlp_pca.log,log,968,2026-11-20 18:27:08,1,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s5__orig.log,log,224,2026-11-20 17:46:42,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s5__qx.log,log,217,2026-11-20 17:41:38,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s5__svm.log,log,222,2026-11-20 17:45:09,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s5__wg2x.log,log,224,2026-11-20 17:45:05,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s6__cmp_full.log,log,232,2026-11-20 18:06:33,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s6__cmp_pca.log,log,229,2026-11-20 17:52:36,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s6__mlp_full.log,log,609,2026-11-20 18:09:17,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s6__mlp_pca.log,log,66046,2026-11-20 18:22:47,1,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s6__orig.log,log,224,2026-11-20 17:52:53,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s6__qx.log,log,217,2026-11-20 17:49:31,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s6__svm.log,log,222,2026-11-20 17:55:02,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s6__wg2x.log,log,224,2026-11-20 17:57:43,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s7__cmp_full.log,log,232,2026-11-20 18:15:54,1,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s7__cmp_pca.log,log,229,2026-11-20 18:01:25,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s7__mlp_full.log,log,564,2026-11-20 18:14:33,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s7__mlp_pca.log,log,542,2026-11-20 18:22:53,1,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s7__orig.log,log,225,2026-11-20 18:01:26,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s7__qx.log,log,217,2026-11-20 17:59:12,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s7__svm.log,log,221,2026-11-20 18:04:35,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s7__wg2x.log,log,224,2026-11-20 18:01:46,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s8__cmp_full.log,log,232,2026-11-20 18:19:27,1,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s8__cmp_pca.log,log,229,2026-11-20 18:07:24,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s8__mlp_full.log,log,517,2026-11-20 18:21:38,1,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s8__mlp_pca.log,log,53435,2026-11-20 18:31:11,1,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s8__orig.log,log,225,2026-11-20 18:08:23,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s8__qx.log,log,217,2026-11-20 18:06:09,0,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s8__svm.log,log,222,2026-11-20 18:25:54,1,ok
+prod/logs/items/medsiglip-448-v2_bsp_r2_q24_s8__wg2x.log,log,224,2026-11-20 18:17:36,1,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s0__build.log,log,577,2026-11-20 15:01:44,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s0__cmp_full.log,log,217,2026-11-20 15:51:28,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s0__cmp_pca.log,log,213,2026-11-20 15:27:34,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s0__mlp_full.log,log,891,2026-11-20 15:38:28,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s0__mlp_pca.log,log,1954,2026-11-20 17:11:04,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s0__orig.log,log,208,2026-11-20 15:28:42,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s0__qx.log,log,201,2026-11-20 15:25:59,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s0__svm.log,log,206,2026-11-20 15:43:42,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s0__wg2x.log,log,208,2026-11-20 15:28:06,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s10__cmp_full.log,log,163,2026-11-20 18:21:41,1,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s10__cmp_pca.log,log,215,2026-11-20 18:22:43,1,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s10__mlp_full.log,log,258,2026-11-20 18:26:25,1,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s10__mlp_pca.log,log,37416,2026-11-20 18:28:28,1,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s10__orig.log,log,210,2026-11-20 18:23:44,1,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s10__qx.log,log,204,2026-11-20 18:21:01,1,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s10__svm.log,log,157,2026-11-20 18:20:56,1,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s10__wg2x.log,log,210,2026-11-20 18:22:31,1,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s11__cmp_full.log,log,163,2026-11-20 18:26:11,1,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s11__cmp_pca.log,log,324,2026-11-20 18:30:57,1,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s11__mlp_full.log,log,164,2026-11-20 18:31:22,1,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s11__orig.log,log,159,2026-11-20 18:25:40,1,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s11__qx.log,log,203,2026-11-20 18:25:35,1,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s11__svm.log,log,158,2026-11-20 18:24:36,1,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s11__wg2x.log,log,205,2026-11-20 18:28:30,1,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s1__build.log,log,577,2026-11-20 15:31:38,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s1__cmp_full.log,log,217,2026-11-20 15:43:49,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s1__cmp_pca.log,log,214,2026-11-20 15:37:16,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s1__mlp_full.log,log,892,2026-11-20 15:45:12,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s1__mlp_pca.log,log,2107,2026-11-20 17:49:21,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s1__orig.log,log,208,2026-11-20 15:37:07,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s1__qx.log,log,202,2026-11-20 15:35:36,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s1__svm.log,log,362,2026-11-20 15:55:51,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s1__wg2x.log,log,208,2026-11-20 15:36:22,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s2__build.log,log,603,2026-11-20 17:00:43,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s2__cmp_full.log,log,216,2026-11-20 17:11:06,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s2__cmp_pca.log,log,213,2026-11-20 17:04:50,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s2__mlp_full.log,log,359,2026-11-20 17:11:25,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s2__mlp_pca.log,log,1823,2026-11-20 18:26:04,1,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s2__orig.log,log,208,2026-11-20 17:05:16,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s2__qx.log,log,202,2026-11-20 17:02:50,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s2__svm.log,log,205,2026-11-20 17:08:24,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s2__wg2x.log,log,208,2026-11-20 17:03:43,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s3__build.log,log,577,2026-11-20 15:32:22,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s3__cmp_full.log,log,216,2026-11-20 15:55:24,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s3__cmp_pca.log,log,213,2026-11-20 15:49:24,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s3__mlp_full.log,log,891,2026-11-20 16:01:48,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s3__mlp_pca.log,log,2273,2026-11-20 17:24:25,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s3__orig.log,log,207,2026-11-20 15:48:24,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s3__qx.log,log,201,2026-11-20 15:46:24,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s3__svm.log,log,206,2026-11-20 15:48:54,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s3__wg2x.log,log,208,2026-11-20 15:48:32,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s4__build.log,log,720,2026-11-20 15:55:48,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s4__cmp_full.log,log,217,2026-11-20 16:22:59,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s4__cmp_pca.log,log,213,2026-11-20 15:57:18,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s4__mlp_full.log,log,892,2026-11-20 16:05:56,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s4__mlp_pca.log,log,1954,2026-11-20 17:34:53,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s4__orig.log,log,208,2026-11-20 15:57:30,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s4__qx.log,log,202,2026-11-20 15:55:56,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s4__svm.log,log,205,2026-11-20 16:05:02,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s4__wg2x.log,log,208,2026-11-20 15:57:38,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s5__build.log,log,577,2026-11-20 15:53:49,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s5__cmp_full.log,log,216,2026-11-20 16:11:18,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s5__cmp_pca.log,log,214,2026-11-20 15:58:43,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s5__mlp_full.log,log,892,2026-11-20 16:08:07,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s5__mlp_pca.log,log,2107,2026-11-20 18:05:56,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s5__orig.log,log,208,2026-11-20 15:59:46,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s5__qx.log,log,202,2026-11-20 15:57:36,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s5__svm.log,log,205,2026-11-20 16:05:39,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s5__wg2x.log,log,367,2026-11-20 15:59:43,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s6__build.log,log,603,2026-11-20 18:07:19,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s6__cmp_full.log,log,216,2026-11-20 18:17:54,1,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s6__cmp_pca.log,log,213,2026-11-20 18:10:09,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s6__mlp_full.log,log,452,2026-11-20 18:20:15,1,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s6__mlp_pca.log,log,79148,2026-11-20 18:31:15,1,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s6__orig.log,log,208,2026-11-20 18:10:03,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s6__qx.log,log,201,2026-11-20 18:07:33,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s6__svm.log,log,205,2026-11-20 18:14:50,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s6__wg2x.log,log,207,2026-11-20 18:08:57,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s7__build.log,log,575,2026-11-20 15:56:05,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s7__cmp_full.log,log,379,2026-11-20 16:45:12,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s7__cmp_pca.log,log,214,2026-11-20 16:09:53,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s7__mlp_full.log,log,892,2026-11-20 16:19:15,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s7__mlp_pca.log,log,1955,2026-11-20 17:37:16,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s7__orig.log,log,208,2026-11-20 16:10:05,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s7__qx.log,log,202,2026-11-20 16:08:12,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s7__svm.log,log,205,2026-11-20 16:11:36,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s7__wg2x.log,log,208,2026-11-20 16:09:01,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s8__build.log,log,575,2026-11-20 16:30:20,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s8__cmp_full.log,log,380,2026-11-20 16:43:40,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s8__cmp_pca.log,log,213,2026-11-20 16:32:11,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s8__mlp_full.log,log,892,2026-11-20 16:41:15,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s8__mlp_pca.log,log,1954,2026-11-20 18:19:16,1,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s8__orig.log,log,208,2026-11-20 16:32:10,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s8__qx.log,log,202,2026-11-20 16:30:35,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s8__svm.log,log,205,2026-11-20 16:38:43,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s8__wg2x.log,log,208,2026-11-20 16:31:31,0,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s9__cmp_full.log,log,217,2026-11-20 18:22:33,1,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s9__cmp_pca.log,log,213,2026-11-20 18:17:18,1,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s9__mlp_full.log,log,406,2026-11-20 18:24:15,1,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s9__mlp_pca.log,log,73819,2026-11-20 18:31:24,1,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s9__orig.log,log,208,2026-11-20 18:18:15,1,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s9__qx.log,log,201,2026-11-20 18:16:01,1,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s9__svm.log,log,206,2026-11-20 18:20:54,1,ok
+prod/logs/items/rad-dino_bsp_r2_q20_s9__wg2x.log,log,207,2026-11-20 18:17:28,1,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s0__cmp_full.log,log,217,2026-11-20 16:47:24,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s0__cmp_pca.log,log,213,2026-11-20 16:41:33,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s0__mlp_full.log,log,891,2026-11-20 16:54:17,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s0__mlp_pca.log,log,1955,2026-11-20 18:13:08,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s0__orig.log,log,208,2026-11-20 16:40:26,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s0__qx.log,log,201,2026-11-20 16:34:16,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s0__svm.log,log,206,2026-11-20 16:54:08,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s0__wg2x.log,log,207,2026-11-20 16:35:46,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s1__cmp_full.log,log,217,2026-11-20 16:55:42,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s1__cmp_pca.log,log,213,2026-11-20 16:50:50,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s1__mlp_full.log,log,452,2026-11-20 17:00:25,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s1__mlp_pca.log,log,8663,2026-11-20 18:31:01,1,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s1__orig.log,log,208,2026-11-20 16:49:50,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s1__qx.log,log,202,2026-11-20 16:47:30,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s1__svm.log,log,205,2026-11-20 16:53:20,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s1__wg2x.log,log,208,2026-11-20 16:48:21,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s2__cmp_full.log,log,217,2026-11-20 17:02:45,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s2__cmp_pca.log,log,214,2026-11-20 16:56:42,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s2__mlp_full.log,log,452,2026-11-20 17:07:28,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s2__mlp_pca.log,log,1305,2026-11-20 18:24:10,1,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s2__orig.log,log,207,2026-11-20 16:57:21,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s2__qx.log,log,201,2026-11-20 16:54:25,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s2__svm.log,log,205,2026-11-20 16:57:28,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s2__wg2x.log,log,207,2026-11-20 16:55:42,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s3__cmp_full.log,log,216,2026-11-20 17:43:43,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s3__cmp_pca.log,log,214,2026-11-20 17:32:42,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s3__mlp_full.log,log,453,2026-11-20 17:41:30,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s3__mlp_pca.log,log,1245,2026-11-20 18:26:39,1,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s3__orig.log,log,207,2026-11-20 17:32:17,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s3__qx.log,log,201,2026-11-20 17:29:39,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s3__svm.log,log,205,2026-11-20 17:31:55,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s3__wg2x.log,log,208,2026-11-20 17:31:47,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s4__cmp_full.log,log,217,2026-11-20 17:46:52,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s4__cmp_pca.log,log,214,2026-11-20 17:41:21,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s4__mlp_full.log,log,452,2026-11-20 17:51:25,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s4__mlp_pca.log,log,76302,2026-11-20 18:30:47,1,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s4__orig.log,log,208,2026-11-20 17:41:17,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s4__qx.log,log,201,2026-11-20 17:39:26,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s4__svm.log,log,205,2026-11-20 17:41:20,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s4__wg2x.log,log,208,2026-11-20 17:40:20,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s5__cmp_full.log,log,216,2026-11-20 17:59:03,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s5__cmp_pca.log,log,214,2026-11-20 17:48:47,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s5__mlp_full.log,log,359,2026-11-20 17:54:38,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s5__mlp_pca.log,log,66359,2026-11-20 18:28:27,1,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s5__orig.log,log,208,2026-11-20 17:49:21,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s5__qx.log,log,202,2026-11-20 17:46:58,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s5__svm.log,log,205,2026-11-20 17:56:25,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s5__wg2x.log,log,208,2026-11-20 17:47:50,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s6__cmp_full.log,log,217,2026-11-20 18:04:10,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s6__cmp_pca.log,log,214,2026-11-20 17:58:59,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s6__mlp_full.log,log,734,2026-11-20 18:21:34,1,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s6__mlp_pca.log,log,30619,2026-11-20 18:28:23,1,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s6__orig.log,log,208,2026-11-20 17:57:35,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s6__qx.log,log,202,2026-11-20 17:55:07,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s6__svm.log,log,206,2026-11-20 17:58:25,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s6__wg2x.log,log,208,2026-11-20 17:56:00,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s7__cmp_full.log,log,216,2026-11-20 18:16:15,1,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s7__cmp_pca.log,log,214,2026-11-20 18:05:11,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s7__mlp_full.log,log,406,2026-11-20 18:12:46,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s7__mlp_pca.log,log,21145,2026-11-20 18:31:06,1,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s7__orig.log,log,208,2026-11-20 18:06:00,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s7__qx.log,log,201,2026-11-20 18:03:27,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s7__svm.log,log,205,2026-11-20 18:03:58,0,ok
+prod/logs/items/rad-dino_bsp_r2_q24_s7__wg2x.log,log,208,2026-11-20 18:05:50,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s0__cmp_full.json,part file (JSON),1986,2026-11-20 15:40:16,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s0__cmp_pca.json,part file (JSON),2776,2026-11-20 15:26:54,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s0__mlp_full.json,part file (JSON),1177,2026-11-20 16:10:47,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s0__orig.json,part file (JSON),2694,2026-11-20 15:27:46,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s0__qx.json,part file (JSON),2682,2026-11-20 15:01:50,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s0__svm.json,part file (JSON),5552,2026-11-20 15:32:01,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s0__wg2x.json,part file (JSON),7024,2026-11-20 15:04:21,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s10__cmp_pca.json,part file (JSON),2747,2026-11-20 18:20:46,1,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s10__orig.json,part file (JSON),2705,2026-11-20 18:21:17,1,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s10__qx.json,part file (JSON),2659,2026-11-20 18:18:01,1,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s10__wg2x.json,part file (JSON),7027,2026-11-20 18:20:02,1,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s11__cmp_pca.json,part file (JSON),2764,2026-11-20 18:25:29,1,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s11__orig.json,part file (JSON),2702,2026-11-20 18:25:31,1,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s11__qx.json,part file (JSON),2659,2026-11-20 18:22:52,1,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s11__wg2x.json,part file (JSON),7025,2026-11-20 18:24:12,1,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s1__cmp_full.json,part file (JSON),1987,2026-11-20 15:48:28,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s1__cmp_pca.json,part file (JSON),2778,2026-11-20 15:33:37,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s1__mlp_full.json,part file (JSON),1178,2026-11-20 15:46:55,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s1__mlp_pca.json,part file (JSON),1382,2026-11-20 18:01:12,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s1__orig.json,part file (JSON),2704,2026-11-20 15:33:58,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s1__qx.json,part file (JSON),2648,2026-11-20 15:31:45,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s1__svm.json,part file (JSON),5533,2026-11-20 15:39:57,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s1__wg2x.json,part file (JSON),7031,2026-11-20 15:34:47,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s2__cmp_full.json,part file (JSON),1986,2026-11-20 15:50:19,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s2__cmp_pca.json,part file (JSON),2792,2026-11-20 15:42:11,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s2__mlp_full.json,part file (JSON),1187,2026-11-20 16:22:31,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s2__orig.json,part file (JSON),2705,2026-11-20 15:42:31,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s2__qx.json,part file (JSON),2673,2026-11-20 15:40:05,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s2__svm.json,part file (JSON),5502,2026-11-20 15:52:10,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s2__wg2x.json,part file (JSON),7030,2026-11-20 15:45:05,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s3__cmp_full.json,part file (JSON),1986,2026-11-20 15:52:35,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s3__cmp_pca.json,part file (JSON),2726,2026-11-20 15:44:51,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s3__mlp_full.json,part file (JSON),1181,2026-11-20 15:57:43,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s3__mlp_pca.json,part file (JSON),1390,2026-11-20 17:25:16,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s3__orig.json,part file (JSON),2697,2026-11-20 15:46:15,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s3__qx.json,part file (JSON),2659,2026-11-20 15:32:08,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s3__svm.json,part file (JSON),5512,2026-11-20 15:48:16,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s3__wg2x.json,part file (JSON),7024,2026-11-20 15:43:51,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s4__cmp_full.json,part file (JSON),1973,2026-11-20 15:59:51,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s4__cmp_pca.json,part file (JSON),2761,2026-11-20 15:50:52,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s4__mlp_full.json,part file (JSON),1179,2026-11-20 16:02:46,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s4__mlp_pca.json,part file (JSON),1380,2026-11-20 17:12:56,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s4__orig.json,part file (JSON),2710,2026-11-20 15:51:50,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s4__qx.json,part file (JSON),2676,2026-11-20 15:49:02,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s4__svm.json,part file (JSON),5546,2026-11-20 16:05:44,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s4__wg2x.json,part file (JSON),7031,2026-11-20 15:50:46,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s5__cmp_full.json,part file (JSON),1990,2026-11-20 16:04:28,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s5__cmp_pca.json,part file (JSON),2788,2026-11-20 15:56:31,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s5__mlp_full.json,part file (JSON),1180,2026-11-20 16:08:34,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s5__mlp_pca.json,part file (JSON),1380,2026-11-20 18:09:39,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s5__orig.json,part file (JSON),2708,2026-11-20 15:56:31,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s5__qx.json,part file (JSON),2668,2026-11-20 15:53:57,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s5__svm.json,part file (JSON),5538,2026-11-20 15:58:34,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s5__wg2x.json,part file (JSON),7030,2026-11-20 15:55:30,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s6__cmp_full.json,part file (JSON),1984,2026-11-20 16:33:52,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s6__cmp_pca.json,part file (JSON),2779,2026-11-20 16:03:49,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s6__mlp_full.json,part file (JSON),1161,2026-11-20 16:23:17,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s6__mlp_pca.json,part file (JSON),1386,2026-11-20 17:38:20,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s6__orig.json,part file (JSON),2707,2026-11-20 16:05:57,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s6__qx.json,part file (JSON),2681,2026-11-20 16:02:51,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s6__svm.json,part file (JSON),5507,2026-11-20 16:19:02,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s6__wg2x.json,part file (JSON),7027,2026-11-20 16:05:15,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s7__cmp_full.json,part file (JSON),1971,2026-11-20 16:27:17,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s7__cmp_pca.json,part file (JSON),2759,2026-11-20 16:07:03,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s7__mlp_full.json,part file (JSON),1173,2026-11-20 16:28:44,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s7__mlp_pca.json,part file (JSON),1373,2026-11-20 18:21:27,1,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s7__orig.json,part file (JSON),2692,2026-11-20 16:07:54,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s7__qx.json,part file (JSON),2674,2026-11-20 16:05:21,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s7__svm.json,part file (JSON),5516,2026-11-20 16:12:26,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s7__wg2x.json,part file (JSON),7025,2026-11-20 16:09:21,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s8__cmp_full.json,part file (JSON),1990,2026-11-20 16:26:22,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s8__cmp_pca.json,part file (JSON),2775,2026-11-20 16:13:35,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s8__mlp_full.json,part file (JSON),1177,2026-11-20 16:30:53,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s8__mlp_pca.json,part file (JSON),1381,2026-11-20 18:06:08,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s8__orig.json,part file (JSON),2709,2026-11-20 16:13:45,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s8__qx.json,part file (JSON),2678,2026-11-20 16:11:28,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s8__svm.json,part file (JSON),5521,2026-11-20 16:29:33,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s8__wg2x.json,part file (JSON),7036,2026-11-20 16:14:41,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s9__cmp_full.json,part file (JSON),1991,2026-11-20 18:24:23,1,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s9__cmp_pca.json,part file (JSON),2747,2026-11-20 18:15:35,1,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s9__orig.json,part file (JSON),2680,2026-11-20 18:15:17,1,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s9__qx.json,part file (JSON),2664,2026-11-20 18:13:15,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s9__svm.json,part file (JSON),5511,2026-11-20 18:24:29,1,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q20_s9__wg2x.json,part file (JSON),6955,2026-11-20 18:14:37,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s0__cmp_full.json,part file (JSON),1993,2026-11-20 16:38:09,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s0__cmp_pca.json,part file (JSON),2755,2026-11-20 16:30:38,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s0__mlp_full.json,part file (JSON),1186,2026-11-20 16:49:47,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s0__mlp_pca.json,part file (JSON),1378,2026-11-20 18:13:07,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s0__orig.json,part file (JSON),2707,2026-11-20 16:34:33,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s0__qx.json,part file (JSON),2653,2026-11-20 16:28:54,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s0__svm.json,part file (JSON),5545,2026-11-20 16:34:48,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s0__wg2x.json,part file (JSON),7030,2026-11-20 16:30:28,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s1__cmp_full.json,part file (JSON),1992,2026-11-20 17:21:42,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s1__cmp_pca.json,part file (JSON),2733,2026-11-20 17:11:49,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s1__mlp_full.json,part file (JSON),1181,2026-11-20 17:22:30,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s1__mlp_pca.json,part file (JSON),1383,2026-11-20 18:09:49,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s1__orig.json,part file (JSON),2683,2026-11-20 17:12:59,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s1__qx.json,part file (JSON),2666,2026-11-20 17:09:35,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s1__svm.json,part file (JSON),5539,2026-11-20 17:13:04,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s1__wg2x.json,part file (JSON),6941,2026-11-20 17:15:49,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s2__cmp_full.json,part file (JSON),1989,2026-11-20 17:38:58,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s2__cmp_pca.json,part file (JSON),2769,2026-11-20 17:17:58,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s2__mlp_full.json,part file (JSON),1183,2026-11-20 17:31:43,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s2__mlp_pca.json,part file (JSON),1378,2026-11-20 18:16:33,1,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s2__orig.json,part file (JSON),2703,2026-11-20 18:06:01,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s2__qx.json,part file (JSON),2659,2026-11-20 17:13:10,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s2__svm.json,part file (JSON),5505,2026-11-20 17:30:47,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s2__wg2x.json,part file (JSON),7031,2026-11-20 17:16:57,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s3__cmp_full.json,part file (JSON),1987,2026-11-20 17:37:14,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s3__cmp_pca.json,part file (JSON),2722,2026-11-20 17:25:37,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s3__mlp_full.json,part file (JSON),1175,2026-11-20 17:39:17,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s3__mlp_pca.json,part file (JSON),1370,2026-11-20 18:17:05,1,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s3__orig.json,part file (JSON),2714,2026-11-20 17:25:56,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s3__qx.json,part file (JSON),2675,2026-11-20 17:23:53,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s3__svm.json,part file (JSON),5553,2026-11-20 17:48:38,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s3__wg2x.json,part file (JSON),7015,2026-11-20 17:28:16,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s4__cmp_full.json,part file (JSON),1989,2026-11-20 17:50:39,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s4__cmp_pca.json,part file (JSON),2745,2026-11-20 17:38:26,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s4__mlp_full.json,part file (JSON),1174,2026-11-20 17:47:47,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s4__orig.json,part file (JSON),2714,2026-11-20 17:39:18,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s4__qx.json,part file (JSON),2622,2026-11-20 17:35:01,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s4__svm.json,part file (JSON),5556,2026-11-20 17:59:19,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s4__wg2x.json,part file (JSON),7041,2026-11-20 17:37:27,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s5__cmp_full.json,part file (JSON),1994,2026-11-20 17:54:13,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s5__cmp_pca.json,part file (JSON),2763,2026-11-20 17:46:08,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s5__mlp_full.json,part file (JSON),1177,2026-11-20 18:00:22,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s5__orig.json,part file (JSON),2700,2026-11-20 17:46:42,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s5__qx.json,part file (JSON),2667,2026-11-20 17:41:38,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s5__svm.json,part file (JSON),5509,2026-11-20 17:45:09,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s5__wg2x.json,part file (JSON),7030,2026-11-20 17:45:05,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s6__cmp_full.json,part file (JSON),1982,2026-11-20 18:06:33,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s6__cmp_pca.json,part file (JSON),2759,2026-11-20 17:52:36,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s6__mlp_full.json,part file (JSON),1160,2026-11-20 18:09:16,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s6__orig.json,part file (JSON),2682,2026-11-20 17:52:52,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s6__qx.json,part file (JSON),2646,2026-11-20 17:49:31,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s6__svm.json,part file (JSON),5535,2026-11-20 17:55:02,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s6__wg2x.json,part file (JSON),7036,2026-11-20 17:57:43,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s7__cmp_full.json,part file (JSON),1994,2026-11-20 18:15:54,1,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s7__cmp_pca.json,part file (JSON),2772,2026-11-20 18:01:25,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s7__mlp_full.json,part file (JSON),1176,2026-11-20 18:14:33,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s7__orig.json,part file (JSON),2692,2026-11-20 18:01:26,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s7__qx.json,part file (JSON),2662,2026-11-20 17:59:12,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s7__svm.json,part file (JSON),5492,2026-11-20 18:04:35,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s7__wg2x.json,part file (JSON),7010,2026-11-20 18:01:46,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s8__cmp_full.json,part file (JSON),1988,2026-11-20 18:19:26,1,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s8__cmp_pca.json,part file (JSON),2731,2026-11-20 18:07:24,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s8__mlp_full.json,part file (JSON),1173,2026-11-20 18:21:38,1,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s8__orig.json,part file (JSON),2697,2026-11-20 18:08:22,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s8__qx.json,part file (JSON),2653,2026-11-20 18:06:08,0,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s8__svm.json,part file (JSON),5544,2026-11-20 18:25:54,1,ok
+prod/parts/arms/medsiglip-448-v2_bsp_r2_q24_s8__wg2x.json,part file (JSON),7037,2026-11-20 18:17:36,1,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s0__cmp_full.json,part file (JSON),1982,2026-11-20 15:51:28,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s0__cmp_pca.json,part file (JSON),2772,2026-11-20 15:27:34,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s0__mlp_full.json,part file (JSON),1155,2026-11-20 15:38:28,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s0__mlp_pca.json,part file (JSON),1362,2026-11-20 17:11:04,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s0__orig.json,part file (JSON),2686,2026-11-20 15:28:42,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s0__qx.json,part file (JSON),2649,2026-11-20 15:25:59,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s0__svm.json,part file (JSON),5532,2026-11-20 15:43:42,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s0__wg2x.json,part file (JSON),7028,2026-11-20 15:28:06,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s10__cmp_pca.json,part file (JSON),2752,2026-11-20 18:22:43,1,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s10__orig.json,part file (JSON),2695,2026-11-20 18:23:43,1,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s10__qx.json,part file (JSON),2647,2026-11-20 18:21:01,1,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s10__wg2x.json,part file (JSON),7034,2026-11-20 18:22:31,1,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s11__qx.json,part file (JSON),2665,2026-11-20 18:25:35,1,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s1__cmp_full.json,part file (JSON),1984,2026-11-20 15:43:49,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s1__cmp_pca.json,part file (JSON),2736,2026-11-20 15:37:16,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s1__mlp_full.json,part file (JSON),1172,2026-11-20 15:45:11,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s1__mlp_pca.json,part file (JSON),1377,2026-11-20 17:49:21,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s1__orig.json,part file (JSON),2702,2026-11-20 15:37:07,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s1__qx.json,part file (JSON),2640,2026-11-20 15:35:36,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s1__svm.json,part file (JSON),5498,2026-11-20 15:55:51,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s1__wg2x.json,part file (JSON),7022,2026-11-20 15:36:21,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s2__cmp_full.json,part file (JSON),1960,2026-11-20 17:11:05,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s2__cmp_pca.json,part file (JSON),2751,2026-11-20 17:04:50,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s2__mlp_full.json,part file (JSON),1162,2026-11-20 17:11:25,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s2__mlp_pca.json,part file (JSON),1383,2026-11-20 18:26:04,1,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s2__orig.json,part file (JSON),2697,2026-11-20 17:05:16,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s2__qx.json,part file (JSON),2683,2026-11-20 17:02:50,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s2__svm.json,part file (JSON),5509,2026-11-20 17:08:24,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s2__wg2x.json,part file (JSON),7028,2026-11-20 17:03:43,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s3__cmp_full.json,part file (JSON),1973,2026-11-20 15:55:24,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s3__cmp_pca.json,part file (JSON),2772,2026-11-20 15:49:24,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s3__mlp_full.json,part file (JSON),1169,2026-11-20 16:01:48,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s3__mlp_pca.json,part file (JSON),1383,2026-11-20 17:24:25,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s3__orig.json,part file (JSON),2648,2026-11-20 15:48:24,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s3__qx.json,part file (JSON),2652,2026-11-20 15:46:24,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s3__svm.json,part file (JSON),5538,2026-11-20 15:48:54,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s3__wg2x.json,part file (JSON),6890,2026-11-20 15:48:32,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s4__cmp_full.json,part file (JSON),1979,2026-11-20 16:22:59,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s4__cmp_pca.json,part file (JSON),2762,2026-11-20 15:57:17,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s4__mlp_full.json,part file (JSON),1151,2026-11-20 16:05:55,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s4__mlp_pca.json,part file (JSON),1370,2026-11-20 17:34:53,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s4__orig.json,part file (JSON),2679,2026-11-20 15:57:30,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s4__qx.json,part file (JSON),2663,2026-11-20 15:55:56,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s4__svm.json,part file (JSON),5531,2026-11-20 16:05:01,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s4__wg2x.json,part file (JSON),7022,2026-11-20 15:57:38,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s5__cmp_full.json,part file (JSON),1979,2026-11-20 16:11:18,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s5__cmp_pca.json,part file (JSON),2786,2026-11-20 15:58:43,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s5__mlp_full.json,part file (JSON),1169,2026-11-20 16:08:06,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s5__mlp_pca.json,part file (JSON),1378,2026-11-20 18:05:55,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s5__orig.json,part file (JSON),2707,2026-11-20 15:59:46,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s5__qx.json,part file (JSON),2594,2026-11-20 15:57:36,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s5__svm.json,part file (JSON),5528,2026-11-20 16:05:38,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s5__wg2x.json,part file (JSON),7022,2026-11-20 15:59:43,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s6__cmp_full.json,part file (JSON),1980,2026-11-20 18:17:54,1,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s6__cmp_pca.json,part file (JSON),2752,2026-11-20 18:10:09,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s6__mlp_full.json,part file (JSON),1165,2026-11-20 18:20:15,1,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s6__orig.json,part file (JSON),2662,2026-11-20 18:10:03,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s6__qx.json,part file (JSON),2643,2026-11-20 18:07:33,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s6__svm.json,part file (JSON),5459,2026-11-20 18:14:50,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s6__wg2x.json,part file (JSON),6962,2026-11-20 18:08:56,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s7__cmp_full.json,part file (JSON),1978,2026-11-20 16:45:12,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s7__cmp_pca.json,part file (JSON),2787,2026-11-20 16:09:53,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s7__mlp_full.json,part file (JSON),1168,2026-11-20 16:19:15,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s7__mlp_pca.json,part file (JSON),1377,2026-11-20 17:37:16,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s7__orig.json,part file (JSON),2696,2026-11-20 16:10:05,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s7__qx.json,part file (JSON),2667,2026-11-20 16:08:11,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s7__svm.json,part file (JSON),5495,2026-11-20 16:11:35,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s7__wg2x.json,part file (JSON),7021,2026-11-20 16:09:01,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s8__cmp_full.json,part file (JSON),1980,2026-11-20 16:43:40,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s8__cmp_pca.json,part file (JSON),2782,2026-11-20 16:32:11,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s8__mlp_full.json,part file (JSON),1167,2026-11-20 16:41:15,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s8__mlp_pca.json,part file (JSON),1365,2026-11-20 18:19:16,1,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s8__orig.json,part file (JSON),2692,2026-11-20 16:32:10,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s8__qx.json,part file (JSON),2668,2026-11-20 16:30:35,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s8__svm.json,part file (JSON),5494,2026-11-20 16:38:43,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s8__wg2x.json,part file (JSON),7012,2026-11-20 16:31:31,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s9__cmp_full.json,part file (JSON),1981,2026-11-20 18:22:33,1,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s9__cmp_pca.json,part file (JSON),2777,2026-11-20 18:17:17,1,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s9__mlp_full.json,part file (JSON),1161,2026-11-20 18:24:15,1,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s9__orig.json,part file (JSON),2695,2026-11-20 18:18:15,1,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s9__qx.json,part file (JSON),2671,2026-11-20 18:16:01,1,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s9__svm.json,part file (JSON),5548,2026-11-20 18:20:53,1,ok
+prod/parts/arms/rad-dino_bsp_r2_q20_s9__wg2x.json,part file (JSON),7015,2026-11-20 18:17:27,1,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s0__cmp_full.json,part file (JSON),1982,2026-11-20 16:47:24,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s0__cmp_pca.json,part file (JSON),2714,2026-11-20 16:41:33,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s0__mlp_full.json,part file (JSON),1166,2026-11-20 16:54:17,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s0__mlp_pca.json,part file (JSON),1374,2026-11-20 18:13:08,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s0__orig.json,part file (JSON),2681,2026-11-20 16:40:26,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s0__qx.json,part file (JSON),2656,2026-11-20 16:34:16,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s0__svm.json,part file (JSON),5511,2026-11-20 16:54:08,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s0__wg2x.json,part file (JSON),7021,2026-11-20 16:35:46,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s1__cmp_full.json,part file (JSON),1981,2026-11-20 16:55:42,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s1__cmp_pca.json,part file (JSON),2766,2026-11-20 16:50:50,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s1__mlp_full.json,part file (JSON),1163,2026-11-20 17:00:25,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s1__orig.json,part file (JSON),2683,2026-11-20 16:49:50,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s1__qx.json,part file (JSON),2652,2026-11-20 16:47:30,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s1__svm.json,part file (JSON),5517,2026-11-20 16:53:20,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s1__wg2x.json,part file (JSON),7019,2026-11-20 16:48:21,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s2__cmp_full.json,part file (JSON),1979,2026-11-20 17:02:44,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s2__cmp_pca.json,part file (JSON),2752,2026-11-20 16:56:42,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s2__mlp_full.json,part file (JSON),1166,2026-11-20 17:07:28,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s2__orig.json,part file (JSON),2698,2026-11-20 16:57:21,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s2__qx.json,part file (JSON),2638,2026-11-20 16:54:25,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s2__svm.json,part file (JSON),5546,2026-11-20 16:57:28,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s2__wg2x.json,part file (JSON),7006,2026-11-20 16:55:42,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s3__cmp_full.json,part file (JSON),1976,2026-11-20 17:43:42,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s3__cmp_pca.json,part file (JSON),2775,2026-11-20 17:32:42,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s3__mlp_full.json,part file (JSON),1153,2026-11-20 17:41:30,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s3__orig.json,part file (JSON),2690,2026-11-20 17:32:17,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s3__qx.json,part file (JSON),2679,2026-11-20 17:29:39,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s3__svm.json,part file (JSON),5522,2026-11-20 17:31:55,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s3__wg2x.json,part file (JSON),7023,2026-11-20 17:31:47,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s4__cmp_full.json,part file (JSON),1979,2026-11-20 17:46:51,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s4__cmp_pca.json,part file (JSON),2779,2026-11-20 17:41:21,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s4__mlp_full.json,part file (JSON),1168,2026-11-20 17:51:24,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s4__orig.json,part file (JSON),2677,2026-11-20 17:41:17,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s4__qx.json,part file (JSON),2664,2026-11-20 17:39:26,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s4__svm.json,part file (JSON),5523,2026-11-20 17:41:20,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s4__wg2x.json,part file (JSON),7018,2026-11-20 17:40:19,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s5__cmp_full.json,part file (JSON),1971,2026-11-20 17:59:02,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s5__cmp_pca.json,part file (JSON),2780,2026-11-20 17:48:47,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s5__mlp_full.json,part file (JSON),1168,2026-11-20 17:54:37,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s5__orig.json,part file (JSON),2661,2026-11-20 17:49:21,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s5__qx.json,part file (JSON),2644,2026-11-20 17:46:58,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s5__svm.json,part file (JSON),5484,2026-11-20 17:56:25,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s5__wg2x.json,part file (JSON),6952,2026-11-20 17:47:50,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s6__cmp_full.json,part file (JSON),1978,2026-11-20 18:04:10,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s6__cmp_pca.json,part file (JSON),2779,2026-11-20 17:58:59,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s6__mlp_full.json,part file (JSON),1157,2026-11-20 18:21:34,1,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s6__orig.json,part file (JSON),2678,2026-11-20 17:57:35,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s6__qx.json,part file (JSON),2675,2026-11-20 17:55:07,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s6__svm.json,part file (JSON),5487,2026-11-20 17:58:25,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s6__wg2x.json,part file (JSON),7012,2026-11-20 17:56:00,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s7__cmp_full.json,part file (JSON),1979,2026-11-20 18:16:14,1,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s7__cmp_pca.json,part file (JSON),2785,2026-11-20 18:05:10,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s7__mlp_full.json,part file (JSON),1176,2026-11-20 18:12:46,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s7__orig.json,part file (JSON),2684,2026-11-20 18:06:00,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s7__qx.json,part file (JSON),2663,2026-11-20 18:03:27,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s7__svm.json,part file (JSON),5534,2026-11-20 18:03:58,0,ok
+prod/parts/arms/rad-dino_bsp_r2_q24_s7__wg2x.json,part file (JSON),7017,2026-11-20 18:05:50,0,ok
+prod/parts/build/medsiglip-448-v2_bsp_r2_q20_s0.json,part file (JSON),2136,2026-11-20 15:01:28,0,ok
+prod/parts/build/medsiglip-448-v2_bsp_r2_q20_s1.json,part file (JSON),2133,2026-11-20 15:31:29,0,ok
+prod/parts/build/medsiglip-448-v2_bsp_r2_q20_s10.json,part file (JSON),2138,2026-11-20 18:14:40,0,ok
+prod/parts/build/medsiglip-448-v2_bsp_r2_q20_s11.json,part file (JSON),2142,2026-11-20 18:20:38,1,ok
+prod/parts/build/medsiglip-448-v2_bsp_r2_q20_s12.json,part file (JSON),2138,2026-11-20 18:18:36,1,ok
+prod/parts/build/medsiglip-448-v2_bsp_r2_q20_s13.json,part file (JSON),2139,2026-11-20 18:21:15,1,ok
+prod/parts/build/medsiglip-448-v2_bsp_r2_q20_s15.json,part file (JSON),2139,2026-11-20 18:26:46,1,ok
+prod/parts/build/medsiglip-448-v2_bsp_r2_q20_s2.json,part file (JSON),2136,2026-11-20 15:35:25,0,ok
+prod/parts/build/medsiglip-448-v2_bsp_r2_q20_s3.json,part file (JSON),2135,2026-11-20 15:31:19,0,ok
+prod/parts/build/medsiglip-448-v2_bsp_r2_q20_s4.json,part file (JSON),2155,2026-11-20 15:41:24,0,ok
+prod/parts/build/medsiglip-448-v2_bsp_r2_q20_s5.json,part file (JSON),2127,2026-11-20 15:53:25,0,ok
+prod/parts/build/medsiglip-448-v2_bsp_r2_q20_s6.json,part file (JSON),2141,2026-11-20 15:54:40,0,ok
+prod/parts/build/medsiglip-448-v2_bsp_r2_q20_s7.json,part file (JSON),2140,2026-11-20 15:55:44,0,ok
+prod/parts/build/medsiglip-448-v2_bsp_r2_q20_s8.json,part file (JSON),2137,2026-11-20 15:55:41,0,ok
+prod/parts/build/medsiglip-448-v2_bsp_r2_q20_s9.json,part file (JSON),2140,2026-11-20 18:11:41,0,ok
+prod/parts/build/medsiglip-448-v2_bsp_r2_q24_s0.json,part file (JSON),2078,2026-11-20 16:26:28,0,ok
+prod/parts/build/medsiglip-448-v2_bsp_r2_q24_s1.json,part file (JSON),2063,2026-11-20 16:57:54,0,ok
+prod/parts/build/medsiglip-448-v2_bsp_r2_q24_s10.json,part file (JSON),2061,2026-11-20 17:28:09,0,ok
+prod/parts/build/medsiglip-448-v2_bsp_r2_q24_s11.json,part file (JSON),2066,2026-11-20 17:28:35,0,ok
+prod/parts/build/medsiglip-448-v2_bsp_r2_q24_s12.json,part file (JSON),2062,2026-11-20 17:32:00,0,ok
+prod/parts/build/medsiglip-448-v2_bsp_r2_q24_s13.json,part file (JSON),2057,2026-11-20 17:37:32,0,ok
+prod/parts/build/medsiglip-448-v2_bsp_r2_q24_s14.json,part file (JSON),2056,2026-11-20 17:40:21,0,ok
+prod/parts/build/medsiglip-448-v2_bsp_r2_q24_s15.json,part file (JSON),2061,2026-11-20 17:42:32,0,ok
+prod/parts/build/medsiglip-448-v2_bsp_r2_q24_s16.json,part file (JSON),2064,2026-11-20 17:43:59,0,ok
+prod/parts/build/medsiglip-448-v2_bsp_r2_q24_s17.json,part file (JSON),2064,2026-11-20 17:46:56,0,ok
+prod/parts/build/medsiglip-448-v2_bsp_r2_q24_s18.json,part file (JSON),2062,2026-11-20 17:49:05,0,ok
+prod/parts/build/medsiglip-448-v2_bsp_r2_q24_s19.json,part file (JSON),2063,2026-11-20 17:52:20,0,ok
+prod/parts/build/medsiglip-448-v2_bsp_r2_q24_s2.json,part file (JSON),2060,2026-11-20 16:58:33,0,ok
+prod/parts/build/medsiglip-448-v2_bsp_r2_q24_s3.json,part file (JSON),2077,2026-11-20 16:45:26,0,ok
+prod/parts/build/medsiglip-448-v2_bsp_r2_q24_s4.json,part file (JSON),2065,2026-11-20 17:01:07,0,ok
+prod/parts/build/medsiglip-448-v2_bsp_r2_q24_s5.json,part file (JSON),2060,2026-11-20 17:04:14,0,ok
+prod/parts/build/medsiglip-448-v2_bsp_r2_q24_s6.json,part file (JSON),2055,2026-11-20 17:07:24,0,ok
+prod/parts/build/medsiglip-448-v2_bsp_r2_q24_s7.json,part file (JSON),2060,2026-11-20 17:17:20,0,ok
+prod/parts/build/medsiglip-448-v2_bsp_r2_q24_s8.json,part file (JSON),2058,2026-11-20 17:20:57,0,ok
+prod/parts/build/medsiglip-448-v2_bsp_r2_q24_s9.json,part file (JSON),2060,2026-11-20 17:24:29,0,ok
+prod/parts/build/rad-dino_bsp_r2_q20_s0.json,part file (JSON),2126,2026-11-20 15:01:43,0,ok
+prod/parts/build/rad-dino_bsp_r2_q20_s1.json,part file (JSON),2124,2026-11-20 15:31:37,0,ok
+prod/parts/build/rad-dino_bsp_r2_q20_s10.json,part file (JSON),2133,2026-11-20 18:15:51,1,ok
+prod/parts/build/rad-dino_bsp_r2_q20_s11.json,part file (JSON),2126,2026-11-20 18:17:38,1,ok
+prod/parts/build/rad-dino_bsp_r2_q20_s12.json,part file (JSON),2130,2026-11-20 18:20:41,1,ok
+prod/parts/build/rad-dino_bsp_r2_q20_s14.json,part file (JSON),2127,2026-11-20 18:24:02,1,ok
+prod/parts/build/rad-dino_bsp_r2_q20_s2.json,part file (JSON),2170,2026-11-20 17:00:42,0,ok
+prod/parts/build/rad-dino_bsp_r2_q20_s3.json,part file (JSON),2125,2026-11-20 15:32:22,0,ok
+prod/parts/build/rad-dino_bsp_r2_q20_s4.json,part file (JSON),2266,2026-11-20 15:55:48,0,ok
+prod/parts/build/rad-dino_bsp_r2_q20_s5.json,part file (JSON),2126,2026-11-20 15:53:49,0,ok
+prod/parts/build/rad-dino_bsp_r2_q20_s6.json,part file (JSON),2146,2026-11-20 18:07:18,0,ok
+prod/parts/build/rad-dino_bsp_r2_q20_s7.json,part file (JSON),2127,2026-11-20 15:56:04,0,ok
+prod/parts/build/rad-dino_bsp_r2_q20_s8.json,part file (JSON),2126,2026-11-20 16:30:20,0,ok
+prod/parts/build/rad-dino_bsp_r2_q20_s9.json,part file (JSON),2127,2026-11-20 18:14:17,0,ok
+prod/parts/build/rad-dino_bsp_r2_q24_s0.json,part file (JSON),2053,2026-11-20 16:33:02,0,ok
+prod/parts/build/rad-dino_bsp_r2_q24_s1.json,part file (JSON),2066,2026-11-20 16:39:02,0,ok
+prod/parts/build/rad-dino_bsp_r2_q24_s10.json,part file (JSON),2050,2026-11-20 17:34:18,0,ok
+prod/parts/build/rad-dino_bsp_r2_q24_s11.json,part file (JSON),2038,2026-11-20 17:36:59,0,ok
+prod/parts/build/rad-dino_bsp_r2_q24_s12.json,part file (JSON),2049,2026-11-20 17:35:24,0,ok
+prod/parts/build/rad-dino_bsp_r2_q24_s13.json,part file (JSON),2047,2026-11-20 17:59:22,0,ok
+prod/parts/build/rad-dino_bsp_r2_q24_s14.json,part file (JSON),2052,2026-11-20 17:40:47,0,ok
+prod/parts/build/rad-dino_bsp_r2_q24_s15.json,part file (JSON),2036,2026-11-20 17:43:40,0,ok
+prod/parts/build/rad-dino_bsp_r2_q24_s16.json,part file (JSON),2048,2026-11-20 17:45:50,0,ok
+prod/parts/build/rad-dino_bsp_r2_q24_s17.json,part file (JSON),2066,2026-11-20 18:00:18,0,ok
+prod/parts/build/rad-dino_bsp_r2_q24_s18.json,part file (JSON),2051,2026-11-20 18:02:23,0,ok
+prod/parts/build/rad-dino_bsp_r2_q24_s19.json,part file (JSON),2066,2026-11-20 18:03:17,0,ok
+prod/parts/build/rad-dino_bsp_r2_q24_s2.json,part file (JSON),2048,2026-11-20 16:42:14,0,ok
+prod/parts/build/rad-dino_bsp_r2_q24_s3.json,part file (JSON),2048,2026-11-20 16:48:35,0,ok
+prod/parts/build/rad-dino_bsp_r2_q24_s4.json,part file (JSON),2051,2026-11-20 17:02:09,0,ok
+prod/parts/build/rad-dino_bsp_r2_q24_s5.json,part file (JSON),2065,2026-11-20 17:05:40,0,ok
+prod/parts/build/rad-dino_bsp_r2_q24_s6.json,part file (JSON),2066,2026-11-20 17:09:26,0,ok
+prod/parts/build/rad-dino_bsp_r2_q24_s7.json,part file (JSON),2047,2026-11-20 17:19:17,0,ok
+prod/parts/build/rad-dino_bsp_r2_q24_s8.json,part file (JSON),2048,2026-11-20 17:25:05,0,ok
+prod/parts/build/rad-dino_bsp_r2_q24_s9.json,part file (JSON),2068,2026-11-20 17:25:15,0,ok
+prod/parts/cv/medsiglip-448-v2_bsp_r2_q20_s0_full.csv,table of fits (CSV),105688,2026-11-20 16:10:38,0,ok
+prod/parts/cv/medsiglip-448-v2_bsp_r2_q20_s0_pca.csv,table of fits (CSV),299726,2026-11-20 18:25:34,1,ok
+prod/parts/cv/medsiglip-448-v2_bsp_r2_q20_s10_full.csv,table of fits (CSV),33122,2026-11-20 18:26:41,1,ok
+prod/parts/cv/medsiglip-448-v2_bsp_r2_q20_s10_pca.csv,table of fits (CSV),12464,2026-11-20 18:30:41,1,ok
+prod/parts/cv/medsiglip-448-v2_bsp_r2_q20_s11_full.csv,table of fits (CSV),9854,2026-11-20 18:26:47,1,ok
+prod/parts/cv/medsiglip-448-v2_bsp_r2_q20_s11_pca.csv,table of fits (CSV),1044,2026-11-20 18:26:43,1,ok
+prod/parts/cv/medsiglip-448-v2_bsp_r2_q20_s1_full.csv,table of fits (CSV),105821,2026-11-20 15:46:53,0,ok
+prod/parts/cv/medsiglip-448-v2_bsp_r2_q20_s1_pca.csv,table of fits (CSV),336040,2026-11-20 18:01:01,0,ok
+prod/parts/cv/medsiglip-448-v2_bsp_r2_q20_s2_full.csv,table of fits (CSV),105553,2026-11-20 16:22:30,0,ok
+prod/parts/cv/medsiglip-448-v2_bsp_r2_q20_s2_pca.csv,table of fits (CSV),242823,2026-11-20 18:24:39,1,ok
+prod/parts/cv/medsiglip-448-v2_bsp_r2_q20_s3_full.csv,table of fits (CSV),105588,2026-11-20 15:57:41,0,ok
+prod/parts/cv/medsiglip-448-v2_bsp_r2_q20_s3_pca.csv,table of fits (CSV),333882,2026-11-20 17:24:25,0,ok
+prod/parts/cv/medsiglip-448-v2_bsp_r2_q20_s4_full.csv,table of fits (CSV),105381,2026-11-20 16:02:43,0,ok
+prod/parts/cv/medsiglip-448-v2_bsp_r2_q20_s4_pca.csv,table of fits (CSV),334632,2026-11-20 17:11:20,0,ok
+prod/parts/cv/medsiglip-448-v2_bsp_r2_q20_s5_full.csv,table of fits (CSV),105673,2026-11-20 16:08:27,0,ok
+prod/parts/cv/medsiglip-448-v2_bsp_r2_q20_s5_pca.csv,table of fits (CSV),334574,2026-11-20 18:09:32,0,ok
+prod/parts/cv/medsiglip-448-v2_bsp_r2_q20_s6_full.csv,table of fits (CSV),105553,2026-11-20 16:23:15,0,ok
+prod/parts/cv/medsiglip-448-v2_bsp_r2_q20_s6_pca.csv,table of fits (CSV),335047,2026-11-20 17:37:52,0,ok
+prod/parts/cv/medsiglip-448-v2_bsp_r2_q20_s7_full.csv,table of fits (CSV),105084,2026-11-20 16:28:34,0,ok
+prod/parts/cv/medsiglip-448-v2_bsp_r2_q20_s7_pca.csv,table of fits (CSV),335265,2026-11-20 18:21:24,1,ok
+prod/parts/cv/medsiglip-448-v2_bsp_r2_q20_s8_full.csv,table of fits (CSV),105168,2026-11-20 16:30:51,0,ok
+prod/parts/cv/medsiglip-448-v2_bsp_r2_q20_s8_pca.csv,table of fits (CSV),333736,2026-11-20 18:06:04,0,ok
+prod/parts/cv/medsiglip-448-v2_bsp_r2_q20_s9_full.csv,table of fits (CSV),9875,2026-11-20 18:26:59,1,ok
+prod/parts/cv/medsiglip-448-v2_bsp_r2_q20_s9_pca.csv,table of fits (CSV),16345,2026-11-20 18:25:13,1,ok
+prod/parts/cv/medsiglip-448-v2_bsp_r2_q24_s0_full.csv,table of fits (CSV),105642,2026-11-20 16:49:40,0,ok
+prod/parts/cv/medsiglip-448-v2_bsp_r2_q24_s0_pca.csv,table of fits (CSV),334442,2026-11-20 18:12:58,0,ok
+prod/parts/cv/medsiglip-448-v2_bsp_r2_q24_s1_full.csv,table of fits (CSV),105748,2026-11-20 17:22:26,0,ok
+prod/parts/cv/medsiglip-448-v2_bsp_r2_q24_s1_pca.csv,table of fits (CSV),335518,2026-11-20 18:09:29,0,ok
+prod/parts/cv/medsiglip-448-v2_bsp_r2_q24_s2_full.csv,table of fits (CSV),104675,2026-11-20 17:31:38,0,ok
+prod/parts/cv/medsiglip-448-v2_bsp_r2_q24_s2_pca.csv,table of fits (CSV),333822,2026-11-20 18:16:28,1,ok
+prod/parts/cv/medsiglip-448-v2_bsp_r2_q24_s3_full.csv,table of fits (CSV),105425,2026-11-20 17:39:10,0,ok
+prod/parts/cv/medsiglip-448-v2_bsp_r2_q24_s3_pca.csv,table of fits (CSV),334745,2026-11-20 18:17:02,1,ok
+prod/parts/cv/medsiglip-448-v2_bsp_r2_q24_s4_full.csv,table of fits (CSV),105509,2026-11-20 17:47:46,0,ok
+prod/parts/cv/medsiglip-448-v2_bsp_r2_q24_s4_pca.csv,table of fits (CSV),153320,2026-11-20 18:26:52,1,ok
+prod/parts/cv/medsiglip-448-v2_bsp_r2_q24_s5_full.csv,table of fits (CSV),105345,2026-11-20 18:00:20,0,ok
+prod/parts/cv/medsiglip-448-v2_bsp_r2_q24_s5_pca.csv,table of fits (CSV),107392,2026-11-20 18:26:36,1,ok
+prod/parts/cv/medsiglip-448-v2_bsp_r2_q24_s6_full.csv,table of fits (CSV),105867,2026-11-20 18:09:10,0,ok
+prod/parts/cv/medsiglip-448-v2_bsp_r2_q24_s6_pca.csv,table of fits (CSV),37169,2026-11-20 18:19:06,1,ok
+prod/parts/cv/medsiglip-448-v2_bsp_r2_q24_s7_full.csv,table of fits (CSV),105311,2026-11-20 18:14:31,0,ok
+prod/parts/cv/medsiglip-448-v2_bsp_r2_q24_s7_pca.csv,table of fits (CSV),26738,2026-11-20 18:26:56,1,ok
+prod/parts/cv/medsiglip-448-v2_bsp_r2_q24_s8_full.csv,table of fits (CSV),105126,2026-11-20 18:21:36,1,ok
+prod/parts/cv/medsiglip-448-v2_bsp_r2_q24_s8_pca.csv,table of fits (CSV),10525,2026-11-20 18:25:58,1,ok
+prod/parts/cv/rad-dino_bsp_r2_q20_s0_full.csv,table of fits (CSV),105222,2026-11-20 15:38:24,0,ok
+prod/parts/cv/rad-dino_bsp_r2_q20_s0_pca.csv,table of fits (CSV),334982,2026-11-20 17:10:59,0,ok
+prod/parts/cv/rad-dino_bsp_r2_q20_s10_full.csv,table of fits (CSV),44379,2026-11-20 18:25:54,1,ok
+prod/parts/cv/rad-dino_bsp_r2_q20_s10_pca.csv,table of fits (CSV),1032,2026-11-20 18:25:09,1,ok
+prod/parts/cv/rad-dino_bsp_r2_q20_s1_full.csv,table of fits (CSV),105568,2026-11-20 15:45:04,0,ok
+prod/parts/cv/rad-dino_bsp_r2_q20_s1_pca.csv,table of fits (CSV),336165,2026-11-20 17:48:53,0,ok
+prod/parts/cv/rad-dino_bsp_r2_q20_s2_full.csv,table of fits (CSV),104699,2026-11-20 17:11:21,0,ok
+prod/parts/cv/rad-dino_bsp_r2_q20_s2_pca.csv,table of fits (CSV),332463,2026-11-20 18:25:55,1,ok
+prod/parts/cv/rad-dino_bsp_r2_q20_s3_full.csv,table of fits (CSV),105677,2026-11-20 16:01:29,0,ok
+prod/parts/cv/rad-dino_bsp_r2_q20_s3_pca.csv,table of fits (CSV),333813,2026-11-20 17:24:22,0,ok
+prod/parts/cv/rad-dino_bsp_r2_q20_s4_full.csv,table of fits (CSV),105268,2026-11-20 16:05:53,0,ok
+prod/parts/cv/rad-dino_bsp_r2_q20_s4_pca.csv,table of fits (CSV),334472,2026-11-20 17:34:37,0,ok
+prod/parts/cv/rad-dino_bsp_r2_q20_s5_full.csv,table of fits (CSV),104826,2026-11-20 16:08:03,0,ok
+prod/parts/cv/rad-dino_bsp_r2_q20_s5_pca.csv,table of fits (CSV),334228,2026-11-20 18:05:41,0,ok
+prod/parts/cv/rad-dino_bsp_r2_q20_s6_full.csv,table of fits (CSV),105502,2026-11-20 18:19:57,1,ok
+prod/parts/cv/rad-dino_bsp_r2_q20_s6_pca.csv,table of fits (CSV),23939,2026-11-20 18:25:17,1,ok
+prod/parts/cv/rad-dino_bsp_r2_q20_s7_full.csv,table of fits (CSV),105358,2026-11-20 16:19:04,0,ok
+prod/parts/cv/rad-dino_bsp_r2_q20_s7_pca.csv,table of fits (CSV),334473,2026-11-20 17:36:23,0,ok
+prod/parts/cv/rad-dino_bsp_r2_q20_s8_full.csv,table of fits (CSV),104977,2026-11-20 16:41:09,0,ok
+prod/parts/cv/rad-dino_bsp_r2_q20_s8_pca.csv,table of fits (CSV),331694,2026-11-20 18:19:11,1,ok
+prod/parts/cv/rad-dino_bsp_r2_q20_s9_full.csv,table of fits (CSV),105711,2026-11-20 18:24:13,1,ok
+prod/parts/cv/rad-dino_bsp_r2_q20_s9_pca.csv,table of fits (CSV),6678,2026-11-20 18:25:01,1,ok
+prod/parts/cv/rad-dino_bsp_r2_q24_s0_full.csv,table of fits (CSV),105359,2026-11-20 16:54:01,0,ok
+prod/parts/cv/rad-dino_bsp_r2_q24_s0_pca.csv,table of fits (CSV),334411,2026-11-20 18:12:59,0,ok
+prod/parts/cv/rad-dino_bsp_r2_q24_s1_full.csv,table of fits (CSV),105653,2026-11-20 17:00:22,0,ok
+prod/parts/cv/rad-dino_bsp_r2_q24_s1_pca.csv,table of fits (CSV),34709,2026-11-20 18:26:47,1,ok
+prod/parts/cv/rad-dino_bsp_r2_q24_s2_full.csv,table of fits (CSV),105205,2026-11-20 17:07:19,0,ok
+prod/parts/cv/rad-dino_bsp_r2_q24_s2_pca.csv,table of fits (CSV),74333,2026-11-20 18:26:45,1,ok
+prod/parts/cv/rad-dino_bsp_r2_q24_s3_full.csv,table of fits (CSV),105629,2026-11-20 17:41:22,0,ok
+prod/parts/cv/rad-dino_bsp_r2_q24_s3_pca.csv,table of fits (CSV),153977,2026-11-20 18:26:08,1,ok
+prod/parts/cv/rad-dino_bsp_r2_q24_s4_full.csv,table of fits (CSV),104824,2026-11-20 17:51:19,0,ok
+prod/parts/cv/rad-dino_bsp_r2_q24_s4_pca.csv,table of fits (CSV),57187,2026-11-20 18:26:08,1,ok
+prod/parts/cv/rad-dino_bsp_r2_q24_s5_full.csv,table of fits (CSV),105550,2026-11-20 17:54:35,0,ok
+prod/parts/cv/rad-dino_bsp_r2_q24_s5_pca.csv,table of fits (CSV),107410,2026-11-20 18:25:53,1,ok
+prod/parts/cv/rad-dino_bsp_r2_q24_s6_full.csv,table of fits (CSV),105517,2026-11-20 18:21:28,1,ok
+prod/parts/cv/rad-dino_bsp_r2_q24_s6_pca.csv,table of fits (CSV),34554,2026-11-20 18:25:13,1,ok
+prod/parts/cv/rad-dino_bsp_r2_q24_s7_full.csv,table of fits (CSV),105128,2026-11-20 18:12:37,0,ok
+prod/parts/cv/rad-dino_bsp_r2_q24_s7_pca.csv,table of fits (CSV),13324,2026-11-20 18:25:38,1,ok
+prod/parts/fits/medsiglip-448-v2_bsp_r2_q20_s0.csv,table of fits (CSV),161548,2026-11-20 15:32:01,0,ok
+prod/parts/fits/medsiglip-448-v2_bsp_r2_q20_s1.csv,table of fits (CSV),161531,2026-11-20 15:39:57,0,ok
+prod/parts/fits/medsiglip-448-v2_bsp_r2_q20_s10.csv,table of fits (CSV),76594,2026-11-20 18:26:20,1,ok
+prod/parts/fits/medsiglip-448-v2_bsp_r2_q20_s11.csv,table of fits (CSV),86036,2026-11-20 18:26:06,1,ok
+prod/parts/fits/medsiglip-448-v2_bsp_r2_q20_s2.csv,table of fits (CSV),161282,2026-11-20 15:52:10,0,ok
+prod/parts/fits/medsiglip-448-v2_bsp_r2_q20_s3.csv,table of fits (CSV),161614,2026-11-20 15:48:16,0,ok
+prod/parts/fits/medsiglip-448-v2_bsp_r2_q20_s4.csv,table of fits (CSV),161930,2026-11-20 16:05:44,0,ok
+prod/parts/fits/medsiglip-448-v2_bsp_r2_q20_s5.csv,table of fits (CSV),161431,2026-11-20 15:58:33,0,ok
+prod/parts/fits/medsiglip-448-v2_bsp_r2_q20_s6.csv,table of fits (CSV),161264,2026-11-20 16:19:02,0,ok
+prod/parts/fits/medsiglip-448-v2_bsp_r2_q20_s7.csv,table of fits (CSV),161611,2026-11-20 16:12:26,0,ok
+prod/parts/fits/medsiglip-448-v2_bsp_r2_q20_s8.csv,table of fits (CSV),161636,2026-11-20 16:29:33,0,ok
+prod/parts/fits/medsiglip-448-v2_bsp_r2_q20_s9.csv,table of fits (CSV),161267,2026-11-20 18:24:29,1,ok
+prod/parts/fits/medsiglip-448-v2_bsp_r2_q24_s0.csv,table of fits (CSV),161388,2026-11-20 16:34:48,0,ok
+prod/parts/fits/medsiglip-448-v2_bsp_r2_q24_s1.csv,table of fits (CSV),162083,2026-11-20 17:13:04,0,ok
+prod/parts/fits/medsiglip-448-v2_bsp_r2_q24_s2.csv,table of fits (CSV),161565,2026-11-20 17:30:47,0,ok
+prod/parts/fits/medsiglip-448-v2_bsp_r2_q24_s3.csv,table of fits (CSV),162141,2026-11-20 17:48:38,0,ok
+prod/parts/fits/medsiglip-448-v2_bsp_r2_q24_s4.csv,table of fits (CSV),161568,2026-11-20 17:59:19,0,ok
+prod/parts/fits/medsiglip-448-v2_bsp_r2_q24_s5.csv,table of fits (CSV),161684,2026-11-20 17:45:09,0,ok
+prod/parts/fits/medsiglip-448-v2_bsp_r2_q24_s6.csv,table of fits (CSV),161695,2026-11-20 17:55:02,0,ok
+prod/parts/fits/medsiglip-448-v2_bsp_r2_q24_s7.csv,table of fits (CSV),161151,2026-11-20 18:04:35,0,ok
+prod/parts/fits/medsiglip-448-v2_bsp_r2_q24_s8.csv,table of fits (CSV),160527,2026-11-20 18:25:54,1,ok
+prod/parts/fits/rad-dino_bsp_r2_q20_s0.csv,table of fits (CSV),161995,2026-11-20 15:43:42,0,ok
+prod/parts/fits/rad-dino_bsp_r2_q20_s1.csv,table of fits (CSV),161959,2026-11-20 15:55:51,0,ok
+prod/parts/fits/rad-dino_bsp_r2_q20_s10.csv,table of fits (CSV),160198,2026-11-20 18:26:48,1,ok
+prod/parts/fits/rad-dino_bsp_r2_q20_s11.csv,table of fits (CSV),76500,2026-11-20 18:26:43,1,ok
+prod/parts/fits/rad-dino_bsp_r2_q20_s2.csv,table of fits (CSV),161055,2026-11-20 17:08:24,0,ok
+prod/parts/fits/rad-dino_bsp_r2_q20_s3.csv,table of fits (CSV),161533,2026-11-20 15:48:54,0,ok
+prod/parts/fits/rad-dino_bsp_r2_q20_s4.csv,table of fits (CSV),162156,2026-11-20 16:05:01,0,ok
+prod/parts/fits/rad-dino_bsp_r2_q20_s5.csv,table of fits (CSV),161617,2026-11-20 16:05:38,0,ok
+prod/parts/fits/rad-dino_bsp_r2_q20_s6.csv,table of fits (CSV),161813,2026-11-20 18:14:50,0,ok
+prod/parts/fits/rad-dino_bsp_r2_q20_s7.csv,table of fits (CSV),161680,2026-11-20 16:11:35,0,ok
+prod/parts/fits/rad-dino_bsp_r2_q20_s8.csv,table of fits (CSV),161194,2026-11-20 16:38:43,0,ok
+prod/parts/fits/rad-dino_bsp_r2_q20_s9.csv,table of fits (CSV),162113,2026-11-20 18:20:53,1,ok
+prod/parts/fits/rad-dino_bsp_r2_q24_s0.csv,table of fits (CSV),160998,2026-11-20 16:54:08,0,ok
+prod/parts/fits/rad-dino_bsp_r2_q24_s1.csv,table of fits (CSV),161714,2026-11-20 16:53:20,0,ok
+prod/parts/fits/rad-dino_bsp_r2_q24_s2.csv,table of fits (CSV),158731,2026-11-20 16:57:28,0,ok
+prod/parts/fits/rad-dino_bsp_r2_q24_s3.csv,table of fits (CSV),161428,2026-11-20 17:31:55,0,ok
+prod/parts/fits/rad-dino_bsp_r2_q24_s4.csv,table of fits (CSV),161079,2026-11-20 17:41:19,0,ok
+prod/parts/fits/rad-dino_bsp_r2_q24_s5.csv,table of fits (CSV),161824,2026-11-20 17:56:25,0,ok
+prod/parts/fits/rad-dino_bsp_r2_q24_s6.csv,table of fits (CSV),161591,2026-11-20 17:58:25,0,ok
+prod/parts/fits/rad-dino_bsp_r2_q24_s7.csv,table of fits (CSV),161851,2026-11-20 18:03:58,0,ok
+prod/parts/fits_qx/medsiglip-448-v2_bsp_r2_q20_s0.csv,table of fits (CSV),13568,2026-11-20 15:01:50,0,ok
+prod/parts/fits_qx/medsiglip-448-v2_bsp_r2_q20_s1.csv,table of fits (CSV),13626,2026-11-20 15:31:45,0,ok
+prod/parts/fits_qx/medsiglip-448-v2_bsp_r2_q20_s10.csv,table of fits (CSV),13689,2026-11-20 18:18:01,1,ok
+prod/parts/fits_qx/medsiglip-448-v2_bsp_r2_q20_s11.csv,table of fits (CSV),13778,2026-11-20 18:22:52,1,ok
+prod/parts/fits_qx/medsiglip-448-v2_bsp_r2_q20_s2.csv,table of fits (CSV),13758,2026-11-20 15:40:05,0,ok
+prod/parts/fits_qx/medsiglip-448-v2_bsp_r2_q20_s3.csv,table of fits (CSV),13436,2026-11-20 15:32:08,0,ok
+prod/parts/fits_qx/medsiglip-448-v2_bsp_r2_q20_s4.csv,table of fits (CSV),13655,2026-11-20 15:49:02,0,ok
+prod/parts/fits_qx/medsiglip-448-v2_bsp_r2_q20_s5.csv,table of fits (CSV),13740,2026-11-20 15:53:57,0,ok
+prod/parts/fits_qx/medsiglip-448-v2_bsp_r2_q20_s6.csv,table of fits (CSV),13467,2026-11-20 16:02:51,0,ok
+prod/parts/fits_qx/medsiglip-448-v2_bsp_r2_q20_s7.csv,table of fits (CSV),13680,2026-11-20 16:05:21,0,ok
+prod/parts/fits_qx/medsiglip-448-v2_bsp_r2_q20_s8.csv,table of fits (CSV),13694,2026-11-20 16:11:27,0,ok
+prod/parts/fits_qx/medsiglip-448-v2_bsp_r2_q20_s9.csv,table of fits (CSV),13721,2026-11-20 18:13:15,0,ok
+prod/parts/fits_qx/medsiglip-448-v2_bsp_r2_q24_s0.csv,table of fits (CSV),13683,2026-11-20 16:28:54,0,ok
+prod/parts/fits_qx/medsiglip-448-v2_bsp_r2_q24_s1.csv,table of fits (CSV),13669,2026-11-20 17:09:35,0,ok
+prod/parts/fits_qx/medsiglip-448-v2_bsp_r2_q24_s2.csv,table of fits (CSV),13690,2026-11-20 17:13:10,0,ok
+prod/parts/fits_qx/medsiglip-448-v2_bsp_r2_q24_s3.csv,table of fits (CSV),13754,2026-11-20 17:23:52,0,ok
+prod/parts/fits_qx/medsiglip-448-v2_bsp_r2_q24_s4.csv,table of fits (CSV),13538,2026-11-20 17:35:01,0,ok
+prod/parts/fits_qx/medsiglip-448-v2_bsp_r2_q24_s5.csv,table of fits (CSV),13650,2026-11-20 17:41:38,0,ok
+prod/parts/fits_qx/medsiglip-448-v2_bsp_r2_q24_s6.csv,table of fits (CSV),13670,2026-11-20 17:49:31,0,ok
+prod/parts/fits_qx/medsiglip-448-v2_bsp_r2_q24_s7.csv,table of fits (CSV),13432,2026-11-20 17:59:12,0,ok
+prod/parts/fits_qx/medsiglip-448-v2_bsp_r2_q24_s8.csv,table of fits (CSV),13589,2026-11-20 18:06:08,0,ok
+prod/parts/fits_qx/rad-dino_bsp_r2_q20_s0.csv,table of fits (CSV),13678,2026-11-20 15:25:59,0,ok
+prod/parts/fits_qx/rad-dino_bsp_r2_q20_s1.csv,table of fits (CSV),13708,2026-11-20 15:35:36,0,ok
+prod/parts/fits_qx/rad-dino_bsp_r2_q20_s10.csv,table of fits (CSV),13649,2026-11-20 18:21:01,1,ok
+prod/parts/fits_qx/rad-dino_bsp_r2_q20_s11.csv,table of fits (CSV),13709,2026-11-20 18:25:35,1,ok
+prod/parts/fits_qx/rad-dino_bsp_r2_q20_s2.csv,table of fits (CSV),13456,2026-11-20 17:02:50,0,ok
+prod/parts/fits_qx/rad-dino_bsp_r2_q20_s3.csv,table of fits (CSV),13696,2026-11-20 15:46:24,0,ok
+prod/parts/fits_qx/rad-dino_bsp_r2_q20_s4.csv,table of fits (CSV),13773,2026-11-20 15:55:56,0,ok
+prod/parts/fits_qx/rad-dino_bsp_r2_q20_s5.csv,table of fits (CSV),13644,2026-11-20 15:57:36,0,ok
+prod/parts/fits_qx/rad-dino_bsp_r2_q20_s6.csv,table of fits (CSV),13619,2026-11-20 18:07:33,0,ok
+prod/parts/fits_qx/rad-dino_bsp_r2_q20_s7.csv,table of fits (CSV),13659,2026-11-20 16:08:11,0,ok
+prod/parts/fits_qx/rad-dino_bsp_r2_q20_s8.csv,table of fits (CSV),13436,2026-11-20 16:30:35,0,ok
+prod/parts/fits_qx/rad-dino_bsp_r2_q20_s9.csv,table of fits (CSV),13777,2026-11-20 18:16:01,1,ok
+prod/parts/fits_qx/rad-dino_bsp_r2_q24_s0.csv,table of fits (CSV),13669,2026-11-20 16:34:16,0,ok
+prod/parts/fits_qx/rad-dino_bsp_r2_q24_s1.csv,table of fits (CSV),13698,2026-11-20 16:47:30,0,ok
+prod/parts/fits_qx/rad-dino_bsp_r2_q24_s2.csv,table of fits (CSV),13503,2026-11-20 16:54:25,0,ok
+prod/parts/fits_qx/rad-dino_bsp_r2_q24_s3.csv,table of fits (CSV),13670,2026-11-20 17:29:39,0,ok
+prod/parts/fits_qx/rad-dino_bsp_r2_q24_s4.csv,table of fits (CSV),13683,2026-11-20 17:39:26,0,ok
+prod/parts/fits_qx/rad-dino_bsp_r2_q24_s5.csv,table of fits (CSV),13610,2026-11-20 17:46:58,0,ok
+prod/parts/fits_qx/rad-dino_bsp_r2_q24_s6.csv,table of fits (CSV),13419,2026-11-20 17:55:07,0,ok
+prod/parts/fits_qx/rad-dino_bsp_r2_q24_s7.csv,table of fits (CSV),13642,2026-11-20 18:03:27,0,ok
+prod/work/medsiglip-448-v2_bsp_r2_q20_s0.npz,features and labels,367458,2026-11-20 15:01:28,0,ok
+prod/work/medsiglip-448-v2_bsp_r2_q20_s1.npz,features and labels,367114,2026-11-20 15:31:29,0,ok
+prod/work/medsiglip-448-v2_bsp_r2_q20_s10.npz,features and labels,367466,2026-11-20 18:14:40,0,ok
+prod/work/medsiglip-448-v2_bsp_r2_q20_s11.npz,features and labels,367486,2026-11-20 18:20:37,1,ok
+prod/work/medsiglip-448-v2_bsp_r2_q20_s12.npz,features and labels,367466,2026-11-20 18:18:36,1,ok
+prod/work/medsiglip-448-v2_bsp_r2_q20_s13.npz,features and labels,367302,2026-11-20 18:21:15,1,ok
+prod/work/medsiglip-448-v2_bsp_r2_q20_s15.npz,features and labels,367470,2026-11-20 18:26:46,1,ok
+prod/work/medsiglip-448-v2_bsp_r2_q20_s2.npz,features and labels,367630,2026-11-20 15:35:25,0,ok
+prod/work/medsiglip-448-v2_bsp_r2_q20_s3.npz,features and labels,367458,2026-11-20 15:31:19,0,ok
+prod/work/medsiglip-448-v2_bsp_r2_q20_s4.npz,features and labels,367538,2026-11-20 15:41:24,0,ok
+prod/work/medsiglip-448-v2_bsp_r2_q20_s5.npz,features and labels,367274,2026-11-20 15:53:25,0,ok
+prod/work/medsiglip-448-v2_bsp_r2_q20_s6.npz,features and labels,367478,2026-11-20 15:54:40,0,ok
+prod/work/medsiglip-448-v2_bsp_r2_q20_s7.npz,features and labels,367478,2026-11-20 15:55:44,0,ok
+prod/work/medsiglip-448-v2_bsp_r2_q20_s8.npz,features and labels,367630,2026-11-20 15:55:41,0,ok
+prod/work/medsiglip-448-v2_bsp_r2_q20_s9.npz,features and labels,367306,2026-11-20 18:11:41,0,ok
+prod/work/medsiglip-448-v2_bsp_r2_q24_s0.npz,features and labels,435518,2026-11-20 16:26:28,0,ok
+prod/work/medsiglip-448-v2_bsp_r2_q24_s1.npz,features and labels,435054,2026-11-20 16:57:54,0,ok
+prod/work/medsiglip-448-v2_bsp_r2_q24_s10.npz,features and labels,435446,2026-11-20 17:28:09,0,ok
+prod/work/medsiglip-448-v2_bsp_r2_q24_s11.npz,features and labels,435466,2026-11-20 17:28:35,0,ok
+prod/work/medsiglip-448-v2_bsp_r2_q24_s12.npz,features and labels,435450,2026-11-20 17:32:00,0,ok
+prod/work/medsiglip-448-v2_bsp_r2_q24_s13.npz,features and labels,435230,2026-11-20 17:37:32,0,ok
+prod/work/medsiglip-448-v2_bsp_r2_q24_s14.npz,features and labels,435426,2026-11-20 17:40:21,0,ok
+prod/work/medsiglip-448-v2_bsp_r2_q24_s15.npz,features and labels,435446,2026-11-20 17:42:32,0,ok
+prod/work/medsiglip-448-v2_bsp_r2_q24_s16.npz,features and labels,435658,2026-11-20 17:43:59,0,ok
+prod/work/medsiglip-448-v2_bsp_r2_q24_s17.npz,features and labels,435658,2026-11-20 17:46:56,0,ok
+prod/work/medsiglip-448-v2_bsp_r2_q24_s18.npz,features and labels,435250,2026-11-20 17:49:05,0,ok
+prod/work/medsiglip-448-v2_bsp_r2_q24_s19.npz,features and labels,435454,2026-11-20 17:52:20,0,ok
+prod/work/medsiglip-448-v2_bsp_r2_q24_s2.npz,features and labels,435642,2026-11-20 16:58:33,0,ok
+prod/work/medsiglip-448-v2_bsp_r2_q24_s3.npz,features and labels,435510,2026-11-20 16:45:26,0,ok
+prod/work/medsiglip-448-v2_bsp_r2_q24_s4.npz,features and labels,435462,2026-11-20 17:01:07,0,ok
+prod/work/medsiglip-448-v2_bsp_r2_q24_s5.npz,features and labels,435242,2026-11-20 17:04:14,0,ok
+prod/work/medsiglip-448-v2_bsp_r2_q24_s6.npz,features and labels,435422,2026-11-20 17:07:24,0,ok
+prod/work/medsiglip-448-v2_bsp_r2_q24_s7.npz,features and labels,435442,2026-11-20 17:17:20,0,ok
+prod/work/medsiglip-448-v2_bsp_r2_q24_s8.npz,features and labels,435634,2026-11-20 17:20:57,0,ok
+prod/work/medsiglip-448-v2_bsp_r2_q24_s9.npz,features and labels,435242,2026-11-20 17:24:29,0,ok
+prod/work/rad-dino_bsp_r2_q20_s0.npz,features and labels,367254,2026-11-20 15:01:43,0,ok
+prod/work/rad-dino_bsp_r2_q20_s1.npz,features and labels,367078,2026-11-20 15:31:37,0,ok
+prod/work/rad-dino_bsp_r2_q20_s10.npz,features and labels,367446,2026-11-20 18:15:51,1,ok
+prod/work/rad-dino_bsp_r2_q20_s11.npz,features and labels,367418,2026-11-20 18:17:38,1,ok
+prod/work/rad-dino_bsp_r2_q20_s12.npz,features and labels,367434,2026-11-20 18:20:41,1,ok
+prod/work/rad-dino_bsp_r2_q20_s14.npz,features and labels,367254,2026-11-20 18:24:02,1,ok
+prod/work/rad-dino_bsp_r2_q20_s2.npz,features and labels,367762,2026-11-20 17:00:42,0,ok
+prod/work/rad-dino_bsp_r2_q20_s3.npz,features and labels,367418,2026-11-20 15:32:22,0,ok
+prod/work/rad-dino_bsp_r2_q20_s4.npz,features and labels,367982,2026-11-20 15:55:48,0,ok
+prod/work/rad-dino_bsp_r2_q20_s5.npz,features and labels,367250,2026-11-20 15:53:49,0,ok
+prod/work/rad-dino_bsp_r2_q20_s6.npz,features and labels,367498,2026-11-20 18:07:18,0,ok
+prod/work/rad-dino_bsp_r2_q20_s7.npz,features and labels,367426,2026-11-20 15:56:04,0,ok
+prod/work/rad-dino_bsp_r2_q20_s8.npz,features and labels,367590,2026-11-20 16:30:20,0,ok
+prod/work/rad-dino_bsp_r2_q20_s9.npz,features and labels,367090,2026-11-20 18:14:17,0,ok
+prod/work/rad-dino_bsp_r2_q24_s0.npz,features and labels,435218,2026-11-20 16:33:02,0,ok
+prod/work/rad-dino_bsp_r2_q24_s1.npz,features and labels,435066,2026-11-20 16:39:02,0,ok
+prod/work/rad-dino_bsp_r2_q24_s10.npz,features and labels,435402,2026-11-20 17:35:14,0,ok
+prod/work/rad-dino_bsp_r2_q24_s11.npz,features and labels,435354,2026-11-20 17:36:59,0,ok
+prod/work/rad-dino_bsp_r2_q24_s12.npz,features and labels,435398,2026-11-20 17:36:32,0,ok
+prod/work/rad-dino_bsp_r2_q24_s13.npz,features and labels,435190,2026-11-20 17:59:22,0,ok
+prod/work/rad-dino_bsp_r2_q24_s14.npz,features and labels,435210,2026-11-20 17:40:47,0,ok
+prod/work/rad-dino_bsp_r2_q24_s15.npz,features and labels,435146,2026-11-20 17:43:40,0,ok
+prod/work/rad-dino_bsp_r2_q24_s16.npz,features and labels,435594,2026-11-20 17:45:50,0,ok
+prod/work/rad-dino_bsp_r2_q24_s17.npz,features and labels,435666,2026-11-20 18:00:18,0,ok
+prod/work/rad-dino_bsp_r2_q24_s18.npz,features and labels,435206,2026-11-20 18:02:23,0,ok
+prod/work/rad-dino_bsp_r2_q24_s19.npz,features and labels,435466,2026-11-20 18:03:17,0,ok
+prod/work/rad-dino_bsp_r2_q24_s2.npz,features and labels,435594,2026-11-20 16:42:14,0,ok
+prod/work/rad-dino_bsp_r2_q24_s3.npz,features and labels,435394,2026-11-20 16:48:35,0,ok
+prod/work/rad-dino_bsp_r2_q24_s4.npz,features and labels,435406,2026-11-20 17:02:09,0,ok
+prod/work/rad-dino_bsp_r2_q24_s5.npz,features and labels,435262,2026-11-20 17:05:40,0,ok
+prod/work/rad-dino_bsp_r2_q24_s6.npz,features and labels,435466,2026-11-20 17:09:26,0,ok
+prod/work/rad-dino_bsp_r2_q24_s7.npz,features and labels,435394,2026-11-20 17:19:17,0,ok
+prod/work/rad-dino_bsp_r2_q24_s8.npz,features and labels,435598,2026-11-20 17:25:05,0,ok
+prod/work/rad-dino_bsp_r2_q24_s9.npz,features and labels,435074,2026-11-20 17:25:15,0,ok
+smoke/claims/rad-dino_bsp_r2_q16_s10__mlp_pca.old.29807669_20.1795210605/owner,other,11,2026-11-20 15:24:23,0,ok
+smoke/kernels/medsiglip-448-v2_bsp_r2_q16_s0_Kq.npy,kernel,36431776,2026-11-20 12:39:27,0,ok
+smoke/kernels/medsiglip-448-v2_bsp_r2_q16_s10_Kq.npy,kernel,36431776,2026-11-20 12:45:28,0,ok
+smoke/kernels/rad-dino_bsp_r2_q16_s0_Kq.npy,kernel,36397640,2026-11-20 12:39:26,0,ok
+smoke/kernels/rad-dino_bsp_r2_q16_s10_Kq.npy,kernel,36431776,2026-11-20 12:45:26,0,ok
+smoke/logs/items/medsiglip-448-v2_bsp_r2_q16_s0__cmp_full.log,log,233,2026-11-20 13:50:17,0,ok
+smoke/logs/items/medsiglip-448-v2_bsp_r2_q16_s0__cmp_pca.log,log,230,2026-11-20 13:02:06,0,ok
+smoke/logs/items/medsiglip-448-v2_bsp_r2_q16_s0__mlp_full.log,log,413,2026-11-20 13:34:41,0,ok
+smoke/logs/items/medsiglip-448-v2_bsp_r2_q16_s0__mlp_pca.log,log,2163,2026-11-20 16:29:02,0,ok
+smoke/logs/items/medsiglip-448-v2_bsp_r2_q16_s0__mlpcheck.log,log,826,2026-11-20 13:53:45,0,ok
+smoke/logs/items/medsiglip-448-v2_bsp_r2_q16_s0__mlpcheck_full.log,log,1147,2026-11-20 14:50:44,0,ok
+smoke/logs/items/medsiglip-448-v2_bsp_r2_q16_s0__orig.log,log,225,2026-11-20 13:01:11,0,ok
+smoke/logs/items/medsiglip-448-v2_bsp_r2_q16_s0__qx.log,log,218,2026-11-20 12:58:01,0,ok
+smoke/logs/items/medsiglip-448-v2_bsp_r2_q16_s0__svm.log,log,222,2026-11-20 13:11:05,0,ok
+smoke/logs/items/medsiglip-448-v2_bsp_r2_q16_s0__wg2x.log,log,224,2026-11-20 12:59:24,0,ok
+smoke/logs/items/medsiglip-448-v2_bsp_r2_q16_s10__cmp_full.log,log,235,2026-11-20 14:29:26,0,ok
+smoke/logs/items/medsiglip-448-v2_bsp_r2_q16_s10__cmp_pca.log,log,232,2026-11-20 14:12:21,0,ok
+smoke/logs/items/medsiglip-448-v2_bsp_r2_q16_s10__mlp_full.log,log,1076,2026-11-20 14:24:58,0,ok
+smoke/logs/items/medsiglip-448-v2_bsp_r2_q16_s10__mlp_pca.log,log,1972,2026-11-20 16:58:43,0,ok
+smoke/logs/items/medsiglip-448-v2_bsp_r2_q16_s10__mlpcheck.log,log,987,2026-11-20 14:40:11,0,ok
+smoke/logs/items/medsiglip-448-v2_bsp_r2_q16_s10__mlpcheck_full.log,log,1156,2026-11-20 15:55:38,0,ok
+smoke/logs/items/medsiglip-448-v2_bsp_r2_q16_s10__orig.log,log,333,2026-11-20 14:11:24,0,ok
+smoke/logs/items/medsiglip-448-v2_bsp_r2_q16_s10__qx.log,log,220,2026-11-20 14:07:37,0,ok
+smoke/logs/items/medsiglip-448-v2_bsp_r2_q16_s10__svm.log,log,390,2026-11-20 14:09:31,0,ok
+smoke/logs/items/medsiglip-448-v2_bsp_r2_q16_s10__wg2x.log,log,226,2026-11-20 14:08:58,0,ok
+smoke/logs/items/rad-dino_bsp_r2_q16_s0__cmp_full.log,log,380,2026-11-20 14:23:12,0,ok
+smoke/logs/items/rad-dino_bsp_r2_q16_s0__cmp_pca.log,log,214,2026-11-20 13:14:28,0,ok
+smoke/logs/items/rad-dino_bsp_r2_q16_s0__mlp_full.log,log,397,2026-11-20 13:32:50,0,ok
+smoke/logs/items/rad-dino_bsp_r2_q16_s0__mlp_pca.log,log,2113,2026-11-20 17:21:51,0,ok
+smoke/logs/items/rad-dino_bsp_r2_q16_s0__mlpcheck.log,log,955,2026-11-20 14:34:56,0,ok
+smoke/logs/items/rad-dino_bsp_r2_q16_s0__mlpcheck_full.log,log,1119,2026-11-20 14:54:06,0,ok
+smoke/logs/items/rad-dino_bsp_r2_q16_s0__orig.log,log,208,2026-11-20 13:13:33,0,ok
+smoke/logs/items/rad-dino_bsp_r2_q16_s0__qx.log,log,202,2026-11-20 13:11:11,0,ok
+smoke/logs/items/rad-dino_bsp_r2_q16_s0__svm.log,log,520,2026-11-20 14:15:34,0,ok
+smoke/logs/items/rad-dino_bsp_r2_q16_s0__wg2x.log,log,208,2026-11-20 13:12:04,0,ok
+smoke/logs/items/rad-dino_bsp_r2_q16_s10__cmp_full.log,log,219,2026-11-20 14:29:21,0,ok
+smoke/logs/items/rad-dino_bsp_r2_q16_s10__cmp_pca.log,log,216,2026-11-20 14:12:28,0,ok
+smoke/logs/items/rad-dino_bsp_r2_q16_s10__mlp_full.log,log,1042,2026-11-20 14:21:44,0,ok
+smoke/logs/items/rad-dino_bsp_r2_q16_s10__mlp_pca.log,log,2908,2026-11-20 18:25:21,1,ok
+smoke/logs/items/rad-dino_bsp_r2_q16_s10__mlpcheck.log,log,964,2026-11-20 14:40:58,0,ok
+smoke/logs/items/rad-dino_bsp_r2_q16_s10__mlpcheck_full.log,log,1206,2026-11-20 15:47:32,0,ok
+smoke/logs/items/rad-dino_bsp_r2_q16_s10__orig.log,log,210,2026-11-20 14:11:21,0,ok
+smoke/logs/items/rad-dino_bsp_r2_q16_s10__qx.log,log,204,2026-11-20 14:07:42,0,ok
+smoke/logs/items/rad-dino_bsp_r2_q16_s10__svm.log,log,208,2026-11-20 14:07:28,0,ok
+smoke/logs/items/rad-dino_bsp_r2_q16_s10__wg2x.log,log,210,2026-11-20 14:09:48,0,ok
+smoke/parts/arms/medsiglip-448-v2_bsp_r2_q16_s0__cmp_full.json,part file (JSON),1992,2026-11-20 13:50:17,0,ok
+smoke/parts/arms/medsiglip-448-v2_bsp_r2_q16_s0__cmp_pca.json,part file (JSON),2766,2026-11-20 13:02:05,0,ok
+smoke/parts/arms/medsiglip-448-v2_bsp_r2_q16_s0__mlp_full.json,part file (JSON),1175,2026-11-20 13:34:40,0,ok
+smoke/parts/arms/medsiglip-448-v2_bsp_r2_q16_s0__mlp_pca.json,part file (JSON),1385,2026-11-20 16:29:01,0,ok
+smoke/parts/arms/medsiglip-448-v2_bsp_r2_q16_s0__mlpcheck.json,part file (JSON),682,2026-11-20 13:53:45,0,ok
+smoke/parts/arms/medsiglip-448-v2_bsp_r2_q16_s0__mlpcheck_full.json,part file (JSON),690,2026-11-20 14:50:44,0,ok
+smoke/parts/arms/medsiglip-448-v2_bsp_r2_q16_s0__orig.json,part file (JSON),2700,2026-11-20 13:01:10,0,ok
+smoke/parts/arms/medsiglip-448-v2_bsp_r2_q16_s0__qx.json,part file (JSON),2662,2026-11-20 12:58:01,0,ok
+smoke/parts/arms/medsiglip-448-v2_bsp_r2_q16_s0__svm.json,part file (JSON),5528,2026-11-20 13:11:05,0,ok
+smoke/parts/arms/medsiglip-448-v2_bsp_r2_q16_s0__wg2x.json,part file (JSON),6970,2026-11-20 12:59:24,0,ok
+smoke/parts/arms/medsiglip-448-v2_bsp_r2_q16_s10__cmp_full.json,part file (JSON),1990,2026-11-20 14:29:26,0,ok
+smoke/parts/arms/medsiglip-448-v2_bsp_r2_q16_s10__cmp_pca.json,part file (JSON),2768,2026-11-20 14:12:21,0,ok
+smoke/parts/arms/medsiglip-448-v2_bsp_r2_q16_s10__mlp_full.json,part file (JSON),1176,2026-11-20 14:24:58,0,ok
+smoke/parts/arms/medsiglip-448-v2_bsp_r2_q16_s10__mlp_pca.json,part file (JSON),1384,2026-11-20 16:58:42,0,ok
+smoke/parts/arms/medsiglip-448-v2_bsp_r2_q16_s10__mlpcheck.json,part file (JSON),690,2026-11-20 14:40:11,0,ok
+smoke/parts/arms/medsiglip-448-v2_bsp_r2_q16_s10__mlpcheck_full.json,part file (JSON),683,2026-11-20 15:55:37,0,ok
+smoke/parts/arms/medsiglip-448-v2_bsp_r2_q16_s10__orig.json,part file (JSON),2649,2026-11-20 14:11:21,0,ok
+smoke/parts/arms/medsiglip-448-v2_bsp_r2_q16_s10__qx.json,part file (JSON),2687,2026-11-20 14:07:37,0,ok
+smoke/parts/arms/medsiglip-448-v2_bsp_r2_q16_s10__svm.json,part file (JSON),5530,2026-11-20 14:09:31,0,ok
+smoke/parts/arms/medsiglip-448-v2_bsp_r2_q16_s10__wg2x.json,part file (JSON),6955,2026-11-20 14:08:58,0,ok
+smoke/parts/arms/rad-dino_bsp_r2_q16_s0__cmp_full.json,part file (JSON),1983,2026-11-20 14:23:12,0,ok
+smoke/parts/arms/rad-dino_bsp_r2_q16_s0__cmp_pca.json,part file (JSON),2757,2026-11-20 13:14:28,0,ok
+smoke/parts/arms/rad-dino_bsp_r2_q16_s0__mlp_full.json,part file (JSON),1166,2026-11-20 13:32:50,0,ok
+smoke/parts/arms/rad-dino_bsp_r2_q16_s0__mlp_pca.json,part file (JSON),1368,2026-11-20 17:21:51,0,ok
+smoke/parts/arms/rad-dino_bsp_r2_q16_s0__mlpcheck.json,part file (JSON),679,2026-11-20 14:34:56,0,ok
+smoke/parts/arms/rad-dino_bsp_r2_q16_s0__mlpcheck_full.json,part file (JSON),682,2026-11-20 14:54:06,0,ok
+smoke/parts/arms/rad-dino_bsp_r2_q16_s0__mlpcheck_v2.json,part file (JSON),674,2026-11-20 17:20:06,0,ok
+smoke/parts/arms/rad-dino_bsp_r2_q16_s0__orig.json,part file (JSON),2661,2026-11-20 13:13:33,0,ok
+smoke/parts/arms/rad-dino_bsp_r2_q16_s0__qx.json,part file (JSON),2672,2026-11-20 13:11:11,0,ok
+smoke/parts/arms/rad-dino_bsp_r2_q16_s0__svm.json,part file (JSON),5540,2026-11-20 14:15:34,0,ok
+smoke/parts/arms/rad-dino_bsp_r2_q16_s0__wg2x.json,part file (JSON),7022,2026-11-20 13:12:04,0,ok
+smoke/parts/arms/rad-dino_bsp_r2_q16_s10__cmp_full.json,part file (JSON),1961,2026-11-20 14:29:21,0,ok
+smoke/parts/arms/rad-dino_bsp_r2_q16_s10__cmp_pca.json,part file (JSON),2780,2026-11-20 14:12:28,0,ok
+smoke/parts/arms/rad-dino_bsp_r2_q16_s10__mlp_full.json,part file (JSON),1147,2026-11-20 14:21:44,0,ok
+smoke/parts/arms/rad-dino_bsp_r2_q16_s10__mlp_pca.json,part file (JSON),1374,2026-11-20 17:22:53,0,ok
+smoke/parts/arms/rad-dino_bsp_r2_q16_s10__mlpcheck.json,part file (JSON),682,2026-11-20 14:40:58,0,ok
+smoke/parts/arms/rad-dino_bsp_r2_q16_s10__mlpcheck_full.json,part file (JSON),675,2026-11-20 15:47:32,0,ok
+smoke/parts/arms/rad-dino_bsp_r2_q16_s10__orig.json,part file (JSON),2701,2026-11-20 14:11:21,0,ok
+smoke/parts/arms/rad-dino_bsp_r2_q16_s10__qx.json,part file (JSON),2666,2026-11-20 14:07:41,0,ok
+smoke/parts/arms/rad-dino_bsp_r2_q16_s10__svm.json,part file (JSON),5513,2026-11-20 14:07:28,0,ok
+smoke/parts/arms/rad-dino_bsp_r2_q16_s10__wg2x.json,part file (JSON),7033,2026-11-20 14:09:48,0,ok
+smoke/parts/build/medsiglip-448-v2_bsp_r2_q16_s0.json,part file (JSON),2800,2026-11-20 12:39:27,0,ok
+smoke/parts/build/medsiglip-448-v2_bsp_r2_q16_s10.json,part file (JSON),2802,2026-11-20 12:45:28,0,ok
+smoke/parts/build/rad-dino_bsp_r2_q16_s0.json,part file (JSON),2772,2026-11-20 12:39:27,0,ok
+smoke/parts/build/rad-dino_bsp_r2_q16_s10.json,part file (JSON),2791,2026-11-20 12:45:26,0,ok
+smoke/parts/cv/medsiglip-448-v2_bsp_r2_q16_s0_full.csv,table of fits (CSV),105601,2026-11-20 13:34:37,0,ok
+smoke/parts/cv/medsiglip-448-v2_bsp_r2_q16_s0_pca.csv,table of fits (CSV),331658,2026-11-20 16:28:45,0,ok
+smoke/parts/cv/medsiglip-448-v2_bsp_r2_q16_s10_full.csv,table of fits (CSV),105538,2026-11-20 14:24:48,0,ok
+smoke/parts/cv/medsiglip-448-v2_bsp_r2_q16_s10_pca.csv,table of fits (CSV),334221,2026-11-20 16:58:35,0,ok
+smoke/parts/cv/rad-dino_bsp_r2_q16_s0_full.csv,table of fits (CSV),105476,2026-11-20 13:32:43,0,ok
+smoke/parts/cv/rad-dino_bsp_r2_q16_s0_pca.csv,table of fits (CSV),335432,2026-11-20 17:21:47,0,ok
+smoke/parts/cv/rad-dino_bsp_r2_q16_s10_full.csv,table of fits (CSV),105658,2026-11-20 14:21:39,0,ok
+smoke/parts/cv/rad-dino_bsp_r2_q16_s10_pca.csv,table of fits (CSV),299548,2026-11-20 18:25:05,1,ok
+smoke/parts/fits/medsiglip-448-v2_bsp_r2_q16_s0.csv,table of fits (CSV),159173,2026-11-20 13:11:05,0,ok
+smoke/parts/fits/medsiglip-448-v2_bsp_r2_q16_s10.csv,table of fits (CSV),161727,2026-11-20 14:09:31,0,ok
+smoke/parts/fits/rad-dino_bsp_r2_q16_s0.csv,table of fits (CSV),161902,2026-11-20 14:15:34,0,ok
+smoke/parts/fits/rad-dino_bsp_r2_q16_s10.csv,table of fits (CSV),159133,2026-11-20 14:07:28,0,ok
+smoke/parts/fits_qx/medsiglip-448-v2_bsp_r2_q16_s0.csv,table of fits (CSV),13503,2026-11-20 12:58:01,0,ok
+smoke/parts/fits_qx/medsiglip-448-v2_bsp_r2_q16_s10.csv,table of fits (CSV),13617,2026-11-20 14:07:37,0,ok
+smoke/parts/fits_qx/rad-dino_bsp_r2_q16_s0.csv,table of fits (CSV),13760,2026-11-20 13:11:11,0,ok
+smoke/parts/fits_qx/rad-dino_bsp_r2_q16_s10.csv,table of fits (CSV),13612,2026-11-20 14:07:41,0,ok
+smoke/work/medsiglip-448-v2_bsp_r2_q16_s0.npz,features and labels,301826,2026-11-20 12:39:27,0,ok
+smoke/work/medsiglip-448-v2_bsp_r2_q16_s10.npz,features and labels,301834,2026-11-20 12:45:28,0,ok
+smoke/work/rad-dino_bsp_r2_q16_s0.npz,features and labels,301578,2026-11-20 12:39:27,0,ok
+smoke/work/rad-dino_bsp_r2_q16_s10.npz,features and labels,301790,2026-11-20 12:45:26,0,ok
+gate/bond_medsiglip-448-v2_q16_s0.json,part file (JSON),826,2026-11-20 12:37:10,0,ok
+gate/bond_medsiglip-448-v2_q20_s0.json,part file (JSON),826,2026-11-20 12:37:13,0,ok
+gate/bond_medsiglip-448-v2_q24_s0.json,part file (JSON),824,2026-11-20 12:58:01,0,ok
+gate/bond_medsiglip-448-v2_q28_s0_full.json,part file (JSON),1135,2026-11-20 12:52:57,0,ok
+gate/bond_medsiglip-448-v2_q32_s0_full.json,part file (JSON),1139,2026-11-20 12:57:57,0,ok
+gate/bond_rad-dino_q16_s0.json,part file (JSON),818,2026-11-20 12:47:40,0,ok
+gate/bond_rad-dino_q20_s0.json,part file (JSON),817,2026-11-20 12:47:43,0,ok
+gate/bond_rad-dino_q24_s0.json,part file (JSON),817,2026-11-20 12:58:47,0,ok
+gate/bond_rad-dino_q28_s0_full.json,part file (JSON),1127,2026-11-20 12:52:21,0,ok
+gate/bond_rad-dino_q32_s0_full.json,part file (JSON),1130,2026-11-20 12:58:44,0,ok
+gate/exact_medsiglip-448-v2_q16_s0_full.json,part file (JSON),1333,2026-11-20 12:37:06,0,ok
+gate/exact_medsiglip-448-v2_q20_s0_full.json,part file (JSON),1175,2026-11-20 12:39:31,0,ok
+gate/exact_medsiglip-448-v2_q24_s0.json,part file (JSON),878,2026-11-20 12:47:30,0,ok
+gate/exact_rad-dino_q16_s0_full.json,part file (JSON),1324,2026-11-20 12:47:37,0,ok
+gate/exact_rad-dino_q20_s0_full.json,part file (JSON),1170,2026-11-20 12:50:07,0,ok
+gate/exact_rad-dino_q24_s0.json,part file (JSON),872,2026-11-20 12:46:54,0,ok

@@ -1,0 +1,10 @@
+295c44c4b53f8b33ee1ba69ec948ff83  f1_run.py
+bfd8132b08e666964d746d41b0df3677  f1_report.py
+78f5d6a9482756d5965826138ffb1c89  f1_cpu.sbatch
+db388c928c80943d2bd817b04eb85248  partial_cells_F1.csv
+c0ecdd5e14f38c8932cbb4cbe4239ac5  regression_cells_F1.csv
+625c7efa98dbb40f3818e60f36879f21  race_counts_F1.csv
+f350857b49ec8d71f60600120b50ed6e  readings_F1.md
+860512c63ec0b1458912e4418b915370  tables_F1.md
+ad00eafc3cb5b878eb0311f3e881682a  ref_table_S9b_reused.csv
+d1150417b9d0e1d3355fae101ab15fa4  ref_contrasts_S9b_reused.csv

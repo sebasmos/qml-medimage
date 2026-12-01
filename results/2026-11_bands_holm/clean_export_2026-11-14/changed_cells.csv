@@ -1,0 +1,11 @@
+arm,family,model,q,quantum,delta_mean_tracked,delta_mean_clean,abs_change_delta,p_signflip_tracked,p_signflip_clean,verdict_raw_tracked,verdict_raw_clean,verdict_holm_tracked,verdict_holm_clean
+disc,B3,medsiglip-v2,10,qsvm_bal,-0.0113341305509828,-0.0096795704218464,0.0016545601291364006,0.04296875,0.0859375,behind,not separated,not separated,not separated
+disc,C-pca-oracle,medsiglip-v2,8,qsvm_bal,-0.0275686322433433,-0.0233634982136987,0.0042051340296445985,0.00390625,0.00390625,behind,behind,behind,behind
+disc,C-pca-oracle,medsiglip-v2,8,qsvm_bal_b0.25,-0.0266867618959619,-0.0224816278663173,0.004205134029644602,0.001953125,0.001953125,behind,behind,behind,behind
+disc,C-pca-oracle,rad-dino,8,qsvm_bal,-0.0052216896995968,-0.0101174048835078,0.004895715183911,0.50390625,0.19140625,not separated,not separated,not separated,not separated
+disc,C-pca-oracle,rad-dino,8,qsvm_bal_b0.25,-0.0149106354214049,-0.0198063506053159,0.004895715183910998,0.068359375,0.025390625,not separated,behind,not separated,not separated
+holdout,C-pca-oracle,medsiglip-v2,4,qsvm_bal_b0.25,-0.0103942992352447,-0.0108088744332234,0.00041457519797869977,0.0546875,0.0390625,not separated,behind,not separated,not separated
+holdout,C-pca-oracle,medsiglip-v2,16,qsvm_bal_b0.25,-0.0117705071007364,-0.0102348178838878,0.0015356892168485996,0.0390625,0.0859375,behind,not separated,not separated,not separated
+pooled20,C-pca,medsiglip-v2,16,qsvm_bal,-0.0103239431112324,-0.0126908791192379,0.002366936008005499,0.0741119384765625,0.0206012725830078,not separated,behind,not separated,not separated
+pooled20,C-pca-oracle,rad-dino,8,qsvm_bal,-0.0101118054061921,-0.0133966296751953,0.0032848242690031986,0.0501213073730468,0.010406494140625,not separated,behind,not separated,behind
+pooled20,C-pca-oracle,rad-dino,8,qsvm_bal_b0.25,-0.0112839659288963,-0.0147259052659826,0.0034419393370862996,0.0275306701660156,0.0048179626464843,behind,behind,not separated,behind

@@ -1,0 +1,4 @@
+gpu_type,node,q,n,gpus,n_runs,median_total_s,min_total_s,max_total_s,speedup_vs_same_node_1gpu_median,efficiency,spread_1gpu_max_over_min,threshold,rule,read_for_verdict,overall_4gpu_rule,overall_2gpu_rule
+smoke,node3504,8,12,1,3,0.4,0.4,1.7,1.00,1.000,3.900,,-,1,not decided,not decided
+smoke,node3504,8,12,2,3,0.6,0.6,0.6,0.76,0.381,3.900,1.8,not decided (1-GPU repeats differ by more than 15 percent),1,not decided,not decided
+smoke,node3504,8,12,4,3,0.7,0.6,0.7,0.65,0.162,3.900,3.6,not decided (1-GPU repeats differ by more than 15 percent),1,not decided,not decided

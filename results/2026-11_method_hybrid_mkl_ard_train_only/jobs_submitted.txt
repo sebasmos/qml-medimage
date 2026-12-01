@@ -1,0 +1,18 @@
+2026-11-28T16:40:06Z smoke job_id=30846987 script=mkl_ard_smoke.sbatch commit=46af2a5a
+2026-11-28T16:42:11Z prod_array job_id=30847164 script=mkl_ard_array.sbatch array=0-25%6 commit=46af2a5a
+2026-11-28T17:42:38Z tail_assist job_id=30851423 mode=l55 model=medsiglip-448-v2 q=8 seeds=10-19 reason=slow_node1332 commit=74788b3a
+2026-11-28T17:51:21Z shard_q12 job_id=30852645 mode=l57 model=medsiglip-448-v2 q=12 seeds=10-14 commit=74788b3a
+2026-11-28T17:51:21Z shard_q12 job_id=30852647 mode=l57 model=medsiglip-448-v2 q=12 seeds=15-19 commit=74788b3a
+2026-11-28T17:51:21Z shard_q12 job_id=30852648 mode=l57 model=rad-dino q=12 seeds=6-9 commit=74788b3a
+2026-11-28T17:51:22Z shard_q12 job_id=30852649 mode=l57 model=rad-dino q=12 seeds=10-14 commit=74788b3a
+2026-11-28T17:51:22Z shard_q12 job_id=30852650 mode=l57 model=rad-dino q=12 seeds=15-19 commit=74788b3a
+2026-11-28T17:51:22Z shard_q12 job_id=30852651 mode=l57b model=medsiglip-448-v2 q=12 seeds=6-9 commit=74788b3a
+2026-11-28T17:51:22Z shard_q12 job_id=30852652 mode=l57b model=medsiglip-448-v2 q=12 seeds=10-14 commit=74788b3a
+2026-11-28T17:51:22Z shard_q12 job_id=30852653 mode=l57b model=medsiglip-448-v2 q=12 seeds=15-19 commit=74788b3a
+2026-11-28T17:51:22Z shard_q12 job_id=30852654 mode=l57b model=rad-dino q=12 seeds=5-9 commit=74788b3a
+2026-11-28T17:51:22Z shard_q12 job_id=30852655 mode=l57b model=rad-dino q=12 seeds=10-14 commit=74788b3a
+2026-11-28T17:51:22Z shard_q12 job_id=30852656 mode=l57b model=rad-dino q=12 seeds=15-19 commit=74788b3a
+2026-11-28T18:04:26Z clean_export job_id=30853601 script=mkl_ard_clean_export.sbatch export_commit=74788b3a8b1d63dc0446e4f06be255c21f907b37 prod_nodes=node1314,node1323,node1326,node1332,node1333,node1378,node1389,node1392,node1398,node1402,node1403,node1408,node1410,node1412,node1413,node1414,node1702,node1703,node1803
+2026-11-28T18:13:44Z clean_export_retry job_id=30854127 script=mkl_ard_clean_export.sbatch export_commit=74677a77b9ddac904cc73afaf15b9a3a7a45b95c prod_nodes=node1314,node1323,node1326,node1332,node1333,node1378,node1389,node1392,node1398,node1402,node1403,node1408,node1410,node1412,node1413,node1414,node1702,node1703,node1803
+2026-11-28T18:33:57Z agg job_id=30855534 script=mkl_ard_agg.sbatch
+2026-11-28T19:15:06Z finalize job_id=30858392 export_commit=74677a77b9ddac904cc73afaf15b9a3a7a45b95c

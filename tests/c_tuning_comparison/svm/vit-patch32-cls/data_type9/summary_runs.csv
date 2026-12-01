@@ -1,0 +1,2 @@
+file,seed_from_filename,seed_used,samples_total,samples_train,samples_val,samples_test,status
+/orcd/pool/006/lceli_shared/DATASET/qml-mimic-cxr-embeddings/vit-base-patch32-224-embeddings/20-seeds/seed_0/data_type9_n2371_cls_embedding.parquet,0,0,2371,1896,237,237,OK

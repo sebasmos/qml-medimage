@@ -1,0 +1,6 @@
+2026-11-28T16:40:06Z smoke job_id=30846988 script=i55_57_to_smoke.sbatch commit=46af2a5a
+2026-11-28T16:42:13Z prod_array job_id=30847210 script=i55_57_to_array.sbatch array=0-11%4 commit=46af2a5a
+2026-11-28T16:42:13Z baselines job_id=30847211 script=i55_57_to_baselines.sbatch commit=46af2a5a
+2026-11-28T17:26:22Z clean_export job_id=30850313 script=i55_57_to_clean_export.sbatch export_commit=7e298689373354425293f1d3f3cd72af0e991980 prod_s0_nodes=node1408,node1462,node1703,node3313
+2026-11-28T18:24:56Z finalize job_id=30855012 export_commit=7e298689373354425293f1d3f3cd72af0e991980
+2026-11-28T18:32:01Z finalize_vec job_id=30855427 export_commit=7e298689373354425293f1d3f3cd72af0e991980

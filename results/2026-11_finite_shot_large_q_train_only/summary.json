@@ -1,0 +1,65 @@
+{
+ "complete": true,
+ "n_S_parts": 100,
+ "n_K_parts": 100,
+ "n_expected": 100,
+ "n_replicate_rows": 20300,
+ "dims": {
+  "rad-dino": 768,
+  "medsiglip-v2": 1152
+ },
+ "outcome_R1": "b",
+ "quoted_S_tol": {
+  "96": "16384",
+  "128": "4096",
+  "256": "16384",
+  "512": "4096",
+  "full": "4096"
+ },
+ "S_tol_by_encoder": {
+  "rad-dino": {
+   "96": "4096",
+   "128": "4096",
+   "256": "4096",
+   "512": "1024",
+   "full": "4096"
+  },
+  "medsiglip-v2": {
+   "96": "16384",
+   "128": "4096",
+   "256": "16384",
+   "512": "4096",
+   "full": "4096"
+  }
+ },
+ "delta_4096_min": -0.016423744489982794,
+ "delta_4096_max": 0.0009137962220078566,
+ "t90_4096_lowest": -0.028355295439457466,
+ "t90_4096_highest": 0.013020558983022968,
+ "n_cells_within_4096": 8,
+ "n_cells": 10,
+ "n_cells_mean_within_4096": 10,
+ "largest_abs_mean_4096": 0.016423744489982794,
+ "cells_interval_outside_4096": [
+  "MedSigLIP v2 q 96: -0.0164 [-0.0284, -0.0045]",
+  "MedSigLIP v2 q 256: -0.0100 [-0.0213, +0.0013]"
+ ],
+ "n_cells_within_1024": 1,
+ "delta_1024_min": -0.03437320003004925,
+ "delta_1024_max": -0.0097371762268812,
+ "behind_exact": 1,
+ "ahead_exact": 0,
+ "behind_psd_64": 10,
+ "behind_psd_256": 10,
+ "behind_psd_1024": 10,
+ "behind_psd_4096": 7,
+ "behind_psd_16384": 4,
+ "ahead_psd_64": 0,
+ "ahead_psd_256": 0,
+ "ahead_psd_1024": 0,
+ "ahead_psd_4096": 0,
+ "ahead_psd_16384": 0,
+ "S_half_geomean_min": 3.5621026156581537,
+ "S_half_geomean_max": 5.707119627575985,
+ "largest_S_auc_not_above_half": 0
+}

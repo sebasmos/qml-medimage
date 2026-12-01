@@ -1,0 +1,934 @@
+version,experiment,comparator_class,contrasts,families,contrasts_with_p,ahead_on_mean,behind_on_mean,equal_on_mean,no_mean_stored,ahead_raw_p_lt_0_05,behind_raw_p_lt_0_05,ahead_after_holm,behind_after_holm,ahead_after_holm_and_stored_holm,interval_above_0_no_p,interval_below_0_no_p
+V1 all stored contrasts,"MIMIC insurance, bands A and B","untuned, unweighted",242,10,242,215,23,4,0,197,11,43,0,43,0,0
+V1 all stored contrasts,"MIMIC insurance, bands A and B",untuned,363,15,363,96,267,0,0,5,153,0,32,0,0,0
+V1 all stored contrasts,"MIMIC insurance, bands A and B",tuned or matched classical,121,5,121,20,101,0,0,1,53,0,11,0,0,0
+V1 all stored contrasts,"MIMIC insurance, band C",best tuned classical set,72,12,72,7,65,0,0,2,48,0,38,0,0,0
+V1 all stored contrasts,"Encoder screen, insurance",untuned,142,2,142,57,85,0,0,5,14,0,0,0,0,0
+V1 all stored contrasts,"MIMIC, CheXpert finding labels",untuned,216,4,216,91,125,0,0,6,23,0,0,0,0,0
+V1 all stored contrasts,"MIMIC, CheXpert finding labels",tuned or matched classical,108,2,108,34,74,0,0,0,14,0,0,0,0,0
+V1 all stored contrasts,"MIMIC, comorbidity labels",untuned,108,4,108,53,55,0,0,4,4,0,0,0,0,0
+V1 all stored contrasts,"MIMIC, comorbidity labels",tuned or matched classical,54,2,54,20,34,0,0,1,1,0,0,0,0,0
+V1 all stored contrasts,"MIMIC, demographic labels (v1 folder)",untuned,60,2,60,30,30,0,0,0,0,0,0,0,0,0
+V1 all stored contrasts,"MIMIC insurance, tuned quantum (v1 folder)",tuned or matched classical,45,3,45,20,25,0,0,1,2,0,0,0,0,0
+V1 all stored contrasts,CheXpert insurance,"untuned, unweighted",68,4,68,31,37,0,0,7,7,0,0,0,0,0
+V1 all stored contrasts,CheXpert insurance,untuned,204,12,204,99,105,0,0,13,18,0,2,0,0,0
+V1 all stored contrasts,CheXpert insurance,tuned or matched classical,68,4,68,41,27,0,0,1,0,0,0,0,0,0
+V1 all stored contrasts,Ten public tabular datasets,untuned,192,12,192,96,92,4,0,24,41,7,23,7,0,0
+V1 all stored contrasts,Ten public tabular datasets,tuned or matched classical,96,6,96,31,61,4,0,1,25,0,14,0,0,0
+V1 all stored contrasts,MNIST and Fashion-MNIST,"untuned, unweighted",1440,36,1440,1096,321,23,0,745,50,101,6,101,0,0
+V1 all stored contrasts,MNIST and Fashion-MNIST,tuned or matched classical,960,24,960,205,734,21,0,9,320,0,41,0,0,0
+V1 all stored contrasts,MNIST and Fashion-MNIST,untuned,1440,36,1440,1093,333,14,0,738,54,94,5,94,0,0
+V1 all stored contrasts,"MNIST and Fashion-MNIST, larger N","untuned, unweighted",810,18,810,371,438,1,0,277,338,34,20,34,0,0
+V1 all stored contrasts,"MNIST and Fashion-MNIST, larger N",tuned or matched classical,540,12,540,55,482,3,0,4,373,0,27,0,0,0
+V1 all stored contrasts,"MNIST and Fashion-MNIST, larger N",untuned,810,18,810,374,435,1,0,271,335,35,21,35,0,0
+V1 all stored contrasts,"Hybrid study, main table",tuned or matched classical,366,61,366,194,172,0,0,40,41,21,33,0,0,0
+V1 all stored contrasts,"Hybrid study, main table",best tuned classical set,108,18,108,43,65,0,0,7,17,2,4,0,0,0
+V1 all stored contrasts,"Hybrid study, C1 planted-signal controls",untuned,72,4,72,37,35,0,0,29,27,26,25,26,0,0
+V1 all stored contrasts,"Hybrid study, C1 planted-signal controls",tuned or matched classical,180,10,180,159,21,0,0,91,0,79,0,75,0,0
+V1 all stored contrasts,"Hybrid study, C2 small training sets",tuned or matched classical,140,14,140,77,63,0,0,21,23,3,17,1,0,0
+V1 all stored contrasts,"Hybrid study, C2 small training sets",best tuned classical set,20,2,20,8,12,0,0,2,0,0,0,0,0,0
+V1 all stored contrasts,"Hybrid study, C2c small training sets, fresh draws",tuned or matched classical,24,2,24,12,12,0,0,4,3,1,0,1,0,0
+V1 all stored contrasts,"Hybrid study, C2c small training sets, fresh draws",untuned,12,1,12,12,0,0,0,6,0,3,0,3,0,0
+V1 all stored contrasts,"Hybrid study, C3 six finding labels at q 4 to 12",best tuned classical set,24,2,24,3,21,0,0,0,2,0,1,0,0,0
+V1 all stored contrasts,"Hybrid study, C3 six finding labels at q 4 to 12",tuned or matched classical,192,16,192,69,123,0,0,14,30,6,23,4,0,0
+V1 all stored contrasts,"Hybrid study, B02 six finding labels at q 64 to 256",best tuned classical set,12,1,12,6,6,0,0,0,2,0,0,0,0,0
+V1 all stored contrasts,"Hybrid study, B02 six finding labels at q 64 to 256",tuned or matched classical,60,5,60,34,26,0,0,14,7,4,0,3,0,0
+V1 all stored contrasts,"Hybrid study, B01b Fashion-MNIST 64 qubits",tuned or matched classical,8,8,8,5,3,0,0,3,2,3,2,3,0,0
+V1 all stored contrasts,"Hybrid study, L56b supervised (PLS) reduction",tuned or matched classical,36,6,0,23,13,0,0,0,0,0,0,0,16,5
+V1 all stored contrasts,"Hybrid study, L56c random projection and PCA reduction",tuned or matched classical,54,9,0,28,26,0,0,0,0,0,0,0,19,9
+V1 all stored contrasts,S9 echo cohort,tuned or matched classical,64,2,0,33,31,0,0,0,0,0,0,0,5,4
+V1 all stored contrasts,S9 Covertype,tuned or matched classical,4,1,0,2,2,0,0,0,0,0,0,0,0,1
+V1 all stored contrasts,"S9 insurance, full embedding, 36,837-row pool",best tuned classical set,2,1,0,1,1,0,0,0,0,0,0,0,0,1
+V1 all stored contrasts,"Larger cohorts (PE and echo labels, N up to 8,000)",untuned,384,12,384,216,168,0,0,113,66,0,0,0,0,0
+V1 all stored contrasts,"Larger cohorts (PE and echo labels, N up to 8,000)",tuned or matched classical,128,4,96,26,70,0,32,2,25,0,8,0,0,0
+V1 all stored contrasts,"Two-repetition map, six finding labels, seeds 0 to 9",tuned or matched classical,360,6,360,118,242,0,0,5,73,0,0,0,0,0
+V1 all stored contrasts,"Two-repetition map, six finding labels, seeds 0 to 9",best tuned classical set,360,6,360,14,346,0,0,0,288,0,0,0,0,0
+V1 all stored contrasts,"Two-repetition map, six finding labels, seeds 0 to 9",untuned,240,4,240,144,96,0,0,31,6,0,0,0,0,0
+V1 all stored contrasts,"Two-repetition band cells (insurance), stored families refitted",untuned,120,8,120,44,76,0,0,11,24,0,8,0,0,0
+V1 all stored contrasts,"Two-repetition band cells (insurance), stored families refitted",tuned or matched classical,60,4,60,22,38,0,0,1,13,0,6,0,0,0
+V1 all stored contrasts,"Two-repetition band cells (insurance), stored families refitted",best tuned classical set,60,4,60,25,35,0,0,1,13,0,5,0,0,0
+V1 all stored contrasts,"Two-repetition band cells (insurance), wide grids",tuned or matched classical,60,4,60,36,24,0,0,0,1,0,0,0,0,0
+V1 all stored contrasts,Finite-shot sweep above 64 qubits,tuned or matched classical,220,22,220,10,210,0,0,1,175,1,153,1,0,0
+V1 all stored contrasts,"Noise model at 8 qubits, all training rows",tuned or matched classical,28,14,28,10,18,0,0,1,3,0,2,0,0,0
+V1 all stored contrasts,"MIMIC, CheXpert finding labels, trained kernel on three labels, q 8, seeds 0 to 4",untuned,18,2,18,9,9,0,0,0,0,0,0,0,0,0
+V1 all stored contrasts,"MIMIC, CheXpert finding labels, permuted-label null",untuned,108,2,108,37,71,0,0,3,7,0,0,0,0,0
+V1 all stored contrasts,"MIMIC, comorbidity labels, permuted-label null",untuned,54,2,54,15,39,0,0,0,6,0,0,0,0,0
+V1 all stored contrasts,"MIMIC, demographic labels, rerun on clean v2 files, seeds 0 to 9",untuned,30,2,30,15,15,0,0,4,3,0,0,0,0,0
+V1 all stored contrasts,"Hybrid study, stage 1 (q 4 to 12), seeds 0 to 9",best tuned classical set,72,12,72,9,63,0,0,1,20,0,10,0,0,0
+V1 all stored contrasts,"Hybrid study, stage 1 (q 4 to 12), seeds 0 to 9",tuned or matched classical,48,8,48,24,24,0,0,3,1,0,0,0,0,0
+V1 all stored contrasts,"Hybrid study, stage 2 (q 64 to 256), seeds 0 to 9",best tuned classical set,54,9,54,1,53,0,0,0,20,0,10,0,0,0
+V1 all stored contrasts,"Hybrid study, stage 2 (q 64 to 256), seeds 0 to 9",tuned or matched classical,18,3,18,6,12,0,0,0,3,0,0,0,0,0
+V1 all stored contrasts,"Hybrid study, C4 entangling circuits at q 64 to 256",tuned or matched classical,340,58,340,49,291,0,0,3,192,0,180,0,0,0
+V1 all stored contrasts,"Hybrid study, C4 entangling circuits at q 64 to 256",best tuned classical set,412,70,412,6,406,0,0,0,309,0,279,0,0,0
+V1 all stored contrasts,"Hybrid study, F1 Ising-chain circuits at q 64 to 256",tuned or matched classical,192,32,192,30,162,0,0,1,134,0,130,0,0,0
+V1 all stored contrasts,"Hybrid study, F1 Ising-chain circuits at q 64 to 256",best tuned classical set,192,32,192,11,181,0,0,0,136,0,129,0,0,0
+V1 all stored contrasts,"Hybrid study, follow-up A (seeds 10 to 19 and all 20)",best tuned classical set,12,6,12,8,4,0,0,2,0,1,0,1,0,0
+V1 all stored contrasts,"Hybrid study, follow-up A, same rule on the classical set",tuned or matched classical,28,14,14,5,23,0,0,0,0,0,0,0,0,0
+V1 all stored contrasts,"Hybrid study, RM1 rank-matched RBF control",tuned or matched classical,16,2,16,10,6,0,0,2,0,0,0,0,0,0
+V1 all stored contrasts,"Hybrid study, RM1 rank-matched RBF control",untuned,16,2,16,9,7,0,0,4,2,2,1,2,0,0
+V1 all stored contrasts,"Hybrid study, B01 public non-medical data",tuned or matched classical,144,12,144,72,72,0,0,37,53,34,46,32,0,0
+V1 all stored contrasts,"Hybrid study, B01 public non-medical data",best tuned classical set,24,2,24,5,19,0,0,0,16,0,14,0,0,0
+V1 all stored contrasts,"Hybrid study, C6 two-local observables",tuned or matched classical,30,15,30,1,29,0,0,0,17,0,16,0,0,0
+V1 all stored contrasts,"Hybrid study, XGB1 XGBoost comparator",tuned or matched classical,20,5,20,14,6,0,0,13,4,13,3,10,0,0
+V1 all stored contrasts,"Hybrid study, H1 control (C12), group B",tuned or matched classical,16,4,16,9,7,0,0,4,0,0,0,0,0,0
+V1 all stored contrasts,"Hybrid study, H1 control (C12), group C2",tuned or matched classical,50,5,50,18,32,0,0,6,18,2,6,0,0,0
+V1 all stored contrasts,"Hybrid study, H1 control (C12), group C3",tuned or matched classical,60,5,60,20,40,0,0,8,12,2,7,0,0,0
+V1 all stored contrasts,"Hybrid study, H2 control (C7m), group B",tuned or matched classical,20,5,20,15,5,0,0,2,1,0,0,0,0,0
+V1 all stored contrasts,"Hybrid study, H2 control (C7m), group C2",tuned or matched classical,90,9,90,18,72,0,0,0,17,0,9,0,0,0
+V1 all stored contrasts,"Hybrid study, H2 control (C7m), group C3",tuned or matched classical,107,9,107,36,71,0,0,13,29,5,15,1,0,0
+V1 all stored contrasts,"Hybrid study, E2 extended grid for the entangling circuits",tuned or matched classical,6,3,6,0,6,0,0,0,2,0,2,0,0,0
+V1 all stored contrasts,"Hybrid study, P1 planted-signal control at q 64 to 256",tuned or matched classical,32,4,32,27,5,0,0,17,2,14,2,14,0,0
+V1 all stored contrasts,"Hybrid study, P1 planted-signal control at q 64 to 256",untuned,16,2,16,10,6,0,0,8,2,7,2,7,0,0
+V1 all stored contrasts,"Hybrid study, N1 negative control (labels permuted)",tuned or matched classical,70,19,70,33,37,0,0,0,2,0,0,0,0,0
+V1 all stored contrasts,"Hybrid study, N1 negative control (labels permuted)",best tuned classical set,33,9,33,13,20,0,0,0,0,0,0,0,0,0
+V1 all stored contrasts,"Hybrid study, K09 more learners",best tuned classical set,30,5,0,21,9,0,0,0,0,0,0,0,4,1
+V1 all stored contrasts,"Hybrid study, L55 learned kernel weights",tuned or matched classical,12,3,0,7,5,0,0,0,0,0,0,0,1,2
+V1 all stored contrasts,"Hybrid study, L56 supervised projections (first run)",tuned or matched classical,18,3,0,5,13,0,0,0,0,0,0,0,1,6
+V1 all stored contrasts,"Hybrid study, L57 per-feature bandwidths",tuned or matched classical,12,2,0,3,9,0,0,0,0,0,0,0,1,2
+V1 all stored contrasts,"Hybrid study, O08 richer observables (q 4 to 12)",tuned or matched classical,16,3,0,2,14,0,0,0,0,0,0,0,0,1
+V1 all stored contrasts,"Hybrid study, O08b richer observables (q 64, 128)",tuned or matched classical,8,2,0,3,5,0,0,0,0,0,0,0,0,5
+V1 all stored contrasts,"Hybrid study, T07 trainable circuit",tuned or matched classical,12,2,0,5,7,0,0,0,0,0,0,0,0,2
+V1 all stored contrasts,"Hybrid study, W27 widened angle-scale grid",tuned or matched classical,12,2,0,10,2,0,0,0,0,0,0,0,1,0
+V1 all stored contrasts,"Hybrid study, X03 temporal split",best tuned classical set,2,1,0,0,2,0,0,0,0,0,0,0,0,1
+V1 all stored contrasts,"Hybrid study, X03 temporal split",tuned or matched classical,6,3,0,4,2,0,0,0,0,0,0,0,1,0
+V1 all stored contrasts,"Hybrid study, follow-up B per q (stored fits)",best tuned classical set,6,1,0,2,4,0,0,0,0,0,0,0,0,0
+V1 all stored contrasts,"Hybrid study, follow-up B per q (stored fits)",tuned or matched classical,18,3,0,12,6,0,0,0,0,0,0,0,0,0
+V1 all stored contrasts,"Hybrid study, M22b MinMax fitted on training rows",best tuned classical set,12,1,0,3,9,0,0,0,0,0,0,0,0,0
+V1 all stored contrasts,"Hybrid study, M22b MinMax fitted on training rows",tuned or matched classical,48,5,0,31,17,0,0,0,0,0,0,0,0,0
+V1 all stored contrasts,"Hybrid study, B33 SVC tolerance",best tuned classical set,4,1,0,1,3,0,0,0,0,0,0,0,0,0
+V1 all stored contrasts,"Hybrid study, B33 SVC tolerance",tuned or matched classical,20,5,0,9,11,0,0,0,0,0,0,0,0,0
+V1 all stored contrasts,"Hybrid study, L1 MinMax fitted on training rows (10 seeds)",tuned or matched classical,12,3,0,3,9,0,0,0,0,0,0,0,0,0
+V1 all stored contrasts,"S5 scale validation, large arm",tuned or matched classical,252,2,0,140,112,0,0,0,0,0,0,0,89,54
+V1 all stored contrasts,"S5 scale validation, public data sets",tuned or matched classical,207,2,0,119,88,0,0,0,0,0,0,0,102,64
+V1 all stored contrasts,"S5 scale validation, low-N arm",tuned or matched classical,36,2,18,12,24,0,0,0,0,0,0,0,0,0
+V1 all stored contrasts,"S5 scale validation, coreset replication arms",tuned or matched classical,36,2,0,12,24,0,0,0,0,0,0,0,5,15
+V1 all stored contrasts,"S6 coreset-selected training rows, RAD-DINO selection",tuned or matched classical,96,4,0,55,41,0,0,0,0,0,0,0,0,0
+V1 all stored contrasts,"S6b coreset-selected training rows, MedSigLIP v2 selection",tuned or matched classical,96,4,0,42,54,0,0,0,0,0,0,0,0,0
+V1 all stored contrasts,"S6 random arm at 2,370 rows",tuned or matched classical,6,1,0,2,4,0,0,0,0,0,0,0,0,0
+V1 all stored contrasts,"S7 A richer input (insurance, S5 pool)",tuned or matched classical,64,2,0,24,40,0,0,0,0,0,0,0,10,17
+V1 all stored contrasts,"Stored April quantum SVM against the v1 classical baselines, MedSigLIP rows with a stored counterpart",untuned,22,2,0,0,22,0,0,0,0,0,0,0,0,22
+V1 all stored contrasts,"Stored April quantum SVM against the v1 classical baselines, MedSigLIP rows with a stored counterpart",tuned or matched classical,11,1,0,0,11,0,0,0,0,0,0,0,0,11
+V1 all stored contrasts,"Stored April quantum SVM against the v1 classical baselines, MedSigLIP rows with a stored counterpart","untuned, unweighted",22,2,0,21,1,0,0,0,0,0,0,0,19,0
+V1 all stored contrasts,"Stored April quantum SVM against the v1 classical baselines, MedSigLIP rows without a stored counterpart",untuned,22,2,0,0,22,0,0,0,0,0,0,0,0,19
+V1 all stored contrasts,"Stored April quantum SVM against the v1 classical baselines, RAD-DINO and ViT rows",untuned,88,4,0,0,88,0,0,0,0,0,0,0,0,75
+V1 all stored contrasts,"Stored April quantum SVM against the v1 classical baselines, RAD-DINO and ViT rows",tuned or matched classical,22,1,0,0,22,0,0,0,0,0,0,0,0,22
+V1 all stored contrasts,"Stored April quantum SVM against the v1 classical baselines, RAD-DINO and ViT rows","untuned, unweighted",44,2,0,41,3,0,0,0,0,0,0,0,36,2
+V1 all stored contrasts,"Class-weighted quantum SVM with the paper scaling rebuilt (v1 folder), MedSigLIP rows",untuned,22,2,22,1,21,0,0,0,13,0,1,0,0,0
+V1 all stored contrasts,"Class-weighted quantum SVM with the paper scaling rebuilt (v1 folder), MedSigLIP rows",tuned or matched classical,11,1,11,2,9,0,0,0,5,0,2,0,0,0
+V1 all stored contrasts,"Class-weighted quantum SVM with the paper scaling rebuilt (v1 folder), MedSigLIP rows","untuned, unweighted",11,1,11,11,0,0,0,11,0,11,0,11,0,0
+V1 all stored contrasts,"Class-weighted quantum SVM with the paper scaling rebuilt (v1 folder), RAD-DINO and ViT rows",untuned,44,2,44,1,43,0,0,0,23,0,1,0,0,0
+V1 all stored contrasts,"Class-weighted quantum SVM with the paper scaling rebuilt (v1 folder), RAD-DINO and ViT rows",tuned or matched classical,22,1,22,0,22,0,0,0,11,0,3,0,0,0
+V1 all stored contrasts,"Class-weighted quantum SVM with the paper scaling rebuilt (v1 folder), RAD-DINO and ViT rows","untuned, unweighted",22,1,22,22,0,0,0,22,0,22,0,22,0,0
+V1 all stored contrasts,"Kernel scaling check A2 (v1 folder): raw scaling, balanced quantum SVM against svm_linear_bal",untuned,11,1,11,3,8,0,0,0,0,0,0,0,0,0
+V1 all stored contrasts,"Kernel scaling check A2 (v1 folder): raw scaling, balanced quantum SVM against svm_rbf_cv",tuned or matched classical,11,1,11,2,9,0,0,0,1,0,0,0,0,0
+V1 all stored contrasts,"Kernel scaling check A2 (v1 folder): raw scaling, balanced quantum SVM against logreg_bal",untuned,11,1,11,0,11,0,0,0,0,0,0,0,0,0
+V1 all stored contrasts,"Kernel scaling check A2 (v1 folder): raw scaling, unweighted quantum SVM against svm_linear_bal",untuned,11,1,11,0,11,0,0,0,11,0,11,0,0,0
+V1 all stored contrasts,"Kernel scaling check A2 (v1 folder): raw scaling, unweighted quantum SVM against svm_rbf_cv",tuned or matched classical,11,1,11,0,11,0,0,0,11,0,11,0,0,0
+V1 all stored contrasts,"Kernel scaling check A2 (v1 folder): raw scaling, unweighted quantum SVM against logreg_bal",untuned,11,1,11,0,11,0,0,0,11,0,11,0,0,0
+V1 all stored contrasts,"Kernel scaling check A2 (v1 folder): consistent scaling, balanced quantum SVM against svm_linear_bal",untuned,33,1,33,0,33,0,0,0,33,0,0,0,0,0
+V1 all stored contrasts,"Kernel scaling check A2 (v1 folder): consistent scaling, balanced quantum SVM against svm_rbf_cv",tuned or matched classical,33,1,33,0,33,0,0,0,32,0,0,0,0,0
+V1 all stored contrasts,"Kernel scaling check A2 (v1 folder): consistent scaling, balanced quantum SVM against logreg_bal",untuned,33,1,33,0,33,0,0,0,33,0,0,0,0,0
+V1 all stored contrasts,"Kernel scaling check A2 (v1 folder): consistent scaling, unweighted quantum SVM against svm_linear_bal",untuned,33,1,33,0,33,0,0,0,33,0,0,0,0,0
+V1 all stored contrasts,"Kernel scaling check A2 (v1 folder): consistent scaling, unweighted quantum SVM against svm_rbf_cv",tuned or matched classical,33,1,33,0,33,0,0,0,33,0,0,0,0,0
+V1 all stored contrasts,"Kernel scaling check A2 (v1 folder): consistent scaling, unweighted quantum SVM against logreg_bal",untuned,33,1,33,0,33,0,0,0,33,0,0,0,0,0
+V1 all stored contrasts,"Noise-model kernel, 3 seeds, earlier files (f1)",untuned,2,1,0,0,2,0,0,0,0,0,0,0,0,0
+V1 all stored contrasts,"Noise-model kernel, 3 seeds, earlier files (accuracy)",untuned,2,1,0,1,1,0,0,0,0,0,0,0,0,0
+V1 all stored contrasts,"Noise-model kernel, 3 seeds, earlier files (auc)",untuned,2,1,0,0,2,0,0,0,0,0,0,0,0,0
+V1 all stored contrasts,"Noise-model kernel, 3 seeds, clean files (f1)",untuned,2,1,0,0,2,0,0,0,0,0,0,0,0,0
+V1 all stored contrasts,"Noise-model kernel, 3 seeds, clean files (accuracy)",untuned,2,1,0,0,2,0,0,0,0,0,0,0,0,0
+V1 all stored contrasts,"Noise-model kernel, 3 seeds, clean files (auc)",untuned,2,1,0,2,0,0,0,0,0,0,0,0,0,0
+V1 all stored contrasts,"Data-matched entangling graph (N6), seeds 0 to 9",untuned,120,20,120,69,51,0,0,6,0,3,0,3,0,0
+V1 all stored contrasts,"Encoding range (R3), MIMIC, variant level, against the linear SVM on the encoding features",untuned,84,14,84,27,57,0,0,3,42,0,28,0,0,0
+V1 all stored contrasts,"Encoding range (R3), MIMIC, variant level, against the RBF SVM on the encoding features",untuned,84,14,84,18,66,0,0,0,41,0,36,0,0,0
+V1 all stored contrasts,"Encoding range (R3), breast_cancer, variant level, against the linear SVM on the encoding features",untuned,45,15,45,4,40,1,0,0,28,0,20,0,0,0
+V1 all stored contrasts,"Encoding range (R3), breast_cancer, variant level, against the RBF SVM on the encoding features",untuned,45,15,45,4,41,0,0,0,29,0,22,0,0,0
+V1 all stored contrasts,"Encoding range (R3), synthetic_noisy, variant level, against the linear SVM on the encoding features",untuned,45,15,45,24,21,0,0,18,19,1,17,1,0,0
+V1 all stored contrasts,"Encoding range (R3), synthetic_noisy, variant level, against the RBF SVM on the encoding features",untuned,45,15,45,6,39,0,0,1,26,0,21,0,0,0
+V1 all stored contrasts,"Equivalence R6, set r1: QSVM against each tuned classifier on the same PCA-q features",tuned or matched classical,60,10,0,41,19,0,0,0,0,0,0,0,19,4
+V1 all stored contrasts,"Geometry-guided kernel selection (S2), three selection rules",untuned,30,3,30,9,21,0,0,0,0,0,0,0,0,0
+V1 all stored contrasts,"Geometry-guided kernel selection (S2), three selection rules",tuned or matched classical,30,3,30,5,25,0,0,0,0,0,0,0,0,0
+V1 all stored contrasts,Q2SAR replication: each of the 8 single fidelity kernels against Gradient Boosting,"untuned, unweighted",48,48,0,13,35,0,0,0,0,0,0,0,12,24
+V1 all stored contrasts,Q2SAR replication: the quantum-only set of 8 fidelity kernels against Gradient Boosting,"untuned, unweighted",24,24,0,12,12,0,0,0,0,0,0,0,8,12
+V1 all stored contrasts,Q2SAR replication: hybrid sum kernels (8 fidelity + 3 RBF) against Gradient Boosting,"untuned, unweighted",12,12,0,12,0,0,0,0,0,0,0,0,11,0
+V1 all stored contrasts,Q2SAR replication: one kernel selected from the hybrid set (8 fidelity + 3 RBF) against Gradient Boosting,"untuned, unweighted",9,9,0,9,0,0,0,0,0,0,0,0,9,0
+V1 all stored contrasts,Reopened dead ends (N1): circuit variants against the balanced linear SVM on the same features,untuned,114,57,114,18,96,0,0,3,70,1,67,1,0,0
+V1 all stored contrasts,Reopened dead ends (N1): circuit variants against the balanced RBF SVM on the same features,untuned,114,57,114,11,103,0,0,0,60,0,59,0,0,0
+V1 all stored contrasts,Stacking (N2): classical stack plus one QSVM against the classical stack,untuned,32,4,32,10,22,0,0,0,1,0,0,0,0,0
+V1 all stored contrasts,"Subgroup behaviour (N4): subgroup-averaged F1 and AUC, QSVM against the classical SVMs",untuned,144,24,144,76,68,0,0,10,11,3,5,3,0,0
+V1 all stored contrasts,"Subgroup behaviour (N4): subgroup-averaged F1 and AUC, QSVM against the classical SVMs",tuned or matched classical,36,6,36,18,18,0,0,0,4,0,2,0,0,0
+V1 all stored contrasts,"Trained quantum kernel (S1) against the classical baselines, test f1",untuned,16,2,16,12,4,0,0,1,1,0,1,0,0,0
+V1 all stored contrasts,"Trained quantum kernel (S1) against the classical baselines, test f1",tuned or matched classical,8,1,8,5,3,0,0,1,1,0,0,0,0,0
+V1 all stored contrasts,"Trained quantum kernel (S1) against the classical baselines, test auc",untuned,16,2,0,9,7,0,0,0,0,0,0,0,0,0
+V1 all stored contrasts,"Trained quantum kernel (S1) against the classical baselines, test auc",tuned or matched classical,8,1,0,6,2,0,0,0,0,0,0,0,0,0
+V1 all stored contrasts,"Trained quantum kernel (S1) against the classical baselines, test accuracy",untuned,16,2,0,2,14,0,0,0,0,0,0,0,0,0
+V1 all stored contrasts,"Trained quantum kernel (S1) against the classical baselines, test accuracy",tuned or matched classical,8,1,0,1,7,0,0,0,0,0,0,0,0,0
+V1 all stored contrasts,"Encoding range (R3), MIMIC, family means of the several-variant families, against svm_linear_bal (E0 features)",untuned,12,2,12,1,11,0,0,0,7,0,4,0,0,0
+V1 all stored contrasts,"Encoding range (R3), breast_cancer, family means of the several-variant families, against svm_linear_bal (E0 features)",untuned,6,2,6,0,6,0,0,0,6,0,6,0,0,0
+V1 all stored contrasts,"Encoding range (R3), synthetic_noisy, family means of the several-variant families, against svm_linear_bal (E0 features)",untuned,6,2,6,0,6,0,0,0,5,0,3,0,0,0
+V1 all stored contrasts,"Encoding range (R3), MIMIC, family means of the several-variant families, against svm_rbf_bal (E0 features)",untuned,12,2,12,0,12,0,0,0,11,0,9,0,0,0
+V1 all stored contrasts,"Encoding range (R3), breast_cancer, family means of the several-variant families, against svm_rbf_bal (E0 features)",untuned,6,2,6,0,6,0,0,0,6,0,6,0,0,0
+V1 all stored contrasts,"Encoding range (R3), synthetic_noisy, family means of the several-variant families, against svm_rbf_bal (E0 features)",untuned,6,2,6,0,6,0,0,0,6,0,6,0,0,0
+V1 all stored contrasts,"Encoding range (R3), MIMIC, one-variant families, against best of four untuned classical (oracle, per seed on test)",best tuned classical set,36,6,36,0,36,0,0,0,28,0,19,0,0,0
+V1 all stored contrasts,"Encoding range (R3), MIMIC, family means of the several-variant families, against best of four untuned classical (oracle, per seed on test)",best tuned classical set,18,3,18,0,18,0,0,0,15,0,13,0,0,0
+V1 all stored contrasts,"Encoding range (R3), breast_cancer, one-variant families, against best of four untuned classical (oracle, per seed on test)",best tuned classical set,18,6,18,0,18,0,0,0,16,0,15,0,0,0
+V1 all stored contrasts,"Encoding range (R3), breast_cancer, family means of the several-variant families, against best of four untuned classical (oracle, per seed on test)",best tuned classical set,9,3,9,0,9,0,0,0,9,0,8,0,0,0
+V1 all stored contrasts,"Encoding range (R3), synthetic_noisy, one-variant families, against best of four untuned classical (oracle, per seed on test)",best tuned classical set,18,6,18,1,17,0,0,0,10,0,9,0,0,0
+V1 all stored contrasts,"Encoding range (R3), synthetic_noisy, family means of the several-variant families, against best of four untuned classical (oracle, per seed on test)",best tuned classical set,9,3,9,0,9,0,0,0,8,0,7,0,0,0
+V1 all stored contrasts,"Scale v3 (insurance, q 20 to full), seeds 0 to 9",tuned or matched classical,792,24,792,134,658,0,0,16,328,0,0,0,0,0
+V1 all stored contrasts,"Scale v3 (insurance, q 20 to full), seeds 0 to 9",untuned,132,4,132,51,81,0,0,10,14,0,0,0,0,0
+V1 all stored contrasts,"Finite-shot run, exact kernel at beta 1 and q 4 to 16, AUC",tuned or matched classical,8,1,8,3,5,0,0,0,2,0,1,0,0,0
+V1 all stored contrasts,"Finite-shot sweep, exact kernel at 64 qubits",tuned or matched classical,8,4,8,2,6,0,0,0,4,0,2,0,0,0
+V1 all stored contrasts,"Finite-shot sweep, sampled kernels at q 4 to 64",tuned or matched classical,240,40,240,14,226,0,0,0,181,0,155,0,0,0
+V1 all stored contrasts,"Noise model at q 4, 6, 8 on 400 training rows",tuned or matched classical,180,30,180,77,103,0,0,0,21,0,0,0,0,0
+V1 all stored contrasts,"Noise model at q 4, 6, 8 on 400 training rows, follow-up against the linear SVM",untuned,84,14,84,12,72,0,0,0,7,0,0,0,0,0
+V1 all stored contrasts,"Bands A and B on 20 training draws from the pool, 6,000-row test set, F1","untuned, unweighted",64,8,0,46,18,0,0,0,0,0,0,0,41,14
+V1 all stored contrasts,"Bands A and B on 20 training draws from the pool, 6,000-row test set, F1",untuned,96,12,0,36,60,0,0,0,0,0,0,0,10,40
+V1 all stored contrasts,"Bands A and B on 20 training draws from the pool, 6,000-row test set, AUC","untuned, unweighted",32,4,0,12,20,0,0,0,0,0,0,0,9,11
+V1 all stored contrasts,"Bands A and B on 20 training draws from the pool, 6,000-row test set, AUC",untuned,32,4,0,19,13,0,0,0,0,0,0,0,14,9
+V1 all stored contrasts,"Insurance bands A, B, C by AUC, refit with stored predictions","untuned, unweighted",33,1,33,21,12,0,0,5,8,0,0,0,0,0
+V1 all stored contrasts,"Insurance bands A, B, C by AUC, refit with stored predictions",untuned,132,4,132,86,46,0,0,17,11,0,0,0,0,0
+V1 all stored contrasts,"Insurance bands A, B, C by AUC, refit with stored predictions",tuned or matched classical,58,2,58,31,27,0,0,4,9,0,1,0,0,0
+V1 all stored contrasts,"Insurance bands A, B, C by AUC, refit with stored predictions",best tuned classical set,36,6,36,9,27,0,0,1,22,0,22,0,0,0
+V1 all stored contrasts,"Unweighted quantum SVM against the unweighted RBF SVM by AUC, refit with stored predictions","untuned, unweighted",33,1,33,15,18,0,0,1,3,0,0,0,0,0
+V1 all stored contrasts,"Band cells with a tuned quantum arm, seeds 0 to 9",tuned or matched classical,132,4,132,43,89,0,0,1,9,0,0,0,0,0
+V1 all stored contrasts,"Band cells with a tuned quantum arm, seeds 0 to 9",best tuned classical set,132,4,132,0,132,0,0,0,98,0,0,0,0,0
+V1 all stored contrasts,"Band cells, quantum SVM at C = 1 with train-only preprocessing, seeds 0 to 9",tuned or matched classical,132,4,132,50,82,0,0,5,18,0,0,0,0,0
+V1 all stored contrasts,"Band cells, quantum SVM at C = 1 with train-only preprocessing, seeds 0 to 9",best tuned classical set,132,4,132,1,131,0,0,0,108,0,0,0,0,0
+V1 all stored contrasts,"Band C contrast refitted on all 33 cells in the tuned-quantum run, seeds 0 to 9",best tuned classical set,54,2,54,1,53,0,0,0,39,0,0,0,0,0
+V1 all stored contrasts,"Band models by AUC in the tuned-quantum run, seeds 0 to 9",best tuned classical set,54,2,54,0,54,0,0,0,49,0,0,0,0,0
+V1 all stored contrasts,"Band cells on wider tuning grids, seeds 0 to 19",tuned or matched classical,132,4,132,58,74,0,0,4,13,0,0,0,0,0
+V1 all stored contrasts,"Band families A and B with train-only preprocessing, seeds 0 to 19","untuned, unweighted",132,4,132,76,52,4,0,28,22,0,0,0,0,0
+V1 all stored contrasts,"Band families A and B with train-only preprocessing, seeds 0 to 19",untuned,264,8,264,151,113,0,0,22,17,0,0,0,0,0
+V1 all stored contrasts,"Two-repetition band cells (insurance), parent run, seeds 0 to 9",untuned,120,8,120,49,71,0,0,12,26,0,8,0,0,0
+V1 all stored contrasts,"Two-repetition band cells (insurance), parent run, seeds 0 to 9",tuned or matched classical,60,4,60,21,39,0,0,2,12,0,9,0,0,0
+V1 all stored contrasts,"Two-repetition band cells (insurance), parent run, seeds 0 to 9",best tuned classical set,60,4,60,22,38,0,0,4,12,0,6,0,0,0
+V1 all stored contrasts,"Favourable regime, original run: 12 feature maps, engineered labels, seeds 0 to 19",tuned or matched classical,3840,16,3840,2654,1186,0,0,1895,439,0,0,0,0,0
+V1 all stored contrasts,"Favourable regime, original run: 12 feature maps, engineered labels, seeds 0 to 19",best tuned classical set,960,8,960,518,441,1,0,344,172,0,0,0,0,0
+V1 all stored contrasts,"Favourable regime, original run: 12 feature maps, engineered labels, seeds 0 to 19",untuned,3840,16,3840,3377,462,1,0,2677,174,0,0,0,0,0
+V1 all stored contrasts,"Favourable regime, first widening (stages 0 to 4), five maps, secondary metrics pooled over q",tuned or matched classical,60,6,60,53,7,0,0,47,1,47,0,45,0,0
+V1 all stored contrasts,"Favourable regime, first widening (stages 0 to 4), five maps, secondary metrics pooled over q",best tuned classical set,30,3,30,19,11,0,0,16,1,15,0,14,0,0
+V1 all stored contrasts,"Favourable regime, second widening (C up to 1e8 and 1e10, tenfold cap), map bsp_r2, pooled over q",tuned or matched classical,4,2,4,4,0,0,0,4,0,4,0,4,0,0
+V1 all stored contrasts,"Favourable regime, second widening (C up to 1e8 and 1e10, tenfold cap), map bsp_r2, pooled over q",best tuned classical set,2,1,2,2,0,0,0,2,0,2,0,2,0,0
+V1 all stored contrasts,"Favourable regime, comparators run, map bsp_r2, per q, kernel ridge on the quantum kernel",best tuned classical set,10,1,10,3,7,0,0,1,4,1,3,1,0,0
+V1 all stored contrasts,"Favourable regime, comparators run, map bsp_r2, pooled over q: single comparators and the stored best set",tuned or matched classical,16,8,16,15,1,0,0,13,0,13,0,13,0,0
+V1 all stored contrasts,"Favourable regime, comparators run, map bsp_r2, pooled over q: single comparators and the stored best set",best tuned classical set,2,1,2,1,1,0,0,1,0,1,0,1,0,0
+V1 all stored contrasts,"Favourable regime, comparators run, map bsp_r2, pooled over q: AUC against the pick of the enlarged set",best tuned classical set,2,1,2,2,0,0,0,1,0,1,0,1,0,0
+V1 all stored contrasts,"Trained circuit T07c (200 SPSA iterations, calibrated gain), insurance, seeds 0 to 9",tuned or matched classical,20,4,0,5,15,0,0,0,0,0,0,0,0,4
+V1 all stored contrasts,"Issue 55 design: learned weights of a K_Q + b K_RBF + c K_lin, insurance, seeds 0 to 9",tuned or matched classical,48,6,48,22,26,0,0,0,0,0,0,0,0,0
+V1 all stored contrasts,"Issue 55 design: learned weights of a K_Q + b K_RBF + c K_lin, insurance, seeds 0 to 9",untuned,96,12,96,55,41,0,0,11,5,0,1,0,0,0
+V1 all stored contrasts,"Issue 55 design: learned three-kernel sum against the bar of the issues, insurance, seeds 0 to 9",tuned or matched classical,48,6,48,27,21,0,0,2,1,0,0,0,0,0
+V1 all stored contrasts,"Issue 55 rerun of the control arms: quantum SVM against the RBF SVM at C = 1, insurance, seeds 0 to 9",untuned,32,4,32,18,14,0,0,6,1,1,1,1,0,0
+V1 all stored contrasts,"Issue 55 rerun of the control arms: quantum SVM against the bar of the issues (contrasts added after the results), insurance, seeds 0 to 9",tuned or matched classical,32,4,32,22,10,0,0,3,3,0,1,0,0,0
+V1 all stored contrasts,"Issue 55 rerun of the control arms: quantum SVM against the bar of the issues (contrasts added after the results), insurance, seeds 0 to 9",untuned,32,4,32,20,12,0,0,0,3,0,1,0,0,0
+V1 all stored contrasts,"Issue 56 design: PLS or LDA projection in place of PCA, kernels on the same features, insurance, seeds 0 to 9",untuned,96,12,96,50,46,0,0,11,6,3,2,3,0,0
+V1 all stored contrasts,"Issue 56 design: PLS or LDA projection in place of PCA, kernels on the same features, insurance, seeds 0 to 9",tuned or matched classical,48,6,48,2,46,0,0,0,31,0,29,0,0,0
+V1 all stored contrasts,"Issue 56 design: quantum kernel on PLS or LDA features against the bar on PCA features, insurance, seeds 0 to 9",tuned or matched classical,48,6,48,19,29,0,0,7,15,2,10,2,0,0
+V1 all stored contrasts,"Issue 56 design: quantum kernel on PLS or LDA features against the bar on PCA features, insurance, seeds 0 to 9",untuned,48,6,48,20,28,0,0,6,14,3,10,3,0,0
+V1 all stored contrasts,"Issue 56 null arm: PLS fitted on permuted training labels, kernels on the same features, insurance, seeds 0 to 9",untuned,48,6,48,20,28,0,0,1,3,0,1,0,0,0
+V1 all stored contrasts,"Issue 56 null arm: PLS fitted on permuted training labels, kernels on the same features, insurance, seeds 0 to 9",tuned or matched classical,24,3,24,8,16,0,0,2,3,0,0,0,0,0
+V1 all stored contrasts,"Issue 56 null arm: quantum kernel on permuted-label PLS features against the bar on PCA features, insurance, seeds 0 to 9",tuned or matched classical,24,3,24,3,21,0,0,0,12,0,9,0,0,0
+V1 all stored contrasts,"Issue 56 null arm: quantum kernel on permuted-label PLS features against the bar on PCA features, insurance, seeds 0 to 9",untuned,24,3,24,0,24,0,0,0,12,0,7,0,0,0
+V1 all stored contrasts,"Issue 56 rerun of the control (PCA arm): quantum SVM against the classical models, insurance, seeds 0 to 9",tuned or matched classical,24,3,24,10,14,0,0,0,3,0,1,0,0,0
+V1 all stored contrasts,"Issue 57 design: per-feature and single bandwidth of the quantum kernel against RBF models at C = 1, insurance, seeds 0 to 9",untuned,96,12,96,46,50,0,0,13,7,4,0,4,0,0
+V1 all stored contrasts,"Issue 57 design: per-feature and single bandwidth of the quantum kernel against RBF models at C = 1, insurance, seeds 0 to 9",tuned or matched classical,48,6,48,38,10,0,0,10,1,3,0,3,0,0
+V1 all stored contrasts,"Issue 57 design: per-feature bandwidth quantum kernel against the bar of the issues, insurance, seeds 0 to 9",tuned or matched classical,48,6,48,14,34,0,0,1,6,0,0,0,0,0
+V1 all stored contrasts,"Issue 57 design: per-feature bandwidth quantum kernel against the bar of the issues, insurance, seeds 0 to 9",untuned,48,6,48,14,34,0,0,1,7,0,1,0,0,0
+V1 all stored contrasts,"Issue 57: contrasts added after the results (single-scale RBF by the same rule, CV-tuned RBF), insurance, seeds 0 to 9",tuned or matched classical,144,18,144,52,92,0,0,5,7,1,0,1,0,0
+V1 all stored contrasts,"P2 gate: covariant quantum kernel against the classical kernel with the same symmetry, echo clip sets, one split",tuned or matched classical,6,2,0,3,3,0,0,0,0,0,0,0,1,0
+V1 all stored contrasts,"P2 gate: covariant quantum kernel against logistic regression on the pooled embedding, echo clip sets, one split",tuned or matched classical,6,2,0,0,6,0,0,0,0,0,0,0,0,6
+V1 all stored contrasts,"P2 gate: covariant quantum kernel against the best nonlinear or set-based classical model, echo clip sets, one split",best tuned classical set,6,2,0,0,6,0,0,0,0,0,0,0,0,6
+V1 all stored contrasts,"P3 gate: re-uploading fidelity kernels against the RBF SVM on the same 12 inputs, matched finding labels, one split",tuned or matched classical,92,8,0,19,73,0,0,0,0,0,0,0,3,43
+V1 all stored contrasts,"P3 gate: re-uploading fidelity kernels against logistic regression on the full embedding, matched finding labels, one split",tuned or matched classical,96,8,0,0,96,0,0,0,0,0,0,0,0,91
+V1 all stored contrasts,"P3 gate: re-uploading fidelity kernels against the best nonlinear classical model, matched finding labels, one split",best tuned classical set,96,8,0,0,96,0,0,0,0,0,0,0,0,90
+V1 all stored contrasts,"P4 gate: connected two-body projected kernel on a learned projection against classical counterparts, few-shot finding labels, 5 draws",tuned or matched classical,176,4,0,6,170,0,0,0,0,0,0,0,3,162
+V1 all stored contrasts,"P4 gate: connected two-body projected kernel against the best classical model of the cell, few-shot finding labels, 5 draws",best tuned classical set,44,1,0,0,44,0,0,0,0,0,0,0,0,44
+V1 all stored contrasts,"P5 gate: Born-rule density-matrix classifier against classical models, three finding labels, one split",tuned or matched classical,24,4,0,1,23,0,0,0,0,0,0,0,0,20
+V1 all stored contrasts,"P5 gate: Born-rule density-matrix classifier against classical models, three finding labels, one split",best tuned classical set,6,1,0,0,6,0,0,0,0,0,0,0,0,6
+V1 all stored contrasts,"P6 noise model, main run: fidelity and local-observable kernels against the tuned RBF SVM, MIMIC-CXR insurance, 400 training rows",tuned or matched classical,72,12,0,8,64,0,0,0,0,0,0,0,0,45
+V1 all stored contrasts,"P6 noise model, main run: fidelity and local-observable kernels against the tuned RBF SVM, MNIST pairs, 400 training rows",tuned or matched classical,72,12,0,2,70,0,0,0,0,0,0,0,0,58
+V1 all stored contrasts,"Two-repetition map, six finding labels, wide grids, train_only scaling, seeds 0 to 9",tuned or matched classical,360,4,360,97,263,0,0,2,94,0,0,0,0,0
+V1 all stored contrasts,"Two-repetition map, six finding labels, wide grids, train_only scaling, seeds 0 to 9",best tuned classical set,360,4,360,12,348,0,0,0,306,0,0,0,0,0
+V1 all stored contrasts,"Two-repetition map, six finding labels, wide grids, transductive scaling, seeds 0 to 9",tuned or matched classical,120,4,120,36,84,0,0,0,43,0,0,0,0,0
+V1 all stored contrasts,"Two-repetition map, six finding labels, wide grids, transductive scaling, seeds 0 to 9",best tuned classical set,120,4,120,0,120,0,0,0,113,0,0,0,0,0
+V1 all stored contrasts,"Favourable regime beyond 16 qubits, map bsp_r2, per encoder and q (20, 24, 28, 32), engineered labels built at each q",best tuned classical set,8,1,8,8,0,0,0,8,0,8,0,8,0,0
+V1 all stored contrasts,"Favourable regime beyond 16 qubits, map bsp_r2, per encoder and q (20, 24, 28, 32), engineered labels built at each q",tuned or matched classical,8,1,8,8,0,0,0,8,0,8,0,8,0,0
+V1 all stored contrasts,Candidate leads on new data (run 17): the 16 candidate cells of the census refitted by their source code on draws of new patients (public cells: new splits),tuned or matched classical,32,24,32,23,9,0,0,11,0,9,0,5,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"MIMIC insurance, bands A and B","untuned, unweighted",66,2,66,39,23,4,0,22,11,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"MIMIC insurance, bands A and B",untuned,198,6,198,92,106,0,0,5,14,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"MIMIC insurance, bands A and B",tuned or matched classical,66,2,66,18,48,0,0,1,5,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"MIMIC insurance, band C",best tuned classical set,72,12,72,7,65,0,0,2,48,0,38,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Encoder screen, insurance",untuned,142,2,142,57,85,0,0,5,14,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"MIMIC, CheXpert finding labels",untuned,216,4,216,91,125,0,0,6,23,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"MIMIC, CheXpert finding labels",tuned or matched classical,108,2,108,34,74,0,0,0,14,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"MIMIC, comorbidity labels",untuned,108,4,108,53,55,0,0,4,4,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"MIMIC, comorbidity labels",tuned or matched classical,54,2,54,20,34,0,0,1,1,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"MIMIC, demographic labels (v1 folder)",untuned,60,2,60,30,30,0,0,0,0,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"MIMIC insurance, tuned quantum (v1 folder)",tuned or matched classical,45,3,45,20,25,0,0,1,2,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,CheXpert insurance,"untuned, unweighted",68,4,68,31,37,0,0,7,7,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,CheXpert insurance,untuned,204,12,204,99,105,0,0,13,18,0,2,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,CheXpert insurance,tuned or matched classical,68,4,68,41,27,0,0,1,0,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,Ten public tabular datasets,untuned,192,12,192,96,92,4,0,24,41,7,23,7,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,Ten public tabular datasets,tuned or matched classical,96,6,96,31,61,4,0,1,25,0,14,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,MNIST and Fashion-MNIST,"untuned, unweighted",1440,36,1440,1096,321,23,0,745,50,101,6,101,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,MNIST and Fashion-MNIST,tuned or matched classical,960,24,960,205,734,21,0,9,320,0,41,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,MNIST and Fashion-MNIST,untuned,1440,36,1440,1093,333,14,0,738,54,94,5,94,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"MNIST and Fashion-MNIST, larger N","untuned, unweighted",810,18,810,371,438,1,0,277,338,34,20,34,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"MNIST and Fashion-MNIST, larger N",tuned or matched classical,540,12,540,55,482,3,0,4,373,0,27,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"MNIST and Fashion-MNIST, larger N",untuned,810,18,810,374,435,1,0,271,335,35,21,35,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, main table",tuned or matched classical,366,61,366,194,172,0,0,40,41,21,33,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, main table",best tuned classical set,108,18,108,43,65,0,0,7,17,2,4,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, C1 planted-signal controls",untuned,72,4,72,37,35,0,0,29,27,26,25,26,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, C1 planted-signal controls",tuned or matched classical,180,10,180,159,21,0,0,91,0,79,0,75,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, C2 small training sets",tuned or matched classical,140,14,140,77,63,0,0,21,23,3,17,1,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, C2 small training sets",best tuned classical set,20,2,20,8,12,0,0,2,0,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, C2c small training sets, fresh draws",tuned or matched classical,24,2,24,12,12,0,0,4,3,1,0,1,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, C2c small training sets, fresh draws",untuned,12,1,12,12,0,0,0,6,0,3,0,3,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, C3 six finding labels at q 4 to 12",best tuned classical set,24,2,24,3,21,0,0,0,2,0,1,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, C3 six finding labels at q 4 to 12",tuned or matched classical,192,16,192,69,123,0,0,14,30,6,23,4,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, B02 six finding labels at q 64 to 256",best tuned classical set,12,1,12,6,6,0,0,0,2,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, B02 six finding labels at q 64 to 256",tuned or matched classical,60,5,60,34,26,0,0,14,7,4,0,3,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, B01b Fashion-MNIST 64 qubits",tuned or matched classical,8,8,8,5,3,0,0,3,2,3,2,3,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, L56b supervised (PLS) reduction",tuned or matched classical,36,6,0,23,13,0,0,0,0,0,0,0,16,5
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, L56c random projection and PCA reduction",tuned or matched classical,54,9,0,28,26,0,0,0,0,0,0,0,19,9
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,S9 echo cohort,tuned or matched classical,64,2,0,33,31,0,0,0,0,0,0,0,5,4
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,S9 Covertype,tuned or matched classical,4,1,0,2,2,0,0,0,0,0,0,0,0,1
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"S9 insurance, full embedding, 36,837-row pool",best tuned classical set,2,1,0,1,1,0,0,0,0,0,0,0,0,1
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Larger cohorts (PE and echo labels, N up to 8,000)",untuned,384,12,384,216,168,0,0,113,66,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Larger cohorts (PE and echo labels, N up to 8,000)",tuned or matched classical,128,4,96,26,70,0,32,2,25,0,8,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Two-repetition map, six finding labels, seeds 0 to 9",tuned or matched classical,360,6,360,118,242,0,0,5,73,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Two-repetition map, six finding labels, seeds 0 to 9",best tuned classical set,360,6,360,14,346,0,0,0,288,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Two-repetition map, six finding labels, seeds 0 to 9",untuned,240,4,240,144,96,0,0,31,6,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Two-repetition band cells (insurance), stored families refitted",untuned,120,8,120,44,76,0,0,11,24,0,8,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Two-repetition band cells (insurance), stored families refitted",tuned or matched classical,60,4,60,22,38,0,0,1,13,0,6,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Two-repetition band cells (insurance), stored families refitted",best tuned classical set,60,4,60,25,35,0,0,1,13,0,5,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Two-repetition band cells (insurance), wide grids",tuned or matched classical,60,4,60,36,24,0,0,0,1,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,Finite-shot sweep above 64 qubits,tuned or matched classical,220,22,220,10,210,0,0,1,175,1,153,1,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Noise model at 8 qubits, all training rows",tuned or matched classical,28,14,28,10,18,0,0,1,3,0,2,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"MIMIC, CheXpert finding labels, trained kernel on three labels, q 8, seeds 0 to 4",untuned,18,2,18,9,9,0,0,0,0,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"MIMIC, CheXpert finding labels, permuted-label null",untuned,108,2,108,37,71,0,0,3,7,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"MIMIC, comorbidity labels, permuted-label null",untuned,54,2,54,15,39,0,0,0,6,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"MIMIC, demographic labels, rerun on clean v2 files, seeds 0 to 9",untuned,30,2,30,15,15,0,0,4,3,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, stage 1 (q 4 to 12), seeds 0 to 9",best tuned classical set,72,12,72,9,63,0,0,1,20,0,10,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, stage 1 (q 4 to 12), seeds 0 to 9",tuned or matched classical,48,8,48,24,24,0,0,3,1,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, stage 2 (q 64 to 256), seeds 0 to 9",best tuned classical set,54,9,54,1,53,0,0,0,20,0,10,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, stage 2 (q 64 to 256), seeds 0 to 9",tuned or matched classical,18,3,18,6,12,0,0,0,3,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, C4 entangling circuits at q 64 to 256",tuned or matched classical,340,58,340,49,291,0,0,3,192,0,180,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, C4 entangling circuits at q 64 to 256",best tuned classical set,412,70,412,6,406,0,0,0,309,0,279,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, F1 Ising-chain circuits at q 64 to 256",tuned or matched classical,192,32,192,30,162,0,0,1,134,0,130,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, F1 Ising-chain circuits at q 64 to 256",best tuned classical set,192,32,192,11,181,0,0,0,136,0,129,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, follow-up A (seeds 10 to 19 and all 20)",best tuned classical set,12,6,12,8,4,0,0,2,0,1,0,1,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, follow-up A, same rule on the classical set",tuned or matched classical,28,14,14,5,23,0,0,0,0,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, RM1 rank-matched RBF control",tuned or matched classical,16,2,16,10,6,0,0,2,0,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, RM1 rank-matched RBF control",untuned,16,2,16,9,7,0,0,4,2,2,1,2,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, B01 public non-medical data",tuned or matched classical,144,12,144,72,72,0,0,37,53,34,46,32,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, B01 public non-medical data",best tuned classical set,24,2,24,5,19,0,0,0,16,0,14,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, C6 two-local observables",tuned or matched classical,30,15,30,1,29,0,0,0,17,0,16,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, XGB1 XGBoost comparator",tuned or matched classical,20,5,20,14,6,0,0,13,4,13,3,10,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, H1 control (C12), group B",tuned or matched classical,16,4,16,9,7,0,0,4,0,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, H1 control (C12), group C2",tuned or matched classical,50,5,50,18,32,0,0,6,18,2,6,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, H1 control (C12), group C3",tuned or matched classical,60,5,60,20,40,0,0,8,12,2,7,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, H2 control (C7m), group B",tuned or matched classical,20,5,20,15,5,0,0,2,1,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, H2 control (C7m), group C2",tuned or matched classical,90,9,90,18,72,0,0,0,17,0,9,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, H2 control (C7m), group C3",tuned or matched classical,107,9,107,36,71,0,0,13,29,5,15,1,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, E2 extended grid for the entangling circuits",tuned or matched classical,6,3,6,0,6,0,0,0,2,0,2,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, P1 planted-signal control at q 64 to 256",tuned or matched classical,32,4,32,27,5,0,0,17,2,14,2,14,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, P1 planted-signal control at q 64 to 256",untuned,16,2,16,10,6,0,0,8,2,7,2,7,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, N1 negative control (labels permuted)",tuned or matched classical,70,19,70,33,37,0,0,0,2,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, N1 negative control (labels permuted)",best tuned classical set,33,9,33,13,20,0,0,0,0,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, K09 more learners",best tuned classical set,30,5,0,21,9,0,0,0,0,0,0,0,4,1
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, L55 learned kernel weights",tuned or matched classical,12,3,0,7,5,0,0,0,0,0,0,0,1,2
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, L56 supervised projections (first run)",tuned or matched classical,18,3,0,5,13,0,0,0,0,0,0,0,1,6
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, L57 per-feature bandwidths",tuned or matched classical,12,2,0,3,9,0,0,0,0,0,0,0,1,2
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, O08 richer observables (q 4 to 12)",tuned or matched classical,16,3,0,2,14,0,0,0,0,0,0,0,0,1
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, O08b richer observables (q 64, 128)",tuned or matched classical,8,2,0,3,5,0,0,0,0,0,0,0,0,5
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, T07 trainable circuit",tuned or matched classical,12,2,0,5,7,0,0,0,0,0,0,0,0,2
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, W27 widened angle-scale grid",tuned or matched classical,12,2,0,10,2,0,0,0,0,0,0,0,1,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, X03 temporal split",best tuned classical set,2,1,0,0,2,0,0,0,0,0,0,0,0,1
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, X03 temporal split",tuned or matched classical,6,3,0,4,2,0,0,0,0,0,0,0,1,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, follow-up B per q (stored fits)",best tuned classical set,6,1,0,2,4,0,0,0,0,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, follow-up B per q (stored fits)",tuned or matched classical,18,3,0,12,6,0,0,0,0,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, M22b MinMax fitted on training rows",best tuned classical set,12,1,0,3,9,0,0,0,0,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, M22b MinMax fitted on training rows",tuned or matched classical,48,5,0,31,17,0,0,0,0,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, B33 SVC tolerance",best tuned classical set,4,1,0,1,3,0,0,0,0,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, B33 SVC tolerance",tuned or matched classical,20,5,0,9,11,0,0,0,0,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Hybrid study, L1 MinMax fitted on training rows (10 seeds)",tuned or matched classical,12,3,0,3,9,0,0,0,0,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"S5 scale validation, large arm",tuned or matched classical,252,2,0,140,112,0,0,0,0,0,0,0,89,54
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"S5 scale validation, public data sets",tuned or matched classical,207,2,0,119,88,0,0,0,0,0,0,0,102,64
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"S5 scale validation, low-N arm",tuned or matched classical,36,2,18,12,24,0,0,0,0,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"S5 scale validation, coreset replication arms",tuned or matched classical,36,2,0,12,24,0,0,0,0,0,0,0,5,15
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"S6 coreset-selected training rows, RAD-DINO selection",tuned or matched classical,96,4,0,55,41,0,0,0,0,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"S6b coreset-selected training rows, MedSigLIP v2 selection",tuned or matched classical,96,4,0,42,54,0,0,0,0,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"S6 random arm at 2,370 rows",tuned or matched classical,6,1,0,2,4,0,0,0,0,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"S7 A richer input (insurance, S5 pool)",tuned or matched classical,64,2,0,24,40,0,0,0,0,0,0,0,10,17
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Kernel scaling check A2 (v1 folder): raw scaling, balanced quantum SVM against svm_linear_bal",untuned,11,1,11,3,8,0,0,0,0,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Kernel scaling check A2 (v1 folder): raw scaling, balanced quantum SVM against svm_rbf_cv",tuned or matched classical,11,1,11,2,9,0,0,0,1,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Kernel scaling check A2 (v1 folder): raw scaling, balanced quantum SVM against logreg_bal",untuned,11,1,11,0,11,0,0,0,0,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Kernel scaling check A2 (v1 folder): consistent scaling, balanced quantum SVM against svm_linear_bal",untuned,33,1,33,0,33,0,0,0,33,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Kernel scaling check A2 (v1 folder): consistent scaling, balanced quantum SVM against svm_rbf_cv",tuned or matched classical,33,1,33,0,33,0,0,0,32,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Kernel scaling check A2 (v1 folder): consistent scaling, balanced quantum SVM against logreg_bal",untuned,33,1,33,0,33,0,0,0,33,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Noise-model kernel, 3 seeds, earlier files (f1)",untuned,2,1,0,0,2,0,0,0,0,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Noise-model kernel, 3 seeds, earlier files (accuracy)",untuned,2,1,0,1,1,0,0,0,0,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Noise-model kernel, 3 seeds, earlier files (auc)",untuned,2,1,0,0,2,0,0,0,0,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Noise-model kernel, 3 seeds, clean files (f1)",untuned,2,1,0,0,2,0,0,0,0,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Noise-model kernel, 3 seeds, clean files (accuracy)",untuned,2,1,0,0,2,0,0,0,0,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Noise-model kernel, 3 seeds, clean files (auc)",untuned,2,1,0,2,0,0,0,0,0,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Data-matched entangling graph (N6), seeds 0 to 9",untuned,120,20,120,69,51,0,0,6,0,3,0,3,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Encoding range (R3), MIMIC, variant level, against the linear SVM on the encoding features",untuned,84,14,84,27,57,0,0,3,42,0,28,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Encoding range (R3), MIMIC, variant level, against the RBF SVM on the encoding features",untuned,84,14,84,18,66,0,0,0,41,0,36,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Encoding range (R3), breast_cancer, variant level, against the linear SVM on the encoding features",untuned,45,15,45,4,40,1,0,0,28,0,20,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Encoding range (R3), breast_cancer, variant level, against the RBF SVM on the encoding features",untuned,45,15,45,4,41,0,0,0,29,0,22,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Encoding range (R3), synthetic_noisy, variant level, against the linear SVM on the encoding features",untuned,45,15,45,24,21,0,0,18,19,1,17,1,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Encoding range (R3), synthetic_noisy, variant level, against the RBF SVM on the encoding features",untuned,45,15,45,6,39,0,0,1,26,0,21,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Equivalence R6, set r1: QSVM against each tuned classifier on the same PCA-q features",tuned or matched classical,60,10,0,41,19,0,0,0,0,0,0,0,19,4
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Geometry-guided kernel selection (S2), three selection rules",untuned,30,3,30,9,21,0,0,0,0,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Geometry-guided kernel selection (S2), three selection rules",tuned or matched classical,30,3,30,5,25,0,0,0,0,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,Q2SAR replication: each of the 8 single fidelity kernels against Gradient Boosting,"untuned, unweighted",48,48,0,13,35,0,0,0,0,0,0,0,12,24
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,Q2SAR replication: the quantum-only set of 8 fidelity kernels against Gradient Boosting,"untuned, unweighted",24,24,0,12,12,0,0,0,0,0,0,0,8,12
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,Q2SAR replication: hybrid sum kernels (8 fidelity + 3 RBF) against Gradient Boosting,"untuned, unweighted",12,12,0,12,0,0,0,0,0,0,0,0,11,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,Q2SAR replication: one kernel selected from the hybrid set (8 fidelity + 3 RBF) against Gradient Boosting,"untuned, unweighted",9,9,0,9,0,0,0,0,0,0,0,0,9,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,Reopened dead ends (N1): circuit variants against the balanced linear SVM on the same features,untuned,114,57,114,18,96,0,0,3,70,1,67,1,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,Reopened dead ends (N1): circuit variants against the balanced RBF SVM on the same features,untuned,114,57,114,11,103,0,0,0,60,0,59,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,Stacking (N2): classical stack plus one QSVM against the classical stack,untuned,32,4,32,10,22,0,0,0,1,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Subgroup behaviour (N4): subgroup-averaged F1 and AUC, QSVM against the classical SVMs",untuned,144,24,144,76,68,0,0,10,11,3,5,3,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Subgroup behaviour (N4): subgroup-averaged F1 and AUC, QSVM against the classical SVMs",tuned or matched classical,36,6,36,18,18,0,0,0,4,0,2,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Trained quantum kernel (S1) against the classical baselines, test f1",untuned,16,2,16,12,4,0,0,1,1,0,1,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Trained quantum kernel (S1) against the classical baselines, test f1",tuned or matched classical,8,1,8,5,3,0,0,1,1,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Trained quantum kernel (S1) against the classical baselines, test auc",untuned,16,2,0,9,7,0,0,0,0,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Trained quantum kernel (S1) against the classical baselines, test auc",tuned or matched classical,8,1,0,6,2,0,0,0,0,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Trained quantum kernel (S1) against the classical baselines, test accuracy",untuned,16,2,0,2,14,0,0,0,0,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Trained quantum kernel (S1) against the classical baselines, test accuracy",tuned or matched classical,8,1,0,1,7,0,0,0,0,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Encoding range (R3), MIMIC, family means of the several-variant families, against svm_linear_bal (E0 features)",untuned,12,2,12,1,11,0,0,0,7,0,4,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Encoding range (R3), breast_cancer, family means of the several-variant families, against svm_linear_bal (E0 features)",untuned,6,2,6,0,6,0,0,0,6,0,6,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Encoding range (R3), synthetic_noisy, family means of the several-variant families, against svm_linear_bal (E0 features)",untuned,6,2,6,0,6,0,0,0,5,0,3,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Encoding range (R3), MIMIC, family means of the several-variant families, against svm_rbf_bal (E0 features)",untuned,12,2,12,0,12,0,0,0,11,0,9,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Encoding range (R3), breast_cancer, family means of the several-variant families, against svm_rbf_bal (E0 features)",untuned,6,2,6,0,6,0,0,0,6,0,6,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Encoding range (R3), synthetic_noisy, family means of the several-variant families, against svm_rbf_bal (E0 features)",untuned,6,2,6,0,6,0,0,0,6,0,6,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Encoding range (R3), MIMIC, one-variant families, against best of four untuned classical (oracle, per seed on test)",best tuned classical set,36,6,36,0,36,0,0,0,28,0,19,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Encoding range (R3), MIMIC, family means of the several-variant families, against best of four untuned classical (oracle, per seed on test)",best tuned classical set,18,3,18,0,18,0,0,0,15,0,13,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Encoding range (R3), breast_cancer, one-variant families, against best of four untuned classical (oracle, per seed on test)",best tuned classical set,18,6,18,0,18,0,0,0,16,0,15,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Encoding range (R3), breast_cancer, family means of the several-variant families, against best of four untuned classical (oracle, per seed on test)",best tuned classical set,9,3,9,0,9,0,0,0,9,0,8,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Encoding range (R3), synthetic_noisy, one-variant families, against best of four untuned classical (oracle, per seed on test)",best tuned classical set,18,6,18,1,17,0,0,0,10,0,9,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Encoding range (R3), synthetic_noisy, family means of the several-variant families, against best of four untuned classical (oracle, per seed on test)",best tuned classical set,9,3,9,0,9,0,0,0,8,0,7,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Scale v3 (insurance, q 20 to full), seeds 0 to 9",tuned or matched classical,792,24,792,134,658,0,0,16,328,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Scale v3 (insurance, q 20 to full), seeds 0 to 9",untuned,132,4,132,51,81,0,0,10,14,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Finite-shot run, exact kernel at beta 1 and q 4 to 16, AUC",tuned or matched classical,8,1,8,3,5,0,0,0,2,0,1,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Finite-shot sweep, exact kernel at 64 qubits",tuned or matched classical,8,4,8,2,6,0,0,0,4,0,2,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Finite-shot sweep, sampled kernels at q 4 to 64",tuned or matched classical,240,40,240,14,226,0,0,0,181,0,155,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Noise model at q 4, 6, 8 on 400 training rows",tuned or matched classical,180,30,180,77,103,0,0,0,21,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Noise model at q 4, 6, 8 on 400 training rows, follow-up against the linear SVM",untuned,84,14,84,12,72,0,0,0,7,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Bands A and B on 20 training draws from the pool, 6,000-row test set, F1","untuned, unweighted",64,8,0,46,18,0,0,0,0,0,0,0,41,14
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Bands A and B on 20 training draws from the pool, 6,000-row test set, F1",untuned,64,8,0,36,28,0,0,0,0,0,0,0,10,8
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Bands A and B on 20 training draws from the pool, 6,000-row test set, AUC","untuned, unweighted",32,4,0,12,20,0,0,0,0,0,0,0,9,11
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Bands A and B on 20 training draws from the pool, 6,000-row test set, AUC",untuned,32,4,0,19,13,0,0,0,0,0,0,0,14,9
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Insurance bands A, B, C by AUC, refit with stored predictions","untuned, unweighted",33,1,33,21,12,0,0,5,8,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Insurance bands A, B, C by AUC, refit with stored predictions",untuned,132,4,132,86,46,0,0,17,11,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Insurance bands A, B, C by AUC, refit with stored predictions",tuned or matched classical,58,2,58,31,27,0,0,4,9,0,1,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Insurance bands A, B, C by AUC, refit with stored predictions",best tuned classical set,36,6,36,9,27,0,0,1,22,0,22,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Unweighted quantum SVM against the unweighted RBF SVM by AUC, refit with stored predictions","untuned, unweighted",33,1,33,15,18,0,0,1,3,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Band cells with a tuned quantum arm, seeds 0 to 9",tuned or matched classical,132,4,132,43,89,0,0,1,9,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Band cells with a tuned quantum arm, seeds 0 to 9",best tuned classical set,132,4,132,0,132,0,0,0,98,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Band cells, quantum SVM at C = 1 with train-only preprocessing, seeds 0 to 9",tuned or matched classical,132,4,132,50,82,0,0,5,18,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Band cells, quantum SVM at C = 1 with train-only preprocessing, seeds 0 to 9",best tuned classical set,132,4,132,1,131,0,0,0,108,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Band C contrast refitted on all 33 cells in the tuned-quantum run, seeds 0 to 9",best tuned classical set,54,2,54,1,53,0,0,0,39,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Band models by AUC in the tuned-quantum run, seeds 0 to 9",best tuned classical set,54,2,54,0,54,0,0,0,49,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Band cells on wider tuning grids, seeds 0 to 19",tuned or matched classical,132,4,132,58,74,0,0,4,13,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Band families A and B with train-only preprocessing, seeds 0 to 19","untuned, unweighted",132,4,132,76,52,4,0,28,22,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Band families A and B with train-only preprocessing, seeds 0 to 19",untuned,264,8,264,151,113,0,0,22,17,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Two-repetition band cells (insurance), parent run, seeds 0 to 9",untuned,120,8,120,49,71,0,0,12,26,0,8,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Two-repetition band cells (insurance), parent run, seeds 0 to 9",tuned or matched classical,60,4,60,21,39,0,0,2,12,0,9,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Two-repetition band cells (insurance), parent run, seeds 0 to 9",best tuned classical set,60,4,60,22,38,0,0,4,12,0,6,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Favourable regime, original run: 12 feature maps, engineered labels, seeds 0 to 19",tuned or matched classical,3840,16,3840,2654,1186,0,0,1895,439,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Favourable regime, original run: 12 feature maps, engineered labels, seeds 0 to 19",best tuned classical set,960,8,960,518,441,1,0,344,172,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Favourable regime, original run: 12 feature maps, engineered labels, seeds 0 to 19",untuned,3840,16,3840,3377,462,1,0,2677,174,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Favourable regime, first widening (stages 0 to 4), five maps, secondary metrics pooled over q",tuned or matched classical,60,6,60,53,7,0,0,47,1,47,0,45,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Favourable regime, first widening (stages 0 to 4), five maps, secondary metrics pooled over q",best tuned classical set,30,3,30,19,11,0,0,16,1,15,0,14,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Favourable regime, second widening (C up to 1e8 and 1e10, tenfold cap), map bsp_r2, pooled over q",tuned or matched classical,4,2,4,4,0,0,0,4,0,4,0,4,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Favourable regime, second widening (C up to 1e8 and 1e10, tenfold cap), map bsp_r2, pooled over q",best tuned classical set,2,1,2,2,0,0,0,2,0,2,0,2,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Favourable regime, comparators run, map bsp_r2, pooled over q: single comparators and the stored best set",tuned or matched classical,6,3,6,6,0,0,0,6,0,6,0,6,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Trained circuit T07c (200 SPSA iterations, calibrated gain), insurance, seeds 0 to 9",tuned or matched classical,20,4,0,5,15,0,0,0,0,0,0,0,0,4
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Issue 55 design: learned weights of a K_Q + b K_RBF + c K_lin, insurance, seeds 0 to 9",tuned or matched classical,48,6,48,22,26,0,0,0,0,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Issue 55 design: learned weights of a K_Q + b K_RBF + c K_lin, insurance, seeds 0 to 9",untuned,96,12,96,55,41,0,0,11,5,0,1,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Issue 55 design: learned three-kernel sum against the bar of the issues, insurance, seeds 0 to 9",tuned or matched classical,48,6,48,27,21,0,0,2,1,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Issue 55 rerun of the control arms: quantum SVM against the RBF SVM at C = 1, insurance, seeds 0 to 9",untuned,32,4,32,18,14,0,0,6,1,1,1,1,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Issue 55 rerun of the control arms: quantum SVM against the bar of the issues (contrasts added after the results), insurance, seeds 0 to 9",tuned or matched classical,32,4,32,22,10,0,0,3,3,0,1,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Issue 55 rerun of the control arms: quantum SVM against the bar of the issues (contrasts added after the results), insurance, seeds 0 to 9",untuned,32,4,32,20,12,0,0,0,3,0,1,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Issue 56 design: PLS or LDA projection in place of PCA, kernels on the same features, insurance, seeds 0 to 9",untuned,96,12,96,50,46,0,0,11,6,3,2,3,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Issue 56 design: PLS or LDA projection in place of PCA, kernels on the same features, insurance, seeds 0 to 9",tuned or matched classical,48,6,48,2,46,0,0,0,31,0,29,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Issue 56 design: quantum kernel on PLS or LDA features against the bar on PCA features, insurance, seeds 0 to 9",tuned or matched classical,48,6,48,19,29,0,0,7,15,2,10,2,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Issue 56 design: quantum kernel on PLS or LDA features against the bar on PCA features, insurance, seeds 0 to 9",untuned,48,6,48,20,28,0,0,6,14,3,10,3,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Issue 56 null arm: PLS fitted on permuted training labels, kernels on the same features, insurance, seeds 0 to 9",untuned,48,6,48,20,28,0,0,1,3,0,1,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Issue 56 null arm: PLS fitted on permuted training labels, kernels on the same features, insurance, seeds 0 to 9",tuned or matched classical,24,3,24,8,16,0,0,2,3,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Issue 56 null arm: quantum kernel on permuted-label PLS features against the bar on PCA features, insurance, seeds 0 to 9",tuned or matched classical,24,3,24,3,21,0,0,0,12,0,9,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Issue 56 null arm: quantum kernel on permuted-label PLS features against the bar on PCA features, insurance, seeds 0 to 9",untuned,24,3,24,0,24,0,0,0,12,0,7,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Issue 56 rerun of the control (PCA arm): quantum SVM against the classical models, insurance, seeds 0 to 9",tuned or matched classical,24,3,24,10,14,0,0,0,3,0,1,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Issue 57 design: per-feature and single bandwidth of the quantum kernel against RBF models at C = 1, insurance, seeds 0 to 9",untuned,96,12,96,46,50,0,0,13,7,4,0,4,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Issue 57 design: per-feature and single bandwidth of the quantum kernel against RBF models at C = 1, insurance, seeds 0 to 9",tuned or matched classical,48,6,48,38,10,0,0,10,1,3,0,3,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Issue 57 design: per-feature bandwidth quantum kernel against the bar of the issues, insurance, seeds 0 to 9",tuned or matched classical,48,6,48,14,34,0,0,1,6,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Issue 57 design: per-feature bandwidth quantum kernel against the bar of the issues, insurance, seeds 0 to 9",untuned,48,6,48,14,34,0,0,1,7,0,1,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Issue 57: contrasts added after the results (single-scale RBF by the same rule, CV-tuned RBF), insurance, seeds 0 to 9",tuned or matched classical,144,18,144,52,92,0,0,5,7,1,0,1,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"P2 gate: covariant quantum kernel against the classical kernel with the same symmetry, echo clip sets, one split",tuned or matched classical,6,2,0,3,3,0,0,0,0,0,0,0,1,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"P2 gate: covariant quantum kernel against logistic regression on the pooled embedding, echo clip sets, one split",tuned or matched classical,6,2,0,0,6,0,0,0,0,0,0,0,0,6
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"P2 gate: covariant quantum kernel against the best nonlinear or set-based classical model, echo clip sets, one split",best tuned classical set,6,2,0,0,6,0,0,0,0,0,0,0,0,6
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"P3 gate: re-uploading fidelity kernels against the RBF SVM on the same 12 inputs, matched finding labels, one split",tuned or matched classical,92,8,0,19,73,0,0,0,0,0,0,0,3,43
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"P3 gate: re-uploading fidelity kernels against logistic regression on the full embedding, matched finding labels, one split",tuned or matched classical,96,8,0,0,96,0,0,0,0,0,0,0,0,91
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"P3 gate: re-uploading fidelity kernels against the best nonlinear classical model, matched finding labels, one split",best tuned classical set,96,8,0,0,96,0,0,0,0,0,0,0,0,90
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"P4 gate: connected two-body projected kernel on a learned projection against classical counterparts, few-shot finding labels, 5 draws",tuned or matched classical,176,4,0,6,170,0,0,0,0,0,0,0,3,162
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"P4 gate: connected two-body projected kernel against the best classical model of the cell, few-shot finding labels, 5 draws",best tuned classical set,44,1,0,0,44,0,0,0,0,0,0,0,0,44
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"P5 gate: Born-rule density-matrix classifier against classical models, three finding labels, one split",tuned or matched classical,18,3,0,1,17,0,0,0,0,0,0,0,0,14
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"P5 gate: Born-rule density-matrix classifier against classical models, three finding labels, one split",best tuned classical set,6,1,0,0,6,0,0,0,0,0,0,0,0,6
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"P6 noise model, main run: fidelity and local-observable kernels against the tuned RBF SVM, MIMIC-CXR insurance, 400 training rows",tuned or matched classical,72,12,0,8,64,0,0,0,0,0,0,0,0,45
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"P6 noise model, main run: fidelity and local-observable kernels against the tuned RBF SVM, MNIST pairs, 400 training rows",tuned or matched classical,72,12,0,2,70,0,0,0,0,0,0,0,0,58
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Two-repetition map, six finding labels, wide grids, train_only scaling, seeds 0 to 9",tuned or matched classical,360,4,360,97,263,0,0,2,94,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Two-repetition map, six finding labels, wide grids, train_only scaling, seeds 0 to 9",best tuned classical set,360,4,360,12,348,0,0,0,306,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Two-repetition map, six finding labels, wide grids, transductive scaling, seeds 0 to 9",tuned or matched classical,120,4,120,36,84,0,0,0,43,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Two-repetition map, six finding labels, wide grids, transductive scaling, seeds 0 to 9",best tuned classical set,120,4,120,0,120,0,0,0,113,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Favourable regime beyond 16 qubits, map bsp_r2, per encoder and q (20, 24, 28, 32), engineered labels built at each q",best tuned classical set,8,1,8,8,0,0,0,8,0,8,0,8,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"Favourable regime beyond 16 qubits, map bsp_r2, per encoder and q (20, 24, 28, 32), engineered labels built at each q",tuned or matched classical,8,1,8,8,0,0,0,8,0,8,0,8,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,Candidate leads on new data (run 17): the 16 candidate cells of the census refitted by their source code on draws of new patients (public cells: new splits),tuned or matched classical,32,24,32,23,9,0,0,11,0,9,0,5,0,0
+V3 additionally without the experiments on the earlier embedding files,"MIMIC insurance, bands A and B","untuned, unweighted",66,2,66,39,23,4,0,22,11,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"MIMIC insurance, bands A and B",untuned,198,6,198,92,106,0,0,5,14,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"MIMIC insurance, bands A and B",tuned or matched classical,66,2,66,18,48,0,0,1,5,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"MIMIC insurance, band C",best tuned classical set,72,12,72,7,65,0,0,2,48,0,38,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Encoder screen, insurance",untuned,142,2,142,57,85,0,0,5,14,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"MIMIC, CheXpert finding labels",untuned,216,4,216,91,125,0,0,6,23,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"MIMIC, CheXpert finding labels",tuned or matched classical,108,2,108,34,74,0,0,0,14,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"MIMIC, comorbidity labels",untuned,108,4,108,53,55,0,0,4,4,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"MIMIC, comorbidity labels",tuned or matched classical,54,2,54,20,34,0,0,1,1,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,CheXpert insurance,"untuned, unweighted",68,4,68,31,37,0,0,7,7,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,CheXpert insurance,untuned,204,12,204,99,105,0,0,13,18,0,2,0,0,0
+V3 additionally without the experiments on the earlier embedding files,CheXpert insurance,tuned or matched classical,68,4,68,41,27,0,0,1,0,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,Ten public tabular datasets,untuned,192,12,192,96,92,4,0,24,41,7,23,7,0,0
+V3 additionally without the experiments on the earlier embedding files,Ten public tabular datasets,tuned or matched classical,96,6,96,31,61,4,0,1,25,0,14,0,0,0
+V3 additionally without the experiments on the earlier embedding files,MNIST and Fashion-MNIST,"untuned, unweighted",1440,36,1440,1096,321,23,0,745,50,101,6,101,0,0
+V3 additionally without the experiments on the earlier embedding files,MNIST and Fashion-MNIST,tuned or matched classical,960,24,960,205,734,21,0,9,320,0,41,0,0,0
+V3 additionally without the experiments on the earlier embedding files,MNIST and Fashion-MNIST,untuned,1440,36,1440,1093,333,14,0,738,54,94,5,94,0,0
+V3 additionally without the experiments on the earlier embedding files,"MNIST and Fashion-MNIST, larger N","untuned, unweighted",810,18,810,371,438,1,0,277,338,34,20,34,0,0
+V3 additionally without the experiments on the earlier embedding files,"MNIST and Fashion-MNIST, larger N",tuned or matched classical,540,12,540,55,482,3,0,4,373,0,27,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"MNIST and Fashion-MNIST, larger N",untuned,810,18,810,374,435,1,0,271,335,35,21,35,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, main table",tuned or matched classical,366,61,366,194,172,0,0,40,41,21,33,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, main table",best tuned classical set,108,18,108,43,65,0,0,7,17,2,4,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, C1 planted-signal controls",untuned,72,4,72,37,35,0,0,29,27,26,25,26,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, C1 planted-signal controls",tuned or matched classical,180,10,180,159,21,0,0,91,0,79,0,75,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, C2 small training sets",tuned or matched classical,140,14,140,77,63,0,0,21,23,3,17,1,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, C2 small training sets",best tuned classical set,20,2,20,8,12,0,0,2,0,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, C2c small training sets, fresh draws",tuned or matched classical,24,2,24,12,12,0,0,4,3,1,0,1,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, C2c small training sets, fresh draws",untuned,12,1,12,12,0,0,0,6,0,3,0,3,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, C3 six finding labels at q 4 to 12",best tuned classical set,24,2,24,3,21,0,0,0,2,0,1,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, C3 six finding labels at q 4 to 12",tuned or matched classical,192,16,192,69,123,0,0,14,30,6,23,4,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, B02 six finding labels at q 64 to 256",best tuned classical set,12,1,12,6,6,0,0,0,2,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, B02 six finding labels at q 64 to 256",tuned or matched classical,60,5,60,34,26,0,0,14,7,4,0,3,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, B01b Fashion-MNIST 64 qubits",tuned or matched classical,8,8,8,5,3,0,0,3,2,3,2,3,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, L56b supervised (PLS) reduction",tuned or matched classical,36,6,0,23,13,0,0,0,0,0,0,0,16,5
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, L56c random projection and PCA reduction",tuned or matched classical,54,9,0,28,26,0,0,0,0,0,0,0,19,9
+V3 additionally without the experiments on the earlier embedding files,S9 echo cohort,tuned or matched classical,64,2,0,33,31,0,0,0,0,0,0,0,5,4
+V3 additionally without the experiments on the earlier embedding files,S9 Covertype,tuned or matched classical,4,1,0,2,2,0,0,0,0,0,0,0,0,1
+V3 additionally without the experiments on the earlier embedding files,"S9 insurance, full embedding, 36,837-row pool",best tuned classical set,2,1,0,1,1,0,0,0,0,0,0,0,0,1
+V3 additionally without the experiments on the earlier embedding files,"Larger cohorts (PE and echo labels, N up to 8,000)",untuned,384,12,384,216,168,0,0,113,66,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Larger cohorts (PE and echo labels, N up to 8,000)",tuned or matched classical,128,4,96,26,70,0,32,2,25,0,8,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Two-repetition map, six finding labels, seeds 0 to 9",tuned or matched classical,360,6,360,118,242,0,0,5,73,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Two-repetition map, six finding labels, seeds 0 to 9",best tuned classical set,360,6,360,14,346,0,0,0,288,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Two-repetition map, six finding labels, seeds 0 to 9",untuned,240,4,240,144,96,0,0,31,6,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Two-repetition band cells (insurance), stored families refitted",untuned,120,8,120,44,76,0,0,11,24,0,8,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Two-repetition band cells (insurance), stored families refitted",tuned or matched classical,60,4,60,22,38,0,0,1,13,0,6,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Two-repetition band cells (insurance), stored families refitted",best tuned classical set,60,4,60,25,35,0,0,1,13,0,5,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Two-repetition band cells (insurance), wide grids",tuned or matched classical,60,4,60,36,24,0,0,0,1,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,Finite-shot sweep above 64 qubits,tuned or matched classical,220,22,220,10,210,0,0,1,175,1,153,1,0,0
+V3 additionally without the experiments on the earlier embedding files,"Noise model at 8 qubits, all training rows",tuned or matched classical,28,14,28,10,18,0,0,1,3,0,2,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"MIMIC, CheXpert finding labels, trained kernel on three labels, q 8, seeds 0 to 4",untuned,18,2,18,9,9,0,0,0,0,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"MIMIC, CheXpert finding labels, permuted-label null",untuned,108,2,108,37,71,0,0,3,7,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"MIMIC, comorbidity labels, permuted-label null",untuned,54,2,54,15,39,0,0,0,6,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"MIMIC, demographic labels, rerun on clean v2 files, seeds 0 to 9",untuned,30,2,30,15,15,0,0,4,3,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, stage 1 (q 4 to 12), seeds 0 to 9",best tuned classical set,72,12,72,9,63,0,0,1,20,0,10,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, stage 1 (q 4 to 12), seeds 0 to 9",tuned or matched classical,48,8,48,24,24,0,0,3,1,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, stage 2 (q 64 to 256), seeds 0 to 9",best tuned classical set,54,9,54,1,53,0,0,0,20,0,10,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, stage 2 (q 64 to 256), seeds 0 to 9",tuned or matched classical,18,3,18,6,12,0,0,0,3,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, C4 entangling circuits at q 64 to 256",tuned or matched classical,340,58,340,49,291,0,0,3,192,0,180,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, C4 entangling circuits at q 64 to 256",best tuned classical set,412,70,412,6,406,0,0,0,309,0,279,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, F1 Ising-chain circuits at q 64 to 256",tuned or matched classical,192,32,192,30,162,0,0,1,134,0,130,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, F1 Ising-chain circuits at q 64 to 256",best tuned classical set,192,32,192,11,181,0,0,0,136,0,129,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, follow-up A (seeds 10 to 19 and all 20)",best tuned classical set,12,6,12,8,4,0,0,2,0,1,0,1,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, follow-up A, same rule on the classical set",tuned or matched classical,28,14,14,5,23,0,0,0,0,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, RM1 rank-matched RBF control",tuned or matched classical,16,2,16,10,6,0,0,2,0,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, RM1 rank-matched RBF control",untuned,16,2,16,9,7,0,0,4,2,2,1,2,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, B01 public non-medical data",tuned or matched classical,144,12,144,72,72,0,0,37,53,34,46,32,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, B01 public non-medical data",best tuned classical set,24,2,24,5,19,0,0,0,16,0,14,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, C6 two-local observables",tuned or matched classical,30,15,30,1,29,0,0,0,17,0,16,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, XGB1 XGBoost comparator",tuned or matched classical,20,5,20,14,6,0,0,13,4,13,3,10,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, H1 control (C12), group B",tuned or matched classical,16,4,16,9,7,0,0,4,0,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, H1 control (C12), group C2",tuned or matched classical,50,5,50,18,32,0,0,6,18,2,6,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, H1 control (C12), group C3",tuned or matched classical,60,5,60,20,40,0,0,8,12,2,7,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, H2 control (C7m), group B",tuned or matched classical,20,5,20,15,5,0,0,2,1,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, H2 control (C7m), group C2",tuned or matched classical,90,9,90,18,72,0,0,0,17,0,9,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, H2 control (C7m), group C3",tuned or matched classical,107,9,107,36,71,0,0,13,29,5,15,1,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, E2 extended grid for the entangling circuits",tuned or matched classical,6,3,6,0,6,0,0,0,2,0,2,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, P1 planted-signal control at q 64 to 256",tuned or matched classical,32,4,32,27,5,0,0,17,2,14,2,14,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, P1 planted-signal control at q 64 to 256",untuned,16,2,16,10,6,0,0,8,2,7,2,7,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, N1 negative control (labels permuted)",tuned or matched classical,70,19,70,33,37,0,0,0,2,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, N1 negative control (labels permuted)",best tuned classical set,33,9,33,13,20,0,0,0,0,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, K09 more learners",best tuned classical set,30,5,0,21,9,0,0,0,0,0,0,0,4,1
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, L55 learned kernel weights",tuned or matched classical,12,3,0,7,5,0,0,0,0,0,0,0,1,2
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, L56 supervised projections (first run)",tuned or matched classical,18,3,0,5,13,0,0,0,0,0,0,0,1,6
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, L57 per-feature bandwidths",tuned or matched classical,12,2,0,3,9,0,0,0,0,0,0,0,1,2
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, O08 richer observables (q 4 to 12)",tuned or matched classical,16,3,0,2,14,0,0,0,0,0,0,0,0,1
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, O08b richer observables (q 64, 128)",tuned or matched classical,8,2,0,3,5,0,0,0,0,0,0,0,0,5
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, T07 trainable circuit",tuned or matched classical,12,2,0,5,7,0,0,0,0,0,0,0,0,2
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, W27 widened angle-scale grid",tuned or matched classical,12,2,0,10,2,0,0,0,0,0,0,0,1,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, X03 temporal split",best tuned classical set,2,1,0,0,2,0,0,0,0,0,0,0,0,1
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, X03 temporal split",tuned or matched classical,6,3,0,4,2,0,0,0,0,0,0,0,1,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, follow-up B per q (stored fits)",best tuned classical set,6,1,0,2,4,0,0,0,0,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, follow-up B per q (stored fits)",tuned or matched classical,18,3,0,12,6,0,0,0,0,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, M22b MinMax fitted on training rows",best tuned classical set,12,1,0,3,9,0,0,0,0,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, M22b MinMax fitted on training rows",tuned or matched classical,48,5,0,31,17,0,0,0,0,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, B33 SVC tolerance",best tuned classical set,4,1,0,1,3,0,0,0,0,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, B33 SVC tolerance",tuned or matched classical,20,5,0,9,11,0,0,0,0,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Hybrid study, L1 MinMax fitted on training rows (10 seeds)",tuned or matched classical,12,3,0,3,9,0,0,0,0,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"S5 scale validation, large arm",tuned or matched classical,252,2,0,140,112,0,0,0,0,0,0,0,89,54
+V3 additionally without the experiments on the earlier embedding files,"S5 scale validation, public data sets",tuned or matched classical,207,2,0,119,88,0,0,0,0,0,0,0,102,64
+V3 additionally without the experiments on the earlier embedding files,"S5 scale validation, low-N arm",tuned or matched classical,36,2,18,12,24,0,0,0,0,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"S5 scale validation, coreset replication arms",tuned or matched classical,36,2,0,12,24,0,0,0,0,0,0,0,5,15
+V3 additionally without the experiments on the earlier embedding files,"S6 coreset-selected training rows, RAD-DINO selection",tuned or matched classical,96,4,0,55,41,0,0,0,0,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"S6b coreset-selected training rows, MedSigLIP v2 selection",tuned or matched classical,96,4,0,42,54,0,0,0,0,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"S6 random arm at 2,370 rows",tuned or matched classical,6,1,0,2,4,0,0,0,0,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"S7 A richer input (insurance, S5 pool)",tuned or matched classical,64,2,0,24,40,0,0,0,0,0,0,0,10,17
+V3 additionally without the experiments on the earlier embedding files,"Noise-model kernel, 3 seeds, clean files (f1)",untuned,2,1,0,0,2,0,0,0,0,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Noise-model kernel, 3 seeds, clean files (accuracy)",untuned,2,1,0,0,2,0,0,0,0,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Noise-model kernel, 3 seeds, clean files (auc)",untuned,2,1,0,2,0,0,0,0,0,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Data-matched entangling graph (N6), seeds 0 to 9",untuned,120,20,120,69,51,0,0,6,0,3,0,3,0,0
+V3 additionally without the experiments on the earlier embedding files,"Encoding range (R3), MIMIC, variant level, against the linear SVM on the encoding features",untuned,84,14,84,27,57,0,0,3,42,0,28,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Encoding range (R3), MIMIC, variant level, against the RBF SVM on the encoding features",untuned,84,14,84,18,66,0,0,0,41,0,36,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Encoding range (R3), breast_cancer, variant level, against the linear SVM on the encoding features",untuned,45,15,45,4,40,1,0,0,28,0,20,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Encoding range (R3), breast_cancer, variant level, against the RBF SVM on the encoding features",untuned,45,15,45,4,41,0,0,0,29,0,22,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Encoding range (R3), synthetic_noisy, variant level, against the linear SVM on the encoding features",untuned,45,15,45,24,21,0,0,18,19,1,17,1,0,0
+V3 additionally without the experiments on the earlier embedding files,"Encoding range (R3), synthetic_noisy, variant level, against the RBF SVM on the encoding features",untuned,45,15,45,6,39,0,0,1,26,0,21,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Equivalence R6, set r1: QSVM against each tuned classifier on the same PCA-q features",tuned or matched classical,60,10,0,41,19,0,0,0,0,0,0,0,19,4
+V3 additionally without the experiments on the earlier embedding files,"Geometry-guided kernel selection (S2), three selection rules",untuned,30,3,30,9,21,0,0,0,0,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Geometry-guided kernel selection (S2), three selection rules",tuned or matched classical,30,3,30,5,25,0,0,0,0,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,Q2SAR replication: each of the 8 single fidelity kernels against Gradient Boosting,"untuned, unweighted",48,48,0,13,35,0,0,0,0,0,0,0,12,24
+V3 additionally without the experiments on the earlier embedding files,Q2SAR replication: the quantum-only set of 8 fidelity kernels against Gradient Boosting,"untuned, unweighted",24,24,0,12,12,0,0,0,0,0,0,0,8,12
+V3 additionally without the experiments on the earlier embedding files,Q2SAR replication: hybrid sum kernels (8 fidelity + 3 RBF) against Gradient Boosting,"untuned, unweighted",12,12,0,12,0,0,0,0,0,0,0,0,11,0
+V3 additionally without the experiments on the earlier embedding files,Q2SAR replication: one kernel selected from the hybrid set (8 fidelity + 3 RBF) against Gradient Boosting,"untuned, unweighted",9,9,0,9,0,0,0,0,0,0,0,0,9,0
+V3 additionally without the experiments on the earlier embedding files,Reopened dead ends (N1): circuit variants against the balanced linear SVM on the same features,untuned,114,57,114,18,96,0,0,3,70,1,67,1,0,0
+V3 additionally without the experiments on the earlier embedding files,Reopened dead ends (N1): circuit variants against the balanced RBF SVM on the same features,untuned,114,57,114,11,103,0,0,0,60,0,59,0,0,0
+V3 additionally without the experiments on the earlier embedding files,Stacking (N2): classical stack plus one QSVM against the classical stack,untuned,32,4,32,10,22,0,0,0,1,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Subgroup behaviour (N4): subgroup-averaged F1 and AUC, QSVM against the classical SVMs",untuned,144,24,144,76,68,0,0,10,11,3,5,3,0,0
+V3 additionally without the experiments on the earlier embedding files,"Subgroup behaviour (N4): subgroup-averaged F1 and AUC, QSVM against the classical SVMs",tuned or matched classical,36,6,36,18,18,0,0,0,4,0,2,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Trained quantum kernel (S1) against the classical baselines, test f1",untuned,16,2,16,12,4,0,0,1,1,0,1,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Trained quantum kernel (S1) against the classical baselines, test f1",tuned or matched classical,8,1,8,5,3,0,0,1,1,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Trained quantum kernel (S1) against the classical baselines, test auc",untuned,16,2,0,9,7,0,0,0,0,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Trained quantum kernel (S1) against the classical baselines, test auc",tuned or matched classical,8,1,0,6,2,0,0,0,0,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Trained quantum kernel (S1) against the classical baselines, test accuracy",untuned,16,2,0,2,14,0,0,0,0,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Trained quantum kernel (S1) against the classical baselines, test accuracy",tuned or matched classical,8,1,0,1,7,0,0,0,0,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Encoding range (R3), MIMIC, family means of the several-variant families, against svm_linear_bal (E0 features)",untuned,12,2,12,1,11,0,0,0,7,0,4,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Encoding range (R3), breast_cancer, family means of the several-variant families, against svm_linear_bal (E0 features)",untuned,6,2,6,0,6,0,0,0,6,0,6,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Encoding range (R3), synthetic_noisy, family means of the several-variant families, against svm_linear_bal (E0 features)",untuned,6,2,6,0,6,0,0,0,5,0,3,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Encoding range (R3), MIMIC, family means of the several-variant families, against svm_rbf_bal (E0 features)",untuned,12,2,12,0,12,0,0,0,11,0,9,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Encoding range (R3), breast_cancer, family means of the several-variant families, against svm_rbf_bal (E0 features)",untuned,6,2,6,0,6,0,0,0,6,0,6,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Encoding range (R3), synthetic_noisy, family means of the several-variant families, against svm_rbf_bal (E0 features)",untuned,6,2,6,0,6,0,0,0,6,0,6,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Encoding range (R3), MIMIC, one-variant families, against best of four untuned classical (oracle, per seed on test)",best tuned classical set,36,6,36,0,36,0,0,0,28,0,19,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Encoding range (R3), MIMIC, family means of the several-variant families, against best of four untuned classical (oracle, per seed on test)",best tuned classical set,18,3,18,0,18,0,0,0,15,0,13,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Encoding range (R3), breast_cancer, one-variant families, against best of four untuned classical (oracle, per seed on test)",best tuned classical set,18,6,18,0,18,0,0,0,16,0,15,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Encoding range (R3), breast_cancer, family means of the several-variant families, against best of four untuned classical (oracle, per seed on test)",best tuned classical set,9,3,9,0,9,0,0,0,9,0,8,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Encoding range (R3), synthetic_noisy, one-variant families, against best of four untuned classical (oracle, per seed on test)",best tuned classical set,18,6,18,1,17,0,0,0,10,0,9,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Encoding range (R3), synthetic_noisy, family means of the several-variant families, against best of four untuned classical (oracle, per seed on test)",best tuned classical set,9,3,9,0,9,0,0,0,8,0,7,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Scale v3 (insurance, q 20 to full), seeds 0 to 9",tuned or matched classical,792,24,792,134,658,0,0,16,328,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Scale v3 (insurance, q 20 to full), seeds 0 to 9",untuned,132,4,132,51,81,0,0,10,14,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Finite-shot run, exact kernel at beta 1 and q 4 to 16, AUC",tuned or matched classical,8,1,8,3,5,0,0,0,2,0,1,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Finite-shot sweep, exact kernel at 64 qubits",tuned or matched classical,8,4,8,2,6,0,0,0,4,0,2,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Finite-shot sweep, sampled kernels at q 4 to 64",tuned or matched classical,240,40,240,14,226,0,0,0,181,0,155,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Noise model at q 4, 6, 8 on 400 training rows",tuned or matched classical,180,30,180,77,103,0,0,0,21,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Noise model at q 4, 6, 8 on 400 training rows, follow-up against the linear SVM",untuned,84,14,84,12,72,0,0,0,7,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Bands A and B on 20 training draws from the pool, 6,000-row test set, F1","untuned, unweighted",64,8,0,46,18,0,0,0,0,0,0,0,41,14
+V3 additionally without the experiments on the earlier embedding files,"Bands A and B on 20 training draws from the pool, 6,000-row test set, F1",untuned,64,8,0,36,28,0,0,0,0,0,0,0,10,8
+V3 additionally without the experiments on the earlier embedding files,"Bands A and B on 20 training draws from the pool, 6,000-row test set, AUC","untuned, unweighted",32,4,0,12,20,0,0,0,0,0,0,0,9,11
+V3 additionally without the experiments on the earlier embedding files,"Bands A and B on 20 training draws from the pool, 6,000-row test set, AUC",untuned,32,4,0,19,13,0,0,0,0,0,0,0,14,9
+V3 additionally without the experiments on the earlier embedding files,"Insurance bands A, B, C by AUC, refit with stored predictions","untuned, unweighted",33,1,33,21,12,0,0,5,8,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Insurance bands A, B, C by AUC, refit with stored predictions",untuned,132,4,132,86,46,0,0,17,11,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Insurance bands A, B, C by AUC, refit with stored predictions",tuned or matched classical,58,2,58,31,27,0,0,4,9,0,1,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Insurance bands A, B, C by AUC, refit with stored predictions",best tuned classical set,36,6,36,9,27,0,0,1,22,0,22,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Unweighted quantum SVM against the unweighted RBF SVM by AUC, refit with stored predictions","untuned, unweighted",33,1,33,15,18,0,0,1,3,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Band cells with a tuned quantum arm, seeds 0 to 9",tuned or matched classical,132,4,132,43,89,0,0,1,9,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Band cells with a tuned quantum arm, seeds 0 to 9",best tuned classical set,132,4,132,0,132,0,0,0,98,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Band cells, quantum SVM at C = 1 with train-only preprocessing, seeds 0 to 9",tuned or matched classical,132,4,132,50,82,0,0,5,18,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Band cells, quantum SVM at C = 1 with train-only preprocessing, seeds 0 to 9",best tuned classical set,132,4,132,1,131,0,0,0,108,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Band C contrast refitted on all 33 cells in the tuned-quantum run, seeds 0 to 9",best tuned classical set,54,2,54,1,53,0,0,0,39,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Band models by AUC in the tuned-quantum run, seeds 0 to 9",best tuned classical set,54,2,54,0,54,0,0,0,49,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Band cells on wider tuning grids, seeds 0 to 19",tuned or matched classical,132,4,132,58,74,0,0,4,13,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Band families A and B with train-only preprocessing, seeds 0 to 19","untuned, unweighted",132,4,132,76,52,4,0,28,22,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Band families A and B with train-only preprocessing, seeds 0 to 19",untuned,264,8,264,151,113,0,0,22,17,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Two-repetition band cells (insurance), parent run, seeds 0 to 9",untuned,120,8,120,49,71,0,0,12,26,0,8,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Two-repetition band cells (insurance), parent run, seeds 0 to 9",tuned or matched classical,60,4,60,21,39,0,0,2,12,0,9,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Two-repetition band cells (insurance), parent run, seeds 0 to 9",best tuned classical set,60,4,60,22,38,0,0,4,12,0,6,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Favourable regime, original run: 12 feature maps, engineered labels, seeds 0 to 19",tuned or matched classical,3840,16,3840,2654,1186,0,0,1895,439,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Favourable regime, original run: 12 feature maps, engineered labels, seeds 0 to 19",best tuned classical set,960,8,960,518,441,1,0,344,172,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Favourable regime, original run: 12 feature maps, engineered labels, seeds 0 to 19",untuned,3840,16,3840,3377,462,1,0,2677,174,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Favourable regime, first widening (stages 0 to 4), five maps, secondary metrics pooled over q",tuned or matched classical,60,6,60,53,7,0,0,47,1,47,0,45,0,0
+V3 additionally without the experiments on the earlier embedding files,"Favourable regime, first widening (stages 0 to 4), five maps, secondary metrics pooled over q",best tuned classical set,30,3,30,19,11,0,0,16,1,15,0,14,0,0
+V3 additionally without the experiments on the earlier embedding files,"Favourable regime, second widening (C up to 1e8 and 1e10, tenfold cap), map bsp_r2, pooled over q",tuned or matched classical,4,2,4,4,0,0,0,4,0,4,0,4,0,0
+V3 additionally without the experiments on the earlier embedding files,"Favourable regime, second widening (C up to 1e8 and 1e10, tenfold cap), map bsp_r2, pooled over q",best tuned classical set,2,1,2,2,0,0,0,2,0,2,0,2,0,0
+V3 additionally without the experiments on the earlier embedding files,"Favourable regime, comparators run, map bsp_r2, pooled over q: single comparators and the stored best set",tuned or matched classical,6,3,6,6,0,0,0,6,0,6,0,6,0,0
+V3 additionally without the experiments on the earlier embedding files,"Trained circuit T07c (200 SPSA iterations, calibrated gain), insurance, seeds 0 to 9",tuned or matched classical,20,4,0,5,15,0,0,0,0,0,0,0,0,4
+V3 additionally without the experiments on the earlier embedding files,"Issue 55 design: learned weights of a K_Q + b K_RBF + c K_lin, insurance, seeds 0 to 9",tuned or matched classical,48,6,48,22,26,0,0,0,0,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Issue 55 design: learned weights of a K_Q + b K_RBF + c K_lin, insurance, seeds 0 to 9",untuned,96,12,96,55,41,0,0,11,5,0,1,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Issue 55 design: learned three-kernel sum against the bar of the issues, insurance, seeds 0 to 9",tuned or matched classical,48,6,48,27,21,0,0,2,1,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Issue 55 rerun of the control arms: quantum SVM against the RBF SVM at C = 1, insurance, seeds 0 to 9",untuned,32,4,32,18,14,0,0,6,1,1,1,1,0,0
+V3 additionally without the experiments on the earlier embedding files,"Issue 55 rerun of the control arms: quantum SVM against the bar of the issues (contrasts added after the results), insurance, seeds 0 to 9",tuned or matched classical,32,4,32,22,10,0,0,3,3,0,1,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Issue 55 rerun of the control arms: quantum SVM against the bar of the issues (contrasts added after the results), insurance, seeds 0 to 9",untuned,32,4,32,20,12,0,0,0,3,0,1,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Issue 56 design: PLS or LDA projection in place of PCA, kernels on the same features, insurance, seeds 0 to 9",untuned,96,12,96,50,46,0,0,11,6,3,2,3,0,0
+V3 additionally without the experiments on the earlier embedding files,"Issue 56 design: PLS or LDA projection in place of PCA, kernels on the same features, insurance, seeds 0 to 9",tuned or matched classical,48,6,48,2,46,0,0,0,31,0,29,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Issue 56 design: quantum kernel on PLS or LDA features against the bar on PCA features, insurance, seeds 0 to 9",tuned or matched classical,48,6,48,19,29,0,0,7,15,2,10,2,0,0
+V3 additionally without the experiments on the earlier embedding files,"Issue 56 design: quantum kernel on PLS or LDA features against the bar on PCA features, insurance, seeds 0 to 9",untuned,48,6,48,20,28,0,0,6,14,3,10,3,0,0
+V3 additionally without the experiments on the earlier embedding files,"Issue 56 null arm: PLS fitted on permuted training labels, kernels on the same features, insurance, seeds 0 to 9",untuned,48,6,48,20,28,0,0,1,3,0,1,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Issue 56 null arm: PLS fitted on permuted training labels, kernels on the same features, insurance, seeds 0 to 9",tuned or matched classical,24,3,24,8,16,0,0,2,3,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Issue 56 null arm: quantum kernel on permuted-label PLS features against the bar on PCA features, insurance, seeds 0 to 9",tuned or matched classical,24,3,24,3,21,0,0,0,12,0,9,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Issue 56 null arm: quantum kernel on permuted-label PLS features against the bar on PCA features, insurance, seeds 0 to 9",untuned,24,3,24,0,24,0,0,0,12,0,7,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Issue 56 rerun of the control (PCA arm): quantum SVM against the classical models, insurance, seeds 0 to 9",tuned or matched classical,24,3,24,10,14,0,0,0,3,0,1,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Issue 57 design: per-feature and single bandwidth of the quantum kernel against RBF models at C = 1, insurance, seeds 0 to 9",untuned,96,12,96,46,50,0,0,13,7,4,0,4,0,0
+V3 additionally without the experiments on the earlier embedding files,"Issue 57 design: per-feature and single bandwidth of the quantum kernel against RBF models at C = 1, insurance, seeds 0 to 9",tuned or matched classical,48,6,48,38,10,0,0,10,1,3,0,3,0,0
+V3 additionally without the experiments on the earlier embedding files,"Issue 57 design: per-feature bandwidth quantum kernel against the bar of the issues, insurance, seeds 0 to 9",tuned or matched classical,48,6,48,14,34,0,0,1,6,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Issue 57 design: per-feature bandwidth quantum kernel against the bar of the issues, insurance, seeds 0 to 9",untuned,48,6,48,14,34,0,0,1,7,0,1,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Issue 57: contrasts added after the results (single-scale RBF by the same rule, CV-tuned RBF), insurance, seeds 0 to 9",tuned or matched classical,144,18,144,52,92,0,0,5,7,1,0,1,0,0
+V3 additionally without the experiments on the earlier embedding files,"P2 gate: covariant quantum kernel against the classical kernel with the same symmetry, echo clip sets, one split",tuned or matched classical,6,2,0,3,3,0,0,0,0,0,0,0,1,0
+V3 additionally without the experiments on the earlier embedding files,"P2 gate: covariant quantum kernel against logistic regression on the pooled embedding, echo clip sets, one split",tuned or matched classical,6,2,0,0,6,0,0,0,0,0,0,0,0,6
+V3 additionally without the experiments on the earlier embedding files,"P2 gate: covariant quantum kernel against the best nonlinear or set-based classical model, echo clip sets, one split",best tuned classical set,6,2,0,0,6,0,0,0,0,0,0,0,0,6
+V3 additionally without the experiments on the earlier embedding files,"P3 gate: re-uploading fidelity kernels against the RBF SVM on the same 12 inputs, matched finding labels, one split",tuned or matched classical,92,8,0,19,73,0,0,0,0,0,0,0,3,43
+V3 additionally without the experiments on the earlier embedding files,"P3 gate: re-uploading fidelity kernels against logistic regression on the full embedding, matched finding labels, one split",tuned or matched classical,96,8,0,0,96,0,0,0,0,0,0,0,0,91
+V3 additionally without the experiments on the earlier embedding files,"P3 gate: re-uploading fidelity kernels against the best nonlinear classical model, matched finding labels, one split",best tuned classical set,96,8,0,0,96,0,0,0,0,0,0,0,0,90
+V3 additionally without the experiments on the earlier embedding files,"P4 gate: connected two-body projected kernel on a learned projection against classical counterparts, few-shot finding labels, 5 draws",tuned or matched classical,176,4,0,6,170,0,0,0,0,0,0,0,3,162
+V3 additionally without the experiments on the earlier embedding files,"P4 gate: connected two-body projected kernel against the best classical model of the cell, few-shot finding labels, 5 draws",best tuned classical set,44,1,0,0,44,0,0,0,0,0,0,0,0,44
+V3 additionally without the experiments on the earlier embedding files,"P5 gate: Born-rule density-matrix classifier against classical models, three finding labels, one split",tuned or matched classical,18,3,0,1,17,0,0,0,0,0,0,0,0,14
+V3 additionally without the experiments on the earlier embedding files,"P5 gate: Born-rule density-matrix classifier against classical models, three finding labels, one split",best tuned classical set,6,1,0,0,6,0,0,0,0,0,0,0,0,6
+V3 additionally without the experiments on the earlier embedding files,"P6 noise model, main run: fidelity and local-observable kernels against the tuned RBF SVM, MIMIC-CXR insurance, 400 training rows",tuned or matched classical,72,12,0,8,64,0,0,0,0,0,0,0,0,45
+V3 additionally without the experiments on the earlier embedding files,"P6 noise model, main run: fidelity and local-observable kernels against the tuned RBF SVM, MNIST pairs, 400 training rows",tuned or matched classical,72,12,0,2,70,0,0,0,0,0,0,0,0,58
+V3 additionally without the experiments on the earlier embedding files,"Two-repetition map, six finding labels, wide grids, train_only scaling, seeds 0 to 9",tuned or matched classical,360,4,360,97,263,0,0,2,94,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Two-repetition map, six finding labels, wide grids, train_only scaling, seeds 0 to 9",best tuned classical set,360,4,360,12,348,0,0,0,306,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Two-repetition map, six finding labels, wide grids, transductive scaling, seeds 0 to 9",tuned or matched classical,120,4,120,36,84,0,0,0,43,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Two-repetition map, six finding labels, wide grids, transductive scaling, seeds 0 to 9",best tuned classical set,120,4,120,0,120,0,0,0,113,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"Favourable regime beyond 16 qubits, map bsp_r2, per encoder and q (20, 24, 28, 32), engineered labels built at each q",best tuned classical set,8,1,8,8,0,0,0,8,0,8,0,8,0,0
+V3 additionally without the experiments on the earlier embedding files,"Favourable regime beyond 16 qubits, map bsp_r2, per encoder and q (20, 24, 28, 32), engineered labels built at each q",tuned or matched classical,8,1,8,8,0,0,0,8,0,8,0,8,0,0
+V3 additionally without the experiments on the earlier embedding files,Candidate leads on new data (run 17): the 16 candidate cells of the census refitted by their source code on draws of new patients (public cells: new splits),tuned or matched classical,32,24,32,23,9,0,0,11,0,9,0,5,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"MIMIC insurance, bands A and B","untuned, unweighted",66,2,66,39,23,4,0,22,11,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"MIMIC insurance, bands A and B",untuned,198,6,198,92,106,0,0,5,14,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"MIMIC insurance, bands A and B",tuned or matched classical,66,2,66,18,48,0,0,1,5,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"MIMIC insurance, band C",best tuned classical set,72,12,72,7,65,0,0,2,48,0,38,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Encoder screen, insurance",untuned,142,2,142,57,85,0,0,5,14,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"MIMIC, CheXpert finding labels",untuned,216,4,216,91,125,0,0,6,23,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"MIMIC, CheXpert finding labels",tuned or matched classical,108,2,108,34,74,0,0,0,14,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"MIMIC, comorbidity labels",untuned,108,4,108,53,55,0,0,4,4,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"MIMIC, comorbidity labels",tuned or matched classical,54,2,54,20,34,0,0,1,1,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"MIMIC, demographic labels (v1 folder)",untuned,30,2,30,14,16,0,0,0,0,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"MIMIC insurance, tuned quantum (v1 folder)",tuned or matched classical,30,3,30,17,13,0,0,1,1,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,CheXpert insurance,"untuned, unweighted",68,4,68,31,37,0,0,7,7,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,CheXpert insurance,untuned,204,12,204,99,105,0,0,13,18,0,2,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,CheXpert insurance,tuned or matched classical,68,4,68,41,27,0,0,1,0,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,Ten public tabular datasets,untuned,192,12,192,96,92,4,0,24,41,7,23,7,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,Ten public tabular datasets,tuned or matched classical,96,6,96,31,61,4,0,1,25,0,14,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,MNIST and Fashion-MNIST,"untuned, unweighted",1440,36,1440,1096,321,23,0,745,50,101,6,101,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,MNIST and Fashion-MNIST,tuned or matched classical,960,24,960,205,734,21,0,9,320,0,41,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,MNIST and Fashion-MNIST,untuned,1440,36,1440,1093,333,14,0,738,54,94,5,94,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"MNIST and Fashion-MNIST, larger N","untuned, unweighted",810,18,810,371,438,1,0,277,338,34,20,34,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"MNIST and Fashion-MNIST, larger N",tuned or matched classical,540,12,540,55,482,3,0,4,373,0,27,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"MNIST and Fashion-MNIST, larger N",untuned,810,18,810,374,435,1,0,271,335,35,21,35,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, main table",tuned or matched classical,366,61,366,194,172,0,0,40,41,21,33,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, main table",best tuned classical set,108,18,108,43,65,0,0,7,17,2,4,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, C1 planted-signal controls",untuned,72,4,72,37,35,0,0,29,27,26,25,26,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, C1 planted-signal controls",tuned or matched classical,180,10,180,159,21,0,0,91,0,79,0,75,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, C2 small training sets",tuned or matched classical,140,14,140,77,63,0,0,21,23,3,17,1,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, C2 small training sets",best tuned classical set,20,2,20,8,12,0,0,2,0,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, C2c small training sets, fresh draws",tuned or matched classical,24,2,24,12,12,0,0,4,3,1,0,1,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, C2c small training sets, fresh draws",untuned,12,1,12,12,0,0,0,6,0,3,0,3,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, C3 six finding labels at q 4 to 12",best tuned classical set,24,2,24,3,21,0,0,0,2,0,1,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, C3 six finding labels at q 4 to 12",tuned or matched classical,192,16,192,69,123,0,0,14,30,6,23,4,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, B02 six finding labels at q 64 to 256",best tuned classical set,12,1,12,6,6,0,0,0,2,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, B02 six finding labels at q 64 to 256",tuned or matched classical,60,5,60,34,26,0,0,14,7,4,0,3,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, B01b Fashion-MNIST 64 qubits",tuned or matched classical,8,8,8,5,3,0,0,3,2,3,2,3,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, L56b supervised (PLS) reduction",tuned or matched classical,36,6,0,23,13,0,0,0,0,0,0,0,16,5
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, L56c random projection and PCA reduction",tuned or matched classical,54,9,0,28,26,0,0,0,0,0,0,0,19,9
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,S9 echo cohort,tuned or matched classical,64,2,0,33,31,0,0,0,0,0,0,0,5,4
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,S9 Covertype,tuned or matched classical,4,1,0,2,2,0,0,0,0,0,0,0,0,1
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"S9 insurance, full embedding, 36,837-row pool",best tuned classical set,2,1,0,1,1,0,0,0,0,0,0,0,0,1
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Larger cohorts (PE and echo labels, N up to 8,000)",untuned,384,12,384,216,168,0,0,113,66,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Larger cohorts (PE and echo labels, N up to 8,000)",tuned or matched classical,128,4,96,26,70,0,32,2,25,0,8,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Two-repetition map, six finding labels, seeds 0 to 9",tuned or matched classical,360,6,360,118,242,0,0,5,73,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Two-repetition map, six finding labels, seeds 0 to 9",best tuned classical set,360,6,360,14,346,0,0,0,288,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Two-repetition map, six finding labels, seeds 0 to 9",untuned,240,4,240,144,96,0,0,31,6,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Two-repetition band cells (insurance), stored families refitted",untuned,120,8,120,44,76,0,0,11,24,0,8,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Two-repetition band cells (insurance), stored families refitted",tuned or matched classical,60,4,60,22,38,0,0,1,13,0,6,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Two-repetition band cells (insurance), stored families refitted",best tuned classical set,60,4,60,25,35,0,0,1,13,0,5,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Two-repetition band cells (insurance), wide grids",tuned or matched classical,60,4,60,36,24,0,0,0,1,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,Finite-shot sweep above 64 qubits,tuned or matched classical,220,22,220,10,210,0,0,1,175,1,153,1,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Noise model at 8 qubits, all training rows",tuned or matched classical,28,14,28,10,18,0,0,1,3,0,2,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"MIMIC, CheXpert finding labels, trained kernel on three labels, q 8, seeds 0 to 4",untuned,18,2,18,9,9,0,0,0,0,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"MIMIC, CheXpert finding labels, permuted-label null",untuned,108,2,108,37,71,0,0,3,7,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"MIMIC, comorbidity labels, permuted-label null",untuned,54,2,54,15,39,0,0,0,6,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"MIMIC, demographic labels, rerun on clean v2 files, seeds 0 to 9",untuned,30,2,30,15,15,0,0,4,3,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, stage 1 (q 4 to 12), seeds 0 to 9",best tuned classical set,72,12,72,9,63,0,0,1,20,0,10,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, stage 1 (q 4 to 12), seeds 0 to 9",tuned or matched classical,48,8,48,24,24,0,0,3,1,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, stage 2 (q 64 to 256), seeds 0 to 9",best tuned classical set,54,9,54,1,53,0,0,0,20,0,10,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, stage 2 (q 64 to 256), seeds 0 to 9",tuned or matched classical,18,3,18,6,12,0,0,0,3,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, C4 entangling circuits at q 64 to 256",tuned or matched classical,340,58,340,49,291,0,0,3,192,0,180,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, C4 entangling circuits at q 64 to 256",best tuned classical set,412,70,412,6,406,0,0,0,309,0,279,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, F1 Ising-chain circuits at q 64 to 256",tuned or matched classical,192,32,192,30,162,0,0,1,134,0,130,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, F1 Ising-chain circuits at q 64 to 256",best tuned classical set,192,32,192,11,181,0,0,0,136,0,129,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, follow-up A (seeds 10 to 19 and all 20)",best tuned classical set,12,6,12,8,4,0,0,2,0,1,0,1,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, follow-up A, same rule on the classical set",tuned or matched classical,28,14,14,5,23,0,0,0,0,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, RM1 rank-matched RBF control",tuned or matched classical,16,2,16,10,6,0,0,2,0,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, RM1 rank-matched RBF control",untuned,16,2,16,9,7,0,0,4,2,2,1,2,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, B01 public non-medical data",tuned or matched classical,144,12,144,72,72,0,0,37,53,34,46,32,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, B01 public non-medical data",best tuned classical set,24,2,24,5,19,0,0,0,16,0,14,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, C6 two-local observables",tuned or matched classical,30,15,30,1,29,0,0,0,17,0,16,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, XGB1 XGBoost comparator",tuned or matched classical,20,5,20,14,6,0,0,13,4,13,3,10,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, H1 control (C12), group B",tuned or matched classical,16,4,16,9,7,0,0,4,0,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, H1 control (C12), group C2",tuned or matched classical,50,5,50,18,32,0,0,6,18,2,6,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, H1 control (C12), group C3",tuned or matched classical,60,5,60,20,40,0,0,8,12,2,7,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, H2 control (C7m), group B",tuned or matched classical,20,5,20,15,5,0,0,2,1,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, H2 control (C7m), group C2",tuned or matched classical,90,9,90,18,72,0,0,0,17,0,9,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, H2 control (C7m), group C3",tuned or matched classical,107,9,107,36,71,0,0,13,29,5,15,1,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, E2 extended grid for the entangling circuits",tuned or matched classical,6,3,6,0,6,0,0,0,2,0,2,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, P1 planted-signal control at q 64 to 256",tuned or matched classical,32,4,32,27,5,0,0,17,2,14,2,14,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, P1 planted-signal control at q 64 to 256",untuned,16,2,16,10,6,0,0,8,2,7,2,7,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, N1 negative control (labels permuted)",tuned or matched classical,70,19,70,33,37,0,0,0,2,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, N1 negative control (labels permuted)",best tuned classical set,33,9,33,13,20,0,0,0,0,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, K09 more learners",best tuned classical set,30,5,0,21,9,0,0,0,0,0,0,0,4,1
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, L55 learned kernel weights",tuned or matched classical,12,3,0,7,5,0,0,0,0,0,0,0,1,2
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, L56 supervised projections (first run)",tuned or matched classical,18,3,0,5,13,0,0,0,0,0,0,0,1,6
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, L57 per-feature bandwidths",tuned or matched classical,12,2,0,3,9,0,0,0,0,0,0,0,1,2
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, O08 richer observables (q 4 to 12)",tuned or matched classical,16,3,0,2,14,0,0,0,0,0,0,0,0,1
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, O08b richer observables (q 64, 128)",tuned or matched classical,8,2,0,3,5,0,0,0,0,0,0,0,0,5
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, T07 trainable circuit",tuned or matched classical,12,2,0,5,7,0,0,0,0,0,0,0,0,2
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, W27 widened angle-scale grid",tuned or matched classical,12,2,0,10,2,0,0,0,0,0,0,0,1,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, X03 temporal split",best tuned classical set,2,1,0,0,2,0,0,0,0,0,0,0,0,1
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, X03 temporal split",tuned or matched classical,6,3,0,4,2,0,0,0,0,0,0,0,1,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, follow-up B per q (stored fits)",best tuned classical set,6,1,0,2,4,0,0,0,0,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, follow-up B per q (stored fits)",tuned or matched classical,18,3,0,12,6,0,0,0,0,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, M22b MinMax fitted on training rows",best tuned classical set,12,1,0,3,9,0,0,0,0,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, M22b MinMax fitted on training rows",tuned or matched classical,48,5,0,31,17,0,0,0,0,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, B33 SVC tolerance",best tuned classical set,4,1,0,1,3,0,0,0,0,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, B33 SVC tolerance",tuned or matched classical,20,5,0,9,11,0,0,0,0,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Hybrid study, L1 MinMax fitted on training rows (10 seeds)",tuned or matched classical,12,3,0,3,9,0,0,0,0,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"S5 scale validation, large arm",tuned or matched classical,252,2,0,140,112,0,0,0,0,0,0,0,89,54
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"S5 scale validation, public data sets",tuned or matched classical,207,2,0,119,88,0,0,0,0,0,0,0,102,64
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"S5 scale validation, low-N arm",tuned or matched classical,36,2,18,12,24,0,0,0,0,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"S5 scale validation, coreset replication arms",tuned or matched classical,36,2,0,12,24,0,0,0,0,0,0,0,5,15
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"S6 coreset-selected training rows, RAD-DINO selection",tuned or matched classical,96,4,0,55,41,0,0,0,0,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"S6b coreset-selected training rows, MedSigLIP v2 selection",tuned or matched classical,96,4,0,42,54,0,0,0,0,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"S6 random arm at 2,370 rows",tuned or matched classical,6,1,0,2,4,0,0,0,0,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"S7 A richer input (insurance, S5 pool)",tuned or matched classical,64,2,0,24,40,0,0,0,0,0,0,0,10,17
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Kernel scaling check A2 (v1 folder): consistent scaling, balanced quantum SVM against svm_linear_bal",untuned,22,1,22,0,22,0,0,0,22,0,22,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Kernel scaling check A2 (v1 folder): consistent scaling, balanced quantum SVM against svm_rbf_cv",tuned or matched classical,22,1,22,0,22,0,0,0,22,0,22,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Kernel scaling check A2 (v1 folder): consistent scaling, balanced quantum SVM against logreg_bal",untuned,22,1,22,0,22,0,0,0,22,0,22,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Noise-model kernel, 3 seeds, clean files (f1)",untuned,2,1,0,0,2,0,0,0,0,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Noise-model kernel, 3 seeds, clean files (accuracy)",untuned,2,1,0,0,2,0,0,0,0,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Noise-model kernel, 3 seeds, clean files (auc)",untuned,2,1,0,2,0,0,0,0,0,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Data-matched entangling graph (N6), seeds 0 to 9",untuned,120,20,120,69,51,0,0,6,0,3,0,3,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Encoding range (R3), MIMIC, variant level, against the linear SVM on the encoding features",untuned,84,14,84,27,57,0,0,3,42,0,28,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Encoding range (R3), MIMIC, variant level, against the RBF SVM on the encoding features",untuned,84,14,84,18,66,0,0,0,41,0,36,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Encoding range (R3), breast_cancer, variant level, against the linear SVM on the encoding features",untuned,45,15,45,4,40,1,0,0,28,0,20,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Encoding range (R3), breast_cancer, variant level, against the RBF SVM on the encoding features",untuned,45,15,45,4,41,0,0,0,29,0,22,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Encoding range (R3), synthetic_noisy, variant level, against the linear SVM on the encoding features",untuned,45,15,45,24,21,0,0,18,19,1,17,1,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Encoding range (R3), synthetic_noisy, variant level, against the RBF SVM on the encoding features",untuned,45,15,45,6,39,0,0,1,26,0,21,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Equivalence R6, set r1: QSVM against each tuned classifier on the same PCA-q features",tuned or matched classical,60,10,0,41,19,0,0,0,0,0,0,0,19,4
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Geometry-guided kernel selection (S2), three selection rules",untuned,30,3,30,9,21,0,0,0,0,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Geometry-guided kernel selection (S2), three selection rules",tuned or matched classical,30,3,30,5,25,0,0,0,0,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,Q2SAR replication: each of the 8 single fidelity kernels against Gradient Boosting,"untuned, unweighted",48,48,0,13,35,0,0,0,0,0,0,0,12,24
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,Q2SAR replication: the quantum-only set of 8 fidelity kernels against Gradient Boosting,"untuned, unweighted",24,24,0,12,12,0,0,0,0,0,0,0,8,12
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,Q2SAR replication: hybrid sum kernels (8 fidelity + 3 RBF) against Gradient Boosting,"untuned, unweighted",12,12,0,12,0,0,0,0,0,0,0,0,11,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,Q2SAR replication: one kernel selected from the hybrid set (8 fidelity + 3 RBF) against Gradient Boosting,"untuned, unweighted",9,9,0,9,0,0,0,0,0,0,0,0,9,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,Reopened dead ends (N1): circuit variants against the balanced linear SVM on the same features,untuned,114,57,114,18,96,0,0,3,70,1,67,1,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,Reopened dead ends (N1): circuit variants against the balanced RBF SVM on the same features,untuned,114,57,114,11,103,0,0,0,60,0,59,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,Stacking (N2): classical stack plus one QSVM against the classical stack,untuned,32,4,32,10,22,0,0,0,1,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Subgroup behaviour (N4): subgroup-averaged F1 and AUC, QSVM against the classical SVMs",untuned,144,24,144,76,68,0,0,10,11,3,5,3,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Subgroup behaviour (N4): subgroup-averaged F1 and AUC, QSVM against the classical SVMs",tuned or matched classical,36,6,36,18,18,0,0,0,4,0,2,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Trained quantum kernel (S1) against the classical baselines, test f1",untuned,16,2,16,12,4,0,0,1,1,0,1,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Trained quantum kernel (S1) against the classical baselines, test f1",tuned or matched classical,8,1,8,5,3,0,0,1,1,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Trained quantum kernel (S1) against the classical baselines, test auc",untuned,16,2,0,9,7,0,0,0,0,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Trained quantum kernel (S1) against the classical baselines, test auc",tuned or matched classical,8,1,0,6,2,0,0,0,0,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Trained quantum kernel (S1) against the classical baselines, test accuracy",untuned,16,2,0,2,14,0,0,0,0,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Trained quantum kernel (S1) against the classical baselines, test accuracy",tuned or matched classical,8,1,0,1,7,0,0,0,0,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Encoding range (R3), MIMIC, family means of the several-variant families, against svm_linear_bal (E0 features)",untuned,12,2,12,1,11,0,0,0,7,0,4,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Encoding range (R3), breast_cancer, family means of the several-variant families, against svm_linear_bal (E0 features)",untuned,6,2,6,0,6,0,0,0,6,0,6,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Encoding range (R3), synthetic_noisy, family means of the several-variant families, against svm_linear_bal (E0 features)",untuned,6,2,6,0,6,0,0,0,5,0,3,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Encoding range (R3), MIMIC, family means of the several-variant families, against svm_rbf_bal (E0 features)",untuned,12,2,12,0,12,0,0,0,11,0,9,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Encoding range (R3), breast_cancer, family means of the several-variant families, against svm_rbf_bal (E0 features)",untuned,6,2,6,0,6,0,0,0,6,0,6,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Encoding range (R3), synthetic_noisy, family means of the several-variant families, against svm_rbf_bal (E0 features)",untuned,6,2,6,0,6,0,0,0,6,0,6,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Encoding range (R3), MIMIC, one-variant families, against best of four untuned classical (oracle, per seed on test)",best tuned classical set,36,6,36,0,36,0,0,0,28,0,19,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Encoding range (R3), MIMIC, family means of the several-variant families, against best of four untuned classical (oracle, per seed on test)",best tuned classical set,18,3,18,0,18,0,0,0,15,0,13,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Encoding range (R3), breast_cancer, one-variant families, against best of four untuned classical (oracle, per seed on test)",best tuned classical set,18,6,18,0,18,0,0,0,16,0,15,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Encoding range (R3), breast_cancer, family means of the several-variant families, against best of four untuned classical (oracle, per seed on test)",best tuned classical set,9,3,9,0,9,0,0,0,9,0,8,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Encoding range (R3), synthetic_noisy, one-variant families, against best of four untuned classical (oracle, per seed on test)",best tuned classical set,18,6,18,1,17,0,0,0,10,0,9,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Encoding range (R3), synthetic_noisy, family means of the several-variant families, against best of four untuned classical (oracle, per seed on test)",best tuned classical set,9,3,9,0,9,0,0,0,8,0,7,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Scale v3 (insurance, q 20 to full), seeds 0 to 9",tuned or matched classical,792,24,792,134,658,0,0,16,328,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Scale v3 (insurance, q 20 to full), seeds 0 to 9",untuned,132,4,132,51,81,0,0,10,14,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Finite-shot run, exact kernel at beta 1 and q 4 to 16, AUC",tuned or matched classical,8,1,8,3,5,0,0,0,2,0,1,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Finite-shot sweep, exact kernel at 64 qubits",tuned or matched classical,8,4,8,2,6,0,0,0,4,0,2,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Finite-shot sweep, sampled kernels at q 4 to 64",tuned or matched classical,240,40,240,14,226,0,0,0,181,0,155,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Noise model at q 4, 6, 8 on 400 training rows",tuned or matched classical,180,30,180,77,103,0,0,0,21,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Noise model at q 4, 6, 8 on 400 training rows, follow-up against the linear SVM",untuned,84,14,84,12,72,0,0,0,7,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Bands A and B on 20 training draws from the pool, 6,000-row test set, F1","untuned, unweighted",64,8,0,46,18,0,0,0,0,0,0,0,41,14
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Bands A and B on 20 training draws from the pool, 6,000-row test set, F1",untuned,64,8,0,36,28,0,0,0,0,0,0,0,10,8
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Bands A and B on 20 training draws from the pool, 6,000-row test set, AUC","untuned, unweighted",32,4,0,12,20,0,0,0,0,0,0,0,9,11
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Bands A and B on 20 training draws from the pool, 6,000-row test set, AUC",untuned,32,4,0,19,13,0,0,0,0,0,0,0,14,9
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Insurance bands A, B, C by AUC, refit with stored predictions","untuned, unweighted",33,1,33,21,12,0,0,5,8,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Insurance bands A, B, C by AUC, refit with stored predictions",untuned,132,4,132,86,46,0,0,17,11,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Insurance bands A, B, C by AUC, refit with stored predictions",tuned or matched classical,58,2,58,31,27,0,0,4,9,0,1,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Insurance bands A, B, C by AUC, refit with stored predictions",best tuned classical set,36,6,36,9,27,0,0,1,22,0,22,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Unweighted quantum SVM against the unweighted RBF SVM by AUC, refit with stored predictions","untuned, unweighted",33,1,33,15,18,0,0,1,3,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Band cells with a tuned quantum arm, seeds 0 to 9",tuned or matched classical,132,4,132,43,89,0,0,1,9,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Band cells with a tuned quantum arm, seeds 0 to 9",best tuned classical set,132,4,132,0,132,0,0,0,98,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Band cells, quantum SVM at C = 1 with train-only preprocessing, seeds 0 to 9",tuned or matched classical,132,4,132,50,82,0,0,5,18,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Band cells, quantum SVM at C = 1 with train-only preprocessing, seeds 0 to 9",best tuned classical set,132,4,132,1,131,0,0,0,108,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Band C contrast refitted on all 33 cells in the tuned-quantum run, seeds 0 to 9",best tuned classical set,54,2,54,1,53,0,0,0,39,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Band models by AUC in the tuned-quantum run, seeds 0 to 9",best tuned classical set,54,2,54,0,54,0,0,0,49,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Band cells on wider tuning grids, seeds 0 to 19",tuned or matched classical,132,4,132,58,74,0,0,4,13,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Band families A and B with train-only preprocessing, seeds 0 to 19","untuned, unweighted",132,4,132,76,52,4,0,28,22,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Band families A and B with train-only preprocessing, seeds 0 to 19",untuned,264,8,264,151,113,0,0,22,17,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Two-repetition band cells (insurance), parent run, seeds 0 to 9",untuned,120,8,120,49,71,0,0,12,26,0,8,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Two-repetition band cells (insurance), parent run, seeds 0 to 9",tuned or matched classical,60,4,60,21,39,0,0,2,12,0,9,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Two-repetition band cells (insurance), parent run, seeds 0 to 9",best tuned classical set,60,4,60,22,38,0,0,4,12,0,6,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Favourable regime, original run: 12 feature maps, engineered labels, seeds 0 to 19",tuned or matched classical,3840,16,3840,2654,1186,0,0,1895,439,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Favourable regime, original run: 12 feature maps, engineered labels, seeds 0 to 19",best tuned classical set,960,8,960,518,441,1,0,344,172,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Favourable regime, original run: 12 feature maps, engineered labels, seeds 0 to 19",untuned,3840,16,3840,3377,462,1,0,2677,174,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Favourable regime, first widening (stages 0 to 4), five maps, secondary metrics pooled over q",tuned or matched classical,60,6,60,53,7,0,0,47,1,47,0,45,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Favourable regime, first widening (stages 0 to 4), five maps, secondary metrics pooled over q",best tuned classical set,30,3,30,19,11,0,0,16,1,15,0,14,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Favourable regime, second widening (C up to 1e8 and 1e10, tenfold cap), map bsp_r2, pooled over q",tuned or matched classical,4,2,4,4,0,0,0,4,0,4,0,4,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Favourable regime, second widening (C up to 1e8 and 1e10, tenfold cap), map bsp_r2, pooled over q",best tuned classical set,2,1,2,2,0,0,0,2,0,2,0,2,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Favourable regime, comparators run, map bsp_r2, pooled over q: single comparators and the stored best set",tuned or matched classical,6,3,6,6,0,0,0,6,0,6,0,6,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Trained circuit T07c (200 SPSA iterations, calibrated gain), insurance, seeds 0 to 9",tuned or matched classical,20,4,0,5,15,0,0,0,0,0,0,0,0,4
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Issue 55 design: learned weights of a K_Q + b K_RBF + c K_lin, insurance, seeds 0 to 9",tuned or matched classical,48,6,48,22,26,0,0,0,0,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Issue 55 design: learned weights of a K_Q + b K_RBF + c K_lin, insurance, seeds 0 to 9",untuned,96,12,96,55,41,0,0,11,5,0,1,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Issue 55 design: learned three-kernel sum against the bar of the issues, insurance, seeds 0 to 9",tuned or matched classical,48,6,48,27,21,0,0,2,1,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Issue 55 rerun of the control arms: quantum SVM against the RBF SVM at C = 1, insurance, seeds 0 to 9",untuned,32,4,32,18,14,0,0,6,1,1,1,1,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Issue 55 rerun of the control arms: quantum SVM against the bar of the issues (contrasts added after the results), insurance, seeds 0 to 9",tuned or matched classical,32,4,32,22,10,0,0,3,3,0,1,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Issue 55 rerun of the control arms: quantum SVM against the bar of the issues (contrasts added after the results), insurance, seeds 0 to 9",untuned,32,4,32,20,12,0,0,0,3,0,1,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Issue 56 design: PLS or LDA projection in place of PCA, kernels on the same features, insurance, seeds 0 to 9",untuned,96,12,96,50,46,0,0,11,6,3,2,3,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Issue 56 design: PLS or LDA projection in place of PCA, kernels on the same features, insurance, seeds 0 to 9",tuned or matched classical,48,6,48,2,46,0,0,0,31,0,29,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Issue 56 design: quantum kernel on PLS or LDA features against the bar on PCA features, insurance, seeds 0 to 9",tuned or matched classical,48,6,48,19,29,0,0,7,15,2,10,2,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Issue 56 design: quantum kernel on PLS or LDA features against the bar on PCA features, insurance, seeds 0 to 9",untuned,48,6,48,20,28,0,0,6,14,3,10,3,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Issue 56 null arm: PLS fitted on permuted training labels, kernels on the same features, insurance, seeds 0 to 9",untuned,48,6,48,20,28,0,0,1,3,0,1,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Issue 56 null arm: PLS fitted on permuted training labels, kernels on the same features, insurance, seeds 0 to 9",tuned or matched classical,24,3,24,8,16,0,0,2,3,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Issue 56 null arm: quantum kernel on permuted-label PLS features against the bar on PCA features, insurance, seeds 0 to 9",tuned or matched classical,24,3,24,3,21,0,0,0,12,0,9,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Issue 56 null arm: quantum kernel on permuted-label PLS features against the bar on PCA features, insurance, seeds 0 to 9",untuned,24,3,24,0,24,0,0,0,12,0,7,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Issue 56 rerun of the control (PCA arm): quantum SVM against the classical models, insurance, seeds 0 to 9",tuned or matched classical,24,3,24,10,14,0,0,0,3,0,1,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Issue 57 design: per-feature and single bandwidth of the quantum kernel against RBF models at C = 1, insurance, seeds 0 to 9",untuned,96,12,96,46,50,0,0,13,7,4,0,4,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Issue 57 design: per-feature and single bandwidth of the quantum kernel against RBF models at C = 1, insurance, seeds 0 to 9",tuned or matched classical,48,6,48,38,10,0,0,10,1,3,0,3,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Issue 57 design: per-feature bandwidth quantum kernel against the bar of the issues, insurance, seeds 0 to 9",tuned or matched classical,48,6,48,14,34,0,0,1,6,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Issue 57 design: per-feature bandwidth quantum kernel against the bar of the issues, insurance, seeds 0 to 9",untuned,48,6,48,14,34,0,0,1,7,0,1,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Issue 57: contrasts added after the results (single-scale RBF by the same rule, CV-tuned RBF), insurance, seeds 0 to 9",tuned or matched classical,144,18,144,52,92,0,0,5,7,1,0,1,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"P2 gate: covariant quantum kernel against the classical kernel with the same symmetry, echo clip sets, one split",tuned or matched classical,6,2,0,3,3,0,0,0,0,0,0,0,1,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"P2 gate: covariant quantum kernel against logistic regression on the pooled embedding, echo clip sets, one split",tuned or matched classical,6,2,0,0,6,0,0,0,0,0,0,0,0,6
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"P2 gate: covariant quantum kernel against the best nonlinear or set-based classical model, echo clip sets, one split",best tuned classical set,6,2,0,0,6,0,0,0,0,0,0,0,0,6
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"P3 gate: re-uploading fidelity kernels against the RBF SVM on the same 12 inputs, matched finding labels, one split",tuned or matched classical,92,8,0,19,73,0,0,0,0,0,0,0,3,43
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"P3 gate: re-uploading fidelity kernels against logistic regression on the full embedding, matched finding labels, one split",tuned or matched classical,96,8,0,0,96,0,0,0,0,0,0,0,0,91
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"P3 gate: re-uploading fidelity kernels against the best nonlinear classical model, matched finding labels, one split",best tuned classical set,96,8,0,0,96,0,0,0,0,0,0,0,0,90
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"P4 gate: connected two-body projected kernel on a learned projection against classical counterparts, few-shot finding labels, 5 draws",tuned or matched classical,176,4,0,6,170,0,0,0,0,0,0,0,3,162
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"P4 gate: connected two-body projected kernel against the best classical model of the cell, few-shot finding labels, 5 draws",best tuned classical set,44,1,0,0,44,0,0,0,0,0,0,0,0,44
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"P5 gate: Born-rule density-matrix classifier against classical models, three finding labels, one split",tuned or matched classical,18,3,0,1,17,0,0,0,0,0,0,0,0,14
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"P5 gate: Born-rule density-matrix classifier against classical models, three finding labels, one split",best tuned classical set,6,1,0,0,6,0,0,0,0,0,0,0,0,6
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"P6 noise model, main run: fidelity and local-observable kernels against the tuned RBF SVM, MIMIC-CXR insurance, 400 training rows",tuned or matched classical,72,12,0,8,64,0,0,0,0,0,0,0,0,45
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"P6 noise model, main run: fidelity and local-observable kernels against the tuned RBF SVM, MNIST pairs, 400 training rows",tuned or matched classical,72,12,0,2,70,0,0,0,0,0,0,0,0,58
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Two-repetition map, six finding labels, wide grids, train_only scaling, seeds 0 to 9",tuned or matched classical,360,4,360,97,263,0,0,2,94,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Two-repetition map, six finding labels, wide grids, train_only scaling, seeds 0 to 9",best tuned classical set,360,4,360,12,348,0,0,0,306,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Two-repetition map, six finding labels, wide grids, transductive scaling, seeds 0 to 9",tuned or matched classical,120,4,120,36,84,0,0,0,43,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Two-repetition map, six finding labels, wide grids, transductive scaling, seeds 0 to 9",best tuned classical set,120,4,120,0,120,0,0,0,113,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Favourable regime beyond 16 qubits, map bsp_r2, per encoder and q (20, 24, 28, 32), engineered labels built at each q",best tuned classical set,8,1,8,8,0,0,0,8,0,8,0,8,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"Favourable regime beyond 16 qubits, map bsp_r2, per encoder and q (20, 24, 28, 32), engineered labels built at each q",tuned or matched classical,8,1,8,8,0,0,0,8,0,8,0,8,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,Candidate leads on new data (run 17): the 16 candidate cells of the census refitted by their source code on draws of new patients (public cells: new splits),tuned or matched classical,32,24,32,23,9,0,0,11,0,9,0,5,0,0

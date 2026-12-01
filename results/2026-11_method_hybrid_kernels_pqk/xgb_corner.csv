@@ -1,0 +1,5 @@
+method,runs,share_lowest_capacity,share_min_depth
+xgb_pca,240,0.858,0.908
+xgb_full,40,0.5,0.525
+xgb_pca_wide,240,0.0,0.396
+xgb_full_wide,40,0.0,0.075

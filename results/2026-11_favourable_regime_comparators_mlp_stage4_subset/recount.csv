@@ -1,0 +1,64 @@
+quantity,recount,aggregate,agree
+"perceptron, CV accuracy, stage 4 minus stage 3, medsiglip-448-v2: mean",0.0008425913067629243,0.0008425913067629,1
+"perceptron, CV accuracy, stage 4 minus stage 3, medsiglip-448-v2: lower end of the interval",-9.57574564162245e-05,-9.575745641621484e-05,1
+"perceptron, CV accuracy, stage 4 minus stage 3, medsiglip-448-v2: upper end of the interval",0.001780940069942073,0.0017809400699421,1
+"perceptron, test accuracy, stage 4 minus stage 3, medsiglip-448-v2: mean",-0.002941176470588225,-0.0029411764705882,1
+"perceptron, test accuracy, stage 4 minus stage 3, medsiglip-448-v2: lower end of the interval",-0.007884458953563402,-0.0078844589535634,1
+"perceptron, test accuracy, stage 4 minus stage 3, medsiglip-448-v2: upper end of the interval",0.0020021060123869517,0.0020021060123869,1
+"lead, 19 candidates (stage-3 perceptron), medsiglip-448-v2: mean",0.018724071907243896,0.0187240719072438,1
+"lead, 19 candidates (stage-3 perceptron), medsiglip-448-v2: lower end of the interval",0.005881649593103238,0.0058816495931032,1
+"lead, 19 candidates (stage-3 perceptron), medsiglip-448-v2: seeds ahead",4.0,4.0,1
+"lead, 20 candidates (stage-4 perceptron added), medsiglip-448-v2: mean",0.021665248377832135,0.0216652483778321,1
+"lead, 20 candidates (stage-4 perceptron added), medsiglip-448-v2: lower end of the interval",0.007225588270935652,0.0072255882709356,1
+"lead, 20 candidates (stage-4 perceptron added), medsiglip-448-v2: seeds ahead",4.0,4.0,1
+"edge share at stage 4, medsiglip-448-v2, alpha (L2 penalty), lower end",0.15,0.15,1
+"edge share at stage 4, medsiglip-448-v2, alpha (L2 penalty), upper end",0.0,0.0,1
+"edge share at stage 4, medsiglip-448-v2, hidden layers, lower end",0.0,0.0,1
+"edge share at stage 4, medsiglip-448-v2, hidden layers, upper end",0.3,0.3,1
+"edge share at stage 4, medsiglip-448-v2, initial learning rate, lower end",0.2,0.2,1
+"edge share at stage 4, medsiglip-448-v2, initial learning rate, upper end",0.0,0.0,1
+"edge share at stage 4, medsiglip-448-v2, patience of the early stopping (epochs), lower end",0.0,0.0,1
+"edge share at stage 4, medsiglip-448-v2, patience of the early stopping (epochs), upper end",0.05,0.05,1
+"perceptron, CV accuracy, stage 4 minus stage 3, rad-dino: mean",0.0006336619913900887,0.00063366199139,1
+"perceptron, CV accuracy, stage 4 minus stage 3, rad-dino: lower end of the interval",0.0002230182973854552,0.0002230182973855,1
+"perceptron, CV accuracy, stage 4 minus stage 3, rad-dino: upper end of the interval",0.0010443056853947222,0.0010443056853945,1
+"perceptron, test accuracy, stage 4 minus stage 3, rad-dino: mean",-0.0012587313406375034,-0.0012587313406375,1
+"perceptron, test accuracy, stage 4 minus stage 3, rad-dino: lower end of the interval",-0.007191631024633497,-0.0071916310246335,1
+"perceptron, test accuracy, stage 4 minus stage 3, rad-dino: upper end of the interval",0.00467416834335849,0.0046741683433584,1
+"lead, 19 candidates (stage-3 perceptron), rad-dino: mean",0.014531255540190757,0.0145312555401907,1
+"lead, 19 candidates (stage-3 perceptron), rad-dino: lower end of the interval",0.007290960833120627,0.0072909608331206,1
+"lead, 19 candidates (stage-3 perceptron), rad-dino: seeds ahead",4.0,4.0,1
+"lead, 20 candidates (stage-4 perceptron added), rad-dino: mean",0.01705403680459526,0.0170540368045952,1
+"lead, 20 candidates (stage-4 perceptron added), rad-dino: lower end of the interval",0.01318042634297619,0.0131804263429761,1
+"lead, 20 candidates (stage-4 perceptron added), rad-dino: seeds ahead",4.0,4.0,1
+"edge share at stage 4, rad-dino, alpha (L2 penalty), lower end",0.2,0.2,1
+"edge share at stage 4, rad-dino, alpha (L2 penalty), upper end",0.0,0.0,1
+"edge share at stage 4, rad-dino, hidden layers, lower end",0.1,0.1,1
+"edge share at stage 4, rad-dino, hidden layers, upper end",0.25,0.25,1
+"edge share at stage 4, rad-dino, initial learning rate, lower end",0.05,0.05,1
+"edge share at stage 4, rad-dino, initial learning rate, upper end",0.0,0.0,1
+"edge share at stage 4, rad-dino, patience of the early stopping (epochs), lower end",0.0,0.0,1
+"edge share at stage 4, rad-dino, patience of the early stopping (epochs), upper end",0.35,0.35,1
+"perceptron, CV accuracy, stage 4 minus stage 3, both encoders: mean",0.0007381266490764926,0.0007381266490765,1
+"perceptron, CV accuracy, stage 4 minus stage 3, both encoders: lower end of the interval",0.00038915226612332913,0.0003891522661232,1
+"perceptron, CV accuracy, stage 4 minus stage 3, both encoders: upper end of the interval",0.001087101032029656,0.0010871010320297,1
+"perceptron, test accuracy, stage 4 minus stage 3, both encoders: mean",-0.002099953905612878,-0.0020999539056128,1
+"perceptron, test accuracy, stage 4 minus stage 3, both encoders: lower end of the interval",-0.004601054436748229,-0.0046010544367482,1
+"perceptron, test accuracy, stage 4 minus stage 3, both encoders: upper end of the interval",0.000401146625522473,0.0004011466255224,1
+"lead, 19 candidates (stage-3 perceptron), both encoders: mean",0.016627663723717327,0.0166276637237173,1
+"lead, 19 candidates (stage-3 perceptron), both encoders: lower end of the interval",0.007635404042462955,0.0076354040424629,1
+"lead, 19 candidates (stage-3 perceptron), both encoders: seeds ahead",4.0,4.0,1
+"lead, 20 candidates (stage-4 perceptron added), both encoders: mean",0.019359642591213696,0.0193596425912136,1
+"lead, 20 candidates (stage-4 perceptron added), both encoders: lower end of the interval",0.010917839167748931,0.0109178391677489,1
+"lead, 20 candidates (stage-4 perceptron added), both encoders: seeds ahead",4.0,4.0,1
+"edge share at stage 4, both encoders, alpha (L2 penalty), lower end",0.175,0.175,1
+"edge share at stage 4, both encoders, alpha (L2 penalty), upper end",0.0,0.0,1
+"edge share at stage 4, both encoders, hidden layers, lower end",0.05,0.05,1
+"edge share at stage 4, both encoders, hidden layers, upper end",0.275,0.275,1
+"edge share at stage 4, both encoders, initial learning rate, lower end",0.125,0.125,1
+"edge share at stage 4, both encoders, initial learning rate, upper end",0.0,0.0,1
+"edge share at stage 4, both encoders, patience of the early stopping (epochs), lower end",0.0,0.0,1
+"edge share at stage 4, both encoders, patience of the early stopping (epochs), upper end",0.2,0.2,1
+"ratio of the escalation rule, medsiglip-448-v2",1.1570799602329218,1.1570799602329218,1
+"ratio of the escalation rule, rad-dino",1.1736106874885628,1.1736106874885628,1
+escalation (1 = stage 4 on all 200 units),0.0,0.0,1

@@ -1,0 +1,37 @@
+{
+ "min_test_pos": 30,
+ "testable": [
+  "Atelectasis",
+  "Cardiomegaly",
+  "Lung Opacity",
+  "No Finding",
+  "Pleural Effusion",
+  "Support Devices"
+ ],
+ "not_testable": [
+  "Consolidation",
+  "Edema",
+  "Enlarged Cardiomediastinum",
+  "Fracture",
+  "Lung Lesion",
+  "Pleural Other",
+  "Pneumonia",
+  "Pneumothorax"
+ ],
+ "mean_test_pos": {
+  "Atelectasis": 38.8,
+  "Cardiomegaly": 39.8,
+  "Consolidation": 8.0,
+  "Edema": 21.2,
+  "Enlarged Cardiomediastinum": 5.8,
+  "Fracture": 4.4,
+  "Lung Lesion": 6.4,
+  "Lung Opacity": 46.6,
+  "No Finding": 98.6,
+  "Pleural Effusion": 36.86666666666667,
+  "Pleural Other": 2.0,
+  "Pneumonia": 14.0,
+  "Pneumothorax": 6.2,
+  "Support Devices": 44.8
+ }
+}

@@ -1,0 +1,9 @@
+arm,kernel,cells,max_abs_diff,mean_abs_diff,share_above_1e6,share_above_0001,share_above_0005,cells_only_in_one_run
+cov,q,5760,0.0,0.0,0.0,0.0,0.0,0
+cov,r,3920,0.0,0.0,0.0,0.0,0.0,0
+covtune,q,360,0.0,0.0,0.0,0.0,0.0,0
+covtune,r,245,0.0,0.0,0.0,0.0,0.0,0
+echo,q,6480,0.0,0.0,0.0,0.0,0.0,0
+echo,r,6480,0.0,0.0,0.0,0.0,0.0,0
+fair,q,126,0.0,0.0,0.0,0.0,0.0,0
+fair,r,126,0.0,0.0,0.0,0.0,0.0,0

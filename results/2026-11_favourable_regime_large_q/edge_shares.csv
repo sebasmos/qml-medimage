@@ -1,0 +1,13 @@
+scope,q,n_units,quantum_C_at_lower_end,quantum_C_at_upper_end,quantum_C_median,rbf_C_at_lower_end,rbf_C_at_upper_end,rbf_gamma_at_lower_end,rbf_gamma_at_upper_end,quantum_grid_stage_read_after_the_widening_rule,quantum_pick_changed_by_the_widening_rule,ladder_stage_0_pick_equals_stored_grid_pick
+both encoders,20,40,0.0,0.0,10.0,0.0,0.0,0.0,0.0,0,0,40
+both encoders,24,40,0.0,0.0,10.0,0.0,0.025,0.05,0.0,0,0,40
+both encoders,28,40,0.0,0.0,1.0,0.0,0.0,0.025,0.0,0,0,40
+both encoders,32,40,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0,0,40
+medsiglip-448-v2,20,20,0.0,0.0,5.5,0.0,0.0,0.0,0.0,0,0,20
+medsiglip-448-v2,24,20,0.0,0.0,5.5,0.0,0.0,0.05,0.0,0,0,20
+medsiglip-448-v2,28,20,0.0,0.0,1.0,0.0,0.0,0.05,0.0,0,0,20
+medsiglip-448-v2,32,20,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0,0,20
+rad-dino,20,20,0.0,0.0,10.0,0.0,0.0,0.0,0.0,0,0,20
+rad-dino,24,20,0.0,0.0,10.0,0.0,0.05,0.05,0.0,0,0,20
+rad-dino,28,20,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0,0,20
+rad-dino,32,20,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0,0,20

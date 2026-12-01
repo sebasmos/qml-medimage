@@ -1,0 +1,46 @@
+{
+  "export_commit": "63e270b3fb7611bef8cf8e830a7ab77ca8870fdf",
+  "check_seeds": [
+    0,
+    10
+  ],
+  "n_units_checked": 20,
+  "n_different_nodes": 20,
+  "prod_nodes": [
+    "node1339",
+    "node1615",
+    "node2525"
+  ],
+  "clean_nodes": [
+    "node1331",
+    "node1332",
+    "node1405"
+  ],
+  "tolerance": 0.0042,
+  "mean_abs_diffs": {
+    "abs_diff_q_tuned_acc": 0.0,
+    "abs_diff_rbf_tuned_acc": 0.0,
+    "abs_diff_lin_tuned_acc": 0.0,
+    "abs_diff_bestpooled_acc": 0.0,
+    "abs_diff_delta_rbf_tuned": 0.0,
+    "abs_diff_delta_lin_tuned": 0.0,
+    "abs_diff_delta_bestpooled": 0.0
+  },
+  "max_abs_diffs": {
+    "abs_diff_q_tuned_acc": 0.0,
+    "abs_diff_rbf_tuned_acc": 0.0,
+    "abs_diff_lin_tuned_acc": 0.0,
+    "abs_diff_bestpooled_acc": 0.0,
+    "abs_diff_delta_rbf_tuned": 0.0,
+    "abs_diff_delta_lin_tuned": 0.0,
+    "abs_diff_delta_bestpooled": 0.0
+  },
+  "max_mean_abs_diff": 0.0,
+  "max_abs_diff_pos_frac_train": 0.0,
+  "kernel_arms_nonzero_units": [],
+  "substituted_verdict_changes_adj12": 0,
+  "substituted_verdict_changes_holm_sub": 0,
+  "verdict_changes_adj12_detail": [],
+  "verdict_changes_holm_detail": [],
+  "verdict": "REPRODUCED"
+}

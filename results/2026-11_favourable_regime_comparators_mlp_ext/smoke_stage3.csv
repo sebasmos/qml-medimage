@@ -1,0 +1,11 @@
+unit,points_in_the_selection,stored_points_in_the_selection,same_pick_as_stored,absdiff_cv_acc_vs_stored,absdiff_test_acc_vs_stored,refit_epochs,stored_refit_epochs,same_host_as_stored,refit_sec
+medsiglip-448-v2_bsp_r2_q4_s0,1764,1764,1,0.0,0.0,114,114,0,11.9
+rad-dino_bsp_r2_q4_s3,1764,1764,1,0.0,0.0,107,107,0,6.4
+medsiglip-448-v2_bsp_r2_q6_s11,1764,1764,1,0.0,0.0,378,378,0,23.5
+rad-dino_bsp_r2_q6_s7,1764,1764,1,0.0,0.0,448,448,0,131.2
+medsiglip-448-v2_bsp_r2_q8_s5,1764,1764,1,0.0,0.0,73,73,0,7.4
+rad-dino_bsp_r2_q8_s14,1764,1764,1,0.0,0.0,387,387,0,40.6
+medsiglip-448-v2_bsp_r2_q11_s18,1764,1764,1,0.0,0.0,948,948,0,66.9
+rad-dino_bsp_r2_q11_s2,1764,1764,1,0.0,0.0,69,69,0,2.0
+medsiglip-448-v2_bsp_r2_q16_s9,1764,1764,1,0.0,0.0,312,312,0,6.2
+rad-dino_bsp_r2_q16_s16,1764,1764,1,0.0,0.0,604,604,0,16.5

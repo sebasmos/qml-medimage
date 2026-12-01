@@ -1,0 +1,33 @@
+% data: data/lc_by_class.csv <- results/2026-11_lead_census/census_by_comparator_class.csv (commit 568eccb346, md5 95e7056dbcb4ae8e08efa9fd2640b4b2)
+% data: data/lc_full_size_mimic.csv <- results/2026-11_lead_census/census_full_size_mimic.csv (commit 568eccb346, md5 b1cc565e469e16bb9edb64dbb032cb70)
+% data: data/lc_subsets.csv <- results/2026-11_lead_census/census_subsets.csv (commit 568eccb346, md5 87288d2a40a3914bfb68dd01d6801aec)
+% data: data/lc_versions.csv <- results/2026-11_lead_census/census_versions.csv (commit 568eccb346, md5 a2e134e6b0874d59c2f1e175ec97cca0)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{The census of the experiments up to 11 November 2026 in three nested subsets: all contrasts; without the contrasts of the mis-scaled kernel of the unmatched pipeline and the contrasts in which only one side has class weights; and also without the experiment run on the original embedding files. Number of contrasts and the number in which the quantum or hybrid kernel is ahead and behind.}
+\label{tab:census_versions}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{>{\raggedright\arraybackslash}p{0.36\linewidth}rrrrrrrrr}
+\toprule
+ & \multicolumn{3}{c}{\textbf{All saved contrasts}} & \multicolumn{3}{c}{\textbf{\shortstack{Without mis-scaled\\and mixed-weight}}} & \multicolumn{3}{c}{\textbf{Also without earlier files}} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}
+\textbf{Subset} & $n$ & Ahead & Behind & $n$ & Ahead & Behind & $n$ & Ahead & Behind \\
+\midrule
+All contrasts, on the mean & 10,049 & 5,123 & 4,819 & 9,653 & 4,941 & 4,605 & 9,548 & 4,891 & 4,550 \\
+All contrasts, uncorrected $p<0.05$ & 10,049 & 2,658 & 2,127 & 9,653 & 2,483 & 1,940 & 9,548 & 2,482 & 1,938 \\
+\textbf{All contrasts, after Holm} & 10,049 & \scell{462} & \slcell{351} & 9,653 & \scell{419} & \slcell{308} & 9,548 & \scell{419} & \slcell{308} \\
+\midrule
+Untuned comparator without class weights & 310 & \scell{43} & \tcell{0} & 134 & \tcell{0} & \tcell{0} & 134 & \tcell{0} & \tcell{0} \\
+Other untuned comparators & 6,277 & \scell{300} & \slcell{154} & 6,112 & \scell{300} & \slcell{122} & 6,052 & \scell{300} & \slcell{122} \\
+Tuned or matched classical model & 3,388 & \scell{119} & \slcell{159} & 3,333 & \scell{119} & \slcell{148} & 3,288 & \scell{119} & \slcell{148} \\
+Best of a tuned classical set & 74 & \tcell{0} & \slcell{38} & 74 & \tcell{0} & \slcell{38} & 74 & \tcell{0} & \slcell{38} \\
+\midrule
+Full-size MIMIC-CXR experiments, pure quantum kernel against tuned or best classical models & 400 & \tcell{0} & \slcell{49} & 345 & \tcell{0} & \slcell{38} & 300 & \tcell{0} & \slcell{38} \\
+Real labels, tuned, matched or best comparator, pure quantum kernel & 2,538 & \scell{3} & \slcell{171} & 2,483 & \scell{3} & \slcell{160} & 2,438 & \scell{3} & \slcell{160} \\
+Real labels, tuned, matched or best comparator, hybrid kernel & 744 & \scell{37} & \slcell{26} & 744 & \scell{37} & \slcell{26} & 744 & \scell{37} & \slcell{26} \\
+Control runs with a planted signal, tuned or matched comparator & 180 & \scell{79} & \tcell{0} & 180 & \scell{79} & \tcell{0} & 180 & \scell{79} & \tcell{0} \\
+MNIST and Fashion-MNIST, tuned comparator & 1,500 & \tcell{0} & \slcell{68} & 1,500 & \tcell{0} & \slcell{68} & 1,500 & \tcell{0} & \slcell{68} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Unless the row says otherwise, ahead and behind are counted after the Holm correction inside each family. The versions are subsets of one saved table, chosen after the full count was known; they cover the experiments saved by 11 November 2026 and are a census, not a held-out confirmation. Green: contrasts ahead after the correction; red: behind.}
+\end{table}

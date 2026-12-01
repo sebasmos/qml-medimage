@@ -1,0 +1,141 @@
+version,subset,contrasts,families,contrasts_with_p,ahead_on_mean,behind_on_mean,equal_on_mean,no_mean_stored,ahead_raw_p_lt_0_05,behind_raw_p_lt_0_05,ahead_after_holm,behind_after_holm,ahead_after_holm_and_stored_holm,interval_above_0_no_p,interval_below_0_no_p
+V1 all stored contrasts,"real labels, tuned, matched or best classical comparator, pure quantum kernel",10574,749,8678,2330,8184,28,32,131,4040,23,1436,20,262,797
+V1 all stored contrasts,"real labels, tuned, matched or best classical comparator, hybrid kernel",1607,229,1449,714,893,0,0,149,203,61,108,19,19,5
+V1 all stored contrasts,"planted-signal controls, tuned or matched classical comparator",268,28,268,232,36,0,0,138,11,122,9,118,0,0
+V1 all stored contrasts,"MNIST and Fashion-MNIST, tuned comparator",1500,36,1500,260,1216,24,0,13,693,0,68,0,0,0
+V1 all stored contrasts,"MNIST and Fashion-MNIST, untuned comparator",4500,108,4500,2934,1527,39,0,2031,777,264,52,264,0,0
+V1 all stored contrasts,"real labels, untuned comparator",9991,660,9432,5367,4572,52,0,2660,1803,370,429,370,169,228
+V1 all stored contrasts,"real labels, untuned comparator without class weights",3046,185,2791,2024,990,32,0,1293,439,211,26,211,145,63
+V1 all stored contrasts,"real labels, tuned or matched classical comparator",9530,741,7684,2827,6643,28,32,260,2562,81,975,38,277,653
+V1 all stored contrasts,"real labels, best of a tuned classical set",2651,237,2443,217,2434,0,0,20,1681,3,569,1,4,149
+V1 all stored contrasts,"planted-signal controls, untuned comparator",88,6,88,47,41,0,0,37,29,33,27,33,0,0
+V1 all stored contrasts,"engineered labels, tuned, matched or best classical comparator",4942,49,4942,3287,1654,1,0,2340,617,100,3,97,0,0
+V1 all stored contrasts,"engineered labels, untuned comparator",3840,16,3840,3377,462,1,0,2677,174,0,0,0,0,0
+V1 all stored contrasts,"permuted labels (null controls), tuned, matched or best classical comparator",151,34,151,57,94,0,0,2,17,0,9,0,0,0
+V1 all stored contrasts,"permuted labels (null controls), untuned comparator",234,13,234,72,162,0,0,4,28,0,8,0,0,0
+V1 all stored contrasts,"synthetic data, tuned, matched or best classical comparator",27,9,27,1,26,0,0,0,18,0,16,0,0,0
+V1 all stored contrasts,"synthetic data, untuned comparator",102,34,102,30,72,0,0,19,56,1,47,1,0,0
+V1 all stored contrasts,"label class real: tuned, matched or best classical comparator, pure quantum kernel",8620,698,7007,1910,6678,0,32,117,3263,23,1299,20,160,674
+V1 all stored contrasts,"label class real: tuned, matched or best classical comparator, hybrid kernel",1531,209,1373,681,850,0,0,138,175,52,85,12,19,5
+V1 all stored contrasts,label class real: untuned comparator,5104,445,4638,2283,2813,8,0,605,916,99,300,99,129,192
+V1 all stored contrasts,"label class public: tuned, matched or best classical comparator, pure quantum kernel",1954,72,1671,420,1506,28,0,14,777,0,137,0,102,123
+V1 all stored contrasts,"label class public: tuned, matched or best classical comparator, hybrid kernel",76,20,76,33,43,0,0,11,28,9,23,7,0,0
+V1 all stored contrasts,label class public: untuned comparator,4887,247,4794,3084,1759,44,0,2055,887,271,129,271,40,36
+V1 all stored contrasts,"label class engineered: tuned, matched or best classical comparator, pure quantum kernel",4942,49,4942,3287,1654,1,0,2340,617,100,3,97,0,0
+V1 all stored contrasts,"label class engineered: tuned, matched or best classical comparator, hybrid kernel",0,0,0,0,0,0,0,0,0,0,0,0,0,0
+V1 all stored contrasts,label class engineered: untuned comparator,3840,16,3840,3377,462,1,0,2677,174,0,0,0,0,0
+V1 all stored contrasts,"label class planted: tuned, matched or best classical comparator, pure quantum kernel",112,12,112,89,23,0,0,57,8,49,7,47,0,0
+V1 all stored contrasts,"label class planted: tuned, matched or best classical comparator, hybrid kernel",156,16,156,143,13,0,0,81,3,73,2,71,0,0
+V1 all stored contrasts,label class planted: untuned comparator,88,6,88,47,41,0,0,37,29,33,27,33,0,0
+V1 all stored contrasts,"label class permuted: tuned, matched or best classical comparator, pure quantum kernel",56,8,56,16,40,0,0,2,15,0,9,0,0,0
+V1 all stored contrasts,"label class permuted: tuned, matched or best classical comparator, hybrid kernel",95,26,95,41,54,0,0,0,2,0,0,0,0,0
+V1 all stored contrasts,label class permuted: untuned comparator,234,13,234,72,162,0,0,4,28,0,8,0,0,0
+V1 all stored contrasts,"label class synthetic: tuned, matched or best classical comparator, pure quantum kernel",27,9,27,1,26,0,0,0,18,0,16,0,0,0
+V1 all stored contrasts,"label class synthetic: tuned, matched or best classical comparator, hybrid kernel",0,0,0,0,0,0,0,0,0,0,0,0,0,0
+V1 all stored contrasts,label class synthetic: untuned comparator,102,34,102,30,72,0,0,19,56,1,47,1,0,0
+V1 all stored contrasts,"new rows on clinical or administrative labels, tuned, matched or best classical comparator, pure quantum kernel",7658,627,6203,1602,6056,0,0,96,3053,20,1190,18,135,655
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"real labels, tuned, matched or best classical comparator, pure quantum kernel",10403,739,8546,2326,8017,28,32,131,3932,23,1409,20,262,758
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"real labels, tuned, matched or best classical comparator, hybrid kernel",1607,229,1449,714,893,0,0,149,203,61,108,19,19,5
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"planted-signal controls, tuned or matched classical comparator",268,28,268,232,36,0,0,138,11,122,9,118,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"MNIST and Fashion-MNIST, tuned comparator",1500,36,1500,260,1216,24,0,13,693,0,68,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"MNIST and Fashion-MNIST, untuned comparator",4500,108,4500,2934,1527,39,0,2031,777,264,52,264,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"real labels, untuned comparator",9233,619,8904,5090,4091,52,0,2452,1540,294,373,294,114,78
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"real labels, untuned comparator without class weights",2771,171,2582,1753,986,32,0,1085,439,135,26,135,90,61
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"real labels, tuned or matched classical comparator",9359,731,7552,2823,6476,28,32,260,2454,81,948,38,277,614
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"real labels, best of a tuned classical set",2651,237,2443,217,2434,0,0,20,1681,3,569,1,4,149
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"planted-signal controls, untuned comparator",88,6,88,47,41,0,0,37,29,33,27,33,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"engineered labels, tuned, matched or best classical comparator",4918,41,4918,3272,1645,1,0,2330,613,90,0,87,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"engineered labels, untuned comparator",3840,16,3840,3377,462,1,0,2677,174,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"permuted labels (null controls), tuned, matched or best classical comparator",151,34,151,57,94,0,0,2,17,0,9,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"permuted labels (null controls), untuned comparator",234,13,234,72,162,0,0,4,28,0,8,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"synthetic data, tuned, matched or best classical comparator",27,9,27,1,26,0,0,0,18,0,16,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"synthetic data, untuned comparator",102,34,102,30,72,0,0,19,56,1,47,1,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"label class real: tuned, matched or best classical comparator, pure quantum kernel",8449,688,6875,1906,6511,0,32,117,3155,23,1272,20,160,635
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"label class real: tuned, matched or best classical comparator, hybrid kernel",1531,209,1373,681,850,0,0,138,175,52,85,12,19,5
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,label class real: untuned comparator,4346,404,4110,2006,2332,8,0,397,653,23,244,23,74,42
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"label class public: tuned, matched or best classical comparator, pure quantum kernel",1954,72,1671,420,1506,28,0,14,777,0,137,0,102,123
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"label class public: tuned, matched or best classical comparator, hybrid kernel",76,20,76,33,43,0,0,11,28,9,23,7,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,label class public: untuned comparator,4887,247,4794,3084,1759,44,0,2055,887,271,129,271,40,36
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"label class engineered: tuned, matched or best classical comparator, pure quantum kernel",4918,41,4918,3272,1645,1,0,2330,613,90,0,87,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"label class engineered: tuned, matched or best classical comparator, hybrid kernel",0,0,0,0,0,0,0,0,0,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,label class engineered: untuned comparator,3840,16,3840,3377,462,1,0,2677,174,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"label class planted: tuned, matched or best classical comparator, pure quantum kernel",112,12,112,89,23,0,0,57,8,49,7,47,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"label class planted: tuned, matched or best classical comparator, hybrid kernel",156,16,156,143,13,0,0,81,3,73,2,71,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,label class planted: untuned comparator,88,6,88,47,41,0,0,37,29,33,27,33,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"label class permuted: tuned, matched or best classical comparator, pure quantum kernel",56,8,56,16,40,0,0,2,15,0,9,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"label class permuted: tuned, matched or best classical comparator, hybrid kernel",95,26,95,41,54,0,0,0,2,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,label class permuted: untuned comparator,234,13,234,72,162,0,0,4,28,0,8,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"label class synthetic: tuned, matched or best classical comparator, pure quantum kernel",27,9,27,1,26,0,0,0,18,0,16,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"label class synthetic: tuned, matched or best classical comparator, hybrid kernel",0,0,0,0,0,0,0,0,0,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,label class synthetic: untuned comparator,102,34,102,30,72,0,0,19,56,1,47,1,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"new rows on clinical or administrative labels, tuned, matched or best classical comparator, pure quantum kernel",7542,620,6126,1600,5942,0,0,96,2993,20,1174,18,135,616
+V3 additionally without the experiments on the earlier embedding files,"real labels, tuned, matched or best classical comparator, pure quantum kernel",10314,734,8457,2304,7950,28,32,130,3897,23,1409,20,262,758
+V3 additionally without the experiments on the earlier embedding files,"real labels, tuned, matched or best classical comparator, hybrid kernel",1607,229,1449,714,893,0,0,149,203,61,108,19,19,5
+V3 additionally without the experiments on the earlier embedding files,"planted-signal controls, tuned or matched classical comparator",268,28,268,232,36,0,0,138,11,122,9,118,0,0
+V3 additionally without the experiments on the earlier embedding files,"MNIST and Fashion-MNIST, tuned comparator",1500,36,1500,260,1216,24,0,13,693,0,68,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"MNIST and Fashion-MNIST, untuned comparator",4500,108,4500,2934,1527,39,0,2031,777,264,52,264,0,0
+V3 additionally without the experiments on the earlier embedding files,"real labels, untuned comparator",9079,610,8756,5056,3971,52,0,2452,1474,294,373,294,114,78
+V3 additionally without the experiments on the earlier embedding files,"real labels, untuned comparator without class weights",2771,171,2582,1753,986,32,0,1085,439,135,26,135,90,61
+V3 additionally without the experiments on the earlier embedding files,"real labels, tuned or matched classical comparator",9270,726,7463,2801,6409,28,32,259,2419,81,948,38,277,614
+V3 additionally without the experiments on the earlier embedding files,"real labels, best of a tuned classical set",2651,237,2443,217,2434,0,0,20,1681,3,569,1,4,149
+V3 additionally without the experiments on the earlier embedding files,"planted-signal controls, untuned comparator",88,6,88,47,41,0,0,37,29,33,27,33,0,0
+V3 additionally without the experiments on the earlier embedding files,"engineered labels, tuned, matched or best classical comparator",4918,41,4918,3272,1645,1,0,2330,613,90,0,87,0,0
+V3 additionally without the experiments on the earlier embedding files,"engineered labels, untuned comparator",3840,16,3840,3377,462,1,0,2677,174,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"permuted labels (null controls), tuned, matched or best classical comparator",151,34,151,57,94,0,0,2,17,0,9,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"permuted labels (null controls), untuned comparator",234,13,234,72,162,0,0,4,28,0,8,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"synthetic data, tuned, matched or best classical comparator",27,9,27,1,26,0,0,0,18,0,16,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"synthetic data, untuned comparator",102,34,102,30,72,0,0,19,56,1,47,1,0,0
+V3 additionally without the experiments on the earlier embedding files,"label class real: tuned, matched or best classical comparator, pure quantum kernel",8360,683,6786,1884,6444,0,32,116,3120,23,1272,20,160,635
+V3 additionally without the experiments on the earlier embedding files,"label class real: tuned, matched or best classical comparator, hybrid kernel",1531,209,1373,681,850,0,0,138,175,52,85,12,19,5
+V3 additionally without the experiments on the earlier embedding files,label class real: untuned comparator,4192,395,3962,1972,2212,8,0,397,587,23,244,23,74,42
+V3 additionally without the experiments on the earlier embedding files,"label class public: tuned, matched or best classical comparator, pure quantum kernel",1954,72,1671,420,1506,28,0,14,777,0,137,0,102,123
+V3 additionally without the experiments on the earlier embedding files,"label class public: tuned, matched or best classical comparator, hybrid kernel",76,20,76,33,43,0,0,11,28,9,23,7,0,0
+V3 additionally without the experiments on the earlier embedding files,label class public: untuned comparator,4887,247,4794,3084,1759,44,0,2055,887,271,129,271,40,36
+V3 additionally without the experiments on the earlier embedding files,"label class engineered: tuned, matched or best classical comparator, pure quantum kernel",4918,41,4918,3272,1645,1,0,2330,613,90,0,87,0,0
+V3 additionally without the experiments on the earlier embedding files,"label class engineered: tuned, matched or best classical comparator, hybrid kernel",0,0,0,0,0,0,0,0,0,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,label class engineered: untuned comparator,3840,16,3840,3377,462,1,0,2677,174,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"label class planted: tuned, matched or best classical comparator, pure quantum kernel",112,12,112,89,23,0,0,57,8,49,7,47,0,0
+V3 additionally without the experiments on the earlier embedding files,"label class planted: tuned, matched or best classical comparator, hybrid kernel",156,16,156,143,13,0,0,81,3,73,2,71,0,0
+V3 additionally without the experiments on the earlier embedding files,label class planted: untuned comparator,88,6,88,47,41,0,0,37,29,33,27,33,0,0
+V3 additionally without the experiments on the earlier embedding files,"label class permuted: tuned, matched or best classical comparator, pure quantum kernel",56,8,56,16,40,0,0,2,15,0,9,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"label class permuted: tuned, matched or best classical comparator, hybrid kernel",95,26,95,41,54,0,0,0,2,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,label class permuted: untuned comparator,234,13,234,72,162,0,0,4,28,0,8,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"label class synthetic: tuned, matched or best classical comparator, pure quantum kernel",27,9,27,1,26,0,0,0,18,0,16,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"label class synthetic: tuned, matched or best classical comparator, hybrid kernel",0,0,0,0,0,0,0,0,0,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,label class synthetic: untuned comparator,102,34,102,30,72,0,0,19,56,1,47,1,0,0
+V3 additionally without the experiments on the earlier embedding files,"new rows on clinical or administrative labels, tuned, matched or best classical comparator, pure quantum kernel",7498,618,6082,1598,5900,0,0,96,2960,20,1174,18,135,616
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"real labels, tuned, matched or best classical comparator, pure quantum kernel",10366,738,8509,2321,7985,28,32,131,3920,23,1431,20,262,758
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"real labels, tuned, matched or best classical comparator, hybrid kernel",1607,229,1449,714,893,0,0,149,203,61,108,19,19,5
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"planted-signal controls, tuned or matched classical comparator",268,28,268,232,36,0,0,138,11,122,9,118,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"MNIST and Fashion-MNIST, tuned comparator",1500,36,1500,260,1216,24,0,13,693,0,68,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"MNIST and Fashion-MNIST, untuned comparator",4500,108,4500,2934,1527,39,0,2031,777,264,52,264,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"real labels, untuned comparator",9153,614,8830,5070,4031,52,0,2452,1518,294,417,294,114,78
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"real labels, untuned comparator without class weights",2771,171,2582,1753,986,32,0,1085,439,135,26,135,90,61
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"real labels, tuned or matched classical comparator",9322,730,7515,2818,6444,28,32,260,2442,81,970,38,277,614
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"real labels, best of a tuned classical set",2651,237,2443,217,2434,0,0,20,1681,3,569,1,4,149
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"planted-signal controls, untuned comparator",88,6,88,47,41,0,0,37,29,33,27,33,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"engineered labels, tuned, matched or best classical comparator",4918,41,4918,3272,1645,1,0,2330,613,90,0,87,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"engineered labels, untuned comparator",3840,16,3840,3377,462,1,0,2677,174,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"permuted labels (null controls), tuned, matched or best classical comparator",151,34,151,57,94,0,0,2,17,0,9,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"permuted labels (null controls), untuned comparator",234,13,234,72,162,0,0,4,28,0,8,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"synthetic data, tuned, matched or best classical comparator",27,9,27,1,26,0,0,0,18,0,16,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"synthetic data, untuned comparator",102,34,102,30,72,0,0,19,56,1,47,1,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"label class real: tuned, matched or best classical comparator, pure quantum kernel",8412,687,6838,1901,6479,0,32,117,3143,23,1294,20,160,635
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"label class real: tuned, matched or best classical comparator, hybrid kernel",1531,209,1373,681,850,0,0,138,175,52,85,12,19,5
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,label class real: untuned comparator,4266,399,4036,1986,2272,8,0,397,631,23,288,23,74,42
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"label class public: tuned, matched or best classical comparator, pure quantum kernel",1954,72,1671,420,1506,28,0,14,777,0,137,0,102,123
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"label class public: tuned, matched or best classical comparator, hybrid kernel",76,20,76,33,43,0,0,11,28,9,23,7,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,label class public: untuned comparator,4887,247,4794,3084,1759,44,0,2055,887,271,129,271,40,36
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"label class engineered: tuned, matched or best classical comparator, pure quantum kernel",4918,41,4918,3272,1645,1,0,2330,613,90,0,87,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"label class engineered: tuned, matched or best classical comparator, hybrid kernel",0,0,0,0,0,0,0,0,0,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,label class engineered: untuned comparator,3840,16,3840,3377,462,1,0,2677,174,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"label class planted: tuned, matched or best classical comparator, pure quantum kernel",112,12,112,89,23,0,0,57,8,49,7,47,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"label class planted: tuned, matched or best classical comparator, hybrid kernel",156,16,156,143,13,0,0,81,3,73,2,71,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,label class planted: untuned comparator,88,6,88,47,41,0,0,37,29,33,27,33,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"label class permuted: tuned, matched or best classical comparator, pure quantum kernel",56,8,56,16,40,0,0,2,15,0,9,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"label class permuted: tuned, matched or best classical comparator, hybrid kernel",95,26,95,41,54,0,0,0,2,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,label class permuted: untuned comparator,234,13,234,72,162,0,0,4,28,0,8,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"label class synthetic: tuned, matched or best classical comparator, pure quantum kernel",27,9,27,1,26,0,0,0,18,0,16,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"label class synthetic: tuned, matched or best classical comparator, hybrid kernel",0,0,0,0,0,0,0,0,0,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,label class synthetic: untuned comparator,102,34,102,30,72,0,0,19,56,1,47,1,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"new rows on clinical or administrative labels, tuned, matched or best classical comparator, pure quantum kernel",7520,619,6104,1598,5922,0,0,96,2982,20,1196,18,135,616

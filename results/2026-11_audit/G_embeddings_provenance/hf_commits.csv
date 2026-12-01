@@ -1,0 +1,163 @@
+commit,date,authors,title
+2742dd0281,2026-03-07T13:40+00:00,sebasmos,updated readme
+78998ece96,2026-03-04T08:35+00:00,rafiaa,Move data_type9_n2370_seed0_rad_dino.parquet into 20-seeds/seed_0/
+1a09e35d58,2026-03-04T08:35+00:00,rafiaa,Move data_type5_n1998_seed0_rad_dino.parquet into 20-seeds/seed_0/
+7e60f0f6e0,2026-03-04T08:35+00:00,rafiaa,Move data_type11_n2370_seed0_rad_dino.parquet into 20-seeds/seed_0/
+80d54e6a93,2026-03-04T08:35+00:00,rafiaa,Delete legacy/log artifact data_type9_n2370_seed0_rad_dino.pkl
+286775db38,2026-03-04T08:35+00:00,rafiaa,Delete legacy/log artifact data_type5_n1998_seed0_rad_dino.pkl
+292e3d5e33,2026-03-04T08:35+00:00,rafiaa,Delete legacy/log artifact data_type11_n2370_seed0_rad_dino.pkl
+ee6164a5b7,2026-03-04T08:35+00:00,rafiaa,Delete legacy/log artifact multiseed_extract.log
+9b25585680,2026-03-04T07:37+00:00,rafiaa,"Upload Rad-DINO embeddings for seeds 1-19 (types 5, 9, 11)"
+03e7fdd65f,2026-02-25T16:18+00:00,arielogg,"Add 20-seeds structure for medsiglip, vit16, vit32 embeddings"
+f32d58a024,2026-02-25T16:15+00:00,arielogg,Upload vit-base-patch16-224-embeddings/20-seeds/seed_4/data_type5_n1999_cls_embedding.parquet with huggingface_hub
+197a66ac77,2026-02-25T16:15+00:00,arielogg,Upload vit-base-patch16-224-embeddings/20-seeds/seed_3/data_type11_n2371_gap_embedding.parquet with huggingface_hub
+f590f0e7de,2026-02-25T16:15+00:00,arielogg,Upload vit-base-patch16-224-embeddings/20-seeds/seed_3/data_type11_n2371_cls_embedding.parquet with huggingface_hub
+933a6afc74,2026-02-25T16:15+00:00,arielogg,Upload vit-base-patch16-224-embeddings/20-seeds/seed_3/data_type9_n2371_gap_embedding.parquet with huggingface_hub
+0c25271927,2026-02-25T16:15+00:00,arielogg,Upload vit-base-patch16-224-embeddings/20-seeds/seed_3/data_type9_n2371_cls_embedding.parquet with huggingface_hub
+e65bc400cd,2026-02-25T16:15+00:00,arielogg,Upload vit-base-patch16-224-embeddings/20-seeds/seed_3/data_type5_n1999_gap_embedding.parquet with huggingface_hub
+4bcf42e732,2026-02-25T16:15+00:00,arielogg,Upload vit-base-patch16-224-embeddings/20-seeds/seed_3/data_type5_n1999_cls_embedding.parquet with huggingface_hub
+f88d7ca521,2026-02-25T16:15+00:00,arielogg,Upload vit-base-patch16-224-embeddings/20-seeds/seed_2/data_type11_n2371_gap_embedding.parquet with huggingface_hub
+d19cf5cd66,2026-02-25T16:15+00:00,arielogg,Upload vit-base-patch16-224-embeddings/20-seeds/seed_2/data_type11_n2371_cls_embedding.parquet with huggingface_hub
+ca4ad89f08,2026-02-25T16:15+00:00,arielogg,Upload vit-base-patch16-224-embeddings/20-seeds/seed_2/data_type9_n2372_gap_embedding.parquet with huggingface_hub
+d3f5717567,2026-02-25T16:15+00:00,arielogg,Upload vit-base-patch16-224-embeddings/20-seeds/seed_2/data_type9_n2372_cls_embedding.parquet with huggingface_hub
+73c3147046,2026-02-25T16:15+00:00,arielogg,Upload vit-base-patch16-224-embeddings/20-seeds/seed_2/data_type5_n1999_gap_embedding.parquet with huggingface_hub
+205c7cefd7,2026-02-25T16:15+00:00,arielogg,Upload vit-base-patch16-224-embeddings/20-seeds/seed_2/data_type5_n1999_cls_embedding.parquet with huggingface_hub
+3ac7ab6dc8,2026-02-25T16:15+00:00,arielogg,Upload vit-base-patch16-224-embeddings/20-seeds/seed_1/data_type11_n2372_gap_embedding.parquet with huggingface_hub
+c1dc51a738,2026-02-25T16:15+00:00,arielogg,Upload vit-base-patch16-224-embeddings/20-seeds/seed_1/data_type11_n2372_cls_embedding.parquet with huggingface_hub
+7ae8f5440d,2026-02-25T16:15+00:00,arielogg,Upload vit-base-patch16-224-embeddings/20-seeds/seed_1/data_type9_n2371_gap_embedding.parquet with huggingface_hub
+816824a343,2026-02-25T16:15+00:00,arielogg,Upload vit-base-patch16-224-embeddings/20-seeds/seed_1/data_type9_n2371_cls_embedding.parquet with huggingface_hub
+28b1da86a2,2026-02-25T16:15+00:00,arielogg,Upload vit-base-patch16-224-embeddings/20-seeds/seed_1/data_type5_n1999_gap_embedding.parquet with huggingface_hub
+4334e9f4e7,2026-02-25T16:14+00:00,arielogg,Upload vit-base-patch16-224-embeddings/20-seeds/seed_1/data_type5_n1999_cls_embedding.parquet with huggingface_hub
+981c43c0fa,2026-02-25T16:14+00:00,arielogg,Upload vit-base-patch16-224-embeddings/20-seeds/seed_0/data_type11_n2371_gap_embedding.parquet with huggingface_hub
+5cbb753201,2026-02-25T16:14+00:00,arielogg,Upload vit-base-patch16-224-embeddings/20-seeds/seed_0/data_type11_n2371_cls_embedding.parquet with huggingface_hub
+7abf99f730,2026-02-25T16:14+00:00,arielogg,Upload vit-base-patch16-224-embeddings/20-seeds/seed_0/data_type9_n2371_gap_embedding.parquet with huggingface_hub
+3f642baad3,2026-02-25T16:14+00:00,arielogg,Upload vit-base-patch16-224-embeddings/20-seeds/seed_0/data_type9_n2371_cls_embedding.parquet with huggingface_hub
+7976a78125,2026-02-25T16:14+00:00,arielogg,Upload vit-base-patch16-224-embeddings/20-seeds/seed_0/data_type5_n1999_gap_embedding.parquet with huggingface_hub
+b4e1354d85,2026-02-25T16:14+00:00,arielogg,Upload vit-base-patch16-224-embeddings/20-seeds/seed_0/data_type5_n1999_cls_embedding.parquet with huggingface_hub
+48fbe88043,2026-02-25T16:14+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_19/data_type11_n2372.parquet with huggingface_hub
+147c06c581,2026-02-25T16:14+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_19/data_type9_n2371.parquet with huggingface_hub
+8bd0bd1de8,2026-02-25T16:14+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_19/data_type5_n1999.parquet with huggingface_hub
+1ebb59df29,2026-02-25T16:14+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_18/data_type11_n2372.parquet with huggingface_hub
+069bdb9f2a,2026-02-25T16:14+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_18/data_type9_n2371.parquet with huggingface_hub
+63a48152b1,2026-02-25T16:14+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_18/data_type5_n1999.parquet with huggingface_hub
+d3eb968b8b,2026-02-25T16:14+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_17/data_type11_n2372.parquet with huggingface_hub
+34105063ba,2026-02-25T16:14+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_17/data_type9_n2372.parquet with huggingface_hub
+6fdc5bcb4d,2026-02-25T16:14+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_17/data_type5_n1999.parquet with huggingface_hub
+129b759af8,2026-02-25T16:14+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_16/data_type11_n2372.parquet with huggingface_hub
+898bb6dacf,2026-02-25T16:14+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_16/data_type9_n2372.parquet with huggingface_hub
+a955fc5f92,2026-02-25T16:14+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_16/data_type5_n1999.parquet with huggingface_hub
+26674f4e93,2026-02-25T16:14+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_15/data_type11_n2371.parquet with huggingface_hub
+aef6337f3f,2026-02-25T16:14+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_15/data_type9_n2372.parquet with huggingface_hub
+a1866306b8,2026-02-25T16:14+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_15/data_type5_n1999.parquet with huggingface_hub
+e6acb2c232,2026-02-25T16:14+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_14/data_type11_n2372.parquet with huggingface_hub
+2f376b3246,2026-02-25T16:14+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_14/data_type9_n2372.parquet with huggingface_hub
+4920230124,2026-02-25T16:14+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_14/data_type5_n1999.parquet with huggingface_hub
+5347335e95,2026-02-25T16:14+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_13/data_type11_n2372.parquet with huggingface_hub
+e79b908eab,2026-02-25T16:14+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_13/data_type9_n2371.parquet with huggingface_hub
+09763fc484,2026-02-25T16:14+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_13/data_type5_n1999.parquet with huggingface_hub
+a5369c7c37,2026-02-25T16:14+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_12/data_type11_n2371.parquet with huggingface_hub
+7a4bf195b9,2026-02-25T16:14+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_12/data_type9_n2372.parquet with huggingface_hub
+5140f8fd39,2026-02-25T16:13+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_12/data_type5_n1999.parquet with huggingface_hub
+48fe90e126,2026-02-25T16:13+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_11/data_type11_n2371.parquet with huggingface_hub
+d64dad4fd6,2026-02-25T16:13+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_11/data_type9_n2372.parquet with huggingface_hub
+4449e4589d,2026-02-25T16:13+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_11/data_type5_n1999.parquet with huggingface_hub
+fe4e78c637,2026-02-25T16:13+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_10/data_type11_n2372.parquet with huggingface_hub
+697d5889e3,2026-02-25T16:13+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_10/data_type9_n2371.parquet with huggingface_hub
+9870cf810f,2026-02-25T16:13+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_10/data_type5_n1999.parquet with huggingface_hub
+0d40fa9d62,2026-02-25T16:13+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_9/data_type11_n2372.parquet with huggingface_hub
+1d1ce06451,2026-02-25T16:13+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_9/data_type9_n2372.parquet with huggingface_hub
+8ef775bf66,2026-02-25T16:13+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_9/data_type5_n1999.parquet with huggingface_hub
+0fa7dfd50c,2026-02-25T16:13+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_8/data_type11_n2371.parquet with huggingface_hub
+f80c7935c7,2026-02-25T16:13+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_8/data_type9_n2372.parquet with huggingface_hub
+406fd2ed09,2026-02-25T16:13+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_8/data_type5_n1999.parquet with huggingface_hub
+d90712ea10,2026-02-25T16:13+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_7/data_type11_n2372.parquet with huggingface_hub
+0638517596,2026-02-25T16:13+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_7/data_type9_n2371.parquet with huggingface_hub
+e873c977f2,2026-02-25T16:13+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_7/data_type5_n1999.parquet with huggingface_hub
+0bf69939f3,2026-02-25T16:13+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_6/data_type11_n2371.parquet with huggingface_hub
+92d67a89eb,2026-02-25T16:13+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_6/data_type9_n2372.parquet with huggingface_hub
+64a9fadd50,2026-02-25T16:13+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_6/data_type5_n1999.parquet with huggingface_hub
+512ed8fc93,2026-02-25T16:13+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_5/data_type11_n2372.parquet with huggingface_hub
+879a083edc,2026-02-25T16:13+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_5/data_type9_n2372.parquet with huggingface_hub
+24c82bf7f5,2026-02-25T16:13+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_5/data_type5_n1999.parquet with huggingface_hub
+c007cf7e0b,2026-02-25T16:13+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_4/data_type11_n2372.parquet with huggingface_hub
+975937ee4d,2026-02-25T16:13+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_4/data_type9_n2371.parquet with huggingface_hub
+5d6e847d83,2026-02-25T16:13+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_4/data_type5_n1999.parquet with huggingface_hub
+88dfa15e5e,2026-02-25T16:13+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_3/data_type11_n2371.parquet with huggingface_hub
+9309f05ccf,2026-02-25T16:13+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_3/data_type9_n2371.parquet with huggingface_hub
+72c0d02c45,2026-02-25T16:13+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_3/data_type5_n1999.parquet with huggingface_hub
+73ee3696d1,2026-02-25T16:12+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_2/data_type11_n2371.parquet with huggingface_hub
+570dc0ed91,2026-02-25T16:12+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_2/data_type9_n2372.parquet with huggingface_hub
+3551d57e47,2026-02-25T16:12+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_2/data_type5_n1999.parquet with huggingface_hub
+642b4c422f,2026-02-25T16:12+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_1/data_type11_n2372.parquet with huggingface_hub
+c1c2f9c65b,2026-02-25T16:12+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_1/data_type9_n2371.parquet with huggingface_hub
+e89051458d,2026-02-25T16:12+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_1/data_type5_n1999.parquet with huggingface_hub
+62e00109f6,2026-02-25T16:12+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_0/data_type11_n2371.parquet with huggingface_hub
+437d4485b9,2026-02-25T16:12+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_0/data_type9_n2371.parquet with huggingface_hub
+6e7f70430e,2026-02-25T16:12+00:00,arielogg,Upload medsiglip-448-embeddings/20-seeds/seed_0/data_type5_n1999.parquet with huggingface_hub
+ee5ef544d4,2026-02-25T16:12+00:00,arielogg,Delete vit-base-patch32-224-embeddings/feature_maps/data_type11_n2371_seed0_vit_base_patch32_224_grid.pkl with huggingface_hub
+afcf01fc67,2026-02-25T16:12+00:00,arielogg,Delete vit-base-patch32-224-embeddings/feature_maps/data_type9_n2371_seed0_vit_base_patch32_224_grid.pkl with huggingface_hub
+aa3f434861,2026-02-25T16:12+00:00,arielogg,Delete vit-base-patch32-224-embeddings/feature_maps/data_type5_n1999_seed0_vit_base_patch32_224_grid.pkl with huggingface_hub
+cb7efddda7,2026-02-25T16:12+00:00,arielogg,Delete vit-base-patch16-224-embeddings/feature_maps/data_type11_n2371_seed0_vit_base_patch16_224_grid.pkl with huggingface_hub
+1fb1b61248,2026-02-25T16:12+00:00,arielogg,Delete vit-base-patch16-224-embeddings/feature_maps/data_type9_n2371_seed0_vit_base_patch16_224_grid.pkl with huggingface_hub
+e28afe6dba,2026-02-25T16:12+00:00,arielogg,Delete vit-base-patch16-224-embeddings/feature_maps/data_type5_n1999_seed0_vit_base_patch16_224_grid.pkl with huggingface_hub
+b03bb423c2,2026-02-24T16:34+00:00,sebasmos,Merge branch 'main' of https://huggingface.co/datasets/MITCriticalData/qml-mimic-cxr-embeddings
+93cb213e5b,2026-02-24T16:33+00:00,sebasmos,Pushing full dataset including subfolders
+f79fd4c974,2026-02-22T01:08+00:00,sebasmos,updating readme
+f20263669e,2026-02-19T14:38+00:00,arielogg,Update README.md to include information on GAP + CLS embeddings
+7e251ababd,2026-02-19T14:35+00:00,arielogg,"Update README: parquet format, cls_embedding/gap_embedding naming, GAP method description"
+ecb4812c57,2026-02-19T14:32+00:00,arielogg,Remove old pkl: medsiglip-448-embeddings/data_type11_n2371_seed0_medsiglip_448.pkl
+075cd265b1,2026-02-19T14:32+00:00,arielogg,Remove old pkl: medsiglip-448-embeddings/data_type9_n2371_seed0_medsiglip_448.pkl
+bec00f975c,2026-02-19T14:32+00:00,arielogg,Remove old pkl: medsiglip-448-embeddings/data_type5_n1999_seed0_medsiglip_448.pkl
+6288f0cde8,2026-02-19T14:32+00:00,arielogg,Add parquet: data_type9_n2371_seed0_medsiglip_448.parquet
+699be94109,2026-02-19T14:32+00:00,arielogg,Add parquet: data_type5_n1999_seed0_medsiglip_448.parquet
+5fa1f1a21f,2026-02-19T14:32+00:00,arielogg,Add parquet: data_type11_n2371_seed0_medsiglip_448.parquet
+2e9900b988,2026-02-19T14:29+00:00,arielogg,Remove old pkl: vit-base-patch32-224-embeddings/data_type11_n2371_seed0_vit_base_patch32_224.pkl
+a060a85f01,2026-02-19T14:29+00:00,arielogg,Add data_type11_n2371_seed0_vit_base_patch32_224_gap_embedding.parquet
+4078fd4cd2,2026-02-19T14:29+00:00,arielogg,Add data_type11_n2371_seed0_vit_base_patch32_224_cls_embedding.parquet
+aff99bd80e,2026-02-19T14:29+00:00,arielogg,Remove old pkl: vit-base-patch32-224-embeddings/data_type9_n2371_seed0_vit_base_patch32_224.pkl
+b41ee19386,2026-02-19T14:29+00:00,arielogg,Add data_type9_n2371_seed0_vit_base_patch32_224_gap_embedding.parquet
+78c6aabd99,2026-02-19T14:29+00:00,arielogg,Add data_type9_n2371_seed0_vit_base_patch32_224_cls_embedding.parquet
+960f3b9eb3,2026-02-19T14:29+00:00,arielogg,Remove old pkl: vit-base-patch32-224-embeddings/data_type5_n1999_seed0_vit_base_patch32_224.pkl
+ee6171a6ed,2026-02-19T14:29+00:00,arielogg,Add data_type5_n1999_seed0_vit_base_patch32_224_gap_embedding.parquet
+a32221c884,2026-02-19T14:29+00:00,arielogg,Add data_type5_n1999_seed0_vit_base_patch32_224_cls_embedding.parquet
+6fb1cec489,2026-02-19T14:29+00:00,arielogg,Remove old pkl: vit-base-patch16-224-embeddings/data_type11_n2371_seed0_vit_base_patch16_224.pkl
+040f3d2be2,2026-02-19T14:29+00:00,arielogg,Add data_type11_n2371_seed0_vit_base_patch16_224_gap_embedding.parquet
+a982b60a1b,2026-02-19T14:29+00:00,arielogg,Add data_type11_n2371_seed0_vit_base_patch16_224_cls_embedding.parquet
+994c1ca3b6,2026-02-19T14:29+00:00,arielogg,Remove old pkl: vit-base-patch16-224-embeddings/data_type9_n2371_seed0_vit_base_patch16_224.pkl
+542a2b3bc7,2026-02-19T14:29+00:00,arielogg,Add data_type9_n2371_seed0_vit_base_patch16_224_gap_embedding.parquet
+dbccc116cc,2026-02-19T14:29+00:00,arielogg,Add data_type9_n2371_seed0_vit_base_patch16_224_cls_embedding.parquet
+b0b01b78af,2026-02-19T14:29+00:00,arielogg,Remove old pkl: vit-base-patch16-224-embeddings/data_type5_n1999_seed0_vit_base_patch16_224.pkl
+63c737c434,2026-02-19T14:29+00:00,arielogg,Add data_type5_n1999_seed0_vit_base_patch16_224_gap_embedding.parquet
+4e95e8841a,2026-02-19T14:29+00:00,arielogg,Add data_type5_n1999_seed0_vit_base_patch16_224_cls_embedding.parquet
+37fbe86e1d,2026-02-15T14:55+00:00,rafiaa,Upload rad-dino-embeddings/data_type11_n2370_seed0_rad_dino.parquet with huggingface_hub
+0fac38d5b3,2026-02-15T14:55+00:00,rafiaa,Upload rad-dino-embeddings/data_type9_n2370_seed0_rad_dino.parquet with huggingface_hub
+cb25a92efc,2026-02-15T14:54+00:00,rafiaa,Upload rad-dino-embeddings/data_type5_n1998_seed0_rad_dino.parquet with huggingface_hub
+5aa5036ebc,2026-02-14T17:03+00:00,rafiaa,Upload rad-dino-embeddings/data_type5_n1998_seed0_rad_dino.pkl with huggingface_hub
+d6226be81d,2026-02-10T00:52+00:00,sebasmos,Add missing >2k size embeddings
+cd2d2529e5,2026-02-09T09:00+00:00,arielogg,"Remove data types 1,2,3,4,6,7,8,10 from embeddings"
+1c7a0c08c1,2026-02-09T08:53+00:00,arielogg,Update README.md
+837f9726ff,2026-02-09T08:43+00:00,arielogg,Rename embeddings from seed42 to seed0 in medsiglip-448-embeddings
+2477a0aa5c,2026-02-09T08:43+00:00,arielogg,Rename embeddings from seed42 to seed0 in vit-base-patch32-224-embeddings
+6197d87b86,2026-02-09T08:43+00:00,arielogg,Rename embeddings from seed42 to seed0 in vit-base-patch16-224-embeddings
+149d2bb30b,2026-02-03T21:28+00:00,sebasmos,adding coreset ids for 20 seeds
+06f6a51763,2026-02-03T17:11+00:00,rafiaa,Upload coreset-ids/seed_0/coreset-has_pathology-9-GradMatch-seed_0.txt with huggingface_hub
+c63379537f,2026-02-03T17:11+00:00,rafiaa,Upload coreset-ids/seed_0/coreset-has_pathology-8-Glister-seed_0.txt with huggingface_hub
+5b16cda4cd,2026-02-03T17:11+00:00,rafiaa,Upload coreset-ids/seed_0/coreset-has_pathology-7-Forgetting-seed_0.txt with huggingface_hub
+6cf6d31373,2026-02-03T17:11+00:00,rafiaa,Upload coreset-ids/seed_0/coreset-has_pathology-6-ContextualDiversity-seed_0.txt with huggingface_hub
+d87e057462,2026-02-03T17:11+00:00,rafiaa,Upload coreset-ids/seed_0/coreset-has_pathology-5-PathologyStratifiedClean-seed_0.txt with huggingface_hub
+d9229eae1e,2026-02-03T17:11+00:00,rafiaa,Upload coreset-ids/seed_0/coreset-has_pathology-4-PathologyStratified-seed_0.txt with huggingface_hub
+e80080e411,2026-02-03T17:11+00:00,rafiaa,Upload coreset-ids/seed_0/coreset-has_pathology-3-RandomSampling-seed_0.txt with huggingface_hub
+e083f6a111,2026-02-03T17:11+00:00,rafiaa,Upload coreset-ids/seed_0/coreset-has_pathology-2-StratifiedProportional-seed_0.txt with huggingface_hub
+e793064985,2026-02-03T17:11+00:00,rafiaa,Upload coreset-ids/seed_0/coreset-has_pathology-11-Uncertainty-seed_0.txt with huggingface_hub
+6c296c0950,2026-02-03T17:11+00:00,rafiaa,Upload coreset-ids/seed_0/coreset-has_pathology-10-Submodular-seed_0.txt with huggingface_hub
+8bcd00b557,2026-02-03T17:11+00:00,rafiaa,Upload coreset-ids/seed_0/coreset-has_pathology-1-BalancedInsurance-seed_0.txt with huggingface_hub
+45df7ea1ad,2026-02-03T16:18+00:00,rafiaa,Upload rad-dino-embeddings/data_type11_n2370_seed0_rad_dino.pkl with huggingface_hub
+5ae302c04a,2026-02-03T14:28+00:00,rafiaa,Upload rad-dino-embeddings/data_type9_n2370_seed0_rad_dino.pkl with huggingface_hub
+bda6af40a0,2026-02-02T15:20+00:00,arielogg,Upload folder using huggingface_hub
+f451a36adb,2026-02-02T15:19+00:00,arielogg,Upload folder using huggingface_hub
+a1a62d97a9,2026-02-02T14:53+00:00,arielogg,Upload folder using huggingface_hub
+ffb361cc43,2026-02-02T14:53+00:00,arielogg,Upload folder using huggingface_hub
+7a62e710b9,2026-02-02T14:53+00:00,arielogg,Upload folder using huggingface_hub
+281528d5a9,2026-01-30T22:52+00:00,sebasmos,Add new baseline-embeddings PCA datasets
+30d1af5b8d,2026-01-30T22:48+00:00,sebasmos,Add baseline-embeddings PCA datasets
+2023fb98a4,2026-01-30T21:37+00:00,sebasmos,initial commit

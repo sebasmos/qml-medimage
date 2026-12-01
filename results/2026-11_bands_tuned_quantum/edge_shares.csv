@@ -1,0 +1,33 @@
+seeds_set,prep,arm,grid,grid_points,axis,side,edge_value,units,picks_on_edge,share
+disc,train_only,quantum,base,20,C,low,0.01,330,10,0.030303030303030304
+disc,train_only,quantum,base,20,C,high,100,330,46,0.1393939393939394
+disc,train_only,quantum,base,20,bandwidth,low,0.25,330,191,0.5787878787878787
+disc,train_only,quantum,base,20,bandwidth,high,2,330,4,0.012121212121212121
+disc,train_only,rbf,base,20,C,low,0.01,330,5,0.015151515151515152
+disc,train_only,rbf,base,20,C,high,100,330,107,0.3242424242424242
+disc,train_only,rbf,base,20,bandwidth,low,"min(scale, 0.01)",330,160,0.48484848484848486
+disc,train_only,rbf,base,20,bandwidth,high,"max(scale, 1)",330,26,0.07878787878787878
+disc,train_only,quantum,ext,30,C,low,0.01,330,7,0.021212121212121213
+disc,train_only,quantum,ext,30,C,high,100,330,131,0.396969696969697
+disc,train_only,quantum,ext,30,bandwidth,low,0.0625,330,81,0.24545454545454545
+disc,train_only,quantum,ext,30,bandwidth,high,2,330,3,0.00909090909090909
+disc,train_only,rbf,ext,30,C,low,0.01,330,4,0.012121212121212121
+disc,train_only,rbf,ext,30,C,high,100,330,148,0.4484848484848485
+disc,train_only,rbf,ext,30,bandwidth,low,"min(scale, 0.0001)",330,3,0.00909090909090909
+disc,train_only,rbf,ext,30,bandwidth,high,"max(scale, 1)",330,25,0.07575757575757576
+disc,transductive,quantum,base,20,C,low,0.01,330,8,0.024242424242424242
+disc,transductive,quantum,base,20,C,high,100,330,49,0.1484848484848485
+disc,transductive,quantum,base,20,bandwidth,low,0.25,330,193,0.5848484848484848
+disc,transductive,quantum,base,20,bandwidth,high,2,330,3,0.00909090909090909
+disc,transductive,rbf,base,20,C,low,0.01,330,6,0.01818181818181818
+disc,transductive,rbf,base,20,C,high,100,330,108,0.32727272727272727
+disc,transductive,rbf,base,20,bandwidth,low,"min(scale, 0.01)",330,159,0.4818181818181818
+disc,transductive,rbf,base,20,bandwidth,high,"max(scale, 1)",330,29,0.08787878787878788
+disc,transductive,quantum,ext,30,C,low,0.01,330,5,0.015151515151515152
+disc,transductive,quantum,ext,30,C,high,100,330,129,0.39090909090909093
+disc,transductive,quantum,ext,30,bandwidth,low,0.0625,330,79,0.23939393939393938
+disc,transductive,quantum,ext,30,bandwidth,high,2,330,3,0.00909090909090909
+disc,transductive,rbf,ext,30,C,low,0.01,330,5,0.015151515151515152
+disc,transductive,rbf,ext,30,C,high,100,330,144,0.43636363636363634
+disc,transductive,rbf,ext,30,bandwidth,low,"min(scale, 0.0001)",330,3,0.00909090909090909
+disc,transductive,rbf,ext,30,bandwidth,high,"max(scale, 1)",330,29,0.08787878787878788

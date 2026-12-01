@@ -1,0 +1,23 @@
+% data: data/f1_partial.csv <- results/2026-11_round8_followups/F1/partial_cells_F1.csv (commit 8ebb41c65c, md5 db388c928c80943d2bd817b04eb85248)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{Is the link with age explained by sex, race or the view? Absolute correlation with patient age of the most important reduced feature and of the quantum decision function, without control and as a partial correlation, over six cells per encoder: the smallest value, the smallest lower end of the 90\% interval, and the cells in which that lower end is at least 0.3.}
+\label{tab:f1_age_link}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{>{\raggedright\arraybackslash}p{0.17\linewidth}>{\raggedright\arraybackslash}p{0.2\linewidth}rrcrrc}
+\toprule
+ & & \multicolumn{3}{c}{\textbf{RAD-DINO}} & \multicolumn{3}{c}{\textbf{MedSigLIP}} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+\textbf{Quantity} & \textbf{Controlled for} & \shortstack{Smallest\\$|r|$} & \shortstack{Smallest\\lower bound} & \shortstack{Cells with\\bound $\geq0.3$} & \shortstack{Smallest\\$|r|$} & \shortstack{Smallest\\lower bound} & \shortstack{Cells with\\bound $\geq0.3$} \\
+\midrule
+Quantum decision function & none & 0.574 & 0.560 & \wcell{6 of 6} & 0.659 & 0.648 & \wcell{6 of 6} \\
+ & view and portable & 0.534 & 0.519 & \wcell{6 of 6} & 0.640 & 0.628 & \wcell{6 of 6} \\
+ & view, portable, sex and race & 0.523 & 0.508 & \wcell{6 of 6} & 0.630 & 0.618 & \wcell{6 of 6} \\
+\midrule
+Most important component & none & 0.374 & 0.356 & \wcell{6 of 6} & 0.421 & 0.404 & \wcell{6 of 6} \\
+ & view and portable & 0.310 & 0.291 & \tcell{0 of 6} & 0.393 & 0.375 & \wcell{6 of 6} \\
+ & view, portable, sex and race & 0.299 & 0.280 & \tcell{0 of 6} & 0.386 & 0.368 & \wcell{6 of 6} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{The threshold \pct{0.3}{30} was set in the protocol. Race as recorded at admission; test rows without a recorded race are left out of the rows that control for it. Green: every cell; red: some; no shading: none. Proportions in percent; differences in percentage points.}
+\end{table}

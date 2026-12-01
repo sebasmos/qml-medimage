@@ -1,0 +1,2 @@
+{"tag": "a6000_q128_n200_g2", "q": 128, "n": 200, "pairs": 19900, "ranks": 2, "host": "node3800", "gpu": "NVIDIA RTX A6000", "exp_s": 0.18, "operand_s": 63.818, "path_s": 2.032, "contract_s": 301.403, "gather_s": 1.295, "total_s": 367.454, "per_rank_pairs": [9950, 9950]}
+{"tag": "a6000_q128_n200_g1", "q": 128, "n": 200, "pairs": 19900, "ranks": 1, "host": "node3801", "gpu": "NVIDIA RTX A6000", "exp_s": 0.162, "operand_s": 128.677, "path_s": 1.758, "contract_s": 603.952, "gather_s": 0.002, "total_s": 734.552, "per_rank_pairs": [19900]}

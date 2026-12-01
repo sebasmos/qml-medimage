@@ -1,0 +1,64 @@
+{
+  "export_commit": "63646f755995c02016390221b02c1ddfbe4b744f",
+  "check_seed": 0,
+  "n_runs_checked": 8,
+  "n_different_nodes_A": 8,
+  "n_different_nodes_B": 16,
+  "prod_nodes_A": [
+    "node1316",
+    "node1337",
+    "node1387"
+  ],
+  "clean_nodes_A": [
+    "node1336",
+    "node1343"
+  ],
+  "prod_nodes_B": [
+    "node1326",
+    "node1333",
+    "node1337",
+    "node1907",
+    "node2002"
+  ],
+  "clean_nodes_B": [
+    "node1336",
+    "node1343"
+  ],
+  "tolerance": 0.0042,
+  "mean_abs_diffs": {
+    "abs_diff_fidT200w": 2.0917001338688346e-05,
+    "abs_diff_fidUw": 5.260942760944298e-05,
+    "abs_diff_pqkT200w": 7.352642894811745e-05,
+    "abs_diff_pqkUw": 0.00010509208551376381,
+    "abs_diff_fidT800w": 2.0917001338688346e-05,
+    "abs_diff_pqkT800w": 8.366800535475338e-05,
+    "abs_diff_fidT200w_minus_fidUw": 7.352642894813133e-05,
+    "abs_diff_pqkT200w_minus_pqkUw": 0.00017861851446188126,
+    "abs_diff_fidT200w_minus_rbf_cv": 2.0917001338688346e-05,
+    "abs_diff_pqkT200w_minus_rbf_cv": 7.352642894811745e-05,
+    "abs_diff_fidT800w_minus_fidUw": 7.352642894813133e-05,
+    "abs_diff_pqkT800w_minus_pqkUw": 0.0001887600908685172,
+    "abs_diff_fidT800w_minus_rbf_cv": 2.0917001338688346e-05,
+    "abs_diff_pqkT800w_minus_rbf_cv": 8.366800535475338e-05
+  },
+  "max_abs_diffs": {
+    "abs_diff_fidT200w": 8.366800535475338e-05,
+    "abs_diff_fidUw": 0.0002525252525252819,
+    "abs_diff_pqkT200w": 0.00016835016835026195,
+    "abs_diff_pqkUw": 0.00042087542087543284,
+    "abs_diff_fidT800w": 8.366800535475338e-05,
+    "abs_diff_pqkT800w": 0.0005856760374832737,
+    "abs_diff_fidT200w_minus_fidUw": 0.0002525252525252819,
+    "abs_diff_pqkT200w_minus_pqkUw": 0.0005050505050503418,
+    "abs_diff_fidT200w_minus_rbf_cv": 8.366800535475338e-05,
+    "abs_diff_pqkT200w_minus_rbf_cv": 0.00016835016835026195,
+    "abs_diff_fidT800w_minus_fidUw": 0.0002525252525252819,
+    "abs_diff_pqkT800w_minus_pqkUw": 0.0005856760374832737,
+    "abs_diff_fidT800w_minus_rbf_cv": 8.366800535475338e-05,
+    "abs_diff_pqkT800w_minus_rbf_cv": 0.0005856760374832737
+  },
+  "max_mean_abs_diff": 0.0001887600908685172,
+  "substituted_verdict_changes": 0,
+  "verdict_changes_detail": [],
+  "verdict": "REPRODUCED"
+}

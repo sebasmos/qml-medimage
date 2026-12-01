@@ -1,0 +1,16 @@
+{
+  "export_commit": "b3c0cff9",
+  "prod_node": "node1609",
+  "clean_node": "node1610",
+  "different_node": true,
+  "tolerance": 1e-12,
+  "max_abs_diff": 0.0,
+  "file_diffs": {
+    "paper_rows_x4.csv": 0.0,
+    "equivalence_summary_x4.csv": 0.0,
+    "equivalence_by_cell_x4.csv": 0.0,
+    "counts_by_set_x4.csv": 0.0
+  },
+  "verdict_flips": 0,
+  "verdict": "REPRODUCED"
+}

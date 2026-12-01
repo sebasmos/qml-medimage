@@ -1,0 +1,4 @@
+reference,arm,ref_column,n_matched,n_rows_f1_differs,max_abs_diff_f1,max_abs_diff_auc,max_abs_diff_cell_mean_f1
+"results/2026-11_scale_v3/scale_all.csv (transductive arm, bandwidth rule)",q_exact,qsvm_bal_test_f1,100,0,0,0.000251,0
+"results/2026-11_scale_v3/scale_all.csv (transductive arm, bandwidth rule)",rbf_cv,rbfcv_test_f1,100,0,0,0.000255,0
+"results/2026-11_scale_v3/scale_all.csv (transductive arm, bandwidth rule)",rbf_bal,rbf_bal_test_f1,100,0,0,0.000168,0

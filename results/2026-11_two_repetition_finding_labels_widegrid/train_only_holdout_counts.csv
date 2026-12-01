@@ -1,0 +1,141 @@
+prep,seeds_set,metric,contrast,role,label,n_cells,mean_delta,positive,negative,zero,cells_ahead,cells_level,cells_behind,cells_not_settled,cells_not_separated,ahead_raw,behind_raw,two90_above,two90_below,min_p_raw,min_p_holm_family,floor_p_holm_family
+train_only,holdout,f1,T-rbf,primary,all labels,90,0.0002728857411798404,46,44,0,0,2.0,0,88.0,,1,6,1,1,0.00390625,0.05859375,0.029296875
+train_only,holdout,f1,T-best,primary,all labels,90,-0.04652212647203455,7,83,0,0,0.0,44,46.0,,1,61,0,50,0.001953125,0.029296875,0.029296875
+train_only,holdout,f1,C1-rbf,secondary,all labels,90,-0.0180560640271336,11,79,0,0,0.0,7,83.0,,0,33,0,19,0.001953125,0.029296875,0.029296875
+train_only,holdout,f1,C1-best,secondary,all labels,90,-0.06485107624034797,2,88,0,0,0.0,65,25.0,,0,75,0,68,0.001953125,0.029296875,0.029296875
+train_only,holdout,f1,T-best-pca,secondary,all labels,90,0.0009157922159426575,55,35,0,0,2.0,0,88.0,,2,4,0,0,0.017578125,0.263671875,0.029296875
+train_only,holdout,f1,T-best-full,secondary,all labels,90,-0.04710923172131719,5,85,0,0,0.0,44,46.0,,0,63,0,51,0.001953125,0.029296875,0.029296875
+train_only,holdout,f1,DG-q,secondary,all labels,90,0.0004189888174526992,40,44,6,0,38.0,0,52.0,,1,1,2,0,0.00390625,0.05859375,0.029296875
+train_only,holdout,f1,DG-rbf,secondary,all labels,90,0.0004203086201592435,45,43,2,0,53.0,0,37.0,,0,0,0,0,0.08203125,1.0,0.029296875
+train_only,holdout,f1,G1-rbf,reference,all labels,90,0.0002742055438863846,43,47,0,0,2.0,0,88.0,,3,3,0,0,0.025390625,0.380859375,0.029296875
+train_only,holdout,f1,G1-best,reference,all labels,90,-0.04694111528948724,7,83,0,0,0.0,42,48.0,,0,61,0,52,0.001953125,0.029296875,0.029296875
+train_only,holdout,f1,T-rbf,primary,Atelectasis,15,0.002117735521113987,10,5,0,0,0.0,0,15.0,,0,0,0,0,0.08203125,1.0,0.029296875
+train_only,holdout,f1,T-rbf,primary,Cardiomegaly,15,-0.0011817907511224648,6,9,0,0,0.0,0,15.0,,0,0,0,0,0.20703125,1.0,0.029296875
+train_only,holdout,f1,T-rbf,primary,Lung Opacity,15,0.00037740357831673934,8,7,0,0,0.0,0,15.0,,0,1,0,0,0.03125,0.46875,0.029296875
+train_only,holdout,f1,T-rbf,primary,No Finding,15,-0.0002180909048084376,7,8,0,0,1.0,0,14.0,,0,2,0,0,0.0390625,0.5859375,0.029296875
+train_only,holdout,f1,T-rbf,primary,Pleural Effusion,15,-0.00019486257903702278,8,7,0,0,0.0,0,15.0,,0,2,0,1,0.00390625,0.05859375,0.029296875
+train_only,holdout,f1,T-rbf,primary,Support Devices,15,0.0007369195826162407,7,8,0,0,1.0,0,14.0,,1,1,1,0,0.009765625,0.146484375,0.029296875
+train_only,holdout,f1,T-best,primary,Atelectasis,15,-0.04381588306964798,1,14,0,0,0.0,9,6.0,,0,11,0,9,0.001953125,0.029296875,0.029296875
+train_only,holdout,f1,T-best,primary,Cardiomegaly,15,-0.04574802673091612,0,15,0,0,0.0,7,8.0,,0,10,0,9,0.001953125,0.029296875,0.029296875
+train_only,holdout,f1,T-best,primary,Lung Opacity,15,-0.012265456238807558,5,10,0,0,0.0,1,14.0,,1,4,0,2,0.001953125,0.029296875,0.029296875
+train_only,holdout,f1,T-best,primary,No Finding,15,-0.026338129405322066,1,14,0,0,0.0,3,12.0,,0,8,0,7,0.001953125,0.029296875,0.029296875
+train_only,holdout,f1,T-best,primary,Pleural Effusion,15,-0.08959871247647236,0,15,0,0,0.0,11,4.0,,0,13,0,12,0.001953125,0.029296875,0.029296875
+train_only,holdout,f1,T-best,primary,Support Devices,15,-0.061366550911041186,0,15,0,0,0.0,13,2.0,,0,15,0,11,0.001953125,0.029296875,0.029296875
+train_only,holdout,f1,C1-rbf,secondary,Atelectasis,15,-0.012626287615981068,3,12,0,0,0.0,0,15.0,,0,4,0,1,0.0078125,0.1171875,0.029296875
+train_only,holdout,f1,C1-rbf,secondary,Cardiomegaly,15,-0.01846782655952785,1,14,0,0,0.0,1,14.0,,0,2,0,2,0.001953125,0.029296875,0.029296875
+train_only,holdout,f1,C1-rbf,secondary,Lung Opacity,15,-0.023589582979153312,2,13,0,0,0.0,2,13.0,,0,9,0,5,0.001953125,0.029296875,0.029296875
+train_only,holdout,f1,C1-rbf,secondary,No Finding,15,-0.012370125086572713,1,14,0,0,0.0,1,14.0,,0,5,0,3,0.001953125,0.029296875,0.029296875
+train_only,holdout,f1,C1-rbf,secondary,Pleural Effusion,15,-0.020095265562434125,1,14,0,0,0.0,1,14.0,,0,5,0,4,0.001953125,0.029296875,0.029296875
+train_only,holdout,f1,C1-rbf,secondary,Support Devices,15,-0.021187296359132534,3,12,0,0,0.0,2,13.0,,0,8,0,4,0.001953125,0.029296875,0.029296875
+train_only,holdout,f1,C1-best,secondary,Atelectasis,15,-0.058559906206743034,0,15,0,0,0.0,9,6.0,,0,13,0,11,0.001953125,0.029296875,0.029296875
+train_only,holdout,f1,C1-best,secondary,Cardiomegaly,15,-0.0630340625393215,0,15,0,0,0.0,11,4.0,,0,12,0,11,0.001953125,0.029296875,0.029296875
+train_only,holdout,f1,C1-best,secondary,Lung Opacity,15,-0.0362324427962776,2,13,0,0,0.0,4,11.0,,0,8,0,6,0.001953125,0.029296875,0.029296875
+train_only,holdout,f1,C1-best,secondary,No Finding,15,-0.03849016358708634,0,15,0,0,0.0,12,3.0,,0,13,0,11,0.001953125,0.029296875,0.029296875
+train_only,holdout,f1,C1-best,secondary,Pleural Effusion,15,-0.10949911545986947,0,15,0,0,0.0,14,1.0,,0,14,0,14,0.001953125,0.029296875,0.029296875
+train_only,holdout,f1,C1-best,secondary,Support Devices,15,-0.08329076685278998,0,15,0,0,0.0,15,0.0,,0,15,0,15,0.001953125,0.029296875,0.029296875
+train_only,holdout,f1,T-best-pca,secondary,Atelectasis,15,0.006940151694350037,13,2,0,0,0.0,0,15.0,,0,0,0,0,0.0546875,0.8203125,0.029296875
+train_only,holdout,f1,T-best-pca,secondary,Cardiomegaly,15,-0.0004069743635103017,8,7,0,0,0.0,0,15.0,,0,1,0,0,0.03125,0.46875,0.029296875
+train_only,holdout,f1,T-best-pca,secondary,Lung Opacity,15,0.0020142022752460487,10,5,0,0,0.0,0,15.0,,1,0,0,0,0.03515625,0.52734375,0.029296875
+train_only,holdout,f1,T-best-pca,secondary,No Finding,15,0.0013154835234162378,9,6,0,0,2.0,0,13.0,,1,1,0,0,0.017578125,0.263671875,0.029296875
+train_only,holdout,f1,T-best-pca,secondary,Pleural Effusion,15,-0.002933867236204028,7,8,0,0,0.0,0,15.0,,0,1,0,0,0.0390625,0.5859375,0.029296875
+train_only,holdout,f1,T-best-pca,secondary,Support Devices,15,-0.001434242597642047,8,7,0,0,0.0,0,15.0,,0,1,0,0,0.03515625,0.52734375,0.029296875
+train_only,holdout,f1,T-best-full,secondary,Atelectasis,15,-0.04629796217594465,0,15,0,0,0.0,9,6.0,,0,11,0,10,0.001953125,0.029296875,0.029296875
+train_only,holdout,f1,T-best-full,secondary,Cardiomegaly,15,-0.04629583523003305,0,15,0,0,0.0,7,8.0,,0,10,0,9,0.001953125,0.029296875,0.029296875
+train_only,holdout,f1,T-best-full,secondary,Lung Opacity,15,-0.012210078010228562,5,10,0,0,0.0,1,14.0,,0,6,0,2,0.001953125,0.029296875,0.029296875
+train_only,holdout,f1,T-best-full,secondary,No Finding,15,-0.026481988915718752,0,15,0,0,0.0,3,12.0,,0,8,0,7,0.001953125,0.029296875,0.029296875
+train_only,holdout,f1,T-best-full,secondary,Pleural Effusion,15,-0.09006033884380374,0,15,0,0,0.0,11,4.0,,0,13,0,12,0.001953125,0.029296875,0.029296875
+train_only,holdout,f1,T-best-full,secondary,Support Devices,15,-0.06130918715217437,0,15,0,0,0.0,13,2.0,,0,15,0,11,0.001953125,0.029296875,0.029296875
+train_only,holdout,f1,DG-q,secondary,Atelectasis,15,0.00035441930190385773,7,8,0,0,5.0,0,10.0,,0,0,0,0,0.375,1.0,0.029296875
+train_only,holdout,f1,DG-q,secondary,Cardiomegaly,15,-0.0005367856882362386,5,10,0,0,5.0,0,10.0,,0,1,1,0,0.03125,0.46875,0.029296875
+train_only,holdout,f1,DG-q,secondary,Lung Opacity,15,0.0011862515281670322,10,5,0,0,8.0,0,7.0,,0,0,0,0,0.15625,1.0,0.029296875
+train_only,holdout,f1,DG-q,secondary,No Finding,15,0.0009555583281312749,8,7,0,0,9.0,0,6.0,,0,0,0,0,0.0625,0.9375,0.029296875
+train_only,holdout,f1,DG-q,secondary,Pleural Effusion,15,-0.0009315745252771399,3,8,4,0,5.0,0,10.0,,0,0,0,0,0.21875,1.0,0.029296875
+train_only,holdout,f1,DG-q,secondary,Support Devices,15,0.0014860639600274097,7,6,2,0,6.0,0,9.0,,1,0,1,0,0.00390625,0.05859375,0.029296875
+train_only,holdout,f1,DG-rbf,secondary,Atelectasis,15,0.0009406330122145313,11,3,1,0,10.0,0,5.0,,0,0,0,0,0.25,1.0,0.029296875
+train_only,holdout,f1,DG-rbf,secondary,Cardiomegaly,15,0.00017000975820051403,7,8,0,0,8.0,0,7.0,,0,0,0,0,0.125,1.0,0.029296875
+train_only,holdout,f1,DG-rbf,secondary,Lung Opacity,15,-0.0007599699190359425,3,12,0,0,9.0,0,6.0,,0,0,0,0,0.125,1.0,0.029296875
+train_only,holdout,f1,DG-rbf,secondary,No Finding,15,0.0010942968407995173,11,4,0,0,13.0,0,2.0,,0,0,0,0,0.3125,1.0,0.029296875
+train_only,holdout,f1,DG-rbf,secondary,Pleural Effusion,15,0.0005591247162198503,7,7,1,0,7.0,0,8.0,,0,0,0,0,0.125,1.0,0.029296875
+train_only,holdout,f1,DG-rbf,secondary,Support Devices,15,0.0005177573125569908,6,9,0,0,6.0,0,9.0,,0,0,0,0,0.08203125,1.0,0.029296875
+train_only,holdout,f1,G1-rbf,reference,Atelectasis,15,0.0027039492314246604,11,4,0,0,0.0,0,15.0,,0,0,0,0,0.09765625,1.0,0.029296875
+train_only,holdout,f1,G1-rbf,reference,Cardiomegaly,15,-0.0004749953046857122,7,8,0,0,0.0,0,15.0,,0,0,0,0,0.095703125,1.0,0.029296875
+train_only,holdout,f1,G1-rbf,reference,Lung Opacity,15,-0.0015688178688862352,6,9,0,0,0.0,0,15.0,,0,0,0,0,0.072265625,1.0,0.029296875
+train_only,holdout,f1,G1-rbf,reference,No Finding,15,-7.935239214019499e-05,7,8,0,0,2.0,0,13.0,,0,2,0,0,0.025390625,0.380859375,0.029296875
+train_only,holdout,f1,G1-rbf,reference,Pleural Effusion,15,0.0012958366624599674,8,7,0,0,0.0,0,15.0,,0,0,0,0,0.09765625,1.0,0.029296875
+train_only,holdout,f1,G1-rbf,reference,Support Devices,15,-0.00023138706485417785,4,11,0,0,0.0,0,15.0,,3,1,0,0,0.02734375,0.41015625,0.029296875
+train_only,holdout,f1,G1-best,reference,Atelectasis,15,-0.04417030237155184,1,14,0,0,0.0,8,7.0,,0,10,0,9,0.001953125,0.029296875,0.029296875
+train_only,holdout,f1,G1-best,reference,Cardiomegaly,15,-0.04521124104267988,0,15,0,0,0.0,7,8.0,,0,8,0,8,0.001953125,0.029296875,0.029296875
+train_only,holdout,f1,G1-best,reference,Lung Opacity,15,-0.013451707766974592,5,10,0,0,0.0,1,14.0,,0,4,0,1,0.001953125,0.029296875,0.029296875
+train_only,holdout,f1,G1-best,reference,No Finding,15,-0.02729368773345334,1,14,0,0,0.0,2,13.0,,0,12,0,9,0.001953125,0.029296875,0.029296875
+train_only,holdout,f1,G1-best,reference,Pleural Effusion,15,-0.08866713795119521,0,15,0,0,0.0,12,3.0,,0,13,0,12,0.001953125,0.029296875,0.029296875
+train_only,holdout,f1,G1-best,reference,Support Devices,15,-0.0628526148710686,0,15,0,0,0.0,12,3.0,,0,14,0,13,0.001953125,0.029296875,0.029296875
+train_only,holdout,auc,T-rbf,primary,all labels,90,-0.00017327344097515637,43,47,0,0,,0,,90.0,4,1,1,0,0.005859375,0.087890625,0.029296875
+train_only,holdout,auc,T-best,primary,all labels,90,-0.04083463939061957,5,85,0,0,,54,,36.0,0,67,0,61,0.001953125,0.029296875,0.029296875
+train_only,holdout,auc,C1-rbf,secondary,all labels,90,-0.018313343433809453,13,77,0,0,,24,,66.0,2,57,0,51,0.001953125,0.029296875,0.029296875
+train_only,holdout,auc,C1-best,secondary,all labels,90,-0.05897470938345388,0,90,0,0,,81,,9.0,0,88,0,88,0.001953125,0.029296875,0.029296875
+train_only,holdout,auc,T-best-pca,secondary,all labels,90,0.0015203168048314518,60,30,0,0,,0,,90.0,2,1,1,0,0.00390625,0.05859375,0.029296875
+train_only,holdout,auc,T-best-full,secondary,all labels,90,-0.041780287061648186,4,86,0,0,,59,,31.0,0,72,0,64,0.001953125,0.029296875,0.029296875
+train_only,holdout,auc,DG-q,secondary,all labels,90,0.0001517190316528115,42,42,6,0,,0,,90.0,0,0,0,0,0.109375,1.0,0.029296875
+train_only,holdout,auc,DG-rbf,secondary,all labels,90,-0.0003339728509200513,34,55,1,0,,0,,90.0,0,1,0,0,0.03125,0.46875,0.029296875
+train_only,holdout,auc,G1-rbf,reference,all labels,90,-0.0006589653235480193,42,48,0,0,,0,,90.0,2,5,1,0,0.013671875,0.205078125,0.029296875
+train_only,holdout,auc,G1-best,reference,all labels,90,-0.040986358422272384,6,84,0,0,,58,,32.0,0,69,0,63,0.001953125,0.029296875,0.029296875
+train_only,holdout,auc,T-rbf,primary,Atelectasis,15,0.0008769345226764415,9,6,0,0,,0,,15.0,0,0,0,0,0.0703125,1.0,0.029296875
+train_only,holdout,auc,T-rbf,primary,Cardiomegaly,15,-0.0011068684069067136,5,10,0,0,,0,,15.0,0,0,0,0,0.177734375,1.0,0.029296875
+train_only,holdout,auc,T-rbf,primary,Lung Opacity,15,-0.00025997055920384517,8,7,0,0,,0,,15.0,1,0,0,0,0.015625,0.234375,0.029296875
+train_only,holdout,auc,T-rbf,primary,No Finding,15,-0.0004344969564191511,8,7,0,0,,0,,15.0,1,1,0,0,0.005859375,0.087890625,0.029296875
+train_only,holdout,auc,T-rbf,primary,Pleural Effusion,15,0.0004950054343371539,8,7,0,0,,0,,15.0,2,0,1,0,0.015625,0.234375,0.029296875
+train_only,holdout,auc,T-rbf,primary,Support Devices,15,-0.0006102446803348238,5,10,0,0,,0,,15.0,0,0,0,0,0.07421875,1.0,0.029296875
+train_only,holdout,auc,T-best,primary,Atelectasis,15,-0.04715430882766432,0,15,0,0,,11,,4.0,0,14,0,11,0.001953125,0.029296875,0.029296875
+train_only,holdout,auc,T-best,primary,Cardiomegaly,15,-0.046814890972411094,1,14,0,0,,11,,4.0,0,11,0,11,0.001953125,0.029296875,0.029296875
+train_only,holdout,auc,T-best,primary,Lung Opacity,15,-0.028005162869543465,2,13,0,0,,2,,13.0,0,9,0,8,0.001953125,0.029296875,0.029296875
+train_only,holdout,auc,T-best,primary,No Finding,15,-0.030450245097254042,1,14,0,0,,10,,5.0,0,10,0,10,0.001953125,0.029296875,0.029296875
+train_only,holdout,auc,T-best,primary,Pleural Effusion,15,-0.05850630819589049,1,14,0,0,,11,,4.0,0,11,0,11,0.001953125,0.029296875,0.029296875
+train_only,holdout,auc,T-best,primary,Support Devices,15,-0.03407692038095402,0,15,0,0,,9,,6.0,0,12,0,10,0.001953125,0.029296875,0.029296875
+train_only,holdout,auc,C1-rbf,secondary,Atelectasis,15,-0.017744187619485305,3,12,0,0,,0,,15.0,0,9,0,9,0.00390625,0.05859375,0.029296875
+train_only,holdout,auc,C1-rbf,secondary,Cardiomegaly,15,-0.025418406624375153,0,15,0,0,,1,,14.0,0,10,0,8,0.001953125,0.029296875,0.029296875
+train_only,holdout,auc,C1-rbf,secondary,Lung Opacity,15,-0.019351820210510753,4,11,0,0,,5,,10.0,0,9,0,7,0.001953125,0.029296875,0.029296875
+train_only,holdout,auc,C1-rbf,secondary,No Finding,15,-0.015613934391211082,1,14,0,0,,2,,13.0,0,10,0,10,0.001953125,0.029296875,0.029296875
+train_only,holdout,auc,C1-rbf,secondary,Pleural Effusion,15,-0.016950114115375288,1,14,0,0,,8,,7.0,0,10,0,9,0.001953125,0.029296875,0.029296875
+train_only,holdout,auc,C1-rbf,secondary,Support Devices,15,-0.014801597641899153,4,11,0,0,,8,,7.0,2,9,0,8,0.001953125,0.029296875,0.029296875
+train_only,holdout,auc,C1-best,secondary,Atelectasis,15,-0.06577543096982606,0,15,0,0,,15,,0.0,0,15,0,15,0.001953125,0.029296875,0.029296875
+train_only,holdout,auc,C1-best,secondary,Cardiomegaly,15,-0.07112642918987952,0,15,0,0,,15,,0.0,0,15,0,15,0.001953125,0.029296875,0.029296875
+train_only,holdout,auc,C1-best,secondary,Lung Opacity,15,-0.04709701252085038,0,15,0,0,,6,,9.0,0,13,0,13,0.001953125,0.029296875,0.029296875
+train_only,holdout,auc,C1-best,secondary,No Finding,15,-0.045629682532045975,0,15,0,0,,15,,0.0,0,15,0,15,0.001953125,0.029296875,0.029296875
+train_only,holdout,auc,C1-best,secondary,Pleural Effusion,15,-0.07595142774560294,0,15,0,0,,15,,0.0,0,15,0,15,0.001953125,0.029296875,0.029296875
+train_only,holdout,auc,C1-best,secondary,Support Devices,15,-0.048268273342518354,0,15,0,0,,15,,0.0,0,15,0,15,0.001953125,0.029296875,0.029296875
+train_only,holdout,auc,T-best-pca,secondary,Atelectasis,15,0.003760890590884551,12,3,0,0,,0,,15.0,0,0,0,0,0.130859375,1.0,0.029296875
+train_only,holdout,auc,T-best-pca,secondary,Cardiomegaly,15,0.0018445983744679393,12,3,0,0,,0,,15.0,0,0,0,0,0.19921875,1.0,0.029296875
+train_only,holdout,auc,T-best-pca,secondary,Lung Opacity,15,0.0012643213391283462,9,6,0,0,,0,,15.0,1,0,0,0,0.00390625,0.05859375,0.029296875
+train_only,holdout,auc,T-best-pca,secondary,No Finding,15,0.00043471005616040336,10,5,0,0,,0,,15.0,1,0,1,0,0.021484375,0.322265625,0.029296875
+train_only,holdout,auc,T-best-pca,secondary,Pleural Effusion,15,0.001020974328330612,8,7,0,0,,0,,15.0,0,0,0,0,0.134765625,1.0,0.029296875
+train_only,holdout,auc,T-best-pca,secondary,Support Devices,15,0.0007964061400168594,9,6,0,0,,0,,15.0,0,1,0,0,0.04296875,0.64453125,0.029296875
+train_only,holdout,auc,T-best-full,secondary,Atelectasis,15,-0.04867580128623989,0,15,0,0,,12,,3.0,0,15,0,12,0.001953125,0.029296875,0.029296875
+train_only,holdout,auc,T-best-full,secondary,Cardiomegaly,15,-0.04758041991225535,1,14,0,0,,11,,4.0,0,11,0,11,0.001953125,0.029296875,0.029296875
+train_only,holdout,auc,T-best-full,secondary,Lung Opacity,15,-0.0301414546439037,2,13,0,0,,5,,10.0,0,10,0,9,0.001953125,0.029296875,0.029296875
+train_only,holdout,auc,T-best-full,secondary,No Finding,15,-0.031032944596515226,0,15,0,0,,10,,5.0,0,13,0,11,0.001953125,0.029296875,0.029296875
+train_only,holdout,auc,T-best-full,secondary,Pleural Effusion,15,-0.058835923918470485,1,14,0,0,,11,,4.0,0,11,0,11,0.001953125,0.029296875,0.029296875
+train_only,holdout,auc,T-best-full,secondary,Support Devices,15,-0.03441517801250446,0,15,0,0,,10,,5.0,0,12,0,10,0.001953125,0.029296875,0.029296875
+train_only,holdout,auc,DG-q,secondary,Atelectasis,15,0.0004585594565499821,9,6,0,0,,0,,15.0,0,0,0,0,0.125,1.0,0.029296875
+train_only,holdout,auc,DG-q,secondary,Cardiomegaly,15,-0.00016857067796843597,6,9,0,0,,0,,15.0,0,0,0,0,0.125,1.0,0.029296875
+train_only,holdout,auc,DG-q,secondary,Lung Opacity,15,-0.00017309738396696108,6,9,0,0,,0,,15.0,0,0,0,0,0.109375,1.0,0.029296875
+train_only,holdout,auc,DG-q,secondary,No Finding,15,0.0002920736456623489,9,6,0,0,,0,,15.0,0,0,0,0,0.125,1.0,0.029296875
+train_only,holdout,auc,DG-q,secondary,Pleural Effusion,15,0.00015418076167961133,5,6,4,0,,0,,15.0,0,0,0,0,0.140625,1.0,0.029296875
+train_only,holdout,auc,DG-q,secondary,Support Devices,15,0.00034716838796032377,7,6,2,0,,0,,15.0,0,0,0,0,0.25,1.0,0.029296875
+train_only,holdout,auc,DG-rbf,secondary,Atelectasis,15,-0.0003246815165373241,4,11,0,0,,0,,15.0,0,0,0,0,0.0625,0.9375,0.029296875
+train_only,holdout,auc,DG-rbf,secondary,Cardiomegaly,15,-0.0005243704879716815,5,10,0,0,,0,,15.0,0,0,0,0,0.25,1.0,0.029296875
+train_only,holdout,auc,DG-rbf,secondary,Lung Opacity,15,4.6777237205170365e-05,7,8,0,0,,0,,15.0,0,1,0,0,0.03125,0.46875,0.029296875
+train_only,holdout,auc,DG-rbf,secondary,No Finding,15,0.00022055139989336726,10,5,0,0,,0,,15.0,0,0,0,0,0.25,1.0,0.029296875
+train_only,holdout,auc,DG-rbf,secondary,Pleural Effusion,15,-0.0007921826526143184,3,11,1,0,,0,,15.0,0,0,0,0,0.125,1.0,0.029296875
+train_only,holdout,auc,DG-rbf,secondary,Support Devices,15,-0.0006299310854955207,5,10,0,0,,0,,15.0,0,0,0,0,0.0625,0.9375,0.029296875
+train_only,holdout,auc,G1-rbf,reference,Atelectasis,15,9.369354958913562e-05,10,5,0,0,,0,,15.0,0,1,0,0,0.037109375,0.556640625,0.029296875
+train_only,holdout,auc,G1-rbf,reference,Cardiomegaly,15,-0.001462668216909959,5,10,0,0,,0,,15.0,0,0,0,0,0.076171875,1.0,0.029296875
+train_only,holdout,auc,G1-rbf,reference,Lung Opacity,15,-4.009593803171382e-05,8,7,0,0,,0,,15.0,0,1,0,0,0.01953125,0.29296875,0.029296875
+train_only,holdout,auc,G1-rbf,reference,No Finding,15,-0.0005060192021881328,5,10,0,0,,0,,15.0,1,1,0,0,0.013671875,0.205078125,0.029296875
+train_only,holdout,auc,G1-rbf,reference,Pleural Effusion,15,-0.0004513579799567761,9,6,0,0,,0,,15.0,1,1,1,0,0.015625,0.234375,0.029296875
+train_only,holdout,auc,G1-rbf,reference,Support Devices,15,-0.0015873441537906686,5,10,0,0,,0,,15.0,0,1,0,0,0.048828125,0.732421875,0.029296875
+train_only,holdout,auc,G1-best,reference,Atelectasis,15,-0.04761286828421431,0,15,0,0,,14,,1.0,0,14,0,12,0.001953125,0.029296875,0.029296875
+train_only,holdout,auc,G1-best,reference,Cardiomegaly,15,-0.04664632029444266,1,14,0,0,,10,,5.0,0,11,0,11,0.001953125,0.029296875,0.029296875
+train_only,holdout,auc,G1-best,reference,Lung Opacity,15,-0.0278320654855765,3,12,0,0,,3,,12.0,0,11,0,8,0.001953125,0.029296875,0.029296875
+train_only,holdout,auc,G1-best,reference,No Finding,15,-0.030742318742916396,1,14,0,0,,10,,5.0,0,11,0,10,0.001953125,0.029296875,0.029296875
+train_only,holdout,auc,G1-best,reference,Pleural Effusion,15,-0.05866048895757011,1,14,0,0,,11,,4.0,0,11,0,11,0.001953125,0.029296875,0.029296875
+train_only,holdout,auc,G1-best,reference,Support Devices,15,-0.03442408876891435,0,15,0,0,,10,,5.0,0,11,0,11,0.001953125,0.029296875,0.029296875

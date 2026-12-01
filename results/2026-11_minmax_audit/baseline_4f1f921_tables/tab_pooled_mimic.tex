@@ -1,0 +1,32 @@
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{One summary of the class-weighted comparisons on MIMIC-CXR: mean difference in test F$_1$ over the cells (one value per seed, paired $t$ interval over the ten seeds), with the interval corrected for overlapping training sets and the number of seeds with a positive mean.}
+\label{tab:pooled_mimic}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{llrrcccc}
+\toprule
+\textbf{Contrast} & \textbf{Cells} & $n$ & Mean diff. & 95\% interval & 95\% interval, corrected & Seeds above zero & Inside $\pm0.02$ \\
+\midrule
+QSVM $-$ class-weighted RBF & all encoders & 33 & \tcell{+\pcn{0.0007}{0.07}} & [$-$\pcn{0.0021}{0.21}, +\pcn{0.0034}{0.34}] & [$-$\pcn{0.0035}{0.35}, +\pcn{0.0048}{0.48}] & 7 of 10 & \tcell{yes} \\
+ & MedSigLIP v2 & 11 & \tcell{+\pcn{0.0013}{0.13}} & [$-$\pcn{0.0022}{0.22}, +\pcn{0.0048}{0.48}] & [$-$\pcn{0.0040}{0.40}, +\pcn{0.0066}{0.66}] & 6 of 10 & \tcell{yes} \\
+ & RAD-DINO & 11 & \tcell{$-$\pcn{0.0001}{0.01}} & [$-$\pcn{0.0057}{0.57}, +\pcn{0.0056}{0.56}] & [$-$\pcn{0.0086}{0.86}, +\pcn{0.0084}{0.84}] & 5 of 10 & \tcell{yes} \\
+ & ViT-B/32 (timm) & 11 & \tcell{+\pcn{0.0008}{0.08}} & [$-$\pcn{0.0059}{0.59}, +\pcn{0.0075}{0.75}] & [$-$\pcn{0.0092}{0.92}, +\pcn{0.0108}{1.08}] & 4 of 10 & \tcell{yes} \\
+\midrule
+QSVM $-$ tuned RBF & all encoders & 33 & \tcell{$-$\pcn{0.0056}{0.56}} & [$-$\pcn{0.0099}{0.99}, $-$\pcn{0.0013}{0.13}] & [$-$\pcn{0.0120}{1.20}, +\pcn{0.0009}{0.09}] & 3 of 10 & \tcell{yes} \\
+ & MedSigLIP v2 & 11 & \tcell{$-$\pcn{0.0049}{0.49}} & [$-$\pcn{0.0125}{1.25}, +\pcn{0.0028}{0.28}] & [$-$\pcn{0.0163}{1.63}, +\pcn{0.0066}{0.66}] & 3 of 10 & \tcell{yes} \\
+ & RAD-DINO & 11 & \tcell{+\pcn{0.0014}{0.14}} & [$-$\pcn{0.0071}{0.71}, +\pcn{0.0098}{0.98}] & [$-$\pcn{0.0113}{1.13}, +\pcn{0.0140}{1.40}] & 5 of 10 & \tcell{yes} \\
+ & ViT-B/32 (timm) & 11 & \lcell{$-$\pcn{0.0132}{1.32}} & [$-$\pcn{0.0241}{2.41}, $-$\pcn{0.0022}{0.22}] & [$-$\pcn{0.0296}{2.96}, +\pcn{0.0033}{0.33}] & 2 of 10 & \lcell{no} \\
+\midrule
+QSVM ($\beta=\frac14$) $-$ class-weighted RBF & all encoders & 33 & \tcell{+\pcn{0.0037}{0.37}} & [$-$\pcn{0.0003}{0.03}, +\pcn{0.0077}{0.77}] & [$-$\pcn{0.0023}{0.23}, +\pcn{0.0096}{0.96}] & 8 of 10 & \tcell{yes} \\
+ & MedSigLIP v2 & 11 & \tcell{+\pcn{0.0052}{0.52}} & [$-$\pcn{0.0017}{0.17}, +\pcn{0.0121}{1.21}] & [$-$\pcn{0.0052}{0.52}, +\pcn{0.0155}{1.55}] & 6 of 10 & \tcell{yes} \\
+ & RAD-DINO & 11 & \lcell{$-$\pcn{0.0060}{0.60}} & [$-$\pcn{0.0169}{1.69}, +\pcn{0.0049}{0.49}] & [$-$\pcn{0.0223}{2.23}, +\pcn{0.0103}{1.03}] & 3 of 10 & \lcell{no} \\
+ & ViT-B/32 (timm) & 11 & \wcell{+\pcn{0.0118}{1.18}} & [+\pcn{0.0017}{0.17}, +\pcn{0.0220}{2.20}] & [$-$\pcn{0.0034}{0.34}, +\pcn{0.0271}{2.71}] & 9 of 10 & \lcell{no} \\
+\midrule
+QSVM $-$ class-weighted linear & all encoders & 33 & \tcell{$-$\pcn{0.0035}{0.35}} & [$-$\pcn{0.0090}{0.90}, +\pcn{0.0020}{0.20}] & [$-$\pcn{0.0118}{1.18}, +\pcn{0.0048}{0.48}] & 4 of 10 & \tcell{yes} \\
+ & MedSigLIP v2 & 11 & \tcell{$-$\pcn{0.0045}{0.45}} & [$-$\pcn{0.0120}{1.20}, +\pcn{0.0030}{0.30}] & [$-$\pcn{0.0158}{1.58}, +\pcn{0.0067}{0.67}] & 2 of 10 & \tcell{yes} \\
+ & RAD-DINO & 11 & \wcell{+\pcn{0.0079}{0.79}} & [$-$\pcn{0.0043}{0.43}, +\pcn{0.0202}{2.02}] & [$-$\pcn{0.0105}{1.05}, +\pcn{0.0263}{2.63}] & 5 of 10 & \lcell{no} \\
+ & ViT-B/32 (timm) & 11 & \lcell{$-$\pcn{0.0139}{1.39}} & [$-$\pcn{0.0252}{2.52}, $-$\pcn{0.0026}{0.26}] & [$-$\pcn{0.0309}{3.09}, +\pcn{0.0031}{0.31}] & 2 of 10 & \lcell{no} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Not a meta-analysis: the cells share images and seeds, so one value per seed is used. No shading: the corrected interval lies inside $\pm0.02$. Proportions in percent; differences in percentage points.}
+\end{table}

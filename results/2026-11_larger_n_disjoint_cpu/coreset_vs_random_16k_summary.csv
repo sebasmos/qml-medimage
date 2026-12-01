@@ -1,0 +1,3 @@
+method,N_train,cells,cpu_cells_higher,cpu_cells_lower,cpu_mean_change,cpu_min_change,cpu_max_change,stored_s6_gpu_cells_higher,stored_s6_gpu_cells_lower,stored_s6_gpu_mean_change,stored_s6_gpu_min_change,stored_s6_gpu_max_change
+GradMatch,16000,6,0,0,-0.0007685765219807425,-0.0015396456645879076,0.00013554905112458373,0,0,0.000100276761985,-0.0006808695677783,0.0008961397970913
+Uncertainty,16000,6,0,0,-0.0006036922284485231,-0.0013579489863847494,5.5584586334045405e-05,0,0,-0.0002062643568439,-0.0012590977985251,0.0005916474075443

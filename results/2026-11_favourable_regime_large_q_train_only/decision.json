@@ -1,0 +1,909 @@
+{
+  "post_hoc": true,
+  "prep": "train_only",
+  "complete_qubit_counts": [
+    20,
+    24,
+    28,
+    32
+  ],
+  "units_complete": 160,
+  "units_degenerate": 0,
+  "unclipped_angle_audit": {
+    "max_abs_train_angle": 1.000000238418579,
+    "max_abs_test_angle": 1.5532313585281372,
+    "units_with_test_outside_range": 149,
+    "total_test_rows_outside_range": 564
+  },
+  "stored_to_lead_at_16_m3": {
+    "medsiglip-448-v2": {
+      "s0-9": 0.04752863170584688,
+      "s10-19": 0.04161614012693682,
+      "s0-19": 0.04457238591639185
+    },
+    "rad-dino": {
+      "s0-9": 0.02482182746516327,
+      "s10-19": 0.017670106017090348,
+      "s0-19": 0.02124596674112681
+    }
+  },
+  "stored_t_lead_at_16_svc": {
+    "medsiglip-448-v2": {
+      "s0-9": 0.04375243768393432,
+      "s10-19": 0.03448037442825232,
+      "s0-19": 0.03911640605609332
+    },
+    "rad-dino": {
+      "s0-9": 0.022703258518597315,
+      "s10-19": 0.018932383079814197,
+      "s0-19": 0.020817820799205754
+    }
+  },
+  "per_qubit_count": {
+    "medsiglip-448-v2": {
+      "20": {
+        "outcome": "PERSISTS",
+        "words": "the lead persists without growing",
+        "lead": {
+          "s0-9": 0.0521611176116016,
+          "s10-19": 0.038274297060596374,
+          "s0-19": 0.04521770733609899
+        },
+        "reading": {
+          "s0-9": "ahead",
+          "s10-19": "ahead",
+          "s0-19": "ahead"
+        },
+        "p_adjusted": {
+          "s0-9": 0.0234375,
+          "s10-19": 0.046875,
+          "s0-19": 4.57763671875e-05
+        },
+        "seeds_ahead": {
+          "s0-9": 10,
+          "s10-19": 9,
+          "s0-19": 19
+        },
+        "ratio_to_the_stored_lead_at_16": 1.014478054213154,
+        "above_the_stored_lead_at_16": {
+          "s0-9": true,
+          "s10-19": false
+        },
+        "replicated_on_the_second_seed_set": true
+      },
+      "24": {
+        "outcome": "PERSISTS",
+        "words": "the lead persists without growing",
+        "lead": {
+          "s0-9": 0.07360741765060455,
+          "s10-19": 0.03534730347835337,
+          "s0-19": 0.05447736056447894
+        },
+        "reading": {
+          "s0-9": "ahead",
+          "s10-19": "ahead",
+          "s0-19": "ahead"
+        },
+        "p_adjusted": {
+          "s0-9": 0.0234375,
+          "s10-19": 0.046875,
+          "s0-19": 4.57763671875e-05
+        },
+        "seeds_ahead": {
+          "s0-9": 10,
+          "s10-19": 9,
+          "s0-19": 19
+        },
+        "ratio_to_the_stored_lead_at_16": 1.2222222222222225,
+        "above_the_stored_lead_at_16": {
+          "s0-9": true,
+          "s10-19": false
+        },
+        "replicated_on_the_second_seed_set": true
+      },
+      "28": {
+        "outcome": "GROWS",
+        "words": "the lead keeps growing beyond 16 qubits",
+        "lead": {
+          "s0-9": 0.07654682126014964,
+          "s10-19": 0.05890685388079283,
+          "s0-19": 0.06772683757047122
+        },
+        "reading": {
+          "s0-9": "ahead",
+          "s10-19": "ahead",
+          "s0-19": "ahead"
+        },
+        "p_adjusted": {
+          "s0-9": 0.0234375,
+          "s10-19": 0.046875,
+          "s0-19": 4.57763671875e-05
+        },
+        "seeds_ahead": {
+          "s0-9": 10,
+          "s10-19": 9,
+          "s0-19": 19
+        },
+        "ratio_to_the_stored_lead_at_16": 1.5194797446453083,
+        "above_the_stored_lead_at_16": {
+          "s0-9": true,
+          "s10-19": true
+        },
+        "replicated_on_the_second_seed_set": true
+      },
+      "32": {
+        "outcome": "GROWS",
+        "words": "the lead keeps growing beyond 16 qubits",
+        "lead": {
+          "s0-9": 0.07150125873134064,
+          "s10-19": 0.09836187639612806,
+          "s0-19": 0.08493156756373435
+        },
+        "reading": {
+          "s0-9": "ahead",
+          "s10-19": "ahead",
+          "s0-19": "ahead"
+        },
+        "p_adjusted": {
+          "s0-9": 0.0234375,
+          "s10-19": 0.0234375,
+          "s0-19": 2.288818359375e-05
+        },
+        "seeds_ahead": {
+          "s0-9": 10,
+          "s10-19": 10,
+          "s0-19": 20
+        },
+        "ratio_to_the_stored_lead_at_16": 1.9054750114352772,
+        "above_the_stored_lead_at_16": {
+          "s0-9": true,
+          "s10-19": true
+        },
+        "replicated_on_the_second_seed_set": true
+      }
+    },
+    "rad-dino": {
+      "20": {
+        "outcome": "GROWS",
+        "words": "the lead keeps growing beyond 16 qubits",
+        "lead": {
+          "s0-9": 0.03406552494415489,
+          "s10-19": 0.03448214728929548,
+          "s0-19": 0.03427383611672519
+        },
+        "reading": {
+          "s0-9": "ahead",
+          "s10-19": "ahead",
+          "s0-19": "ahead"
+        },
+        "p_adjusted": {
+          "s0-9": 0.046875,
+          "s10-19": 0.0234375,
+          "s0-19": 4.57763671875e-05
+        },
+        "seeds_ahead": {
+          "s0-9": 9,
+          "s10-19": 10,
+          "s0-19": 19
+        },
+        "ratio_to_the_stored_lead_at_16": 1.6131925901201625,
+        "above_the_stored_lead_at_16": {
+          "s0-9": true,
+          "s10-19": true
+        },
+        "replicated_on_the_second_seed_set": true
+      },
+      "24": {
+        "outcome": "GROWS",
+        "words": "the lead keeps growing beyond 16 qubits",
+        "lead": {
+          "s0-9": 0.05680069496152893,
+          "s10-19": 0.04669715987660887,
+          "s0-19": 0.051748927419068905
+        },
+        "reading": {
+          "s0-9": "ahead",
+          "s10-19": "ahead",
+          "s0-19": "ahead"
+        },
+        "p_adjusted": {
+          "s0-9": 0.0234375,
+          "s10-19": 0.046875,
+          "s0-19": 4.57763671875e-05
+        },
+        "seeds_ahead": {
+          "s0-9": 10,
+          "s10-19": 9,
+          "s0-19": 19
+        },
+        "ratio_to_the_stored_lead_at_16": 2.4357059412550095,
+        "above_the_stored_lead_at_16": {
+          "s0-9": true,
+          "s10-19": true
+        },
+        "replicated_on_the_second_seed_set": true
+      },
+      "28": {
+        "outcome": "GROWS",
+        "words": "the lead keeps growing beyond 16 qubits",
+        "lead": {
+          "s0-9": 0.07155444456263518,
+          "s10-19": 0.06692195865688047,
+          "s0-19": 0.06923820160975783
+        },
+        "reading": {
+          "s0-9": "ahead",
+          "s10-19": "ahead",
+          "s0-19": "ahead"
+        },
+        "p_adjusted": {
+          "s0-9": 0.0234375,
+          "s10-19": 0.0234375,
+          "s0-19": 2.288818359375e-05
+        },
+        "seeds_ahead": {
+          "s0-9": 10,
+          "s10-19": 10,
+          "s0-19": 20
+        },
+        "ratio_to_the_stored_lead_at_16": 3.258886849132179,
+        "above_the_stored_lead_at_16": {
+          "s0-9": true,
+          "s10-19": true
+        },
+        "replicated_on_the_second_seed_set": true
+      },
+      "32": {
+        "outcome": "GROWS",
+        "words": "the lead keeps growing beyond 16 qubits",
+        "lead": {
+          "s0-9": 0.06270609509626635,
+          "s10-19": 0.07365351203772649,
+          "s0-19": 0.0681798035669964
+        },
+        "reading": {
+          "s0-9": "ahead",
+          "s10-19": "ahead",
+          "s0-19": "ahead"
+        },
+        "p_adjusted": {
+          "s0-9": 0.0234375,
+          "s10-19": 0.0234375,
+          "s0-19": 2.288818359375e-05
+        },
+        "seeds_ahead": {
+          "s0-9": 10,
+          "s10-19": 10,
+          "s0-19": 20
+        },
+        "ratio_to_the_stored_lead_at_16": 3.2090704272363175,
+        "above_the_stored_lead_at_16": {
+          "s0-9": true,
+          "s10-19": true
+        },
+        "replicated_on_the_second_seed_set": true
+      }
+    }
+  },
+  "per_qubit_count_after_the_widening_rule": {
+    "medsiglip-448-v2": {
+      "20": {
+        "outcome": "PERSISTS",
+        "words": "the lead persists without growing",
+        "lead": {
+          "s0-9": 0.0521611176116016,
+          "s10-19": 0.038274297060596374,
+          "s0-19": 0.04521770733609899
+        },
+        "reading": {
+          "s0-9": "ahead",
+          "s10-19": "ahead",
+          "s0-19": "ahead"
+        },
+        "p_adjusted": {
+          "s0-9": 0.0234375,
+          "s10-19": 0.046875,
+          "s0-19": 4.57763671875e-05
+        },
+        "seeds_ahead": {
+          "s0-9": 10,
+          "s10-19": 9,
+          "s0-19": 19
+        },
+        "ratio_to_the_stored_lead_at_16": 1.014478054213154,
+        "above_the_stored_lead_at_16": {
+          "s0-9": true,
+          "s10-19": false
+        },
+        "replicated_on_the_second_seed_set": true
+      },
+      "24": {
+        "outcome": "PERSISTS",
+        "words": "the lead persists without growing",
+        "lead": {
+          "s0-9": 0.07360741765060455,
+          "s10-19": 0.03534730347835337,
+          "s0-19": 0.05447736056447894
+        },
+        "reading": {
+          "s0-9": "ahead",
+          "s10-19": "ahead",
+          "s0-19": "ahead"
+        },
+        "p_adjusted": {
+          "s0-9": 0.0234375,
+          "s10-19": 0.046875,
+          "s0-19": 4.57763671875e-05
+        },
+        "seeds_ahead": {
+          "s0-9": 10,
+          "s10-19": 9,
+          "s0-19": 19
+        },
+        "ratio_to_the_stored_lead_at_16": 1.2222222222222225,
+        "above_the_stored_lead_at_16": {
+          "s0-9": true,
+          "s10-19": false
+        },
+        "replicated_on_the_second_seed_set": true
+      },
+      "28": {
+        "outcome": "GROWS",
+        "words": "the lead keeps growing beyond 16 qubits",
+        "lead": {
+          "s0-9": 0.07654682126014964,
+          "s10-19": 0.05890685388079283,
+          "s0-19": 0.06772683757047122
+        },
+        "reading": {
+          "s0-9": "ahead",
+          "s10-19": "ahead",
+          "s0-19": "ahead"
+        },
+        "p_adjusted": {
+          "s0-9": 0.0234375,
+          "s10-19": 0.046875,
+          "s0-19": 4.57763671875e-05
+        },
+        "seeds_ahead": {
+          "s0-9": 10,
+          "s10-19": 9,
+          "s0-19": 19
+        },
+        "ratio_to_the_stored_lead_at_16": 1.5194797446453083,
+        "above_the_stored_lead_at_16": {
+          "s0-9": true,
+          "s10-19": true
+        },
+        "replicated_on_the_second_seed_set": true
+      },
+      "32": {
+        "outcome": "GROWS",
+        "words": "the lead keeps growing beyond 16 qubits",
+        "lead": {
+          "s0-9": 0.07150125873134064,
+          "s10-19": 0.09836187639612806,
+          "s0-19": 0.08493156756373435
+        },
+        "reading": {
+          "s0-9": "ahead",
+          "s10-19": "ahead",
+          "s0-19": "ahead"
+        },
+        "p_adjusted": {
+          "s0-9": 0.0234375,
+          "s10-19": 0.0234375,
+          "s0-19": 2.288818359375e-05
+        },
+        "seeds_ahead": {
+          "s0-9": 10,
+          "s10-19": 10,
+          "s0-19": 20
+        },
+        "ratio_to_the_stored_lead_at_16": 1.9054750114352772,
+        "above_the_stored_lead_at_16": {
+          "s0-9": true,
+          "s10-19": true
+        },
+        "replicated_on_the_second_seed_set": true
+      }
+    },
+    "rad-dino": {
+      "20": {
+        "outcome": "GROWS",
+        "words": "the lead keeps growing beyond 16 qubits",
+        "lead": {
+          "s0-9": 0.03406552494415489,
+          "s10-19": 0.03448214728929548,
+          "s0-19": 0.03427383611672519
+        },
+        "reading": {
+          "s0-9": "ahead",
+          "s10-19": "ahead",
+          "s0-19": "ahead"
+        },
+        "p_adjusted": {
+          "s0-9": 0.046875,
+          "s10-19": 0.0234375,
+          "s0-19": 4.57763671875e-05
+        },
+        "seeds_ahead": {
+          "s0-9": 9,
+          "s10-19": 10,
+          "s0-19": 19
+        },
+        "ratio_to_the_stored_lead_at_16": 1.6131925901201625,
+        "above_the_stored_lead_at_16": {
+          "s0-9": true,
+          "s10-19": true
+        },
+        "replicated_on_the_second_seed_set": true
+      },
+      "24": {
+        "outcome": "GROWS",
+        "words": "the lead keeps growing beyond 16 qubits",
+        "lead": {
+          "s0-9": 0.05680069496152893,
+          "s10-19": 0.04669715987660887,
+          "s0-19": 0.051748927419068905
+        },
+        "reading": {
+          "s0-9": "ahead",
+          "s10-19": "ahead",
+          "s0-19": "ahead"
+        },
+        "p_adjusted": {
+          "s0-9": 0.0234375,
+          "s10-19": 0.046875,
+          "s0-19": 4.57763671875e-05
+        },
+        "seeds_ahead": {
+          "s0-9": 10,
+          "s10-19": 9,
+          "s0-19": 19
+        },
+        "ratio_to_the_stored_lead_at_16": 2.4357059412550095,
+        "above_the_stored_lead_at_16": {
+          "s0-9": true,
+          "s10-19": true
+        },
+        "replicated_on_the_second_seed_set": true
+      },
+      "28": {
+        "outcome": "GROWS",
+        "words": "the lead keeps growing beyond 16 qubits",
+        "lead": {
+          "s0-9": 0.07155444456263518,
+          "s10-19": 0.06692195865688047,
+          "s0-19": 0.06923820160975783
+        },
+        "reading": {
+          "s0-9": "ahead",
+          "s10-19": "ahead",
+          "s0-19": "ahead"
+        },
+        "p_adjusted": {
+          "s0-9": 0.0234375,
+          "s10-19": 0.0234375,
+          "s0-19": 2.288818359375e-05
+        },
+        "seeds_ahead": {
+          "s0-9": 10,
+          "s10-19": 10,
+          "s0-19": 20
+        },
+        "ratio_to_the_stored_lead_at_16": 3.258886849132179,
+        "above_the_stored_lead_at_16": {
+          "s0-9": true,
+          "s10-19": true
+        },
+        "replicated_on_the_second_seed_set": true
+      },
+      "32": {
+        "outcome": "GROWS",
+        "words": "the lead keeps growing beyond 16 qubits",
+        "lead": {
+          "s0-9": 0.06270609509626635,
+          "s10-19": 0.07365351203772649,
+          "s0-19": 0.0681798035669964
+        },
+        "reading": {
+          "s0-9": "ahead",
+          "s10-19": "ahead",
+          "s0-19": "ahead"
+        },
+        "p_adjusted": {
+          "s0-9": 0.0234375,
+          "s10-19": 0.0234375,
+          "s0-19": 2.288818359375e-05
+        },
+        "seeds_ahead": {
+          "s0-9": 10,
+          "s10-19": 10,
+          "s0-19": 20
+        },
+        "ratio_to_the_stored_lead_at_16": 3.2090704272363175,
+        "above_the_stored_lead_at_16": {
+          "s0-9": true,
+          "s10-19": true
+        },
+        "replicated_on_the_second_seed_set": true
+      }
+    }
+  },
+  "per_qubit_count_vs_stored_t_ref": {
+    "medsiglip-448-v2": {
+      "20": {
+        "outcome": "GROWS",
+        "words": "the lead keeps growing beyond 16 qubits",
+        "lead": {
+          "s0-9": 0.0521611176116016,
+          "s10-19": 0.038274297060596374,
+          "s0-19": 0.04521770733609899
+        },
+        "reading": {
+          "s0-9": "ahead",
+          "s10-19": "ahead",
+          "s0-19": "ahead"
+        },
+        "p_adjusted": {
+          "s0-9": 0.0234375,
+          "s10-19": 0.046875,
+          "s0-19": 4.57763671875e-05
+        },
+        "seeds_ahead": {
+          "s0-9": 10,
+          "s10-19": 9,
+          "s0-19": 19
+        },
+        "ratio_to_the_stored_lead_at_16": 1.1559780638143582,
+        "above_the_stored_lead_at_16": {
+          "s0-9": true,
+          "s10-19": true
+        },
+        "replicated_on_the_second_seed_set": true
+      },
+      "24": {
+        "outcome": "GROWS",
+        "words": "the lead keeps growing beyond 16 qubits",
+        "lead": {
+          "s0-9": 0.07360741765060455,
+          "s10-19": 0.03534730347835337,
+          "s0-19": 0.05447736056447894
+        },
+        "reading": {
+          "s0-9": "ahead",
+          "s10-19": "ahead",
+          "s0-19": "ahead"
+        },
+        "p_adjusted": {
+          "s0-9": 0.0234375,
+          "s10-19": 0.046875,
+          "s0-19": 4.57763671875e-05
+        },
+        "seeds_ahead": {
+          "s0-9": 10,
+          "s10-19": 9,
+          "s0-19": 19
+        },
+        "ratio_to_the_stored_lead_at_16": 1.3926985134155183,
+        "above_the_stored_lead_at_16": {
+          "s0-9": true,
+          "s10-19": true
+        },
+        "replicated_on_the_second_seed_set": true
+      },
+      "28": {
+        "outcome": "GROWS",
+        "words": "the lead keeps growing beyond 16 qubits",
+        "lead": {
+          "s0-9": 0.07654682126014964,
+          "s10-19": 0.05890685388079283,
+          "s0-19": 0.06772683757047122
+        },
+        "reading": {
+          "s0-9": "ahead",
+          "s10-19": "ahead",
+          "s0-19": "ahead"
+        },
+        "p_adjusted": {
+          "s0-9": 0.0234375,
+          "s10-19": 0.046875,
+          "s0-19": 4.57763671875e-05
+        },
+        "seeds_ahead": {
+          "s0-9": 10,
+          "s10-19": 9,
+          "s0-19": 19
+        },
+        "ratio_to_the_stored_lead_at_16": 1.731417693981146,
+        "above_the_stored_lead_at_16": {
+          "s0-9": true,
+          "s10-19": true
+        },
+        "replicated_on_the_second_seed_set": true
+      },
+      "32": {
+        "outcome": "GROWS",
+        "words": "the lead keeps growing beyond 16 qubits",
+        "lead": {
+          "s0-9": 0.07150125873134064,
+          "s10-19": 0.09836187639612806,
+          "s0-19": 0.08493156756373435
+        },
+        "reading": {
+          "s0-9": "ahead",
+          "s10-19": "ahead",
+          "s0-19": "ahead"
+        },
+        "p_adjusted": {
+          "s0-9": 0.0234375,
+          "s10-19": 0.0234375,
+          "s0-19": 2.288818359375e-05
+        },
+        "seeds_ahead": {
+          "s0-9": 10,
+          "s10-19": 10,
+          "s0-19": 20
+        },
+        "ratio_to_the_stored_lead_at_16": 2.1712518129079044,
+        "above_the_stored_lead_at_16": {
+          "s0-9": true,
+          "s10-19": true
+        },
+        "replicated_on_the_second_seed_set": true
+      }
+    },
+    "rad-dino": {
+      "20": {
+        "outcome": "GROWS",
+        "words": "the lead keeps growing beyond 16 qubits",
+        "lead": {
+          "s0-9": 0.03406552494415489,
+          "s10-19": 0.03448214728929548,
+          "s0-19": 0.03427383611672519
+        },
+        "reading": {
+          "s0-9": "ahead",
+          "s10-19": "ahead",
+          "s0-19": "ahead"
+        },
+        "p_adjusted": {
+          "s0-9": 0.046875,
+          "s10-19": 0.0234375,
+          "s0-19": 4.57763671875e-05
+        },
+        "seeds_ahead": {
+          "s0-9": 9,
+          "s10-19": 10,
+          "s0-19": 19
+        },
+        "ratio_to_the_stored_lead_at_16": 1.646370023419205,
+        "above_the_stored_lead_at_16": {
+          "s0-9": true,
+          "s10-19": true
+        },
+        "replicated_on_the_second_seed_set": true
+      },
+      "24": {
+        "outcome": "GROWS",
+        "words": "the lead keeps growing beyond 16 qubits",
+        "lead": {
+          "s0-9": 0.05680069496152893,
+          "s10-19": 0.04669715987660887,
+          "s0-19": 0.051748927419068905
+        },
+        "reading": {
+          "s0-9": "ahead",
+          "s10-19": "ahead",
+          "s0-19": "ahead"
+        },
+        "p_adjusted": {
+          "s0-9": 0.0234375,
+          "s10-19": 0.046875,
+          "s0-19": 4.57763671875e-05
+        },
+        "seeds_ahead": {
+          "s0-9": 10,
+          "s10-19": 9,
+          "s0-19": 19
+        },
+        "ratio_to_the_stored_lead_at_16": 2.4857994464551854,
+        "above_the_stored_lead_at_16": {
+          "s0-9": true,
+          "s10-19": true
+        },
+        "replicated_on_the_second_seed_set": true
+      },
+      "28": {
+        "outcome": "GROWS",
+        "words": "the lead keeps growing beyond 16 qubits",
+        "lead": {
+          "s0-9": 0.07155444456263518,
+          "s10-19": 0.06692195865688047,
+          "s0-19": 0.06923820160975783
+        },
+        "reading": {
+          "s0-9": "ahead",
+          "s10-19": "ahead",
+          "s0-19": "ahead"
+        },
+        "p_adjusted": {
+          "s0-9": 0.0234375,
+          "s10-19": 0.0234375,
+          "s0-19": 2.288818359375e-05
+        },
+        "seeds_ahead": {
+          "s0-9": 10,
+          "s10-19": 10,
+          "s0-19": 20
+        },
+        "ratio_to_the_stored_lead_at_16": 3.3259101554183528,
+        "above_the_stored_lead_at_16": {
+          "s0-9": true,
+          "s10-19": true
+        },
+        "replicated_on_the_second_seed_set": true
+      },
+      "32": {
+        "outcome": "GROWS",
+        "words": "the lead keeps growing beyond 16 qubits",
+        "lead": {
+          "s0-9": 0.06270609509626635,
+          "s10-19": 0.07365351203772649,
+          "s0-19": 0.0681798035669964
+        },
+        "reading": {
+          "s0-9": "ahead",
+          "s10-19": "ahead",
+          "s0-19": "ahead"
+        },
+        "p_adjusted": {
+          "s0-9": 0.0234375,
+          "s10-19": 0.0234375,
+          "s0-19": 2.288818359375e-05
+        },
+        "seeds_ahead": {
+          "s0-9": 10,
+          "s10-19": 10,
+          "s0-19": 20
+        },
+        "ratio_to_the_stored_lead_at_16": 3.27506919310198,
+        "above_the_stored_lead_at_16": {
+          "s0-9": true,
+          "s10-19": true
+        },
+        "replicated_on_the_second_seed_set": true
+      }
+    }
+  },
+  "headline": {
+    "medsiglip-448-v2": "PERSISTS",
+    "rad-dino": "GROWS",
+    "both encoders": "MIXED: medsiglip-448-v2: PERSISTS; rad-dino: GROWS"
+  },
+  "headline_after_the_widening_rule": {
+    "medsiglip-448-v2": "PERSISTS",
+    "rad-dino": "GROWS",
+    "both encoders": "MIXED: medsiglip-448-v2: PERSISTS; rad-dino: GROWS"
+  },
+  "headline_vs_stored_t_ref": {
+    "medsiglip-448-v2": "GROWS",
+    "rad-dino": "GROWS",
+    "both encoders": "GROWS"
+  },
+  "concentrated": {
+    "medsiglip-448-v2": {
+      "4": 0,
+      "6": 0,
+      "8": 0,
+      "11": 0,
+      "16": 0,
+      "20": 0,
+      "24": 0,
+      "28": 0,
+      "32": 1
+    },
+    "rad-dino": {
+      "4": 0,
+      "6": 0,
+      "8": 0,
+      "11": 0,
+      "16": 0,
+      "20": 0,
+      "24": 0,
+      "28": 0,
+      "32": 0
+    }
+  },
+  "quantum_grid": {
+    "20": {
+      "stage_read": 0,
+      "share_at_lower_end": 0.0,
+      "share_at_upper_end": 0.0
+    },
+    "24": {
+      "stage_read": 0,
+      "share_at_lower_end": 0.0,
+      "share_at_upper_end": 0.0
+    },
+    "28": {
+      "stage_read": 0,
+      "share_at_lower_end": 0.0,
+      "share_at_upper_end": 0.0
+    },
+    "32": {
+      "stage_read": 0,
+      "share_at_lower_end": 0.0,
+      "share_at_upper_end": 0.0
+    }
+  },
+  "quantum_grid_stage0": {
+    "20": {
+      "share_at_lower_end": 0.0,
+      "share_at_upper_end": 0.0
+    },
+    "24": {
+      "share_at_lower_end": 0.0,
+      "share_at_upper_end": 0.0
+    },
+    "28": {
+      "share_at_lower_end": 0.0,
+      "share_at_upper_end": 0.0
+    },
+    "32": {
+      "share_at_lower_end": 0.0,
+      "share_at_upper_end": 0.0
+    }
+  },
+  "headline_stored_transductive": "GROWS",
+  "headline_same_or_changed": "CHANGED",
+  "cell_categories_changed_of_8": 2,
+  "seedset_readings_changed_of_24": 0,
+  "clean_export_check": {
+    "export_commit": "92007b5f9fe0816e3e88f18155f29ed991788348",
+    "check_seeds": [
+      0,
+      10
+    ],
+    "n_units_checked": 16,
+    "fraction_of_production_units": 0.1,
+    "n_different_nodes": 16,
+    "prod_nodes": [
+      "node2012",
+      "node2437",
+      "node3603",
+      "node3614",
+      "node3622",
+      "node4110",
+      "node4416",
+      "node4704"
+    ],
+    "clean_nodes": [
+      "node1419",
+      "node1430",
+      "node1907",
+      "node2519",
+      "node3606",
+      "node4302",
+      "node4600",
+      "node4900"
+    ],
+    "tolerance_mean_abs_diff": 0.005,
+    "mean_abs_diffs": {
+      "abs_diff_q_A_acc": 0.0,
+      "abs_diff_best_all_acc": 0.005514705882352949,
+      "abs_diff_lead_best": 0.005514705882352949
+    },
+    "max_abs_diffs": {
+      "abs_diff_q_A_acc": 0.0,
+      "abs_diff_best_all_acc": 0.050420168067226934,
+      "abs_diff_lead_best": 0.050420168067226934
+    },
+    "max_mean_abs_diff": 0.005514705882352949,
+    "max_deterministic_arm_abs_diff": 7.351034255614897e-08,
+    "substituted_verdict_changes": 0,
+    "verdict_changes_detail": [],
+    "verdict": "VERDICTS REPRODUCED, TOLERANCE EXCEEDED"
+  }
+}

@@ -1,0 +1,9 @@
+run,scope,kernel,tasks,C_edge_share,C_top_share,C_bottom_share,bw_edge_share,C_grid
+rerun,all 80 tasks,quantum,80,0.6125,0.6125,0.0,0.0,0.1..1000
+rerun,all 80 tasks,rbf,80,0.575,0.575,0.0,0.0,0.1..1000
+rerun,"full pool, 8 tasks",quantum,8,0.75,0.75,0.0,0.0,0.1..1000
+rerun,"full pool, 8 tasks",rbf,8,0.625,0.625,0.0,0.0,0.1..1000
+S9_stored,all 80 tasks,quantum,80,0.6125,0.6125,0.0,0.0,0.1..1000
+S9_stored,all 80 tasks,rbf,80,0.575,0.575,0.0,0.0,0.1..1000
+S9_stored,"full pool, 8 tasks",quantum,8,0.75,0.75,0.0,0.0,0.1..1000
+S9_stored,"full pool, 8 tasks",rbf,8,0.625,0.625,0.0,0.0,0.1..1000

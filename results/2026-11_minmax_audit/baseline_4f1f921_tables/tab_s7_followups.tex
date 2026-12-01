@@ -1,0 +1,25 @@
+% data: data/s7_reading.csv <- results/2026-11_method_larger_n/S7/reading.csv (commit 743bbdadfc, md5 b629d67cbff6835222a93daae4b4a6d3)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{Richer inputs and other data at the full pool size: the outcomes set in the protocol, each with the difference in test AUC and its 90\% interval. An outcome about an advantage is supported only when the interval lies above the margin.}
+\label{tab:s7_followups}
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{>{\raggedright\arraybackslash}p{0.44\linewidth}>{\raggedright\arraybackslash}p{0.2\linewidth}rcc}
+\toprule
+\textbf{Analysis} & \textbf{Label, encoder} & Diff. in AUC & 90\% interval & Result \\
+\midrule
+Insurance, full embedding: quantum kernel minus logistic regression & RAD-DINO & +\pcn{0.0017}{0.17} & -- & \wcell{supported} \\
+Insurance, full embedding: quantum kernel minus tuned RBF & RAD-DINO & \pcn{0.0000}{0.00} & [$-$\pcn{0.0001}{0.01}, \pcn{0.0000}{0.00}] & \tcell{not supported} \\
+Insurance, full embedding: quantum kernel minus logistic regression & MedSigLIP & +\pcn{0.0042}{0.42} & -- & \wcell{supported} \\
+Insurance, full embedding: quantum kernel minus tuned RBF & MedSigLIP & \pcn{0.0000}{0.00} & [$-$\pcn{0.0001}{0.01}, \pcn{0.0000}{0.00}] & \tcell{not supported} \\
+Covertype, 16 qubits: quantum kernel minus tuned RBF & -- & $-$\pcn{0.0079}{0.79} & lower bound $-$\pcn{0.0118}{1.18} & \tcell{not supported} \\
+Covertype, 16 qubits, wider grid & -- & +\pcn{0.0017}{0.17} & lower bound $-$\pcn{0.0008}{0.08} & \tcell{not supported} \\
+Covertype, 16 qubits, widest grid & -- & +\pcn{0.0017}{0.17} & lower bound $-$\pcn{0.0008}{0.08} & \tcell{not supported} \\
+Echocardiography: quantum kernel minus tuned RBF & Sex, V-JEPA 2 ViT-L & $-$\pcn{0.0001}{0.01} & [$-$\pcn{0.0003}{0.03}, +\pcn{0.0001}{0.01}] & \tcell{not supported} \\
+Echocardiography: quantum kernel minus tuned RBF & Sex, V-JEPA 2.1 ViT-L (MIMIC) & \pcn{0.0000}{0.00} & [$-$\pcn{0.0001}{0.01}, +\pcn{0.0001}{0.01}] & \tcell{not supported} \\
+Echocardiography: quantum kernel minus tuned RBF & Insurance, V-JEPA 2 ViT-L & \pcn{0.0000}{0.00} & [$-$\pcn{0.0003}{0.03}, +\pcn{0.0003}{0.03}] & \tcell{not supported} \\
+Echocardiography: quantum kernel minus tuned RBF & Insurance, V-JEPA 2.1 ViT-L (MIMIC) & +\pcn{0.0001}{0.01} & [$-$\pcn{0.0002}{0.02}, +\pcn{0.0003}{0.03}] & \tcell{not supported} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{First rows: the quantum kernel on the full embedding (no dimension reduction) closes the distance to logistic regression on the full embedding, and does not beat the RBF kernel on the same features. Green: supported; no shading: not supported. Proportions in percent; differences in percentage points. A dash marks a cell that was not run or does not apply.}
+\end{table}

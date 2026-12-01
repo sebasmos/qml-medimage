@@ -1,0 +1,10 @@
+{
+ "N1": "Done (3 Nov): no leakage detected, p-values calibrated (35 methods at chance, largest z 1.08; 2.0 percent of 148 contrasts below p 0.05, none after Holm)",
+ "P1": "Done (3 Nov): detects a planted projected-kernel advantage of +0.0026 / +0.0044 AUC at 64 to 256 qubits, RBF-planted control within 0.001; the real-data intervals end below the planted edge, so an advantage of that size is excluded for the projected kernel, narrowly",
+ "E2": "Done (3 Nov): three more octaves of angle scale change the tuned projected kernels of the entangling circuits by at most 0.0001 AUC; the lower-bound caveat is replaced by the measurement",
+ "L1": "Done (3 Nov): not immaterial by the rule: one of 12 contrasts moves by 0.0025 (tuned fidelity kernel minus tuned RBF, MedSigLIP, 64 qubits, +0.0010 to -0.0016); every quantum-minus-RBF contrast is non-positive without the transductive step",
+ "GPU": "Pass (3 Nov): GPU against CPU kernels to 2.5e-12 relative up to 256 qubits, simulator to 7.9e-14; the repository suite on a GPU node gives 88 passed, 2 failed (both fail on main), 4 skipped (a data file)",
+ "F1": "Partly tested (3 Nov)",
+ "XGB1": "Partly tested (3 Nov)",
+ "XGB1T": "Pass (3 Nov): the baseline means in the XGB1 tables equal those of B for the same cells (28 cells, largest difference 0.00007, rounding)"
+}

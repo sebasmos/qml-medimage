@@ -1,0 +1,37 @@
+% data: data/fv_engineering.csv <- results/2026-11_favourable_regime/advantages_engineering.csv (commit 5ca64b097e, md5 2353925ce5c1c99f1247c4ecacc586c7)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{Where the tensor-network simulation is ahead as an engineering matter: for one kernel entry, the number of qubits from which the cuTensorNet contraction is faster than each baseline, the largest size each baseline completed, and the time ratio (baseline over tensor network) at the largest size both ran.}
+\label{tab:engineering_leads}
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{llrrrr}
+\toprule
+\textbf{GPU} & \textbf{Baseline} & Faster from $q$ & Largest $q$ of the baseline & Largest $q$ of both & Time ratio there \\
+\midrule
+A100 & Qiskit Aer, CPU & 2 & 30 & 30 & \wcell{13,202} \\
+ & Qiskit Aer, GPU & 2 & 30 & 30 & \wcell{2,902} \\
+ & opt\_einsum, CPU & 2 & 256 & 256 & \wcell{23.2} \\
+ & opt\_einsum, GPU & 2 & 256 & 256 & \wcell{27.1} \\
+ & own state vector, GPU & 25 & 30 & 30 & \wcell{191} \\
+\midrule
+H200 & Qiskit Aer, CPU & 2 & 30 & 30 & \wcell{9,519} \\
+ & Qiskit Aer, GPU & 2 & 30 & 30 & \wcell{10,630} \\
+ & opt\_einsum, CPU & 2 & 256 & 256 & \wcell{28.1} \\
+ & opt\_einsum, GPU & 2 & 256 & 256 & \wcell{29.9} \\
+ & own state vector, GPU & 26 & 30 & 30 & \wcell{166} \\
+\midrule
+H100 & Qiskit Aer, CPU & 2 & 30 & 30 & \wcell{21,468} \\
+ & Qiskit Aer, GPU & 2 & 30 & 30 & \wcell{3,443} \\
+ & opt\_einsum, CPU & 2 & 256 & 256 & \wcell{32.6} \\
+ & opt\_einsum, GPU & 2 & 256 & 256 & \wcell{37.0} \\
+ & own state vector, GPU & 26 & 30 & 30 & \wcell{57.0} \\
+\midrule
+L40S & Qiskit Aer, CPU & 2 & 30 & 30 & \wcell{3,456} \\
+ & Qiskit Aer, GPU & 2 & 30 & 30 & \wcell{3,028} \\
+ & opt\_einsum, CPU & 2 & 256 & 256 & \wcell{9.5} \\
+ & opt\_einsum, GPU & 2 & 256 & 256 & \wcell{10.5} \\
+ & own state vector, GPU & 25 & 29 & 29 & \wcell{34.8} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{This is a speed advantage of one classical simulation method over others, not a learning advantage of the quantum kernel. Green: the tensor network is faster.}
+\end{table}

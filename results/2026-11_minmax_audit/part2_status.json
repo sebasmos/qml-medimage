@@ -1,0 +1,303 @@
+{
+  "n_folders": 22,
+  "n_complete": 22,
+  "total_dedup_cpu_h": 2416.96,
+  "shared_jids": {
+    "30840075": [
+      "2026-11_tier3_labels_v2_train_only",
+      "2026-11_method_chexpert_labels_train_only",
+      "2026-11_method_comorbidity_labels_train_only",
+      "2026-11_method_chexpert_insurance_train_only"
+    ]
+  },
+  "records": [
+    {
+      "gap_id": "GAP-1",
+      "folder": "2026-11_favourable_regime_b1_train_only",
+      "unit_desc": "200 (2 enc x 5 q x 20 seeds)",
+      "commit": "a49f74aa",
+      "complete": true,
+      "decision_files": [
+        "decision.json"
+      ],
+      "cpu_h_exclusive": 81.32,
+      "cpu_h_inclusive": 81.32,
+      "n_root_jobs": 7
+    },
+    {
+      "gap_id": "GAP-2a",
+      "folder": "2026-11_tier3_labels_v2_train_only",
+      "unit_desc": "300 (2 enc x 3 q x 5 labels x 10 seeds)",
+      "commit": "8674c726",
+      "complete": true,
+      "decision_files": [
+        "decision.json"
+      ],
+      "cpu_h_exclusive": 25.58,
+      "cpu_h_inclusive": 25.58,
+      "n_root_jobs": 3
+    },
+    {
+      "gap_id": "GAP-2b",
+      "folder": "2026-11_method_chexpert_labels_train_only",
+      "unit_desc": "1,125 (540 core + 540 null + 45 S1)",
+      "commit": "ef770154",
+      "complete": true,
+      "decision_files": [
+        "decision.json"
+      ],
+      "cpu_h_exclusive": 52.88,
+      "cpu_h_inclusive": 53.06,
+      "n_root_jobs": 6
+    },
+    {
+      "gap_id": "GAP-2c",
+      "folder": "2026-11_method_comorbidity_labels_train_only",
+      "unit_desc": "540 (270 core + 270 null)",
+      "commit": "92582484",
+      "complete": true,
+      "decision_files": [
+        "decision.json"
+      ],
+      "cpu_h_exclusive": 18.53,
+      "cpu_h_inclusive": 18.71,
+      "n_root_jobs": 3
+    },
+    {
+      "gap_id": "GAP-3",
+      "folder": "2026-11_method_chexpert_insurance_train_only",
+      "unit_desc": "160 (2 enc x 4 q x 20 splits)",
+      "commit": "1538969f",
+      "complete": true,
+      "decision_files": [
+        "decision.json"
+      ],
+      "cpu_h_exclusive": 6.54,
+      "cpu_h_inclusive": 6.73,
+      "n_root_jobs": 3
+    },
+    {
+      "gap_id": "GAP-4a",
+      "folder": "2026-11_trained_circuit_t07c_train_only",
+      "unit_desc": "80 stage-2 runs + 96 stage-1 runs",
+      "commit": "63646f75",
+      "complete": true,
+      "decision_files": [
+        "t07c_decision.json"
+      ],
+      "cpu_h_exclusive": 182.56,
+      "cpu_h_inclusive": 182.56,
+      "n_root_jobs": 28
+    },
+    {
+      "gap_id": "GAP-4b",
+      "folder": "2026-11_trained_circuit_t07d_train_only",
+      "unit_desc": "80 Stage A + 160 Stage B (+ 16 fid_q64 init)",
+      "commit": "a91e81a8",
+      "complete": true,
+      "decision_files": [
+        "t07d_decision.json"
+      ],
+      "cpu_h_exclusive": 411.56,
+      "cpu_h_inclusive": 411.56,
+      "n_root_jobs": 21
+    },
+    {
+      "gap_id": "GAP-6a",
+      "folder": "2026-11_noise_v3_train_only",
+      "unit_desc": "60 (2 enc x 3 q x 10 seeds x 4 levels)",
+      "commit": "f36da17e",
+      "complete": true,
+      "decision_files": [
+        "decision.json"
+      ],
+      "cpu_h_exclusive": 152.64,
+      "cpu_h_inclusive": 152.64,
+      "n_root_jobs": 8
+    },
+    {
+      "gap_id": "GAP-6b",
+      "folder": "2026-11_noise_v3_all_rows_train_only",
+      "unit_desc": "20 (2 enc x 1 q=8 x 10 seeds, all rows)",
+      "commit": "18bfe346",
+      "complete": true,
+      "decision_files": [
+        "decision.json"
+      ],
+      "cpu_h_exclusive": 618.18,
+      "cpu_h_inclusive": 618.18,
+      "n_root_jobs": 4
+    },
+    {
+      "gap_id": "GAP-7",
+      "folder": "2026-11_extract_train_only",
+      "unit_desc": "710 (270 enc + 440 vit16)",
+      "commit": "b3c0cff9",
+      "complete": true,
+      "decision_files": [
+        "decision.json"
+      ],
+      "cpu_h_exclusive": 23.95,
+      "cpu_h_inclusive": 23.95,
+      "n_root_jobs": 5
+    },
+    {
+      "gap_id": "GAP-8",
+      "folder": "2026-11_public_b01_train_only",
+      "unit_desc": "1,400 (1,200 B01 + 200 B01b)",
+      "commit": "bce4b6a5",
+      "complete": true,
+      "decision_files": [
+        "decision.json"
+      ],
+      "cpu_h_exclusive": 99.37,
+      "cpu_h_inclusive": 99.37,
+      "n_root_jobs": 5
+    },
+    {
+      "gap_id": "GAP-9",
+      "folder": "2026-11_method_encoding_range_train_only",
+      "unit_desc": "120 (4 tracks x 3 q x 10 seeds, unclipped)",
+      "commit": "f5dc503f",
+      "complete": true,
+      "decision_files": [
+        "decision.json"
+      ],
+      "cpu_h_exclusive": 10.24,
+      "cpu_h_inclusive": 10.24,
+      "n_root_jobs": 4
+    },
+    {
+      "gap_id": "GAP-10a",
+      "folder": "2026-11_method_data_matched_entanglement_train_only",
+      "unit_desc": "120 (2 enc x 3 q x 2 beta x 10 seeds)",
+      "commit": "7e298689",
+      "complete": true,
+      "decision_files": [
+        "decision.json"
+      ],
+      "cpu_h_exclusive": 5.67,
+      "cpu_h_inclusive": 5.67,
+      "n_root_jobs": 4
+    },
+    {
+      "gap_id": "GAP-10b",
+      "folder": "2026-11_method_reopen_dead_ends_train_only",
+      "unit_desc": "60 (2 enc x 3 q x 10 seeds)",
+      "commit": "7e298689",
+      "complete": true,
+      "decision_files": [
+        "decision.json"
+      ],
+      "cpu_h_exclusive": 5.95,
+      "cpu_h_inclusive": 5.95,
+      "n_root_jobs": 5
+    },
+    {
+      "gap_id": "GAP-10c",
+      "folder": "2026-11_method_stacking_diversity_train_only",
+      "unit_desc": "80 (2 enc x 4 q x 10 seeds)",
+      "commit": "7e298689",
+      "complete": true,
+      "decision_files": [
+        "decision.json"
+      ],
+      "cpu_h_exclusive": 3.25,
+      "cpu_h_inclusive": 3.25,
+      "n_root_jobs": 4
+    },
+    {
+      "gap_id": "GAP-10d",
+      "folder": "2026-11_method_subgroup_behaviour_train_only",
+      "unit_desc": "60 (2 enc x 3 q x 10 seeds)",
+      "commit": "7e298689",
+      "complete": true,
+      "decision_files": [
+        "decision.json"
+      ],
+      "cpu_h_exclusive": 2.58,
+      "cpu_h_inclusive": 2.58,
+      "n_root_jobs": 6
+    },
+    {
+      "gap_id": "GAP-10e",
+      "folder": "2026-11_issues_55_56_57_exact_train_only",
+      "unit_desc": "240 (80 i55 + 80 i56 + 80 i57)",
+      "commit": "037179ed",
+      "complete": true,
+      "decision_files": [
+        "decision.json"
+      ],
+      "cpu_h_exclusive": 58.5,
+      "cpu_h_inclusive": 58.5,
+      "n_root_jobs": 6
+    },
+    {
+      "gap_id": "GAP-10f",
+      "folder": "2026-11_method_hybrid_mkl_ard_train_only",
+      "unit_desc": "400 (160 L55 + 120 L57 + 120 L57b)",
+      "commit": "3e0fcd32",
+      "complete": true,
+      "decision_files": [
+        "decision.json"
+      ],
+      "cpu_h_exclusive": 121.21,
+      "cpu_h_inclusive": 121.21,
+      "n_root_jobs": 18
+    },
+    {
+      "gap_id": "GAP-10g",
+      "folder": "2026-11_method_trained_kernel_train_only",
+      "unit_desc": "180 (80 main + 60 null + 40 layer2)",
+      "commit": "1bbdaa15",
+      "complete": true,
+      "decision_files": [
+        "decision.json"
+      ],
+      "cpu_h_exclusive": 114.56,
+      "cpu_h_inclusive": 114.56,
+      "n_root_jobs": 9
+    },
+    {
+      "gap_id": "GAP-10h",
+      "folder": "2026-11_method_geometry_guided_train_only",
+      "unit_desc": "100 (2 enc x 5 q x 10 seeds x 36 kernels)",
+      "commit": "0d176ebe",
+      "complete": true,
+      "decision_files": [
+        "decision.json"
+      ],
+      "cpu_h_exclusive": 407.73,
+      "cpu_h_inclusive": 407.73,
+      "n_root_jobs": 7
+    },
+    {
+      "gap_id": "GAP-11",
+      "folder": "2026-11_kernel_geometry_effrank_train_only",
+      "unit_desc": "380 (330 geometry + 50 effrank_v2)",
+      "commit": "7cd5affc",
+      "complete": true,
+      "decision_files": [
+        "decision.json"
+      ],
+      "cpu_h_exclusive": 14.15,
+      "cpu_h_inclusive": 14.15,
+      "n_root_jobs": 4
+    },
+    {
+      "gap_id": "GAP-12",
+      "folder": "2026-11_method_equivalence_x4_train_only",
+      "unit_desc": "6 sets re-aggregated from verified TO CSVs",
+      "commit": "a772ac22",
+      "complete": true,
+      "decision_files": [
+        "decision.json"
+      ],
+      "cpu_h_exclusive": 0.03,
+      "cpu_h_inclusive": 0.03,
+      "n_root_jobs": 2
+    }
+  ],
+  "unique_root_jobs": 159,
+  "total_prod_units": 6511
+}

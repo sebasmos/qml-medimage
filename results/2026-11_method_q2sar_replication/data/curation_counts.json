@@ -1,0 +1,48 @@
+{
+ "steps": [
+  {
+   "step": "IC50 rows (ChEMBL release as fetched)",
+   "rows": 2614,
+   "molecules": 2166
+  },
+  {
+   "step": "relation '=' in nM",
+   "rows": 2019,
+   "molecules": 1595
+  },
+  {
+   "step": "single protein assay format",
+   "rows": 1265,
+   "molecules": 1038
+  },
+  {
+   "step": "no data validity comment",
+   "rows": 1262,
+   "molecules": 1036
+  },
+  {
+   "step": "valid structures (largest fragment, neutralised)",
+   "rows": 1262,
+   "molecules": 1036
+  },
+  {
+   "step": "duplicates merged (median pIC50 per standardised structure)",
+   "rows": 1262,
+   "molecules": 1036
+  },
+  {
+   "step": "of which with conflicting measurements (spread > 1 log unit), kept",
+   "rows": 16,
+   "molecules": 16
+  },
+  {
+   "step": "descriptors",
+   "rows": 204,
+   "molecules": 1036
+  }
+ ],
+ "active_fraction": 0.7664092664092664,
+ "n": 1036,
+ "n_descriptors": 204,
+ "rdkit": "2026.09.1"
+}

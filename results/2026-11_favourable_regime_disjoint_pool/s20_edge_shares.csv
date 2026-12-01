@@ -1,0 +1,37 @@
+scope,arm,axis,n_units,lo_share,hi_share,any_edge_share,pick_capped_share,lo_value,hi_value
+both encoders,pca_mlp_s0,alpha,200,0.325,0.06,0.385,0.0,1e-06,1.0
+both encoders,pca_mlp_s0,net,200,0.0,0.625,0.625,0.0,64,256-128
+both encoders,pca_mlp_s0,lr,200,0.02,0.745,0.765,0.0,0.0003,0.003
+both encoders,pca_mlp_s0,pat,200,0.03,0.97,1.0,0.0,10,50
+both encoders,full_mlp_s0,alpha,200,0.13,0.57,0.7,0.0,1e-06,1.0
+both encoders,full_mlp_s0,net,200,0.015,0.555,0.5700000000000001,0.0,64,256-128
+both encoders,full_mlp_s0,lr,200,0.015,0.875,0.89,0.0,0.0003,0.003
+both encoders,full_mlp_s0,pat,200,0.335,0.665,1.0,0.0,10,50
+both encoders,pca_mlp_s1,alpha,200,0.165,0.14,0.30500000000000005,0.0,0.0,1.0
+both encoders,pca_mlp_s1,net,200,0.005,0.585,0.59,0.0,256,512-256 and 256-128-64
+both encoders,pca_mlp_s1,lr,200,0.065,0.345,0.41,0.0,0.0003,0.01
+both encoders,pca_mlp_s1,pat,200,0.045,0.485,0.53,0.0,10,100
+medsiglip-448-v2,pca_mlp_s0,alpha,100,0.26,0.07,0.33,0.0,1e-06,1.0
+medsiglip-448-v2,pca_mlp_s0,net,100,0.0,0.67,0.67,0.0,64,256-128
+medsiglip-448-v2,pca_mlp_s0,lr,100,0.01,0.76,0.77,0.0,0.0003,0.003
+medsiglip-448-v2,pca_mlp_s0,pat,100,0.02,0.98,1.0,0.0,10,50
+medsiglip-448-v2,full_mlp_s0,alpha,100,0.25,0.18,0.43,0.0,1e-06,1.0
+medsiglip-448-v2,full_mlp_s0,net,100,0.01,0.64,0.65,0.0,64,256-128
+medsiglip-448-v2,full_mlp_s0,lr,100,0.03,0.8,0.8300000000000001,0.0,0.0003,0.003
+medsiglip-448-v2,full_mlp_s0,pat,100,0.6,0.4,1.0,0.0,10,50
+medsiglip-448-v2,pca_mlp_s1,alpha,100,0.17,0.16,0.33,0.0,0.0,1.0
+medsiglip-448-v2,pca_mlp_s1,net,100,0.0,0.61,0.61,0.0,256,512-256 and 256-128-64
+medsiglip-448-v2,pca_mlp_s1,lr,100,0.04,0.3,0.33999999999999997,0.0,0.0003,0.01
+medsiglip-448-v2,pca_mlp_s1,pat,100,0.04,0.49,0.53,0.0,10,100
+rad-dino,pca_mlp_s0,alpha,100,0.39,0.05,0.44,0.0,1e-06,1.0
+rad-dino,pca_mlp_s0,net,100,0.0,0.58,0.58,0.0,64,256-128
+rad-dino,pca_mlp_s0,lr,100,0.03,0.73,0.76,0.0,0.0003,0.003
+rad-dino,pca_mlp_s0,pat,100,0.04,0.96,1.0,0.0,10,50
+rad-dino,full_mlp_s0,alpha,100,0.01,0.96,0.97,0.0,1e-06,1.0
+rad-dino,full_mlp_s0,net,100,0.02,0.47,0.49,0.0,64,256-128
+rad-dino,full_mlp_s0,lr,100,0.0,0.95,0.95,0.0,0.0003,0.003
+rad-dino,full_mlp_s0,pat,100,0.07,0.93,1.0,0.0,10,50
+rad-dino,pca_mlp_s1,alpha,100,0.16,0.12,0.28,0.0,0.0,1.0
+rad-dino,pca_mlp_s1,net,100,0.01,0.56,0.5700000000000001,0.0,256,512-256 and 256-128-64
+rad-dino,pca_mlp_s1,lr,100,0.09,0.39,0.48,0.0,0.0003,0.01
+rad-dino,pca_mlp_s1,pat,100,0.05,0.48,0.53,0.0,10,100

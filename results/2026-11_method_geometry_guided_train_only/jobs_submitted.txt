@@ -1,0 +1,7 @@
+2026-11-28T16:40:06Z smoke job_id=30846985 script=gg_to_smoke.sbatch commit=46af2a5a
+2026-11-28T16:42:10Z prod_array job_id=30847159 script=gg_to_array.sbatch array=0-27%14 commit=46af2a5a
+2026-11-28T16:42:10Z baselines job_id=30847161 script=gg_to_baselines.sbatch commit=46af2a5a
+2026-11-28T18:47:16Z clean_export_s02 job_id=30856476 array=0,2 script=gg_to_clean_export.sbatch export_commit=037179ed10cfb7f5aeed5e7fdb8c5425d37b06ef prod_s0_nodes_excl=node1306,node1335,node1336,node1342,node1343,node1345,node1414
+2026-11-28T19:27:45Z clean_export_s1 job_id=30859325 array=1 script=gg_to_clean_export.sbatch export_commit=037179ed10cfb7f5aeed5e7fdb8c5425d37b06ef prod_s0_nodes_excl=node1306,node1335,node1336,node1342,node1343,node1345,node1414
+2026-11-28T19:57:51Z agg job_id=30862517
+2026-11-28T21:36:30Z finalize job_id=30872941 export_commit=037179ed10cfb7f5aeed5e7fdb8c5425d37b06ef

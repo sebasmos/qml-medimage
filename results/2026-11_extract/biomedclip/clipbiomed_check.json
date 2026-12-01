@@ -1,0 +1,25 @@
+{
+ "stored_file": "tmp/clipbiomed_stored/clip-biomed-embeddings/20-seeds/seed_0/data_type9_n2371.parquet",
+ "stored_rows": 2371,
+ "stored_per_row_shape": [
+  8,
+  8,
+  1376
+ ],
+ "stored_values_per_row": 88064,
+ "stored_norm_mean": 1114.5944983561933,
+ "stored_frac_zero": 0.0,
+ "stored_min": -114.98420715332031,
+ "stored_max": 94.58380889892578,
+ "stored_ids_equal_medsiglip_seed0": true,
+ "n_images": 64,
+ "biomedclip_dim": 512,
+ "biomedclip_norm_mean": 82.25594476864106,
+ "biomedclip_revision": "9f341de24bfb00180f1b847274256e9b65a3a32e",
+ "open_clip": "3.3.0",
+ "rowwise_cosine": "undefined: dimensions differ",
+ "gram_cosine_flattened_vs_biomedclip": 0.4554152327836881,
+ "gram_cosine_spatialmean_vs_biomedclip": 0.3324361376144789,
+ "gram_cosine_medsiglip_vs_biomedclip_for_scale": 0.6771914305058004,
+ "gram_cosine_medsiglip_vs_stored_clipbiomed_for_scale": 0.510484649601363
+}

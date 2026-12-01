@@ -1,0 +1,23 @@
+% data: data/fs_r3.csv <- results/2026-11_finite_shot_train_only/reading_R3_identity.csv (commit c39a828f96, md5 66a40a8c485bf8820d7a2d5310e1b891)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{How many shots a concentrated kernel needs: share of off-diagonal training-kernel entries below $10^{-3}$, and the number of shots per entry at which half of the off-diagonal entries are sampled as nonzero (geometric mean over ten seeds), at $\beta=1$ and with the bandwidth rule $\beta=1/\sqrt{q/16}$.}
+\label{tab:finite_shot_identity}
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{lrrrrr}
+\toprule
+ & & \multicolumn{2}{c}{\textbf{MedSigLIP v2}} & \multicolumn{2}{c}{\textbf{RAD-DINO}} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+\textbf{Angle scale} & $q$ & Near-zero share & Shots & Near-zero share & Shots \\
+\midrule
+$\beta=1$ & 4 & \pcn{0.004}{0.4} & 1.2 & \pcn{0.001}{0.1} & 1.0 \\
+ & 8 & \pcn{0.007}{0.7} & 2.7 & \pcn{0.002}{0.2} & 1.6 \\
+ & 12 & \pcn{0.010}{1.0} & 5.0 & \pcn{0.003}{0.3} & 2.8 \\
+ & 16 & \pcn{0.016}{1.6} & 9.2 & \pcn{0.005}{0.5} & 4.3 \\
+ & 64 & \cellcolor{concgold}\pcn{0.721}{72.1} & 1,892 & \cellcolor{concgold}\pcn{0.591}{59.1} & 914 \\
+\midrule
+bandwidth rule & 64 & \pcn{0.000}{0.0} & 4.6 & \pcn{0.000}{0.0} & 3.9 \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Kernel level only, no classifier. Below that number of shots most sampled off-diagonal entries are zero. Gold: more than half of the exact entries are below $10^{-3}$. Proportions in percent; differences in percentage points.}
+\end{table}

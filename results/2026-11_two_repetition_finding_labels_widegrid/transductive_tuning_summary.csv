@@ -1,0 +1,587 @@
+seeds_set,label,classifier,units,item,value,count,share
+disc,all labels,r2_tuned,900,pick_C,0.01,15.0,0.016666666666666666
+disc,all labels,r2_tuned,900,pick_C,0.1,89.0,0.09888888888888889
+disc,all labels,r2_tuned,900,pick_C,1,205.0,0.22777777777777777
+disc,all labels,r2_tuned,900,pick_C,10,140.0,0.15555555555555556
+disc,all labels,r2_tuned,900,pick_C,100,182.0,0.20222222222222222
+disc,all labels,r2_tuned,900,pick_C,1000,131.0,0.14555555555555555
+disc,all labels,r2_tuned,900,pick_C,10000,138.0,0.15333333333333332
+disc,all labels,r2_tuned,900,pick_bandwidth,0.25,142.0,0.15777777777777777
+disc,all labels,r2_tuned,900,pick_bandwidth,0.5,134.0,0.14888888888888888
+disc,all labels,r2_tuned,900,pick_bandwidth,0.125,131.0,0.14555555555555555
+disc,all labels,r2_tuned,900,pick_bandwidth,0.0625,126.0,0.14
+disc,all labels,r2_tuned,900,pick_bandwidth,0.03125,121.0,0.13444444444444445
+disc,all labels,r2_tuned,900,pick_bandwidth,1.0,84.0,0.09333333333333334
+disc,all labels,r2_tuned,900,pick_bandwidth,0.0078125,72.0,0.08
+disc,all labels,r2_tuned,900,pick_bandwidth,0.015625,69.0,0.07666666666666666
+disc,all labels,r2_tuned,900,pick_bandwidth,2.0,21.0,0.023333333333333334
+disc,all labels,r2_tuned,900,mean_cv_f1,0.5159,,
+disc,all labels,r2_tuned,900,mean_test_f1,0.5032,,
+disc,all labels,r2_tuned,900,cv_minus_test_f1,0.0127,,
+disc,all labels,r2_tuned,900,picks_with_a_stopped_fit,0,0.0,0.0
+disc,all labels,svm_rbf_cv,900,pick_C,0.01,27.0,0.03
+disc,all labels,svm_rbf_cv,900,pick_C,0.1,158.0,0.17555555555555555
+disc,all labels,svm_rbf_cv,900,pick_C,1,227.0,0.25222222222222224
+disc,all labels,svm_rbf_cv,900,pick_C,10,125.0,0.1388888888888889
+disc,all labels,svm_rbf_cv,900,pick_C,100,105.0,0.11666666666666667
+disc,all labels,svm_rbf_cv,900,pick_C,1000,116.0,0.1288888888888889
+disc,all labels,svm_rbf_cv,900,pick_C,10000,142.0,0.15777777777777777
+disc,all labels,svm_rbf_cv,900,pick_bandwidth,0.01,173.0,0.1922222222222222
+disc,all labels,svm_rbf_cv,900,pick_bandwidth,0.1,167.0,0.18555555555555556
+disc,all labels,svm_rbf_cv,900,pick_bandwidth,0.001,157.0,0.17444444444444446
+disc,all labels,svm_rbf_cv,900,pick_bandwidth,scale,149.0,0.16555555555555557
+disc,all labels,svm_rbf_cv,900,pick_bandwidth,1,127.0,0.1411111111111111
+disc,all labels,svm_rbf_cv,900,pick_bandwidth,0.0001,59.0,0.06555555555555556
+disc,all labels,svm_rbf_cv,900,pick_bandwidth,10,37.0,0.04111111111111111
+disc,all labels,svm_rbf_cv,900,pick_bandwidth,1e-05,31.0,0.034444444444444444
+disc,all labels,svm_rbf_cv,900,mean_cv_f1,0.5156,,
+disc,all labels,svm_rbf_cv,900,mean_test_f1,0.5036,,
+disc,all labels,svm_rbf_cv,900,cv_minus_test_f1,0.0119,,
+disc,all labels,svm_rbf_cv,900,picks_with_a_stopped_fit,0,0.0,0.0
+disc,all labels,r2_g1,900,pick_C,0.01,18.0,0.02
+disc,all labels,r2_g1,900,pick_C,0.1,116.0,0.1288888888888889
+disc,all labels,r2_g1,900,pick_C,1,305.0,0.3388888888888889
+disc,all labels,r2_g1,900,pick_C,10,214.0,0.23777777777777778
+disc,all labels,r2_g1,900,pick_C,100,247.0,0.27444444444444444
+disc,all labels,r2_g1,900,pick_bandwidth,0.25,205.0,0.22777777777777777
+disc,all labels,r2_g1,900,pick_bandwidth,0.0625,199.0,0.22111111111111112
+disc,all labels,r2_g1,900,pick_bandwidth,0.125,195.0,0.21666666666666667
+disc,all labels,r2_g1,900,pick_bandwidth,0.5,173.0,0.1922222222222222
+disc,all labels,r2_g1,900,pick_bandwidth,1.0,105.0,0.11666666666666667
+disc,all labels,r2_g1,900,pick_bandwidth,2.0,23.0,0.025555555555555557
+disc,all labels,r2_g1,900,mean_cv_f1,0.5148,,
+disc,all labels,r2_g1,900,mean_test_f1,0.5034,,
+disc,all labels,r2_g1,900,cv_minus_test_f1,0.0115,,
+disc,all labels,r2_g1,900,picks_with_a_stopped_fit,0,0.0,0.0
+disc,all labels,rbf_g1,900,pick_C,0.01,28.0,0.03111111111111111
+disc,all labels,rbf_g1,900,pick_C,0.1,181.0,0.2011111111111111
+disc,all labels,rbf_g1,900,pick_C,1,319.0,0.35444444444444445
+disc,all labels,rbf_g1,900,pick_C,10,201.0,0.22333333333333333
+disc,all labels,rbf_g1,900,pick_C,100,171.0,0.19
+disc,all labels,rbf_g1,900,pick_bandwidth,0.01,302.0,0.33555555555555555
+disc,all labels,rbf_g1,900,pick_bandwidth,0.1,232.0,0.2577777777777778
+disc,all labels,rbf_g1,900,pick_bandwidth,scale,191.0,0.21222222222222223
+disc,all labels,rbf_g1,900,pick_bandwidth,1,175.0,0.19444444444444445
+disc,all labels,rbf_g1,900,mean_cv_f1,0.5145,,
+disc,all labels,rbf_g1,900,mean_test_f1,0.5030,,
+disc,all labels,rbf_g1,900,cv_minus_test_f1,0.0115,,
+disc,all labels,rbf_g1,900,picks_with_a_stopped_fit,0,0.0,0.0
+disc,all labels,r2_tuned,900,fits_with_no_positive_prediction_or_f1_zero,0,0.0,0.0
+disc,all labels,r2_tuned,900,mean_test_f1_all_cells,0.5032,,
+disc,all labels,svm_rbf_cv,900,fits_with_no_positive_prediction_or_f1_zero,0,0.0,0.0
+disc,all labels,svm_rbf_cv,900,mean_test_f1_all_cells,0.5036,,
+disc,all labels,r2_C1,900,fits_with_no_positive_prediction_or_f1_zero,0,0.0,0.0
+disc,all labels,r2_C1,900,mean_test_f1_all_cells,0.4874,,
+disc,all labels,svm_rbf_bal,900,fits_with_no_positive_prediction_or_f1_zero,0,0.0,0.0
+disc,all labels,svm_rbf_bal,900,mean_test_f1_all_cells,0.5008,,
+disc,all labels,r2_g1,900,fits_with_no_positive_prediction_or_f1_zero,0,0.0,0.0
+disc,all labels,r2_g1,900,mean_test_f1_all_cells,0.5034,,
+disc,all labels,rbf_g1,900,fits_with_no_positive_prediction_or_f1_zero,0,0.0,0.0
+disc,all labels,rbf_g1,900,mean_test_f1_all_cells,0.5030,,
+disc,all labels,best classical of ten,900,pick_candidate,full:logreg,628.0,0.6977777777777778
+disc,all labels,best classical of ten,900,pick_candidate,full:svm_rbf,130.0,0.14444444444444443
+disc,all labels,best classical of ten,900,pick_candidate,full:hgb,57.0,0.06333333333333334
+disc,all labels,best classical of ten,900,pick_candidate,pca:svm_rbf,29.0,0.03222222222222222
+disc,all labels,best classical of ten,900,pick_candidate,full:rf,24.0,0.02666666666666667
+disc,all labels,best classical of ten,900,pick_candidate,pca:logreg,15.0,0.016666666666666666
+disc,all labels,best classical of ten,900,pick_candidate,pca:mlp,9.0,0.01
+disc,all labels,best classical of ten,900,pick_candidate,full:mlp,5.0,0.005555555555555556
+disc,all labels,best classical of ten,900,pick_candidate,pca:hgb,2.0,0.0022222222222222222
+disc,all labels,best classical of ten,900,pick_candidate,pca:rf,1.0,0.0011111111111111111
+disc,Atelectasis,r2_tuned,150,pick_C,0.1,17.0,0.11333333333333333
+disc,Atelectasis,r2_tuned,150,pick_C,1,20.0,0.13333333333333333
+disc,Atelectasis,r2_tuned,150,pick_C,10,39.0,0.26
+disc,Atelectasis,r2_tuned,150,pick_C,100,24.0,0.16
+disc,Atelectasis,r2_tuned,150,pick_C,1000,27.0,0.18
+disc,Atelectasis,r2_tuned,150,pick_C,10000,23.0,0.15333333333333332
+disc,Atelectasis,r2_tuned,150,pick_bandwidth,0.0625,29.0,0.19333333333333333
+disc,Atelectasis,r2_tuned,150,pick_bandwidth,0.5,27.0,0.18
+disc,Atelectasis,r2_tuned,150,pick_bandwidth,0.125,26.0,0.17333333333333334
+disc,Atelectasis,r2_tuned,150,pick_bandwidth,0.25,25.0,0.16666666666666666
+disc,Atelectasis,r2_tuned,150,pick_bandwidth,0.03125,21.0,0.14
+disc,Atelectasis,r2_tuned,150,pick_bandwidth,0.0078125,7.0,0.04666666666666667
+disc,Atelectasis,r2_tuned,150,pick_bandwidth,1.0,6.0,0.04
+disc,Atelectasis,r2_tuned,150,pick_bandwidth,0.015625,6.0,0.04
+disc,Atelectasis,r2_tuned,150,pick_bandwidth,2.0,3.0,0.02
+disc,Atelectasis,r2_tuned,150,mean_cv_f1,0.4407,,
+disc,Atelectasis,r2_tuned,150,mean_test_f1,0.4000,,
+disc,Atelectasis,r2_tuned,150,cv_minus_test_f1,0.0407,,
+disc,Atelectasis,r2_tuned,150,picks_with_a_stopped_fit,0,0.0,0.0
+disc,Atelectasis,svm_rbf_cv,150,pick_C,0.01,10.0,0.06666666666666667
+disc,Atelectasis,svm_rbf_cv,150,pick_C,0.1,24.0,0.16
+disc,Atelectasis,svm_rbf_cv,150,pick_C,1,41.0,0.2733333333333333
+disc,Atelectasis,svm_rbf_cv,150,pick_C,10,17.0,0.11333333333333333
+disc,Atelectasis,svm_rbf_cv,150,pick_C,100,19.0,0.12666666666666668
+disc,Atelectasis,svm_rbf_cv,150,pick_C,1000,23.0,0.15333333333333332
+disc,Atelectasis,svm_rbf_cv,150,pick_C,10000,16.0,0.10666666666666667
+disc,Atelectasis,svm_rbf_cv,150,pick_bandwidth,0.1,37.0,0.24666666666666667
+disc,Atelectasis,svm_rbf_cv,150,pick_bandwidth,0.01,33.0,0.22
+disc,Atelectasis,svm_rbf_cv,150,pick_bandwidth,scale,26.0,0.17333333333333334
+disc,Atelectasis,svm_rbf_cv,150,pick_bandwidth,1,22.0,0.14666666666666667
+disc,Atelectasis,svm_rbf_cv,150,pick_bandwidth,0.001,18.0,0.12
+disc,Atelectasis,svm_rbf_cv,150,pick_bandwidth,10,7.0,0.04666666666666667
+disc,Atelectasis,svm_rbf_cv,150,pick_bandwidth,1e-05,4.0,0.02666666666666667
+disc,Atelectasis,svm_rbf_cv,150,pick_bandwidth,0.0001,3.0,0.02
+disc,Atelectasis,svm_rbf_cv,150,mean_cv_f1,0.4411,,
+disc,Atelectasis,svm_rbf_cv,150,mean_test_f1,0.4050,,
+disc,Atelectasis,svm_rbf_cv,150,cv_minus_test_f1,0.0360,,
+disc,Atelectasis,svm_rbf_cv,150,picks_with_a_stopped_fit,0,0.0,0.0
+disc,Atelectasis,r2_g1,150,pick_C,0.1,20.0,0.13333333333333333
+disc,Atelectasis,r2_g1,150,pick_C,1,37.0,0.24666666666666667
+disc,Atelectasis,r2_g1,150,pick_C,10,49.0,0.32666666666666666
+disc,Atelectasis,r2_g1,150,pick_C,100,44.0,0.29333333333333333
+disc,Atelectasis,r2_g1,150,pick_bandwidth,0.25,40.0,0.26666666666666666
+disc,Atelectasis,r2_g1,150,pick_bandwidth,0.5,33.0,0.22
+disc,Atelectasis,r2_g1,150,pick_bandwidth,0.125,32.0,0.21333333333333335
+disc,Atelectasis,r2_g1,150,pick_bandwidth,0.0625,31.0,0.20666666666666667
+disc,Atelectasis,r2_g1,150,pick_bandwidth,1.0,11.0,0.07333333333333333
+disc,Atelectasis,r2_g1,150,pick_bandwidth,2.0,3.0,0.02
+disc,Atelectasis,r2_g1,150,mean_cv_f1,0.4394,,
+disc,Atelectasis,r2_g1,150,mean_test_f1,0.3998,,
+disc,Atelectasis,r2_g1,150,cv_minus_test_f1,0.0396,,
+disc,Atelectasis,r2_g1,150,picks_with_a_stopped_fit,0,0.0,0.0
+disc,Atelectasis,rbf_g1,150,pick_C,0.01,10.0,0.06666666666666667
+disc,Atelectasis,rbf_g1,150,pick_C,0.1,23.0,0.15333333333333332
+disc,Atelectasis,rbf_g1,150,pick_C,1,55.0,0.36666666666666664
+disc,Atelectasis,rbf_g1,150,pick_C,10,38.0,0.25333333333333335
+disc,Atelectasis,rbf_g1,150,pick_C,100,24.0,0.16
+disc,Atelectasis,rbf_g1,150,pick_bandwidth,0.1,49.0,0.32666666666666666
+disc,Atelectasis,rbf_g1,150,pick_bandwidth,0.01,38.0,0.25333333333333335
+disc,Atelectasis,rbf_g1,150,pick_bandwidth,scale,32.0,0.21333333333333335
+disc,Atelectasis,rbf_g1,150,pick_bandwidth,1,31.0,0.20666666666666667
+disc,Atelectasis,rbf_g1,150,mean_cv_f1,0.4402,,
+disc,Atelectasis,rbf_g1,150,mean_test_f1,0.4049,,
+disc,Atelectasis,rbf_g1,150,cv_minus_test_f1,0.0353,,
+disc,Atelectasis,rbf_g1,150,picks_with_a_stopped_fit,0,0.0,0.0
+disc,Atelectasis,r2_tuned,150,fits_with_no_positive_prediction_or_f1_zero,0,0.0,0.0
+disc,Atelectasis,r2_tuned,150,mean_test_f1_all_cells,0.4000,,
+disc,Atelectasis,svm_rbf_cv,150,fits_with_no_positive_prediction_or_f1_zero,0,0.0,0.0
+disc,Atelectasis,svm_rbf_cv,150,mean_test_f1_all_cells,0.4050,,
+disc,Atelectasis,r2_C1,150,fits_with_no_positive_prediction_or_f1_zero,0,0.0,0.0
+disc,Atelectasis,r2_C1,150,mean_test_f1_all_cells,0.3912,,
+disc,Atelectasis,svm_rbf_bal,150,fits_with_no_positive_prediction_or_f1_zero,0,0.0,0.0
+disc,Atelectasis,svm_rbf_bal,150,mean_test_f1_all_cells,0.4038,,
+disc,Atelectasis,r2_g1,150,fits_with_no_positive_prediction_or_f1_zero,0,0.0,0.0
+disc,Atelectasis,r2_g1,150,mean_test_f1_all_cells,0.3998,,
+disc,Atelectasis,rbf_g1,150,fits_with_no_positive_prediction_or_f1_zero,0,0.0,0.0
+disc,Atelectasis,rbf_g1,150,mean_test_f1_all_cells,0.4049,,
+disc,Atelectasis,best classical of ten,150,pick_candidate,full:logreg,103.0,0.6866666666666666
+disc,Atelectasis,best classical of ten,150,pick_candidate,full:svm_rbf,23.0,0.15333333333333332
+disc,Atelectasis,best classical of ten,150,pick_candidate,full:hgb,18.0,0.12
+disc,Atelectasis,best classical of ten,150,pick_candidate,pca:svm_rbf,6.0,0.04
+disc,Cardiomegaly,r2_tuned,150,pick_C,0.1,9.0,0.06
+disc,Cardiomegaly,r2_tuned,150,pick_C,1,41.0,0.2733333333333333
+disc,Cardiomegaly,r2_tuned,150,pick_C,10,24.0,0.16
+disc,Cardiomegaly,r2_tuned,150,pick_C,100,27.0,0.18
+disc,Cardiomegaly,r2_tuned,150,pick_C,1000,23.0,0.15333333333333332
+disc,Cardiomegaly,r2_tuned,150,pick_C,10000,26.0,0.17333333333333334
+disc,Cardiomegaly,r2_tuned,150,pick_bandwidth,0.25,30.0,0.2
+disc,Cardiomegaly,r2_tuned,150,pick_bandwidth,0.5,23.0,0.15333333333333332
+disc,Cardiomegaly,r2_tuned,150,pick_bandwidth,0.0625,22.0,0.14666666666666667
+disc,Cardiomegaly,r2_tuned,150,pick_bandwidth,0.125,21.0,0.14
+disc,Cardiomegaly,r2_tuned,150,pick_bandwidth,0.03125,17.0,0.11333333333333333
+disc,Cardiomegaly,r2_tuned,150,pick_bandwidth,0.015625,16.0,0.10666666666666667
+disc,Cardiomegaly,r2_tuned,150,pick_bandwidth,0.0078125,10.0,0.06666666666666667
+disc,Cardiomegaly,r2_tuned,150,pick_bandwidth,1.0,9.0,0.06
+disc,Cardiomegaly,r2_tuned,150,pick_bandwidth,2.0,2.0,0.013333333333333334
+disc,Cardiomegaly,r2_tuned,150,mean_cv_f1,0.4274,,
+disc,Cardiomegaly,r2_tuned,150,mean_test_f1,0.4125,,
+disc,Cardiomegaly,r2_tuned,150,cv_minus_test_f1,0.0149,,
+disc,Cardiomegaly,r2_tuned,150,picks_with_a_stopped_fit,0,0.0,0.0
+disc,Cardiomegaly,svm_rbf_cv,150,pick_C,0.01,5.0,0.03333333333333333
+disc,Cardiomegaly,svm_rbf_cv,150,pick_C,0.1,28.0,0.18666666666666668
+disc,Cardiomegaly,svm_rbf_cv,150,pick_C,1,34.0,0.22666666666666666
+disc,Cardiomegaly,svm_rbf_cv,150,pick_C,10,21.0,0.14
+disc,Cardiomegaly,svm_rbf_cv,150,pick_C,100,10.0,0.06666666666666667
+disc,Cardiomegaly,svm_rbf_cv,150,pick_C,1000,24.0,0.16
+disc,Cardiomegaly,svm_rbf_cv,150,pick_C,10000,28.0,0.18666666666666668
+disc,Cardiomegaly,svm_rbf_cv,150,pick_bandwidth,0.01,30.0,0.2
+disc,Cardiomegaly,svm_rbf_cv,150,pick_bandwidth,1,27.0,0.18
+disc,Cardiomegaly,svm_rbf_cv,150,pick_bandwidth,0.001,27.0,0.18
+disc,Cardiomegaly,svm_rbf_cv,150,pick_bandwidth,0.1,25.0,0.16666666666666666
+disc,Cardiomegaly,svm_rbf_cv,150,pick_bandwidth,scale,22.0,0.14666666666666667
+disc,Cardiomegaly,svm_rbf_cv,150,pick_bandwidth,0.0001,9.0,0.06
+disc,Cardiomegaly,svm_rbf_cv,150,pick_bandwidth,1e-05,7.0,0.04666666666666667
+disc,Cardiomegaly,svm_rbf_cv,150,pick_bandwidth,10,3.0,0.02
+disc,Cardiomegaly,svm_rbf_cv,150,mean_cv_f1,0.4269,,
+disc,Cardiomegaly,svm_rbf_cv,150,mean_test_f1,0.4128,,
+disc,Cardiomegaly,svm_rbf_cv,150,cv_minus_test_f1,0.0141,,
+disc,Cardiomegaly,svm_rbf_cv,150,picks_with_a_stopped_fit,0,0.0,0.0
+disc,Cardiomegaly,r2_g1,150,pick_C,0.01,1.0,0.006666666666666667
+disc,Cardiomegaly,r2_g1,150,pick_C,0.1,12.0,0.08
+disc,Cardiomegaly,r2_g1,150,pick_C,1,53.0,0.35333333333333333
+disc,Cardiomegaly,r2_g1,150,pick_C,10,42.0,0.28
+disc,Cardiomegaly,r2_g1,150,pick_C,100,42.0,0.28
+disc,Cardiomegaly,r2_g1,150,pick_bandwidth,0.0625,39.0,0.26
+disc,Cardiomegaly,r2_g1,150,pick_bandwidth,0.25,35.0,0.23333333333333334
+disc,Cardiomegaly,r2_g1,150,pick_bandwidth,0.5,30.0,0.2
+disc,Cardiomegaly,r2_g1,150,pick_bandwidth,0.125,30.0,0.2
+disc,Cardiomegaly,r2_g1,150,pick_bandwidth,1.0,14.0,0.09333333333333334
+disc,Cardiomegaly,r2_g1,150,pick_bandwidth,2.0,2.0,0.013333333333333334
+disc,Cardiomegaly,r2_g1,150,mean_cv_f1,0.4265,,
+disc,Cardiomegaly,r2_g1,150,mean_test_f1,0.4122,,
+disc,Cardiomegaly,r2_g1,150,cv_minus_test_f1,0.0143,,
+disc,Cardiomegaly,r2_g1,150,picks_with_a_stopped_fit,0,0.0,0.0
+disc,Cardiomegaly,rbf_g1,150,pick_C,0.01,5.0,0.03333333333333333
+disc,Cardiomegaly,rbf_g1,150,pick_C,0.1,33.0,0.22
+disc,Cardiomegaly,rbf_g1,150,pick_C,1,58.0,0.38666666666666666
+disc,Cardiomegaly,rbf_g1,150,pick_C,10,31.0,0.20666666666666667
+disc,Cardiomegaly,rbf_g1,150,pick_C,100,23.0,0.15333333333333332
+disc,Cardiomegaly,rbf_g1,150,pick_bandwidth,0.01,51.0,0.34
+disc,Cardiomegaly,rbf_g1,150,pick_bandwidth,1,36.0,0.24
+disc,Cardiomegaly,rbf_g1,150,pick_bandwidth,0.1,33.0,0.22
+disc,Cardiomegaly,rbf_g1,150,pick_bandwidth,scale,30.0,0.2
+disc,Cardiomegaly,rbf_g1,150,mean_cv_f1,0.4260,,
+disc,Cardiomegaly,rbf_g1,150,mean_test_f1,0.4114,,
+disc,Cardiomegaly,rbf_g1,150,cv_minus_test_f1,0.0147,,
+disc,Cardiomegaly,rbf_g1,150,picks_with_a_stopped_fit,0,0.0,0.0
+disc,Cardiomegaly,r2_tuned,150,fits_with_no_positive_prediction_or_f1_zero,0,0.0,0.0
+disc,Cardiomegaly,r2_tuned,150,mean_test_f1_all_cells,0.4125,,
+disc,Cardiomegaly,svm_rbf_cv,150,fits_with_no_positive_prediction_or_f1_zero,0,0.0,0.0
+disc,Cardiomegaly,svm_rbf_cv,150,mean_test_f1_all_cells,0.4128,,
+disc,Cardiomegaly,r2_C1,150,fits_with_no_positive_prediction_or_f1_zero,0,0.0,0.0
+disc,Cardiomegaly,r2_C1,150,mean_test_f1_all_cells,0.3950,,
+disc,Cardiomegaly,svm_rbf_bal,150,fits_with_no_positive_prediction_or_f1_zero,0,0.0,0.0
+disc,Cardiomegaly,svm_rbf_bal,150,mean_test_f1_all_cells,0.4059,,
+disc,Cardiomegaly,r2_g1,150,fits_with_no_positive_prediction_or_f1_zero,0,0.0,0.0
+disc,Cardiomegaly,r2_g1,150,mean_test_f1_all_cells,0.4122,,
+disc,Cardiomegaly,rbf_g1,150,fits_with_no_positive_prediction_or_f1_zero,0,0.0,0.0
+disc,Cardiomegaly,rbf_g1,150,mean_test_f1_all_cells,0.4114,,
+disc,Cardiomegaly,best classical of ten,150,pick_candidate,full:logreg,129.0,0.86
+disc,Cardiomegaly,best classical of ten,150,pick_candidate,full:svm_rbf,10.0,0.06666666666666667
+disc,Cardiomegaly,best classical of ten,150,pick_candidate,full:hgb,5.0,0.03333333333333333
+disc,Cardiomegaly,best classical of ten,150,pick_candidate,pca:svm_rbf,3.0,0.02
+disc,Cardiomegaly,best classical of ten,150,pick_candidate,pca:mlp,2.0,0.013333333333333334
+disc,Cardiomegaly,best classical of ten,150,pick_candidate,pca:logreg,1.0,0.006666666666666667
+disc,Lung Opacity,r2_tuned,150,pick_C,0.1,13.0,0.08666666666666667
+disc,Lung Opacity,r2_tuned,150,pick_C,1,27.0,0.18
+disc,Lung Opacity,r2_tuned,150,pick_C,10,18.0,0.12
+disc,Lung Opacity,r2_tuned,150,pick_C,100,38.0,0.25333333333333335
+disc,Lung Opacity,r2_tuned,150,pick_C,1000,19.0,0.12666666666666668
+disc,Lung Opacity,r2_tuned,150,pick_C,10000,35.0,0.23333333333333334
+disc,Lung Opacity,r2_tuned,150,pick_bandwidth,0.25,26.0,0.17333333333333334
+disc,Lung Opacity,r2_tuned,150,pick_bandwidth,0.5,23.0,0.15333333333333332
+disc,Lung Opacity,r2_tuned,150,pick_bandwidth,0.125,21.0,0.14
+disc,Lung Opacity,r2_tuned,150,pick_bandwidth,0.0625,20.0,0.13333333333333333
+disc,Lung Opacity,r2_tuned,150,pick_bandwidth,0.0078125,19.0,0.12666666666666668
+disc,Lung Opacity,r2_tuned,150,pick_bandwidth,0.03125,19.0,0.12666666666666668
+disc,Lung Opacity,r2_tuned,150,pick_bandwidth,0.015625,16.0,0.10666666666666667
+disc,Lung Opacity,r2_tuned,150,pick_bandwidth,1.0,6.0,0.04
+disc,Lung Opacity,r2_tuned,150,mean_cv_f1,0.4399,,
+disc,Lung Opacity,r2_tuned,150,mean_test_f1,0.4271,,
+disc,Lung Opacity,r2_tuned,150,cv_minus_test_f1,0.0128,,
+disc,Lung Opacity,r2_tuned,150,picks_with_a_stopped_fit,0,0.0,0.0
+disc,Lung Opacity,svm_rbf_cv,150,pick_C,0.01,4.0,0.02666666666666667
+disc,Lung Opacity,svm_rbf_cv,150,pick_C,0.1,27.0,0.18
+disc,Lung Opacity,svm_rbf_cv,150,pick_C,1,25.0,0.16666666666666666
+disc,Lung Opacity,svm_rbf_cv,150,pick_C,10,19.0,0.12666666666666668
+disc,Lung Opacity,svm_rbf_cv,150,pick_C,100,20.0,0.13333333333333333
+disc,Lung Opacity,svm_rbf_cv,150,pick_C,1000,16.0,0.10666666666666667
+disc,Lung Opacity,svm_rbf_cv,150,pick_C,10000,39.0,0.26
+disc,Lung Opacity,svm_rbf_cv,150,pick_bandwidth,0.1,30.0,0.2
+disc,Lung Opacity,svm_rbf_cv,150,pick_bandwidth,0.001,29.0,0.19333333333333333
+disc,Lung Opacity,svm_rbf_cv,150,pick_bandwidth,0.01,28.0,0.18666666666666668
+disc,Lung Opacity,svm_rbf_cv,150,pick_bandwidth,scale,26.0,0.17333333333333334
+disc,Lung Opacity,svm_rbf_cv,150,pick_bandwidth,1,17.0,0.11333333333333333
+disc,Lung Opacity,svm_rbf_cv,150,pick_bandwidth,0.0001,14.0,0.09333333333333334
+disc,Lung Opacity,svm_rbf_cv,150,pick_bandwidth,1e-05,6.0,0.04
+disc,Lung Opacity,svm_rbf_cv,150,mean_cv_f1,0.4395,,
+disc,Lung Opacity,svm_rbf_cv,150,mean_test_f1,0.4272,,
+disc,Lung Opacity,svm_rbf_cv,150,cv_minus_test_f1,0.0123,,
+disc,Lung Opacity,svm_rbf_cv,150,picks_with_a_stopped_fit,0,0.0,0.0
+disc,Lung Opacity,r2_g1,150,pick_C,0.1,17.0,0.11333333333333333
+disc,Lung Opacity,r2_g1,150,pick_C,1,45.0,0.3
+disc,Lung Opacity,r2_g1,150,pick_C,10,32.0,0.21333333333333335
+disc,Lung Opacity,r2_g1,150,pick_C,100,56.0,0.37333333333333335
+disc,Lung Opacity,r2_g1,150,pick_bandwidth,0.0625,43.0,0.2866666666666667
+disc,Lung Opacity,r2_g1,150,pick_bandwidth,0.125,35.0,0.23333333333333334
+disc,Lung Opacity,r2_g1,150,pick_bandwidth,0.25,35.0,0.23333333333333334
+disc,Lung Opacity,r2_g1,150,pick_bandwidth,0.5,31.0,0.20666666666666667
+disc,Lung Opacity,r2_g1,150,pick_bandwidth,1.0,6.0,0.04
+disc,Lung Opacity,r2_g1,150,mean_cv_f1,0.4389,,
+disc,Lung Opacity,r2_g1,150,mean_test_f1,0.4275,,
+disc,Lung Opacity,r2_g1,150,cv_minus_test_f1,0.0114,,
+disc,Lung Opacity,r2_g1,150,picks_with_a_stopped_fit,0,0.0,0.0
+disc,Lung Opacity,rbf_g1,150,pick_C,0.01,4.0,0.02666666666666667
+disc,Lung Opacity,rbf_g1,150,pick_C,0.1,32.0,0.21333333333333335
+disc,Lung Opacity,rbf_g1,150,pick_C,1,40.0,0.26666666666666666
+disc,Lung Opacity,rbf_g1,150,pick_C,10,37.0,0.24666666666666667
+disc,Lung Opacity,rbf_g1,150,pick_C,100,37.0,0.24666666666666667
+disc,Lung Opacity,rbf_g1,150,pick_bandwidth,0.01,63.0,0.42
+disc,Lung Opacity,rbf_g1,150,pick_bandwidth,0.1,38.0,0.25333333333333335
+disc,Lung Opacity,rbf_g1,150,pick_bandwidth,scale,29.0,0.19333333333333333
+disc,Lung Opacity,rbf_g1,150,pick_bandwidth,1,20.0,0.13333333333333333
+disc,Lung Opacity,rbf_g1,150,mean_cv_f1,0.4388,,
+disc,Lung Opacity,rbf_g1,150,mean_test_f1,0.4281,,
+disc,Lung Opacity,rbf_g1,150,cv_minus_test_f1,0.0106,,
+disc,Lung Opacity,rbf_g1,150,picks_with_a_stopped_fit,0,0.0,0.0
+disc,Lung Opacity,r2_tuned,150,fits_with_no_positive_prediction_or_f1_zero,0,0.0,0.0
+disc,Lung Opacity,r2_tuned,150,mean_test_f1_all_cells,0.4271,,
+disc,Lung Opacity,svm_rbf_cv,150,fits_with_no_positive_prediction_or_f1_zero,0,0.0,0.0
+disc,Lung Opacity,svm_rbf_cv,150,mean_test_f1_all_cells,0.4272,,
+disc,Lung Opacity,r2_C1,150,fits_with_no_positive_prediction_or_f1_zero,0,0.0,0.0
+disc,Lung Opacity,r2_C1,150,mean_test_f1_all_cells,0.4048,,
+disc,Lung Opacity,svm_rbf_bal,150,fits_with_no_positive_prediction_or_f1_zero,0,0.0,0.0
+disc,Lung Opacity,svm_rbf_bal,150,mean_test_f1_all_cells,0.4213,,
+disc,Lung Opacity,r2_g1,150,fits_with_no_positive_prediction_or_f1_zero,0,0.0,0.0
+disc,Lung Opacity,r2_g1,150,mean_test_f1_all_cells,0.4275,,
+disc,Lung Opacity,rbf_g1,150,fits_with_no_positive_prediction_or_f1_zero,0,0.0,0.0
+disc,Lung Opacity,rbf_g1,150,mean_test_f1_all_cells,0.4281,,
+disc,Lung Opacity,best classical of ten,150,pick_candidate,full:logreg,106.0,0.7066666666666667
+disc,Lung Opacity,best classical of ten,150,pick_candidate,pca:logreg,13.0,0.08666666666666667
+disc,Lung Opacity,best classical of ten,150,pick_candidate,full:hgb,12.0,0.08
+disc,Lung Opacity,best classical of ten,150,pick_candidate,pca:svm_rbf,8.0,0.05333333333333334
+disc,Lung Opacity,best classical of ten,150,pick_candidate,pca:mlp,5.0,0.03333333333333333
+disc,Lung Opacity,best classical of ten,150,pick_candidate,full:svm_rbf,5.0,0.03333333333333333
+disc,Lung Opacity,best classical of ten,150,pick_candidate,pca:hgb,1.0,0.006666666666666667
+disc,No Finding,r2_tuned,150,pick_C,0.1,10.0,0.06666666666666667
+disc,No Finding,r2_tuned,150,pick_C,1,35.0,0.23333333333333334
+disc,No Finding,r2_tuned,150,pick_C,10,24.0,0.16
+disc,No Finding,r2_tuned,150,pick_C,100,35.0,0.23333333333333334
+disc,No Finding,r2_tuned,150,pick_C,1000,25.0,0.16666666666666666
+disc,No Finding,r2_tuned,150,pick_C,10000,21.0,0.14
+disc,No Finding,r2_tuned,150,pick_bandwidth,0.03125,25.0,0.16666666666666666
+disc,No Finding,r2_tuned,150,pick_bandwidth,0.0625,24.0,0.16
+disc,No Finding,r2_tuned,150,pick_bandwidth,0.25,21.0,0.14
+disc,No Finding,r2_tuned,150,pick_bandwidth,0.125,20.0,0.13333333333333333
+disc,No Finding,r2_tuned,150,pick_bandwidth,0.5,20.0,0.13333333333333333
+disc,No Finding,r2_tuned,150,pick_bandwidth,0.015625,15.0,0.1
+disc,No Finding,r2_tuned,150,pick_bandwidth,0.0078125,13.0,0.08666666666666667
+disc,No Finding,r2_tuned,150,pick_bandwidth,1.0,11.0,0.07333333333333333
+disc,No Finding,r2_tuned,150,pick_bandwidth,2.0,1.0,0.006666666666666667
+disc,No Finding,r2_tuned,150,mean_cv_f1,0.6957,,
+disc,No Finding,r2_tuned,150,mean_test_f1,0.6967,,
+disc,No Finding,r2_tuned,150,cv_minus_test_f1,-0.0009,,
+disc,No Finding,r2_tuned,150,picks_with_a_stopped_fit,0,0.0,0.0
+disc,No Finding,svm_rbf_cv,150,pick_C,0.1,29.0,0.19333333333333333
+disc,No Finding,svm_rbf_cv,150,pick_C,1,36.0,0.24
+disc,No Finding,svm_rbf_cv,150,pick_C,10,18.0,0.12
+disc,No Finding,svm_rbf_cv,150,pick_C,100,22.0,0.14666666666666667
+disc,No Finding,svm_rbf_cv,150,pick_C,1000,23.0,0.15333333333333332
+disc,No Finding,svm_rbf_cv,150,pick_C,10000,22.0,0.14666666666666667
+disc,No Finding,svm_rbf_cv,150,pick_bandwidth,0.01,37.0,0.24666666666666667
+disc,No Finding,svm_rbf_cv,150,pick_bandwidth,0.001,31.0,0.20666666666666667
+disc,No Finding,svm_rbf_cv,150,pick_bandwidth,0.1,30.0,0.2
+disc,No Finding,svm_rbf_cv,150,pick_bandwidth,scale,17.0,0.11333333333333333
+disc,No Finding,svm_rbf_cv,150,pick_bandwidth,1,14.0,0.09333333333333334
+disc,No Finding,svm_rbf_cv,150,pick_bandwidth,0.0001,9.0,0.06
+disc,No Finding,svm_rbf_cv,150,pick_bandwidth,1e-05,6.0,0.04
+disc,No Finding,svm_rbf_cv,150,pick_bandwidth,10,6.0,0.04
+disc,No Finding,svm_rbf_cv,150,mean_cv_f1,0.6955,,
+disc,No Finding,svm_rbf_cv,150,mean_test_f1,0.6965,,
+disc,No Finding,svm_rbf_cv,150,cv_minus_test_f1,-0.0011,,
+disc,No Finding,svm_rbf_cv,150,picks_with_a_stopped_fit,0,0.0,0.0
+disc,No Finding,r2_g1,150,pick_C,0.1,12.0,0.08
+disc,No Finding,r2_g1,150,pick_C,1,61.0,0.4066666666666667
+disc,No Finding,r2_g1,150,pick_C,10,40.0,0.26666666666666666
+disc,No Finding,r2_g1,150,pick_C,100,37.0,0.24666666666666667
+disc,No Finding,r2_g1,150,pick_bandwidth,0.0625,45.0,0.3
+disc,No Finding,r2_g1,150,pick_bandwidth,0.25,35.0,0.23333333333333334
+disc,No Finding,r2_g1,150,pick_bandwidth,0.125,28.0,0.18666666666666668
+disc,No Finding,r2_g1,150,pick_bandwidth,0.5,27.0,0.18
+disc,No Finding,r2_g1,150,pick_bandwidth,1.0,13.0,0.08666666666666667
+disc,No Finding,r2_g1,150,pick_bandwidth,2.0,2.0,0.013333333333333334
+disc,No Finding,r2_g1,150,mean_cv_f1,0.6948,,
+disc,No Finding,r2_g1,150,mean_test_f1,0.6970,,
+disc,No Finding,r2_g1,150,cv_minus_test_f1,-0.0022,,
+disc,No Finding,r2_g1,150,picks_with_a_stopped_fit,0,0.0,0.0
+disc,No Finding,rbf_g1,150,pick_C,0.01,1.0,0.006666666666666667
+disc,No Finding,rbf_g1,150,pick_C,0.1,29.0,0.19333333333333333
+disc,No Finding,rbf_g1,150,pick_C,1,52.0,0.3466666666666667
+disc,No Finding,rbf_g1,150,pick_C,10,35.0,0.23333333333333334
+disc,No Finding,rbf_g1,150,pick_C,100,33.0,0.22
+disc,No Finding,rbf_g1,150,pick_bandwidth,0.01,63.0,0.42
+disc,No Finding,rbf_g1,150,pick_bandwidth,0.1,45.0,0.3
+disc,No Finding,rbf_g1,150,pick_bandwidth,1,22.0,0.14666666666666667
+disc,No Finding,rbf_g1,150,pick_bandwidth,scale,20.0,0.13333333333333333
+disc,No Finding,rbf_g1,150,mean_cv_f1,0.6946,,
+disc,No Finding,rbf_g1,150,mean_test_f1,0.6956,,
+disc,No Finding,rbf_g1,150,cv_minus_test_f1,-0.0010,,
+disc,No Finding,rbf_g1,150,picks_with_a_stopped_fit,0,0.0,0.0
+disc,No Finding,r2_tuned,150,fits_with_no_positive_prediction_or_f1_zero,0,0.0,0.0
+disc,No Finding,r2_tuned,150,mean_test_f1_all_cells,0.6967,,
+disc,No Finding,svm_rbf_cv,150,fits_with_no_positive_prediction_or_f1_zero,0,0.0,0.0
+disc,No Finding,svm_rbf_cv,150,mean_test_f1_all_cells,0.6965,,
+disc,No Finding,r2_C1,150,fits_with_no_positive_prediction_or_f1_zero,0,0.0,0.0
+disc,No Finding,r2_C1,150,mean_test_f1_all_cells,0.6850,,
+disc,No Finding,svm_rbf_bal,150,fits_with_no_positive_prediction_or_f1_zero,0,0.0,0.0
+disc,No Finding,svm_rbf_bal,150,mean_test_f1_all_cells,0.6961,,
+disc,No Finding,r2_g1,150,fits_with_no_positive_prediction_or_f1_zero,0,0.0,0.0
+disc,No Finding,r2_g1,150,mean_test_f1_all_cells,0.6970,,
+disc,No Finding,rbf_g1,150,fits_with_no_positive_prediction_or_f1_zero,0,0.0,0.0
+disc,No Finding,rbf_g1,150,mean_test_f1_all_cells,0.6956,,
+disc,No Finding,best classical of ten,150,pick_candidate,full:logreg,115.0,0.7666666666666667
+disc,No Finding,best classical of ten,150,pick_candidate,pca:svm_rbf,12.0,0.08
+disc,No Finding,best classical of ten,150,pick_candidate,full:svm_rbf,8.0,0.05333333333333334
+disc,No Finding,best classical of ten,150,pick_candidate,full:hgb,7.0,0.04666666666666667
+disc,No Finding,best classical of ten,150,pick_candidate,full:rf,4.0,0.02666666666666667
+disc,No Finding,best classical of ten,150,pick_candidate,pca:mlp,2.0,0.013333333333333334
+disc,No Finding,best classical of ten,150,pick_candidate,pca:hgb,1.0,0.006666666666666667
+disc,No Finding,best classical of ten,150,pick_candidate,pca:logreg,1.0,0.006666666666666667
+disc,Pleural Effusion,r2_tuned,150,pick_C,0.01,9.0,0.06
+disc,Pleural Effusion,r2_tuned,150,pick_C,0.1,19.0,0.12666666666666668
+disc,Pleural Effusion,r2_tuned,150,pick_C,1,43.0,0.2866666666666667
+disc,Pleural Effusion,r2_tuned,150,pick_C,10,20.0,0.13333333333333333
+disc,Pleural Effusion,r2_tuned,150,pick_C,100,22.0,0.14666666666666667
+disc,Pleural Effusion,r2_tuned,150,pick_C,1000,21.0,0.14
+disc,Pleural Effusion,r2_tuned,150,pick_C,10000,16.0,0.10666666666666667
+disc,Pleural Effusion,r2_tuned,150,pick_bandwidth,0.5,26.0,0.17333333333333334
+disc,Pleural Effusion,r2_tuned,150,pick_bandwidth,1.0,25.0,0.16666666666666666
+disc,Pleural Effusion,r2_tuned,150,pick_bandwidth,0.125,24.0,0.16
+disc,Pleural Effusion,r2_tuned,150,pick_bandwidth,0.03125,22.0,0.14666666666666667
+disc,Pleural Effusion,r2_tuned,150,pick_bandwidth,0.25,18.0,0.12
+disc,Pleural Effusion,r2_tuned,150,pick_bandwidth,0.0625,12.0,0.08
+disc,Pleural Effusion,r2_tuned,150,pick_bandwidth,0.0078125,11.0,0.07333333333333333
+disc,Pleural Effusion,r2_tuned,150,pick_bandwidth,0.015625,7.0,0.04666666666666667
+disc,Pleural Effusion,r2_tuned,150,pick_bandwidth,2.0,5.0,0.03333333333333333
+disc,Pleural Effusion,r2_tuned,150,mean_cv_f1,0.5074,,
+disc,Pleural Effusion,r2_tuned,150,mean_test_f1,0.5027,,
+disc,Pleural Effusion,r2_tuned,150,cv_minus_test_f1,0.0047,,
+disc,Pleural Effusion,r2_tuned,150,picks_with_a_stopped_fit,0,0.0,0.0
+disc,Pleural Effusion,svm_rbf_cv,150,pick_C,0.01,3.0,0.02
+disc,Pleural Effusion,svm_rbf_cv,150,pick_C,0.1,27.0,0.18
+disc,Pleural Effusion,svm_rbf_cv,150,pick_C,1,42.0,0.28
+disc,Pleural Effusion,svm_rbf_cv,150,pick_C,10,30.0,0.2
+disc,Pleural Effusion,svm_rbf_cv,150,pick_C,100,17.0,0.11333333333333333
+disc,Pleural Effusion,svm_rbf_cv,150,pick_C,1000,18.0,0.12
+disc,Pleural Effusion,svm_rbf_cv,150,pick_C,10000,13.0,0.08666666666666667
+disc,Pleural Effusion,svm_rbf_cv,150,pick_bandwidth,scale,28.0,0.18666666666666668
+disc,Pleural Effusion,svm_rbf_cv,150,pick_bandwidth,0.001,28.0,0.18666666666666668
+disc,Pleural Effusion,svm_rbf_cv,150,pick_bandwidth,0.1,23.0,0.15333333333333332
+disc,Pleural Effusion,svm_rbf_cv,150,pick_bandwidth,1,21.0,0.14
+disc,Pleural Effusion,svm_rbf_cv,150,pick_bandwidth,0.01,20.0,0.13333333333333333
+disc,Pleural Effusion,svm_rbf_cv,150,pick_bandwidth,0.0001,14.0,0.09333333333333334
+disc,Pleural Effusion,svm_rbf_cv,150,pick_bandwidth,10,13.0,0.08666666666666667
+disc,Pleural Effusion,svm_rbf_cv,150,pick_bandwidth,1e-05,3.0,0.02
+disc,Pleural Effusion,svm_rbf_cv,150,mean_cv_f1,0.5071,,
+disc,Pleural Effusion,svm_rbf_cv,150,mean_test_f1,0.5019,,
+disc,Pleural Effusion,svm_rbf_cv,150,cv_minus_test_f1,0.0053,,
+disc,Pleural Effusion,svm_rbf_cv,150,picks_with_a_stopped_fit,0,0.0,0.0
+disc,Pleural Effusion,r2_g1,150,pick_C,0.01,10.0,0.06666666666666667
+disc,Pleural Effusion,r2_g1,150,pick_C,0.1,26.0,0.17333333333333334
+disc,Pleural Effusion,r2_g1,150,pick_C,1,51.0,0.34
+disc,Pleural Effusion,r2_g1,150,pick_C,10,30.0,0.2
+disc,Pleural Effusion,r2_g1,150,pick_C,100,33.0,0.22
+disc,Pleural Effusion,r2_g1,150,pick_bandwidth,0.125,41.0,0.2733333333333333
+disc,Pleural Effusion,r2_g1,150,pick_bandwidth,0.5,32.0,0.21333333333333335
+disc,Pleural Effusion,r2_g1,150,pick_bandwidth,1.0,31.0,0.20666666666666667
+disc,Pleural Effusion,r2_g1,150,pick_bandwidth,0.25,22.0,0.14666666666666667
+disc,Pleural Effusion,r2_g1,150,pick_bandwidth,0.0625,19.0,0.12666666666666668
+disc,Pleural Effusion,r2_g1,150,pick_bandwidth,2.0,5.0,0.03333333333333333
+disc,Pleural Effusion,r2_g1,150,mean_cv_f1,0.5062,,
+disc,Pleural Effusion,r2_g1,150,mean_test_f1,0.5037,,
+disc,Pleural Effusion,r2_g1,150,cv_minus_test_f1,0.0025,,
+disc,Pleural Effusion,r2_g1,150,picks_with_a_stopped_fit,0,0.0,0.0
+disc,Pleural Effusion,rbf_g1,150,pick_C,0.01,4.0,0.02666666666666667
+disc,Pleural Effusion,rbf_g1,150,pick_C,0.1,31.0,0.20666666666666667
+disc,Pleural Effusion,rbf_g1,150,pick_C,1,54.0,0.36
+disc,Pleural Effusion,rbf_g1,150,pick_C,10,33.0,0.22
+disc,Pleural Effusion,rbf_g1,150,pick_C,100,28.0,0.18666666666666668
+disc,Pleural Effusion,rbf_g1,150,pick_bandwidth,0.01,45.0,0.3
+disc,Pleural Effusion,rbf_g1,150,pick_bandwidth,scale,39.0,0.26
+disc,Pleural Effusion,rbf_g1,150,pick_bandwidth,1,35.0,0.23333333333333334
+disc,Pleural Effusion,rbf_g1,150,pick_bandwidth,0.1,31.0,0.20666666666666667
+disc,Pleural Effusion,rbf_g1,150,mean_cv_f1,0.5055,,
+disc,Pleural Effusion,rbf_g1,150,mean_test_f1,0.4998,,
+disc,Pleural Effusion,rbf_g1,150,cv_minus_test_f1,0.0056,,
+disc,Pleural Effusion,rbf_g1,150,picks_with_a_stopped_fit,0,0.0,0.0
+disc,Pleural Effusion,r2_tuned,150,fits_with_no_positive_prediction_or_f1_zero,0,0.0,0.0
+disc,Pleural Effusion,r2_tuned,150,mean_test_f1_all_cells,0.5027,,
+disc,Pleural Effusion,svm_rbf_cv,150,fits_with_no_positive_prediction_or_f1_zero,0,0.0,0.0
+disc,Pleural Effusion,svm_rbf_cv,150,mean_test_f1_all_cells,0.5019,,
+disc,Pleural Effusion,r2_C1,150,fits_with_no_positive_prediction_or_f1_zero,0,0.0,0.0
+disc,Pleural Effusion,r2_C1,150,mean_test_f1_all_cells,0.4850,,
+disc,Pleural Effusion,svm_rbf_bal,150,fits_with_no_positive_prediction_or_f1_zero,0,0.0,0.0
+disc,Pleural Effusion,svm_rbf_bal,150,mean_test_f1_all_cells,0.4996,,
+disc,Pleural Effusion,r2_g1,150,fits_with_no_positive_prediction_or_f1_zero,0,0.0,0.0
+disc,Pleural Effusion,r2_g1,150,mean_test_f1_all_cells,0.5037,,
+disc,Pleural Effusion,rbf_g1,150,fits_with_no_positive_prediction_or_f1_zero,0,0.0,0.0
+disc,Pleural Effusion,rbf_g1,150,mean_test_f1_all_cells,0.4998,,
+disc,Pleural Effusion,best classical of ten,150,pick_candidate,full:logreg,95.0,0.6333333333333333
+disc,Pleural Effusion,best classical of ten,150,pick_candidate,full:rf,20.0,0.13333333333333333
+disc,Pleural Effusion,best classical of ten,150,pick_candidate,full:svm_rbf,19.0,0.12666666666666668
+disc,Pleural Effusion,best classical of ten,150,pick_candidate,full:hgb,10.0,0.06666666666666667
+disc,Pleural Effusion,best classical of ten,150,pick_candidate,full:mlp,5.0,0.03333333333333333
+disc,Pleural Effusion,best classical of ten,150,pick_candidate,pca:rf,1.0,0.006666666666666667
+disc,Support Devices,r2_tuned,150,pick_C,0.01,6.0,0.04
+disc,Support Devices,r2_tuned,150,pick_C,0.1,21.0,0.14
+disc,Support Devices,r2_tuned,150,pick_C,1,39.0,0.26
+disc,Support Devices,r2_tuned,150,pick_C,10,15.0,0.1
+disc,Support Devices,r2_tuned,150,pick_C,100,36.0,0.24
+disc,Support Devices,r2_tuned,150,pick_C,1000,16.0,0.10666666666666667
+disc,Support Devices,r2_tuned,150,pick_C,10000,17.0,0.11333333333333333
+disc,Support Devices,r2_tuned,150,pick_bandwidth,1.0,27.0,0.18
+disc,Support Devices,r2_tuned,150,pick_bandwidth,0.25,22.0,0.14666666666666667
+disc,Support Devices,r2_tuned,150,pick_bandwidth,0.125,19.0,0.12666666666666668
+disc,Support Devices,r2_tuned,150,pick_bandwidth,0.0625,19.0,0.12666666666666668
+disc,Support Devices,r2_tuned,150,pick_bandwidth,0.03125,17.0,0.11333333333333333
+disc,Support Devices,r2_tuned,150,pick_bandwidth,0.5,15.0,0.1
+disc,Support Devices,r2_tuned,150,pick_bandwidth,0.0078125,12.0,0.08
+disc,Support Devices,r2_tuned,150,pick_bandwidth,2.0,10.0,0.06666666666666667
+disc,Support Devices,r2_tuned,150,pick_bandwidth,0.015625,9.0,0.06
+disc,Support Devices,r2_tuned,150,mean_cv_f1,0.5842,,
+disc,Support Devices,r2_tuned,150,mean_test_f1,0.5801,,
+disc,Support Devices,r2_tuned,150,cv_minus_test_f1,0.0041,,
+disc,Support Devices,r2_tuned,150,picks_with_a_stopped_fit,0,0.0,0.0
+disc,Support Devices,svm_rbf_cv,150,pick_C,0.01,5.0,0.03333333333333333
+disc,Support Devices,svm_rbf_cv,150,pick_C,0.1,23.0,0.15333333333333332
+disc,Support Devices,svm_rbf_cv,150,pick_C,1,49.0,0.32666666666666666
+disc,Support Devices,svm_rbf_cv,150,pick_C,10,20.0,0.13333333333333333
+disc,Support Devices,svm_rbf_cv,150,pick_C,100,17.0,0.11333333333333333
+disc,Support Devices,svm_rbf_cv,150,pick_C,1000,12.0,0.08
+disc,Support Devices,svm_rbf_cv,150,pick_C,10000,24.0,0.16
+disc,Support Devices,svm_rbf_cv,150,pick_bandwidth,scale,30.0,0.2
+disc,Support Devices,svm_rbf_cv,150,pick_bandwidth,1,26.0,0.17333333333333334
+disc,Support Devices,svm_rbf_cv,150,pick_bandwidth,0.01,25.0,0.16666666666666666
+disc,Support Devices,svm_rbf_cv,150,pick_bandwidth,0.001,24.0,0.16
+disc,Support Devices,svm_rbf_cv,150,pick_bandwidth,0.1,22.0,0.14666666666666667
+disc,Support Devices,svm_rbf_cv,150,pick_bandwidth,0.0001,10.0,0.06666666666666667
+disc,Support Devices,svm_rbf_cv,150,pick_bandwidth,10,8.0,0.05333333333333334
+disc,Support Devices,svm_rbf_cv,150,pick_bandwidth,1e-05,5.0,0.03333333333333333
+disc,Support Devices,svm_rbf_cv,150,mean_cv_f1,0.5833,,
+disc,Support Devices,svm_rbf_cv,150,mean_test_f1,0.5784,,
+disc,Support Devices,svm_rbf_cv,150,cv_minus_test_f1,0.0049,,
+disc,Support Devices,svm_rbf_cv,150,picks_with_a_stopped_fit,0,0.0,0.0
+disc,Support Devices,r2_g1,150,pick_C,0.01,7.0,0.04666666666666667
+disc,Support Devices,r2_g1,150,pick_C,0.1,29.0,0.19333333333333333
+disc,Support Devices,r2_g1,150,pick_C,1,58.0,0.38666666666666666
+disc,Support Devices,r2_g1,150,pick_C,10,21.0,0.14
+disc,Support Devices,r2_g1,150,pick_C,100,35.0,0.23333333333333334
+disc,Support Devices,r2_g1,150,pick_bandwidth,0.25,38.0,0.25333333333333335
+disc,Support Devices,r2_g1,150,pick_bandwidth,1.0,30.0,0.2
+disc,Support Devices,r2_g1,150,pick_bandwidth,0.125,29.0,0.19333333333333333
+disc,Support Devices,r2_g1,150,pick_bandwidth,0.0625,22.0,0.14666666666666667
+disc,Support Devices,r2_g1,150,pick_bandwidth,0.5,20.0,0.13333333333333333
+disc,Support Devices,r2_g1,150,pick_bandwidth,2.0,11.0,0.07333333333333333
+disc,Support Devices,r2_g1,150,mean_cv_f1,0.5834,,
+disc,Support Devices,r2_g1,150,mean_test_f1,0.5801,,
+disc,Support Devices,r2_g1,150,cv_minus_test_f1,0.0032,,
+disc,Support Devices,r2_g1,150,picks_with_a_stopped_fit,0,0.0,0.0
+disc,Support Devices,rbf_g1,150,pick_C,0.01,4.0,0.02666666666666667
+disc,Support Devices,rbf_g1,150,pick_C,0.1,33.0,0.22
+disc,Support Devices,rbf_g1,150,pick_C,1,60.0,0.4
+disc,Support Devices,rbf_g1,150,pick_C,10,27.0,0.18
+disc,Support Devices,rbf_g1,150,pick_C,100,26.0,0.17333333333333334
+disc,Support Devices,rbf_g1,150,pick_bandwidth,0.01,42.0,0.28
+disc,Support Devices,rbf_g1,150,pick_bandwidth,scale,41.0,0.2733333333333333
+disc,Support Devices,rbf_g1,150,pick_bandwidth,0.1,36.0,0.24
+disc,Support Devices,rbf_g1,150,pick_bandwidth,1,31.0,0.20666666666666667
+disc,Support Devices,rbf_g1,150,mean_cv_f1,0.5821,,
+disc,Support Devices,rbf_g1,150,mean_test_f1,0.5782,,
+disc,Support Devices,rbf_g1,150,cv_minus_test_f1,0.0040,,
+disc,Support Devices,rbf_g1,150,picks_with_a_stopped_fit,0,0.0,0.0
+disc,Support Devices,r2_tuned,150,fits_with_no_positive_prediction_or_f1_zero,0,0.0,0.0
+disc,Support Devices,r2_tuned,150,mean_test_f1_all_cells,0.5801,,
+disc,Support Devices,svm_rbf_cv,150,fits_with_no_positive_prediction_or_f1_zero,0,0.0,0.0
+disc,Support Devices,svm_rbf_cv,150,mean_test_f1_all_cells,0.5784,,
+disc,Support Devices,r2_C1,150,fits_with_no_positive_prediction_or_f1_zero,0,0.0,0.0
+disc,Support Devices,r2_C1,150,mean_test_f1_all_cells,0.5636,,
+disc,Support Devices,svm_rbf_bal,150,fits_with_no_positive_prediction_or_f1_zero,0,0.0,0.0
+disc,Support Devices,svm_rbf_bal,150,mean_test_f1_all_cells,0.5780,,
+disc,Support Devices,r2_g1,150,fits_with_no_positive_prediction_or_f1_zero,0,0.0,0.0
+disc,Support Devices,r2_g1,150,mean_test_f1_all_cells,0.5801,,
+disc,Support Devices,rbf_g1,150,fits_with_no_positive_prediction_or_f1_zero,0,0.0,0.0
+disc,Support Devices,rbf_g1,150,mean_test_f1_all_cells,0.5782,,
+disc,Support Devices,best classical of ten,150,pick_candidate,full:logreg,80.0,0.5333333333333333
+disc,Support Devices,best classical of ten,150,pick_candidate,full:svm_rbf,65.0,0.43333333333333335
+disc,Support Devices,best classical of ten,150,pick_candidate,full:hgb,5.0,0.03333333333333333

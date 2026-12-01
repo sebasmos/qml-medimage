@@ -1,0 +1,21 @@
+switch,setting,used_in_this_run,scope,contrasts,families,contrasts_with_p,ahead_on_mean,behind_on_mean,equal_on_mean,no_mean_stored,ahead_raw_p_lt_0_05,behind_raw_p_lt_0_05,ahead_after_holm,behind_after_holm,ahead_after_holm_and_stored_holm,interval_above_0_no_p,interval_below_0_no_p
+one-sided,exact,1,count 1: stored rows and every new row,89288,3821,85262,40953,48168,135,32,19833,21711,3891,7052,3702,570,1284
+one-sided,exact,1,count 2: stored rows and first readings of new cells,31824,1770,29211,15514,16196,82,32,8157,6996,710,2092,658,450,1030
+one-sided,exact,1,"new rows alone, every reading",79239,3399,75405,35830,43349,60,0,17175,19582,3429,6699,3272,530,1264
+one-sided,exact,1,"new rows alone, first readings",21775,1348,19354,10391,11377,7,0,5499,4867,248,1739,228,410,1010
+one-sided,stored,0,count 1: stored rows and every new row,89288,3821,85262,40953,48168,135,32,19833,21124,3891,6711,3702,570,1284
+one-sided,stored,0,count 2: stored rows and first readings of new cells,31824,1770,29211,15514,16196,82,32,8157,6535,710,1785,658,450,1030
+one-sided,stored,0,"new rows alone, every reading",79239,3399,75405,35830,43349,60,0,17175,18997,3429,6360,3272,530,1264
+one-sided,stored,0,"new rows alone, first readings",21775,1348,19354,10391,11377,7,0,5499,4408,248,1434,228,410,1010
+one-sided,letter,0,count 1: stored rows and every new row,89288,3821,85262,40953,48168,135,32,19833,21713,3893,7351,3704,570,1284
+one-sided,letter,0,count 2: stored rows and first readings of new cells,31824,1770,29211,15514,16196,82,32,8157,6998,712,2292,660,450,1030
+one-sided,letter,0,"new rows alone, every reading",79239,3399,75405,35830,43349,60,0,17175,19584,3431,6998,3274,530,1264
+one-sided,letter,0,"new rows alone, first readings",21775,1348,19354,10391,11377,7,0,5499,4869,250,1939,230,410,1010
+noise-model,level-mode-proj,1,count 1: stored rows and every new row,89288,3821,85262,40953,48168,135,32,19833,21711,3891,7052,3702,570,1284
+noise-model,level-mode-proj,1,count 2: stored rows and first readings of new cells,31824,1770,29211,15514,16196,82,32,8157,6996,710,2092,658,450,1030
+noise-model,level-mode-proj,1,"new rows alone, every reading",79239,3399,75405,35830,43349,60,0,17175,19582,3429,6699,3272,530,1264
+noise-model,level-mode-proj,1,"new rows alone, first readings",21775,1348,19354,10391,11377,7,0,5499,4867,248,1739,228,410,1010
+noise-model,level-mode,0,count 1: stored rows and every new row,89288,3821,85262,40953,48168,135,32,19833,21711,3891,7052,3702,570,1284
+noise-model,level-mode,0,count 2: stored rows and first readings of new cells,31812,1764,29199,15510,16188,82,32,8156,6995,710,2091,658,450,1030
+noise-model,level-mode,0,"new rows alone, every reading",79239,3399,75405,35830,43349,60,0,17175,19582,3429,6699,3272,530,1264
+noise-model,level-mode,0,"new rows alone, first readings",21763,1342,19342,10387,11369,7,0,5498,4866,248,1738,228,410,1010

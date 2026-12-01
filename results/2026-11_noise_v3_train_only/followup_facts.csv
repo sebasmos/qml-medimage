@@ -1,0 +1,8 @@
+item,value
+test_prevalence,0.3038027869375598
+all_positive_f1,0.46602567501968256
+rbf_cv_n_tasks,60.0
+rbf_cv_n_cmax,15.0
+rbf_cv_n_gmin,24.0
+rbf_cv_n_corner,11.0
+rbf_cv_n_any_edge,28.0

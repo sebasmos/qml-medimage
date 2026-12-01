@@ -1,0 +1,14 @@
+# Scratch environment of the regeneration of 12 Nov 2026: a virtual environment with system site packages on the conda environment qml-medimage (results/ENVIRONMENT_qml-medimage.txt), plus:
+formulaic==1.2.2
+interface_meta==2.0.1
+narwhals==2.28.0
+patsy==1.0.3
+statsmodels==0.15.0
+wrapt==2.5.2
+# versions seen by the run:
+python 3.11.14
+statsmodels 0.15.0
+numpy 2.2.6
+pandas 3.0.1
+scipy 1.14.1
+patsy 1.0.3

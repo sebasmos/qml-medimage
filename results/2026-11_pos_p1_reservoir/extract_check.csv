@@ -1,0 +1,2 @@
+parts_done,parts_total,clips_listed,clips_extracted,decode_failed,fewer_than_16_frames,usable_clips,median_frames_per_file,cosine_to_stored_median,cosine_to_stored_p05,cosine_to_stored_p95
+80,80,40671,40671,0,24,40647,94.0,0.9131,0.8659,0.9585

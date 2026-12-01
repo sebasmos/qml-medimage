@@ -1,0 +1,148 @@
+{
+ "post_hoc": true,
+ "complete": true,
+ "units_present": 200,
+ "units_expected": 200,
+ "n_missing_units": 0,
+ "missing_units": [],
+ "n_degenerate_units": 0,
+ "cap_q": 50000000,
+ "cap_rbf": 50000000,
+ "criterion": "share of rbf_tuned picks with C or gamma at an edge <= 0.1 and share of units whose scored RBF fit stopped at the iteration cap <= 0.05, bsp_r2, both encoders pooled",
+ "rbf_edge_share_by_stage": {
+  "0": 0.755,
+  "1": 0.49,
+  "2": 0.34,
+  "3": 0.24,
+  "4": 0.165,
+  "5": 0.01,
+  "6": 0.005
+ },
+ "rbf_upper_C_edge_share_by_stage": {
+  "0": 0.595,
+  "1": 0.49,
+  "2": 0.34,
+  "3": 0.24,
+  "4": 0.16,
+  "5": 0.005,
+  "6": 0.0
+ },
+ "rbf_scored_fit_capped_share_by_stage": {
+  "0": 0.0,
+  "1": 0.0,
+  "2": 0.0,
+  "3": 0.0,
+  "4": 0.005,
+  "5": 0.005,
+  "6": 0.005
+ },
+ "q_edge_share_by_stage": {
+  "0": 0.365,
+  "1": 0.125,
+  "2": 0.035,
+  "3": 0.005,
+  "4": 0.0,
+  "5": 0.0,
+  "6": 0.0
+ },
+ "q_scored_fit_capped_share_by_stage": {
+  "0": 0.0,
+  "1": 0.0,
+  "2": 0.0,
+  "3": 0.0,
+  "4": 0.0,
+  "5": 0.0,
+  "6": 0.0
+ },
+ "edge_criterion_met": true,
+ "stage_used": 5,
+ "plateau_condition_1_range_of_mean_cv_acc_over_top_three_C": {
+  "medsiglip-448-v2": 2.6480000000050907e-05,
+  "rad-dino": 0.00037442999999992566
+ },
+ "plateau_condition_1_met": true,
+ "plateau_condition_2_lead_in_interior_uncapped_units": {
+  "medsiglip-448-v2": {
+   "n_units": 100,
+   "lead_interior_uncapped": 0.03772949686203598,
+   "lead_minus_lead_all_units": 0.0
+  },
+  "rad-dino": {
+   "n_units": 97,
+   "lead_interior_uncapped": 0.02187016004365991,
+   "lead_minus_lead_all_units": 0.0002357594479785903
+  }
+ },
+ "plateau_condition_2_met": true,
+ "holds_s0-9": true,
+ "holds_s10-19": true,
+ "holds_by_stage": {
+  "0": {
+   "s0-9": true,
+   "s10-19": true
+  },
+  "1": {
+   "s0-9": true,
+   "s10-19": true
+  },
+  "2": {
+   "s0-9": true,
+   "s10-19": true
+  },
+  "3": {
+   "s0-9": true,
+   "s10-19": true
+  },
+  "4": {
+   "s0-9": true,
+   "s10-19": true
+  },
+  "5": {
+   "s0-9": true,
+   "s10-19": true
+  },
+  "6": {
+   "s0-9": true,
+   "s10-19": true
+  }
+ },
+ "lead_20_seeds_at_stage_used": {
+  "medsiglip-448-v2|rbf_tuned": {
+   "lead_this_run": 0.03772949686203599,
+   "lead_widegrid_stage4": 0.0382762472077439,
+   "lead_original": 0.0379425947594228,
+   "ratio_to_original": 0.994383676215663
+  },
+  "medsiglip-448-v2|bestpooled": {
+   "lead_this_run": 0.03230347835336671,
+   "lead_widegrid_stage4": 0.0329344395986243,
+   "lead_original": 0.0323887529695423,
+   "ratio_to_original": 0.9973671534604687
+  },
+  "rad-dino|rbf_tuned": {
+   "lead_this_run": 0.021634400595681356,
+   "lead_widegrid_stage4": 0.0221386022763536,
+   "lead_original": 0.0226389036627309,
+   "ratio_to_original": 0.9556293413314357
+  },
+  "rad-dino|bestpooled": {
+   "lead_this_run": 0.01889479842569943,
+   "lead_widegrid_stage4": 0.0194837428642343,
+   "lead_original": 0.0199019607843137,
+   "ratio_to_original": 0.9493938125228297
+  }
+ },
+ "min_ratio_to_original": 0.9493938125228297,
+ "headline_map": "bsp_r2",
+ "outcome": "LEAD SURVIVES (edge criterion met at stage 5)",
+ "rbf_cv_fits": 204000,
+ "rbf_cv_fits_capped": 7599,
+ "q_cv_fits_capped": 0,
+ "full_rbf_cv_fits_capped": 0,
+ "bestpooled_pick_counts_at_stage_used": {
+  "pca:svm_rbf": 152,
+  "pca:mlp": 45,
+  "full:mlp": 3
+ },
+ "units_by_host_cpu_count": 30
+}

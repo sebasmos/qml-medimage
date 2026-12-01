@@ -1,0 +1,7 @@
+2026-11-12 08:10:38 foldpin 28810772 kernels 28810773 fits 28810774 smoke 28810775 fits2 28810776 worker_a 28810777 worker_b 28810778 agg 28810779 worker_c 28810780 agg2 28810781
+2026-11-12 08:57:59 fit2b 28814617 (array 9,10,74; replaces tasks 9,10,74 of fits2 28810776, cancelled by id; workers 28810777 28810778 re-pointed to afterany:28814617)
+2026-11-12 09:07:08 workers resubmitted on l40s (mit_normal_gpu or mit_preemptable, 16 CPUs): worker_a2 28815280 worker_b2 28815281 agg 28815282 worker_c2 28815283 agg2 28815284; cancelled by id 28810777 28810778 28810780 28810779 28810781
+2026-11-12 09:14:32 fit2b 28814617 cancelled by id before start (account CPU cap of mit_preemptable saturated by other projects, mit_normal start estimates 14 to 15 Nov); the tuning cells of tasks 9, 10, 74 are computed by the worker that claims them, from the stored Gram matrices
+2026-11-12 09:21:19 worker_b2 28815281 requeued by id (6 minutes RUNNING on node4106 without a log file), node4106 excluded
+2026-11-12 09:29:50 80 of 80 parts from worker_a2 28815280; worker_b2 28815281 (never started a task), worker_c2 28815283, agg 28815282, agg2 28815284 cancelled by id; aggregation resubmitted as F4_agg_v3d2 28817491 on mit_normal_gpu (4 CPUs, one l40s held but unused: the CPU partitions are closed to this account by the CPU cap and by queue time)
+2026-11-12 09:32:39 fits2 28810776 cancelled by id (77 tasks left, nothing to fit: every tuning cell was already in the cache)

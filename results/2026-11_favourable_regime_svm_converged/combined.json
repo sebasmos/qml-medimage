@@ -1,0 +1,127 @@
+{
+ "definition": "RUNBOOK section 7",
+ "units": 200,
+ "perceptron_widest_stage": 3,
+ "perceptron_folder": "2026-11_favourable_regime_comparators_mlp",
+ "perceptron_parts_folder": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/results/2026-11_favourable_regime_comparators_mlp/parts/unit",
+ "candidates_in_order": [
+  "pca:logreg",
+  "pca:svm_rbf",
+  "pca:rf",
+  "pca:hgb",
+  "pca:mlp",
+  "full:logreg",
+  "full:svm_rbf",
+  "full:rf",
+  "full:hgb",
+  "full:mlp",
+  "pca:krr_rbf",
+  "pca:mlp_retuned",
+  "pca:hgb_retuned",
+  "full:mlp_retuned",
+  "full:hgb_retuned",
+  "pca:mlp_widest_stage",
+  "full:mlp_widest_stage",
+  "pca:svm_rbf_no_cap",
+  "pca:svm_linear_no_cap"
+ ],
+ "cells": {
+  "medsiglip-448-v2 s0-9": {
+   "reading": "ahead",
+   "lead": 0.024062688366485806,
+   "p_adjusted": 0.0234375,
+   "seeds_ahead": 10,
+   "seeds_tied": 0,
+   "seeds_behind": 0
+  },
+  "medsiglip-448-v2 s10-19": {
+   "reading": "ahead",
+   "lead": 0.016229124561216945,
+   "p_adjusted": 0.0234375,
+   "seeds_ahead": 10,
+   "seeds_tied": 0,
+   "seeds_behind": 0
+  },
+  "medsiglip-448-v2 s0-19": {
+   "reading": "ahead",
+   "lead": 0.020145906463851376,
+   "p_adjusted": 2.288818359375e-05,
+   "seeds_ahead": 20,
+   "seeds_tied": 0,
+   "seeds_behind": 0
+  },
+  "rad-dino s0-9": {
+   "reading": "ahead",
+   "lead": 0.014724674679998629,
+   "p_adjusted": 0.0234375,
+   "seeds_ahead": 10,
+   "seeds_tied": 0,
+   "seeds_behind": 0
+  },
+  "rad-dino s10-19": {
+   "reading": "ahead",
+   "lead": 0.011700173740382337,
+   "p_adjusted": 0.0234375,
+   "seeds_ahead": 10,
+   "seeds_tied": 0,
+   "seeds_behind": 0
+  },
+  "rad-dino s0-19": {
+   "reading": "ahead",
+   "lead": 0.013212424210190482,
+   "p_adjusted": 2.288818359375e-05,
+   "seeds_ahead": 20,
+   "seeds_tied": 0,
+   "seeds_behind": 0
+  }
+ },
+ "lead_20_seeds": {
+  "medsiglip-448-v2": 0.020145906463851376,
+  "rad-dino": 0.013212424210190482
+ },
+ "lead_original_run": {
+  "medsiglip-448-v2": 0.0323887529695423,
+  "rad-dino": 0.0199019607843137
+ },
+ "ratio_to_the_original_lead": {
+  "medsiglip-448-v2": 0.6220031528474147,
+  "rad-dino": 0.6638755021869117
+ },
+ "lead_ratio_floor": 0.5,
+ "reference_lead_with_the_stored_quantum_svm": {
+  "medsiglip-448-v2": {
+   "s0-9": 0.023809523809523826,
+   "s10-19": 0.01622912456121699,
+   "s0-19": 0.020019324185370408
+  },
+  "rad-dino": {
+   "s0-9": 0.014724674679998629,
+   "s10-19": 0.011700173740382314,
+   "s0-19": 0.013212424210190471
+  }
+ },
+ "ahead_in_both_encoders_and_both_seed_sets": true,
+ "reading_in_the_words_of_the_rule": "LEAD SURVIVES (gain kept)",
+ "lead_by_qubit_count": {
+  "medsiglip-448-v2": {
+   "4": 0.007146402864943458,
+   "6": 0.010726695741587772,
+   "8": 0.018079636918058355,
+   "11": 0.025660390738573912,
+   "16": 0.03911640605609332
+  },
+  "rad-dino": {
+   "4": 0.0025210084033613356,
+   "6": 0.008202141616140112,
+   "8": 0.015354749494734605,
+   "11": 0.019166400737510185,
+   "16": 0.020817820799205754
+  }
+ },
+ "best_classical_pick_counts": {
+  "pca:mlp_widest_stage": 154,
+  "pca:svm_rbf": 31,
+  "pca:svm_rbf_no_cap": 13,
+  "pca:mlp_retuned": 2
+ }
+}

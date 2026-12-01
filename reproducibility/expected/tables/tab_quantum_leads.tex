@@ -1,0 +1,20 @@
+% data: data/fv_families.csv <- results/2026-11_favourable_regime/advantages_families.csv (commit 5ca64b097e, md5 f94d6162c68e59075704ed6a333aed6a)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{Where the quantum kernel is ahead in the census of the experiments up to 11 November 2026: its contrasts of a quantum kernel against a classical model, by the kind of comparator: number of cells in which the quantum kernel is ahead on the mean, ahead with an uncorrected $p<0.05$, and ahead or behind after the Holm correction inside each family.}
+\label{tab:quantum_leads}
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{lrrrrrr}
+\toprule
+\textbf{Comparator} & Families & Cells & \shortstack{Ahead on\\the mean} & \shortstack{Ahead,\\raw $p<0.05$} & \shortstack{Ahead\\after Holm} & \shortstack{Behind\\after Holm} \\
+\midrule
+Untuned, unweighted & 14 & 310 & 246 & 204 & \scell{43} & \tcell{0} \\
+Untuned & 180 & 6,277 & 3,721 & 2,236 & \scell{300} & \slcell{154} \\
+Tuned or matched classical & 215 & 3,388 & 1,148 & 216 & \scell{119} & \slcell{159} \\
+Best tuned classical set & 13 & 74 & 8 & 2 & \tcell{0} & \slcell{38} \\
+\midrule
+\textbf{All} & 422 & 10,049 & 5,123 & 2,658 & \scell{462} & \slcell{351} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Every saved contrast of a quantum kernel against a classical model was read from the aggregate result files; a family is one comparison of one experiment over its cells, and the Holm correction is applied inside each family to the original two-sided $p$ values. Untuned comparators run with default settings; an unweighted comparator has no class weights on an imbalanced label. Contrasts that store an interval and no $p$ value are counted as ahead on the mean only. Green: cells ahead after the correction; red: behind.}
+\end{table}

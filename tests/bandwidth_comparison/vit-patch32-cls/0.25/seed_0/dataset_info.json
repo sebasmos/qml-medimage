@@ -1,0 +1,47 @@
+{
+  "experiment": {
+    "type": "Hybrid QSVM",
+    "date": "2026-04-01 00:42:17",
+    "qubits": 8,
+    "alpha": 0.5,
+    "classical_kernel": "rbf"
+  },
+  "data": {
+    "source_path": "/orcd/pool/006/lceli_shared/DATASET/qml-mimic-cxr-embeddings/vit-base-patch32-224-embeddings/20-seeds/seed_0/data_type5_n1999_cls_embedding.parquet",
+    "source_filename": "data_type5_n1999_cls_embedding.parquet"
+  },
+  "output": {
+    "path": "/orcd/pool/005/sebasmos/code/QML-MedImage/tests/bandwidth_comparison/vit-patch32-cls/0.25/seed_0"
+  },
+  "seed": 0,
+  "qubits": 8,
+  "samples": {
+    "total": 1999,
+    "train": 1599,
+    "val": 200,
+    "test": 200,
+    "split_ratio": "80/10/10"
+  },
+  "features": {
+    "original": 768,
+    "after_pca": 8
+  },
+  "classes": [
+    "Medicaid_Medicare",
+    "Private"
+  ],
+  "class_distribution": {
+    "train": {
+      "Medicaid_Medicare": 1089,
+      "Private": 510
+    },
+    "val": {
+      "Medicaid_Medicare": 136,
+      "Private": 64
+    },
+    "test": {
+      "Medicaid_Medicare": 136,
+      "Private": 64
+    }
+  }
+}

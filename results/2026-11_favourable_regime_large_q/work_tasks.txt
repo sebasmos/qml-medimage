@@ -1,0 +1,2 @@
+flq_run.py --step work --units units_smoke.txt --root /orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/qtn_large_q/smoke --arms svm,qx,wg2x,orig,cmp_pca,mlp_full,cmp_full,mlpcheck,mlpcheck_full,mlp_pca --idle_exit 1 --order arm
+flq_run.py --step work --units units_prod.txt --need_go --go_wait 45 --idle_exit 30 --build_q 20,24,28,32 --sv_mem_gb 36

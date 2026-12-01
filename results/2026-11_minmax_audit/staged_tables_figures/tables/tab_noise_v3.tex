@@ -1,0 +1,42 @@
+% data: data/nz_cell_summary.csv <- results/2026-11_minmax_audit/paper_data_to/nz_cell_summary.csv (commit c4dcda9585, md5 9432d43a58ce7d5deb360d27327cfed2)
+% data: data/nz_contrasts.csv <- results/2026-11_minmax_audit/paper_data_to/nz_contrasts.csv (commit c4dcda9585, md5 5279fba11d7bb792e71aa524662c096c)
+% data: data/nz_facts.csv <- results/2026-11_minmax_audit/paper_data_to/nz_facts.csv (commit e295b44e74, md5 51dbb20f94a18e34c986c1885bb83adb)
+% data: data/nz_reading_n3.csv <- results/2026-11_noise_v3_train_only/reading_N3_kernel_change.csv (commit f36da17eb3, md5 7b313397a7d4f4b2e4a32bafd67c7afc)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{Noise model with ten seeds: change of the quantum kernel SVM against its own noiseless kernel under uniform depolarising gate noise and symmetric readout error, at half, once and twice the base rates (0.001 per one-qubit gate, 0.01 per two-qubit gate, readout \pct{0.02}{2}), with the exact noisy expectation and with 4,096 shots per entry; the difference to the tuned RBF SVM; and the slope of the noisy against the noiseless kernel entries. 400 training rows, mean over 10 seeds.}
+\label{tab:noise_v3}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{lcccccccccc}
+\toprule
+\multirow{2}{*}{\textbf{Encoder}} & \multirow{2}{*}{$q$} & \multirow{2}{*}{\shortstack{Noise\\level}} & \multicolumn{2}{c}{\shortstack{Change of F$_1$,\\exact expectation}} & \multicolumn{2}{c}{\shortstack{Change of F$_1$,\\4,096 shots}} & \shortstack{Change of AUC,\\4,096 shots} & \multicolumn{2}{c}{\shortstack{Quantum minus tuned RBF,\\F$_1$, 4,096 shots}} & \multirow{2}{*}{\shortstack{Kernel\\slope}} \\
+\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){9-10}
+ &  &  & Mean & 90\% interval & Mean & 90\% interval & Mean & Mean & 90\% interval &  \\
+\midrule
+RAD-DINO & 4 & $\frac12\times$ & \tcell{+\pcn{0.002}{0.2}} & \rev{[$-$\pcn{0.001}{0.1}, +\pcn{0.005}{0.5}]} & \tcell{\rev{$-$\pcn{0.002}{0.2}}} & \rev{[$-$\pcn{0.007}{0.7}, +\pcn{0.003}{0.3}]} & \tcell{\rev{\pcn{0.000}{0.0}}} & \rev{$-$\pcn{0.002}{0.2}} & \rev{[$-$\pcn{0.011}{1.1}, +\pcn{0.008}{0.8}]} & 0.92 \\
+ &  & $1\times$ & \tcell{+\pcn{0.002}{0.2}} & [$-$\pcn{0.002}{0.2}, +\pcn{0.006}{0.6}] & \tcell{\rev{$-$\pcn{0.002}{0.2}}} & \rev{[$-$\pcn{0.008}{0.8}, +\pcn{0.004}{0.4}]} & \tcell{\rev{$-$\pcn{0.001}{0.1}}} & \rev{$-$\pcn{0.001}{0.1}} & \rev{[$-$\pcn{0.010}{1.0}, +\pcn{0.007}{0.7}]} & 0.85 \\
+ &  & $2\times$ & \tcell{\rev{$-$\pcn{0.002}{0.2}}} & [$-$\pcn{0.007}{0.7}, +\pcn{0.004}{0.4}] & \tcell{\rev{$-$\pcn{0.002}{0.2}}} & \rev{[$-$\pcn{0.008}{0.8}, +\pcn{0.004}{0.4}]} & \tcell{\pcn{0.000}{0.0}} & \rev{$-$\pcn{0.001}{0.1}} & \rev{[$-$\pcn{0.010}{1.0}, +\pcn{0.007}{0.7}]} & 0.72 \\
+\midrule
+RAD-DINO & 6 & $\frac12\times$ & \tcell{\rev{+\pcn{0.001}{0.1}}} & \rev{[$-$\pcn{0.003}{0.3}, +\pcn{0.005}{0.5}]} & \tcell{$-$\pcn{0.003}{0.3}} & \rev{[$-$\pcn{0.010}{1.0}, +\pcn{0.003}{0.3}]} & \tcell{\rev{$-$\pcn{0.001}{0.1}}} & $-$\pcn{0.002}{0.2} & \rev{[$-$\pcn{0.017}{1.7}, +\pcn{0.013}{1.3}]} & 0.89 \\
+ &  & $1\times$ & \tcell{\rev{+\pcn{0.002}{0.2}}} & \rev{[$-$\pcn{0.004}{0.4}, +\pcn{0.008}{0.8}]} & \tcell{\rev{$-$\pcn{0.003}{0.3}}} & \rev{[$-$\pcn{0.010}{1.0}, +\pcn{0.005}{0.5}]} & \tcell{$-$\pcn{0.002}{0.2}} & \rev{$-$\pcn{0.001}{0.1}} & \rev{[$-$\pcn{0.016}{1.6}, +\pcn{0.013}{1.3}]} & 0.79 \\
+ &  & $2\times$ & \tcell{+\pcn{0.005}{0.5}} & [$-$\pcn{0.003}{0.3}, +\pcn{0.012}{1.2}] & \tcell{\rev{$-$\pcn{0.004}{0.4}}} & \rev{[$-$\pcn{0.010}{1.0}, +\pcn{0.002}{0.2}]} & \tcell{$-$\pcn{0.002}{0.2}} & \rev{$-$\pcn{0.002}{0.2}} & \rev{[$-$\pcn{0.017}{1.7}, +\pcn{0.012}{1.2}]} & 0.62 \\
+\midrule
+RAD-DINO & 8 & $\frac12\times$ & \tcell{\rev{$-$\pcn{0.003}{0.3}}} & \rev{[$-$\pcn{0.012}{1.2}, +\pcn{0.006}{0.6}]} & \tcell{$-$\pcn{0.002}{0.2}} & \rev{[$-$\pcn{0.009}{0.9}, +\pcn{0.005}{0.5}]} & \tcell{$-$\pcn{0.002}{0.2}} & \rev{$-$\pcn{0.001}{0.1}} & \rev{[$-$\pcn{0.020}{2.0}, +\pcn{0.019}{1.9}]} & 0.86 \\
+ &  & $1\times$ & \tcell{\rev{$-$\pcn{0.001}{0.1}}} & \rev{[$-$\pcn{0.011}{1.1}, +\pcn{0.009}{0.9}]} & \tcell{\rev{\pcn{0.000}{0.0}}} & \rev{[$-$\pcn{0.009}{0.9}, +\pcn{0.009}{0.9}]} & \tcell{$-$\pcn{0.002}{0.2}} & +\pcn{0.002}{0.2} & \rev{[$-$\pcn{0.016}{1.6}, +\pcn{0.020}{2.0}]} & 0.73 \\
+ &  & $2\times$ & \tcell{\rev{$-$\pcn{0.002}{0.2}}} & \rev{[$-$\pcn{0.013}{1.3}, +\pcn{0.009}{0.9}]} & \tcell{\pcn{0.000}{0.0}} & \rev{[$-$\pcn{0.011}{1.1}, +\pcn{0.010}{1.0}]} & \tcell{\pcn{0.000}{0.0}} & \rev{+\pcn{0.001}{0.1}} & \rev{[$-$\pcn{0.019}{1.9}, +\pcn{0.022}{2.2}]} & 0.54 \\
+\midrule
+MedSigLIP & 4 & $\frac12\times$ & \tcell{\rev{$-$\pcn{0.002}{0.2}}} & \rev{[$-$\pcn{0.004}{0.4}, \pcn{0.000}{0.0}]} & \tcell{\rev{$-$\pcn{0.002}{0.2}}} & \rev{[$-$\pcn{0.009}{0.9}, +\pcn{0.004}{0.4}]} & \tcell{\rev{$-$\pcn{0.004}{0.4}}} & \rev{+\pcn{0.011}{1.1}} & \rev{[$-$\pcn{0.009}{0.9}, +\pcn{0.031}{3.1}]} & 0.92 \\
+ &  & $1\times$ & \tcell{\rev{$-$\pcn{0.007}{0.7}}} & \rev{[$-$\pcn{0.011}{1.1}, $-$\pcn{0.003}{0.3}]} & \tcell{$-$\pcn{0.002}{0.2}} & \rev{[$-$\pcn{0.009}{0.9}, +\pcn{0.005}{0.5}]} & \tcell{$-$\pcn{0.002}{0.2}} & \rev{+\pcn{0.011}{1.1}} & \rev{[$-$\pcn{0.008}{0.8}, +\pcn{0.031}{3.1}]} & 0.85 \\
+ &  & $2\times$ & \tcell{\rev{$-$\pcn{0.006}{0.6}}} & \rev{[$-$\pcn{0.011}{1.1}, $-$\pcn{0.001}{0.1}]} & \tcell{\rev{$-$\pcn{0.002}{0.2}}} & \rev{[$-$\pcn{0.009}{0.9}, +\pcn{0.006}{0.6}]} & \tcell{\rev{$-$\pcn{0.003}{0.3}}} & \rev{+\pcn{0.012}{1.2}} & \rev{[$-$\pcn{0.009}{0.9}, +\pcn{0.032}{3.2}]} & 0.72 \\
+\midrule
+MedSigLIP & 6 & $\frac12\times$ & \tcell{\rev{$-$\pcn{0.002}{0.2}}} & \rev{[$-$\pcn{0.006}{0.6}, +\pcn{0.002}{0.2}]} & \tcell{\rev{$-$\pcn{0.003}{0.3}}} & \rev{[$-$\pcn{0.007}{0.7}, +\pcn{0.002}{0.2}]} & \tcell{$-$\pcn{0.001}{0.1}} & \rev{$-$\pcn{0.003}{0.3}} & \rev{[$-$\pcn{0.018}{1.8}, +\pcn{0.012}{1.2}]} & 0.89 \\
+ &  & $1\times$ & \tcell{$-$\pcn{0.001}{0.1}} & \rev{[$-$\pcn{0.006}{0.6}, +\pcn{0.005}{0.5}]} & \tcell{$-$\pcn{0.001}{0.1}} & \rev{[$-$\pcn{0.007}{0.7}, +\pcn{0.004}{0.4}]} & \tcell{$-$\pcn{0.001}{0.1}} & \rev{$-$\pcn{0.002}{0.2}} & \rev{[$-$\pcn{0.016}{1.6}, +\pcn{0.012}{1.2}]} & 0.79 \\
+ &  & $2\times$ & \tcell{\rev{$-$\pcn{0.004}{0.4}}} & \rev{[$-$\pcn{0.011}{1.1}, +\pcn{0.002}{0.2}]} & \tcell{\rev{$-$\pcn{0.002}{0.2}}} & \rev{[$-$\pcn{0.010}{1.0}, +\pcn{0.006}{0.6}]} & \tcell{\rev{\pcn{0.000}{0.0}}} & \rev{$-$\pcn{0.002}{0.2}} & \rev{[$-$\pcn{0.017}{1.7}, +\pcn{0.013}{1.3}]} & 0.63 \\
+\midrule
+MedSigLIP & 8 & $\frac12\times$ & \tcell{+\pcn{0.001}{0.1}} & \rev{[$-$\pcn{0.004}{0.4}, +\pcn{0.005}{0.5}]} & \tcell{\rev{$-$\pcn{0.001}{0.1}}} & \rev{[$-$\pcn{0.006}{0.6}, +\pcn{0.005}{0.5}]} & \tcell{$-$\pcn{0.002}{0.2}} & $-$\pcn{0.014}{1.4} & \rev{[$-$\pcn{0.024}{2.4}, $-$\pcn{0.004}{0.4}]} & 0.86 \\
+ &  & $1\times$ & \tcell{\pcn{0.000}{0.0}} & \rev{[$-$\pcn{0.008}{0.8}, +\pcn{0.007}{0.7}]} & \tcell{\rev{\pcn{0.000}{0.0}}} & \rev{[$-$\pcn{0.007}{0.7}, +\pcn{0.007}{0.7}]} & \tcell{$-$\pcn{0.002}{0.2}} & \rev{$-$\pcn{0.013}{1.3}} & \rev{[$-$\pcn{0.022}{2.2}, $-$\pcn{0.004}{0.4}]} & 0.74 \\
+ &  & $2\times$ & \tcell{\rev{+\pcn{0.006}{0.6}}} & \rev{[$-$\pcn{0.006}{0.6}, +\pcn{0.018}{1.8}]} & \tcell{\rev{+\pcn{0.003}{0.3}}} & \rev{[$-$\pcn{0.007}{0.7}, +\pcn{0.013}{1.3}]} & \tcell{+\pcn{0.001}{0.1}} & \rev{$-$\pcn{0.010}{1.0}} & \rev{[$-$\pcn{0.020}{2.0}, +\pcn{0.001}{0.1}]} & 0.54 \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Changes are against the exact noiseless kernel of the same seed; intervals are Student $t$ intervals over the 10 seeds. The 4,096-shot arm is the mean over 20 independent shot draws per seed, with the sampled training kernel projected to the nearest positive semidefinite matrix. No shading: unchanged within \pts{0.02}{2} by the pre-specified rule (the interval lies inside $\pm0.02$). No difference to the tuned RBF SVM is detected after the Holm correction over the six cells; that column is not an equivalence test. Kernel slope: least-squares slope of the noisy on the noiseless off-diagonal training entries (exact expectation). Proportions in percent; differences in percentage points.}
+\end{table}

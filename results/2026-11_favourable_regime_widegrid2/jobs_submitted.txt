@@ -1,0 +1,7 @@
+QE2_smoke 29106110 (3 tasks, smoke test, output outside this folder)
+QE2_run 29106849 (array 0-39; 34 tasks completed, tasks 8, 9, 13, 25, 31, 38 cancelled by id, no unit)
+QE2_run 29109294 (array 8,9,13,25,31,38; cancelled by id, no unit)
+QE2_run 29112472 (array 8,9,13,25,31,38; cancelled by id, no unit)
+QE2_run 29114244 (array 8,9,13,25,31,38; five tasks completed, task 8 cancelled by id, no unit)
+QE2_run 29117902 (array 8; completed)
+Aggregation: run by hand on the login node (wg2_stored.py, wg2_aggregate.py, wg2_readme.py, checksums), see RUNBOOK amendment 1.

@@ -1,0 +1,17 @@
+folder,n_submitted_ids,n_sacct_records,cpu_hours,gpu_hours
+2026-11_pool_provenance,8,8,5.7367,0.0000
+2026-11_bands_disjoint_pool,5,64,65.9522,0.0000
+2026-11_bands_disjoint_pool_vit,42,53,53.1944,0.0000
+2026-11_bands_disjoint_pool_extra,15,168,388.8733,0.0000
+2026-11_favourable_regime_disjoint_pool,14,243,2079.0511,0.0000
+2026-11_scale_disjoint_pool,13,97,263.7589,0.0000
+2026-11_pool_coverage,4,4,0.4472,0.0000
+2026-11_finite_shot_disjoint_pool,15,50,48.0578,0.0000
+2026-11_finite_shot_large_q_train_only,6,25,16.2667,0.0000
+2026-11_finite_shot_large_q_disjoint_pool,28,28,34.3011,0.0000
+2026-11_repro_determinism_check,51,366,737.5667,0.0000
+2026-11_larger_n_disjoint_cpu,8,37,39.0422,0.0000
+2026-11_interpretability_disjoint_pool,7,44,273.1356,0.0000
+2026-11_repro_20_original,21,89,187.3367,0.0000
+2026-11_elixr_coreset_repro,10,11,15.2739,0.0461
+2026-11_main_analysis_ledger,17,16,1.0122,0.0000

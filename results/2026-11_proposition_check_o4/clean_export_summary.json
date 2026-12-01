@@ -1,0 +1,28 @@
+{
+  "status": "REPRODUCED",
+  "export_commit": "9e0c037c20f2d2240b31021a0fbde04ca8a6484b",
+  "ce_shards_q": [
+    4,
+    64,
+    512
+  ],
+  "ce_fraction": "3/23 (13.0%)",
+  "all_nodes_disjoint": true,
+  "prod_nodes": {
+    "4": "node2105",
+    "64": "node2611",
+    "512": "node4208"
+  },
+  "clean_nodes": {
+    "4": "node1385",
+    "64": "node1385",
+    "512": "node1385"
+  },
+  "deterministic_tolerance": 1e-12,
+  "in_domain_opt_tolerance": 1e-05,
+  "max_deterministic_abs_diff": 5.284661597215745e-14,
+  "max_in_domain_adv_abs_diff": 4.87915230107383e-06,
+  "max_in_domain_cor_abs_diff": 5.8720650009114195e-09,
+  "max_shard_peak_abs_diff": 4.691369070997098e-08,
+  "verdict_changes": 0
+}

@@ -1,0 +1,23 @@
+% src: results/2026-11_audit/G_embeddings_provenance/ (seed_file_stats.csv, data type 9; README.md findings 1 and H re-extraction)
+% data: data/g_seed_file_stats.csv <- results/2026-11_audit/G_embeddings_provenance/seed_file_stats.csv (commit c0f7fef4de, md5 e1c48f78126bc9f3efeff4f5a9a9cb9a)
+\begin{sidewaystable}[!htbp]
+\centering\footnotesize
+\caption{Pitfall 2, embedding provenance: seed 0 against seeds 1 to 19 of each saved encoder (saved files).}
+\label{tab:pitfall_embeddings}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.1}
+\fit{\begin{tabular}{llllrrrl}
+\toprule
+\textbf{Encoder} & \textbf{Seeds} & \textbf{Checkpoint} & \textbf{Columns} & \textbf{Mean $\ell_2$ norm} & \textbf{Per-dim sd} & \textbf{PC1 variance} & \textbf{Same-image cosine} \\
+\midrule
+\multirow{2}{*}{MedSigLIP (stored folder)} & \slcell{0} & \slcell{\texttt{medsiglip-448}} & \slcell{49} & \slcell{5.39} & \slcell{0.114} & \slcell{14.2\%} & \slcell{0.145 (min 0.065)} \\
+ & 1 to 19 & \texttt{siglip-so400m-patch14-384} & 15 & 21.11 & 0.145 & 16.0\% & 1.000 \\
+\midrule
+\multirow{2}{*}{RAD-DINO} & 0 & \texttt{rad-dino} & 50 & 12.49 & 0.429 & 1.8\% & 1.000 (max diff 0.028) \\
+ & 1 to 19 & \texttt{rad-dino} & 50 & 12.51 & 0.430 & 1.8\% & 1.000 \\
+\midrule
+\multirow{2}{*}{ViT-B/32} & 0 & \texttt{vit-base-patch32-224} & 49 & 47.40 & 0.641 & 9.8\% & 1.000 (max diff 0.046) \\
+ & 1 to 19 & \texttt{vit-base-patch32-224} & 15 & 47.43 & 0.647 & 10.0\% & 1.000 \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Red: MedSigLIP seed 0 is a different extraction (\texttt{google/medsiglip-448}) from seeds 1 to 19 (\texttt{google/siglip-so400m-patch14-384}); columns in the seed files differ because labels were patched later. Seeds 1 to 19 mean for the norm, sd and PC1 columns. Cosine: same image, seed 0 against seeds 1 to 9 (seed-0 rows) and among seeds 1 to 9 (other rows). Aggregates only.}
+\end{sidewaystable}

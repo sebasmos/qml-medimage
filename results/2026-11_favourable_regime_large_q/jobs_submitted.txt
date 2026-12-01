@@ -1,0 +1,209 @@
+QTN_selftest 29788542 (mit_normal_gpu, one H200; self-test of the kernel routines): never started, estimated start five days later; cancelled by its job id after three minutes
+QTN_selftest 29788711 (mit_normal_gpu, one L40S): self-test of the kernel routines on random angles against the stored state-vector code, and timings; no project data; completed, passed
+QTN_selftest_cpu 29789539 (mit_quicktest, 16 CPUs): the same self-test on CPUs; completed, passed
+QTN_smoke_build 29789838 (array 0-3, mit_quicktest, 16 CPUs each): gate G1, the four stored units at q = 16 built on the features kept by the stored run, new kernel against the stored kernel code on the same node; tasks 0 and 1 (job ids 29790044 and 29790045) built the four units; tasks 2 and 3 were cancelled by job id while pending, nothing was left for them
+QTN_gate 29789888, 29789889, 29789890, 29789891 (mit_quicktest, 16 CPUs each): gates G3 and G4, lines "1 11 13 3", "2 12 14 4", "5 7" and "6 8" of gate_tasks.txt
+QTN_smoke_work 29790138 (array 0-4, mit_normal,mit_preemptable): gate G2 workers; did not start (CPU limit of the account on the second partition); cancelled by job id while pending and replaced by
+QTN_smoke_work 29790588 (array 0-5, mit_normal, 16 CPUs each): gate G2 workers for the four stored units
+QTN_smoke_work 29791088 (mit_quicktest, 48 CPUs, 15 minutes): gate G2 worker
+QTN_selftest 29791451 (mit_normal_gpu, one L40S): self-test of the GPU state-vector routine after its block scheme was changed
+QTN_gate 29791459, 29791460 (mit_quicktest, 16 CPUs each): gate G4 at q = 32 and q = 24, lines "9 15" and "10 16" of gate_tasks.txt
+QTN_selftest 29791451: cancelled by its job id while pending; the self-test of the changed GPU routine runs as the first command of QTN_gpu_a and QTN_gpu_b instead
+QTN_smoke_work 29791981 (mit_quicktest, 16 CPUs, 15 minutes): gate G2 worker for the short arms
+QTN_gpu_a 29791806 and QTN_gpu_b 29791807 (mit_normal_gpu, one L40S and 16 CPUs each, 6 hours; commands of gpu_tasks_a.txt and gpu_tasks_b.txt in order): self-test of the GPU routine, optional gate G5 (exact state vectors at q = 28), gate G2 worker on the CPUs of the job, then the production builds, which do nothing unless the GO file exists
+QTN_work 29791809 (array 0-39, mit_preemptable): production workers, inert without the GO file; cancelled by job id while pending, before any task started, and replaced by
+QTN_work 29793354 (array 0-39, mit_preemptable, 16 CPUs each, commands of work_tasks.txt in order): a worker first takes what is left of gate G2 (the four stored units), then the production items, which it does not touch unless the GO file exists (it waits up to 45 minutes for it and leaves otherwise)
+QTN_smoke_work 29791088 (mit_quicktest, 48 CPUs) and 29793931 (44 CPUs): never started (no node of that partition had so many free CPUs); cancelled by their job ids while pending and replaced by rounds of three 16-CPU workers
+QTN_smoke_work 29794670 (array 0-2), 29795841 (array 0-2), 29797529 (array 0-2) (mit_quicktest, 16 CPUs each, 15 minutes each): gate G2 workers, rounds 1 to 3; a round ends at the time limit of the partition, its workers release what they hold and the next round resumes from the stored fits (round 1 was killed without releasing; its four claims were removed by hand after its jobs had ended)
+QTN_aggtest 29793932 (mit_quicktest, 2 CPUs): flq_aggregate.py --smoke on the parts finished at that time, output under /orcd/pool/005/sebasmos/qtn_large_q/tmp (script test)
+QTN_faketest 29796340 (mit_quicktest, 2 CPUs): end-to-end test of flq_aggregate.py, flq_recount.py and flq_readme.py on part files filled with random numbers (no project data, output under /orcd/pool/005/sebasmos/qtn_large_q/tmp/faketest, removed afterwards); the three scripts ran and the recount agreed on 193 of 193 items
+QTN_smoke_work 29799639 (array 0-2), 29800255 (array 0-1), 29800256, 29801756 (array 0-1), 29801757, 29803046 (mit_quicktest, 16 CPUs each, 15 minutes each): gate G2 workers, rounds 4 to 7
+QTN_agg_gates 29804358 (mit_quicktest, 2 CPUs): flq_aggregate.py --smoke, the gate tables of this folder (gates.csv, smoke_reproduction.csv, smoke_perceptron.csv, smoke_units.csv), read to write amendment 1
+QTN_work 29804647 (array 0-1, mit_quicktest, 16 CPUs each): first production workers, started after the GO file (14:57 EST); built two units (q = 20, seed 0, both encoders) and finished the arms qx and wg2x of one; killed by the storage outage at about 15:06 (state FAILED, no last line)
+QTN_smoke_work 29804648 (mit_quicktest): worker for the perceptron ladder of the smoke units; failed at launch during the storage outage (no log file)
+QTN_work 29805394 (array 0-2) and 29805395 (array 0-1) (mit_quicktest): production workers; failed at launch during the storage outage, except 29805394_2, which started with no log file and held no item and was cancelled by its job id
+QTN_smoke_work 29790588 (array 0-5, mit_normal): never started (priority); cancelled by job id while pending and replaced by QTN_work 29805434 (array 0-5, mit_normal: smoke leftovers first, then production)
+QTN_work 29793354 (see above): tasks 0 and 1 started at 14:56, worked on the smoke units and were killed by the storage outage; 30 tasks failed at launch during the outage (no log file); tasks 14, 15, 16 and 25 started with no log file, held no item and were cancelled by their job ids; the tasks still pending stay
+QTN_work 29806672 (array 0-21, mit_preemptable; tasks 14 to 21 cancelled by job id while pending, to keep 40 workers in total) and 29807669 (array 0-21, mit_preemptable): replacements of the worker tasks lost in the outage
+QTN_work 29807670 (array 0-2, mit_quicktest): cancelled by job id while pending, when the GO file was withdrawn for the verification after the outage
+QTN_verify 29807965 (mit_quicktest, 2 CPUs): flq_verify.py (outage_check.csv: 136 files checked, 0 failed) and the gate tables generated again (identical)
+QTN_work 29808305 (array 0-2), 29809466 (array 0-2), 29809467 (array 0-1), 29811920 (array 0-2) and the later rounds listed at the end of this file (mit_quicktest, 16 CPUs each, 15 minutes each): production workers in rounds, after the GO file was restored (15:25 EST); a round ends at the time limit, its workers release what they hold
+QTN_work 29809384 and 29809385 (mit_quicktest): submitted with a truncated command by mistake (a comma in the command inside --export); cancelled by their job ids while pending, before they started, and replaced by 29809466 and 29809467
+QTN_build24 29827215 tasks 1 and 2 (pending on mit_quicktest): held with scontrol hold at 17:51:24 EST at the request of the coordinator, so that two short jobs of other work (QTX_compile 29827647 and 29827671, not of this run, not touched) could start under the CPU cap of the partition; both had started at 17:51:45; the two tasks were released at 17:51:50. From then on a round of this run on mit_quicktest has two jobs, not three, which leaves 16 CPUs of the cap free
+QTN_build24 29815014 (array 0-2), 29817869 (array 0-2), 29821129 (array 0-2), 29825482 (array 0-2), 29827215 (array 0-2), 29829427 and 29830252 (arrays 0-1, found nothing left) (mit_quicktest, 16 CPUs each, 15 minutes each): builds of the q = 24 units after amendment 3; all 40 built by 18:05 EST. Task 29827215_0 ended at its time limit and stayed in the completing state on node1618 for more than 15 minutes (it had cleared by 19:51); node1618 is excluded since
+QTN_build24 29816837 (array 0-2): cancelled by its job id at 16:52 to make room under the submit limit of the partition for the check below; task 0 was running a build at that moment (a mistake: the array id was taken where a pending one was meant); its unit was built by a later round
+QTN_mlpcheck2 29819942 (mit_quicktest, 16 CPUs): the same-CPU perceptron check repeated after the fits were put into one pool (RAD-DINO q = 16 seed 0): 324 of 324 points identical
+QTN_aggtest 29823801 (mit_quicktest, 2 CPUs): flq_aggregate.py --partial on the 4 production units complete at 17:31, output outside this folder; only the exit status and the unit counts were read
+QTN_smoke_work 29830814 (mit_quicktest, 16 CPUs): worker for the perceptron ladder of the last smoke unit
+QTN_build20 29831172 (array 0-1), 29831704 (array 0-1) (mit_quicktest): builds of q = 20 units
+Second storage incident (18:21 to about 19:50 EST, RUNBOOK amendment 4): every pending job of the run held at 18:21:24 (29805434_0 to _5, 29791806, 29791807, 29807669_16, 29807669_17, 29831704_1) and released at 19:59:07 after the integrity check; 36 of the 38 running workers (29793354_36 to _39, 29806672_x, 29807669_x) and the running quicktest jobs ended during the incident
+QTN_work 29807669_21 (node4407, running 3 h 14 min) and 29806672_2 (node2301, running 2 h after a requeue): had written nothing and held no item; cancelled by their job ids at 19:55; the two nodes are excluded since
+QTN_verify 29853860 (mit_quicktest, 2 CPUs): ended at once on a quoting mistake in its arguments; QTN_verify 29854495: flq_verify.py with the window 18:15 to 20:10, 1,166 files checked, 0 failed
+QTN_work 29855180 (array 0-35, mit_preemptable, 16 CPUs each): workers queued again after the second storage incident (40 with the two that had been held)
+QTN_build20 29855307 (array 0-1, mit_quicktest): quicktest rounds resumed at 19:59
+Holds for QTX_compile and for the storage incident, as recorded by the status helper (EST):
+  18:17:17 held 29831704_1 (QTN_build20, pending) because QTX_compile 29831748 29831749 were pending
+  18:21:07 no QTX_compile pending; released 29831704_1
+  2026-11-20 18:24:29 held [29831704_1]: QTX_compile [29831748 29831749] pending (by hand, 18:17:17); released 18:21:07 when none was pending; held again with every pending job of the run at 18:21:24: pool nearly full
+  2026-11-20 19:59:07 released [29805434_5 29805434_4 29805434_3 29805434_2 29805434_1 29805434_0 29791807 29791806 29807669_17 29807669_16 29831704_1 ]: no QTX_compile pending, pool avail 797887488 kB
+QTN_work 29863678 (array 0-9, mit_preemptable, 2.5 hour limit) and QTN_multi 29865003 (array 0-5, 64 CPUs, four workers each): submitted at 20:30 and 20:33 to see whether shorter or larger jobs start sooner; the QTN_multi array was cancelled by its job id at 20:51 before any task started (the limit was the CPU cap of the account)
+QTN_agg_gates 29878780 (mit_quicktest, 2 CPUs): the gate tables written again after the last smoke unit finished
+QTN_aggtest 29873430 (mit_quicktest, 2 CPUs): flq_aggregate.py --partial after the kernel table was changed, output outside this folder; only the exit status and the unit counts were read
+Rounds on mit_quicktest and holds, as recorded by the helpers up to amendment 5 (EST):
+  29809466 29809467;  quicktest round 29811920;  quicktest round QTN_build24 29815014;  quicktest round QTN_build24 29816837;  quicktest round QTN_build24 29817869;  quicktest round QTN_build24 29821129;  quicktest round QTN_build24 29825482;  quickt
+est round QTN_build24 29827215;  quicktest round QTN_build24 29829427;  quicktest round QTN_build24 29830252;  quicktest round QTN_build20 29831172;  quicktest round QTN_build20 29831704;  quicktest round QTN_build20 29855307;  quicktest round QTN_bu
+ild20 29856114;  quicktest round QTN_build20 29860361;  quicktest round QTN_build20 29862460;  quicktest round QTN_build20 29866603;  quicktest round QTN_build20 29869673;  quicktest round QTN_build20 29870227;  quicktest round QTN_build20 29870617; 
+ quicktest round QTN_conc 29871637;  quicktest round QTN_conc 29874324;  quicktest round QTN_conc 29876507;  quicktest round QTN_conc 29877326;  quicktest round QTN_conc 29879130;  quicktest round QTN_conc 29881285;  quicktest round QTN_conc 29886285
+;  quicktest round QTN_conc 29887266;  quicktest round QTN_conc 29890882;  quicktest round QTN_conc 29892598;
+  2026-11-20 20:05:52 held [29856114_0 29856114_1 ]: QTX_compile [29856505 29856502 ] pending
+  2026-11-20 20:07:13 cancelled own running quicktest job 29831704_1 (QTN_build20) so that QTX_compile 29856502 29856505 fit under the cap of the partition
+  2026-11-20 20:09:24 released [29856114_1 29856114_0 ]: no QTX_compile pending, pool avail 797815808 kB
+  2026-11-20 20:20:30 held [29860361_0 29860361_1 29856114_1 ]: QTX_compile [29860466 29860464 ] pending
+  2026-11-20 20:21:46 released [29860361_1 29860361_0 29856114_1 ]: no QTX_compile pending, pool avail 797760512 kB
+  2026-11-20 20:25:52 cancelled own pending quicktest tasks [29860361 29862460 ] (never started): from now on at most two jobs of this run are on the partition at a time
+  2026-11-20 20:35:25 held [14 jobs:29863678_2 29863678_3 29863678_4 29863678_5 29863678_6 29863678_7 29863678_8 29863678_9 29865003_0 29865003_1 29865003_2 29865003_3 29865003_4 29865003_5]: pool avail 797502464 kB write ok; QTX_compile pending []; CPUs of th
+  2026-11-20 20:37:09 held [24 jobs:29855180_12 29855180_13 29855180_14 29855180_15 29855180_16 29855180_17 29855180_18 29855180_19 29855180_20 29855180_21 29855180_22 29855180_23 29855180_24 29855180_25 29855180_26 29855180_27 29855180]: pool avail 797497344 
+  2026-11-20 20:37:10 released [6 jobs:29865003_5 29865003_4 29865003_3 29865003_2 29865003_1 29865003_0]
+  2026-11-20 20:50:59 cancelled own pending array 29865003 (QTN_multi, six jobs of four workers, never started): the limit is the CPU cap of the account, not the start rate, so 16-CPU jobs fit sooner
+  2026-11-20 20:52:40 released [24 jobs:29855180_35 29855180_34 29855180_33 29855180_32 29855180_31 29855180_30 29855180_29 29855180_28 29855180_27 29855180_26 29855180_25 29855180_24 29855180_23 29855180_22 29855180_21 29855180_20 29855180]
+  2026-11-20 22:46:01 units at 28 and 32 qubits released (file GO_28_32): estimate of the whole run about 5,400 CPU hours
+  2026-11-20 22:47:31 released [1 jobs:29863678_8]
+  2026-11-20 22:49:23 held [1 jobs:29863678_8]: pool avail 796663808 kB write ok; QTX_compile pending []; CPUs of this run on mit_preemptable 624 of 640
+  2026-11-21 00:55:00 read-only step inside own job 29865705 (= 29855180_13, node2003) with srun --jobid --overlap: load, CPU share and CPU binding of the fits (16 fits at 99 percent on 16 hardware threads of 8 cores)
+  2026-11-21 01:04:20 own worker 29855180_13 (node2003, EPYC 7763, two threads per core) ended by job id: its perceptron arm on the reduced features of MedSigLIP 24 qubits seed 9 ran 5.6 times slower per epoch than the same grid points on an EPYC 9474F node; the arm went on from its stored fits on 29855180_15 (node1633, Xeon 8562Y+)
+  2026-11-21 01:04:22 own worker 29855180_33 (node2006, EPYC 7452) ended by job id for the same reason (4.1 times slower, MedSigLIP 24 qubits seed 11); the arm went on from its stored fits on the new worker 29907359 (node3602, EPYC 9474F)
+29907355  QTN_work  mit_preemptable, 16 CPUs, 24 h, --constraint of 15 node names with fast CPUs (9474F, 8562Y+, 8462Y+, 9135): CMDFILE=work_tasks.txt LINES="2" sbatch --export=ALL -p mit_preemptable --job-name=QTN_work --time=24:00:00 --constraint="node1604|...|node3617" flq_cpu.sbatch; replaces 29855180_13 (started 01:07:29 on node2524)
+29907359  QTN_work  as 29907355; replaces 29855180_33 (started 01:07:29 on node3602); the claim of its first arm was made by hand for it (tmp/handover.sh, tmp/handover.txt)
+  2026-11-21 01:07:11 worker 29855180_15 was preempted on node1633 three minutes after it had taken the arm of MedSigLIP 24 qubits seed 9; the arm was taken at 01:07:17 by 29897547_28, which had just started on node2003 (the slow node again)
+  2026-11-21 01:29:29 own worker 29897547_28 (node2003) ended by job id; the claim of the arm was made by hand for the running worker 29907359 (node3602, EPYC 9474F), which took it at 01:31 when its arm of seed 11 was finished (tmp/handover2.sh)
+  2026-11-21 01:30:00 node2003 and node2006 added to the excluded nodes of the 35 pending jobs of this run on mit_preemptable (scontrol update, own job ids) and to flq_cpu.sbatch
+  2026-11-21 01:35:24 own worker 29855180_34 (node2005, EPYC 7763; the perceptron arm of RAD-DINO 24 qubits seed 18, the last arm of part 1, about an hour left at its rate) ended by job id; the claim was made by hand for the new worker 29911191 (tmp/handover3.sh)
+29911191  QTN_work  mit_preemptable, 16 CPUs, 24 h, --constraint of the same 15 node names as 29907355; replaces 29855180_34 (started 01:37 on node1629, EPYC 9474F)
+29915019  QTN_agg  mit_quicktest, 2 CPUs: CMDFILE=agg_tasks.txt LINES="1 2 3" (flq_aggregate.py, flq_recount.py, flq_readme.py), 02:05 21 Nov: part 1, 20 and 24 qubits complete (commit 44e9b9e2)
+29915887  QTN_agg  the same after amendment 7: adds growth_paired.csv, perceptron_ladder.csv and the per-unit reproduction table of the README
+29917068  QTN_s4test  mit_quicktest, 5 CPUs: CMD="flq_stage4.py --step selftest --unit rad-dino:20:0 --root work/qtn_large_q/stage4_selftest" (amendment 8: made-up stage of one small network, nothing used)
+  2026-11-21 02:28:39 own worker 29855180_18 (node2006, AMD EPYC 7452 32-Core Processor) ended by job id: its 16 CPUs go to the stage 4 check (amendment 8)
+  2026-11-21 02:28:39 own worker 29855180_0 (node1424, AMD EPYC 7542 32-Core Processor) ended by job id: its 16 CPUs go to the stage 4 check (amendment 8)
+  2026-11-21 02:28:40 own worker 29855180_19 (node1401, AMD EPYC 7542 32-Core Processor) ended by job id: its 16 CPUs go to the stage 4 check (amendment 8)
+  2026-11-21 02:28:43 own worker 29855180_9 (node1403, AMD EPYC 7542 32-Core Processor) ended by job id: its 16 CPUs go to the stage 4 check (amendment 8)
+  2026-11-21 02:28:43 own worker 29855180_8 (node1402, AMD EPYC 7542 32-Core Processor) ended by job id: its 16 CPUs go to the stage 4 check (amendment 8)
+  2026-11-21 02:28:44 own worker 29855180_31 (node1406, AMD EPYC 7542 32-Core Processor) ended by job id: its 16 CPUs go to the stage 4 check (amendment 8)
+  2026-11-21 02:28:46 own worker 29855180_17 (node1920, AMD EPYC 7513 32-Core Processor) ended by job id: its 16 CPUs go to the stage 4 check (amendment 8)
+  2026-11-21 02:28:46 own worker 29855180_3 (node2425, AMD EPYC 7513 32-Core Processor) ended by job id: its 16 CPUs go to the stage 4 check (amendment 8)
+  2026-11-21 02:28:46 own worker 29897547_26 (node2013, AMD EPYC 7513 32-Core Processor) ended by job id: its 16 CPUs go to the stage 4 check (amendment 8)
+  2026-11-21 02:28:49 own worker 29855180_1 (node2302, AMD EPYC 7763 64-Core Processor) ended by job id: its 16 CPUs go to the stage 4 check (amendment 8)
+29917240  QTN_s4  array 0-9, mit_preemptable, 16 CPUs, 24 h, submitted held and released by the budget of tmp/p.sh (main run 480 CPUs, stage 4 check 160): CMD="flq_stage4.py --step work --units units_stage4.txt" sbatch --hold --export=ALL -p mit_preemptable --job-name=QTN_s4 --time=24:00:00 --array=0-9 --constraint=<the 15 fast nodes of 29907355> flq_cpu.sbatch (amendment 8; 24 units of units_stage4.txt)
+  2026-11-21 02:59:10 the 4 jobs of array 29917240 still pending after 30 minutes lost the restriction to the fast node types (scontrol update, own job ids); 19 further nodes of the slow types seen by this run were added to their excluded nodes
+29924941  QTN_agg  mit_quicktest, 2 CPUs: CMDFILE=agg_tasks.txt LINES="1 2 3", 03:34 21 Nov: 20, 24 and 28 qubits complete
+  2026-11-21 03:40:24 own job 29924941 (QTN_agg) ended by job id: running on node1602 for six minutes without writing its log; resubmitted with node1602 excluded
+29925390  QTN_agg  mit_quicktest, 2 CPUs, node1602 excluded: CMDFILE=agg_tasks.txt LINES="1 2 3": 20, 24 and 28 qubits complete
+  2026-11-21 03:42:26 own job 29925390 (QTN_agg) ended by job id: on node1605 (the exclude option on the command line had replaced the list of the job file), no log; resubmitted with the full list and node1602
+29925609  QTN_agg  mit_quicktest, 2 CPUs, the excluded nodes of the job file and node1602: CMDFILE=agg_tasks.txt LINES="1 2 3": 20, 24 and 28 qubits complete
+  2026-11-21 03:44:04 28 qubits complete (40 of 40 units): the four seeds of the stage 4 check at 28 qubits added to units_stage4.txt (amendment 8); share of the check raised from 160 to 288 CPUs, run 768 CPUs in all (the other runs of the account hold 16 CPUs on the partition; tmp/budget.sh)
+29925724  QTN_s4  array 0-7, mit_preemptable, 16 CPUs, 24 h, no restriction to node types, the slow nodes excluded, submitted held and released by tmp/p.sh: CMD="flq_stage4.py --step work --units units_stage4.txt" (32 units: 16, 20, 24, 28 qubits)
+  2026-11-21 03:49:39 own pending job 29791806 (QTN_gpu_a, mit_normal_gpu, never started) ended by job id on the instruction of the coordinator: the cap of the account on that partition is 32 CPUs and 2 GPUs and other projects wait on it; the optional GPU gate is withdrawn (amendment 10)
+  2026-11-21 03:49:39 own pending job 29791807 (QTN_gpu_b, mit_normal_gpu, never started) ended by job id on the instruction of the coordinator: the cap of the account on that partition is 32 CPUs and 2 GPUs and other projects wait on it; the optional GPU gate is withdrawn (amendment 10)
+29926810  QTN_svtest  mit_quicktest, 8 CPUs: CMD="flq_svcheck.py --step selftest --qs 12,16,20 --rows 8" (amendment 10: the memory-lean form against flq_kernels.sv_states_cpu on random angles)
+29927003  QTN_sv28  mit_preemptable, 8 CPUs, 150 GB, 4 h: CMD="flq_svcheck.py --step unit --unit medsiglip-448:28:0 --rows 16 --both --mem_gb 140" (amendment 10)
+29927004  QTN_sv28  mit_preemptable, 8 CPUs, 150 GB, 4 h: CMD="flq_svcheck.py --step unit --unit rad-dino:28:0 --rows 16 --both --mem_gb 140" (amendment 10)
+29927008  QTN_sv28  mit_preemptable, 8 CPUs, 150 GB, 4 h: CMD="flq_svcheck.py --step unit --unit medsiglip-448:28:10 --rows 16 --both --mem_gb 140" (amendment 10)
+29927009  QTN_sv28  mit_preemptable, 8 CPUs, 150 GB, 4 h: CMD="flq_svcheck.py --step unit --unit rad-dino:28:10 --rows 16 --both --mem_gb 140" (amendment 10)
+  2026-11-21 04:17:22 own job 29927004 (QTN_sv28) ended by job id: on node1928 for 20 minutes without writing its log; node1928 added to the excluded nodes of the job file
+  2026-11-21 04:17:23 own job 29927008 (QTN_sv28) ended by job id: on node1928 for 20 minutes without writing its log; node1928 added to the excluded nodes of the job file
+  2026-11-21 04:17:23 own job 29927009 (QTN_sv28) ended by job id: on node1928 for 20 minutes without writing its log; node1928 added to the excluded nodes of the job file
+29929081  QTN_sv28  mit_preemptable, 8 CPUs, 150 GB: CMD="flq_svcheck.py --step unit --unit medsiglip-448:28:0 --rows 16 --both --mem_gb 140 --redo" (second pass: the comparison of the memory-lean form split into pairs and diagonal)
+29929082  QTN_sv28  mit_preemptable, 8 CPUs, 150 GB: CMD="flq_svcheck.py --step unit --unit rad-dino:28:0 --rows 16 --both --mem_gb 140 --redo" (second pass: the comparison of the memory-lean form split into pairs and diagonal)
+29929083  QTN_sv28  mit_preemptable, 8 CPUs, 150 GB: CMD="flq_svcheck.py --step unit --unit medsiglip-448:28:10 --rows 16 --both --mem_gb 140 --redo" (second pass: the comparison of the memory-lean form split into pairs and diagonal)
+29929084  QTN_sv28  mit_preemptable, 8 CPUs, 150 GB: CMD="flq_svcheck.py --step unit --unit rad-dino:28:10 --rows 16 --both --mem_gb 140 --redo" (second pass: the comparison of the memory-lean form split into pairs and diagonal)
+29930456  QTN_sv32  mit_preemptable, 16 CPUs, 170 GB, 6 h: CMD="flq_svcheck.py --step unit --unit medsiglip-448:32:0 --rows 4 --lean --max_states 2" (amendment 10; the memory-lean form had reproduced the routine of the gates on the 120 pairs of a unit at 28 qubits to 2.7e-14)
+29930457  QTN_sv32  mit_preemptable, 16 CPUs, 170 GB, 6 h: CMD="flq_svcheck.py --step unit --unit rad-dino:32:0 --rows 4 --lean --max_states 2" (amendment 10; the memory-lean form had reproduced the routine of the gates on the 120 pairs of a unit at 28 qubits to 2.7e-14)
+  2026-11-21 04:46:35 shares on mit_preemptable changed (tmp/budget.sh): no new worker of the main run is released while 15 or more are running (the units at 32 qubits are 80 percent through their arms), the stage 4 check may take what the main run frees, up to 512 CPUs, the run stays at or below 800 CPUs
+29931719  QTN_s4  array 0-13, mit_preemptable, 16 CPUs, 24 h, the slow nodes excluded, submitted held and released by tmp/p.sh as CPUs of the main run become free: CMD="flq_stage4.py --step work --units units_stage4.txt"
+29932921  QTN_agg  mit_quicktest, 2 CPUs: CMDFILE=agg_tasks.txt LINES="1 2 3", with the tables of amendment 10 (sv_spot_check.csv, task_size.csv)
+29933497  QTN_sv32  mit_preemptable, 16 CPUs, 170 GB, submitted held and released by tmp/p.sh inside the ceiling of 800 CPUs: CMD="flq_svcheck.py --step unit --unit medsiglip-448:32:10 --rows 4 --lean --max_states 2" (amendment 12)
+29933498  QTN_sv32  mit_preemptable, 16 CPUs, 170 GB, submitted held and released by tmp/p.sh inside the ceiling of 800 CPUs: CMD="flq_svcheck.py --step unit --unit rad-dino:32:10 --rows 4 --lean --max_states 2" (amendment 12)
+  2026-11-21 05:10:42 own worker 29807669_16 of the main run ended by job id: it held no arm in two looks in a row (nothing left for it at 32 qubits)
+  2026-11-21 05:10:42 own worker 29855180_7 of the main run ended by job id: it held no arm in two looks in a row (nothing left for it at 32 qubits)
+  2026-11-21 05:10:43 own worker 29855180_6 of the main run ended by job id: it held no arm in two looks in a row (nothing left for it at 32 qubits)
+  2026-11-21 05:10:43 own worker 29855180_4 of the main run ended by job id: it held no arm in two looks in a row (nothing left for it at 32 qubits)
+  2026-11-21 05:10:43 own worker 29855180_5 of the main run ended by job id: it held no arm in two looks in a row (nothing left for it at 32 qubits)
+  2026-11-21 05:10:43 own worker 29855180_25 of the main run ended by job id: it held no arm in two looks in a row (nothing left for it at 32 qubits)
+  2026-11-21 05:10:43 own worker 29855180_24 of the main run ended by job id: it held no arm in two looks in a row (nothing left for it at 32 qubits)
+  2026-11-21 05:10:43 own worker 29855180_22 of the main run ended by job id: it held no arm in two looks in a row (nothing left for it at 32 qubits)
+  2026-11-21 05:10:44 own worker 29855180_20 of the main run ended by job id: it held no arm in two looks in a row (nothing left for it at 32 qubits)
+  2026-11-21 05:10:44 own worker 29855180_21 of the main run ended by job id: it held no arm in two looks in a row (nothing left for it at 32 qubits)
+  2026-11-21 05:10:45 own worker 29855180_14 of the main run ended by job id: it held no arm in two looks in a row (nothing left for it at 32 qubits)
+  2026-11-21 05:10:45 own worker 29855180_26 of the main run ended by job id: it held no arm in two looks in a row (nothing left for it at 32 qubits)
+  2026-11-21 05:10:45 own worker 29855180_30 of the main run ended by job id: it held no arm in two looks in a row (nothing left for it at 32 qubits)
+  2026-11-21 05:10:45 own worker 29855180_10 of the main run ended by job id: it held no arm in two looks in a row (nothing left for it at 32 qubits)
+  2026-11-21 05:10:45 own worker 29855180_11 of the main run ended by job id: it held no arm in two looks in a row (nothing left for it at 32 qubits)
+  2026-11-21 05:10:46 own worker 29855180_29 of the main run ended by job id: it held no arm in two looks in a row (nothing left for it at 32 qubits)
+  2026-11-21 05:10:47 own worker 29855180_16 of the main run ended by job id: it held no arm in two looks in a row (nothing left for it at 32 qubits)
+  2026-11-21 05:10:47 own worker 29807669_17 of the main run ended by job id: it held no arm in two looks in a row (nothing left for it at 32 qubits)
+  2026-11-21 05:10:47 own worker 29855180_32 of the main run ended by job id: it held no arm in two looks in a row (nothing left for it at 32 qubits)
+  2026-11-21 05:10:47 own worker 29855180_35 of the main run ended by job id: it held no arm in two looks in a row (nothing left for it at 32 qubits)
+  2026-11-21 05:10:47 own worker 29855180_28 of the main run ended by job id: it held no arm in two looks in a row (nothing left for it at 32 qubits)
+  2026-11-21 05:10:47 own worker 29855180_2 of the main run ended by job id: it held no arm in two looks in a row (nothing left for it at 32 qubits)
+  2026-11-21 05:10:48 own worker 29897547_0 of the main run ended by job id: it held no arm in two looks in a row (nothing left for it at 32 qubits)
+  2026-11-21 05:10:48 own worker 29897547_27 of the main run ended by job id: it held no arm in two looks in a row (nothing left for it at 32 qubits)
+  2026-11-21 05:10:48 own worker 29897547_29 of the main run ended by job id: it held no arm in two looks in a row (nothing left for it at 32 qubits)
+  2026-11-21 05:10:48 own worker 29907355 of the main run ended by job id: it held no arm in two looks in a row (nothing left for it at 32 qubits)
+  2026-11-21 05:10:48 own worker 29911191 of the main run ended by job id: it held no arm in two looks in a row (nothing left for it at 32 qubits)
+  2026-11-21 05:10:49 own worker 29855180_15 of the main run ended by job id: it held no arm in two looks in a row (nothing left for it at 32 qubits)
+  2026-11-21 05:11:10 CORRECTION: the 28 lines above that say a worker of the main run "held no arm in two looks in a row" are wrong. A helper of mine (tmp/idle.sh) read the claim files joined on one line, matched no worker to its arm and ended 28 busy workers of the main run by job id at 05:10. Their arms were given back and continue from the stored fits; the fits in flight were lost. The helper is disabled; workers of the main run are released again up to 30.
+29934644  QTN_verify  mit_quicktest, 2 CPUs: CMD="flq_verify.py --since 2026-11-21T05:05 --until 2026-11-21T05:16 --out tmp/kill_check.csv" (every output file written around the moment the 28 workers were ended)
+  2026-11-21 05:23:30 own job 29933497 (QTN_sv32, node1632) ended by its job id after a look at it by hand: running for 11 minutes, no log file, no part file
+  2026-11-21 05:23:30 own job 29933498 (QTN_sv32, node2618) ended by its job id after a look at it by hand: running for 11 minutes, no log file, no part file; node1632 and node2618 added to the excluded nodes of the job file
+29935248  QTN_sv32  mit_preemptable, 16 CPUs, 170 GB, submitted held: CMD="flq_svcheck.py --step unit --unit medsiglip-448:32:10 --rows 4 --lean --max_states 2" (amendment 12, second submission)
+29935249  QTN_sv32  mit_preemptable, 16 CPUs, 170 GB, submitted held: CMD="flq_svcheck.py --step unit --unit rad-dino:32:10 --rows 4 --lean --max_states 2" (amendment 12, second submission)
+29936297  QTN_agg  mit_quicktest, 2 CPUs: CMDFILE=agg_tasks.txt LINES="1 2 3", with the two further units of the spot check at 32 qubits (amendment 12)
+  2026-11-21 05:46:28 shares (tmp/budget.sh): 12 arms are left at 32 qubits, so no worker of the main run is released while 12 or more are running; workers with nothing left leave by themselves after 30 minutes and the stage 4 check takes the CPUs they free (up to 512, run at or below 800)
+  2026-11-21 05:57:14 no further round of this run on mit_quicktest (tmp/qt_stop): every arm of the main run is held or finished; rounds since amendment 5 are in tmp/quicktest_rounds.txt (65 lines)
+  2026-11-21 06:08:56 own worker 29855180_23 (QTN_work, node2011, EPYC 7452) ended by its job id after a look at it by hand: its arm rad-dino 32 qubits seed 11 (perceptron, reduced features) had 45 of 368 fits per fold after two hours; idle workers of this run on fast nodes were waiting
+  2026-11-21 06:08:58 own worker 29897547_13 (QTN_work, node2005, EPYC 7763) ended by its job id after a look at it by hand: its arm medsiglip 32 qubits seed 18 had 21 of 345 fits per fold after 55 minutes
+  2026-11-21 06:08:58 own worker 29897547_16 (QTN_work, node2427, EPYC 7513) ended by its job id after a look at it by hand: its arm medsiglip 32 qubits seed 19 had 46 of 368 fits per fold after 55 minutes
+29939603  QTN_agg  mit_quicktest, 2 CPUs: CMDFILE=agg_tasks.txt LINES="1 2 3", 32 qubits complete: all 160 units
+  2026-11-21 06:58:48 the 14 jobs of the main run still pending (29805434_0 to _5 on mit_normal, 29855180_12 and 29863678_2 to _8 held on mit_preemptable; none had started) ended by their job ids after a look at the list by hand: all 160 units are complete, nothing is left for them. Three idle workers (29897547_21, _22, _25) leave by themselves.
+29939657  QTN_s4  array 0-8, mit_preemptable, 16 CPUs, 24 h, the slow nodes excluded, submitted held and released by tmp/p.sh: CMD="flq_stage4.py --step work --units units_stage4.txt" (40 units: the four seeds at 32 qubits added at 06:56 when its 40 main units were complete)
+  2026-11-21 07:00:15 seven jobs of the stage 4 check ended by their job ids after a look at each by hand (running, no log file, no unit held): 29917240_9 (node2009, since 03:00), 29931719_11 (node1632), 29931719_13 (node2635), 29931719_4 and _5 (node1902), 29931719_7 and _8 (node1705); the four nodes added to the excluded nodes of the job file. I had not looked for jobs without a log among the workers of the check before 07:00: the one on node2009 held 16 CPUs for four hours.
+29939965  QTN_s4  array 0-4, mit_preemptable, 16 CPUs, 24 h, the slow nodes excluded, submitted held and released by tmp/p.sh: CMD="flq_stage4.py --step work --units units_stage4.txt" (for the five units of the check at 32 qubits that no worker held)
+29940093  QTN_s4try  mit_quicktest, 2 CPUs: the scripts of the screen on the units finished so far, tables in a folder of its own under the working folder; only the exit status was read
+  2026-11-21 07:18:20 own job 29939965_2 (QTN_s4, node3207) ended by its job id after a look at it by hand: running for 11 minutes, no log file, no unit held; node3207 and node2623 (where task 1 of the same array had started without a log and was requeued) added to the excluded nodes of the job file
+29940598  QTN_s4  one worker, mit_preemptable, 16 CPUs, 24 h, submitted held: replaces 29939965_2
+  2026-11-21 07:43:58 the last three jobs of the main run (29897547_21 on node2605, _22 on node2608, _25 on node2633) ended by their job ids after a look at each by hand: running since 05:13 with no log file and no arm held (I had taken them for idle workers that would leave by themselves; they had never started their command, about 120 CPU hours held for nothing); the three nodes added to the excluded nodes of the job file
+  2026-11-21 07:49:42 own worker 29931719_1 (QTN_s4, node2004, EPYC 7763) ended by its job id after a look at it by hand: its unit of the check (MedSigLIP 16 qubits seed 1) was a third through after two hours and 40 minutes; the unit was claimed by hand for the new worker 29942939, restricted to fast node types (tmp/claim_for.sh)
+29942939  QTN_s4  one worker, mit_preemptable, 16 CPUs, 24 h, --constraint of the fast nodes known to this run; takes over the unit of 29931719_1
+  2026-11-21 07:51:34 own worker 29925724_4 (QTN_s4, node2018, EPYC 7513) ended by its job id after a look at it by hand: slow node, its unit (MedSigLIP 16 qubits seed 0) claimed by hand for the new worker 29943041 on a fast node type
+29943041  QTN_s4  one worker, as 29942939; takes over the unit of 29925724_4
+  2026-11-21 07:52:44 the new worker 29943041 had started within a second, before the claim was made for it, found nothing to take and ended; the unit MedSigLIP 16 qubits seed 0 was claimed again for a second new worker, 29943111, submitted held and released after the claim was written (the order used from here on)
+29943111  QTN_s4  one worker, as 29942939, submitted held and released after its claim was written; takes over the unit of 29925724_4
+  2026-11-21 07:53:56 own worker 29925724_3 (QTN_s4, node2020, EPYC 7513) ended by its job id after a look at it by hand: slow node, its unit (RAD-DINO 24 qubits seed 1) claimed by hand for the new worker 29943228 on a fast node type
+29943228  QTN_s4  one worker, as 29943111; takes over the unit of 29925724_3
+  2026-11-21 07:54:55 own worker 29925724_6 (QTN_s4, node2016, EPYC 7513) ended by its job id after a look at it by hand: slow node, its unit (MedSigLIP 24 qubits seed 11) claimed by hand for the new worker 29943301 on a fast node type
+29943301  QTN_s4  one worker, as 29943111; takes over the unit of 29925724_6
+  2026-11-21 07:57:02 own worker 29925724_7 (QTN_s4, node2012, EPYC 7513) ended by its job id after a look at it by hand: slow node, its unit (RAD-DINO 24 qubits seed 10) claimed by hand for the new worker 29943415 on a fast node type
+29943415  QTN_s4  one worker, as 29943111; takes over the unit of 29925724_7
+  2026-11-21 07:58:28 own worker 29939657_8 (QTN_s4, node2002, EPYC 7763) ended by its job id after a look at it by hand: slow node, its unit (MedSigLIP 32 qubits seed 0) claimed by hand for the new worker 29943491 on a fast node type
+29943491  QTN_s4  one worker, as 29943111; takes over the unit of 29939657_8
+  2026-11-21 07:59:59 own worker 29931719_12 (QTN_s4, node2634, EPYC 7513) ended by its job id after a look at it by hand: slow node, its unit (RAD-DINO 16 qubits seed 1) claimed by hand for the new worker 29943556 on a fast node type
+29943556  QTN_s4  one worker, as 29943111; takes over the unit of 29931719_12
+  2026-11-21 08:01:29 own worker 29925724_2 (QTN_s4, node1380, Xeon Gold 6230) ended by its job id after a look at it by hand: slow node, its unit (MedSigLIP 24 qubits seed 10) claimed by hand for the new worker 29943630 on a fast node type
+29943630  QTN_s4  one worker, as 29943111; takes over the unit of 29925724_2
+  2026-11-21 09:28:04 own worker 29931719_10 (QTN_s4, node1336, EPYC 7352) ended by its job id after a look at it by hand: one of the last three units of the check at 16 to 24 qubits, 90 of 378 fits per fold after 3 h 37 min; its unit (RAD-DINO 16 qubits seed 10) claimed by hand for the new worker 29949885 on a fast node type
+29949885  QTN_s4  one worker, as 29943111; takes over the unit of 29931719_10
+  2026-11-21 09:29:10 own worker 29925724_5 (QTN_s4, node1333, EPYC 7352) ended by its job id after a look at it by hand: 62 of 366 fits per fold after 4 h 40 min since its last start; its unit (RAD-DINO 24 qubits seed 11) claimed by hand for the new worker 29949949 on a fast node type
+29949949  QTN_s4  one worker, as 29943111; takes over the unit of 29925724_5
+  2026-11-21 09:30:14 own worker 29931719_0 (QTN_s4, node1804, EPYC 9474F but slow there: 89 of 378 fits per fold in 4 h 32 min) ended by its job id after a look at it by hand; its unit (RAD-DINO 16 qubits seed 0) claimed by hand for the new worker 29950073 on another fast node
+29950073  QTN_s4  one worker, as 29943111 without node1804; takes over the unit of 29931719_0
+  2026-11-21 10:29:35 own worker 29939965_0 (QTN_s4, node2100, EPYC 7763) ended by its job id after a look at it by hand: 38 of 378 fits per fold after 3 h 22 min; its unit (MedSigLIP 32 qubits seed 10) claimed by hand for the new worker 29954108 on a fast node type
+29954108  QTN_s4  one worker, as 29950073; takes over the unit of 29939965_0
+  2026-11-21 10:30:33 own worker 29940598 (QTN_s4, node1408, EPYC 7542) ended by its job id after a look at it by hand: 34 of 378 fits per fold after three hours; its unit (RAD-DINO 32 qubits seed 11) claimed by hand for the new worker 29954180 on a fast node type
+29954180  QTN_s4  one worker, as 29950073; takes over the unit of 29940598
+  2026-11-21 10:31:35 own worker 29939965_1 (QTN_s4, node1364, Xeon Gold 6238R) ended by its job id after a look at it by hand: 62 of 378 fits per fold after 3 h 11 min; its unit (MedSigLIP 32 qubits seed 11) claimed by hand for the new worker 29954264 on a fast node type
+29954264  QTN_s4  one worker, as 29950073; takes over the unit of 29939965_1
+  2026-11-21 10:32:36 own worker 29939657_0 (QTN_s4, node1338, EPYC 7352) ended by its job id after a look at it by hand: 59 of 378 fits per fold after three and a half hours; its unit (MedSigLIP 32 qubits seed 1) claimed by hand for the new worker 29954355 on a fast node type
+29954355  QTN_s4  one worker, as 29950073; takes over the unit of 29939657_0
+  2026-11-21 10:33:39 own worker 29939657_1 (QTN_s4, node1341, EPYC 7352) ended by its job id after a look at it by hand: 61 of 378 fits per fold after three and a half hours; its unit (RAD-DINO 32 qubits seed 0) claimed by hand for the new worker 29954476 on a fast node type
+29954476  QTN_s4  one worker, as 29950073; takes over the unit of 29939657_1
+  2026-11-21 10:34:35 own worker 29939657_3 (QTN_s4, node1344, EPYC 7352) ended by its job id after a look at it by hand: 69 of 378 fits per fold after three and a half hours; its unit (MedSigLIP 28 qubits seed 10) claimed by hand for the new worker 29954606 on a fast node type
+29954606  QTN_s4  one worker, as 29950073; takes over the unit of 29939657_3

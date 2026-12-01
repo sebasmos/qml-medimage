@@ -1,0 +1,21 @@
+version,subset,contrasts,families,contrasts_with_p,ahead_on_mean,behind_on_mean,equal_on_mean,no_mean_stored,ahead_raw_p_lt_0_05,behind_raw_p_lt_0_05,ahead_after_holm,behind_after_holm,ahead_after_holm_and_stored_holm,interval_above_0_no_p,interval_below_0_no_p
+V1 all stored contrasts,"real labels, tuned, matched or best classical comparator, pure quantum kernel",2538,110,2376,601,1877,28,32,35,908,3,171,2,25,20
+V1 all stored contrasts,"real labels, tuned, matched or best classical comparator, hybrid kernel",744,108,714,396,348,0,0,92,58,37,26,10,15,0
+V1 all stored contrasts,"planted-signal controls, tuned or matched classical comparator",180,10,180,159,21,0,0,91,0,79,0,75,0,0
+V1 all stored contrasts,"MNIST and Fashion-MNIST, tuned comparator",1500,36,1500,260,1216,24,0,13,693,0,68,0,0,0
+V1 all stored contrasts,"MNIST and Fashion-MNIST, untuned comparator",4500,108,4500,2934,1527,39,0,2031,777,264,52,264,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"real labels, tuned, matched or best classical comparator, pure quantum kernel",2483,107,2321,599,1824,28,32,35,860,3,160,2,25,20
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"real labels, tuned, matched or best classical comparator, hybrid kernel",744,108,714,396,348,0,0,92,58,37,26,10,15,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"planted-signal controls, tuned or matched classical comparator",180,10,180,159,21,0,0,91,0,79,0,75,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"MNIST and Fashion-MNIST, tuned comparator",1500,36,1500,260,1216,24,0,13,693,0,68,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"MNIST and Fashion-MNIST, untuned comparator",4500,108,4500,2934,1527,39,0,2031,777,264,52,264,0,0
+V3 additionally without the experiments on the earlier embedding files,"real labels, tuned, matched or best classical comparator, pure quantum kernel",2438,104,2276,579,1799,28,32,34,858,3,160,2,25,20
+V3 additionally without the experiments on the earlier embedding files,"real labels, tuned, matched or best classical comparator, hybrid kernel",744,108,714,396,348,0,0,92,58,37,26,10,15,0
+V3 additionally without the experiments on the earlier embedding files,"planted-signal controls, tuned or matched classical comparator",180,10,180,159,21,0,0,91,0,79,0,75,0,0
+V3 additionally without the experiments on the earlier embedding files,"MNIST and Fashion-MNIST, tuned comparator",1500,36,1500,260,1216,24,0,13,693,0,68,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"MNIST and Fashion-MNIST, untuned comparator",4500,108,4500,2934,1527,39,0,2031,777,264,52,264,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"real labels, tuned, matched or best classical comparator, pure quantum kernel",2468,107,2306,596,1812,28,32,35,859,3,160,2,25,20
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"real labels, tuned, matched or best classical comparator, hybrid kernel",744,108,714,396,348,0,0,92,58,37,26,10,15,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"planted-signal controls, tuned or matched classical comparator",180,10,180,159,21,0,0,91,0,79,0,75,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"MNIST and Fashion-MNIST, tuned comparator",1500,36,1500,260,1216,24,0,13,693,0,68,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"MNIST and Fashion-MNIST, untuned comparator",4500,108,4500,2934,1527,39,0,2031,777,264,52,264,0,0

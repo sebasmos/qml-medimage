@@ -1,0 +1,16 @@
+{
+  "n_geometry_units": 330,
+  "n_effrank_v2_units": 50,
+  "s20_max_g_rbf_to_q_to": 1.4976449695194247,
+  "s20_max_g_rbf_to_q_t": 1.4983216400016173,
+  "g18_max_g_rbf_to_q_to": 1.4771277388130752,
+  "max_abs_cell_diff_g01": 0.006547141218689934,
+  "max_abs_seed_diff_g01": 0.03614224634543439,
+  "max_abs_cell_diff_effrank": 6.16280991568334,
+  "total_test_rows_outside_range": 399,
+  "max_abs_test_angle": 1.2136800289154053,
+  "n_verdicts_checked": 8,
+  "n_changed": 0,
+  "overall_status": "SAME",
+  "changed_items": []
+}

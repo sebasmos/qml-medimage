@@ -1,0 +1,51 @@
+2026-11-25T18:58:46-05:00 | 30532131 | rd_smoke.sbatch | mit_quicktest | commit=305430ff | Step 2 smoke (bands double-run + scale single-run, excl=node2417,node4303)
+2026-11-25T19:03:20-05:00 | 30532748 | rd_smoke.sbatch | mit_quicktest | commit=305430ff+tmpfix | Step 2 smoke retry using node-local /tmp clean export
+2026-11-25T19:05:39-05:00 | 30533010 | rd_smoke.sbatch | mit_quicktest | commit=305430ff+provfix | Step 2 clean smoke verify (node-local /tmp + harness allowlist)
+2026-11-26T00:08:57Z | 30533413 | rd_array.sbatch(--array=0-19,cpus=8) | mit_normal,mit_preemptable | commit=e06cfe05 | Wave1+IDP batch 0 (20 tasks, 24 orig_nodes excl)
+2026-11-26T00:08:57Z | 30533448 | rd_array.sbatch(--array=20-39,cpus=8) | mit_normal,mit_preemptable | commit=e06cfe05 | Wave1+IDP batch 1 (20 tasks, 24 orig_nodes excl)
+2026-11-26T00:08:57Z | 30533449 | rd_array.sbatch(--array=40-53,cpus=8) | mit_normal,mit_preemptable | commit=e06cfe05 | Wave1+IDP batch 2 (14 tasks, 22 orig_nodes excl)
+2026-11-26T00:08:57Z | 30533450 | rd_array.sbatch(--array=54-66,cpus=8) | mit_normal,mit_preemptable | commit=e06cfe05 | Wave1+IDP batch 3 (13 tasks, 24 orig_nodes excl)
+2026-11-26T00:08:57Z | 30533451 | rd_array.sbatch(--array=67-68,cpus=8) | mit_normal,mit_preemptable | commit=e06cfe05 | Wave1+IDP batch 4 (2 tasks, 3 orig_nodes excl)
+2026-11-26T00:08:57Z | 30533452 | rd_array.sbatch(--array=69-81,cpus=4) | mit_normal,mit_preemptable | commit=e06cfe05 | Wave1+IDP batch 5 (13 tasks, 23 orig_nodes excl)
+2026-11-26T00:08:57Z | 30533455 | rd_array.sbatch(--array=82,cpus=4) | mit_normal,mit_preemptable | commit=e06cfe05 | Wave1+IDP batch 6 (1 tasks, 2 orig_nodes excl)
+2026-11-26T00:08:57Z | 30533456 | rd_prov.sbatch(task=83) | mit_normal,mit_preemptable | commit=e06cfe05 | Wave1+IDP batch 7 (1 tasks, 1 orig_nodes excl)
+2026-11-26T00:12:39Z | 30533813 | rd_array.sbatch(w2_extra --array=0-33,cpus=8) | mit_normal,mit_preemptable | commit=e823a31b | Wave2 bands_disjoint_pool_extra batch 0 (34 tasks, 24 orig_nodes excl)
+2026-11-26T00:12:39Z | 30533814 | rd_array.sbatch(w2_extra --array=34-63,cpus=8) | mit_normal,mit_preemptable | commit=e823a31b | Wave2 bands_disjoint_pool_extra batch 1 (30 tasks, 24 orig_nodes excl)
+2026-11-26T00:12:39Z | 30533815 | rd_array.sbatch(w2_extra --array=64-74,cpus=8) | mit_normal,mit_preemptable | commit=e823a31b | Wave2 bands_disjoint_pool_extra batch 2 (11 tasks, 11 orig_nodes excl)
+2026-11-26T00:18:46Z | 30534479 | rd_array.sbatch(w1,--array=0-19,cpus=8) | mit_normal,mit_preemptable | commit=d0789e0d | w1 batch 0 (20 tasks, 24 orig_nodes excl)
+2026-11-26T00:18:46Z | 30534480 | rd_array.sbatch(w1,--array=20-39,cpus=8) | mit_normal,mit_preemptable | commit=d0789e0d | w1 batch 1 (20 tasks, 24 orig_nodes excl)
+2026-11-26T00:18:46Z | 30534481 | rd_array.sbatch(w1,--array=40-53,cpus=8) | mit_normal,mit_preemptable | commit=d0789e0d | w1 batch 2 (14 tasks, 22 orig_nodes excl)
+2026-11-26T00:18:46Z | 30534482 | rd_array.sbatch(w1,--array=54-66,cpus=8) | mit_normal,mit_preemptable | commit=d0789e0d | w1 batch 3 (13 tasks, 24 orig_nodes excl)
+2026-11-26T00:18:46Z | 30534483 | rd_array.sbatch(w1,--array=67-68,cpus=8) | mit_normal,mit_preemptable | commit=d0789e0d | w1 batch 4 (2 tasks, 3 orig_nodes excl)
+2026-11-26T00:18:46Z | 30534484 | rd_array.sbatch(w1,--array=69-81,cpus=4) | mit_normal,mit_preemptable | commit=d0789e0d | w1 batch 5 (13 tasks, 23 orig_nodes excl)
+2026-11-26T00:18:46Z | 30534523 | rd_array.sbatch(w1,--array=82,cpus=4) | mit_normal,mit_preemptable | commit=d0789e0d | w1 batch 6 (1 tasks, 2 orig_nodes excl)
+2026-11-26T00:18:46Z | 30534524 | rd_prov.sbatch(w1,task=83) | mit_normal,mit_preemptable | commit=d0789e0d | w1 batch 7 (1 tasks, 1 orig_nodes excl)
+2026-11-26T00:18:46Z | 30534525 | rd_array.sbatch(ex,--array=0-33,cpus=8) | mit_normal,mit_preemptable | commit=d0789e0d | ex batch 0 (34 tasks, 24 orig_nodes excl)
+2026-11-26T00:18:46Z | 30534526 | rd_array.sbatch(ex,--array=34-63,cpus=8) | mit_normal,mit_preemptable | commit=d0789e0d | ex batch 1 (30 tasks, 24 orig_nodes excl)
+2026-11-26T00:18:46Z | 30534527 | rd_array.sbatch(ex,--array=64-74,cpus=8) | mit_normal,mit_preemptable | commit=d0789e0d | ex batch 2 (11 tasks, 11 orig_nodes excl)
+2026-11-26T00:30:34Z | 30536053 | rd_array.sbatch(w2_extra --array=0-33,cpus=8) | mit_normal,mit_preemptable | commit=3e9430a3 | Wave2 extra batch 0 retry (34 tasks, 24 orig_nodes excl)
+2026-11-26T00:30:34Z | 30536054 | rd_array.sbatch(w2_extra --array=34-63,cpus=8) | mit_normal,mit_preemptable | commit=3e9430a3 | Wave2 extra batch 1 retry (30 tasks, 24 orig_nodes excl)
+2026-11-26T00:30:34Z | 30536055 | rd_array.sbatch(w2_extra --array=64-74,cpus=8) | mit_normal,mit_preemptable | commit=3e9430a3 | Wave2 extra batch 2 retry (11 tasks, 11 orig_nodes excl)
+2026-11-26T00:30:34Z | 30536056 | rd_array.sbatch(w1_retry --array=20,22,24,26,28,30,38,39,cpus=8) | mit_normal,mit_preemptable | commit=3e9430a3 | w1 batch 1 retry (8 tasks after torch.ops fix)
+2026-11-26T00:38:03Z | 30536994 | rd_array.sbatch(w1_retry2 --array=18,cpus=8) | mit_normal,mit_preemptable | commit=3e9430a3 | w1 batch 0 retry2 (1 tasks, paired same-node)
+2026-11-26T00:38:03Z | 30536997 | rd_array.sbatch(w1_retry2 --array=23,25,31,32,35,cpus=8) | mit_normal,mit_preemptable | commit=3e9430a3 | w1 batch 1 retry2 (5 tasks, paired same-node)
+2026-11-26T00:48:06Z | 30538249 | rd_array.sbatch(w1_retry3 --array=19,cpus=8) | mit_normal,mit_preemptable | commit=3e9430a3 | w1 batch 0 retry3 (1 tasks, paired same-node)
+2026-11-26T00:48:06Z | 30538250 | rd_array.sbatch(w1_retry3 --array=27,36,37,cpus=8) | mit_normal,mit_preemptable | commit=3e9430a3 | w1 batch 1 retry3 (3 tasks, paired same-node)
+2026-11-26T00:48:06Z | 30538251 | rd_prov.sbatch(w1_retry,task=83) | mit_normal,mit_preemptable | commit=3e9430a3 | clean paired retry for pool_provenance after torch.ops fix
+2026-11-26T00:48:06Z | 30538253 | rd_array.sbatch(ex_repair --array=24,cpus=8) | mit_normal,mit_preemptable | commit=3e9430a3 | re-pair preempted extra unit train_only_vit-b32-timm_q9_k11 on same node
+2026-11-26T00:58:03Z | 30539181 | rd_array.sbatch(w1_retry4 --array=21,33,cpus=8) | mit_normal,mit_preemptable | commit=3e9430a3 | paired same-node retry for tasks 21,33
+2026-11-26T00:58:03Z | 30539184 | rd_array.sbatch(ex_retry --array=19,40,cpus=8) | mit_normal,mit_preemptable | commit=3e9430a3 | silent node2413 retry (19) + same-node repair (train_only_rad-dino_q12_k03)
+2026-11-26T01:15:31Z | 30541360 | rd_array.sbatch(w1_retry4 --array=19,cpus=8) | mit_normal,mit_preemptable | commit=3e9430a3 | paired same-node retry for preempted task 19
+2026-11-26T01:37:30Z | 30543963 | rd_array.sbatch(w1_last --array=34,cpus=8) | mit_quicktest | commit=3e9430a3 | final single unit C__original_20__rad-dino__q16__i00
+2026-11-26T01:52:22Z | 30546030 | rd_array.sbatch(fslqd_fix --array=77,cpus=4) | mit_quicktest | commit=7671e82e | rerun rad-dino_q256_brule_s17 after exact-filename cleanup fix
+2026-11-25T21:04:47-05:00 QRD_agg_12f 30547700 exclude=base+node2413
+2026-11-25T21:24:07-05:00 QRD_agg_12f_qt 30550298 partition=mit_quicktest exclude=base+node2413,node2020,node3310 (replaced silent node3310 job 30547700)
+2026-11-25T21:38:39.628786-05:00 QRD_fdp_b0 30551947 tasks=0-33 cpus=16 mem=48G time=03:00:00
+2026-11-25T21:38:39.737889-05:00 QRD_fdp_b1 30551948 tasks=34-61 cpus=16 mem=48G time=03:00:00
+2026-11-25T21:38:39.825547-05:00 QRD_fdp_b2 30551949 tasks=62-68 cpus=16 mem=48G time=03:00:00
+2026-11-25T21:38:39-05:00 QRD_r20_arm1 30551950 tasks=41,43,46,47 cpus=8 mem=32G time=02:00:00 (with qtq/qe6 read-only units symlinks)
+2026-11-25T22:25:45-05:00 QRD_fdp_r1 30556525 tasks=10,37,55,68 cpus=16 mem=48G time=03:00:00 (quota-spike + paired same-node retry)
+2026-11-25T22:46:50-05:00 QRD_fdp_t41 30558883 tasks=41 cpus=16 mem=48G time=03:00:00 (quota-spike paired retry)
+2026-11-26T00:09:50-05:00 QRD_fdp_t41b 30565045 tasks=41 cpus=16 mem=48G time=03:00:00 (replaced overloaded node2010 job 30558883)
+2026-11-26T01:04:49-05:00 QRD_agg_final_13f 30568724 partition=mit_quicktest cpus=4 mem=32G time=00:15:00 (all 13 folders, 879/879 unit-runs)
+2026-11-26T01:19:15-05:00 QRD_agg_13f 30569812 partition=mit_quicktest cpus=4 mem=32G time=00:15:00 (final 13-folder Step 4 aggregation, 879/879 unit-runs)

@@ -1,0 +1,1121 @@
+{
+ "folders": {
+  "2026-11_audit": {
+   "class": "v",
+   "reason": "audit of the earlier study: per-method mean scores (two tables with the mean of both sides and no paired difference, 6 and 55 cells) and reproduction checks",
+   "first_commit": "31 Oct 2026 03:52",
+   "first_table_commit": "31 Oct 2026 03:52",
+   "readers": [],
+   "duplicate_checks": []
+  },
+  "2026-11_balanced_qsvm": {
+   "class": "iii",
+   "reason": "holds contrasts that qualify and were not in the table",
+   "first_commit": "30 Oct 2026 21:27",
+   "first_table_commit": "30 Oct 2026 21:27",
+   "readers": [
+    "G3-04",
+    "G3-05",
+    "G3-06",
+    "G3-07",
+    "G3-08",
+    "G3-09",
+    "G3-10",
+    "G3-11",
+    "G3-12",
+    "G3-13",
+    "G3-14",
+    "G3-15",
+    "G3-16",
+    "G3-17"
+   ],
+   "duplicate_checks": []
+  },
+  "2026-11_bands_auc": {
+   "class": "iii",
+   "reason": "holds contrasts that qualify and were not in the table",
+   "first_commit": "12 Nov 2026 08:15",
+   "first_table_commit": "12 Nov 2026 08:25",
+   "readers": [
+    "G5-19",
+    "G5-20",
+    "G5-21"
+   ],
+   "duplicate_checks": [
+    "G5-D01",
+    "G5-D02",
+    "G5-D03",
+    "G5-D04",
+    "G5-D05"
+   ]
+  },
+  "2026-11_bands_holdout": {
+   "class": "iii",
+   "reason": "holds contrasts that qualify and were not in the table",
+   "first_commit": "11 Nov 2026 17:26",
+   "first_table_commit": "12 Nov 2026 03:25",
+   "readers": [
+    "G5-12",
+    "G5-15",
+    "G5-16",
+    "G5-17",
+    "G5-18"
+   ],
+   "duplicate_checks": []
+  },
+  "2026-11_bands_holm": {
+   "class": "iii",
+   "reason": "holds contrasts that qualify and were not in the table",
+   "first_commit": "11 Nov 2026 17:26",
+   "first_table_commit": "11 Nov 2026 17:26",
+   "readers": [
+    "G5-10",
+    "G5-11",
+    "G5-13",
+    "G5-14",
+    "G5-22",
+    "G5-23",
+    "G5-24",
+    "G5-25",
+    "G5-26",
+    "G5-27",
+    "G5-28",
+    "G5-29",
+    "G5-30",
+    "G5-31",
+    "G5-32",
+    "G5-33"
+   ],
+   "duplicate_checks": [
+    "G5-D06",
+    "G5-D07",
+    "G5-D08",
+    "G5-D09",
+    "G5-D10"
+   ]
+  },
+  "2026-11_bands_pool": {
+   "class": "iii",
+   "reason": "holds contrasts that qualify and were not in the table",
+   "first_commit": "11 Nov 2026 17:25",
+   "first_table_commit": "11 Nov 2026 18:27",
+   "readers": [
+    "G5-08",
+    "G5-09"
+   ],
+   "duplicate_checks": []
+  },
+  "2026-11_bands_tuned_quantum": {
+   "class": "iii",
+   "reason": "holds contrasts that qualify and were not in the table",
+   "first_commit": "12 Nov 2026 08:29",
+   "first_table_commit": "12 Nov 2026 10:16",
+   "readers": [
+    "G5-34",
+    "G5-35",
+    "G5-36",
+    "G5-37",
+    "G5-38",
+    "G5-39",
+    "G5-40",
+    "G5-41",
+    "G5-42",
+    "G5-43",
+    "G5-44",
+    "G5-45",
+    "G5-46",
+    "G5-47",
+    "G5-48"
+   ],
+   "duplicate_checks": [
+    "G5-D11",
+    "G5-D12",
+    "G5-D13"
+   ]
+  },
+  "2026-11_bands_tuned_quantum_widegrid": {
+   "class": "iii",
+   "reason": "holds contrasts that qualify and were not in the table",
+   "first_commit": "14 Nov 2026 13:57",
+   "first_table_commit": "15 Nov 2026 06:17",
+   "readers": [
+    "G5-49",
+    "G5-50",
+    "G5-51",
+    "G5-52",
+    "G5-53"
+   ],
+   "duplicate_checks": []
+  },
+  "2026-11_bands_two_repetition": {
+   "class": "iii",
+   "reason": "holds contrasts that qualify and were not in the table",
+   "first_commit": "15 Nov 2026 08:46",
+   "first_table_commit": "15 Nov 2026 10:30",
+   "readers": [
+    "G5-54",
+    "G5-55",
+    "G5-56",
+    "G5-57",
+    "G5-58",
+    "G5-59",
+    "G5-60",
+    "G5-61",
+    "G5-62",
+    "G5-63",
+    "G5-64",
+    "G5-65",
+    "G5-66",
+    "G5-67",
+    "G5-68",
+    "G5-69",
+    "G5-70",
+    "G5-71"
+   ],
+   "duplicate_checks": [
+    "G5-D14",
+    "G5-D15",
+    "G5-D16"
+   ]
+  },
+  "2026-11_bands_two_repetition_edges": {
+   "class": "vi",
+   "reason": "open run, read in stage 3",
+   "first_commit": "20 Nov 2026 11:25",
+   "first_table_commit": "20 Nov 2026 15:26",
+   "readers": [],
+   "duplicate_checks": []
+  },
+  "2026-11_bands_two_repetition_widegrid": {
+   "class": "ii",
+   "reason": "added in stage 1",
+   "first_commit": "20 Nov 2026 06:42",
+   "first_table_commit": "20 Nov 2026 07:33",
+   "readers": [],
+   "duplicate_checks": []
+  },
+  "2026-11_baselines": {
+   "class": "iii",
+   "reason": "holds contrasts that qualify and were not in the table",
+   "first_commit": "30 Oct 2026 17:24",
+   "first_table_commit": "30 Oct 2026 17:24",
+   "readers": [
+    "G3-01",
+    "G3-02",
+    "G3-03"
+   ],
+   "duplicate_checks": []
+  },
+  "2026-11_candidate_leads_new_data": {
+   "class": "vi",
+   "reason": "open run (run 17, candidate leads on new data), its replication readings are added by amendment 11",
+   "first_commit": "22 Nov 2026 10:16",
+   "first_table_commit": "",
+   "readers": [
+    "G11-01",
+    "G11-02"
+   ],
+   "duplicate_checks": [
+    "G11-D01",
+    "G11-D02"
+   ],
+   "released": "stage 4 (amendment 11)"
+  },
+  "2026-11_echo_new_splits": {
+   "class": "ii",
+   "reason": "added in stage 1",
+   "first_commit": "20 Nov 2026 07:26",
+   "first_table_commit": "20 Nov 2026 07:26",
+   "readers": [],
+   "duplicate_checks": []
+  },
+  "2026-11_effrank": {
+   "class": "v",
+   "reason": "effective rank and concentration of kernels; no classifier score",
+   "first_commit": "30 Oct 2026 17:24",
+   "first_table_commit": "30 Oct 2026 17:24",
+   "readers": [],
+   "duplicate_checks": []
+  },
+  "2026-11_effrank_v2": {
+   "class": "v",
+   "reason": "effective rank and concentration of kernels; no classifier score",
+   "first_commit": "10 Nov 2026 14:30",
+   "first_table_commit": "10 Nov 2026 14:30",
+   "readers": [],
+   "duplicate_checks": []
+  },
+  "2026-11_extract": {
+   "class": "i, with tables added",
+   "reason": "read by the stored census; further tables of the folder are read now",
+   "first_commit": "10 Nov 2026 14:30",
+   "first_table_commit": "10 Nov 2026 14:30",
+   "readers": [
+    "G1-05",
+    "G1-06"
+   ],
+   "duplicate_checks": []
+  },
+  "2026-11_favourable_regime": {
+   "class": "iii",
+   "reason": "holds contrasts that qualify and were not in the table",
+   "first_commit": "11 Nov 2026 17:32",
+   "first_table_commit": "11 Nov 2026 17:49",
+   "readers": [
+    "G6-01"
+   ],
+   "duplicate_checks": []
+  },
+  "2026-11_favourable_regime_comparators": {
+   "class": "iii",
+   "reason": "holds contrasts that qualify and were not in the table",
+   "first_commit": "15 Nov 2026 08:35",
+   "first_table_commit": "15 Nov 2026 13:15",
+   "readers": [
+    "G6-05",
+    "G6-06",
+    "G6-07",
+    "G6-08",
+    "G6-09"
+   ],
+   "duplicate_checks": []
+  },
+  "2026-11_favourable_regime_comparators_mlp": {
+   "class": "iii",
+   "reason": "holds contrasts that qualify and were not in the table",
+   "first_commit": "15 Nov 2026 13:43",
+   "first_table_commit": "15 Nov 2026 19:12",
+   "readers": [
+    "G6-10"
+   ],
+   "duplicate_checks": []
+  },
+  "2026-11_favourable_regime_comparators_mlp_ext": {
+   "class": "ii",
+   "reason": "added in stage 1",
+   "first_commit": "20 Nov 2026 08:29",
+   "first_table_commit": "20 Nov 2026 08:29",
+   "readers": [],
+   "duplicate_checks": []
+  },
+  "2026-11_favourable_regime_comparators_mlp_stage4_subset": {
+   "class": "iii",
+   "reason": "holds contrasts that qualify and were not in the table",
+   "first_commit": "20 Nov 2026 09:43",
+   "first_table_commit": "21 Nov 2026 02:45",
+   "readers": [
+    "G6-12"
+   ],
+   "duplicate_checks": []
+  },
+  "2026-11_favourable_regime_fresh_patients": {
+   "class": "iii",
+   "reason": "holds contrasts that qualify and were not in the table",
+   "first_commit": "20 Nov 2026 11:14",
+   "first_table_commit": "20 Nov 2026 11:14",
+   "readers": [
+    "G6-11"
+   ],
+   "duplicate_checks": []
+  },
+  "2026-11_favourable_regime_large_q": {
+   "class": "vi",
+   "reason": "open run, read in stage 3",
+   "first_commit": "20 Nov 2026 12:49",
+   "first_table_commit": "20 Nov 2026 14:56",
+   "readers": [
+    "G10-01",
+    "G10-02"
+   ],
+   "duplicate_checks": [
+    "G10-D01",
+    "G10-D02"
+   ],
+   "released": "stage 3c (amendment 10)"
+  },
+  "2026-11_favourable_regime_svm_converged": {
+   "class": "ii, with tables added",
+   "reason": "added in stage 1; further tables of the folder are read now",
+   "first_commit": "20 Nov 2026 06:49",
+   "first_table_commit": "20 Nov 2026 06:49",
+   "readers": [
+    "G6-13",
+    "G6-14",
+    "G6-15",
+    "G6-16",
+    "G6-17"
+   ],
+   "duplicate_checks": []
+  },
+  "2026-11_favourable_regime_widegrid": {
+   "class": "iii",
+   "reason": "holds contrasts that qualify and were not in the table",
+   "first_commit": "12 Nov 2026 08:23",
+   "first_table_commit": "12 Nov 2026 11:27",
+   "readers": [
+    "G6-02",
+    "G6-03"
+   ],
+   "duplicate_checks": []
+  },
+  "2026-11_favourable_regime_widegrid2": {
+   "class": "iii",
+   "reason": "holds contrasts that qualify and were not in the table",
+   "first_commit": "14 Nov 2026 14:05",
+   "first_table_commit": "14 Nov 2026 18:18",
+   "readers": [
+    "G6-04"
+   ],
+   "duplicate_checks": []
+  },
+  "2026-11_featuremap_screen": {
+   "class": "v",
+   "reason": "screen of feature maps: mean scores per model on CV folds, no paired difference (120 cells on the insurance label, 240 on synthetic labels)",
+   "first_commit": "30 Oct 2026 21:27",
+   "first_table_commit": "30 Oct 2026 21:27",
+   "readers": [],
+   "duplicate_checks": []
+  },
+  "2026-11_featuremap_screen_v2": {
+   "class": "v",
+   "reason": "screen of feature maps on the clean files: mean scores per model, no paired difference (120 and 240 cells)",
+   "first_commit": "10 Nov 2026 14:30",
+   "first_table_commit": "10 Nov 2026 14:30",
+   "readers": [],
+   "duplicate_checks": []
+  },
+  "2026-11_finite_shot": {
+   "class": "iii",
+   "reason": "holds contrasts that qualify and were not in the table",
+   "first_commit": "11 Nov 2026 17:24",
+   "first_table_commit": "12 Nov 2026 03:10",
+   "readers": [
+    "G5-02",
+    "G5-03",
+    "G5-04",
+    "G5-05"
+   ],
+   "duplicate_checks": []
+  },
+  "2026-11_finite_shot_large_q": {
+   "class": "ii",
+   "reason": "added in stage 1",
+   "first_commit": "20 Nov 2026 07:19",
+   "first_table_commit": "20 Nov 2026 08:18",
+   "readers": [],
+   "duplicate_checks": []
+  },
+  "2026-11_hybrid_selection_picks": {
+   "class": "v",
+   "reason": "source of facts, no contrast: which kernel the selecting and weighting arms of the hybrid study used in each fit, read from the part files without a refit (amendment 9, point 1); its table picks_by_row_all.csv resolves the flags of the census",
+   "first_commit": "21 Nov 2026 07:47",
+   "first_table_commit": "21 Nov 2026 08:00",
+   "readers": [],
+   "duplicate_checks": []
+  },
+  "2026-11_issues_55_56_57_exact": {
+   "class": "iii",
+   "reason": "holds contrasts that qualify and were not in the table",
+   "first_commit": "15 Nov 2026 08:10",
+   "first_table_commit": "15 Nov 2026 09:45",
+   "readers": [
+    "G7-04",
+    "G7-05",
+    "G7-06",
+    "G7-07",
+    "G7-08",
+    "G7-09",
+    "G7-10",
+    "G7-11",
+    "G7-12",
+    "G7-13",
+    "G7-14",
+    "G7-15",
+    "G7-16",
+    "G7-17"
+   ],
+   "duplicate_checks": []
+  },
+  "2026-11_kernel_geometry": {
+   "class": "v",
+   "reason": "kernel geometry and learning curves: mean scores per model, no paired difference (198 cells)",
+   "first_commit": "30 Oct 2026 21:27",
+   "first_table_commit": "30 Oct 2026 21:27",
+   "readers": [],
+   "duplicate_checks": []
+  },
+  "2026-11_kernel_geometry_v2": {
+   "class": "v",
+   "reason": "kernel geometry and learning curves on the clean files: mean scores per model, no paired difference (198 cells)",
+   "first_commit": "10 Nov 2026 14:30",
+   "first_table_commit": "10 Nov 2026 14:30",
+   "readers": [],
+   "duplicate_checks": []
+  },
+  "2026-11_lead_census": {
+   "class": "v",
+   "reason": "the stored census of 12 Nov 2026 (counts of the stored table)",
+   "first_commit": "12 Nov 2026 08:15",
+   "first_table_commit": "12 Nov 2026 08:25",
+   "readers": [],
+   "duplicate_checks": []
+  },
+  "2026-11_lead_census_all_runs": {
+   "class": "v",
+   "reason": "this census",
+   "first_commit": "21 Nov 2026 02:27",
+   "first_table_commit": "21 Nov 2026 02:55",
+   "readers": [],
+   "duplicate_checks": []
+  },
+  "2026-11_method_best_classical": {
+   "class": "i",
+   "reason": "read by the stored census; no further table qualifies",
+   "first_commit": "01 Nov 2026 00:26",
+   "first_table_commit": "01 Nov 2026 01:09",
+   "readers": [],
+   "duplicate_checks": []
+  },
+  "2026-11_method_chexpert_insurance": {
+   "class": "i",
+   "reason": "read by the stored census; no further table qualifies",
+   "first_commit": "01 Nov 2026 01:05",
+   "first_table_commit": "01 Nov 2026 01:43",
+   "readers": [],
+   "duplicate_checks": []
+  },
+  "2026-11_method_chexpert_labels": {
+   "class": "i, with tables added",
+   "reason": "read by the stored census; further tables of the folder are read now",
+   "first_commit": "31 Oct 2026 12:21",
+   "first_table_commit": "31 Oct 2026 13:18",
+   "readers": [
+    "G1-01",
+    "G1-02"
+   ],
+   "duplicate_checks": []
+  },
+  "2026-11_method_comorbidity_labels": {
+   "class": "i, with tables added",
+   "reason": "read by the stored census; further tables of the folder are read now",
+   "first_commit": "31 Oct 2026 15:37",
+   "first_table_commit": "31 Oct 2026 15:41",
+   "readers": [
+    "G1-03",
+    "G1-07",
+    "G1-08",
+    "G1-09",
+    "G1-10"
+   ],
+   "duplicate_checks": []
+  },
+  "2026-11_method_data_matched_entanglement": {
+   "class": "iii",
+   "reason": "holds contrasts that qualify and were not in the table",
+   "first_commit": "01 Nov 2026 00:29",
+   "first_table_commit": "01 Nov 2026 00:48",
+   "readers": [
+    "G4-01"
+   ],
+   "duplicate_checks": []
+  },
+  "2026-11_method_encoding_range": {
+   "class": "iii",
+   "reason": "holds contrasts that qualify and were not in the table",
+   "first_commit": "01 Nov 2026 00:29",
+   "first_table_commit": "01 Nov 2026 01:05",
+   "readers": [
+    "G4-02",
+    "G4-03",
+    "G4-04",
+    "G4-05",
+    "G4-06",
+    "G4-07",
+    "G4-08",
+    "G4-09",
+    "G4-27",
+    "G4-28",
+    "G4-29",
+    "G4-30",
+    "G4-31",
+    "G4-32",
+    "G4-33",
+    "G4-34",
+    "G4-35",
+    "G4-36",
+    "G4-37",
+    "G4-38",
+    "G4-39",
+    "G4-40",
+    "G4-41",
+    "G4-42",
+    "G4-43",
+    "G4-44"
+   ],
+   "duplicate_checks": []
+  },
+  "2026-11_method_equivalence": {
+   "class": "iii",
+   "reason": "holds contrasts that qualify and were not in the table",
+   "first_commit": "01 Nov 2026 03:17",
+   "first_table_commit": "01 Nov 2026 03:18",
+   "readers": [
+    "G4-10"
+   ],
+   "duplicate_checks": [
+    "G4-D1",
+    "G4-D2",
+    "G4-D3",
+    "G4-D4",
+    "G4-D5",
+    "G4-D6",
+    "G4-D7",
+    "G4-D8",
+    "G4-D9",
+    "G4-D10",
+    "G4-D12",
+    "G4-D13",
+    "G4-D14",
+    "G4-D15",
+    "G4-D16",
+    "G4-D17"
+   ]
+  },
+  "2026-11_method_geometry_guided": {
+   "class": "iii",
+   "reason": "holds contrasts that qualify and were not in the table",
+   "first_commit": "31 Oct 2026 12:16",
+   "first_table_commit": "31 Oct 2026 12:16",
+   "readers": [
+    "G4-12"
+   ],
+   "duplicate_checks": []
+  },
+  "2026-11_method_hybrid_kernels_pqk": {
+   "class": "i, with tables added",
+   "reason": "read by the stored census; further tables of the folder are read now",
+   "first_commit": "02 Nov 2026 07:13",
+   "first_table_commit": "02 Nov 2026 10:37",
+   "readers": [
+    "G2-01",
+    "G2-02",
+    "G2-03",
+    "G2-04",
+    "G2-05",
+    "G2-06",
+    "G2-07",
+    "G2-08",
+    "G2-09",
+    "G2-10",
+    "G2-11",
+    "G2-12",
+    "G2-13",
+    "G2-14",
+    "G2-15",
+    "G2-16",
+    "G2-17",
+    "G2-18",
+    "G2-19",
+    "G2-20",
+    "G2-21",
+    "G2-22",
+    "G2-23",
+    "G2-24",
+    "G2-25",
+    "G2-26",
+    "G2-27",
+    "G2-28",
+    "G2-29",
+    "G2-30",
+    "G2-31",
+    "G2-32",
+    "G2-33",
+    "G2-34",
+    "G2-35",
+    "G2-36",
+    "G2-37",
+    "G2-38",
+    "G2-39",
+    "G2-40",
+    "G2-41",
+    "G2-42",
+    "G2-43",
+    "G2-44",
+    "G2-45",
+    "G2-46",
+    "G2-47"
+   ],
+   "duplicate_checks": [
+    "G2-D1",
+    "G2-D2",
+    "G2-D3",
+    "G2-D4",
+    "G2-D5",
+    "G2-D6",
+    "G2-D7",
+    "G2-D8",
+    "G2-D9",
+    "G2-D10",
+    "G2-D11",
+    "G2-D12",
+    "G2-D13",
+    "G2-D14",
+    "G2-D15"
+   ]
+  },
+  "2026-11_method_interpretability": {
+   "class": "iii",
+   "reason": "holds contrasts that qualify and were not in the table",
+   "first_commit": "09 Nov 2026 17:02",
+   "first_table_commit": "09 Nov 2026 22:06",
+   "readers": [
+    "G4-13"
+   ],
+   "duplicate_checks": []
+  },
+  "2026-11_method_larger_n": {
+   "class": "i, with tables added",
+   "reason": "read by the stored census; further tables of the folder are read now",
+   "first_commit": "31 Oct 2026 15:42",
+   "first_table_commit": "01 Nov 2026 06:47",
+   "readers": [
+    "G2-48",
+    "G2-49",
+    "G2-50",
+    "G2-51",
+    "G2-52",
+    "G2-53",
+    "G2-54",
+    "G2-55",
+    "G2-56",
+    "G2-57",
+    "G2-58",
+    "G2-59",
+    "G2-60",
+    "G2-61",
+    "G2-62",
+    "G2-63",
+    "G2-64",
+    "G2-65",
+    "G2-66",
+    "G2-67",
+    "G2-68",
+    "G2-69",
+    "G2-70",
+    "G2-71",
+    "G2-72",
+    "G2-73"
+   ],
+   "duplicate_checks": [
+    "G2-D18",
+    "G2-D19",
+    "G2-D20",
+    "G2-D21",
+    "G2-D22",
+    "G2-D23",
+    "G2-D24",
+    "G2-D25",
+    "G2-D26",
+    "G2-D27",
+    "G2-D28",
+    "G2-D29"
+   ]
+  },
+  "2026-11_method_mnist_fmnist": {
+   "class": "i",
+   "reason": "read by the stored census; no further table qualifies",
+   "first_commit": "01 Nov 2026 02:36",
+   "first_table_commit": "01 Nov 2026 03:00",
+   "readers": [],
+   "duplicate_checks": []
+  },
+  "2026-11_method_mpi_scaling": {
+   "class": "v",
+   "reason": "simulator timing and memory",
+   "first_commit": "10 Nov 2026 14:30",
+   "first_table_commit": "10 Nov 2026 14:30",
+   "readers": [],
+   "duplicate_checks": []
+  },
+  "2026-11_method_pooled_edge": {
+   "class": "iv",
+   "reason": "tests pooled over q on the cells of 2026-11_rerun_v2/comparison.csv; its regenerated copy is identical (duplicate check)",
+   "first_commit": "01 Nov 2026 00:32",
+   "first_table_commit": "01 Nov 2026 00:33",
+   "readers": [],
+   "duplicate_checks": [
+    "G4-D11"
+   ]
+  },
+  "2026-11_method_q2sar_replication": {
+   "class": "iii",
+   "reason": "holds contrasts that qualify and were not in the table",
+   "first_commit": "02 Nov 2026 17:44",
+   "first_table_commit": "02 Nov 2026 17:44",
+   "readers": [
+    "G4-14",
+    "G4-15",
+    "G4-16",
+    "G4-17"
+   ],
+   "duplicate_checks": []
+  },
+  "2026-11_method_reopen_dead_ends": {
+   "class": "iii",
+   "reason": "holds contrasts that qualify and were not in the table",
+   "first_commit": "31 Oct 2026 16:12",
+   "first_table_commit": "31 Oct 2026 16:12",
+   "readers": [
+    "G4-18",
+    "G4-19",
+    "G4-20",
+    "G4-21"
+   ],
+   "duplicate_checks": []
+  },
+  "2026-11_method_stacking_diversity": {
+   "class": "iii",
+   "reason": "holds contrasts that qualify and were not in the table",
+   "first_commit": "31 Oct 2026 15:37",
+   "first_table_commit": "31 Oct 2026 16:02",
+   "readers": [
+    "G4-22"
+   ],
+   "duplicate_checks": []
+  },
+  "2026-11_method_subgroup_behaviour": {
+   "class": "iii",
+   "reason": "holds contrasts that qualify and were not in the table",
+   "first_commit": "31 Oct 2026 15:38",
+   "first_table_commit": "31 Oct 2026 16:02",
+   "readers": [
+    "G4-23"
+   ],
+   "duplicate_checks": []
+  },
+  "2026-11_method_trained_kernel": {
+   "class": "iii",
+   "reason": "holds contrasts that qualify and were not in the table",
+   "first_commit": "31 Oct 2026 11:52",
+   "first_table_commit": "31 Oct 2026 11:52",
+   "readers": [
+    "G4-24",
+    "G4-25",
+    "G4-26"
+   ],
+   "duplicate_checks": []
+  },
+  "2026-11_method_uci_datasets": {
+   "class": "i",
+   "reason": "read by the stored census; no further table qualifies",
+   "first_commit": "01 Nov 2026 00:32",
+   "first_table_commit": "01 Nov 2026 00:44",
+   "readers": [],
+   "duplicate_checks": []
+  },
+  "2026-11_multigpu_h200_same_node": {
+   "class": "v",
+   "reason": "simulator timing on several GPUs",
+   "first_commit": "14 Nov 2026 05:50",
+   "first_table_commit": "14 Nov 2026 06:00",
+   "readers": [],
+   "duplicate_checks": []
+  },
+  "2026-11_multigpu_l40s_same_node": {
+   "class": "v",
+   "reason": "simulator timing on several GPUs",
+   "first_commit": "14 Nov 2026 13:57",
+   "first_table_commit": "14 Nov 2026 14:11",
+   "readers": [],
+   "duplicate_checks": []
+  },
+  "2026-11_noise": {
+   "class": "iii",
+   "reason": "holds contrasts that qualify and were not in the table",
+   "first_commit": "30 Oct 2026 17:24",
+   "first_table_commit": "30 Oct 2026 21:27",
+   "readers": [
+    "G3-18",
+    "G3-19",
+    "G3-20"
+   ],
+   "duplicate_checks": []
+  },
+  "2026-11_noise_v2": {
+   "class": "iii",
+   "reason": "holds contrasts that qualify and were not in the table",
+   "first_commit": "10 Nov 2026 14:30",
+   "first_table_commit": "10 Nov 2026 14:30",
+   "readers": [
+    "G3-21",
+    "G3-22",
+    "G3-23"
+   ],
+   "duplicate_checks": []
+  },
+  "2026-11_noise_v3": {
+   "class": "iii",
+   "reason": "holds contrasts that qualify and were not in the table",
+   "first_commit": "14 Nov 2026 05:55",
+   "first_table_commit": "14 Nov 2026 07:13",
+   "readers": [
+    "G5-06",
+    "G5-07"
+   ],
+   "duplicate_checks": []
+  },
+  "2026-11_noise_v3_all_rows": {
+   "class": "ii",
+   "reason": "added in stage 1",
+   "first_commit": "20 Nov 2026 07:31",
+   "first_table_commit": "20 Nov 2026 11:06",
+   "readers": [],
+   "duplicate_checks": []
+  },
+  "2026-11_pooling": {
+   "class": "iv",
+   "reason": "tests pooled over q and cells on the fits of 2026-11_rerun_v2/comparison.csv and related stored files; no cell-level row of its own",
+   "first_commit": "11 Nov 2026 17:23",
+   "first_table_commit": "12 Nov 2026 03:28",
+   "readers": [],
+   "duplicate_checks": []
+  },
+  "2026-11_pos_p1_reservoir": {
+   "class": "v",
+   "reason": "reservoir features with a logistic read-out: no classifier uses a quantum kernel",
+   "first_commit": "14 Nov 2026 20:30",
+   "first_table_commit": "14 Nov 2026 21:09",
+   "readers": [],
+   "duplicate_checks": []
+  },
+  "2026-11_pos_p2_covariant": {
+   "class": "iii",
+   "reason": "holds contrasts that qualify and were not in the table",
+   "first_commit": "14 Nov 2026 20:40",
+   "first_table_commit": "14 Nov 2026 21:12",
+   "readers": [
+    "G7-18",
+    "G7-19",
+    "G7-20"
+   ],
+   "duplicate_checks": []
+  },
+  "2026-11_pos_p3_residual": {
+   "class": "iii",
+   "reason": "holds contrasts that qualify and were not in the table",
+   "first_commit": "14 Nov 2026 20:56",
+   "first_table_commit": "14 Nov 2026 21:45",
+   "readers": [
+    "G7-21",
+    "G7-22",
+    "G7-23"
+   ],
+   "duplicate_checks": []
+  },
+  "2026-11_pos_p4_bottleneck": {
+   "class": "iii",
+   "reason": "holds contrasts that qualify and were not in the table",
+   "first_commit": "14 Nov 2026 21:19",
+   "first_table_commit": "14 Nov 2026 22:00",
+   "readers": [
+    "G7-24",
+    "G7-25"
+   ],
+   "duplicate_checks": []
+  },
+  "2026-11_pos_p5_density": {
+   "class": "iii",
+   "reason": "holds contrasts that qualify and were not in the table",
+   "first_commit": "14 Nov 2026 21:59",
+   "first_table_commit": "14 Nov 2026 22:36",
+   "readers": [
+    "G7-26"
+   ],
+   "duplicate_checks": []
+  },
+  "2026-11_pos_p6_noise_model": {
+   "class": "iii",
+   "reason": "holds contrasts that qualify and were not in the table",
+   "first_commit": "14 Nov 2026 22:58",
+   "first_table_commit": "14 Nov 2026 22:58",
+   "readers": [
+    "G7-27",
+    "G7-28",
+    "G7-29",
+    "G7-30"
+   ],
+   "duplicate_checks": []
+  },
+  "2026-11_proposition_check": {
+   "class": "v",
+   "reason": "numerical check of a kernel approximation; no classifier",
+   "first_commit": "14 Nov 2026 14:05",
+   "first_table_commit": "15 Nov 2026 07:17",
+   "readers": [],
+   "duplicate_checks": []
+  },
+  "2026-11_rerun_v2": {
+   "class": "i",
+   "reason": "read by the stored census; no further table qualifies",
+   "first_commit": "31 Oct 2026 09:31",
+   "first_table_commit": "31 Oct 2026 09:31",
+   "readers": [],
+   "duplicate_checks": []
+  },
+  "2026-11_round8_followups": {
+   "class": "iii",
+   "reason": "holds contrasts that qualify and were not in the table",
+   "first_commit": "10 Nov 2026 14:34",
+   "first_table_commit": "10 Nov 2026 14:52",
+   "readers": [
+    "G2-74",
+    "G2-75",
+    "G2-76",
+    "G2-77",
+    "G2-78",
+    "G2-79",
+    "G2-80",
+    "G2-81",
+    "G2-82",
+    "G2-83"
+   ],
+   "duplicate_checks": [
+    "G2-D16",
+    "G2-D17",
+    "G2-D30",
+    "G2-D31",
+    "G2-D32"
+   ]
+  },
+  "2026-11_sanity": {
+   "class": "v",
+   "reason": "working folder on the cluster with no tracked file",
+   "first_commit": "",
+   "first_table_commit": "",
+   "readers": [],
+   "duplicate_checks": []
+  },
+  "2026-11_scale": {
+   "class": "v",
+   "reason": "first scale run: mean scores per model and qubit count, no paired difference (132 cells)",
+   "first_commit": "30 Oct 2026 21:27",
+   "first_table_commit": "30 Oct 2026 21:27",
+   "readers": [],
+   "duplicate_checks": []
+  },
+  "2026-11_scale_gpu": {
+   "class": "v",
+   "reason": "GPU scale run: timing, and mean F1 per model with no paired difference (20 cells)",
+   "first_commit": "10 Nov 2026 14:30",
+   "first_table_commit": "10 Nov 2026 14:30",
+   "readers": [],
+   "duplicate_checks": []
+  },
+  "2026-11_scale_v2": {
+   "class": "v",
+   "reason": "second scale run: mean scores per model, no paired difference (42 cells)",
+   "first_commit": "10 Nov 2026 14:30",
+   "first_table_commit": "10 Nov 2026 14:30",
+   "readers": [],
+   "duplicate_checks": []
+  },
+  "2026-11_scale_v3": {
+   "class": "iii",
+   "reason": "holds contrasts that qualify and were not in the table",
+   "first_commit": "11 Nov 2026 17:30",
+   "first_table_commit": "12 Nov 2026 03:33",
+   "readers": [
+    "G5-01"
+   ],
+   "duplicate_checks": []
+  },
+  "2026-11_scale_v3_cpu_check": {
+   "class": "ii",
+   "reason": "added in stage 1",
+   "first_commit": "20 Nov 2026 08:57",
+   "first_table_commit": "20 Nov 2026 08:57",
+   "readers": [],
+   "duplicate_checks": []
+  },
+  "2026-11_scale_v3_seeds10to19": {
+   "class": "ii",
+   "reason": "added in stage 1",
+   "first_commit": "20 Nov 2026 06:21",
+   "first_table_commit": "20 Nov 2026 06:47",
+   "readers": [],
+   "duplicate_checks": []
+  },
+  "2026-11_scale_v3_widegrid": {
+   "class": "ii",
+   "reason": "added in stage 1",
+   "first_commit": "20 Nov 2026 08:37",
+   "first_table_commit": "20 Nov 2026 08:37",
+   "readers": [],
+   "duplicate_checks": []
+  },
+  "2026-11_tier3_labels": {
+   "class": "i",
+   "reason": "read by the stored census; no further table qualifies",
+   "first_commit": "30 Oct 2026 21:27",
+   "first_table_commit": "30 Oct 2026 21:27",
+   "readers": [],
+   "duplicate_checks": []
+  },
+  "2026-11_tier3_labels_v2": {
+   "class": "iii",
+   "reason": "holds contrasts that qualify and were not in the table",
+   "first_commit": "11 Nov 2026 17:21",
+   "first_table_commit": "12 Nov 2026 03:55",
+   "readers": [
+    "G1-04"
+   ],
+   "duplicate_checks": []
+  },
+  "2026-11_trained_circuit_t07c": {
+   "class": "iii",
+   "reason": "holds contrasts that qualify and were not in the table",
+   "first_commit": "11 Nov 2026 17:24",
+   "first_table_commit": "12 Nov 2026 04:24",
+   "readers": [
+    "G7-01"
+   ],
+   "duplicate_checks": []
+  },
+  "2026-11_trained_circuit_t07d": {
+   "class": "iii",
+   "reason": "holds contrasts that qualify and were not in the table",
+   "first_commit": "14 Nov 2026 14:04",
+   "first_table_commit": "15 Nov 2026 06:16",
+   "readers": [
+    "G7-02",
+    "G7-03"
+   ],
+   "duplicate_checks": []
+  },
+  "2026-11_two_repetition_finding_labels": {
+   "class": "ii",
+   "reason": "added in stage 1",
+   "first_commit": "20 Nov 2026 06:42",
+   "first_table_commit": "20 Nov 2026 07:33",
+   "readers": [],
+   "duplicate_checks": []
+  },
+  "2026-11_two_repetition_finding_labels_widegrid": {
+   "class": "vi",
+   "reason": "open run, read in stage 3",
+   "first_commit": "20 Nov 2026 11:25",
+   "first_table_commit": "20 Nov 2026 15:26",
+   "readers": [],
+   "duplicate_checks": []
+  },
+  "tools": {
+   "class": "v",
+   "reason": "scripts of the results tree",
+   "first_commit": "11 Nov 2026 17:30",
+   "first_table_commit": "",
+   "readers": [],
+   "duplicate_checks": []
+  }
+ },
+ "loose_files": "the files directly under results/ (2026-11_consolidation_check*, 2026-11_delta_vs_v1.py, 2026-11_README.md, ENVIRONMENT_*.txt, INDEX.md, PATHS_NOTE.md) hold no contrast"
+}

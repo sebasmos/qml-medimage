@@ -1,0 +1,2 @@
+{"tag": "a100_q128_n200_g1", "q": 128, "n": 200, "pairs": 19900, "ranks": 1, "host": "node1927", "gpu": "NVIDIA A100-SXM4-80GB", "exp_s": 0.177, "operand_s": 92.714, "path_s": 1.495, "contract_s": 243.621, "gather_s": 0.007, "total_s": 338.014, "per_rank_pairs": [19900]}
+{"tag": "a100_q128_n200_g2", "q": 128, "n": 200, "pairs": 19900, "ranks": 2, "host": "node3903", "gpu": "NVIDIA A100 80GB PCIe", "exp_s": 0.18, "operand_s": 51.541, "path_s": 2.295, "contract_s": 122.908, "gather_s": 2.28, "total_s": 176.925, "per_rank_pairs": [9950, 9950]}

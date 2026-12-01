@@ -1,0 +1,786 @@
+{
+ "about": "Which set of fits feeds which source file and protocol of the census (amendment 7, point 1), and the arms that are not at risk. Written by the auditors with lca_selection_G2.py and lca_selection_G4.py from the tracked tables and part files.",
+ "sources": [
+  {
+   "group": "G2",
+   "source_file": "2026-11_method_hybrid_kernels_pqk/b_contrasts.csv",
+   "protocol_starts_with": "",
+   "fit_set": "parts_b main label (weights_per_seed.csv) for HB_alignf, HB_cka_select, HB_cv_select; parts_b main label (not in weights_per_seed.csv) for HB_avg, HB_cvgrid and the H7 arms",
+   "how": "aggregate_b.py:12, 91-110 builds the table from parts_b (insurance, no planting, full training size).",
+   "cell_to_q": "regime=q 4-12 pools q 4, 8, 12; regime=q 64-256 pools q 64, 128, 256; regime=q 4-256 pooled pools all six"
+  },
+  {
+   "group": "G2",
+   "source_file": "2026-11_method_hybrid_kernels_pqk/b_means.csv",
+   "protocol_starts_with": "follow-up B stored fits",
+   "fit_set": "parts_b main label (weights_per_seed.csv) for HB_alignf, HB_cka_select, HB_cv_select; parts_b main label (not in weights_per_seed.csv) for HB_avg, HB_cvgrid and the H7 arms",
+   "how": "aggregate_b.py:95-96 means per encoder, q and method over the same parts_b rows.",
+   "cell_to_q": "q<n> is q n"
+  },
+  {
+   "group": "G2",
+   "source_file": "2026-11_method_hybrid_kernels_pqk/m22b_cells.csv",
+   "protocol_starts_with": "follow-up B stored fits",
+   "fit_set": "parts_b main label (weights_per_seed.csv) for HB_alignf, HB_cka_select, HB_cv_select; parts_b main label (not in weights_per_seed.csv) for HB_avg, HB_cvgrid and the H7 arms",
+   "how": "aggregate_r4.py:149, 340-350 column old = cell means of parts_b.",
+   "cell_to_q": "q<n> is q n"
+  },
+  {
+   "group": "G2",
+   "source_file": "2026-11_method_hybrid_kernels_pqk/m22b_cells.csv",
+   "protocol_starts_with": "M22b full rerun",
+   "fit_set": "parts_m22b (MinMax fitted on training rows)",
+   "how": "aggregate_r4.py:354-364 column new from parts_m22b.",
+   "cell_to_q": "q<n> is q n"
+  },
+  {
+   "group": "G2",
+   "source_file": "2026-11_method_hybrid_kernels_pqk/d20_cells.csv",
+   "protocol_starts_with": "D20 tie-break first",
+   "fit_set": "parts_d20_first (tie-break first)",
+   "how": "aggregate_r4.py:375-401 column new, arm first.",
+   "cell_to_q": "q<n> is q n"
+  },
+  {
+   "group": "G2",
+   "source_file": "2026-11_method_hybrid_kernels_pqk/d20_cells.csv",
+   "protocol_starts_with": "D20 tie-break last",
+   "fit_set": "parts_d20_last (tie-break last)",
+   "how": "aggregate_r4.py:375-401 column new, arm last.",
+   "cell_to_q": "q<n> is q n"
+  },
+  {
+   "group": "G2",
+   "source_file": "2026-11_method_hybrid_kernels_pqk/c12_contrasts.csv",
+   "protocol_starts_with": "H1 control",
+   "fit_set": "parts_b main label (weights_per_seed.csv) for HB_alignf, HB_cka_select, HB_cv_select; parts_b main label (not in weights_per_seed.csv) for HB_avg, HB_cvgrid and the H7 arms",
+   "how": "aggregate_c12.py:50-52: the hybrid side is read from the stored parts_b (the classical sets are fitted new).",
+   "cell_to_q": "regime=q 4-12 pools q 4, 8, 12; regime=q 64-256 pools q 64, 128, 256; regime=q 4-256 pooled pools all six",
+   "cell_starts_with": "regime="
+  },
+  {
+   "group": "G2",
+   "source_file": "2026-11_method_hybrid_kernels_pqk/c12_contrasts.csv",
+   "protocol_starts_with": "H1 control",
+   "fit_set": "parts_b C2 (training subsample draw 0)",
+   "how": "aggregate_c12.py:50-52: hybrid side from parts_b, rows with a reduced training set, draw 0.",
+   "cell_to_q": "ntrain=<n> pools q 4 and 8",
+   "cell_starts_with": "ntrain="
+  },
+  {
+   "group": "G2",
+   "source_file": "2026-11_method_hybrid_kernels_pqk/c12_contrasts.csv",
+   "protocol_starts_with": "H1 control",
+   "fit_set": "parts_b C3 (finding labels, q 4 to 12)",
+   "how": "aggregate_c12.py:50-52: hybrid side from parts_b, rows of the finding labels.",
+   "cell_to_q": "label=<label> pools q 4, 8, 12",
+   "cell_starts_with": "label="
+  },
+  {
+   "group": "G2",
+   "source_file": "2026-11_method_hybrid_kernels_pqk/h2_contrasts.csv",
+   "protocol_starts_with": "H2 control",
+   "fit_set": "parts_b main label (weights_per_seed.csv) for HB_alignf, HB_cka_select, HB_cv_select; parts_b main label (not in weights_per_seed.csv) for HB_avg, HB_cvgrid and the H7 arms",
+   "how": "aggregate_h2.py:71-77: the hybrid side is read from the stored parts_b (the classical sets are fitted new).",
+   "cell_to_q": "regime=q 4-12 pools q 4, 8, 12; regime=q 64-256 pools q 64, 128, 256; regime=q 4-256 pooled pools all six",
+   "cell_starts_with": "regime="
+  },
+  {
+   "group": "G2",
+   "source_file": "2026-11_method_hybrid_kernels_pqk/h2_contrasts.csv",
+   "protocol_starts_with": "H2 control",
+   "fit_set": "parts_b C2 (training subsample draw 0)",
+   "how": "aggregate_h2.py:71-77: hybrid side from parts_b, rows with a reduced training set, draw 0.",
+   "cell_to_q": "ntrain=<n> pools q 4 and 8",
+   "cell_starts_with": "ntrain="
+  },
+  {
+   "group": "G2",
+   "source_file": "2026-11_method_hybrid_kernels_pqk/h2_contrasts.csv",
+   "protocol_starts_with": "H2 control",
+   "fit_set": "parts_b C3 (finding labels, q 4 to 12)",
+   "how": "aggregate_h2.py:71-77: hybrid side from parts_b, rows of the finding labels.",
+   "cell_to_q": "label=<label> pools q 4, 8, 12",
+   "cell_starts_with": "label="
+  },
+  {
+   "group": "G2",
+   "source_file": "2026-11_method_hybrid_kernels_pqk/xgb_contrasts.csv",
+   "protocol_starts_with": "XGB1",
+   "fit_set": "parts_b main label (weights_per_seed.csv)",
+   "how": "aggregate_xgb.py:62 pairs the XGBoost fits with the stored parts_b rows; the only set arm is HB_alignf.",
+   "cell_to_q": "regime=q 4-12 pools q 4, 8, 12; regime=q 64-256 pools q 64, 128, 256; regime=q 4-256 pooled pools all six"
+  },
+  {
+   "group": "G2",
+   "source_file": "2026-11_method_hybrid_kernels_pqk/xgb_means.csv",
+   "protocol_starts_with": "",
+   "fit_set": "parts_b main label (weights_per_seed.csv)",
+   "how": "aggregate_xgb.py:103-104 regime means of the same rows.",
+   "cell_to_q": "regime=q 4-12 pools q 4, 8, 12; regime=q 64-256 pools q 64, 128, 256; regime=q 4-256 pooled pools all six"
+  },
+  {
+   "group": "G2",
+   "source_file": "2026-11_method_hybrid_kernels_pqk/c13_intervals.csv",
+   "protocol_starts_with": "C13 table, stored parts_b fits",
+   "fit_set": "parts_b main label (weights_per_seed.csv)",
+   "how": "aggregate_r4.py:487-541 column t_mean_b from parts_b.",
+   "cell_to_q": "regime=q 4-12 pools q 4, 8, 12; regime=q 64-256 pools q 64, 128, 256; regime=q 4-256 pooled pools all six"
+  },
+  {
+   "group": "G2",
+   "source_file": "2026-11_method_hybrid_kernels_pqk/c13_intervals.csv",
+   "protocol_starts_with": "C13 scores-store rerun",
+   "fit_set": "parts_scores (code-identical rerun: C13, D20b, S18)",
+   "how": "aggregate_r4.py:487-541 column estimate_store from the scores store.",
+   "cell_to_q": "regime=q 4-12 pools q 4, 8, 12; regime=q 64-256 pools q 64, 128, 256; regime=q 4-256 pooled pools all six"
+  },
+  {
+   "group": "G2",
+   "source_file": "2026-11_method_hybrid_kernels_pqk/d20b_noise.csv",
+   "protocol_starts_with": "D20b",
+   "fit_set": "parts_scores (code-identical rerun: C13, D20b, S18)",
+   "how": "aggregate_r4b.py:149-156 column new.",
+   "cell_to_q": "regime=q 4-12 pools q 4, 8, 12; regime=q 64-256 pools q 64, 128, 256; regime=q 4-256 pooled pools all six"
+  },
+  {
+   "group": "G2",
+   "source_file": "2026-11_method_hybrid_kernels_pqk/s18_cells.csv",
+   "protocol_starts_with": "S18",
+   "fit_set": "parts_scores (code-identical rerun: C13, D20b, S18)",
+   "how": "aggregate_r4.py:590-609 means over the runs of a regime.",
+   "cell_to_q": "mean over q 4, 8, 12; mean over q 64, 128, 256"
+  },
+  {
+   "group": "G2",
+   "source_file": "2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv",
+   "protocol_starts_with": "",
+   "fit_set": "parts_b C2 (training subsample draw 0)",
+   "how": "aggregate_b.py:140-155.",
+   "cell_to_q": "ntrain=<n> pools q 4 and 8"
+  },
+  {
+   "group": "G2",
+   "source_file": "2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv",
+   "protocol_starts_with": "",
+   "fit_set": "parts_b C3 (finding labels, q 4 to 12)",
+   "how": "aggregate_b.py:160-171.",
+   "cell_to_q": "label=<label> pools q 4, 8, 12"
+  },
+  {
+   "group": "G2",
+   "source_file": "2026-11_method_hybrid_kernels_pqk/b02_contrasts.csv",
+   "protocol_starts_with": "",
+   "fit_set": "parts_b02 (finding labels, q 64 to 256)",
+   "how": "aggregate_b02.py:21, 60-78.",
+   "cell_to_q": "q64-256 pools q 64, 128, 256"
+  },
+  {
+   "group": "G2",
+   "source_file": "2026-11_method_hybrid_kernels_pqk/c1_contrasts.csv",
+   "protocol_starts_with": "",
+   "fit_set": "parts_b C1 (planted labels, q 4 to 12)",
+   "how": "aggregate_b.py:124-137.",
+   "cell_to_q": "planted=<p> flip=<f> pools q 4, 8, 12"
+  },
+  {
+   "group": "G2",
+   "source_file": "2026-11_method_hybrid_kernels_pqk/p1_contrasts.csv",
+   "protocol_starts_with": "P1",
+   "fit_set": "parts_p1 (planted labels, q 64 to 256)",
+   "how": "aggregate_neg.py:150-161.",
+   "cell_to_q": "pools q 64, 128, 256"
+  },
+  {
+   "group": "G2",
+   "source_file": "2026-11_method_hybrid_kernels_pqk/neg_contrasts.csv",
+   "protocol_starts_with": "N1",
+   "fit_set": "parts_neg (N1, labels permuted)",
+   "how": "aggregate_neg.py:82-119.",
+   "cell_to_q": "regime=q 4-12 pools q 4, 8, 12; regime=q 64-256 pools q 64, 128, 256; regime=q 4-256 pooled pools all six"
+  },
+  {
+   "group": "G2",
+   "source_file": "2026-11_method_hybrid_kernels_pqk/neg_methods.csv",
+   "protocol_starts_with": "N1",
+   "fit_set": "parts_neg (N1, labels permuted)",
+   "how": "aggregate_neg.py:87-95 means over all runs.",
+   "cell_to_q": "pools all six q and both encoders"
+  },
+  {
+   "group": "G2",
+   "source_file": "2026-11_method_hybrid_kernels_pqk/b01_cells.csv",
+   "protocol_starts_with": "B01",
+   "fit_set": "parts_b01 (public data, also the HB side of B01b)",
+   "how": "aggregate_b01.py:24, 78-99.",
+   "cell_to_q": "q<n> is q n"
+  },
+  {
+   "group": "G2",
+   "source_file": "2026-11_method_hybrid_kernels_pqk/b01b_cells.csv",
+   "protocol_starts_with": "",
+   "fit_set": "parts_b01 (public data, also the HB side of B01b)",
+   "how": "aggregate_b01b.py:59-92: HB side from the stored parts_b01 (fashion-mnist, q 64), classical sets C12 and C7m fitted new.",
+   "cell_to_q": "q64 is q 64"
+  },
+  {
+   "group": "G2",
+   "source_file": "2026-11_method_hybrid_kernels_pqk/ent_comparison.csv",
+   "protocol_starts_with": "C4",
+   "fit_set": "ent_all_results.csv (C4, seeds 0-19)",
+   "how": "run_entangling.py:249-289 aggregate over parts_ent, which ent_all_results.csv holds in full (line 254).",
+   "cell_to_q": "q<n> is q n; rows q = pooled pool q 64, 128, 256"
+  },
+  {
+   "group": "G2",
+   "source_file": "2026-11_method_hybrid_kernels_pqk/scale_comparison.csv",
+   "protocol_starts_with": "stage 2",
+   "fit_set": "parts_scale (stage 2), seeds 0-9",
+   "how": "run_scale.py aggregate (10 seeds at the time; scale_all_results.csv).",
+   "cell_to_q": "q<n> is q n"
+  },
+  {
+   "group": "G2",
+   "source_file": "2026-11_method_hybrid_kernels_pqk/comparison.csv",
+   "protocol_starts_with": "stage 1",
+   "fit_set": "parts (stage 1), seeds 0-9",
+   "how": "run.py:235-261 aggregate (10 seeds at the time; all_results.csv).",
+   "cell_to_q": "q<n> is q n"
+  },
+  {
+   "group": "G2",
+   "source_file": "2026-11_method_hybrid_kernels_pqk/samerule_stage1.csv",
+   "protocol_starts_with": "follow-up A same-rule/seeds 10-19",
+   "fit_set": "parts (stage 1), seeds 10-19",
+   "how": "analyze_samerule.py:9-38 reads parts/res_*.csv.",
+   "cell_to_q": "mean over q 4, 8, 12"
+  },
+  {
+   "group": "G2",
+   "source_file": "2026-11_method_hybrid_kernels_pqk/samerule_stage1.csv",
+   "protocol_starts_with": "follow-up A same-rule/all 20",
+   "fit_set": "parts (stage 1), seeds 0-19",
+   "how": "analyze_samerule.py:9-38.",
+   "cell_to_q": "mean over q 4, 8, 12"
+  },
+  {
+   "group": "G2",
+   "source_file": "2026-11_method_hybrid_kernels_pqk/confirmatory_tests.csv",
+   "protocol_starts_with": "follow-up A/confirmatory, seeds 10-19",
+   "fit_set": "parts (stage 1), seeds 10-19",
+   "how": "analyze_confirmatory.py:18, 56-61: stage1 candidates (H_cv_select, H_cka_weight; Q8_cv_select has no classical member) from parts/.",
+   "cell_to_q": "mean over q 4, 8, 12",
+   "cell_starts_with": "mean over q 4"
+  },
+  {
+   "group": "G2",
+   "source_file": "2026-11_method_hybrid_kernels_pqk/confirmatory_tests.csv",
+   "protocol_starts_with": "follow-up A/confirmatory, seeds 10-19",
+   "fit_set": "parts_scale (stage 2), seeds 10-19",
+   "how": "analyze_confirmatory.py:18, 56-61: stage2 candidates (H7_cv_select, H7_cka_select; pqk_rule_cv is one kernel) from parts_scale/.",
+   "cell_to_q": "mean over q 64, 128, 256",
+   "cell_starts_with": "mean over q 64"
+  },
+  {
+   "group": "G2",
+   "source_file": "2026-11_method_hybrid_kernels_pqk/confirmatory_tests.csv",
+   "protocol_starts_with": "follow-up A/exploratory, all 20 seeds",
+   "fit_set": "parts (stage 1), seeds 0-19",
+   "how": "analyze_confirmatory.py:18, 56-61: stage1 candidates (H_cv_select, H_cka_weight; Q8_cv_select has no classical member) from parts/.",
+   "cell_to_q": "mean over q 4, 8, 12",
+   "cell_starts_with": "mean over q 4"
+  },
+  {
+   "group": "G2",
+   "source_file": "2026-11_method_hybrid_kernels_pqk/confirmatory_tests.csv",
+   "protocol_starts_with": "follow-up A/exploratory, all 20 seeds",
+   "fit_set": "parts_scale (stage 2), seeds 0-19",
+   "how": "analyze_confirmatory.py:18, 56-61: stage2 candidates (H7_cv_select, H7_cka_select; pqk_rule_cv is one kernel) from parts_scale/.",
+   "cell_to_q": "mean over q 64, 128, 256",
+   "cell_starts_with": "mean over q 64"
+  },
+  {
+   "group": "G2",
+   "source_file": "2026-11_method_hybrid_kernels_pqk/x03_cells.csv",
+   "protocol_starts_with": "X03",
+   "fit_set": "parts_x03 (temporal split)",
+   "how": "aggregate_r4.py:408-432 column temporal.",
+   "cell_to_q": "q<n> is q n"
+  },
+  {
+   "group": "G2",
+   "source_file": "2026-11_method_hybrid_kernels_pqk/b33_contrasts.csv",
+   "protocol_starts_with": "B33",
+   "fit_set": "parts_b33 (SVC tolerance 1e-6, seeds 0 to 4)",
+   "how": "aggregate_b33.py:12-30 column tol1e6.",
+   "cell_to_q": "q<n> is q n"
+  },
+  {
+   "group": "G2",
+   "source_file": "2026-11_method_hybrid_kernels_pqk/l1_contrasts.csv",
+   "protocol_starts_with": "L1",
+   "fit_set": "parts_fixleak (L1, seeds 0 to 9)",
+   "how": "aggregate_neg.py:220 on (L1 block); the only set arm is HB_alignf.",
+   "cell_to_q": "q<n> is q n"
+  },
+  {
+   "group": "G2",
+   "source_file": "2026-11_method_hybrid_kernels_pqk/k09_cells.csv",
+   "protocol_starts_with": "K09",
+   "fit_set": "parts_k09 (K09)",
+   "how": "aggregate_r4.py:235-245; the only set arm is HB_alignf.",
+   "cell_to_q": "q64, q256; small(8,12) pools q 8 and 12"
+  },
+  {
+   "group": "G2",
+   "source_file": "2026-11_method_hybrid_kernels_pqk/l55_cells.csv",
+   "protocol_starts_with": "L55",
+   "fit_set": "parts_l55 (L55 learned weights)",
+   "how": "aggregate_r4.py:154-162: HB_mkl and H7_mkl are the methods HB_alignf and H7_alignf of parts_l55.",
+   "cell_to_q": "regime=q 4-12 pools q 4, 8, 12; q64 is q 64"
+  },
+  {
+   "group": "G2",
+   "source_file": "2026-11_method_hybrid_kernels_pqk/l56_cells.csv",
+   "protocol_starts_with": "L56 first run",
+   "fit_set": "parts_l56_pls (L56 first run) and parts_l56_lda (L56 first run)",
+   "how": "aggregate_r4.py:183-211; the only set arm is HB_alignf.",
+   "cell_to_q": "small(4,8,12) pools q 4, 8, 12; q64; q128"
+  },
+  {
+   "group": "G2",
+   "source_file": "2026-11_method_hybrid_kernels_pqk/l56b_cells.csv",
+   "protocol_starts_with": "arm ",
+   "fit_set": "parts_l56b_fair (L56b, L56c) and parts_l56b_null (L56b, L56c)",
+   "how": "aggregate_l56b.py:28, 91-99; the only set arm is HB_alignf.",
+   "cell_to_q": "small(4,8,12) pools q 4, 8, 12; q64; q128"
+  },
+  {
+   "group": "G2",
+   "source_file": "2026-11_method_hybrid_kernels_pqk/l56c_cells.csv",
+   "protocol_starts_with": "arm ",
+   "fit_set": "parts_l56c_rand (L56b, L56c), parts_l56c_pca (L56b, L56c); arm pls = parts_l56b_fair",
+   "how": "aggregate_l56c.py:22-24, 70-75; the only set arm is HB_alignf.",
+   "cell_to_q": "small(4,8,12) pools q 4, 8, 12; q64; q128"
+  },
+  {
+   "group": "G4",
+   "source_file": "2026-11_method_q2sar_replication/q2sar_summary.csv",
+   "protocol_starts_with": "",
+   "fit_set": "q2sar parts (q2sar_all_results.csv)",
+   "readers": [
+    "G4-15",
+    "G4-16",
+    "G4-17",
+    "G4-M49",
+    "G4-M50",
+    "G4-M51"
+   ],
+   "how": "run_q2sar.py:113-129 concatenates parts/res_*.csv into q2sar_all_results.csv and averages every method over the splits of one (mode, q, leak, angle).",
+   "cell_to_q": "cell \"q4 {mode}\" is q 4 and names the mode; the variant \"angle={angle} leak={leak}\" (also the tail of the protocol) names the rest; together they are the size text \"{mode} angle={angle} leak={leak}\" of output 1."
+  },
+  {
+   "group": "G4",
+   "source_file": "2026-11_method_q2sar_replication/fd_summary.csv",
+   "protocol_starts_with": "200 random stratified splits/q fixed at 4",
+   "fit_set": "q2sar follow-up parts (fd_all_results.csv)",
+   "readers": [
+    "G4-M40",
+    "G4-M41"
+   ],
+   "how": "run_followup_design.py:131-153 concatenates parts_fd/fd*_*.csv into fd_all_results.csv; column auc_q4 is the mean over the 200 splits at q = 4.",
+   "cell_to_q": "cell \"q4 {mode}\" is q 4; size text \"{mode} angle=pi leak=0\"."
+  },
+  {
+   "group": "G4",
+   "source_file": "2026-11_method_q2sar_replication/fd_summary.csv",
+   "protocol_starts_with": "200 random stratified splits/q picked per split and per model on the test score",
+   "fit_set": "q2sar follow-up parts (fd_all_results.csv)",
+   "readers": [
+    "G4-M43",
+    "G4-M44"
+   ],
+   "how": "run_followup_design.py:147-153: column auc_best_q_on_test takes, for every split, the largest test AUC over q = 4 to 13.",
+   "cell_to_q": "cell \"q picked per split on the test score among 4 to 13 ({mode})\" pools q 4 to 13: every row of output 1 with that mode and arm feeds it, and which q a split used is not stored."
+  },
+  {
+   "group": "G4",
+   "source_file": "2026-11_method_q2sar_replication/fd_summary.csv",
+   "protocol_starts_with": "200 random stratified splits/q picked per split and per model by 5-fold CV",
+   "fit_set": "q2sar follow-up parts (fd_all_results.csv)",
+   "readers": [
+    "G4-M46",
+    "G4-M47"
+   ],
+   "how": "run_followup_design.py:147-153: column auc_q_by_cv takes, for every split, the test AUC at the q with the largest CV AUC (column cv_auc of fd_all_results.csv).",
+   "cell_to_q": "cell \"q picked per split by cross-validation among 4 to 13 ({mode})\" pools q 4 to 13: every row of output 1 with that mode and arm feeds it; the picked q can be recomputed from cv_auc."
+  },
+  {
+   "group": "G4",
+   "source_file": "2026-11_method_geometry_guided/paired_stats.csv",
+   "protocol_starts_with": "seeds 0 to 9",
+   "fit_set": "geometry selection.csv",
+   "readers": [
+    "G4-12"
+   ],
+   "how": "run.py:225-246 turns the selected kernel of every (encoder, q, seed, rule) into one all_results.csv row; run.py:262-277 pairs the rule arms with the copied rerun_v2 rows.",
+   "cell_to_q": "cell \"q{q}\" is q; arm \"selected kernel (rule_A)\" is arm rule_A of output 1."
+  },
+  {
+   "group": "G4",
+   "source_file": "2026-11_method_geometry_guided/comparison.csv",
+   "protocol_starts_with": "seeds 0 to 9",
+   "fit_set": "geometry selection.csv (rule_A, rule_B, rule_C, oracle) and geometry all_results.csv (null_B, null_C, random_pick)",
+   "readers": [
+    "G4-M01 to G4-M21"
+   ],
+   "how": "run.py:262-267 writes the mean over seeds of every method of all_results.csv as one column per method.",
+   "cell_to_q": "cell \"q{q}\" is q; the stored-line readers G4-M22 to G4-M24 of this file read the untrained reference arm, which selects nothing."
+  },
+  {
+   "group": "G4",
+   "source_file": "2026-11_method_stacking_diversity/comparison.csv",
+   "protocol_starts_with": "seeds 0 to 9",
+   "fit_set": "stacking all_results.csv",
+   "readers": [
+    "G4-22"
+   ],
+   "how": "run.py:111-118 fits the meta-learner per seed and writes its metrics; run.py:144-151 pairs stack_q1 and stack_q025 with stack_cl over the seeds.",
+   "cell_to_q": "cell \"q{q}\" is q."
+  },
+  {
+   "group": "G4",
+   "source_file": "2026-11_method_reopen_dead_ends/comparison.csv",
+   "protocol_starts_with": "seeds 0 to 9",
+   "fit_set": "reopen all_results.csv",
+   "readers": [
+    "G4-18",
+    "G4-19"
+   ],
+   "how": "run.py:250-277 aggregates the per-seed rows of all_results.csv per (encoder, q, variant); only the variants projZ_cv and projZ_cv_old pick among kernels.",
+   "cell_to_q": "cell \"q{q}\" is q (variant text \"{q} PCA features\")."
+  }
+ ],
+ "not_at_risk_or_not_stored": [
+  {
+   "group": "G2",
+   "arms": [
+    "Q8_avg",
+    "Q8_cka_select",
+    "Q8_cka_weight",
+    "Q8_cv_select"
+   ],
+   "tables": [
+    "comparison.csv",
+    "samerule_stage1.csv",
+    "confirmatory_tests.csv"
+   ],
+   "reason": "the set Q8 holds eight fidelity kernels and no classical member (run.py:35, 173), so every pick and every weight is quantum"
+  },
+  {
+   "group": "G2",
+   "arms": [
+    "fid_cv",
+    "pqk_cv",
+    "pqk_bsp_cv",
+    "pqk_zz_cv",
+    "pqk_hwe_cv",
+    "pqk_b1_cv",
+    "pqk_rule_cv",
+    "fid_<circuit>_cv",
+    "pqk_<circuit>_*_cv",
+    "pqk_<circuit>_cvgrid",
+    "pqk1_*",
+    "pqk2_*",
+    "pqk3_cv",
+    "pqkR_cv",
+    "pqk_cv_ext"
+   ],
+   "tables": [
+    "b_contrasts.csv and every table built on parts_b",
+    "ent_comparison.csv",
+    "fam_comparison.csv",
+    "scale_comparison.csv",
+    "comparison.csv",
+    "p2_contrasts.csv",
+    "e1_contrasts.csv",
+    "e2_contrasts.csv",
+    "o08_cells.csv",
+    "o08b_cells.csv",
+    "w27_contrasts.csv"
+   ],
+   "reason": "single-kernel arms: the cross-validation chooses the angle scale and the gamma multiplier of ONE quantum kernel (run_b.py:246-248, 261-269); no classical kernel is among the candidates"
+  },
+  {
+   "group": "G2",
+   "arms": [
+    "fid_b1",
+    "fid_rule",
+    "fid_exp",
+    "fid_exp_rule",
+    "pqk_med",
+    "pqk_rule",
+    "pqk_g1",
+    "pqk_g4",
+    "qsvm",
+    "fidT",
+    "pqkT",
+    "fid_ard",
+    "pqk_ard",
+    "krr_fid_cv",
+    "krr_pqk_cv"
+   ],
+   "tables": [
+    "b_contrasts.csv",
+    "rm1_contrasts.csv",
+    "t07_cells.csv",
+    "l57_cells.csv",
+    "l57b_cells.csv",
+    "k09_cells.csv"
+   ],
+   "reason": "one quantum kernel, nothing selected among kernels of different kinds"
+  },
+  {
+   "group": "G2",
+   "arms": [
+    "every arm of fam_comparison.csv (fid_tfi*, pqk_tfi*)"
+   ],
+   "tables": [
+    "fam_comparison.csv"
+   ],
+   "reason": "the F1 Ising-chain run fits single quantum kernels only; fam_all_results.csv has no row of family set"
+  },
+  {
+   "group": "G2",
+   "arms": [
+    "HB_avg",
+    "H7_avg",
+    "H_avg",
+    "HE_avg",
+    "HEx_avg"
+   ],
+   "tables": [
+    "every table that reads them"
+   ],
+   "reason": "plain average: every member, quantum and classical, has the same positive weight in every fit by the rule (run.py:114-115); the quantum members carry 4/7, 8/11 or 6/9 of the weight"
+  },
+  {
+   "group": "G2",
+   "arms": [
+    "HB_cvgrid",
+    "H7_alignf",
+    "H7_cka_select",
+    "H7_cv_select (follow-up B)"
+   ],
+   "tables": [
+    "b_contrasts.csv",
+    "b_means.csv",
+    "h2_contrasts.csv",
+    "neg_contrasts.csv",
+    "c1_contrasts.csv"
+   ],
+   "reason": "not stored: aggregate_weights.py tabulates HB_alignf, HB_cka_select and HB_cv_select only, and parts_b is not tracked"
+  },
+  {
+   "group": "G2",
+   "arms": [
+    "HB_alignf",
+    "HB_cka_select",
+    "HB_cv_select",
+    "HB_mkl",
+    "H7_mkl outside the main table"
+   ],
+   "tables": [
+    "c2_contrasts.csv",
+    "c3_contrasts.csv",
+    "b02_contrasts.csv",
+    "c1_contrasts.csv",
+    "p1_contrasts.csv",
+    "neg_contrasts.csv",
+    "b01_cells.csv",
+    "b01b_cells.csv",
+    "x03_cells.csv",
+    "m22b_cells.csv (column new)",
+    "d20_cells.csv (column new)",
+    "b33_contrasts.csv",
+    "l1_contrasts.csv",
+    "c13_intervals.csv (estimate_store)",
+    "d20b_noise.csv",
+    "s18_cells.csv",
+    "k09_cells.csv",
+    "l55_cells.csv",
+    "l56_cells.csv",
+    "l56b_cells.csv",
+    "l56c_cells.csv"
+   ],
+   "reason": "not stored: the parts folders of these fits are not tracked and no tracked table holds their picks or weights; the rows are in selection_G2.csv with fits_not_stored = fits"
+  },
+  {
+   "group": "G2",
+   "arms": [
+    "C_*, C7_*, C7t_*, C7m_*, C9_*, C12_* and bar_cvsel"
+   ],
+   "tables": [
+    "all"
+   ],
+   "reason": "classical comparators, not arms: their sets hold classical kernels only"
+  },
+  {
+   "group": "G4",
+   "file": "2026-11_method_q2sar_replication/q2sar_summary.csv",
+   "arms": [
+    "Q8_avg",
+    "Q8_ckaw",
+    "Q8_cka",
+    "Q8_cvsel"
+   ],
+   "kind": "quantum members only",
+   "reason": "the set Q8 holds the 8 fidelity kernels and no classical kernel (run_q2sar.py:45); every pick and every weight is on a fidelity kernel (counted in output 1)."
+  },
+  {
+   "group": "G4",
+   "file": "2026-11_method_q2sar_replication/q2sar_summary.csv",
+   "arms": [
+    "H_avg"
+   ],
+   "kind": "plain average with quantum members",
+   "reason": "uniform average of 8 fidelity and 3 RBF kernels: the fidelity kernels carry 8/11 of the weight in every split."
+  },
+  {
+   "group": "G4",
+   "file": "2026-11_method_q2sar_replication/q2sar_summary.csv",
+   "arms": [
+    "k_RX_chain_r1",
+    "k_RX_chain_r2",
+    "k_RX_ring_r1",
+    "k_RY_chain_r1",
+    "k_RY_chain_r2",
+    "k_RY_ring_r1",
+    "k_HRZ_chain_r1",
+    "k_HRZ_ring_r2"
+   ],
+   "kind": "single kernel",
+   "reason": "one fixed fidelity kernel per arm, no pick."
+  },
+  {
+   "group": "G4",
+   "file": "2026-11_method_q2sar_replication/fd_summary.csv",
+   "arms": [
+    "zz",
+    "pqk",
+    "pqk2"
+   ],
+   "kind": "single kernel",
+   "reason": "one fixed quantum kernel per arm (ZZ fidelity, projected one-qubit, projected two-qubit)."
+  },
+  {
+   "group": "G4",
+   "file": "2026-11_method_q2sar_replication/fd_summary.csv",
+   "arms": [
+    "QMKL_avg",
+    "QMKL3_avg"
+   ],
+   "kind": "plain average with quantum members",
+   "reason": "uniform average: the quantum kernels carry 2/5 (QMKL) and 3/6 (QMKL3) of the weight in every split."
+  },
+  {
+   "group": "G4",
+   "file": "2026-11_method_q2sar_replication/fd_summary.csv",
+   "arms": [
+    "QMKL_cka",
+    "QMKL3_cka",
+    "QMKL_alignf",
+    "QMKL3_alignf"
+   ],
+   "kind": "not stored",
+   "reason": "not stored: neither the picked kernel nor the weights are written to a tracked file, and the sets hold 3 RBF kernels, so these arms ARE at risk and cannot be resolved from the mirror."
+  },
+  {
+   "group": "G4",
+   "file": "2026-11_method_geometry_guided/paired_stats.csv and comparison.csv",
+   "arms": [
+    "rule_A",
+    "rule_B",
+    "rule_C",
+    "oracle",
+    "null_B",
+    "null_C",
+    "random_pick"
+   ],
+   "kind": "quantum members only",
+   "reason": "the pool is 36 quantum kernels per seed (fidelity and projected), no classical kernel (kernel_scores.csv, column family); picks of the rules and of the oracle are in selection.csv, picks of the two permuted-label controls are not stored but are quantum by construction."
+  },
+  {
+   "group": "G4",
+   "file": "2026-11_method_stacking_diversity/comparison.csv",
+   "arms": [
+    "stack_q1",
+    "stack_q025"
+   ],
+   "kind": "not stored",
+   "reason": "not stored: the coefficients of the logistic stack are written to no tracked file; the stack weights four models, one of them a quantum kernel SVM."
+  },
+  {
+   "group": "G4",
+   "file": "2026-11_method_reopen_dead_ends/comparison.csv",
+   "arms": [
+    "projZ_cv",
+    "projZ_cv_old"
+   ],
+   "kind": "quantum members only",
+   "reason": "the pick is a bandwidth of one projected quantum kernel (column gamma of all_results.csv); no classical member."
+  },
+  {
+   "group": "G4",
+   "file": "2026-11_method_data_matched_entanglement/comparison.csv",
+   "arms": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "kind": "single kernel",
+   "reason": "one fidelity kernel per fit; G1 and G2 choose the entangling graph of a quantum circuit from training data, G3 is the per-seed mean score of 5 random-tree circuits; no classical member anywhere."
+  },
+  {
+   "group": "G4",
+   "file": "2026-11_method_encoding_range/comparison.csv",
+   "arms": [
+    "family means E3, E4, E6"
+   ],
+   "kind": "quantum members only",
+   "reason": "the family row is the per-seed mean score over the fidelity-kernel variants of the family; no classical member (the best-of-four pick of that table is on the classical side)."
+  },
+  {
+   "group": "G4",
+   "file": "2026-11_method_trained_kernel/comparison.csv",
+   "arms": [
+    "qsvm_trained"
+   ],
+   "kind": "single kernel",
+   "reason": "one trained fidelity kernel per seed; the only choice is the learning rate of the same circuit (column lr_selected of kernel_diagnostics.csv)."
+  },
+  {
+   "group": "G4",
+   "file": "2026-11_method_interpretability/contrasts.csv and auc_cells.csv",
+   "arms": [
+    "quantum",
+    "nocx",
+    "pqk_rbf"
+   ],
+   "kind": "single kernel",
+   "reason": "one quantum kernel per fit; only bandwidth and C are tuned inside one kernel family."
+  },
+  {
+   "group": "G4",
+   "file": "2026-11_method_equivalence/equivalence_by_cell.csv (set r1)",
+   "arms": [
+    "qsvm_bal",
+    "qsvm_bal_b0.25"
+   ],
+   "kind": "single kernel",
+   "reason": "fixed fidelity kernels; the best_cv and best_test picks of that table are on the classical side."
+  }
+ ]
+}

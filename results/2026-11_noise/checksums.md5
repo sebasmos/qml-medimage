@@ -1,0 +1,14 @@
+3549d913fb5b3db9a68ed73a43fb91c0  _original/noise_assemble.sbatch
+b0809986100c9781f33d903f1ef383c6  _original/noise_kernels.sbatch
+7e4f517f7f93fb905098a4eb7539e0f3  _original/noise_qsvm.py
+537d1017b739b4552a4da89b55d4c527  _original/noise_timing.sbatch
+6dab596927ce40b1503f44bb8fed3768  _original/noise_timing_gpu.sbatch
+5b0327d7341c4877bdd3400041a3142f  _original/submit_noise.sh
+05577525b7491009e6838b37c2690c06  noise_comparison.csv
+f3a1fb34c1d2beba4a2efdc9c4c3becc  noise_kernels_stats.csv
+67d85a044f8e1d1197a783250a4e3de4  noise_qsvm_all.csv
+82a54fb7bb4ca91a986dd3c47c205caa  parts_checksums.md5
+56ec845bf68df7ad12e39ed024e6c6cc  run.py
+ee85927ff3a2b21b7ea09c45bee47e1a  run_noise_assemble.sbatch
+767231286d4acba0e35ccee4e4ce1166  run_noise_kernels.sbatch
+e8eca89e74651a9f9cc339997ebafc53  run_noise_timing.sbatch

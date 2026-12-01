@@ -1,0 +1,5 @@
+cell_kind,group,arms,share_on_grid_edge,mean_capped_share
+clf,classical,66,0.3939393939393939,0.0
+clf,quantum,24,0.6666666666666666,0.0
+shift,classical,28,0.6428571428571429,
+shift,quantum,16,0.8125,

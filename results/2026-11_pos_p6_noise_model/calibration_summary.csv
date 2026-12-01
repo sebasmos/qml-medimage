@@ -1,0 +1,22 @@
+quantity,value
+backend_name,ibm_torino
+n_qubits,133
+two_qubit_gate,cz
+snapshot_last_update,2024-02-28T08:48:51-05:00
+source,qiskit_ibm_runtime-0.30.0-py3-none-any.whl:qiskit_ibm_runtime/fake_provider/backends/torino/props_torino.json
+qubits_flagged,0
+edges_total,150
+edges_flagged,0
+device_median_sx_error,0.00033401935298556717
+device_median_readout_error,0.019600000000000062
+device_median_two_qubit_error,0.004039219716472392
+device_median_T1,162.42097251936173
+device_median_T2,123.16586954381401
+line_qubits,0 1 2 3 4 5 6 7 8 9 10 11 12 18 31 30 29 28 27 17
+line_median_sx_error,0.0002761746331590431
+line_max_sx_error,0.004004392198776298
+line_median_readout_error,0.02365000000000006
+line_max_readout_error,0.07220000000000004
+line_median_two_qubit_error,0.005550809401863865
+line_max_two_qubit_error,0.02312820208183014
+line_mean_two_qubit_error,0.008695134626810224

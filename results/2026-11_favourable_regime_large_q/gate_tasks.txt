@@ -1,0 +1,16 @@
+flq_gate.py --gate exact --model medsiglip-448 --q 16 --full --cpu
+flq_gate.py --gate exact --model rad-dino --q 16 --full --cpu
+flq_gate.py --gate exact --model medsiglip-448 --q 20 --full --cpu
+flq_gate.py --gate exact --model rad-dino --q 20 --full --cpu
+flq_gate.py --gate exact --model medsiglip-448 --q 24 --cpu
+flq_gate.py --gate exact --model rad-dino --q 24 --cpu
+flq_gate.py --gate bond --model medsiglip-448 --q 28 --full --cpu
+flq_gate.py --gate bond --model rad-dino --q 28 --full --cpu
+flq_gate.py --gate bond --model medsiglip-448 --q 32 --full --cpu
+flq_gate.py --gate bond --model rad-dino --q 32 --full --cpu
+flq_gate.py --gate bond --model medsiglip-448 --q 16 --cpu
+flq_gate.py --gate bond --model rad-dino --q 16 --cpu
+flq_gate.py --gate bond --model medsiglip-448 --q 20 --cpu
+flq_gate.py --gate bond --model rad-dino --q 20 --cpu
+flq_gate.py --gate bond --model medsiglip-448 --q 24 --cpu
+flq_gate.py --gate bond --model rad-dino --q 24 --cpu

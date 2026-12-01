@@ -1,0 +1,11 @@
+name,openml_id,openml_name,version,n_rows,n_features,n_nominal_raw,n_missing_cells,minority_label,minority_frac,parquet_sha256
+breast_cancer_wdbc,1510,wdbc,1,569,30,0,0,2,0.3726,653bfa9501d281b735623606305a455e3e93d1393be25aaaf6bf2a8cadbeb0ef
+ionosphere,59,ionosphere,1,351,34,0,0,b,0.359,a15fbe4b7f0866e110bba8ab74cd56bfeeee69cdcd6b0ff97bb6f5446b62ad97
+sonar,40,sonar,1,208,60,0,0,Rock,0.4663,470d016a43ee952108b5868e83096cc9cd0f0c4715d9117b3dd27cc6db7549d0
+spambase,44,spambase,1,4601,57,0,0,1,0.394,6f9f7eef0132b048ae7f19dd318cd436ba82ce8d4f29d38e43f5bc2bb843e52b
+banknote,1462,banknote-authentication,1,1372,4,0,0,2,0.4446,4e271e84044064cffbc5d3d9a0add0386185e03074ca8b3a6f0f67673de68dd1
+pima_diabetes,37,diabetes,1,768,8,0,0,tested_positive,0.349,793fb91f8da8dcfeeda9b6f94f21e7e08308fdb2255a90a5cfc78ae45656364c
+statlog_heart,53,heart-statlog,1,270,13,0,0,present,0.4444,987ee1c162bd8957ebe0f38ed7df2877efd6867efd8172e1f07fc8fde8d6516b
+statlog_australian,29,credit-approval,1,690,46,9,25,+,0.4449,bf382c5152f352bdc9f6633b59a92bf16b9e15579c65a368f27238e4b0710001
+statlog_german,31,credit-g,1,1000,61,13,0,bad,0.3,cc2149a09aa82571b92bafa2324cfe37cb1e86c29c16efb9f9aad8d85ca0f5b5
+ilpd,1480,ilpd,1,583,11,1,0,2,0.2864,116e599c66397b9bfe827b16f1f03159a8006a7c0d996d7371a5f4d7e2ea81cb

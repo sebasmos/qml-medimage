@@ -1,0 +1,28 @@
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{The band comparison with a tuned quantum arm, test AUC (secondary metric): family-level difference over 33 cells (three encoders, eleven qubit counts), 90\% two-level interval (seeds and test patients) and Holm-adjusted sign-flip $p$ value, on seeds 0 to 9, on seeds 10 to 19 (read after the first set was frozen) and on the 20 seeds together. All preprocessing fitted on the training rows.}
+\label{tab:bands_tuned_auc}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{>{\raggedright\arraybackslash}p{0.26\linewidth}rcrrcrrcr}
+\toprule
+ & \multicolumn{3}{c}{\textbf{Seeds 0 to 9}} & \multicolumn{3}{c}{\textbf{Seeds 10 to 19}} & \multicolumn{3}{c}{\textbf{20 seeds (secondary)}} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}
+\textbf{Contrast} & Diff. & 90\% interval & Holm $p$ & Diff. & 90\% interval & Holm $p$ & Diff. & 90\% interval & Holm $p$ \\
+\midrule
+Tuned quantum SVM $-$ tuned RBF SVM$^{\star}$ & \tcell{$-$\pcn{0.0009}{0.09}} & [$-$\pcn{0.0024}{0.24}, +\pcn{0.0005}{0.05}] & 0.166 & \tcell{+\pcn{0.0009}{0.09}} & [$-$\pcn{0.0004}{0.04}, +\pcn{0.0023}{0.23}] & 0.098 & \tcell{\pcn{0.0000}{0.00}} & [$-$\pcn{0.0011}{0.11}, +\pcn{0.0010}{0.10}] & 0.972 \\
+Tuned quantum SVM $-$ best of ten tuned classical$^{\star}$ & \slcell{$-$\pcn{0.0460}{4.60}} & [$-$\pcn{0.0569}{5.69}, $-$\pcn{0.0355}{3.55}] & 0.006 & \slcell{$-$\pcn{0.0440}{4.40}} & [$-$\pcn{0.0535}{5.35}, $-$\pcn{0.0346}{3.46}] & 0.006 & \slcell{$-$\pcn{0.0450}{4.50}} & [$-$\pcn{0.0524}{5.24}, $-$\pcn{0.0374}{3.74}] & $<$0.001 \\
+Tuned $-$ untuned quantum SVM ($C=1$, $\beta=1$)$^{\star}$ & \scell{+\pcn{0.0039}{0.39}} & [+\pcn{0.0004}{0.04}, +\pcn{0.0077}{0.77}] & 0.023 & \tcell{+\pcn{0.0020}{0.20}} & [$-$\pcn{0.0022}{0.22}, +\pcn{0.0062}{0.62}] & 0.389 & \tcell{+\pcn{0.0029}{0.29}} & [\pcn{0.0000}{0.00}, +\pcn{0.0059}{0.59}] & 0.032 \\
+\midrule
+Tuned quantum SVM $-$ best of five tuned classical, reduced features & \tcell{$-$\pcn{0.0003}{0.03}} & [$-$\pcn{0.0025}{0.25}, +\pcn{0.0020}{0.20}] & 0.830 & \tcell{+\pcn{0.0006}{0.06}} & [$-$\pcn{0.0010}{0.10}, +\pcn{0.0020}{0.20}] & 0.430 & \tcell{+\pcn{0.0002}{0.02}} & [$-$\pcn{0.0013}{0.13}, +\pcn{0.0016}{0.16}] & 1.000 \\
+Tuned quantum SVM $-$ best of five tuned classical, full embedding & \slcell{$-$\pcn{0.0478}{4.78}} & [$-$\pcn{0.0592}{5.92}, $-$\pcn{0.0364}{3.64}] & 0.020 & \slcell{$-$\pcn{0.0452}{4.52}} & [$-$\pcn{0.0548}{5.48}, $-$\pcn{0.0354}{3.54}] & 0.020 & \slcell{$-$\pcn{0.0465}{4.65}} & [$-$\pcn{0.0544}{5.44}, $-$\pcn{0.0386}{3.86}] & $<$0.001 \\
+Tuned $-$ untuned quantum SVM ($C=1$, $\beta=1/4$) & \tcell{$-$\pcn{0.0025}{0.25}} & [$-$\pcn{0.0049}{0.49}, $-$\pcn{0.0002}{0.02}] & 0.109 & \tcell{$-$\pcn{0.0029}{0.29}} & [$-$\pcn{0.0060}{0.60}, \pcn{0.0000}{0.00}] & 0.117 & \slcell{$-$\pcn{0.0027}{0.27}} & [$-$\pcn{0.0046}{0.46}, $-$\pcn{0.0007}{0.07}] & 0.007 \\
+Tuned quantum SVM on its 20-point grid $-$ tuned RBF SVM & \tcell{$-$\pcn{0.0013}{0.13}} & [$-$\pcn{0.0030}{0.30}, +\pcn{0.0003}{0.03}] & 0.258 & \tcell{+\pcn{0.0011}{0.11}} & [$-$\pcn{0.0002}{0.02}, +\pcn{0.0025}{0.25}] & 0.117 & \tcell{$-$\pcn{0.0001}{0.01}} & [$-$\pcn{0.0013}{0.13}, +\pcn{0.0010}{0.10}] & 1.000 \\
+\midrule
+Untuned quantum SVM ($\beta=1$) $-$ tuned RBF SVM & \slcell{$-$\pcn{0.0048}{0.48}} & [$-$\pcn{0.0090}{0.90}, $-$\pcn{0.0011}{0.11}] & 0.020 & \tcell{$-$\pcn{0.0011}{0.11}} & [$-$\pcn{0.0050}{0.50}, +\pcn{0.0030}{0.30}] & 0.604 & \tcell{$-$\pcn{0.0030}{0.30}} & [$-$\pcn{0.0059}{0.59}, \pcn{0.0000}{0.00}] & 0.066 \\
+Untuned quantum SVM ($\beta=1$) $-$ best of ten tuned classical & \slcell{$-$\pcn{0.0500}{5.00}} & [$-$\pcn{0.0604}{6.04}, $-$\pcn{0.0393}{3.93}] & 0.020 & \slcell{$-$\pcn{0.0460}{4.60}} & [$-$\pcn{0.0562}{5.62}, $-$\pcn{0.0353}{3.53}] & 0.020 & \slcell{$-$\pcn{0.0480}{4.80}} & [$-$\pcn{0.0557}{5.57}, $-$\pcn{0.0402}{4.02}] & $<$0.001 \\
+Untuned quantum SVM ($\beta=1/4$) $-$ tuned RBF SVM & \tcell{+\pcn{0.0016}{0.16}} & [$-$\pcn{0.0007}{0.07}, +\pcn{0.0038}{0.38}] & 0.258 & \tcell{+\pcn{0.0038}{0.38}} & [+\pcn{0.0005}{0.05}, +\pcn{0.0070}{0.70}] & 0.117 & \scell{+\pcn{0.0027}{0.27}} & [+\pcn{0.0006}{0.06}, +\pcn{0.0048}{0.48}] & 0.017 \\
+Untuned quantum SVM ($\beta=1/4$) $-$ best of ten tuned classical & \slcell{$-$\pcn{0.0436}{4.36}} & [$-$\pcn{0.0545}{5.45}, $-$\pcn{0.0324}{3.24}] & 0.020 & \slcell{$-$\pcn{0.0411}{4.11}} & [$-$\pcn{0.0516}{5.16}, $-$\pcn{0.0310}{3.10}] & 0.020 & \slcell{$-$\pcn{0.0423}{4.23}} & [$-$\pcn{0.0501}{5.01}, $-$\pcn{0.0344}{3.44}] & $<$0.001 \\
+\bottomrule
+\end{tabular}}
+\tablelegend{$^{\star}$ headline family (Holm over the three headline families; the other families over ten). Tuned quantum SVM: $C$ and the bandwidth factor chosen by inner 5-fold cross-validated F$_1$ on a grid of 30 points (20 points, with the bandwidth grid extended once by a pre-specified rule); tuned RBF SVM: 20 points. Best of ten: five tuned classical models on the reduced features and on the full embedding, selected by cross-validated F$_1$. Green: ahead; red: behind; no shading: no difference detected. Proportions in percent; differences in percentage points.}
+\end{table}

@@ -1,0 +1,124 @@
+{
+ "post_hoc": true,
+ "units": 40,
+ "complete": true,
+ "seeds": [
+  0,
+  1,
+  10,
+  11
+ ],
+ "stage4_grid": "alpha (L2 penalty): 0.0, 1e-06, 0.0001, 0.01, 1.0, 10.0; hidden layers: 256-128, 512-256, 256-128-64, 768-384, 384-192-96, 1024-512, 512-256-128, 1280-640, 640-320-160; initial learning rate: 0.0001, 0.0003, 0.001, 0.003, 0.01, 0.03, 0.1; patience of the early stopping (epochs): 10, 50, 100, 200, 400, 800 [2268 points, 378 fits per fold]",
+ "stage4_points": 2268,
+ "points_in_the_selection_at_stage_4": 2562,
+ "escalation_rule": "RUNBOOK section 5: stage 4 on all 200 units if for either encoder the lead with 20 candidates is below 0.75 of the lead with 19 candidates on its 20 units",
+ "lead_19_candidates": {
+  "medsiglip-448-v2": 0.018724071907243896,
+  "rad-dino": 0.014531255540190757,
+  "both encoders": 0.016627663723717327
+ },
+ "lead_20_candidates": {
+  "medsiglip-448-v2": 0.021665248377832135,
+  "rad-dino": 0.01705403680459526,
+  "both encoders": 0.019359642591213696
+ },
+ "ratio_20_over_19": {
+  "medsiglip-448-v2": 1.1570799602329218,
+  "rad-dino": 1.1736106874885628
+ },
+ "ratio_floor": 0.75,
+ "escalate_to_all_200_units": false,
+ "reported_result": "the subset of 40 units (RUNBOOK section 5)",
+ "lead_on_all_200_units_with_19_candidates": {
+  "medsiglip-448-v2": 0.020145906463851376,
+  "rad-dino": 0.013212424210190482
+ },
+ "perceptron_change": {
+  "medsiglip-448-v2, CV accuracy": {
+   "mean": 0.0008425913067629465,
+   "ci95": [
+    -9.575745641621485e-05,
+    0.0017809400699421078
+   ],
+   "p_sign_flip_unadjusted": 0.25
+  },
+  "medsiglip-448-v2, test accuracy": {
+   "mean": -0.0029411764705882418,
+   "ci95": [
+    -0.00788445895356343,
+    0.002002106012386946
+   ],
+   "p_sign_flip_unadjusted": 0.25
+  },
+  "rad-dino, CV accuracy": {
+   "mean": 0.0006336619913900887,
+   "ci95": [
+    0.0002230182973855994,
+    0.001044305685394578
+   ],
+   "p_sign_flip_unadjusted": 0.125
+  },
+  "rad-dino, test accuracy": {
+   "mean": -0.0012587313406375368,
+   "ci95": [
+    -0.007191631024633554,
+    0.004674168343358482
+   ],
+   "p_sign_flip_unadjusted": 1.0
+  },
+  "both encoders, CV accuracy": {
+   "mean": 0.0007381266490765176,
+   "ci95": [
+    0.0003891522661232681,
+    0.001087101032029767
+   ],
+   "p_sign_flip_unadjusted": 0.125
+  },
+  "both encoders, test accuracy": {
+   "mean": -0.0020999539056128893,
+   "ci95": [
+    -0.004601054436748264,
+    0.00040114662552248517
+   ],
+   "p_sign_flip_unadjusted": 0.25
+  }
+ },
+ "units_with_another_pick_at_stage_4": 17,
+ "units_where_the_stage4_perceptron_is_the_best_classical_pick": 14,
+ "best_classical_pick_counts_19": {
+  "pca:mlp_widest_stage": 32,
+  "pca:svm_rbf": 5,
+  "pca:svm_rbf_no_cap": 3
+ },
+ "best_classical_pick_counts_20": {
+  "pca:mlp_widest_stage": 20,
+  "pca:mlp_stage4": 14,
+  "pca:svm_rbf": 4,
+  "pca:svm_rbf_no_cap": 2
+ },
+ "upper_ends_of_the_stage_4_grid_above_10_percent_of_the_40_units": [
+  "hidden layers: 1280-640 and 640-320-160, share 0.275",
+  "patience of the early stopping (epochs): 800, share 0.200"
+ ],
+ "lower_ends_of_the_stage_4_grid_above_10_percent_of_the_40_units": [
+  "initial learning rate: 0.0001, share 0.125"
+ ],
+ "perceptron_claimed_at_its_optimum": false,
+ "smallest_attainable_two_sided_p_with_four_seeds": 0.125,
+ "fits": {
+  "cv_fits_at_the_epoch_limit": 0,
+  "cv_fits_failed": 0,
+  "refits_at_the_epoch_limit": 0,
+  "largest_number_of_epochs_of_a_cv_fit": 6410,
+  "stored_points_fitted_again": 45310,
+  "largest_difference_of_a_fold_accuracy_of_a_stored_point_fitted_again": 0.287598944591029
+ },
+ "hosts": 31,
+ "stage_hours_on_16_cpus_last_job_of_each_unit": 135.12330555555553,
+ "smoke_stage3": {
+  "units": 40,
+  "picks_equal": 40,
+  "test_accuracy_equal_1e-12": 39,
+  "largest_abs_diff_test_accuracy": 0.0042016806722688
+ }
+}

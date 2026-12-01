@@ -1,0 +1,7 @@
+shard_id,design,model,q,n_units,prod_node,clean_node,nodes_disjoint,exact_f1_units,k0_picks_match,k5_picks_match,k5_edges_match,max_abs_diff_f1,max_abs_diff_auc,max_abs_diff_cv_f1,status
+4,s20,rad-dino,64,10,node2432,node1912,True,9,10,10,10,0.0045488111,0.0001696929,0.0025155244,REPRODUCED
+9,s20,rad-dino,full,10,node4100-c1,node2415,True,10,10,10,10,0,0,0,REPRODUCED
+15,s20,medsiglip-v2,96,10,node4502,node2416,True,10,10,10,10,0,8.48464e-05,0.0003847915,REPRODUCED
+28,g18,rad-dino,64,9,node2423,node3202,True,9,9,9,9,0,0,0,REPRODUCED
+42,g18,medsiglip-v2,8,9,node2015,node3208,True,9,9,9,9,0,0,0,REPRODUCED
+58,g18,medsiglip-v2,full,9,node2314,node3300,True,9,9,9,9,0,0,0,REPRODUCED

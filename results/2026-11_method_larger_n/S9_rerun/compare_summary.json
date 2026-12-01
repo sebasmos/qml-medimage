@@ -1,0 +1,39 @@
+{
+ "decision": "S9 STANDS (inner-CV values also reproduce: the F4 amendment 2 mismatch is not in the S9 production path)",
+ "complete": true,
+ "tasks_compared": 169,
+ "tasks_per_arm": {
+  "cov": 80,
+  "echo": 80,
+  "fair": 2,
+  "lr": 2,
+  "covtune": 5
+ },
+ "expected_per_arm": {
+  "cov": 80,
+  "echo": 80,
+  "fair": 2,
+  "lr": 2,
+  "covtune": 5
+ },
+ "tolerance_test_auc": 0.001,
+ "tasks_test_auc_outside_tolerance": 0,
+ "max_abs_test_auc_diff": 0.0,
+ "max_abs_test_auc_diff_by_arm": {
+  "cov": 0.0,
+  "echo": 0.0,
+  "fair": 0.0,
+  "lr": 0.0,
+  "covtune": 0.0
+ },
+ "max_abs_selected_cv_auc_diff": 0.0,
+ "tasks_selected_cv_outside_tolerance": 0,
+ "max_abs_cv_cell_diff": 0.0,
+ "cv_cells_compared": 23497,
+ "method_rows_same_hyper": "418 of 418",
+ "method_rows_same_split_sizes": "418 of 418",
+ "max_abs_per_row_score_diff": 1.1641532182693481e-10,
+ "reading_rows": 7,
+ "reading_rows_same_verdict": 7,
+ "failed_claims": []
+}

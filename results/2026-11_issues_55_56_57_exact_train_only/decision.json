@@ -1,0 +1,58 @@
+{
+  "experiment": "2026-11_issues_55_56_57_exact_train_only",
+  "gap_id": "GAP-10e",
+  "paper_tags": [
+    "ABL-pls6",
+    "Issues-55-56-57"
+  ],
+  "post_hoc": true,
+  "units_completed": {
+    "i55": 80,
+    "i56": 80,
+    "i57": 80,
+    "total": 240
+  },
+  "test_rows_outside_minus1_plus1_total": 1069,
+  "max_abs_test_angle": 2.9382145883003226,
+  "outcomes": {
+    "i55_b1": {
+      "to": "O2",
+      "t": "O2",
+      "status": "SAME"
+    },
+    "i55_b025": {
+      "to": "O2",
+      "t": "O2",
+      "status": "SAME"
+    },
+    "i56_pls": {
+      "to": "O1",
+      "t": "O1",
+      "status": "SAME"
+    },
+    "i56_lda": {
+      "to": "O1",
+      "t": "O1",
+      "status": "SAME"
+    },
+    "i57_cv": {
+      "to": "O1",
+      "t": "O1",
+      "status": "SAME"
+    },
+    "i57_kta": {
+      "to": "O1",
+      "t": "O1",
+      "status": "SAME"
+    }
+  },
+  "primary_verdict_status": "CHANGED",
+  "folder_verdict_status": "CHANGED",
+  "primary_cells_total": 96,
+  "primary_cells_directional_changed": 4,
+  "primary_cells_4class_changed": 10,
+  "all_f1_rows_total": 860,
+  "all_f1_directional_changed": 14,
+  "all_f1_4class_changed": 63,
+  "clean_export_verdict": "REPRODUCED"
+}

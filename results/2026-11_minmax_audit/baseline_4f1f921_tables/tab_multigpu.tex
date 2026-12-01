@@ -1,0 +1,76 @@
+% src: results/2026-11_method_mpi_scaling/ (out/results.jsonl, out_split/merged.jsonl, out_a6000/results.jsonl, out_h100/results.jsonl, out_r7g_h100/results.jsonl, out_r7h_a6000/results.jsonl, out_r7hb_l40s/results.jsonl, out_h200/results.jsonl)
+% src: results/2026-11_multigpu_h200_same_node/ (summary.csv)
+% src: results/2026-11_multigpu_l40s_same_node/ (summary.csv)
+% data: data/mg_h200_same_node_summary.csv <- results/2026-11_multigpu_h200_same_node/summary.csv (commit 6f7056d094, md5 8858a3c0ddc34ed629705a97c481c9a7)
+% data: data/mg_l40s_same_node_summary.csv <- results/2026-11_multigpu_l40s_same_node/summary.csv (commit 98e9ffa511, md5 48ed1e5c2dbaa0d5dabfbb7a2d9637ad)
+% data: data/r7_mpi_results.jsonl <- results/2026-11_method_mpi_scaling/out/results.jsonl (commit c2213cb3cf, md5 d088214251f5cae7305fd8f7285517e2)
+% data: data/r7_split_merged.jsonl <- results/2026-11_method_mpi_scaling/out_split/merged.jsonl (commit c2213cb3cf, md5 f66510f43bf9d0a5b636b32b6cc2a262)
+% data: data/r7c_a6000_results.jsonl <- results/2026-11_method_mpi_scaling/out_a6000/results.jsonl (commit c2213cb3cf, md5 24cc2034d1c698ca30d7d5ba08610d02)
+% data: data/r7c_h100_results.jsonl <- results/2026-11_method_mpi_scaling/out_h100/results.jsonl (commit c2213cb3cf, md5 5889b4c816a54a2d8f50ac0ce1778de4)
+% data: data/r7c_results.jsonl <- results/2026-11_method_mpi_scaling/out_h200/results.jsonl (commit c2213cb3cf, md5 dce3a33094a8ac3d78bd966251ebfd3e)
+% data: data/r7g_h100_results.jsonl <- results/2026-11_method_mpi_scaling/out_r7g_h100/results.jsonl (commit c2213cb3cf, md5 223223a2ce3310a5a18ef02a1271a421)
+% data: data/r7h_a6000_results.jsonl <- results/2026-11_method_mpi_scaling/out_r7h_a6000/results.jsonl (commit c2213cb3cf, md5 3328604033128f1390c8af6542b88d73)
+% data: data/r7hb_l40s_results.jsonl <- results/2026-11_method_mpi_scaling/out_r7hb_l40s/results.jsonl (commit c2213cb3cf, md5 cd8a2cb9dd1b5e47d90f3c513138f0dc)
+\begin{table}[!htbp]
+\centering\scriptsize
+\caption{Multi-GPU scaling of the per-rank scheme of \citet{chen2025cutn}: total time of the kernel matrix on synthetic data, speed-up against one GPU of the same type, and the same scheme run as one-GPU jobs when no single job can hold the GPUs (six; and four as a check).}
+\label{tab:multigpu}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{0.87}
+\fit{\begin{tabular}{lrrrlrrr}
+\toprule
+\textbf{GPU} & $q$ & \textbf{$N$ (pairs)} & \textbf{GPUs} & \textbf{Scheme} & Total s & Speed-up & Efficiency \\
+\midrule
+L40S & 64 & 400 (79,800) & 1 & MPI & 1099.9 & 1.00$\times$ & 1.000 \\
+L40S & 64 & 400 (79,800) & 2 & MPI & 547.7 & 2.01$\times$ & 1.004 \\
+L40S & 64 & 400 (79,800) & 4 & MPI & 274.5 & \scell{4.01$\times$} & 1.002 \\
+L40S & 64 & 400 (79,800) & 6 & split into one-GPU jobs & 185.1 & \scell{5.94$\times$} & 0.991 \\
+L40S & 128 & 200 (19,900) & 1 & MPI & 542.3 & 1.00$\times$ & 1.000 \\
+L40S & 128 & 200 (19,900) & 2 & MPI & 275.0 & 1.97$\times$ & 0.986 \\
+L40S & 128 & 200 (19,900) & 4 & MPI & 139.0 & \scell{3.90$\times$} & 0.976 \\
+L40S & 128 & 200 (19,900) & 6 & split into one-GPU jobs & 92.7 & \scell{5.85$\times$} & 0.975 \\
+L40S & 128 & 200 (19,900) & 4 & split into one-GPU jobs & 139.1 & 3.90$\times$ & 0.975 \\
+L40S & 64 & 400 (79,800) & 1 & MPI, same node (median of 3) & 1131.5 & 1.00$\times$ & 1.000 \\
+L40S & 64 & 400 (79,800) & 2 & MPI, same node (median of 3) & 571.6 & 1.98$\times$ & 0.990 \\
+L40S & 64 & 400 (79,800) & 4 & MPI, same node (median of 3) & 287.7 & \scell{3.93$\times$} & 0.983 \\
+L40S & 128 & 200 (19,900) & 1 & MPI, same node (median of 3) & 566.8 & 1.00$\times$ & 1.000 \\
+L40S & 128 & 200 (19,900) & 2 & MPI, same node (median of 3) & 287.7 & 1.97$\times$ & 0.985 \\
+L40S & 128 & 200 (19,900) & 4 & MPI, same node (median of 3) & 146.8 & \scell{3.86$\times$} & 0.965 \\
+\midrule
+RTX A6000 & 128 & 200 (19,900) & 1 & MPI & 734.6 & 1.00$\times$ & 1.000 \\
+RTX A6000 & 128 & 200 (19,900) & 2 & MPI & 367.5 & 2.00$\times$ & 1.000 \\
+RTX A6000 & 64 & 400 (79,800) & 1 & MPI, same node (median of 3) & 1533.6 & 1.00$\times$ & 1.000 \\
+RTX A6000 & 64 & 400 (79,800) & 2 & MPI, same node (median of 3) & 768.3 & 2.00$\times$ & 0.998 \\
+RTX A6000 & 64 & 400 (79,800) & 4 & MPI, same node (median of 3) & 389.9 & \scell{3.93$\times$} & 0.983 \\
+RTX A6000 & 128 & 200 (19,900) & 1 & MPI, same node (median of 3) & 757.9 & 1.00$\times$ & 1.000 \\
+RTX A6000 & 128 & 200 (19,900) & 2 & MPI, same node (median of 3) & 386.6 & 1.96$\times$ & 0.980 \\
+RTX A6000 & 128 & 200 (19,900) & 4 & MPI, same node (median of 3) & 198.7 & \scell{3.81$\times$} & 0.954 \\
+\midrule
+H100 & 64 & 400 (79,800) & 1 & MPI, different nodes & 607.7 & 1.00$\times$ & 1.000 \\
+H100 & 64 & 400 (79,800) & 2 & MPI, different nodes & 255.3 & 2.38$\times$ & 1.190 \\
+H100 & 64 & 400 (79,800) & 4 & MPI, different nodes & 208.3 & 2.92$\times$ & 0.729 \\
+H100 & 128 & 200 (19,900) & 1 & MPI, different nodes & 260.4 & 1.00$\times$ & 1.000 \\
+H100 & 128 & 200 (19,900) & 2 & MPI, different nodes & 131.5 & 1.98$\times$ & 0.990 \\
+H100 & 128 & 200 (19,900) & 4 & MPI, different nodes & 105.7 & 2.46$\times$ & 0.616 \\
+H100 & 64 & 400 (79,800) & 1 & MPI, same node (median of 3) & 526.8 & 1.00$\times$ & 1.000 \\
+H100 & 64 & 400 (79,800) & 2 & MPI, same node (median of 3) & 262.9 & 2.00$\times$ & 1.002 \\
+H100 & 64 & 400 (79,800) & 4 & MPI, same node (median of 3) & 132.7 & \scell{3.97$\times$} & 0.993 \\
+H100 & 128 & 200 (19,900) & 1 & MPI, same node (median of 3) & 260.4 & 1.00$\times$ & 1.000 \\
+H100 & 128 & 200 (19,900) & 2 & MPI, same node (median of 3) & 134.2 & 1.94$\times$ & 0.970 \\
+H100 & 128 & 200 (19,900) & 4 & MPI, same node (median of 3) & 68.6 & \scell{3.80$\times$} & 0.949 \\
+\midrule
+H200 & 64 & 400 (79,800) & 1 & MPI, different nodes & 494.5 & 1.00$\times$ & 1.000 \\
+H200 & 64 & 400 (79,800) & 2 & MPI, different nodes & 245.9 & 2.01$\times$ & 1.006 \\
+H200 & 64 & 400 (79,800) & 4 & MPI, different nodes & 193.3 & 2.56$\times$ & 0.640 \\
+H200 & 128 & 200 (19,900) & 1 & MPI, different nodes & 301.6$^{\dagger}$ & 1.00$\times$ & 1.000 \\
+H200 & 128 & 200 (19,900) & 2 & MPI, different nodes & 125.9 & 2.40$\times$$^{\dagger}$ & 1.198 \\
+H200 & 128 & 200 (19,900) & 4 & MPI, different nodes & 66.3 & 4.55$\times$$^{\dagger}$ & 1.137 \\
+H200 & 64 & 400 (79,800) & 1 & MPI, same node (median of 3) & 505.2 & 1.00$\times$ & 1.000 \\
+H200 & 64 & 400 (79,800) & 2 & MPI, same node (median of 3) & 250.5 & 2.02$\times$ & 1.008 \\
+H200 & 64 & 400 (79,800) & 4 & MPI, same node (median of 3) & 125.7 & \scell{4.02$\times$} & 1.005 \\
+H200 & 128 & 200 (19,900) & 1 & MPI, same node (median of 3) & 251.7 & 1.00$\times$ & 1.000 \\
+H200 & 128 & 200 (19,900) & 2 & MPI, same node (median of 3) & 127.3 & 1.98$\times$ & 0.988 \\
+H200 & 128 & 200 (19,900) & 4 & MPI, same node (median of 3) & 66.8 & \scell{3.77$\times$} & 0.942 \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Speed-up: time of the kernel computation on one GPU divided by the time on the given number of GPUs; efficiency: speed-up divided by the number of GPUs. Times exclude process start-up and the writing of the kernel matrix. MPI: one rank per GPU on one node; split: separate one-GPU jobs. $^{\dagger}$: an early H200 series on different nodes, whose one-GPU time is slower than the same-node series, so its speed-ups above 4 are not a gain from more GPUs.}
+\end{table}

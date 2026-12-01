@@ -1,0 +1,424 @@
+folder,quantity,reference,stored,reproduced,abs_diff,tol,pass
+baselines,svm_linear_bal q4 s0 test_f1,stored_csv,0.5389221556886228,0.5389221556886228,0.0,1e-06,True
+baselines,svm_linear_bal q4 s0 test_accuracy,stored_csv,0.6764705882352942,0.6764705882352942,0.0,1e-06,True
+baselines,logreg_bal q4 s0 test_f1,stored_csv,0.5411764705882353,0.5411764705882353,0.0,1e-06,True
+baselines,logreg_bal q4 s0 test_accuracy,stored_csv,0.6722689075630253,0.6722689075630253,0.0,1e-06,True
+baselines,svm_rbf_cv q4 s0 test_f1,stored_csv,0.5512820512820513,0.5512820512820513,0.0,1e-06,True
+baselines,svm_rbf_cv q4 s0 test_accuracy,stored_csv,0.7058823529411765,0.7058823529411765,0.0,1e-06,True
+baselines,hgb_bal q4 s0 test_f1,stored_csv,0.4680851063829787,0.4489795918367347,0.0191055145462439,1e-06,False
+baselines,hgb_bal q4 s0 test_accuracy,stored_csv,0.6848739495798319,0.6596638655462185,0.0252100840336134,1e-06,False
+effrank,eff_rank quantum q4 s0,stored_csv,6.937263239688219,6.937043287265933,0.0002199524222863,1e-09,False
+effrank,eff_rank linear q4 s0,stored_csv,3.68272873642538,3.682702198204472,2.653822090747937e-05,1e-09,False
+effrank,eff_rank rbf_scale q4 s0,stored_csv,17.802805820140236,17.802586114665424,0.0002197054748123,1e-09,False
+effrank,eff_rank quantum q6 s0,stored_csv,14.088125496734516,14.087849123758277,0.0002763729762396,1e-09,False
+effrank,eff_rank linear q6 s0,stored_csv,5.574937361215626,5.574920414542159,1.694667346718859e-05,1e-09,False
+effrank,eff_rank rbf_scale q6 s0,stored_csv,30.82620291891215,30.825343978882582,0.0008589400295662,1e-09,False
+balanced_qsvm,A unweighted paper-scaling q4 s0 test_f1,stored_csv,0.4793388429752066,0.4881889763779528,0.0088501334027461,1e-06,False
+balanced_qsvm,B balanced paper-scaling q4 s0 test_f1,stored_csv,0.5149700598802395,0.5149700598802395,0.0,1e-06,True
+balanced_qsvm,A unweighted paper-scaling q4 s0 test_accuracy,stored_csv,0.7352941176470589,0.726890756302521,0.0084033613445378,1e-06,False
+balanced_qsvm,B balanced paper-scaling q4 s0 test_accuracy,stored_csv,0.6596638655462185,0.6596638655462185,0.0,1e-06,True
+balanced_qsvm,A2 consistent/unweighted q4 s0 test_f1,stored_csv,0.0,0.0,0.0,1e-06,True
+balanced_qsvm,A2 consistent/unweighted q4 s0 test_accuracy,stored_csv,0.6974789915966386,0.6974789915966386,0.0,1e-06,True
+balanced_qsvm,A2 consistent/balanced q4 s0 test_f1,stored_csv,0.0,0.0,0.0,1e-06,True
+balanced_qsvm,A2 consistent/balanced q4 s0 test_accuracy,stored_csv,0.6974789915966386,0.6974789915966386,0.0,1e-06,True
+balanced_qsvm,A2 raw/unweighted q4 s0 test_f1,stored_csv,0.247191011235955,0.247191011235955,5.551115123125783e-17,1e-06,True
+balanced_qsvm,A2 raw/unweighted q4 s0 test_accuracy,stored_csv,0.7184873949579832,0.7184873949579832,0.0,1e-06,True
+balanced_qsvm,A2 raw/balanced q4 s0 test_f1,stored_csv,0.5477707006369427,0.5477707006369427,0.0,1e-06,True
+balanced_qsvm,A2 raw/balanced q4 s0 test_accuracy,stored_csv,0.7016806722689075,0.7016806722689075,0.0,1e-06,True
+kernel_geometry,g C->Q linear lambda_rel=1e-2 q4 s0,stored_csv,6.279201953233939,6.279175073106714,2.6880127225403783e-05,1e-09,False
+kernel_geometry,g Q->C linear lambda_rel=1e-2 q4 s0,stored_csv,1.9274106000591795,1.927404160765303,6.439293876558949e-06,1e-09,False
+kernel_geometry,g C->Q rbf_scale lambda_rel=1e-2 q4 s0,stored_csv,1.3878136613030252,1.3878117932745406,1.8680284845640216e-06,1e-09,False
+kernel_geometry,g Q->C rbf_scale lambda_rel=1e-2 q4 s0,stored_csv,1.266596487304892,1.2665983774377814,1.8901328893150549e-06,1e-09,False
+kernel_geometry,s_K quantum lambda_rel=1e-2 q4 s0,stored_csv,1.385709478520232,1.385666728662978,4.274985725394309e-05,1e-09,False
+kernel_geometry,kta quantum q4 s0,stored_csv,0.0610530410820866,0.061052496834688,5.44247398599762e-07,1e-09,False
+kernel_geometry,v_k k=50 quantum q4 s0,stored_csv,0.1371784392916268,0.1371749383063709,3.5009852558942622e-06,1e-09,False
+kernel_geometry,s_K linear lambda_rel=1e-2 q4 s0,stored_csv,0.3823326821011037,0.3823397907972747,7.108696170987638e-06,1e-09,False
+kernel_geometry,kta linear q4 s0,stored_csv,0.0560474888808615,0.0560468346734808,6.54207380698657e-07,1e-09,False
+kernel_geometry,v_k k=50 linear q4 s0,stored_csv,0.1252978318915735,0.1211529159642271,0.0041449159273464,1e-09,False
+kernel_geometry,s_K rbf_scale lambda_rel=1e-2 q4 s0,stored_csv,1.976254486473289,1.976218058554624,3.642791866487194e-05,1e-09,False
+kernel_geometry,kta rbf_scale q4 s0,stored_csv,0.0590127387851165,0.0590122621013727,4.766837438038851e-07,1e-09,False
+kernel_geometry,v_k k=50 rbf_scale q4 s0,stored_csv,0.1352120359284812,0.1352096875058547,2.3484226265024777e-06,1e-09,False
+kernel_geometry,learning curve n=all qsvm_unbal q4 s0 f1,stored_csv,0.247191011235955,0.247191011235955,0.0,1e-06,True
+kernel_geometry,learning curve n=all qsvm_unbal q4 s0 accuracy,stored_csv,0.7184873949579832,0.7184873949579832,0.0,1e-06,True
+kernel_geometry,learning curve n=all qsvm_bal q4 s0 f1,stored_csv,0.5477707006369427,0.5477707006369427,0.0,1e-06,True
+kernel_geometry,learning curve n=all qsvm_bal q4 s0 accuracy,stored_csv,0.7016806722689075,0.7016806722689075,0.0,1e-06,True
+kernel_geometry,learning curve n=all linear_bal q4 s0 f1,stored_csv,0.5389221556886228,0.5389221556886228,0.0,1e-06,True
+kernel_geometry,learning curve n=all linear_bal q4 s0 accuracy,stored_csv,0.6764705882352942,0.6764705882352942,0.0,1e-06,True
+kernel_geometry,learning curve n=all rbf_bal q4 s0 f1,stored_csv,0.5695364238410596,0.5695364238410596,0.0,1e-06,True
+kernel_geometry,learning curve n=all rbf_bal q4 s0 accuracy,stored_csv,0.726890756302521,0.726890756302521,0.0,1e-06,True
+scale,offdiag_mean q20 beta=1 s0,stored_csv,0.0655328242325963,0.0654940656667167,3.875856587960691e-05,1e-09,False
+scale,offdiag_median q20 beta=1 s0,stored_csv,0.04104012,0.04100873,3.13899999999992e-05,1e-09,False
+scale,offdiag_std q20 beta=1 s0,stored_csv,0.0731582764853681,0.0731284463286105,2.983015675760148e-05,1e-09,False
+scale,frac_below_1e-3 q20 beta=1 s0,stored_csv,0.027969451031473,0.0279744608841833,5.009852710298468e-06,1e-09,False
+scale,eff_rank q20 beta=1 s0,stored_csv,516.7181197468473,517.0618765291908,0.3437567823435756,1e-09,False
+scale,eig_min q20 beta=1 s0,stored_csv,0.0275276474882773,0.0275347754433037,7.127955026400845e-06,1e-09,False
+scale,eig_max q20 beta=1 s0,stored_csv,148.60281022298068,148.52366297282293,0.0791472501577459,1e-09,False
+scale,g_rbf_to_Q q20 beta=1 s0,stored_csv,0.8665946248793015,0.8664867671487521,0.0001078577305494,1e-09,False
+scale,g_lin_to_Q q20 beta=1 s0,stored_csv,1.7054442138809245,1.7047251561379255,0.0007190577429989,1e-09,False
+scale,g_Q_to_rbf q20 beta=1 s0,stored_csv,1.5864900400827862,1.5869248556006257,0.0004348155178395,1e-09,False
+scale,s_Q q20 beta=1 s0,stored_csv,7.447555964737239,7.448450830808746,0.0008948660715066,1e-09,False
+scale,s_rbf q20 beta=1 s0,stored_csv,5.5676674857692205,5.567880681230182,0.0002131954609616,1e-09,False
+scale,eff_rank_rbf q20 beta=1 s0,stored_csv,164.03983081455013,164.0551262336991,0.0152954191489698,1e-09,False
+scale,qsvm_bal_test_f1 q20 beta=1 s0,stored_csv,0.509090909090909,0.509090909090909,0.0,1e-06,True
+scale,qsvm_bal_test_acc q20 beta=1 s0,stored_csv,0.6596638655462185,0.6596638655462185,0.0,1e-06,True
+scale,qsvm_unbal_test_f1 q20 beta=1 s0,stored_csv,0.4695652173913043,0.4736842105263157,0.0041189931350114,1e-06,False
+scale,qsvm_unbal_test_acc q20 beta=1 s0,stored_csv,0.7436974789915967,0.7478991596638656,0.0042016806722688,1e-06,False
+scale,lin_bal_test_f1 q20 beta=1 s0,stored_csv,0.5798816568047337,0.5798816568047337,0.0,1e-06,True
+scale,rbf_bal_test_f1 q20 beta=1 s0,stored_csv,0.5294117647058824,0.5294117647058824,0.0,1e-06,True
+scale,qsvm_bal_train_f1 q20 beta=1 s0,stored_csv,0.806015037593985,0.806015037593985,0.0,1e-06,True
+featuremap_screen,bsp_b1 offdiag_mean q4 s0,stored_csv,0.4359138214240949,0.4359119786880364,1.842736058521588e-06,1e-09,False
+featuremap_screen,bsp_b1 offdiag_sd q4 s0,stored_csv,0.2640568248065509,0.2640567969628442,2.7843706729147044e-08,1e-09,False
+featuremap_screen,bsp_b1 offdiag_frac_lt_1e-3 q4 s0,stored_csv,0.0057863798804315,0.0057863798804315,0.0,1e-09,True
+featuremap_screen,bsp_b1 eff_rank q4 s0,stored_csv,6.937119864062637,6.937176106052826,5.624199018949838e-05,1e-09,False
+featuremap_screen,bsp_b1 g_rbf_to_q q4 s0,stored_csv,1.3878116317532656,1.3878077412808656,3.890472400014389e-06,1e-09,False
+featuremap_screen,bsp_b1 g_lin_to_q q4 s0,stored_csv,6.279173082126346,6.279153055489021,2.002663732447729e-05,1e-09,False
+featuremap_screen,bsp_b1 g_q_to_rbf q4 s0,stored_csv,1.2665987033311965,1.2665986739367048,2.939449172956188e-08,1e-09,False
+featuremap_screen,bsp_b1 s_q q4 s0,stored_csv,1.3856930077353788,1.3856900789745743,2.9287608045436286e-06,1e-09,False
+featuremap_screen,bsp_b1 s_rbf q4 s0,stored_csv,1.9762383718878869,1.9762352671649377,3.1047229491765198e-06,1e-09,False
+featuremap_screen,bsp_b1 kta_q q4 s0,stored_csv,0.0610527313960628,0.061052547682116,1.837139467983362e-07,1e-09,False
+featuremap_screen,bsp_b1 g_centred_rbf_to_q q4 s0,stored_csv,1.4238319863704192,1.4238287227664006,3.263604018588495e-06,1e-09,False
+featuremap_screen,bsp_b1 qsvm_bal_f1 q4 s0,stored_csv,0.5477707006369427,0.5477707006369427,0.0,1e-06,True
+featuremap_screen,bsp_b1 qsvm_bal_acc q4 s0,stored_csv,0.7016806722689075,0.7016806722689075,0.0,1e-06,True
+featuremap_screen,bsp_b1 rbf_bal_f1 q4 s0,stored_csv,0.5695364238410596,0.5695364238410596,0.0,1e-06,True
+featuremap_screen,bsp_b1 lin_bal_f1 q4 s0,stored_csv,0.5389221556886228,0.5389221556886228,0.0,1e-06,True
+featuremap_screen,bsp_b1 qsvm_unbal_f1 q4 s0,stored_csv,0.247191011235955,0.247191011235955,0.0,1e-06,True
+featuremap_screen,bsp_b1 synthetic huang pos_frac q4 s0,stored_csv,0.4709915611814346,0.4709915611814346,0.0,1e-09,True
+featuremap_screen,bsp_b1 synthetic huang s_q q4 s0,stored_csv,4.283595541803794,4.283624940811251,2.9399007456909487e-05,1e-09,False
+featuremap_screen,bsp_b1 synthetic huang qsvm_cv_f1 q4 s0,stored_csv,0.9927513579597332,0.9927513579597332,0.0,1e-06,True
+featuremap_screen,bsp_b1 synthetic top1 pos_frac q4 s0,stored_csv,0.4984177215189873,0.4984177215189873,0.0,1e-09,True
+featuremap_screen,bsp_b1 synthetic top1 s_q q4 s0,stored_csv,4.353866487006643,4.35389618407604,2.9697069397371934e-05,1e-09,False
+featuremap_screen,bsp_b1 synthetic top1 qsvm_cv_f1 q4 s0,stored_csv,0.9905454651242004,0.9905454651242004,0.0,1e-06,True
+featuremap_screen,zz_r1_b1 offdiag_mean q4 s0,stored_csv,0.0717807275811818,0.0717808541047337,1.2652355189934905e-07,1e-09,False
+featuremap_screen,zz_r1_b1 offdiag_sd q4 s0,stored_csv,0.1055914684123925,0.105591813775259,3.453628664995545e-07,1e-09,False
+featuremap_screen,zz_r1_b1 offdiag_frac_lt_1e-3 q4 s0,stored_csv,0.0501825812987764,0.0501853645502822,2.783251505794615e-06,1e-09,False
+featuremap_screen,zz_r1_b1 eff_rank q4 s0,stored_csv,100.63251123519846,100.63199597148976,0.0005152637087064,1e-09,False
+featuremap_screen,zz_r1_b1 g_rbf_to_q q4 s0,stored_csv,1.6400378828042486,1.6400357317651044,2.151039144138167e-06,1e-09,False
+featuremap_screen,zz_r1_b1 g_lin_to_q q4 s0,stored_csv,2.5195029085082905,2.5194989279583497,3.980549940774125e-06,1e-09,False
+featuremap_screen,zz_r1_b1 g_q_to_rbf q4 s0,stored_csv,2.4130543205146733,2.413050976800851,3.3437138222680574e-06,1e-09,False
+featuremap_screen,zz_r1_b1 s_q q4 s0,stored_csv,4.965260520275268,4.965232163565299,2.835670996859108e-05,1e-09,False
+featuremap_screen,zz_r1_b1 s_rbf q4 s0,stored_csv,1.9762342023758128,1.9762167235406007,1.747883521208138e-05,1e-09,False
+featuremap_screen,zz_r1_b1 kta_q q4 s0,stored_csv,0.020266148870625,0.0202663882936725,2.394230474989101e-07,1e-09,False
+featuremap_screen,zz_r1_b1 g_centred_rbf_to_q q4 s0,stored_csv,1.6822713232514654,1.6822687837988324,2.539452633065764e-06,1e-09,False
+featuremap_screen,zz_r1_b1 qsvm_bal_f1 q4 s0,stored_csv,0.4878048780487805,0.4878048780487805,0.0,1e-06,True
+featuremap_screen,zz_r1_b1 qsvm_bal_acc q4 s0,stored_csv,0.6470588235294118,0.6470588235294118,0.0,1e-06,True
+featuremap_screen,zz_r1_b1 rbf_bal_f1 q4 s0,stored_csv,0.5695364238410596,0.5695364238410596,0.0,1e-06,True
+featuremap_screen,zz_r1_b1 lin_bal_f1 q4 s0,stored_csv,0.5389221556886228,0.5389221556886228,0.0,1e-06,True
+featuremap_screen,zz_r1_b1 qsvm_unbal_f1 q4 s0,stored_csv,0.217391304347826,0.1978021978021978,0.0195891065456282,1e-06,False
+featuremap_screen,zz_r1_b1 synthetic huang pos_frac q4 s0,stored_csv,0.505801687763713,0.505801687763713,0.0,1e-09,True
+featuremap_screen,zz_r1_b1 synthetic huang s_q q4 s0,stored_csv,14.58060218165364,14.580769880480895,0.0001676988272549,1e-09,False
+featuremap_screen,zz_r1_b1 synthetic huang qsvm_cv_f1 q4 s0,stored_csv,0.9655064717823388,0.9655064717823388,0.0,1e-06,True
+featuremap_screen,zz_r1_b1 synthetic top1 pos_frac q4 s0,stored_csv,0.5896624472573839,0.5896624472573839,0.0,1e-09,True
+featuremap_screen,zz_r1_b1 synthetic top1 s_q q4 s0,stored_csv,14.462926079167929,14.462907485135778,1.8594032150431872e-05,1e-09,False
+featuremap_screen,zz_r1_b1 synthetic top1 qsvm_cv_f1 q4 s0,stored_csv,0.9617306428666272,0.9621577064991084,0.0004270636324811,1e-06,False
+featuremap_screen,proj_bsp offdiag_mean q4 s0,stored_csv,0.394032263475134,0.3940309559883939,1.307486740098618e-06,1e-09,False
+featuremap_screen,proj_bsp offdiag_sd q4 s0,stored_csv,0.2498801092014708,0.2498807241327056,6.149312347936142e-07,1e-09,False
+featuremap_screen,proj_bsp offdiag_frac_lt_1e-3 q4 s0,stored_csv,0.0,0.0,0.0,1e-09,True
+featuremap_screen,proj_bsp eff_rank q4 s0,stored_csv,9.829556701960204,9.829575252151525,1.8550191320798604e-05,1e-09,False
+featuremap_screen,proj_bsp g_rbf_to_q q4 s0,stored_csv,1.5409552118388403,1.540947223348656,7.98849018424086e-06,1e-09,False
+featuremap_screen,proj_bsp g_lin_to_q q4 s0,stored_csv,5.9571139729063685,5.95707529371504,3.867919132805042e-05,1e-09,False
+featuremap_screen,proj_bsp g_q_to_rbf q4 s0,stored_csv,1.4909681555597671,1.4909699678979609,1.8123381937407144e-06,1e-09,False
+featuremap_screen,proj_bsp s_q q4 s0,stored_csv,1.676528575598405,1.676461049378429,6.752621997585528e-05,1e-09,False
+featuremap_screen,proj_bsp s_rbf q4 s0,stored_csv,1.9762465149519308,1.9761921615041635,5.435344776727469e-05,1e-09,False
+featuremap_screen,proj_bsp kta_q q4 s0,stored_csv,0.057448184071734,0.0574480220354433,1.6203629069760916e-07,1e-09,False
+featuremap_screen,proj_bsp g_centred_rbf_to_q q4 s0,stored_csv,1.6222411564499424,1.6222337677848837,7.388665058671862e-06,1e-09,False
+featuremap_screen,proj_bsp qsvm_bal_f1 q4 s0,stored_csv,0.5503355704697986,0.5503355704697986,0.0,1e-06,True
+featuremap_screen,proj_bsp qsvm_bal_acc q4 s0,stored_csv,0.7184873949579832,0.7184873949579832,0.0,1e-06,True
+featuremap_screen,proj_bsp rbf_bal_f1 q4 s0,stored_csv,0.5695364238410596,0.5695364238410596,0.0,1e-06,True
+featuremap_screen,proj_bsp lin_bal_f1 q4 s0,stored_csv,0.5389221556886228,0.5389221556886228,0.0,1e-06,True
+featuremap_screen,proj_bsp qsvm_unbal_f1 q4 s0,stored_csv,0.2795698924731182,0.2795698924731182,0.0,1e-06,True
+featuremap_screen,proj_bsp synthetic huang pos_frac q4 s0,stored_csv,0.4393459915611814,0.4393459915611814,0.0,1e-09,True
+featuremap_screen,proj_bsp synthetic huang s_q q4 s0,stored_csv,5.4406547451350615,5.4406459210994775,8.82403558399858e-06,1e-09,False
+featuremap_screen,proj_bsp synthetic huang qsvm_cv_f1 q4 s0,stored_csv,0.984383959841999,0.984383959841999,0.0,1e-06,True
+featuremap_screen,proj_bsp synthetic top1 pos_frac q4 s0,stored_csv,0.5026371308016878,0.5026371308016878,0.0,1e-09,True
+featuremap_screen,proj_bsp synthetic top1 s_q q4 s0,stored_csv,5.550367758021179,5.55036951545622,1.7574350410498596e-06,1e-09,False
+featuremap_screen,proj_bsp synthetic top1 qsvm_cv_f1 q4 s0,stored_csv,0.9952700214160368,0.9952700214160368,0.0,1e-06,True
+tier3_labels,C qsvm_tuned q4 s0 test_f1,stored_csv,0.5341614906832298,0.5341614906832298,0.0,1e-06,True
+tier3_labels,C qsvm_tuned q4 s0 test_accuracy,stored_csv,0.6848739495798319,0.6848739495798319,0.0,1e-06,True
+tier3_labels,C qsvm_tuned q4 s0 cv_f1,stored_csv,0.5322370714848197,0.5322370714848197,0.0,1e-06,True
+tier3_labels,C rbf_tuned q4 s0 test_f1,stored_csv,0.5308641975308642,0.5308641975308642,0.0,1e-06,True
+tier3_labels,C rbf_tuned q4 s0 test_accuracy,stored_csv,0.680672268907563,0.680672268907563,0.0,1e-06,True
+tier3_labels,C rbf_tuned q4 s0 cv_f1,stored_csv,0.529608108799967,0.529608108799967,0.0,1e-06,True
+tier3_labels,C linear_tuned q4 s0 test_f1,stored_csv,0.5333333333333333,0.5333333333333333,0.0,1e-06,True
+tier3_labels,C linear_tuned q4 s0 test_accuracy,stored_csv,0.6764705882352942,0.6764705882352942,0.0,1e-06,True
+tier3_labels,C linear_tuned q4 s0 cv_f1,stored_csv,0.5299957388457598,0.5299957388457598,0.0,1e-06,True
+tier3_labels,C logreg_tuned q4 s0 test_f1,stored_csv,0.5411764705882353,0.5411764705882353,0.0,1e-06,True
+tier3_labels,C logreg_tuned q4 s0 test_accuracy,stored_csv,0.6722689075630253,0.6722689075630253,0.0,1e-06,True
+tier3_labels,C logreg_tuned q4 s0 cv_f1,stored_csv,0.5272642155032973,0.5272642155032973,0.0,1e-06,True
+tier3_labels,G sex_F qsvm_bal q4 s0 test_f1,stored_csv,0.6126126126126126,0.6126126126126126,0.0,1e-06,True
+tier3_labels,G sex_F qsvm_bal q4 s0 test_accuracy,stored_csv,0.6386554621848739,0.6386554621848739,0.0,1e-06,True
+tier3_labels,G sex_F linear_bal q4 s0 test_f1,stored_csv,0.6406926406926406,0.6406926406926406,0.0,1e-06,True
+tier3_labels,G sex_F linear_bal q4 s0 test_accuracy,stored_csv,0.6512605042016807,0.6512605042016807,0.0,1e-06,True
+tier3_labels,G sex_F rbf_bal q4 s0 test_f1,stored_csv,0.6036036036036037,0.6036036036036037,0.0,1e-06,True
+tier3_labels,G sex_F rbf_bal q4 s0 test_accuracy,stored_csv,0.6302521008403361,0.6302521008403361,0.0,1e-06,True
+tier3_labels,G sex_F q4 s0 train_pos (label + split),stored_csv,921.0,921.0,0.0,0.0,True
+tier3_labels,G sex_F s_K quantum q4 s0,stored_csv,2.82975011442254,2.8297024421346983,4.767228784174904e-05,1e-09,False
+tier3_labels,G sex_F s_K linear q4 s0,stored_csv,0.6585479212021003,0.6584638680934037,8.40531086965246e-05,1e-09,False
+tier3_labels,G sex_F s_K rbf_scale q4 s0,stored_csv,3.156875267845854,3.1568398951284817,3.537271737208414e-05,1e-09,False
+tier3_labels,G sex_F qsvm_bal q4 s1 test_f1,stored_csv,0.6055776892430279,0.6055776892430279,0.0,1e-06,True
+tier3_labels,G sex_F qsvm_bal q4 s1 test_accuracy,stored_csv,0.5822784810126582,0.5822784810126582,0.0,1e-06,True
+tier3_labels,G sex_F linear_bal q4 s1 test_f1,stored_csv,0.5213675213675214,0.5213675213675214,0.0,1e-06,True
+tier3_labels,G sex_F linear_bal q4 s1 test_accuracy,stored_csv,0.5274261603375527,0.5274261603375527,0.0,1e-06,True
+tier3_labels,G sex_F rbf_bal q4 s1 test_f1,stored_csv,0.584,0.584,0.0,1e-06,True
+tier3_labels,G sex_F rbf_bal q4 s1 test_accuracy,stored_csv,0.5611814345991561,0.5611814345991561,0.0,1e-06,True
+tier3_labels,G sex_F q4 s1 train_pos (label + split),stored_csv,973.0,973.0,0.0,0.0,True
+tier3_labels,G sex_F s_K quantum q4 s1,stored_csv,1.3895091367088044,1.389515243637621,6.106928816640433e-06,1e-09,False
+tier3_labels,G sex_F s_K linear q4 s1,stored_csv,0.2280479867445846,0.2280525896862819,4.602941697295915e-06,1e-09,False
+tier3_labels,G sex_F s_K rbf_scale q4 s1,stored_csv,1.7627136776525874,1.7627150066106778,1.3289580904629616e-06,1e-09,False
+noise,exact kernel train_offdiag_mean q4 s0 (400 train rows),stored_csv,0.441202404893609,0.44120260515401,2.0026040098430897e-07,1e-09,False
+noise,exact kernel test_mean q4 s0 (400 train rows),stored_csv,0.4427128895746849,0.4427131476986344,2.581239494925392e-07,1e-09,False
+noise,exact kernel eff_rank_train q4 s0 (400 train rows),stored_csv,6.672747814480577,6.672741495394986,6.319085591677265e-06,1e-09,False
+noise,qsvm_bal_exact q4 s0 test_f1,stored_csv,0.5548387096774193,0.5548387096774193,0.0,1e-06,True
+noise,qsvm_bal_exact q4 s0 test_accuracy,stored_csv,0.7100840336134454,0.7100840336134454,0.0,1e-06,True
+noise,svm_linear_bal q4 s0 test_f1,stored_csv,0.5411764705882353,0.5411764705882353,0.0,1e-06,True
+noise,svm_linear_bal q4 s0 test_accuracy,stored_csv,0.6722689075630253,0.6722689075630253,0.0,1e-06,True
+noise,svm_rbf_bal q4 s0 test_f1,stored_csv,0.5466666666666666,0.543046357615894,0.0036203090507725,1e-06,False
+noise,svm_rbf_bal q4 s0 test_accuracy,stored_csv,0.7142857142857143,0.7100840336134454,0.0042016806722688,1e-06,False
+effrank,"eff_rank quantum q4 s0 (UNCHANGED original script re-run today, 1)",original_script_rerun,6.937263239688219,6.937175509149814,8.773053840549494e-05,1e-09,False
+effrank,"eff_rank quantum q4 s0 (UNCHANGED original script re-run today, 2)",original_script_rerun,6.937263239688219,6.93713837070248,0.00012486898573893512,1e-09,False
+effrank,"eff_rank linear q4 s0 (UNCHANGED original script re-run today, 1)",original_script_rerun,3.68272873642538,3.682717156303163,1.1580122216692246e-05,1e-09,False
+effrank,"eff_rank linear q4 s0 (UNCHANGED original script re-run today, 2)",original_script_rerun,3.68272873642538,3.68271130882265,1.7427602729824798e-05,1e-09,False
+effrank,"eff_rank rbf_scale q4 s0 (UNCHANGED original script re-run today, 1)",original_script_rerun,17.802805820140236,17.802779613440126,2.6206700109554504e-05,1e-09,False
+effrank,"eff_rank rbf_scale q4 s0 (UNCHANGED original script re-run today, 2)",original_script_rerun,17.802805820140236,17.80277703353074,2.878660949434675e-05,1e-09,False
+data,find_input_file path equal,original_code,1.0,1.0,0.0,0.0,True
+data,load_xy X max|d| (classical_baselines),original_code,0.0,0.0,0.0,0.0,True
+data,load_xy y mismatches (classical_baselines),original_code,0.0,0.0,0.0,0.0,True
+data,load_xy X max|d| (effrank glob loader),original_code,0.0,0.0,0.0,0.0,True
+data,load_xy X max|d| (kernel_geometry),original_code,0.0,0.0,0.0,0.0,True
+data,load_xy_insurance X max|d| + y mismatches (t3_common),original_code,0.0,0.0,0.0,0.0,True
+data,split_like_qsvm all six arrays equal,original_code,0.0,0.0,0.0,0.0,True
+data,"split_and_prepare F_tr/F_te max|d| (kernel_geometry, seeded PCA)",original_code,0.0,0.0,0.0,0.0,True
+data,"split_and_prepare F_tr max|d| (effrank, seeded PCA)",original_code,0.0,0.0,0.0,0.0,True
+data,split_and_prepare q='full' max|d| (scale),original_code,0.0,0.0,0.0,0.0,True
+data,attach_metadata(seed 1 join) + make_label sex_F mismatches,original_code,0.0,0.0,0.0,0.0,True
+data,attach_metadata(seed 1 join) + make_label age_ge65 mismatches,original_code,0.0,0.0,0.0,0.0,True
+data,attach_metadata(seed 1 join) + make_label view_PA mismatches,original_code,0.0,0.0,0.0,0.0,True
+data,attach_metadata(seed 1 join) + make_label race_nonwhite mismatches,original_code,0.0,0.0,0.0,0.0,True
+data,attach_metadata(seed 1 join) + make_label mortality mismatches,original_code,0.0,0.0,0.0,0.0,True
+kernels,bsp_statevectors max|d| (effrank),original_code,0.0,0.0,0.0,1e-09,True
+kernels,statevectors_chunked max|d| (kernel_geometry),original_code,0.0,0.0,0.0,1e-09,True
+kernels,quantum_kernel train Gram max|d| (effrank),original_code,0.0,0.0,0.0,1e-09,True
+kernels,quantum_kernels K_train max|d| (balanced_qsvm),original_code,0.0,0.0,0.0,1e-09,True
+kernels,quantum_kernels K_test max|d| (balanced_qsvm),original_code,0.0,0.0,0.0,1e-09,True
+kernels,quantum_kernels beta=0.5 max|d| train+test (t3_common),original_code,0.0,0.0,0.0,1e-09,True
+kernels,fidelity_kernel test x train max|d| (kernel_geometry),original_code,0.0,0.0,0.0,1e-09,True
+kernels,all_kernels gamma_scale,original_code,1.801487699068159,1.801487699068159,0.0,1e-09,True
+kernels,all_kernels quantum train+test max|d|,original_code,0.0,0.0,0.0,1e-09,True
+kernels,all_kernels linear train+test max|d|,original_code,0.0,0.0,0.0,1e-09,True
+kernels,all_kernels rbf_scale train+test max|d|,original_code,0.0,0.0,0.0,1e-09,True
+kernels,mps_kernel q4 unrounded max|d| (scale),original_code,0.0,0.0,0.0,1e-09,True
+kernels,mps_kernel q4 vs exact statevector Gram (unrounded),original_code,0.0,2.3314683517128287e-15,2.3314683517128287e-15,1e-09,True
+kernels,mps_kernel q4 workers=2 == workers=1,original_code,0.0,0.0,0.0,0.0,True
+kernels,mps_kernel q20 test x train max|d| (scale),original_code,0.0,0.0,0.0,1e-09,True
+kernels,"mps_kernel q20 vs exact statevector (64 x 64 block, unrounded)",original_code,0.0,9.880984919163892e-15,9.880984919163892e-15,1e-09,True
+kernels,beta_value 1 n=16,original_code,1.0,1.0,0.0,0.0,True
+kernels,beta_value 1/2 n=16,original_code,0.5,0.5,0.0,0.0,True
+kernels,beta_value 1/4 n=16,original_code,0.25,0.25,0.0,0.0,True
+kernels,beta_value 1/sqrt(q/16) n=16,original_code,1.0,1.0,0.0,0.0,True
+kernels,beta_value 1 n=20,original_code,1.0,1.0,0.0,0.0,True
+kernels,beta_value 1/2 n=20,original_code,0.5,0.5,0.0,0.0,True
+kernels,beta_value 1/4 n=20,original_code,0.25,0.25,0.0,0.0,True
+kernels,beta_value 1/sqrt(q/16) n=20,original_code,0.8944271909999159,0.8944271909999159,0.0,0.0,True
+kernels,beta_value 1 n=128,original_code,1.0,1.0,0.0,0.0,True
+kernels,beta_value 1/2 n=128,original_code,0.5,0.5,0.0,0.0,True
+kernels,beta_value 1/4 n=128,original_code,0.25,0.25,0.0,0.0,True
+kernels,beta_value 1/sqrt(q/16) n=128,original_code,0.3535533905932737,0.3535533905932737,0.0,0.0,True
+kernels,featuremap_kernels bsp_b1 train+test max|d| (screen),original_code,0.0,0.0,0.0,1e-09,True
+kernels,featuremap_kernels bsp_b0.5 train+test max|d| (screen),original_code,0.0,0.0,0.0,1e-09,True
+kernels,featuremap_kernels bsp_b0.25 train+test max|d| (screen),original_code,0.0,0.0,0.0,1e-09,True
+kernels,featuremap_kernels bsp_r2 train+test max|d| (screen),original_code,0.0,0.0,0.0,1e-09,True
+kernels,featuremap_kernels bsp_r3 train+test max|d| (screen),original_code,0.0,0.0,0.0,1e-09,True
+kernels,featuremap_kernels zz_r1_b1 train+test max|d| (screen),original_code,0.0,0.0,0.0,1e-09,True
+kernels,featuremap_kernels zz_r1_b0.5 train+test max|d| (screen),original_code,0.0,0.0,0.0,1e-09,True
+kernels,featuremap_kernels zz_r2_b1 train+test max|d| (screen),original_code,0.0,0.0,0.0,1e-09,True
+kernels,featuremap_kernels zz_r2_b0.5 train+test max|d| (screen),original_code,0.0,0.0,0.0,1e-09,True
+kernels,featuremap_kernels proj_bsp train+test max|d| (screen),original_code,0.0,0.0,0.0,1e-09,True
+kernels,featuremap_kernels proj_bsp proj_gamma,original_code,1.3848164927785809,1.3848164927785809,0.0,1e-09,True
+kernels,featuremap_kernels proj_bsp proj_median_d2,original_code,0.7221173384449939,0.7221173384449939,0.0,1e-09,True
+kernels,featuremap_kernels hwe_r2_b1 train+test max|d| (screen),original_code,0.0,0.0,0.0,1e-09,True
+kernels,featuremap_kernels hwe_r2_b0.5 train+test max|d| (screen),original_code,0.0,0.0,0.0,1e-09,True
+kernels,Sim.bloch max|d| (screen),original_code,0.0,0.0,0.0,1e-09,True
+kernels,validate_vs_saved note equal (kernel_geometry),original_code,1.0,1.0,0.0,0.0,True
+geometry,eff_rank quantum,original_code,6.937170859489026,6.937170859489026,0.0,1e-09,True
+geometry,trace_normalise quantum max|d|,original_code,0.0,0.0,0.0,1e-09,True
+geometry,eff_rank linear,original_code,3.682716077930702,3.682716077930702,0.0,1e-09,True
+geometry,trace_normalise linear max|d|,original_code,0.0,0.0,0.0,1e-09,True
+geometry,eff_rank rbf_scale,original_code,17.802773193675403,17.802773193675403,0.0,1e-09,True
+geometry,trace_normalise rbf_scale max|d|,original_code,0.0,0.0,0.0,1e-09,True
+geometry,geometric_difference C->Q linear,original_code,6.279153001209882,6.279153001209882,0.0,1e-09,True
+geometry,geometric_difference Q->C linear,original_code,1.927402291629335,1.927402291629335,0.0,1e-09,True
+geometry,geometric_difference C->Q rbf_scale,original_code,1.387808109065202,1.387808109065202,0.0,1e-09,True
+geometry,geometric_difference Q->C rbf_scale,original_code,1.2665966606648476,1.2665966606648476,0.0,1e-09,True
+geometry,model_complexity s_K quantum,original_code,1.3856908653621995,1.3856908653621995,0.0,1e-09,True
+geometry,model_complexity s_simple quantum,original_code,76.10069257416102,76.10069257416102,0.0,1e-09,True
+geometry,kta quantum,original_code,0.061052655388396,0.061052655388396,0.0,1e-09,True
+geometry,label variance v_k (k=1..50) max|d| quantum,original_code,0.0,0.0,0.0,1e-09,True
+geometry,model_complexity s_K linear,original_code,0.3823433209885706,0.3823433209885706,0.0,1e-09,True
+geometry,model_complexity s_simple linear,original_code,92.10836507343014,92.10836507343014,0.0,1e-09,True
+geometry,kta linear,original_code,0.0560470313263532,0.0560470313263532,0.0,1e-09,True
+geometry,label variance v_k (k=1..50) max|d| linear,original_code,0.0,0.0,0.0,1e-09,True
+geometry,model_complexity s_K rbf_scale,original_code,1.976236152663636,1.976236152663636,0.0,1e-09,True
+geometry,model_complexity s_simple rbf_scale,original_code,76.09557219070402,76.09557219070402,0.0,1e-09,True
+geometry,kta rbf_scale,original_code,0.0590124766720263,0.0590124766720263,0.0,1e-09,True
+geometry,label variance v_k (k=1..50) max|d| rbf_scale,original_code,0.0,0.0,0.0,1e-09,True
+geometry,concentration offdiag_mean (screen),original_code,0.435912058180227,0.435912058180227,0.0,1e-09,True
+geometry,concentration offdiag_sd (screen),original_code,0.2640567370091833,0.2640567370091833,0.0,1e-09,True
+geometry,concentration offdiag_frac_lt_1e-3 (screen),original_code,0.0057863798804315,0.0057863798804315,0.0,1e-09,True
+geometry,concentration offdiag_frac_lt_1e-2 (screen),original_code,0.0303090522471972,0.0303090522471972,0.0,1e-09,True
+geometry,concentration eff_rank (screen),original_code,6.937170859489026,6.937170859489026,0.0,1e-09,True
+geometry,concentration_full offdiag_mean (scale),original_code,0.435912058180227,0.435912058180227,0.0,1e-09,True
+geometry,concentration_full offdiag_median (scale),original_code,0.429959145,0.429959145,0.0,1e-09,True
+geometry,concentration_full offdiag_std (scale),original_code,0.2640567370091833,0.2640567370091833,0.0,1e-09,True
+geometry,concentration_full offdiag_mean_unrounded (scale),original_code,0.4359120581808516,0.4359120581808516,0.0,1e-09,True
+geometry,concentration_full offdiag_max (scale),original_code,0.99973064,0.99973064,0.0,1e-09,True
+geometry,concentration_full frac_below_1e-3 (scale),original_code,0.0057863798804315,0.0057863798804315,0.0,1e-09,True
+geometry,concentration_full frac_above_0.5 (scale),original_code,0.4171832381461318,0.4171832381461318,0.0,1e-09,True
+geometry,concentration_full eff_rank (scale),original_code,6.937170859489026,6.937170859489026,0.0,1e-09,True
+geometry,concentration_full eig_min (scale),original_code,-2.353624543607636e-07,-2.353624543607636e-07,0.0,1e-09,True
+geometry,concentration_full eig_max (scale),original_code,867.9516062686278,867.9516062686278,0.0,1e-09,True
+geometry,geometry_block g_rbf_to_q (screen),original_code,1.387808109065202,1.387808109065202,0.0,1e-09,True
+geometry,geometry_block g_q_to_rbf (screen),original_code,1.2665966606648476,1.2665966606648476,0.0,1e-09,True
+geometry,geometry_block g_lin_to_q (screen),original_code,6.279153001209882,6.279153001209882,0.0,1e-09,True
+geometry,geometry_block g_q_to_lin (screen),original_code,1.927402291629335,1.927402291629335,0.0,1e-09,True
+geometry,geometry_block s_q (screen),original_code,1.3856908653621995,1.3856908653621995,0.0,1e-09,True
+geometry,geometry_block s_rbf (screen),original_code,1.976236152663636,1.976236152663636,0.0,1e-09,True
+geometry,geometry_block s_lin (screen),original_code,0.3823433209885706,0.3823433209885706,0.0,1e-09,True
+geometry,geometry_block ratio_rbf (screen),original_code,0.7404805308388289,0.7404805308388289,0.0,1e-09,True
+geometry,geometry_block ratio_lin (screen),original_code,0.0069981786200536,0.0069981786200536,0.0,1e-09,True
+geometry,synthetic_labels huang label mismatches,original_code,0.0,0.0,0.0,0.0,True
+geometry,synthetic_labels top1 label mismatches,original_code,0.0,0.0,0.0,0.0,True
+geometry,synthetic_labels huang_top_eig,original_code,2.027286927677982,2.027286927677982,0.0,1e-09,True
+geometry,synthetic_labels g_centred_rbf_to_q,original_code,1.4238282648121514,1.4238282648121514,0.0,1e-09,True
+svm,fit_eval_proba cw=None test_accuracy (balanced_qsvm),original_code,0.726890756302521,0.726890756302521,0.0,1e-06,True
+svm,fit_eval_proba cw=None test_precision (balanced_qsvm),original_code,0.5636363636363636,0.5636363636363636,0.0,1e-06,True
+svm,fit_eval_proba cw=None test_recall (balanced_qsvm),original_code,0.4305555555555556,0.4305555555555556,0.0,1e-06,True
+svm,fit_eval_proba cw=None test_f1 (balanced_qsvm),original_code,0.4881889763779528,0.4881889763779528,0.0,1e-06,True
+svm,fit_eval_proba cw=None auc_proba (balanced_qsvm),original_code,0.6566265060240963,0.6566265060240963,0.0,1e-06,True
+svm,fit_eval_proba cw=None auc_decision (balanced_qsvm),original_code,0.6782128514056224,0.6782128514056224,0.0,1e-06,True
+svm,fit_eval_proba cw=None n_pred_pos (balanced_qsvm),original_code,55.0,55.0,0.0,1e-06,True
+svm,fit_eval_proba cw=None collapse (balanced_qsvm),original_code,0.0,0.0,0.0,1e-06,True
+svm,fit_eval_proba cw=None n_sv (balanced_qsvm),original_code,1154.0,1154.0,0.0,1e-06,True
+svm,fit_eval_raw cw=None test_f1 (scale),original_code,0.247191011235955,0.247191011235955,0.0,1e-06,True
+svm,fit_eval_raw cw=None test_acc (scale),original_code,0.7184873949579832,0.7184873949579832,0.0,1e-06,True
+svm,fit_eval_raw cw=None test_auc (scale),original_code,0.676037483266399,0.676037483266399,0.0,1e-06,True
+svm,fit_eval_raw cw=None collapse (scale),original_code,0.0,0.0,0.0,1e-06,True
+svm,fit_eval_raw cw=None n_pred_pos (scale),original_code,17.0,17.0,0.0,1e-06,True
+svm,fit_eval_raw cw=None n_sv (scale),original_code,1144.0,1144.0,0.0,1e-06,True
+svm,fit_eval_raw cw=None train_f1 (scale),original_code,0.3455233291298865,0.3455233291298865,0.0,1e-06,True
+svm,fit_eval_raw cw=None train_acc (scale),original_code,0.7262658227848101,0.7262658227848101,0.0,1e-06,True
+svm,fit_svc balanced=False f1 (screen),original_code,0.247191011235955,0.247191011235955,0.0,1e-06,True
+svm,fit_svc balanced=False acc (screen),original_code,0.7184873949579832,0.7184873949579832,0.0,1e-06,True
+svm,fit_svc balanced=False auc (screen),original_code,0.676037483266399,0.676037483266399,0.0,1e-06,True
+svm,fit_svc balanced=False n_pred_pos (screen),original_code,17.0,17.0,0.0,1e-06,True
+svm,fit_svc balanced=False collapse (screen),original_code,0.0,0.0,0.0,1e-06,True
+svm,fit_eval_proba cw=balanced test_accuracy (balanced_qsvm),original_code,0.6596638655462185,0.6596638655462185,0.0,1e-06,True
+svm,fit_eval_proba cw=balanced test_precision (balanced_qsvm),original_code,0.4526315789473684,0.4526315789473684,0.0,1e-06,True
+svm,fit_eval_proba cw=balanced test_recall (balanced_qsvm),original_code,0.5972222222222222,0.5972222222222222,0.0,1e-06,True
+svm,fit_eval_proba cw=balanced test_f1 (balanced_qsvm),original_code,0.5149700598802395,0.5149700598802395,0.0,1e-06,True
+svm,fit_eval_proba cw=balanced auc_proba (balanced_qsvm),original_code,0.2669009370816599,0.2669009370816599,0.0,1e-06,True
+svm,fit_eval_proba cw=balanced auc_decision (balanced_qsvm),original_code,0.7330990629183399,0.7330990629183399,0.0,1e-06,True
+svm,fit_eval_proba cw=balanced n_pred_pos (balanced_qsvm),original_code,95.0,95.0,0.0,1e-06,True
+svm,fit_eval_proba cw=balanced collapse (balanced_qsvm),original_code,0.0,0.0,0.0,1e-06,True
+svm,fit_eval_proba cw=balanced n_sv (balanced_qsvm),original_code,1896.0,1896.0,0.0,1e-06,True
+svm,fit_eval_raw cw=balanced test_f1 (scale),original_code,0.5477707006369427,0.5477707006369427,0.0,1e-06,True
+svm,fit_eval_raw cw=balanced test_acc (scale),original_code,0.7016806722689075,0.7016806722689075,0.0,1e-06,True
+svm,fit_eval_raw cw=balanced test_auc (scale),original_code,0.6977911646586344,0.6977911646586344,0.0,1e-06,True
+svm,fit_eval_raw cw=balanced collapse (scale),original_code,0.0,0.0,0.0,1e-06,True
+svm,fit_eval_raw cw=balanced n_pred_pos (scale),original_code,85.0,85.0,0.0,1e-06,True
+svm,fit_eval_raw cw=balanced n_sv (scale),original_code,1431.0,1431.0,0.0,1e-06,True
+svm,fit_eval_raw cw=balanced train_f1 (scale),original_code,0.5303867403314917,0.5303867403314917,0.0,1e-06,True
+svm,fit_eval_raw cw=balanced train_acc (scale),original_code,0.6861814345991561,0.6861814345991561,0.0,1e-06,True
+svm,fit_svc balanced=True f1 (screen),original_code,0.5477707006369427,0.5477707006369427,0.0,1e-06,True
+svm,fit_svc balanced=True acc (screen),original_code,0.7016806722689075,0.7016806722689075,0.0,1e-06,True
+svm,fit_svc balanced=True auc (screen),original_code,0.6977911646586344,0.6977911646586344,0.0,1e-06,True
+svm,fit_svc balanced=True n_pred_pos (screen),original_code,85.0,85.0,0.0,1e-06,True
+svm,fit_svc balanced=True collapse (screen),original_code,0.0,0.0,0.0,1e-06,True
+svm,cv_svc f1 (screen),original_code,0.5219516149635707,0.5219516149635707,0.0,1e-06,True
+svm,cv_svc acc (screen),original_code,0.6793292598250243,0.6793292598250243,0.0,1e-06,True
+svm,cv_svc auc (screen),original_code,0.6894325471640259,0.6894325471640259,0.0,1e-06,True
+svm,fit_precomputed C=0.1 test_f1 (t3_common),original_code,0.5375,0.5375,0.0,1e-06,True
+svm,fit_precomputed C=0.1 test_accuracy (t3_common),original_code,0.6890756302521008,0.6890756302521008,0.0,1e-06,True
+svm,fit_precomputed C=0.1 test_auc_decision (t3_common),original_code,0.7103413654618475,0.7103413654618475,0.0,1e-06,True
+svm,fit_precomputed C=0.1 n_pred_pos (t3_common),original_code,88.0,88.0,0.0,1e-06,True
+svm,fit_precomputed C=0.1 collapse (t3_common),original_code,0.0,0.0,0.0,1e-06,True
+svm,fit_precomputed C=0.1 n_sv (t3_common),original_code,1498.0,1498.0,0.0,1e-06,True
+svm,fit_precomputed C=1 test_f1 (t3_common),original_code,0.5477707006369427,0.5477707006369427,0.0,1e-06,True
+svm,fit_precomputed C=1 test_accuracy (t3_common),original_code,0.7016806722689075,0.7016806722689075,0.0,1e-06,True
+svm,fit_precomputed C=1 test_auc_decision (t3_common),original_code,0.6977911646586344,0.6977911646586344,0.0,1e-06,True
+svm,fit_precomputed C=1 n_pred_pos (t3_common),original_code,85.0,85.0,0.0,1e-06,True
+svm,fit_precomputed C=1 collapse (t3_common),original_code,0.0,0.0,0.0,1e-06,True
+svm,fit_precomputed C=1 n_sv (t3_common),original_code,1431.0,1431.0,0.0,1e-06,True
+svm,fit_precomputed C=100 test_f1 (t3_common),original_code,0.567741935483871,0.567741935483871,0.0,1e-06,True
+svm,fit_precomputed C=100 test_accuracy (t3_common),original_code,0.7184873949579832,0.7184873949579832,0.0,1e-06,True
+svm,fit_precomputed C=100 test_auc_decision (t3_common),original_code,0.6782128514056225,0.6782128514056225,0.0,1e-06,True
+svm,fit_precomputed C=100 n_pred_pos (t3_common),original_code,83.0,83.0,0.0,1e-06,True
+svm,fit_precomputed C=100 collapse (t3_common),original_code,0.0,0.0,0.0,1e-06,True
+svm,fit_precomputed C=100 n_sv (t3_common),original_code,1397.0,1397.0,0.0,1e-06,True
+svm,cv_f1_precomputed C=0.1 (t3_common),original_code,0.5225656142894827,0.5225656142894827,0.0,1e-06,True
+svm,cv_f1_precomputed C=1 (t3_common),original_code,0.5219516149635707,0.5219516149635707,0.0,1e-06,True
+svm,cv_f1_precomputed C=10 (t3_common),original_code,0.5180603344239598,0.5180603344239598,0.0,1e-06,True
+svm,fit_balanced_precomputed test_accuracy (noise),original_code,0.7016806722689075,0.7016806722689075,0.0,1e-06,True
+svm,fit_balanced_precomputed test_precision (noise),original_code,0.5058823529411764,0.5058823529411764,0.0,1e-06,True
+svm,fit_balanced_precomputed test_recall (noise),original_code,0.5972222222222222,0.5972222222222222,0.0,1e-06,True
+svm,fit_balanced_precomputed test_f1 (noise),original_code,0.5477707006369427,0.5477707006369427,0.0,1e-06,True
+svm,fit_balanced_precomputed auc_decision (noise),original_code,0.6977911646586344,0.6977911646586344,0.0,1e-06,True
+svm,fit_balanced_precomputed n_pred_pos (noise),original_code,85.0,85.0,0.0,1e-06,True
+svm,fit_balanced_precomputed collapse (noise),original_code,0.0,0.0,0.0,1e-06,True
+svm,fit_balanced_precomputed n_sv (noise),original_code,1431.0,1431.0,0.0,1e-06,True
+svm,fit_balanced_features linear test_accuracy (noise),original_code,0.6764705882352942,0.6764705882352942,0.0,1e-06,True
+svm,fit_balanced_features linear test_precision (noise),original_code,0.4736842105263157,0.4736842105263157,0.0,1e-06,True
+svm,fit_balanced_features linear test_recall (noise),original_code,0.625,0.625,0.0,1e-06,True
+svm,fit_balanced_features linear test_f1 (noise),original_code,0.5389221556886228,0.5389221556886228,0.0,1e-06,True
+svm,fit_balanced_features linear auc_decision (noise),original_code,0.7205488621151271,0.7205488621151271,0.0,1e-06,True
+svm,fit_balanced_features linear n_pred_pos (noise),original_code,95.0,95.0,0.0,1e-06,True
+svm,fit_balanced_features linear collapse (noise),original_code,0.0,0.0,0.0,1e-06,True
+svm,fit_balanced_features linear n_sv (noise),original_code,1500.0,1500.0,0.0,1e-06,True
+svm,fit_balanced_features rbf test_accuracy (noise),original_code,0.726890756302521,0.726890756302521,0.0,1e-06,True
+svm,fit_balanced_features rbf test_precision (noise),original_code,0.5443037974683544,0.5443037974683544,0.0,1e-06,True
+svm,fit_balanced_features rbf test_recall (noise),original_code,0.5972222222222222,0.5972222222222222,0.0,1e-06,True
+svm,fit_balanced_features rbf test_f1 (noise),original_code,0.5695364238410596,0.5695364238410596,0.0,1e-06,True
+svm,fit_balanced_features rbf auc_decision (noise),original_code,0.6880856760374832,0.6880856760374832,0.0,1e-06,True
+svm,fit_balanced_features rbf n_pred_pos (noise),original_code,79.0,79.0,0.0,1e-06,True
+svm,fit_balanced_features rbf collapse (noise),original_code,0.0,0.0,0.0,1e-06,True
+svm,fit_balanced_features rbf n_sv (noise),original_code,1430.0,1430.0,0.0,1e-06,True
+svm,learning_curves f1 max|d| over 64 rows (kernel_geometry),original_code,0.0,0.0,0.0,1e-06,True
+svm,learning_curves accuracy max|d| over 64 rows (kernel_geometry),original_code,0.0,0.0,0.0,1e-06,True
+svm,learning_curves auc max|d| over 64 rows (kernel_geometry),original_code,0.0,0.0,0.0,1e-06,True
+svm,learning_curves n_pred_pos max|d| over 64 rows (kernel_geometry),original_code,0.0,0.0,0.0,1e-06,True
+svm,learning_curves n_train max|d| over 64 rows (kernel_geometry),original_code,0.0,0.0,0.0,1e-06,True
+svm,learning_curves n_pos_train max|d| over 64 rows (kernel_geometry),original_code,0.0,0.0,0.0,1e-06,True
+svm,fit_eval_classical svm_linear_bal test_accuracy same features (classical_baselines),original_code,0.6764705882352942,0.6764705882352942,0.0,1e-06,True
+svm,fit_eval_classical svm_linear_bal test_f1 same features (classical_baselines),original_code,0.5389221556886228,0.5389221556886228,0.0,1e-06,True
+svm,fit_eval_classical svm_linear_bal test_auc same features (classical_baselines),original_code,0.7205488621151271,0.7205488621151271,0.0,1e-06,True
+svm,fit_eval_classical svm_linear_bal n_pred_pos same features (classical_baselines),original_code,95.0,95.0,0.0,1e-06,True
+svm,full_embedding_ceiling test_accuracy (classical_baselines),original_code,0.6764705882352942,0.6764705882352942,0.0,1e-06,True
+svm,full_embedding_ceiling test_f1 (classical_baselines),original_code,0.5276073619631901,0.5276073619631901,0.0,1e-06,True
+svm,full_embedding_ceiling test_auc (classical_baselines),original_code,0.6562918340026774,0.6562918340026774,0.0,1e-06,True
+svm,full_embedding_ceiling n_pred_pos (classical_baselines),original_code,91.0,91.0,0.0,1e-06,True
+svm,classical_baselines_for_q svm_linear_bal test_f1 seeded PCA (classical_baselines),original_code,0.5389221556886228,0.5389221556886228,0.0,1e-06,True
+svm,classical_baselines_for_q svm_linear_bal test_accuracy seeded PCA (classical_baselines),original_code,0.6764705882352942,0.6764705882352942,0.0,1e-06,True
+svm,classical_baselines_for_q svm_linear_bal test_auc seeded PCA (classical_baselines),original_code,0.7203815261044176,0.7203815261044176,0.0,1e-06,True
+svm,classical_baselines_for_q svm_linear_bal hyperparams equal,original_code,1.0,1.0,0.0,0.0,True
+svm,classical_baselines_for_q logreg_bal test_f1 seeded PCA (classical_baselines),original_code,0.5411764705882353,0.5411764705882353,0.0,1e-06,True
+svm,classical_baselines_for_q logreg_bal test_accuracy seeded PCA (classical_baselines),original_code,0.6722689075630253,0.6722689075630253,0.0,1e-06,True
+svm,classical_baselines_for_q logreg_bal test_auc seeded PCA (classical_baselines),original_code,0.7179551539491299,0.7179551539491299,0.0,1e-06,True
+svm,classical_baselines_for_q logreg_bal hyperparams equal,original_code,1.0,1.0,0.0,0.0,True
+svm,classical_baselines_for_q svm_rbf_cv test_f1 seeded PCA (classical_baselines),original_code,0.5512820512820513,0.5512820512820513,0.0,1e-06,True
+svm,classical_baselines_for_q svm_rbf_cv test_accuracy seeded PCA (classical_baselines),original_code,0.7058823529411765,0.7058823529411765,0.0,1e-06,True
+svm,classical_baselines_for_q svm_rbf_cv test_auc seeded PCA (classical_baselines),original_code,0.7252342704149933,0.7252342704149933,0.0,1e-06,True
+svm,classical_baselines_for_q svm_rbf_cv hyperparams equal,original_code,1.0,1.0,0.0,0.0,True
+svm,classical_baselines_for_q hgb_bal test_f1 seeded PCA (classical_baselines),original_code,0.4161073825503356,0.4161073825503356,0.0,1e-06,True
+svm,classical_baselines_for_q hgb_bal test_accuracy seeded PCA (classical_baselines),original_code,0.634453781512605,0.634453781512605,0.0,1e-06,True
+svm,classical_baselines_for_q hgb_bal test_auc seeded PCA (classical_baselines),original_code,0.6521084337349399,0.6521084337349399,0.0,1e-06,True
+svm,classical_baselines_for_q hgb_bal hyperparams equal,original_code,1.0,1.0,0.0,0.0,True
+stats,paired_bootstrap delta_mean (aggregate_baselines),original_code,0.0069999999999999,0.0069999999999999,0.0,0.0,True
+stats,paired_bootstrap delta_std (aggregate_baselines),original_code,0.0141813649241217,0.0141813649241217,0.0,0.0,True
+stats,paired_bootstrap ci_low_95 (aggregate_baselines),original_code,-0.002,-0.002,0.0,0.0,True
+stats,paired_bootstrap ci_high_95 (aggregate_baselines),original_code,0.0149999999999999,0.0149999999999999,0.0,0.0,True
+stats,paired_bootstrap p_value (aggregate_baselines),original_code,0.0707,0.0707,0.0,0.0,True
+stats,paired_bootstrap delta_mean (aggregate_balanced),original_code,0.0069999999999999,0.0069999999999999,0.0,0.0,True
+stats,paired_bootstrap delta_std (aggregate_balanced),original_code,0.0141813649241217,0.0141813649241217,0.0,0.0,True
+stats,paired_bootstrap ci_low_95 (aggregate_balanced),original_code,-0.002,-0.002,0.0,0.0,True
+stats,paired_bootstrap ci_high_95 (aggregate_balanced),original_code,0.0149999999999999,0.0149999999999999,0.0,0.0,True
+stats,paired_bootstrap p_value (aggregate_balanced),original_code,0.0707,0.0707,0.0,0.0,True
+stats,signflip_p one-sided,original_code,0.111328125,0.111328125,0.0,0.0,True
+stats,signflip_p two-sided,original_code,0.22265625,0.22265625,0.0,0.0,True

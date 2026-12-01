@@ -1,0 +1,55 @@
+{
+  "experiment": "2026-11_finite_shot_large_q_train_only",
+  "status": "post_hoc",
+  "n_units": 100,
+  "n_unmatched_stored": 0,
+  "features_equal_units": 0,
+  "T1_4096_shots": {
+    "cells": 10,
+    "within_margin": 8,
+    "stored_within_margin": 9,
+    "largest_abs_mean": 0.016423744,
+    "largest_abs_interval_bound": 0.028355295,
+    "cells_outside": [
+      "medsiglip-v2 q=96: -0.0164 [-0.0284, -0.0045]",
+      "medsiglip-v2 q=256: -0.0100 [-0.0213, +0.0013]"
+    ]
+  },
+  "T2_S_tol": {
+    "psd": {
+      "cells": 10,
+      "same_as_stored": 8,
+      "moved": [
+        "rad-dino q=512: 4096 -> 1024",
+        "medsiglip-v2 q=256: 4096 -> 16384"
+      ]
+    },
+    "raw": {
+      "cells": 10,
+      "same_as_stored": 8,
+      "moved": [
+        "rad-dino q=512: 4096 -> 1024",
+        "medsiglip-v2 q=256: 4096 -> 16384"
+      ]
+    }
+  },
+  "T3_parity": {
+    "ahead_psd_total": 0,
+    "behind_psd_by_level": {
+      "exact": 1,
+      "psd_64": 10,
+      "psd_256": 10,
+      "psd_1024": 10,
+      "psd_4096": 7,
+      "psd_16384": 4
+    },
+    "stored_behind_psd_by_level": {
+      "exact": 0,
+      "psd_64": 10,
+      "psd_256": 10,
+      "psd_1024": 10,
+      "psd_4096": 8,
+      "psd_16384": 1
+    }
+  }
+}

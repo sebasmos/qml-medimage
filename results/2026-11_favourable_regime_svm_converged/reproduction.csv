@@ -1,0 +1,31 @@
+quantity,scope,n_units,n_equal_1e-12,max_abs_diff,mean_abs_diff,mean_signed_diff_this_run_minus_stored,n_units_this_run_higher,n_units_this_run_lower,note
+"row counts (train, test) equal to the stored unit",both encoders,200,200,0.0,0.0,,-1,-1,difference = 1 if a row count differs
+"class share, training rows",both encoders,200,200,5.551115123125783e-17,2.7755575615628914e-17,,-1,-1,rebuilt engineered label against the stored second widening
+"class share, test rows",both encoders,200,200,5.551115123125783e-17,2.4980018054066023e-17,,-1,-1,rebuilt engineered label against the stored second widening
+quantum SVM with the stored cap: pick differs from the stored pick,both encoders,200,199,1.0,0.005,,-1,-1,difference = 1 if C (or the bandwidth) differs
+quantum SVM with the stored cap: CV accuracy of the pick,both encoders,200,197,0.0005277044854882229,5.297875295150467e-06,-5.297875295088294e-06,0,3,"this run against the stored second widening, stage 5"
+quantum SVM with the stored cap: test accuracy,both encoders,200,199,0.012658227848101333,6.329113924056439e-05,6.32911392404889e-05,1,0,"this run against the stored second widening, stage 5"
+RBF SVM with the stored cap: pick differs from the stored pick,both encoders,200,177,1.0,0.115,,-1,-1,difference = 1 if C (or the bandwidth) differs
+RBF SVM with the stored cap: CV accuracy of the pick,both encoders,200,155,0.0052714900708235035,0.00020037494792393028,-1.052631578947083e-05,23,22,"this run against the stored second widening, stage 5"
+RBF SVM with the stored cap: test accuracy,both encoders,200,170,0.016806722689075793,0.001346044747012769,-0.0006734212672410778,8,22,"this run against the stored second widening, stage 5"
+linear SVM with the stored cap: pick differs from the stored pick,both encoders,200,200,0.0,0.0,,-1,-1,difference = 1 if C (or the bandwidth) differs
+linear SVM with the stored cap: CV accuracy of the pick,both encoders,200,198,0.0005277044854882229,5.27010137481132e-06,-5.27010137481132e-06,0,2,"this run against the stored second widening, stage 5"
+linear SVM with the stored cap: test accuracy,both encoders,200,200,1.1102230246251565e-16,1.1102230246251566e-18,-1.1102230246251566e-18,0,0,"this run against the stored second widening, stage 5"
+quantum SVM with the stored cap: pick differs from the stored pick,medsiglip-448-v2,100,99,1.0,0.01,,-1,-1,difference = 1 if C (or the bandwidth) differs
+quantum SVM with the stored cap: CV accuracy of the pick,medsiglip-448-v2,100,97,0.0005277044854882229,1.0595750590247643e-05,-1.0595750590183251e-05,0,3,"this run against the stored second widening, stage 5"
+quantum SVM with the stored cap: test accuracy,medsiglip-448-v2,100,99,0.012658227848101333,0.00012658227848107216,0.00012658227848099223,1,0,"this run against the stored second widening, stage 5"
+RBF SVM with the stored cap: pick differs from the stored pick,medsiglip-448-v2,100,93,1.0,0.07,,-1,-1,difference = 1 if C (or the bandwidth) differs
+RBF SVM with the stored cap: CV accuracy of the pick,medsiglip-448-v2,100,80,0.0026371337314261556,0.00018441883071798726,-3.69948618247462e-05,9,11,"this run against the stored second widening, stage 5"
+RBF SVM with the stored cap: test accuracy,medsiglip-448-v2,100,89,0.016806722689075793,0.0010091125057618423,-8.474275786263475e-05,4,7,"this run against the stored second widening, stage 5"
+linear SVM with the stored cap: pick differs from the stored pick,medsiglip-448-v2,100,100,0.0,0.0,,-1,-1,difference = 1 if C (or the bandwidth) differs
+linear SVM with the stored cap: CV accuracy of the pick,medsiglip-448-v2,100,99,0.0005277044854882229,5.277044854882229e-06,-5.277044854882229e-06,0,1,"this run against the stored second widening, stage 5"
+linear SVM with the stored cap: test accuracy,medsiglip-448-v2,100,100,0.0,0.0,0.0,0,0,"this run against the stored second widening, stage 5"
+quantum SVM with the stored cap: pick differs from the stored pick,rad-dino,100,100,0.0,0.0,,-1,-1,difference = 1 if C (or the bandwidth) differs
+quantum SVM with the stored cap: CV accuracy of the pick,rad-dino,100,100,1.1102230246251565e-16,5.329070518200751e-17,6.661338147750939e-18,0,0,"this run against the stored second widening, stage 5"
+quantum SVM with the stored cap: test accuracy,rad-dino,100,100,1.1102230246251565e-16,5.662137425588298e-17,-1.4432899320127036e-17,0,0,"this run against the stored second widening, stage 5"
+RBF SVM with the stored cap: pick differs from the stored pick,rad-dino,100,84,1.0,0.16,,-1,-1,difference = 1 if C (or the bandwidth) differs
+RBF SVM with the stored cap: CV accuracy of the pick,rad-dino,100,75,0.0052714900708235035,0.00021633106512987334,1.5942230245804547e-05,14,11,"this run against the stored second widening, stage 5"
+RBF SVM with the stored cap: test accuracy,rad-dino,100,81,0.01680672268907557,0.0016829769882636958,-0.0012620997766195207,4,15,"this run against the stored second widening, stage 5"
+linear SVM with the stored cap: pick differs from the stored pick,rad-dino,100,100,0.0,0.0,,-1,-1,difference = 1 if C (or the bandwidth) differs
+linear SVM with the stored cap: CV accuracy of the pick,rad-dino,100,99,0.0005263157894738191,5.263157894740411e-06,-5.263157894740411e-06,0,1,"this run against the stored second widening, stage 5"
+linear SVM with the stored cap: test accuracy,rad-dino,100,100,1.1102230246251565e-16,2.220446049250313e-18,-2.220446049250313e-18,0,0,"this run against the stored second widening, stage 5"

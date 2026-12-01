@@ -1,0 +1,1058 @@
+{
+ "about": "Data units of the reading groups (source file, protocol, cell prefix) that hold a lead cell or a related reading of one under the looser key of amendment 6, point 4: which seeds, draws and rows each group is computed on, what it contains or overlaps, and how the README of its folder presents it. Read from the run scripts and README files before any count of stage 2c.",
+ "units": [
+  {
+   "source_file": "2026-11_method_hybrid_kernels_pqk/b_contrasts.csv",
+   "protocol": "",
+   "cell_prefix": "",
+   "data_unit": "random splits, seed files 0-19, full training rows (rows with a known label)",
+   "contains": [
+    "random splits, seed files 0-4, full training rows (rows with a known label)",
+    "random splits, seed files 0-9, full training rows (rows with a known label)",
+    "random splits, seed files 10-19, full training rows (rows with a known label)",
+    "training subsample draw 0, seed files 0-19, same test rows",
+    "training subsample draws 1-4, seed files 0-19, same test rows"
+   ],
+   "overlaps": [
+    "temporal split (train 2008-2013, test 2014-2016), seed files 0-19"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "first reading",
+   "readme_presents_as": "first reading",
+   "readme_quote": "",
+   "evidence": "Each seed has its own seed file (a cohort sample of about 2,370 studies, one per patient; patients recur across seed files: RUNBOOK.md:59, README.md:150) and one stratified 80/10/10 split with random_state = seed (qml_exact/data.py:128-145, 162-166; run_b.py:185-186). The unit over seed files 0-9 is the stage 1 reading of comparison.csv, which is not in this list. aggregate_b.py:12, 91 reads parts_b for the insurance label at full training size, 20 seeds.",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_method_hybrid_kernels_pqk/c12_contrasts.csv",
+   "protocol": "H1 control (C12) table",
+   "cell_prefix": "",
+   "data_unit": "random splits, seed files 0-19, full training rows (rows with a known label)",
+   "contains": [
+    "random splits, seed files 0-4, full training rows (rows with a known label)",
+    "random splits, seed files 0-9, full training rows (rows with a known label)",
+    "random splits, seed files 10-19, full training rows (rows with a known label)",
+    "training subsample draw 0, seed files 0-19, same test rows",
+    "training subsample draws 1-4, seed files 0-19, same test rows"
+   ],
+   "overlaps": [
+    "temporal split (train 2008-2013, test 2014-2016), seed files 0-19"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "The classical sets C12 and C7t are fitted in a new run on the same seeds, splits and folds; the hybrid side is taken from the stored parts_b fits.",
+   "readme_presents_as": "control",
+   "readme_quote": "The control (specified in `RUNBOOK.md` before it was run, with its decision rule) gives the classical side all the width flexibility (README.md:203)",
+   "evidence": "Each seed has its own seed file (a cohort sample of about 2,370 studies, one per patient; patients recur across seed files: RUNBOOK.md:59, README.md:150) and one stratified 80/10/10 split with random_state = seed (qml_exact/data.py:128-145, 162-166; run_b.py:185-186). For a finding label, rows with an uncertain label are dropped before the split (2026-11_method_chexpert_labels/run.py:85-101), identically in every table of that label. run_c12.py:40-41 same loader and split per label and seed; README.md:203 says the same cells, seeds, splits and folds as B, C2 (draw 0) and C3; aggregate_c12.py:50-52. The label cells use the rows of c3_contrasts.csv, the regime cells those of b_contrasts.csv.",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_method_hybrid_kernels_pqk/x03_cells.csv",
+   "protocol": "X03 temporal split",
+   "cell_prefix": "",
+   "data_unit": "temporal split (train 2008-2013, test 2014-2016), seed files 0-19",
+   "contains": [],
+   "overlaps": [
+    "random splits, seed files 0-19, full training rows (rows with a known label)",
+    "random splits, seed files 0-4, full training rows (rows with a known label)",
+    "random splits, seed files 10-19, full training rows (rows with a known label)",
+    "training subsample draw 0, seed files 0-19, same test rows",
+    "training subsample draws 1-4, seed files 0-19, same test rows"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "The same 20 seed files are split by period instead of at random: studies of 2008 to 2013 train, studies of 2014 to 2016 test, no validation part, a smaller training set; one study per patient, so training and test patients differ within a seed file.",
+   "readme_presents_as": "sensitivity check",
+   "readme_quote": "Temporal split by `anchor_year_group`: train on 2008-2010 and 2011-2013 (about 1,470 rows), test on 2014-2016 (about 890 rows) (RUNBOOK.md:74)",
+   "evidence": "run_r4.py:291-298 temporal_split replaces split_like_qsvm only; RUNBOOK.md:74: 2 encoders x q 8, 12, 64 x 20 seeds, the 20 seed files redraw the cohort sample, the inner folds use the seed, one study per patient per seed file. Same rows as the random splits, other assignment to training and test.",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_method_hybrid_kernels_pqk/m22b_cells.csv",
+   "protocol": "follow-up B stored fits (parts_b), per q",
+   "cell_prefix": "",
+   "data_unit": "random splits, seed files 0-19, full training rows (rows with a known label)",
+   "contains": [
+    "random splits, seed files 0-4, full training rows (rows with a known label)",
+    "random splits, seed files 0-9, full training rows (rows with a known label)",
+    "random splits, seed files 10-19, full training rows (rows with a known label)",
+    "training subsample draw 0, seed files 0-19, same test rows",
+    "training subsample draws 1-4, seed files 0-19, same test rows"
+   ],
+   "overlaps": [
+    "temporal split (train 2008-2013, test 2014-2016), seed files 0-19"
+   ],
+   "same_fits_as": "2026-11_method_hybrid_kernels_pqk/b_contrasts.csv, protocol \"\"",
+   "what_differs_from_the_first_reading": "Per-q tabulation of the stored parts_b fits (column old); the first reading tabulates the same fits per regime.",
+   "readme_presents_as": "first reading",
+   "readme_quote": "",
+   "evidence": "Each seed has its own seed file (a cohort sample of about 2,370 studies, one per patient; patients recur across seed files: RUNBOOK.md:59, README.md:150) and one stratified 80/10/10 split with random_state = seed (qml_exact/data.py:128-145, 162-166; run_b.py:185-186). aggregate_r4.py:149, 340-350 column old = cell means of parts_b; regime rows equal b_contrasts.csv in 24 of 24 rows (duplicate check G2-D11).",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_method_hybrid_kernels_pqk/m22b_cells.csv",
+   "protocol": "M22b full rerun/MinMax fitted on training rows",
+   "cell_prefix": "",
+   "data_unit": "random splits, seed files 0-19, full training rows (rows with a known label)",
+   "contains": [
+    "random splits, seed files 0-4, full training rows (rows with a known label)",
+    "random splits, seed files 0-9, full training rows (rows with a known label)",
+    "random splits, seed files 10-19, full training rows (rows with a known label)",
+    "training subsample draw 0, seed files 0-19, same test rows",
+    "training subsample draws 1-4, seed files 0-19, same test rows"
+   ],
+   "overlaps": [
+    "temporal split (train 2008-2013, test 2014-2016), seed files 0-19"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Full rerun of every run of follow-up B with the MinMax step fitted on the training rows only; same seeds, splits and folds.",
+   "readme_presents_as": "sensitivity check",
+   "readme_quote": "the pinned results of B are kept as reported either way (the rerun is the sensitivity, not a replacement). (RUNBOOK.md:73)",
+   "evidence": "Each seed has its own seed file (a cohort sample of about 2,370 studies, one per patient; patients recur across seed files: RUNBOOK.md:59, README.md:150) and one stratified 80/10/10 split with random_state = seed (qml_exact/data.py:128-145, 162-166; run_b.py:185-186). RUNBOOK.md:73: run_fixleak.py (fix_leakage=True) on every cell of B, 240 runs, run_b.one_seed otherwise unchanged.",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_method_hybrid_kernels_pqk/d20_cells.csv",
+   "protocol": "D20 tie-break first",
+   "cell_prefix": "",
+   "data_unit": "random splits, seed files 0-19, full training rows (rows with a known label)",
+   "contains": [
+    "random splits, seed files 0-4, full training rows (rows with a known label)",
+    "random splits, seed files 0-9, full training rows (rows with a known label)",
+    "random splits, seed files 10-19, full training rows (rows with a known label)",
+    "training subsample draw 0, seed files 0-19, same test rows",
+    "training subsample draws 1-4, seed files 0-19, same test rows"
+   ],
+   "overlaps": [
+    "temporal split (train 2008-2013, test 2014-2016), seed files 0-19"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Rerun of every run of follow-up B with a deterministic tie-break (first candidate) among near-equal cross-validated candidates; same seeds, splits and folds.",
+   "readme_presents_as": "sensitivity check",
+   "readme_quote": "B20: a deterministic tie-break for near-equal cross-validated candidates (RUNBOOK.md:71)",
+   "evidence": "Each seed has its own seed file (a cohort sample of about 2,370 studies, one per patient; patients recur across seed files: RUNBOOK.md:59, README.md:150) and one stratified 80/10/10 split with random_state = seed (qml_exact/data.py:128-145, 162-166; run_b.py:185-186). RUNBOOK.md:71: cells all of B, 2 encoders x 6 q x 20 seeds per arm; run_b_tb.py; aggregate_r4.py:375-401.",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_method_hybrid_kernels_pqk/d20_cells.csv",
+   "protocol": "D20 tie-break last",
+   "cell_prefix": "",
+   "data_unit": "random splits, seed files 0-19, full training rows (rows with a known label)",
+   "contains": [
+    "random splits, seed files 0-4, full training rows (rows with a known label)",
+    "random splits, seed files 0-9, full training rows (rows with a known label)",
+    "random splits, seed files 10-19, full training rows (rows with a known label)",
+    "training subsample draw 0, seed files 0-19, same test rows",
+    "training subsample draws 1-4, seed files 0-19, same test rows"
+   ],
+   "overlaps": [
+    "temporal split (train 2008-2013, test 2014-2016), seed files 0-19"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Rerun of every run of follow-up B with a deterministic tie-break (last candidate) among near-equal cross-validated candidates; same seeds, splits and folds.",
+   "readme_presents_as": "sensitivity check",
+   "readme_quote": "B20: a deterministic tie-break for near-equal cross-validated candidates (RUNBOOK.md:71)",
+   "evidence": "Each seed has its own seed file (a cohort sample of about 2,370 studies, one per patient; patients recur across seed files: RUNBOOK.md:59, README.md:150) and one stratified 80/10/10 split with random_state = seed (qml_exact/data.py:128-145, 162-166; run_b.py:185-186). RUNBOOK.md:71: cells all of B, 2 encoders x 6 q x 20 seeds per arm; run_b_tb.py; aggregate_r4.py:375-401.",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_method_hybrid_kernels_pqk/b33_contrasts.csv",
+   "protocol": "B33 SVC tolerance 1e-6, seeds 0 to 4",
+   "cell_prefix": "",
+   "data_unit": "random splits, seed files 0-4, full training rows (rows with a known label)",
+   "contains": [],
+   "overlaps": [
+    "random splits, seed files 10-19, full training rows (rows with a known label)",
+    "temporal split (train 2008-2013, test 2014-2016), seed files 0-19",
+    "training subsample draw 0, seed files 0-19, same test rows",
+    "training subsample draws 1-4, seed files 0-19, same test rows"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "SVC stopping tolerance 1e-6 instead of the default 1e-3, on seeds 0 to 4 and q 8 and 64 only; same splits as the stored runs of those seeds.",
+   "readme_presents_as": "sensitivity check",
+   "readme_quote": "blind spot B33: the SVC stopping tolerance (scikit-learn default 1e-3) was never varied (RUNBOOK.md:49)",
+   "evidence": "Each seed has its own seed file (a cohort sample of about 2,370 studies, one per patient; patients recur across seed files: RUNBOOK.md:59, README.md:150) and one stratified 80/10/10 split with random_state = seed (qml_exact/data.py:128-145, 162-166; run_b.py:185-186). RUNBOOK.md:49: main label, two encoders x q = 8, 64 x seeds 0 to 4 = 20 runs, run_b_review.py --mode b33 wraps run_b.py; aggregate_b33.py:12-14 compares with the stored parts_b values of the same runs.",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_method_hybrid_kernels_pqk/c13_intervals.csv",
+   "protocol": "C13 scores-store rerun, patient-clustered interval",
+   "cell_prefix": "",
+   "data_unit": "random splits, seed files 0-19, full training rows (rows with a known label)",
+   "contains": [
+    "random splits, seed files 0-4, full training rows (rows with a known label)",
+    "random splits, seed files 0-9, full training rows (rows with a known label)",
+    "random splits, seed files 10-19, full training rows (rows with a known label)",
+    "training subsample draw 0, seed files 0-19, same test rows",
+    "training subsample draws 1-4, seed files 0-19, same test rows"
+   ],
+   "overlaps": [
+    "temporal split (train 2008-2013, test 2014-2016), seed files 0-19"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Code-identical rerun of every run of follow-up B that kept per-row test scores; the estimate and its interval come from a bootstrap of patients across the seeds instead of a mean over seeds.",
+   "readme_presents_as": "same data computed again",
+   "readme_quote": "two code-identical runs of the same cells: the scores store (`parts_scores`, 240 runs) against `parts_b` (RUNBOOK.md:159)",
+   "evidence": "Each seed has its own seed file (a cohort sample of about 2,370 studies, one per patient; patients recur across seed files: RUNBOOK.md:59, README.md:150) and one stratified 80/10/10 split with random_state = seed (qml_exact/data.py:128-145, 162-166; run_b.py:185-186). RUNBOOK.md:69: mode scores, every run of B (2 encoders x 6 q x 20 seeds), row identity checked against the test labels; aggregate_r4.py:487-541.",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_method_hybrid_kernels_pqk/c2c_contrasts.csv",
+   "protocol": "",
+   "cell_prefix": "sample=draws 1-4",
+   "data_unit": "training subsample draws 1-4, seed files 0-19, same test rows",
+   "contains": [],
+   "overlaps": [
+    "training subsample draw 0, seed files 0-19, same test rows",
+    "random splits, seed files 0-4, full training rows (rows with a known label)",
+    "random splits, seed files 10-19, full training rows (rows with a known label)",
+    "temporal split (train 2008-2013, test 2014-2016), seed files 0-19"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Four new random training subsamples per seed (draws 1 to 4) of the same 20 splits; the test rows are those of draw 0, the training rows are drawn again from the same training part.",
+   "readme_presents_as": "replication on new data",
+   "readme_quote": "four new random training subsamples (draws 1 to 4) of the same 20 splits, evaluated on the same test rows, so the replication is over training samples (README.md:194)",
+   "evidence": "Each seed has its own seed file (a cohort sample of about 2,370 studies, one per patient; patients recur across seed files: RUNBOOK.md:59, README.md:150) and one stratified 80/10/10 split with random_state = seed (qml_exact/data.py:128-145, 162-166; run_b.py:185-186). run_b.py:224-229 (the draw enters the subsample seed only); aggregate_b.py:178-195; README.md:194: fresh seeds were not possible, the embedding splits exist for seeds 0 to 19 only.",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv",
+   "protocol": "",
+   "cell_prefix": "",
+   "data_unit": "training subsample draw 0, seed files 0-19, same test rows",
+   "contains": [],
+   "overlaps": [
+    "training subsample draws 1-4, seed files 0-19, same test rows",
+    "random splits, seed files 0-4, full training rows (rows with a known label)",
+    "random splits, seed files 10-19, full training rows (rows with a known label)",
+    "temporal split (train 2008-2013, test 2014-2016), seed files 0-19"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "first reading",
+   "readme_presents_as": "first reading",
+   "readme_quote": "C2, small labelled sets (exploratory, 20 seeds, q = 4 and 8 (README.md:190)",
+   "evidence": "Each seed has its own seed file (a cohort sample of about 2,370 studies, one per patient; patients recur across seed files: RUNBOOK.md:59, README.md:150) and one stratified 80/10/10 split with random_state = seed (qml_exact/data.py:128-145, 162-166; run_b.py:185-186). run_b.py:224-229: a stratified subsample of the training rows of the split, RandomState(5000 + 100 x seed + draw), test rows untouched; aggregate_b.py:140-141 takes draw 0.",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_method_hybrid_kernels_pqk/c2c_contrasts.csv",
+   "protocol": "",
+   "cell_prefix": "sample=draw",
+   "data_unit": "training subsample draw 0, seed files 0-19, same test rows",
+   "contains": [],
+   "overlaps": [
+    "training subsample draws 1-4, seed files 0-19, same test rows",
+    "random splits, seed files 0-4, full training rows (rows with a known label)",
+    "random splits, seed files 10-19, full training rows (rows with a known label)",
+    "temporal split (train 2008-2013, test 2014-2016), seed files 0-19"
+   ],
+   "same_fits_as": "2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv, protocol \"\"",
+   "what_differs_from_the_first_reading": "Restates the draw 0 fits of c2_contrasts.csv at 100 and 200 training rows; no new fit.",
+   "readme_presents_as": "first reading",
+   "readme_quote": "Draw 0 is the exploratory subsample of C2 (aggregate_b.py:197)",
+   "evidence": "Each seed has its own seed file (a cohort sample of about 2,370 studies, one per patient; patients recur across seed files: RUNBOOK.md:59, README.md:150) and one stratified 80/10/10 split with random_state = seed (qml_exact/data.py:128-145, 162-166; run_b.py:185-186). aggregate_b.py:181-186 (sample draw 0 = S_ALL with draw 0); the rows with a counterpart in c2_contrasts.csv are identical in 8 of 8 (duplicate check G2-D15).",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv",
+   "protocol": "",
+   "cell_prefix": "",
+   "data_unit": "random splits, seed files 0-19, full training rows (rows with a known label)",
+   "contains": [
+    "random splits, seed files 0-4, full training rows (rows with a known label)",
+    "random splits, seed files 0-9, full training rows (rows with a known label)",
+    "random splits, seed files 10-19, full training rows (rows with a known label)",
+    "training subsample draw 0, seed files 0-19, same test rows",
+    "training subsample draws 1-4, seed files 0-19, same test rows"
+   ],
+   "overlaps": [
+    "temporal split (train 2008-2013, test 2014-2016), seed files 0-19"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "first reading",
+   "readme_presents_as": "first reading",
+   "readme_quote": "",
+   "evidence": "Each seed has its own seed file (a cohort sample of about 2,370 studies, one per patient; patients recur across seed files: RUNBOOK.md:59, README.md:150) and one stratified 80/10/10 split with random_state = seed (qml_exact/data.py:128-145, 162-166; run_b.py:185-186). For a finding label, rows with an uncertain label are dropped before the split (2026-11_method_chexpert_labels/run.py:85-101), identically in every table of that label. run_b.py:63-68; aggregate_b.py:160-171; seeds 0 to 19, q 4, 8, 12.",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_method_hybrid_kernels_pqk/confirmatory_tests.csv",
+   "protocol": "follow-up A/exploratory, all 20 seeds",
+   "cell_prefix": "",
+   "data_unit": "random splits, seed files 0-19, full training rows (rows with a known label)",
+   "contains": [
+    "random splits, seed files 0-4, full training rows (rows with a known label)",
+    "random splits, seed files 0-9, full training rows (rows with a known label)",
+    "random splits, seed files 10-19, full training rows (rows with a known label)",
+    "training subsample draw 0, seed files 0-19, same test rows",
+    "training subsample draws 1-4, seed files 0-19, same test rows"
+   ],
+   "overlaps": [
+    "temporal split (train 2008-2013, test 2014-2016), seed files 0-19"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Pools seeds 0 to 9, on which the bar method and the candidates were chosen, with seeds 10 to 19; the first reading is seeds 0 to 9 alone.",
+   "readme_presents_as": "not described",
+   "readme_quote": "Secondary (exploratory): all 20 seeds pooled with the exact sign-flip (README.md:149)",
+   "evidence": "Each seed has its own seed file (a cohort sample of about 2,370 studies, one per patient; patients recur across seed files: RUNBOOK.md:59, README.md:150) and one stratified 80/10/10 split with random_state = seed (qml_exact/data.py:128-145, 162-166; run_b.py:185-186). The unit over seed files 0-9 is the stage 1 reading of comparison.csv, which is not in this list. The README calls this view secondary and exploratory, none of the listed relations. Same loader and split as follow-up B for the insurance label (run.py:141-142). analyze_confirmatory.py:56-61.",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_method_hybrid_kernels_pqk/confirmatory_tests.csv",
+   "protocol": "follow-up A/confirmatory, seeds 10-19",
+   "cell_prefix": "",
+   "data_unit": "random splits, seed files 10-19, full training rows (rows with a known label)",
+   "contains": [],
+   "overlaps": [
+    "random splits, seed files 0-4, full training rows (rows with a known label)",
+    "random splits, seed files 0-9, full training rows (rows with a known label)",
+    "temporal split (train 2008-2013, test 2014-2016), seed files 0-19",
+    "training subsample draw 0, seed files 0-19, same test rows",
+    "training subsample draws 1-4, seed files 0-19, same test rows"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Seeds 10 to 19 of the stage 1 design; the first reading (comparison.csv) is seeds 0 to 9, on whose test means the bar method of each cell and the candidates were fixed.",
+   "readme_presents_as": "replication on new data",
+   "readme_quote": "Because it is chosen on other seeds, it carries no selection bias on seeds 10 to 19. (README.md:145)",
+   "evidence": "Each seed has its own seed file (a cohort sample of about 2,370 studies, one per patient; patients recur across seed files: RUNBOOK.md:59, README.md:150) and one stratified 80/10/10 split with random_state = seed (qml_exact/data.py:128-145, 162-166; run_b.py:185-186). The unit over seed files 0-9 is the stage 1 reading of comparison.csv, which is not in this list. README.md:143-148; prereg.py:11-22 and prereg_confirmatory.json fix the bar from seeds 0 to 9; analyze_confirmatory.py:13-18, 56-61; parts/res_*_s10-10.csv to s19-19.csv.",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_method_hybrid_kernels_pqk/xgb_contrasts.csv",
+   "protocol": "XGB1 first grid",
+   "cell_prefix": "",
+   "data_unit": "random splits, seed files 0-19, full training rows (rows with a known label)",
+   "contains": [
+    "random splits, seed files 0-4, full training rows (rows with a known label)",
+    "random splits, seed files 0-9, full training rows (rows with a known label)",
+    "random splits, seed files 10-19, full training rows (rows with a known label)",
+    "training subsample draw 0, seed files 0-19, same test rows",
+    "training subsample draws 1-4, seed files 0-19, same test rows"
+   ],
+   "overlaps": [
+    "temporal split (train 2008-2013, test 2014-2016), seed files 0-19"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "first reading",
+   "readme_presents_as": "first reading",
+   "readme_quote": "XGB1 (specified in `RUNBOOK.md`, with its decision rule, before any run) tunes XGBoost 2.1.4 by 5-fold cross-validated AUC on the training rows (README.md:268)",
+   "evidence": "Each seed has its own seed file (a cohort sample of about 2,370 studies, one per patient; patients recur across seed files: RUNBOOK.md:59, README.md:150) and one stratified 80/10/10 split with random_state = seed (qml_exact/data.py:128-145, 162-166; run_b.py:185-186). run_xgb.py:73-77 same split per seed, asserted equal to the rows of the kernel runs; aggregate_xgb.py:3, 62 pairs with the stored parts_b fits (main label, full training size, 20 seeds). The quantum side is not refitted.",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_method_hybrid_kernels_pqk/xgb_contrasts.csv",
+   "protocol": "XGB1 wide grid",
+   "cell_prefix": "",
+   "data_unit": "random splits, seed files 0-19, full training rows (rows with a known label)",
+   "contains": [
+    "random splits, seed files 0-4, full training rows (rows with a known label)",
+    "random splits, seed files 0-9, full training rows (rows with a known label)",
+    "random splits, seed files 10-19, full training rows (rows with a known label)",
+    "training subsample draw 0, seed files 0-19, same test rows",
+    "training subsample draws 1-4, seed files 0-19, same test rows"
+   ],
+   "overlaps": [
+    "temporal split (train 2008-2013, test 2014-2016), seed files 0-19"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "XGBoost tuned again on a wider grid (18 instead of 4 configurations); the quantum side is the same stored parts_b fits, the same seeds and rows.",
+   "readme_presents_as": "sensitivity check",
+   "readme_quote": "second pass (RUNBOOK addendum): a superset of GRID (run_xgb.py:38)",
+   "evidence": "Each seed has its own seed file (a cohort sample of about 2,370 studies, one per patient; patients recur across seed files: RUNBOOK.md:59, README.md:150) and one stratified 80/10/10 split with random_state = seed (qml_exact/data.py:128-145, 162-166; run_b.py:185-186). run_xgb.py:37-38, 97; aggregate_xgb.py:9, 60.",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_scale_v3_cpu_check/paired_tests_skylakex_C.csv",
+   "protocol": "skylakex/reading C/transductive",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 0-19",
+   "contains": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 0-9",
+    "MIMIC-CXR insurance seed files, random splits, seeds 10-19"
+   ],
+   "overlaps": [],
+   "same_fits_as": "2026-11_scale_v3_cpu_check/paired_tests_skylakex_A.csv, skylakex/reading A/transductive; 2026-11_scale_v3_cpu_check/paired_tests_skylakex_B.csv, skylakex/reading B/transductive",
+   "what_differs_from_the_first_reading": "Seeds 0 to 19 of the stored design (stored run.py, stored grids) computed on the skylakex family: SkylakeX kernels in both libraries (OPENBLAS_CORETYPE=SkylakeX on an AVX-512 node); preprocessing arm transductive; reading C reads the 20 seeds of readings A and B of this side together, without a new fit.",
+   "readme_presents_as": "same data computed again",
+   "readme_quote": "README.md:6: the stored design of scale v3 (the stored `run.py`, unchanged, stored grids; 66 tasks x 20 seeds) once per family of numerical code paths",
+   "evidence": "2026-11_scale_v3_cpu_check/aggregate_cpu.py:56 (A = seeds 0 to 9, B = 10 to 19, C = 0 to 19); RUNBOOK.md:70-83 (sides), 94-97 (readings); run_cpu.sbatch:30-31, 57-59 (stored run.py, md5 checked); README.md:6-10",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_scale_v3_seeds10to19/paired_tests_s10to19.csv",
+   "protocol": "seeds 10 to 19/train_only",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 10-19",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 0-9"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Seeds 10 to 19 instead of 0 to 9: ten other stored subsets and splits of the same cohort, fitted new with the stored run.py and the stored grids; preprocessing arm train_only (final scaling fitted on training rows only (primary arm)).",
+   "readme_presents_as": "sensitivity check",
+   "readme_quote": "README.md:311: Agreement between readings A and B shows stability over resampled splits of one cohort, not replication on new patients.",
+   "evidence": "2026-11_scale_v3_seeds10to19/run_ext.sbatch:24-32 (stored run.py, md5 checked, --seeds 10-14 and 15-19); RUNBOOK.md:8-10 (post hoc), 88-91 (readings A, B, C), 188-194; seed files 0 to 9 and 10 to 19 are different stored subsets of one cohort that share part of their images (2026-11_scale_v3_seeds10to19/RUNBOOK.md:188-194)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_scale_v3_seeds10to19/paired_tests_s10to19.csv",
+   "protocol": "seeds 10 to 19/transductive",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 10-19",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 0-9"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Seeds 10 to 19 instead of 0 to 9: ten other stored subsets and splits of the same cohort, fitted new with the stored run.py and the stored grids; preprocessing arm transductive (final scaling fitted on training plus test rows (the earlier path)).",
+   "readme_presents_as": "sensitivity check",
+   "readme_quote": "README.md:311: Agreement between readings A and B shows stability over resampled splits of one cohort, not replication on new patients.",
+   "evidence": "2026-11_scale_v3_seeds10to19/run_ext.sbatch:24-32 (stored run.py, md5 checked, --seeds 10-14 and 15-19); RUNBOOK.md:8-10 (post hoc), 88-91 (readings A, B, C), 188-194; seed files 0 to 9 and 10 to 19 are different stored subsets of one cohort that share part of their images (2026-11_scale_v3_seeds10to19/RUNBOOK.md:188-194)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_scale_v3_seeds10to19/paired_tests_s0to19.csv",
+   "protocol": "seeds 0 to 19 pooled/train_only",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 0-19",
+   "contains": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 0-9",
+    "MIMIC-CXR insurance seed files, random splits, seeds 10-19"
+   ],
+   "overlaps": [],
+   "same_fits_as": "2026-11_scale_v3/paired_tests.csv, seeds 0 to 9/train_only; 2026-11_scale_v3_seeds10to19/paired_tests_s10to19.csv, seeds 10 to 19/train_only",
+   "what_differs_from_the_first_reading": "Pools the ten stored seeds 0 to 9 and the ten new seeds 10 to 19 into one reading of 20 seeds, without a new fit; preprocessing arm train_only.",
+   "readme_presents_as": "same data computed again",
+   "readme_quote": "RUNBOOK.md:91: new, post hoc pooled reading: the stored parts of seeds 0 to 9 plus the new parts",
+   "evidence": "2026-11_scale_v3_seeds10to19/RUNBOOK.md:88-91, 194-196; the mean difference equals the average of the two 10-seed tables in 924 of 924 rows (checked by script in the first audit)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_scale_v3_seeds10to19/paired_tests_s0to19.csv",
+   "protocol": "seeds 0 to 19 pooled/transductive",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 0-19",
+   "contains": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 0-9",
+    "MIMIC-CXR insurance seed files, random splits, seeds 10-19"
+   ],
+   "overlaps": [],
+   "same_fits_as": "2026-11_scale_v3/paired_tests.csv, seeds 0 to 9/transductive; 2026-11_scale_v3_seeds10to19/paired_tests_s10to19.csv, seeds 10 to 19/transductive",
+   "what_differs_from_the_first_reading": "Pools the ten stored seeds 0 to 9 and the ten new seeds 10 to 19 into one reading of 20 seeds, without a new fit; preprocessing arm transductive.",
+   "readme_presents_as": "same data computed again",
+   "readme_quote": "RUNBOOK.md:91: new, post hoc pooled reading: the stored parts of seeds 0 to 9 plus the new parts",
+   "evidence": "2026-11_scale_v3_seeds10to19/RUNBOOK.md:88-91, 194-196; the mean difference equals the average of the two 10-seed tables in 924 of 924 rows (checked by script in the first audit)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_scale_v3_widegrid/paired_tests_wide.csv",
+   "protocol": "reading A/stage 0",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 0-9",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 10-19"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Seeds 0 to 9 of the wide-grid run (all 20 seeds computed again under one fixed family of linear algebra kernels, train_only arm only), on the stored grids.",
+   "readme_presents_as": "same data computed again",
+   "readme_quote": "README.md:14: \"Stage 0 of this run\" is the stored grid computed again in this run, under one fixed family of linear algebra kernels",
+   "evidence": "2026-11_scale_v3_widegrid/aggregate_wide.py:48 (train_only), 59 (stage label 9), 60-61 (A = seeds 0 to 9, B = 10 to 19, C = 0 to 19); run_wide.sbatch:14 (seed chunks of the 20 seeds); run_wide.py:170 (stored run_seed called unchanged); RUNBOOK.md:24 (third look at seeds 0 to 9, second look at 10 to 19), 108, 284-293; README.md:13-17, 284-285; seed files 0 to 9 and 10 to 19 are different stored subsets of one cohort that share part of their images (2026-11_scale_v3_seeds10to19/RUNBOOK.md:188-194)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_scale_v3_widegrid/paired_tests_wide.csv",
+   "protocol": "reading A/stage 1",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 0-9",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 10-19"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Seeds 0 to 9 of the wide-grid run (all 20 seeds computed again under one fixed family of linear algebra kernels, train_only arm only), with the tuning grids widened by ladder stage 1 at the ends the rule flags (lower bandwidth end, upper C end); a family whose grid did not move at this stage keeps the fits of the stage before.",
+   "readme_presents_as": "sensitivity check",
+   "readme_quote": "README.md:13: This run is post hoc and a further look at the same 20 seeds",
+   "evidence": "2026-11_scale_v3_widegrid/aggregate_wide.py:48 (train_only), 59 (stage label 9), 60-61 (A = seeds 0 to 9, B = 10 to 19, C = 0 to 19); run_wide.sbatch:14 (seed chunks of the 20 seeds); run_wide.py:170 (stored run_seed called unchanged); RUNBOOK.md:24 (third look at seeds 0 to 9, second look at 10 to 19), 108, 284-293; README.md:13-17, 284-285; seed files 0 to 9 and 10 to 19 are different stored subsets of one cohort that share part of their images (2026-11_scale_v3_seeds10to19/RUNBOOK.md:188-194)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_scale_v3_widegrid/paired_tests_wide.csv",
+   "protocol": "reading A/stage 2",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 0-9",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 10-19"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Seeds 0 to 9 of the wide-grid run (all 20 seeds computed again under one fixed family of linear algebra kernels, train_only arm only), with the tuning grids widened by ladder stage 2 at the ends the rule flags (lower bandwidth end, upper C end); a family whose grid did not move at this stage keeps the fits of the stage before.",
+   "readme_presents_as": "sensitivity check",
+   "readme_quote": "README.md:13: This run is post hoc and a further look at the same 20 seeds",
+   "evidence": "2026-11_scale_v3_widegrid/aggregate_wide.py:48 (train_only), 59 (stage label 9), 60-61 (A = seeds 0 to 9, B = 10 to 19, C = 0 to 19); run_wide.sbatch:14 (seed chunks of the 20 seeds); run_wide.py:170 (stored run_seed called unchanged); RUNBOOK.md:24 (third look at seeds 0 to 9, second look at 10 to 19), 108, 284-293; README.md:13-17, 284-285; seed files 0 to 9 and 10 to 19 are different stored subsets of one cohort that share part of their images (2026-11_scale_v3_seeds10to19/RUNBOOK.md:188-194)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_scale_v3_widegrid/paired_tests_wide.csv",
+   "protocol": "reading A/stage 9",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 0-9",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 10-19"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Seeds 0 to 9 of the wide-grid run (all 20 seeds computed again under one fixed family of linear algebra kernels, train_only arm only), with every ladder value available to every family (stage label 9), a sensitivity added after the results were seen; the picks use the grid points of the same production pass.",
+   "readme_presents_as": "sensitivity check",
+   "readme_quote": "README.md:247: Sensitivity added after the results were seen: every ladder value for every family (not part of the rule)",
+   "evidence": "2026-11_scale_v3_widegrid/aggregate_wide.py:48 (train_only), 59 (stage label 9), 60-61 (A = seeds 0 to 9, B = 10 to 19, C = 0 to 19); run_wide.sbatch:14 (seed chunks of the 20 seeds); run_wide.py:170 (stored run_seed called unchanged); RUNBOOK.md:24 (third look at seeds 0 to 9, second look at 10 to 19), 108, 284-293; README.md:13-17, 284-285; seed files 0 to 9 and 10 to 19 are different stored subsets of one cohort that share part of their images (2026-11_scale_v3_seeds10to19/RUNBOOK.md:188-194)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_scale_v3_widegrid/paired_tests_wide.csv",
+   "protocol": "reading B/stage 0",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 10-19",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 0-9"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Seeds 10 to 19 of the wide-grid run (all 20 seeds computed again under one fixed family of linear algebra kernels, train_only arm only), on the stored grids.",
+   "readme_presents_as": "same data computed again",
+   "readme_quote": "README.md:14: \"Stage 0 of this run\" is the stored grid computed again in this run, under one fixed family of linear algebra kernels",
+   "evidence": "2026-11_scale_v3_widegrid/aggregate_wide.py:48 (train_only), 59 (stage label 9), 60-61 (A = seeds 0 to 9, B = 10 to 19, C = 0 to 19); run_wide.sbatch:14 (seed chunks of the 20 seeds); run_wide.py:170 (stored run_seed called unchanged); RUNBOOK.md:24 (third look at seeds 0 to 9, second look at 10 to 19), 108, 284-293; README.md:13-17, 284-285; seed files 0 to 9 and 10 to 19 are different stored subsets of one cohort that share part of their images (2026-11_scale_v3_seeds10to19/RUNBOOK.md:188-194)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_scale_v3_widegrid/paired_tests_wide.csv",
+   "protocol": "reading B/stage 1",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 10-19",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 0-9"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Seeds 10 to 19 of the wide-grid run (all 20 seeds computed again under one fixed family of linear algebra kernels, train_only arm only), with the tuning grids widened by ladder stage 1 at the ends the rule flags (lower bandwidth end, upper C end); a family whose grid did not move at this stage keeps the fits of the stage before.",
+   "readme_presents_as": "sensitivity check",
+   "readme_quote": "README.md:13: This run is post hoc and a further look at the same 20 seeds",
+   "evidence": "2026-11_scale_v3_widegrid/aggregate_wide.py:48 (train_only), 59 (stage label 9), 60-61 (A = seeds 0 to 9, B = 10 to 19, C = 0 to 19); run_wide.sbatch:14 (seed chunks of the 20 seeds); run_wide.py:170 (stored run_seed called unchanged); RUNBOOK.md:24 (third look at seeds 0 to 9, second look at 10 to 19), 108, 284-293; README.md:13-17, 284-285; seed files 0 to 9 and 10 to 19 are different stored subsets of one cohort that share part of their images (2026-11_scale_v3_seeds10to19/RUNBOOK.md:188-194)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_scale_v3_widegrid/paired_tests_wide.csv",
+   "protocol": "reading B/stage 2",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 10-19",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 0-9"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Seeds 10 to 19 of the wide-grid run (all 20 seeds computed again under one fixed family of linear algebra kernels, train_only arm only), with the tuning grids widened by ladder stage 2 at the ends the rule flags (lower bandwidth end, upper C end); a family whose grid did not move at this stage keeps the fits of the stage before.",
+   "readme_presents_as": "sensitivity check",
+   "readme_quote": "README.md:13: This run is post hoc and a further look at the same 20 seeds",
+   "evidence": "2026-11_scale_v3_widegrid/aggregate_wide.py:48 (train_only), 59 (stage label 9), 60-61 (A = seeds 0 to 9, B = 10 to 19, C = 0 to 19); run_wide.sbatch:14 (seed chunks of the 20 seeds); run_wide.py:170 (stored run_seed called unchanged); RUNBOOK.md:24 (third look at seeds 0 to 9, second look at 10 to 19), 108, 284-293; README.md:13-17, 284-285; seed files 0 to 9 and 10 to 19 are different stored subsets of one cohort that share part of their images (2026-11_scale_v3_seeds10to19/RUNBOOK.md:188-194)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_scale_v3_widegrid/paired_tests_wide.csv",
+   "protocol": "reading B/stage 9",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 10-19",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 0-9"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Seeds 10 to 19 of the wide-grid run (all 20 seeds computed again under one fixed family of linear algebra kernels, train_only arm only), with every ladder value available to every family (stage label 9), a sensitivity added after the results were seen; the picks use the grid points of the same production pass.",
+   "readme_presents_as": "sensitivity check",
+   "readme_quote": "README.md:247: Sensitivity added after the results were seen: every ladder value for every family (not part of the rule)",
+   "evidence": "2026-11_scale_v3_widegrid/aggregate_wide.py:48 (train_only), 59 (stage label 9), 60-61 (A = seeds 0 to 9, B = 10 to 19, C = 0 to 19); run_wide.sbatch:14 (seed chunks of the 20 seeds); run_wide.py:170 (stored run_seed called unchanged); RUNBOOK.md:24 (third look at seeds 0 to 9, second look at 10 to 19), 108, 284-293; README.md:13-17, 284-285; seed files 0 to 9 and 10 to 19 are different stored subsets of one cohort that share part of their images (2026-11_scale_v3_seeds10to19/RUNBOOK.md:188-194)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_scale_v3_widegrid/paired_tests_wide.csv",
+   "protocol": "reading C/stage 0",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 0-19",
+   "contains": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 0-9",
+    "MIMIC-CXR insurance seed files, random splits, seeds 10-19"
+   ],
+   "overlaps": [],
+   "same_fits_as": "2026-11_scale_v3_widegrid/paired_tests_wide.csv, reading A/stage 0; reading B/stage 0",
+   "what_differs_from_the_first_reading": "Seeds 0 to 19 of the wide-grid run (all 20 seeds computed again under one fixed family of linear algebra kernels, train_only arm only), on the stored grids; reading C reads the 20 seeds of readings A and B together, without a new fit.",
+   "readme_presents_as": "same data computed again",
+   "readme_quote": "README.md:14: \"Stage 0 of this run\" is the stored grid computed again in this run, under one fixed family of linear algebra kernels",
+   "evidence": "2026-11_scale_v3_widegrid/aggregate_wide.py:48 (train_only), 59 (stage label 9), 60-61 (A = seeds 0 to 9, B = 10 to 19, C = 0 to 19); run_wide.sbatch:14 (seed chunks of the 20 seeds); run_wide.py:170 (stored run_seed called unchanged); RUNBOOK.md:24 (third look at seeds 0 to 9, second look at 10 to 19), 108, 284-293; README.md:13-17, 284-285",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_scale_v3_widegrid/paired_tests_wide.csv",
+   "protocol": "reading C/stage 1",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 0-19",
+   "contains": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 0-9",
+    "MIMIC-CXR insurance seed files, random splits, seeds 10-19"
+   ],
+   "overlaps": [],
+   "same_fits_as": "2026-11_scale_v3_widegrid/paired_tests_wide.csv, reading A/stage 1; reading B/stage 1",
+   "what_differs_from_the_first_reading": "Seeds 0 to 19 of the wide-grid run (all 20 seeds computed again under one fixed family of linear algebra kernels, train_only arm only), with the tuning grids widened by ladder stage 1 at the ends the rule flags (lower bandwidth end, upper C end); a family whose grid did not move at this stage keeps the fits of the stage before; reading C reads the 20 seeds of readings A and B together, without a new fit.",
+   "readme_presents_as": "sensitivity check",
+   "readme_quote": "README.md:13: This run is post hoc and a further look at the same 20 seeds",
+   "evidence": "2026-11_scale_v3_widegrid/aggregate_wide.py:48 (train_only), 59 (stage label 9), 60-61 (A = seeds 0 to 9, B = 10 to 19, C = 0 to 19); run_wide.sbatch:14 (seed chunks of the 20 seeds); run_wide.py:170 (stored run_seed called unchanged); RUNBOOK.md:24 (third look at seeds 0 to 9, second look at 10 to 19), 108, 284-293; README.md:13-17, 284-285",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_scale_v3_widegrid/paired_tests_wide.csv",
+   "protocol": "reading C/stage 2",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 0-19",
+   "contains": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 0-9",
+    "MIMIC-CXR insurance seed files, random splits, seeds 10-19"
+   ],
+   "overlaps": [],
+   "same_fits_as": "2026-11_scale_v3_widegrid/paired_tests_wide.csv, reading A/stage 2; reading B/stage 2",
+   "what_differs_from_the_first_reading": "Seeds 0 to 19 of the wide-grid run (all 20 seeds computed again under one fixed family of linear algebra kernels, train_only arm only), with the tuning grids widened by ladder stage 2 at the ends the rule flags (lower bandwidth end, upper C end); a family whose grid did not move at this stage keeps the fits of the stage before; reading C reads the 20 seeds of readings A and B together, without a new fit.",
+   "readme_presents_as": "sensitivity check",
+   "readme_quote": "README.md:13: This run is post hoc and a further look at the same 20 seeds",
+   "evidence": "2026-11_scale_v3_widegrid/aggregate_wide.py:48 (train_only), 59 (stage label 9), 60-61 (A = seeds 0 to 9, B = 10 to 19, C = 0 to 19); run_wide.sbatch:14 (seed chunks of the 20 seeds); run_wide.py:170 (stored run_seed called unchanged); RUNBOOK.md:24 (third look at seeds 0 to 9, second look at 10 to 19), 108, 284-293; README.md:13-17, 284-285",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_scale_v3_widegrid/paired_tests_wide.csv",
+   "protocol": "reading C/stage 9",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 0-19",
+   "contains": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 0-9",
+    "MIMIC-CXR insurance seed files, random splits, seeds 10-19"
+   ],
+   "overlaps": [],
+   "same_fits_as": "2026-11_scale_v3_widegrid/paired_tests_wide.csv, reading A/stage 9; reading B/stage 9",
+   "what_differs_from_the_first_reading": "Seeds 0 to 19 of the wide-grid run (all 20 seeds computed again under one fixed family of linear algebra kernels, train_only arm only), with every ladder value available to every family (stage label 9), a sensitivity added after the results were seen; the picks use the grid points of the same production pass; reading C reads the 20 seeds of readings A and B together, without a new fit.",
+   "readme_presents_as": "sensitivity check",
+   "readme_quote": "README.md:247: Sensitivity added after the results were seen: every ladder value for every family (not part of the rule)",
+   "evidence": "2026-11_scale_v3_widegrid/aggregate_wide.py:48 (train_only), 59 (stage label 9), 60-61 (A = seeds 0 to 9, B = 10 to 19, C = 0 to 19); run_wide.sbatch:14 (seed chunks of the 20 seeds); run_wide.py:170 (stored run_seed called unchanged); RUNBOOK.md:24 (third look at seeds 0 to 9, second look at 10 to 19), 108, 284-293; README.md:13-17, 284-285",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_scale_v3_cpu_check/paired_tests_haswell_A.csv",
+   "protocol": "haswell/reading A/transductive",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 0-9",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 10-19"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Seeds 0 to 9 of the stored design (stored run.py, stored grids) computed on the haswell family: AVX2 code paths (OPENBLAS_CORETYPE=Haswell, AVX-512 paths of numpy off); preprocessing arm transductive.",
+   "readme_presents_as": "same data computed again",
+   "readme_quote": "README.md:6: the stored design of scale v3 (the stored `run.py`, unchanged, stored grids; 66 tasks x 20 seeds) once per family of numerical code paths",
+   "evidence": "2026-11_scale_v3_cpu_check/aggregate_cpu.py:56 (A = seeds 0 to 9, B = 10 to 19, C = 0 to 19); RUNBOOK.md:70-83 (sides), 94-97 (readings); run_cpu.sbatch:30-31, 57-59 (stored run.py, md5 checked); README.md:6-10; seed files 0 to 9 and 10 to 19 are different stored subsets of one cohort that share part of their images (2026-11_scale_v3_seeds10to19/RUNBOOK.md:188-194)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_scale_v3_cpu_check/paired_tests_haswell_B.csv",
+   "protocol": "haswell/reading B/transductive",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 10-19",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 0-9"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Seeds 10 to 19 of the stored design (stored run.py, stored grids) computed on the haswell family: AVX2 code paths (OPENBLAS_CORETYPE=Haswell, AVX-512 paths of numpy off); preprocessing arm transductive.",
+   "readme_presents_as": "same data computed again",
+   "readme_quote": "README.md:6: the stored design of scale v3 (the stored `run.py`, unchanged, stored grids; 66 tasks x 20 seeds) once per family of numerical code paths",
+   "evidence": "2026-11_scale_v3_cpu_check/aggregate_cpu.py:56 (A = seeds 0 to 9, B = 10 to 19, C = 0 to 19); RUNBOOK.md:70-83 (sides), 94-97 (readings); run_cpu.sbatch:30-31, 57-59 (stored run.py, md5 checked); README.md:6-10; seed files 0 to 9 and 10 to 19 are different stored subsets of one cohort that share part of their images (2026-11_scale_v3_seeds10to19/RUNBOOK.md:188-194)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_scale_v3_cpu_check/paired_tests_haswell_C.csv",
+   "protocol": "haswell/reading C/train_only",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 0-19",
+   "contains": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 0-9",
+    "MIMIC-CXR insurance seed files, random splits, seeds 10-19"
+   ],
+   "overlaps": [],
+   "same_fits_as": "2026-11_scale_v3_widegrid/paired_tests_wide.csv, reading C/stage 0",
+   "what_differs_from_the_first_reading": "Seeds 0 to 19 of the stored design (stored run.py, stored grids) computed on the haswell family: AVX2 code paths (OPENBLAS_CORETYPE=Haswell, AVX-512 paths of numpy off); preprocessing arm train_only; these rows are the stored-design rows of the wide-grid run, not fitted again for this folder.",
+   "readme_presents_as": "same data computed again",
+   "readme_quote": "RUNBOOK.md:76: Primary arm: the stored-design rows of `results/2026-11_scale_v3_widegrid`, whose runner calls the stored `run_seed()` unchanged under the same setting",
+   "evidence": "2026-11_scale_v3_cpu_check/aggregate_cpu.py:56 (A = seeds 0 to 9, B = 10 to 19, C = 0 to 19); RUNBOOK.md:70-83 (sides), 94-97 (readings); run_cpu.sbatch:30-31, 57-59 (stored run.py, md5 checked); README.md:6-10; the train_only rows of this side equal the stage 0 rows of the wide-grid table in 132 of 132 rows (two contrasts, checked by script)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_scale_v3_cpu_check/paired_tests_haswell_C.csv",
+   "protocol": "haswell/reading C/transductive",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 0-19",
+   "contains": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 0-9",
+    "MIMIC-CXR insurance seed files, random splits, seeds 10-19"
+   ],
+   "overlaps": [],
+   "same_fits_as": "2026-11_scale_v3_cpu_check/paired_tests_haswell_A.csv, haswell/reading A/transductive; 2026-11_scale_v3_cpu_check/paired_tests_haswell_B.csv, haswell/reading B/transductive",
+   "what_differs_from_the_first_reading": "Seeds 0 to 19 of the stored design (stored run.py, stored grids) computed on the haswell family: AVX2 code paths (OPENBLAS_CORETYPE=Haswell, AVX-512 paths of numpy off); preprocessing arm transductive; reading C reads the 20 seeds of readings A and B of this side together, without a new fit.",
+   "readme_presents_as": "same data computed again",
+   "readme_quote": "README.md:6: the stored design of scale v3 (the stored `run.py`, unchanged, stored grids; 66 tasks x 20 seeds) once per family of numerical code paths",
+   "evidence": "2026-11_scale_v3_cpu_check/aggregate_cpu.py:56 (A = seeds 0 to 9, B = 10 to 19, C = 0 to 19); RUNBOOK.md:70-83 (sides), 94-97 (readings); run_cpu.sbatch:30-31, 57-59 (stored run.py, md5 checked); README.md:6-10",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_scale_v3_cpu_check/paired_tests_cooperlake_A.csv",
+   "protocol": "cooperlake/reading A/train_only",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 0-9",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 10-19"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Seeds 0 to 9 of the stored design (stored run.py, stored grids) computed on the cooperlake family: AVX-512 nodes with BF16 as they run; preprocessing arm train_only.",
+   "readme_presents_as": "same data computed again",
+   "readme_quote": "README.md:6: the stored design of scale v3 (the stored `run.py`, unchanged, stored grids; 66 tasks x 20 seeds) once per family of numerical code paths",
+   "evidence": "2026-11_scale_v3_cpu_check/aggregate_cpu.py:56 (A = seeds 0 to 9, B = 10 to 19, C = 0 to 19); RUNBOOK.md:70-83 (sides), 94-97 (readings); run_cpu.sbatch:30-31, 57-59 (stored run.py, md5 checked); README.md:6-10; seed files 0 to 9 and 10 to 19 are different stored subsets of one cohort that share part of their images (2026-11_scale_v3_seeds10to19/RUNBOOK.md:188-194)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_scale_v3_cpu_check/paired_tests_cooperlake_A.csv",
+   "protocol": "cooperlake/reading A/transductive",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 0-9",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 10-19"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Seeds 0 to 9 of the stored design (stored run.py, stored grids) computed on the cooperlake family: AVX-512 nodes with BF16 as they run; preprocessing arm transductive.",
+   "readme_presents_as": "same data computed again",
+   "readme_quote": "README.md:6: the stored design of scale v3 (the stored `run.py`, unchanged, stored grids; 66 tasks x 20 seeds) once per family of numerical code paths",
+   "evidence": "2026-11_scale_v3_cpu_check/aggregate_cpu.py:56 (A = seeds 0 to 9, B = 10 to 19, C = 0 to 19); RUNBOOK.md:70-83 (sides), 94-97 (readings); run_cpu.sbatch:30-31, 57-59 (stored run.py, md5 checked); README.md:6-10; seed files 0 to 9 and 10 to 19 are different stored subsets of one cohort that share part of their images (2026-11_scale_v3_seeds10to19/RUNBOOK.md:188-194)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_scale_v3_cpu_check/paired_tests_cooperlake_B.csv",
+   "protocol": "cooperlake/reading B/train_only",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 10-19",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 0-9"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Seeds 10 to 19 of the stored design (stored run.py, stored grids) computed on the cooperlake family: AVX-512 nodes with BF16 as they run; preprocessing arm train_only.",
+   "readme_presents_as": "same data computed again",
+   "readme_quote": "README.md:6: the stored design of scale v3 (the stored `run.py`, unchanged, stored grids; 66 tasks x 20 seeds) once per family of numerical code paths",
+   "evidence": "2026-11_scale_v3_cpu_check/aggregate_cpu.py:56 (A = seeds 0 to 9, B = 10 to 19, C = 0 to 19); RUNBOOK.md:70-83 (sides), 94-97 (readings); run_cpu.sbatch:30-31, 57-59 (stored run.py, md5 checked); README.md:6-10; seed files 0 to 9 and 10 to 19 are different stored subsets of one cohort that share part of their images (2026-11_scale_v3_seeds10to19/RUNBOOK.md:188-194)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_scale_v3_cpu_check/paired_tests_cooperlake_B.csv",
+   "protocol": "cooperlake/reading B/transductive",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 10-19",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 0-9"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Seeds 10 to 19 of the stored design (stored run.py, stored grids) computed on the cooperlake family: AVX-512 nodes with BF16 as they run; preprocessing arm transductive.",
+   "readme_presents_as": "same data computed again",
+   "readme_quote": "README.md:6: the stored design of scale v3 (the stored `run.py`, unchanged, stored grids; 66 tasks x 20 seeds) once per family of numerical code paths",
+   "evidence": "2026-11_scale_v3_cpu_check/aggregate_cpu.py:56 (A = seeds 0 to 9, B = 10 to 19, C = 0 to 19); RUNBOOK.md:70-83 (sides), 94-97 (readings); run_cpu.sbatch:30-31, 57-59 (stored run.py, md5 checked); README.md:6-10; seed files 0 to 9 and 10 to 19 are different stored subsets of one cohort that share part of their images (2026-11_scale_v3_seeds10to19/RUNBOOK.md:188-194)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_scale_v3_cpu_check/paired_tests_cooperlake_C.csv",
+   "protocol": "cooperlake/reading C/train_only",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 0-19",
+   "contains": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 0-9",
+    "MIMIC-CXR insurance seed files, random splits, seeds 10-19"
+   ],
+   "overlaps": [],
+   "same_fits_as": "2026-11_scale_v3_cpu_check/paired_tests_cooperlake_A.csv, cooperlake/reading A/train_only; 2026-11_scale_v3_cpu_check/paired_tests_cooperlake_B.csv, cooperlake/reading B/train_only",
+   "what_differs_from_the_first_reading": "Seeds 0 to 19 of the stored design (stored run.py, stored grids) computed on the cooperlake family: AVX-512 nodes with BF16 as they run; preprocessing arm train_only; reading C reads the 20 seeds of readings A and B of this side together, without a new fit.",
+   "readme_presents_as": "same data computed again",
+   "readme_quote": "README.md:6: the stored design of scale v3 (the stored `run.py`, unchanged, stored grids; 66 tasks x 20 seeds) once per family of numerical code paths",
+   "evidence": "2026-11_scale_v3_cpu_check/aggregate_cpu.py:56 (A = seeds 0 to 9, B = 10 to 19, C = 0 to 19); RUNBOOK.md:70-83 (sides), 94-97 (readings); run_cpu.sbatch:30-31, 57-59 (stored run.py, md5 checked); README.md:6-10",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_scale_v3_cpu_check/paired_tests_cooperlake_C.csv",
+   "protocol": "cooperlake/reading C/transductive",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 0-19",
+   "contains": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 0-9",
+    "MIMIC-CXR insurance seed files, random splits, seeds 10-19"
+   ],
+   "overlaps": [],
+   "same_fits_as": "2026-11_scale_v3_cpu_check/paired_tests_cooperlake_A.csv, cooperlake/reading A/transductive; 2026-11_scale_v3_cpu_check/paired_tests_cooperlake_B.csv, cooperlake/reading B/transductive",
+   "what_differs_from_the_first_reading": "Seeds 0 to 19 of the stored design (stored run.py, stored grids) computed on the cooperlake family: AVX-512 nodes with BF16 as they run; preprocessing arm transductive; reading C reads the 20 seeds of readings A and B of this side together, without a new fit.",
+   "readme_presents_as": "same data computed again",
+   "readme_quote": "README.md:6: the stored design of scale v3 (the stored `run.py`, unchanged, stored grids; 66 tasks x 20 seeds) once per family of numerical code paths",
+   "evidence": "2026-11_scale_v3_cpu_check/aggregate_cpu.py:56 (A = seeds 0 to 9, B = 10 to 19, C = 0 to 19); RUNBOOK.md:70-83 (sides), 94-97 (readings); run_cpu.sbatch:30-31, 57-59 (stored run.py, md5 checked); README.md:6-10",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_scale_v3_cpu_check/paired_tests_skylakex_A.csv",
+   "protocol": "skylakex/reading A/train_only",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 0-9",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 10-19"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Seeds 0 to 9 of the stored design (stored run.py, stored grids) computed on the skylakex family: SkylakeX kernels in both libraries (OPENBLAS_CORETYPE=SkylakeX on an AVX-512 node); preprocessing arm train_only.",
+   "readme_presents_as": "same data computed again",
+   "readme_quote": "README.md:6: the stored design of scale v3 (the stored `run.py`, unchanged, stored grids; 66 tasks x 20 seeds) once per family of numerical code paths",
+   "evidence": "2026-11_scale_v3_cpu_check/aggregate_cpu.py:56 (A = seeds 0 to 9, B = 10 to 19, C = 0 to 19); RUNBOOK.md:70-83 (sides), 94-97 (readings); run_cpu.sbatch:30-31, 57-59 (stored run.py, md5 checked); README.md:6-10; seed files 0 to 9 and 10 to 19 are different stored subsets of one cohort that share part of their images (2026-11_scale_v3_seeds10to19/RUNBOOK.md:188-194)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_scale_v3_cpu_check/paired_tests_skylakex_A.csv",
+   "protocol": "skylakex/reading A/transductive",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 0-9",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 10-19"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Seeds 0 to 9 of the stored design (stored run.py, stored grids) computed on the skylakex family: SkylakeX kernels in both libraries (OPENBLAS_CORETYPE=SkylakeX on an AVX-512 node); preprocessing arm transductive.",
+   "readme_presents_as": "same data computed again",
+   "readme_quote": "README.md:6: the stored design of scale v3 (the stored `run.py`, unchanged, stored grids; 66 tasks x 20 seeds) once per family of numerical code paths",
+   "evidence": "2026-11_scale_v3_cpu_check/aggregate_cpu.py:56 (A = seeds 0 to 9, B = 10 to 19, C = 0 to 19); RUNBOOK.md:70-83 (sides), 94-97 (readings); run_cpu.sbatch:30-31, 57-59 (stored run.py, md5 checked); README.md:6-10; seed files 0 to 9 and 10 to 19 are different stored subsets of one cohort that share part of their images (2026-11_scale_v3_seeds10to19/RUNBOOK.md:188-194)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_scale_v3_cpu_check/paired_tests_skylakex_B.csv",
+   "protocol": "skylakex/reading B/train_only",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 10-19",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 0-9"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Seeds 10 to 19 of the stored design (stored run.py, stored grids) computed on the skylakex family: SkylakeX kernels in both libraries (OPENBLAS_CORETYPE=SkylakeX on an AVX-512 node); preprocessing arm train_only.",
+   "readme_presents_as": "same data computed again",
+   "readme_quote": "README.md:6: the stored design of scale v3 (the stored `run.py`, unchanged, stored grids; 66 tasks x 20 seeds) once per family of numerical code paths",
+   "evidence": "2026-11_scale_v3_cpu_check/aggregate_cpu.py:56 (A = seeds 0 to 9, B = 10 to 19, C = 0 to 19); RUNBOOK.md:70-83 (sides), 94-97 (readings); run_cpu.sbatch:30-31, 57-59 (stored run.py, md5 checked); README.md:6-10; seed files 0 to 9 and 10 to 19 are different stored subsets of one cohort that share part of their images (2026-11_scale_v3_seeds10to19/RUNBOOK.md:188-194)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_scale_v3_cpu_check/paired_tests_skylakex_B.csv",
+   "protocol": "skylakex/reading B/transductive",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 10-19",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 0-9"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Seeds 10 to 19 of the stored design (stored run.py, stored grids) computed on the skylakex family: SkylakeX kernels in both libraries (OPENBLAS_CORETYPE=SkylakeX on an AVX-512 node); preprocessing arm transductive.",
+   "readme_presents_as": "same data computed again",
+   "readme_quote": "README.md:6: the stored design of scale v3 (the stored `run.py`, unchanged, stored grids; 66 tasks x 20 seeds) once per family of numerical code paths",
+   "evidence": "2026-11_scale_v3_cpu_check/aggregate_cpu.py:56 (A = seeds 0 to 9, B = 10 to 19, C = 0 to 19); RUNBOOK.md:70-83 (sides), 94-97 (readings); run_cpu.sbatch:30-31, 57-59 (stored run.py, md5 checked); README.md:6-10; seed files 0 to 9 and 10 to 19 are different stored subsets of one cohort that share part of their images (2026-11_scale_v3_seeds10to19/RUNBOOK.md:188-194)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_scale_v3_cpu_check/paired_tests_skylakex_C.csv",
+   "protocol": "skylakex/reading C/train_only",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 0-19",
+   "contains": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 0-9",
+    "MIMIC-CXR insurance seed files, random splits, seeds 10-19"
+   ],
+   "overlaps": [],
+   "same_fits_as": "2026-11_scale_v3_cpu_check/paired_tests_skylakex_A.csv, skylakex/reading A/train_only; 2026-11_scale_v3_cpu_check/paired_tests_skylakex_B.csv, skylakex/reading B/train_only",
+   "what_differs_from_the_first_reading": "Seeds 0 to 19 of the stored design (stored run.py, stored grids) computed on the skylakex family: SkylakeX kernels in both libraries (OPENBLAS_CORETYPE=SkylakeX on an AVX-512 node); preprocessing arm train_only; reading C reads the 20 seeds of readings A and B of this side together, without a new fit.",
+   "readme_presents_as": "same data computed again",
+   "readme_quote": "README.md:6: the stored design of scale v3 (the stored `run.py`, unchanged, stored grids; 66 tasks x 20 seeds) once per family of numerical code paths",
+   "evidence": "2026-11_scale_v3_cpu_check/aggregate_cpu.py:56 (A = seeds 0 to 9, B = 10 to 19, C = 0 to 19); RUNBOOK.md:70-83 (sides), 94-97 (readings); run_cpu.sbatch:30-31, 57-59 (stored run.py, md5 checked); README.md:6-10",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_scale_v3/paired_tests.csv",
+   "protocol": "seeds 0 to 9/train_only",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 0-9",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 10-19"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "first reading",
+   "readme_presents_as": "first reading",
+   "readme_quote": "",
+   "evidence": "2026-11_scale_v3/run.py:9-16 and 48 (seed chunks 0-4 and 5-9), 149-150 (seed file and split per seed), 51-65 (preprocessing arm); README.md:4, 11-15; seed files 0 to 9 and 10 to 19 are different stored subsets of one cohort that share part of their images (2026-11_scale_v3_seeds10to19/RUNBOOK.md:188-194)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_scale_v3/paired_tests.csv",
+   "protocol": "seeds 0 to 9/transductive",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 0-9",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 10-19"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Same run, seeds and rows as the train_only arm; only the preprocessing arm differs: the final scaling to [-1, 1] is fitted on training plus test rows instead of training rows only.",
+   "readme_presents_as": "sensitivity check",
+   "readme_quote": "README.md:13: two preprocessing arms (`train_only` is primary, `transductive` is the earlier path)",
+   "evidence": "2026-11_scale_v3/run.py:9-16 and 48 (seed chunks 0-4 and 5-9), 149-150 (seed file and split per seed), 51-65 (preprocessing arm); README.md:4, 11-15; seed files 0 to 9 and 10 to 19 are different stored subsets of one cohort that share part of their images (2026-11_scale_v3_seeds10to19/RUNBOOK.md:188-194)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_two_repetition_finding_labels/pooled20_cells.csv",
+   "protocol": "20 seeds pooled",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR seed files, rows with a definite finding label, random splits, seeds 0-19",
+   "contains": [
+    "MIMIC-CXR seed files, rows with a definite finding label, random splits, seeds 0-9",
+    "MIMIC-CXR seed files, rows with a definite finding label, random splits, seeds 10-19"
+   ],
+   "overlaps": [],
+   "same_fits_as": "2026-11_two_repetition_finding_labels/cells.csv, seeds 0 to 9; 2026-11_two_repetition_finding_labels/holdout_cells.csv, seeds 10 to 19",
+   "what_differs_from_the_first_reading": "Reads the 20 seeds of the two tables together, without a new fit.",
+   "readme_presents_as": "same data computed again",
+   "readme_quote": "README.md:285: 20 seeds pooled (secondary)",
+   "evidence": "2026-11_two_repetition_finding_labels/run.py:90-104 (rows of the seed file matched to the finding label table, uncertain rows dropped), 113-120 (split by seed, stratified on the finding label), 75 and 301 (run_cell of 2026-11_bands_two_repetition/run.py unchanged); README.md:5, 14, 285, 419. The rows come from the same seed files as the insurance runs, with other rows kept and another stratified split.",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_two_repetition_finding_labels/cells.csv",
+   "protocol": "seeds 0 to 9",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR seed files, rows with a definite finding label, random splits, seeds 0-9",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR seed files, rows with a definite finding label, random splits, seeds 10-19"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "first reading",
+   "readme_presents_as": "first reading",
+   "readme_quote": "README.md:14: seeds 0 to 9 to decide and seeds 10 to 19 to replicate",
+   "evidence": "2026-11_two_repetition_finding_labels/run.py:90-104 (rows of the seed file matched to the finding label table, uncertain rows dropped), 113-120 (split by seed, stratified on the finding label), 75 and 301 (run_cell of 2026-11_bands_two_repetition/run.py unchanged); README.md:5, 14, 285, 419. The rows come from the same seed files as the insurance runs, with other rows kept and another stratified split; seed files 0 to 9 and 10 to 19 are different stored subsets of one cohort that share part of their images.",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_two_repetition_finding_labels/holdout_cells.csv",
+   "protocol": "seeds 10 to 19",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR seed files, rows with a definite finding label, random splits, seeds 10-19",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR seed files, rows with a definite finding label, random splits, seeds 0-9"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Seeds 10 to 19 instead of 0 to 9: ten other stored subsets and splits of the same cohort, same code and grids, opened after the tables of seeds 0 to 9 were frozen.",
+   "readme_presents_as": "replication on new data",
+   "readme_quote": "README.md:14: seeds 0 to 9 to decide and seeds 10 to 19 to replicate",
+   "evidence": "2026-11_two_repetition_finding_labels/run.py:90-104 (rows of the seed file matched to the finding label table, uncertain rows dropped), 113-120 (split by seed, stratified on the finding label), 75 and 301 (run_cell of 2026-11_bands_two_repetition/run.py unchanged); README.md:5, 14, 285, 419. The rows come from the same seed files as the insurance runs, with other rows kept and another stratified split; seed files 0 to 9 and 10 to 19 are different stored subsets of one cohort that share part of their images.",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_finite_shot_large_q/contrasts.csv",
+   "protocol": "",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 0-9",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 10-19"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Seeds 0 to 9 and the full training split of two of the three encoders, transductive preprocessing arm: the exact arm (C = 1, bandwidth by the rule, exact kernel) and the tuned RBF are the same models on the same splits and features as qsvm_C1_rule and svm_rbf_cv of 2026-11_scale_v3 (transductive arm), fitted again by this run on other nodes and not copied; the sampled arms are new models.",
+   "readme_presents_as": "same data computed again",
+   "readme_quote": "README.md:129: The reference is the transductive arm of `results/2026-11_scale_v3` (same split, same features, same kernels, C = 1 quantum arm `qsvm_bal`, tuned RBF `rbfcv`)",
+   "evidence": "2026-11_finite_shot_large_q/fsl_run.py:36-47, 92 (stored worker called unchanged, five cells appended); 2026-11_finite_shot/fs_run.py:41 (v2 folder), 49-51 (two encoders, seeds 0 to 9), 169, 204-206, 237 (split and features of the band tables, final scaling on training plus test rows); README.md:17, 129 (differences come from the CPU type of the node), 184 (same tuned RBF model by construction, same pick in every seed of the cell), 245 (same comparison in both folders); seed files 0 to 9 and 10 to 19 are different stored subsets of one cohort that share part of their images (2026-11_scale_v3_seeds10to19/RUNBOOK.md:188-194)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_scale_v3_cpu_check/paired_tests_haswell_A.csv",
+   "protocol": "haswell/reading A/train_only",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 0-9",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 10-19"
+   ],
+   "same_fits_as": "2026-11_scale_v3_widegrid/paired_tests_wide.csv, reading A/stage 0",
+   "what_differs_from_the_first_reading": "Seeds 0 to 9 of the stored design (stored run.py, stored grids) computed on the haswell family: AVX2 code paths (OPENBLAS_CORETYPE=Haswell, AVX-512 paths of numpy off); preprocessing arm train_only; these rows are the stored-design rows of the wide-grid run, not fitted again for this folder.",
+   "readme_presents_as": "same data computed again",
+   "readme_quote": "RUNBOOK.md:76: Primary arm: the stored-design rows of `results/2026-11_scale_v3_widegrid`, whose runner calls the stored `run_seed()` unchanged under the same setting",
+   "evidence": "2026-11_scale_v3_cpu_check/aggregate_cpu.py:56 (A = seeds 0 to 9, B = 10 to 19, C = 0 to 19); RUNBOOK.md:70-83 (sides), 94-97 (readings); run_cpu.sbatch:30-31, 57-59 (stored run.py, md5 checked); README.md:6-10; the train_only rows of this side equal the stage 0 rows of the wide-grid table in 132 of 132 rows (two contrasts, checked by script); seed files 0 to 9 and 10 to 19 are different stored subsets of one cohort that share part of their images (2026-11_scale_v3_seeds10to19/RUNBOOK.md:188-194)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_scale_v3_cpu_check/paired_tests_haswell_B.csv",
+   "protocol": "haswell/reading B/train_only",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 10-19",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 0-9"
+   ],
+   "same_fits_as": "2026-11_scale_v3_widegrid/paired_tests_wide.csv, reading B/stage 0",
+   "what_differs_from_the_first_reading": "Seeds 10 to 19 of the stored design (stored run.py, stored grids) computed on the haswell family: AVX2 code paths (OPENBLAS_CORETYPE=Haswell, AVX-512 paths of numpy off); preprocessing arm train_only; these rows are the stored-design rows of the wide-grid run, not fitted again for this folder.",
+   "readme_presents_as": "same data computed again",
+   "readme_quote": "RUNBOOK.md:76: Primary arm: the stored-design rows of `results/2026-11_scale_v3_widegrid`, whose runner calls the stored `run_seed()` unchanged under the same setting",
+   "evidence": "2026-11_scale_v3_cpu_check/aggregate_cpu.py:56 (A = seeds 0 to 9, B = 10 to 19, C = 0 to 19); RUNBOOK.md:70-83 (sides), 94-97 (readings); run_cpu.sbatch:30-31, 57-59 (stored run.py, md5 checked); README.md:6-10; the train_only rows of this side equal the stage 0 rows of the wide-grid table in 132 of 132 rows (two contrasts, checked by script); seed files 0 to 9 and 10 to 19 are different stored subsets of one cohort that share part of their images (2026-11_scale_v3_seeds10to19/RUNBOOK.md:188-194)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_issues_55_56_57_exact/i56_contrasts.csv",
+   "protocol": "issue 56 design, bar of the issues on PCA features, seeds 0 to 9/pls",
+   "cell_prefix": "",
+   "data_unit": "random splits, seeds 0-9",
+   "contains": [],
+   "overlaps": [],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "first reading",
+   "readme_presents_as": "first reading",
+   "readme_quote": "The PCA-q step of the control is replaced by q supervised directions fitted on the training rows and training labels only; everything else is unchanged (RUNBOOK.md:84-85)",
+   "evidence": "run.py:283 (one 80/10/10 split per seed, random_state = seed), :291-294 (the four projections are computed in the same unit on the same training and test rows), :319-321 (the bar, CV-tuned RBF and linear SVM on PCA features, is fitted once per unit and serves every projection), :520 (seeds 0 to 9); README.md:68-69 (stored embedding seeds 0 to 9, one stored subsample and one split per seed); RUNBOOK.md:84-89 (PLS with q components fitted on the standardised training rows and the 0/1 training labels). First of the three protocols of this contrast; the control arm pca of the same table (both sides on PCA features, read under the protocol \"issue 56 rerun (PCA arm), seeds 0 to 9\") uses the same seeds and rows and the same comparator fits.",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_issues_55_56_57_exact/i56_contrasts.csv",
+   "protocol": "issue 56 design, bar of the issues on PCA features, seeds 0 to 9/lda",
+   "cell_prefix": "",
+   "data_unit": "random splits, seeds 0-9",
+   "contains": [],
+   "overlaps": [],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Same seeds, splits, training rows, test rows and the same comparator fits (the bar on PCA features is fitted once per unit); only the features of the quantum side differ: one shrinkage LDA direction plus the top q - 1 PCA directions of the residual, fitted on training rows and training labels, in place of q PLS scores.",
+   "readme_presents_as": "not described",
+   "readme_quote": "`lda`: one LDA direction plus the top q - 1 PCA directions. (RUNBOOK.md:90)",
+   "evidence": "run.py:283 (one 80/10/10 split per seed, random_state = seed), :291-294 (the four projections are computed in the same unit on the same training and test rows), :319-321 (the bar, CV-tuned RBF and linear SVM on PCA features, is fitted once per unit and serves every projection), :520 (seeds 0 to 9); README.md:68-69 (stored embedding seeds 0 to 9, one stored subsample and one split per seed); run.py:228-240 (LDA direction, PCA of the residual); RUNBOOK.md:90-93, :116 (\"Reading, per supervised arm (`pls`, `lda`)\"). The README and the runbook present PLS and LDA as two supervised arms of the same design side by side; neither is called a replication, a recomputation, a sensitivity check or a control of the other, hence \"not described\".",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_issues_55_56_57_exact/i56_contrasts.csv",
+   "protocol": "issue 56 null arm, bar of the issues on PCA features, seeds 0 to 9/pls_perm",
+   "cell_prefix": "",
+   "data_unit": "random splits, seeds 0-9",
+   "contains": [],
+   "overlaps": [],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Same seeds, splits, training rows, test rows and the same comparator fits; the projection of the quantum side is PLS fitted on a permutation of the training labels (RandomState(91000 + seed)), so the features carry no label information from the fit, while the SVMs are trained and scored on the real insurance label.",
+   "readme_presents_as": "control",
+   "readme_quote": "`pls_perm` (null arm, added): PLS fitted on a permutation of the training labels (`RandomState(91000 + seed)`, as L56b); the SVMs use the true labels. (RUNBOOK.md:94-95)",
+   "evidence": "run.py:283 (one 80/10/10 split per seed, random_state = seed), :291-294 (the four projections are computed in the same unit on the same training and test rows), :319-321 (the bar, CV-tuned RBF and linear SVM on PCA features, is fitted once per unit and serves every projection), :520 (seeds 0 to 9); README.md:68-69 (stored embedding seeds 0 to 9, one stored subsample and one split per seed); run.py:287 (permutation of the training labels), :293 (only the projection receives the permuted labels), :314 (the quantum SVM is fitted on y_tr and scored on y_te, the real labels); RUNBOOK.md:94-95; README.md outcome line \"pls_perm (null arm, projection fitted on permuted training labels)\". The label of the classifier is still the real label: this is a control with another projection, not a permuted-label classification.",
+   "not_used_for_status": "null control: the projection is fitted on permuted training labels (amendment 6, point 4)"
+  }
+ ]
+}

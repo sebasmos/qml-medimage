@@ -1,0 +1,27 @@
+% data: data/x4_paper_rows.csv <- results/2026-11_minmax_audit/paper_data_to/x4_paper_rows.csv (commit c4dcda9585, md5 609a7172720a758a8edd526d97e54181)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{How tight are the ties, at four margins: mean paired difference (quantum kernel SVM minus classical model), its 90\% interval, the smallest margin that contains the interval (bound), whether the comparison is a tie at each margin, and the number of single cells that are tied at \pct{0.02}{2} after the Holm correction.}
+\label{tab:equivalence_x4}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{>{\raggedright\arraybackslash}p{0.3\linewidth}rrcrccccc}
+\toprule
+ & & & & & \multicolumn{3}{c}{\textbf{Tie at margin}} & & \\
+\cmidrule(lr){6-8}
+\textbf{Comparison} & Cells & Mean diff. & 90\% interval & Bound & 0.01 & 0.02 & 0.03 & \rev{\shortstack{Within 0.05\\(reference)}} & \shortstack{Cells tied\\at 0.02} \\
+\midrule
+Band B: QSVM against class-weighted RBF & 33 & \rev{$-$\pcn{0.0001}{0.01}} & \rev{[$-$\pcn{0.0022}{0.22}, +\pcn{0.0019}{0.19}]} & \rev{\pcn{0.0022}{0.22}} & \tcell{yes} & \tcell{yes} & \tcell{yes} & yes & \rev{7 of 33} \\
+Band B: QSVM against class-weighted linear & 33 & \rev{$-$\pcn{0.0040}{0.40}} & \rev{[$-$\pcn{0.0078}{0.78}, \pcn{0.0000}{0.00}]} & \rev{\pcn{0.0078}{0.78}} & \lcell{no} & \tcell{yes} & \tcell{yes} & yes & 2 of 33 \\
+Band B: QSVM against tuned RBF & 33 & \rev{$-$\pcn{0.0063}{0.63}} & \rev{[$-$\pcn{0.0096}{0.96}, $-$\pcn{0.0031}{0.31}]} & \rev{\pcn{0.0096}{0.96}} & \lcell{no} & \tcell{yes} & \tcell{yes} & yes & 0 of 33 \\
+Best tuned classical model on the same reduced features & 6 & \rev{$-$\pcn{0.0035}{0.35}} & \rev{[$-$\pcn{0.0099}{0.99}, +\pcn{0.0025}{0.25}]} & \rev{\pcn{0.0099}{0.99}} & \lcell{no} & \tcell{yes} & \tcell{yes} & yes & \rev{2 of 6} \\
+Ten public datasets: QSVM against class-balanced RBF & 16 & $-$\pcn{0.0013}{0.13} & [$-$\pcn{0.0061}{0.61}, +\pcn{0.0036}{0.36}] & \pcn{0.0061}{0.61} & \lcell{no} & \tcell{yes} & \tcell{yes} & yes & 8 of 16 \\
+MNIST and Fashion-MNIST: QSVM (tuned C) against tuned RBF, unweighted & 48 & $-$\pcn{0.0012}{0.12} & [$-$\pcn{0.0020}{0.20}, $-$\pcn{0.0004}{0.04}] & \pcn{0.0020}{0.20} & \tcell{yes} & \tcell{yes} & \tcell{yes} & yes & 46 of 48 \\
+MNIST and Fashion-MNIST: QSVM (tuned C) against tuned RBF, class-weighted & 48 & $-$\pcn{0.0014}{0.14} & [$-$\pcn{0.0021}{0.21}, $-$\pcn{0.0006}{0.06}] & \pcn{0.0021}{0.21} & \tcell{yes} & \tcell{yes} & \tcell{yes} & yes & 45 of 48 \\
+Ten public datasets: QSVM against class-balanced linear & 16 & +\pcn{0.0184}{1.84} & [+\pcn{0.0065}{0.65}, +\pcn{0.0319}{3.19}] & \pcn{0.0319}{3.19} & \lcell{no} & \lcell{no} & \lcell{no} & yes & 2 of 16 \\
+Second chest set: QSVM against class-weighted linear & 16 & \rev{$-$\pcn{0.0123}{1.23}} & \rev{[$-$\pcn{0.0270}{2.70}, +\pcn{0.0024}{0.24}]} & \rev{\pcn{0.0270}{2.70}} & \lcell{no} & \lcell{no} & \lcell{no} & yes & 0 of 16 \\
+Band A: QSVM against unweighted linear & 33 & \rev{+\pcn{0.1808}{18.08}} & \rev{[+\pcn{0.1449}{14.49}, +\pcn{0.2159}{21.59}]} & \rev{\pcn{0.2159}{21.59}} & \lcell{no} & \lcell{no} & \lcell{no} & no & 4 of 33 \\
+QSVM against random forest (reduced features) & 6 & \rev{+\pcn{0.0325}{3.25}} & \rev{[+\pcn{0.0208}{2.08}, +\pcn{0.0438}{4.38}]} & \rev{\pcn{0.0438}{4.38}} & \lcell{no} & \lcell{no} & \lcell{no} & yes & 0 of 6 \\
+\bottomrule
+\end{tabular}}
+\tablelegend{A tie at a margin needs the 90\% interval inside the margin and a seed-clustered equivalence test (two one-sided tests) below 0.05 after the Holm correction over the 11 rows. The margins \pcn{0.01}{1}, \pcn{0.02}{2} and \pts{0.03}{3} were set in the protocol; the widest margin (last column) was added afterwards and is shown for reference, without colour. Rows tied at the margins set in the protocol: 3 at \pct{0.01}{1}, 7 at \pct{0.02}{2}, 7 at 0.03. \rev{Further rows within \pts{0.05}{5} (added reference margin): 3; they are not ties, and two of them are leads of the quantum kernel (class-balanced linear SVM on the public datasets, random forest; see the sign of the mean difference).} No shading: tie; red: not a tie at that margin. Proportions in percent; differences in percentage points.}
+\end{table}

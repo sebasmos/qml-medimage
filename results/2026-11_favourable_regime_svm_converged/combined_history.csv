@@ -1,0 +1,43 @@
+step,kind,seedset,model,lead,p_adjusted,seeds_ahead,n_seeds
+original run: its best classical model (stored),stored,s0-9,medsiglip-448-v2,0.0376938623550686,,,10
+"second widening, stage 5: stored best classical model (ten candidates)",stored,s0-9,medsiglip-448-v2,0.0365989433748183,0.0234375,10.0,10
+"comparators run: enlarged set (kernel ridge, retuned perceptron and boosting added)",stored,s0-9,medsiglip-448-v2,0.02717370492500799,0.0234375,10.0,10
+"perceptron ladder, stage 3: enlarged set with the widened perceptron",stored,s0-9,medsiglip-448-v2,0.02372513562386982,0.0234375,10.0,10
+this folder: enlarged set of the comparators run with the SVMs fitted with no cap,new,s0-9,medsiglip-448-v2,0.027426869481969974,0.0234375,10.0,10
+"combined: fully enlarged set (all of the above), quantum SVM with no cap",new,s0-9,medsiglip-448-v2,0.024062688366485806,0.0234375,10.0,10
+"reference (amendment 1): the same fully enlarged set against the stored quantum SVM, whose fits never reached the cap either",new,s0-9,medsiglip-448-v2,0.023809523809523826,0.0234375,10.0,10
+original run: its best classical model (stored),stored,s0-9,rad-dino,0.0208658653334751,,,10
+"second widening, stage 5: stored best classical model (ten candidates)",stored,s0-9,rad-dino,0.01867886395064359,0.0234375,10.0,10
+"comparators run: enlarged set (kernel ridge, retuned perceptron and boosting added)",stored,s0-9,rad-dino,0.01581782079920583,0.0234375,10.0,10
+"perceptron ladder, stage 3: enlarged set with the widened perceptron",stored,s0-9,rad-dino,0.014472219267453868,0.0234375,10.0,10
+this folder: enlarged set of the comparators run with the SVMs fitted with no cap,new,s0-9,rad-dino,0.01649186256781201,0.0234375,10.0,10
+"combined: fully enlarged set (all of the above), quantum SVM with no cap",new,s0-9,rad-dino,0.014724674679998629,0.0234375,10.0,10
+"reference (amendment 1): the same fully enlarged set against the stored quantum SVM, whose fits never reached the cap either",new,s0-9,rad-dino,0.014724674679998629,0.0234375,10.0,10
+original run: its best classical model (stored),stored,s10-19,medsiglip-448-v2,0.0270836435840159,,,10
+"second widening, stage 5: stored best classical model (ten candidates)",stored,s10-19,medsiglip-448-v2,0.028008013331915105,0.0234375,10.0,10
+"comparators run: enlarged set (kernel ridge, retuned perceptron and boosting added)",stored,s10-19,medsiglip-448-v2,0.01917420132610015,0.0234375,10.0,10
+"perceptron ladder, stage 3: enlarged set with the widened perceptron",stored,s10-19,medsiglip-448-v2,0.016397191788107744,0.0234375,10.0,10
+this folder: enlarged set of the comparators run with the SVMs fitted with no cap,new,s10-19,medsiglip-448-v2,0.019090522284863343,0.0234375,10.0,10
+"combined: fully enlarged set (all of the above), quantum SVM with no cap",new,s10-19,medsiglip-448-v2,0.016229124561216945,0.0234375,10.0,10
+"reference (amendment 1): the same fully enlarged set against the stored quantum SVM, whose fits never reached the cap either",new,s10-19,medsiglip-448-v2,0.01622912456121699,0.0234375,10.0,10
+original run: its best classical model (stored),stored,s10-19,rad-dino,0.0189380562351523,,,10
+"second widening, stage 5: stored best classical model (ten candidates)",stored,s10-19,rad-dino,0.019110732900755278,0.0234375,10.0,10
+"comparators run: enlarged set (kernel ridge, retuned perceptron and boosting added)",stored,s10-19,rad-dino,0.011704074034677181,0.0234375,10.0,10
+"perceptron ladder, stage 3: enlarged set with the widened perceptron",stored,s10-19,rad-dino,0.01178420735382769,0.0234375,10.0,10
+this folder: enlarged set of the comparators run with the SVMs fitted with no cap,new,s10-19,rad-dino,0.011451618622132443,0.0234375,10.0,10
+"combined: fully enlarged set (all of the above), quantum SVM with no cap",new,s10-19,rad-dino,0.011700173740382337,0.0234375,10.0,10
+"reference (amendment 1): the same fully enlarged set against the stored quantum SVM, whose fits never reached the cap either",new,s10-19,rad-dino,0.011700173740382314,0.0234375,10.0,10
+original run: its best classical model (stored),stored,s0-19,medsiglip-448-v2,0.0323887529695423,,,20
+"second widening, stage 5: stored best classical model (ten candidates)",stored,s0-19,medsiglip-448-v2,0.03230347835336671,2.288818359375e-05,20.0,20
+"comparators run: enlarged set (kernel ridge, retuned perceptron and boosting added)",stored,s0-19,medsiglip-448-v2,0.02317395312555407,2.288818359375e-05,20.0,20
+"perceptron ladder, stage 3: enlarged set with the widened perceptron",stored,s0-19,medsiglip-448-v2,0.02006116370598878,2.288818359375e-05,20.0,20
+this folder: enlarged set of the comparators run with the SVMs fitted with no cap,new,s0-19,medsiglip-448-v2,0.02325869588341666,2.288818359375e-05,20.0,20
+"combined: fully enlarged set (all of the above), quantum SVM with no cap",new,s0-19,medsiglip-448-v2,0.020145906463851376,2.288818359375e-05,20.0,20
+"reference (amendment 1): the same fully enlarged set against the stored quantum SVM, whose fits never reached the cap either",new,s0-19,medsiglip-448-v2,0.020019324185370408,2.288818359375e-05,20.0,20
+original run: its best classical model (stored),stored,s0-19,rad-dino,0.0199019607843137,,,20
+"second widening, stage 5: stored best classical model (ten candidates)",stored,s0-19,rad-dino,0.01889479842569943,2.288818359375e-05,20.0,20
+"comparators run: enlarged set (kernel ridge, retuned perceptron and boosting added)",stored,s0-19,rad-dino,0.013760947416941505,2.288818359375e-05,20.0,20
+"perceptron ladder, stage 3: enlarged set with the widened perceptron",stored,s0-19,rad-dino,0.01312821331064078,2.288818359375e-05,20.0,20
+this folder: enlarged set of the comparators run with the SVMs fitted with no cap,new,s0-19,rad-dino,0.013971740594972226,2.288818359375e-05,20.0,20
+"combined: fully enlarged set (all of the above), quantum SVM with no cap",new,s0-19,rad-dino,0.013212424210190482,2.288818359375e-05,20.0,20
+"reference (amendment 1): the same fully enlarged set against the stored quantum SVM, whose fits never reached the cap either",new,s0-19,rad-dino,0.013212424210190471,2.288818359375e-05,20.0,20

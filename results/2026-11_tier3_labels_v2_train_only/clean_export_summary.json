@@ -1,0 +1,36 @@
+{
+  "export_commit": "86e5739f",
+  "check_seeds": [
+    0
+  ],
+  "n_units_checked": 30,
+  "n_different_nodes": 30,
+  "prod_nodes": [
+    "node1316",
+    "node1317",
+    "node1326",
+    "node1332",
+    "node1333",
+    "node1336"
+  ],
+  "clean_nodes": [
+    "node1608",
+    "node1617",
+    "node1624"
+  ],
+  "tolerance": 0.0042,
+  "mean_abs_diff_f1_by_method": {
+    "linear_bal": 9.049773755656076e-05,
+    "qsvm_bal": 0.0,
+    "rbf_bal": 0.0
+  },
+  "max_abs_diff_f1_by_method": {
+    "linear_bal": 0.002714932126696823,
+    "qsvm_bal": 0.0,
+    "rbf_bal": 0.0
+  },
+  "max_mean_abs_diff": 9.049773755656076e-05,
+  "substituted_level2_verdict_changes": 0,
+  "substituted_level1_verdict_changes": 0,
+  "verdict": "REPRODUCED"
+}

@@ -1,0 +1,5 @@
+file,prod_node,clean_node,different_node,max_abs_diff
+paper_rows_x4.csv,node1609,node1610,1,0.0
+equivalence_summary_x4.csv,node1609,node1610,1,0.0
+equivalence_by_cell_x4.csv,node1609,node1610,1,0.0
+counts_by_set_x4.csv,node1609,node1610,1,0.0

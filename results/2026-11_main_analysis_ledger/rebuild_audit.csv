@@ -1,0 +1,122 @@
+row_id,tier_group,ledger_status,execution_status,source_file_exists,repro20_source_exists,new_source_exists,recompute_folder_status,rebuilt_matches_committed,no_blank_fields,audit_result,audit_note
+COH-01,Tier 1b,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+COH-02,Tier 1b,CHANGED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+COH-03,Tier 1b,CHANGED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+COH-04,Tier 1b,CHANGED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+COH-05,Tier 3a,NOT APPLICABLE,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1-F1-A,Tier 1b,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1-F1-Arbf,Tier 1b,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1-F1-B1,Tier 1b,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1-F1-B2,Tier 1b,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1-F1-B3,Tier 1b,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1-F1-B3-to,Tier 1b,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1-F1-B-maxci,Tier 1b,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1-F1-B4,Tier 1b,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1-F1-B5,Tier 1b,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1-F1-B6,Tier 1b,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1-F1-Cpca,Tier 1b,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1-F1-Cpool,Tier 1b,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1-F1-Db1,Tier 1b,CHANGED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1-F1-Trbf,Tier 1b,CHANGED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1-F1-Tpca,Tier 1b,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1-F1-Tpool,Tier 1b,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1-F1-Tbrbf,Tier 1b,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1-F1-Db025,Tier 1b,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1-F1-Upool,Tier 1b,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1-F1-T-trans,Tier 1b,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1-AUC-A,Tier 1b,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1-AUC-Arbf,Tier 1b,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1-AUC-B1,Tier 1b,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1-AUC-B2,Tier 1b,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1-AUC-B3,Tier 1b,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1-AUC-Cpca,Tier 1b,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1-AUC-Cpool,Tier 1b,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1-AUC-Db1,Tier 1b,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1-AUC-Trbf,Tier 1b,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1-AUC-Tpca,Tier 1b,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1-AUC-Tpool,Tier 1b,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1-AUC-U025rbf,Tier 1b,CHANGED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1C-PIT1-unbal,Tier 1c,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1C-PIT2-lin,Tier 1c,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1C-EQ-11,Tier 1c,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1C-EQ-Cpca,Tier 1c,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1C-BC-sel,Tier 1c,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1C-BC-agree,Tier 1c,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1C-Tpool-q,Tier 1c,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1C-Cells-tq,Tier 1c,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1C-TQ-col,Tier 1c,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1C-Edge-base,Tier 1c,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1C-WG-Wrbf,Tier 1c,CHANGED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1C-WG-DW,Tier 1c,CHANGED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1C-WG-Wpool,Tier 1c,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1C-WG-edge,Tier 1c,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1C-Prep-AB,Tier 1c,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1C-Geo-g,Tier 1c,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1C-CNOT-auc,Tier 1c,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1C-SD-scale,Tier 1c,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T1C-Half-rep,Tier 1c,CHANGED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T2A-r2-orig-to,Tier 2a,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T2A-r2-orig-tr,Tier 2a,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T2A-r2-rbf,Tier 2a,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T2A-r2-lin,Tier 2a,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T2A-b1-ctrl,Tier 2a,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T2A-r2-byq-orig,Tier 2a,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T2B-widegrid,Tier 2b,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T2B-ctrl1,Tier 2b,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T2B-kridge-q,Tier 2b,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T2B-mlp-last,Tier 2b,CHANGED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T2B-byq-after,Tier 2b,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T2-largeq,Out-of-scope,REPRODUCED,CLEARED (20-subset equal; 18-group out of scope),True,True,True,N/A_STORED_OR_EXTERNAL,EXACT,True,PASS,OK
+T2-r2-ins,Out-of-scope,REPRODUCED,CLEARED (20-subset equal; 18-group out of scope),True,True,True,N/A_STORED_OR_EXTERNAL,EXACT,True,PASS,OK
+T2-r2-find,Out-of-scope,REPRODUCED,CLEARED (20-subset equal; 18-group out of scope),True,True,True,N/A_STORED_OR_EXTERNAL,EXACT,True,PASS,OK
+T2C-conc-q,Tier 2c,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T2C-conc-loss,Tier 2c,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T2C-rule-f1,Tier 2c,CHANGED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T2C-rule-mean,Tier 2c,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T2C-rule-512,Tier 2c,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T2C-rule-auc,Tier 2c,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T2C-rule-20s,Tier 2c,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T2C-joint-f1,Tier 2c,CHANGED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T2C-prep-diff,Tier 2c,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T2C-prop-ratio,Tier 2c,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T2C-prop-err,Out-of-scope,REPRODUCED,CLEARED (20-subset equal; 18-group out of scope),True,True,True,N/A_STORED_OR_EXTERNAL,EXACT,True,PASS,OK
+T2C-prop-clf,Out-of-scope,REPRODUCED,CLEARED (20-subset equal; 18-group out of scope),True,True,True,N/A_STORED_OR_EXTERNAL,EXACT,True,PASS,OK
+T3C-shots-4096,Tier 3c,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+T3-noise-8q,Out-of-scope,REPRODUCED,CLEARED (20-subset equal; 18-group out of scope),True,True,True,N/A_STORED_OR_EXTERNAL,EXACT,True,PASS,OK
+T3-findings-1r,Out-of-scope,REPRODUCED,CLEARED (20-subset equal; 18-group out of scope),True,True,True,N/A_STORED_OR_EXTERNAL,EXACT,True,PASS,OK
+OTH-chexpert,External,NOT APPLICABLE,CLEARED (non-20-subset),True,True,True,N/A_STORED_OR_EXTERNAL,EXACT,True,PASS,OK
+OTH-openml,External,NOT APPLICABLE,CLEARED (non-20-subset),True,True,True,N/A_STORED_OR_EXTERNAL,EXACT,True,PASS,OK
+OTH-mnist,External,NOT APPLICABLE,CLEARED (non-20-subset),True,True,True,N/A_STORED_OR_EXTERNAL,EXACT,True,PASS,OK
+OTH-dyrk1a,External,NOT APPLICABLE,CLEARED (non-20-subset),True,True,True,N/A_STORED_OR_EXTERNAL,EXACT,True,PASS,OK
+OTH-9enc,Secondary-20s,REPRODUCED,CLEARED (20-subset equal; 18-group out of scope),True,True,True,N/A_STORED_OR_EXTERNAL,EXACT,True,PASS,OK
+OTH-5lab,Secondary-20s,REPRODUCED,CLEARED (20-subset equal; 18-group out of scope),True,True,True,N/A_STORED_OR_EXTERNAL,EXACT,True,PASS,OK
+OTH-enc8,Secondary-20s,REPRODUCED,CLEARED (20-subset equal; 18-group out of scope),True,True,True,N/A_STORED_OR_EXTERNAL,EXACT,True,PASS,OK
+LD-fresh7,Pool-Fresh,NOT APPLICABLE,CLEARED (non-20-subset),True,True,True,N/A_STORED_OR_EXTERNAL,EXACT,True,PASS,OK
+LD-census,Meta-Census,NOT APPLICABLE,CLEARED (non-20-subset),True,True,True,N/A_STORED_OR_EXTERNAL,EXACT,True,PASS,OK
+LD-smallN-2,Pool-Fresh,NOT APPLICABLE,CLEARED (non-20-subset),True,True,True,N/A_STORED_OR_EXTERNAL,EXACT,True,PASS,OK
+ABL-kta,Ablations,REPRODUCED,CLEARED (20-subset equal; 18-group out of scope),True,True,True,N/A_STORED_OR_EXTERNAL,EXACT,True,PASS,OK
+ABL-sel36,Ablations,REPRODUCED,CLEARED (20-subset equal; 18-group out of scope),True,True,True,N/A_STORED_OR_EXTERNAL,EXACT,True,PASS,OK
+ABL-reopen,Ablations,REPRODUCED,CLEARED (20-subset equal; 18-group out of scope),True,True,True,N/A_STORED_OR_EXTERNAL,EXACT,True,PASS,OK
+ABL-dme,Ablations,REPRODUCED,CLEARED (20-subset equal; 18-group out of scope),True,True,True,N/A_STORED_OR_EXTERNAL,EXACT,True,PASS,OK
+ABL-train-cal,Ablations,REPRODUCED,CLEARED (20-subset equal; 18-group out of scope),True,True,True,N/A_STORED_OR_EXTERNAL,EXACT,True,PASS,OK
+ABL-eq24,Ablations,REPRODUCED,CLEARED (20-subset equal; 18-group out of scope),True,True,True,N/A_STORED_OR_EXTERNAL,EXACT,True,PASS,OK
+ABL-hyb8,Ablations,REPRODUCED,CLEARED (20-subset equal; 18-group out of scope),True,True,True,N/A_STORED_OR_EXTERNAL,EXACT,True,PASS,OK
+ABL-mkl4,Ablations,REPRODUCED,CLEARED (20-subset equal; 18-group out of scope),True,True,True,N/A_STORED_OR_EXTERNAL,EXACT,True,PASS,OK
+ABL-bw24,Ablations,REPRODUCED,CLEARED (20-subset equal; 18-group out of scope),True,True,True,N/A_STORED_OR_EXTERNAL,EXACT,True,PASS,OK
+ABL-pls6,Ablations,REPRODUCED,CLEARED (20-subset equal; 18-group out of scope),True,True,True,N/A_STORED_OR_EXTERNAL,EXACT,True,PASS,OK
+SCL-pool-lc,Pool-Scale,NOT APPLICABLE,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+SCL-full-emb,Pool-Scale,NOT APPLICABLE,CLEARED (non-20-subset),True,True,True,N/A_STORED_OR_EXTERNAL,EXACT,True,PASS,OK
+SCL-s7-s9,Pool-Scale,NOT APPLICABLE,CLEARED (non-20-subset),True,True,True,N/A_STORED_OR_EXTERNAL,EXACT,True,PASS,OK
+SCL-coreset-16k,Addendum A,NOT APPLICABLE,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+SCL-echo,External,NOT APPLICABLE,CLEARED (non-20-subset),True,True,True,N/A_STORED_OR_EXTERNAL,EXACT,True,PASS,OK
+SCL-sim-cutn,Simulator,NOT APPLICABLE,CLEARED (non-20-subset),True,True,True,N/A_STORED_OR_EXTERNAL,EXACT,True,PASS,OK
+SCL-sim-exact,Simulator,NOT APPLICABLE,CLEARED (non-20-subset),True,True,True,N/A_STORED_OR_EXTERNAL,EXACT,True,PASS,OK
+SCL-prop-math,Theory,NOT APPLICABLE,CLEARED (non-20-subset),True,True,True,N/A_STORED_OR_EXTERNAL,EXACT,True,PASS,OK
+SH-12cells-to,Tier 3c,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+SH-10cells-lq,Addendum E,CHANGED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+SH-64q-zero,Tier 3c,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+SH-noise-v3,Noise,REPRODUCED,CLEARED (20-subset equal; 18-group out of scope),True,True,True,N/A_STORED_OR_EXTERNAL,EXACT,True,PASS,OK
+INT-age-auc,Pool-Interp,NOT APPLICABLE,CLEARED (non-20-subset),True,True,True,N/A_STORED_OR_EXTERNAL,EXACT,True,PASS,OK
+INT-s8-retune,Addendum C,REPRODUCED,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK
+PRV-legacy,Provenance,NOT APPLICABLE,CLEARED,True,True,True,N/A_STORED_OR_EXTERNAL,EXACT,True,PASS,OK
+PRV-pool-cert,Step 0,NOT APPLICABLE,CLEARED,True,True,True,PASS,EXACT,True,PASS,OK

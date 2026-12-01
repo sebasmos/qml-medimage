@@ -1,0 +1,613 @@
+side_a,side_b,reading,prep,what,name,label,metric,values,values_moved,values_moved_by_more_than_1e-9,max_abs_change,mean_abs_change
+haswell,cooperlake,A,train_only,model,q_cv_rule,"quantum, rule, C by CV",f1,330,6,4,0.010064299692479795,6.241063488746477e-05
+haswell,cooperlake,A,train_only,model,q_cv_rule,"quantum, rule, C by CV",auc,330,97,96,0.002844712182061615,3.471848004952799e-05
+haswell,cooperlake,A,train_only,model,q_sel,"quantum, jointly tuned",f1,330,4,4,0.0037583892617448766,3.890404269439638e-05
+haswell,cooperlake,A,train_only,model,q_sel,"quantum, jointly tuned",auc,330,111,107,0.0003320880033209628,3.367945149502143e-05
+haswell,cooperlake,A,train_only,model,q_c1_rule,"quantum, rule, C = 1",f1,330,4,4,0.010064299692479795,5.978223153979741e-05
+haswell,cooperlake,A,train_only,model,q_c1_rule,"quantum, rule, C = 1",auc,330,114,111,0.00025100401606426015,3.1432159230853004e-05
+haswell,cooperlake,A,train_only,model,q_cv_beta1,"quantum, beta = 1, C by CV",f1,330,2,1,0.008801673760911899,2.6671738669430163e-05
+haswell,cooperlake,A,train_only,model,q_cv_beta1,"quantum, beta = 1, C by CV",auc,330,70,67,0.0014223560910306965,2.3925451447452546e-05
+haswell,cooperlake,A,train_only,model,q_c1_beta1,"quantum, beta = 1, C = 1",f1,330,2,0,7.632783294297951e-17,4.625929269271486e-19
+haswell,cooperlake,A,train_only,model,q_c1_beta1,"quantum, beta = 1, C = 1",auc,330,86,84,0.0012550200803213007,2.9429187812429927e-05
+haswell,cooperlake,A,train_only,model,rbfcv,tuned RBF,f1,330,5,5,0.021328130256341282,0.0001481481068084447
+haswell,cooperlake,A,train_only,model,rbfcv,tuned RBF,auc,330,145,141,0.03478621834786211,0.00019072215914129348
+haswell,cooperlake,A,train_only,model,rbfwide,wide RBF,f1,330,11,10,0.04004649811101424,0.00040337273271819687
+haswell,cooperlake,A,train_only,model,rbfwide,wide RBF,auc,330,143,136,0.015442092154420828,0.0001336818780343866
+haswell,cooperlake,A,train_only,model,rbf_c1,"RBF, C = 1",f1,330,6,5,0.00946795140343537,8.187102181926477e-05
+haswell,cooperlake,A,train_only,model,rbf_c1,"RBF, C = 1",auc,330,113,106,0.0002545392838960714,3.041746174582988e-05
+haswell,cooperlake,A,train_only,model,lincv,tuned linear,f1,330,20,19,0.06237608662498095,0.0007438989784987017
+haswell,cooperlake,A,train_only,model,lincv,tuned linear,auc,330,198,180,0.03410826404208389,0.00028713365530241066
+haswell,cooperlake,A,train_only,model,lin_c1,"linear, C = 1",f1,330,30,30,0.010996179293635278,0.000473165622337152
+haswell,cooperlake,A,train_only,model,lin_c1,"linear, C = 1",auc,330,248,224,0.0009962640099625553,0.00014508654419934013
+haswell,cooperlake,A,train_only,contrast,C2_primary_Qcv_rule_minus_RBFcv,C2_primary_Qcv_rule_minus_RBFcv,f1,330,11,9,0.021328130256341282,0.00021055874169590948
+haswell,cooperlake,A,train_only,contrast,C2_primary_Qcv_rule_minus_RBFcv,C2_primary_Qcv_rule_minus_RBFcv,auc,330,184,170,0.03478621834786211,0.0002102259516559109
+haswell,cooperlake,A,train_only,contrast,C3_Qcv_beta1_minus_RBFcv,C3_Qcv_beta1_minus_RBFcv,f1,330,7,6,0.021328130256341282,0.00017481984547787488
+haswell,cooperlake,A,train_only,contrast,C3_Qcv_beta1_minus_RBFcv,C3_Qcv_beta1_minus_RBFcv,auc,330,184,174,0.03478621834786211,0.00020961972407138092
+haswell,cooperlake,A,train_only,contrast,S1_QC1_rule_minus_RBFcv,S1_QC1_rule_minus_RBFcv,f1,330,9,9,0.021328130256341282,0.00020793033834824213
+haswell,cooperlake,A,train_only,contrast,S1_QC1_rule_minus_RBFcv,S1_QC1_rule_minus_RBFcv,auc,330,189,173,0.03478621834786211,0.0002043934305033303
+haswell,cooperlake,A,train_only,contrast,S2_QC1_rule_minus_RBFC1,S2_QC1_rule_minus_RBFC1,f1,330,10,9,0.010064299692479795,0.00014165325335906219
+haswell,cooperlake,A,train_only,contrast,S2_QC1_rule_minus_RBFC1,S2_QC1_rule_minus_RBFC1,auc,330,184,165,0.00033467202141901353,5.325035897170991e-05
+haswell,cooperlake,A,train_only,contrast,S3_Qsel_minus_RBFwide,S3_Qsel_minus_RBFwide,f1,330,15,14,0.04004649811101424,0.00044227677541259326
+haswell,cooperlake,A,train_only,contrast,S3_Qsel_minus_RBFwide,S3_Qsel_minus_RBFwide,auc,330,201,189,0.015442092154420828,0.00015620133237818988
+haswell,cooperlake,A,train_only,contrast,S4_Qcv_rule_minus_LINcv,S4_Qcv_rule_minus_LINcv,f1,330,24,23,0.06237608662498095,0.0008063096133861662
+haswell,cooperlake,A,train_only,contrast,S4_Qcv_rule_minus_LINcv,S4_Qcv_rule_minus_LINcv,auc,330,221,202,0.03402341761411842,0.0003076164832180196
+haswell,cooperlake,A,train_only,contrast,S5_QC1_beta1_minus_RBFcv,S5_QC1_beta1_minus_RBFcv,f1,330,7,5,0.021328130256341282,0.00014814810680844538
+haswell,cooperlake,A,train_only,contrast,S5_QC1_beta1_minus_RBFcv,S5_QC1_beta1_minus_RBFcv,auc,330,187,177,0.03478621834786211,0.00021054263887852626
+haswell,cooperlake,A,transductive,model,q_cv_rule,"quantum, rule, C by CV",f1,330,2,2,0.003875968992248069,2.147283564132397e-05
+haswell,cooperlake,A,transductive,model,q_cv_rule,"quantum, rule, C by CV",auc,330,113,112,0.00024719841793008346,3.0131312117088648e-05
+haswell,cooperlake,A,transductive,model,q_sel,"quantum, jointly tuned",f1,330,5,5,0.008227934176526674,6.59459518998851e-05
+haswell,cooperlake,A,transductive,model,q_sel,"quantum, jointly tuned",auc,330,115,110,0.00025453928389629343,3.219238580757805e-05
+haswell,cooperlake,A,transductive,model,q_c1_rule,"quantum, rule, C = 1",f1,330,2,2,0.003875968992248069,2.147283564132397e-05
+haswell,cooperlake,A,transductive,model,q_c1_rule,"quantum, rule, C = 1",auc,330,123,121,0.00025100401606426015,3.3188612090659124e-05
+haswell,cooperlake,A,transductive,model,q_cv_beta1,"quantum, beta = 1, C by CV",f1,330,1,1,0.0037086092715232777,1.1238209913706902e-05
+haswell,cooperlake,A,transductive,model,q_cv_beta1,"quantum, beta = 1, C by CV",auc,330,63,61,0.0003295978905735186,1.8206894504061803e-05
+haswell,cooperlake,A,transductive,model,q_c1_beta1,"quantum, beta = 1, C = 1",f1,330,1,1,0.0037086092715232777,1.1238209913706902e-05
+haswell,cooperlake,A,transductive,model,q_c1_beta1,"quantum, beta = 1, C = 1",auc,330,98,96,0.0004242321398270077,2.9156956345282978e-05
+haswell,cooperlake,A,transductive,model,rbfcv,tuned RBF,f1,330,9,9,0.031066231066231076,0.00021396381882268946
+haswell,cooperlake,A,transductive,model,rbfcv,tuned RBF,auc,330,130,128,0.011629852744310498,7.63113508813946e-05
+haswell,cooperlake,A,transductive,model,rbfwide,wide RBF,f1,330,15,15,0.026779422128259345,0.0004055234731537696
+haswell,cooperlake,A,transductive,model,rbfwide,wide RBF,auc,330,149,145,0.011044176706827336,0.0001685428886783785
+haswell,cooperlake,A,transductive,model,rbf_c1,"RBF, C = 1",f1,330,4,4,0.010773201660868592,8.889706640918731e-05
+haswell,cooperlake,A,transductive,model,rbf_c1,"RBF, C = 1",auc,330,130,127,0.00025100401606426015,3.7007950388281555e-05
+haswell,cooperlake,A,transductive,model,lincv,tuned linear,f1,330,29,29,0.04152807827687538,0.0009183599862076496
+haswell,cooperlake,A,transductive,model,lincv,tuned linear,auc,330,199,190,0.03254685408299873,0.0003704231958627182
+haswell,cooperlake,A,transductive,model,lin_c1,"linear, C = 1",f1,330,33,33,0.012499999999999956,0.0005242261738607585
+haswell,cooperlake,A,transductive,model,lin_c1,"linear, C = 1",auc,330,245,233,0.0007636178516884362,0.0001369428693296909
+haswell,cooperlake,A,transductive,contrast,C2_primary_Qcv_rule_minus_RBFcv,C2_primary_Qcv_rule_minus_RBFcv,f1,330,11,11,0.031066231066231076,0.00023543665446401342
+haswell,cooperlake,A,transductive,contrast,C2_primary_Qcv_rule_minus_RBFcv,C2_primary_Qcv_rule_minus_RBFcv,auc,330,185,171,0.011629852744310498,9.325980741196733e-05
+haswell,cooperlake,A,transductive,contrast,C3_Qcv_beta1_minus_RBFcv,C3_Qcv_beta1_minus_RBFcv,f1,330,10,10,0.031066231066231076,0.00022520202873639638
+haswell,cooperlake,A,transductive,contrast,C3_Qcv_beta1_minus_RBFcv,C3_Qcv_beta1_minus_RBFcv,auc,330,174,168,0.011629852744310498,9.048552102788388e-05
+haswell,cooperlake,A,transductive,contrast,S1_QC1_rule_minus_RBFcv,S1_QC1_rule_minus_RBFcv,f1,330,11,11,0.031066231066231076,0.00023543665446401342
+haswell,cooperlake,A,transductive,contrast,S1_QC1_rule_minus_RBFcv,S1_QC1_rule_minus_RBFcv,auc,330,186,169,0.011629852744310498,9.32785496424854e-05
+haswell,cooperlake,A,transductive,contrast,S2_QC1_rule_minus_RBFC1,S2_QC1_rule_minus_RBFC1,f1,330,6,6,0.010773201660868592,0.00011036990205051129
+haswell,cooperlake,A,transductive,contrast,S2_QC1_rule_minus_RBFC1,S2_QC1_rule_minus_RBFC1,auc,330,195,179,0.00033467202141901353,5.8553142442794505e-05
+haswell,cooperlake,A,transductive,contrast,S3_Qsel_minus_RBFwide,S3_Qsel_minus_RBFwide,f1,330,20,20,0.026779422128259345,0.0004714694250536547
+haswell,cooperlake,A,transductive,contrast,S3_Qsel_minus_RBFwide,S3_Qsel_minus_RBFwide,auc,330,194,174,0.011044176706827336,0.0001849843828975502
+haswell,cooperlake,A,transductive,contrast,S4_Qcv_rule_minus_LINcv,S4_Qcv_rule_minus_LINcv,f1,330,31,31,0.04152807827687538,0.0009398328218489736
+haswell,cooperlake,A,transductive,contrast,S4_Qcv_rule_minus_LINcv,S4_Qcv_rule_minus_LINcv,auc,330,232,216,0.032630522088353486,0.0003859130482454945
+haswell,cooperlake,A,transductive,contrast,S5_QC1_beta1_minus_RBFcv,S5_QC1_beta1_minus_RBFcv,f1,330,10,10,0.031066231066231076,0.00022520202873639638
+haswell,cooperlake,A,transductive,contrast,S5_QC1_beta1_minus_RBFcv,S5_QC1_beta1_minus_RBFcv,auc,330,185,175,0.011629852744310498,9.634699408828377e-05
+haswell,cooperlake,B,train_only,model,q_cv_rule,"quantum, rule, C by CV",f1,330,1,1,0.003053435114503844,9.252833680314679e-06
+haswell,cooperlake,B,train_only,model,q_cv_rule,"quantum, rule, C by CV",auc,330,86,86,0.00025100401606437117,2.4114772956878296e-05
+haswell,cooperlake,B,train_only,model,q_sel,"quantum, jointly tuned",f1,330,4,4,0.008238655238854475,5.372876077152863e-05
+haswell,cooperlake,B,train_only,model,q_sel,"quantum, jointly tuned",auc,330,106,101,0.0002530150965673883,2.9469308500527965e-05
+haswell,cooperlake,B,train_only,model,q_c1_rule,"quantum, rule, C = 1",f1,330,1,1,0.003053435114503844,9.252833680314679e-06
+haswell,cooperlake,B,train_only,model,q_c1_rule,"quantum, rule, C = 1",auc,330,98,97,0.00025100401606437117,2.79444779361428e-05
+haswell,cooperlake,B,train_only,model,q_cv_beta1,"quantum, beta = 1, C by CV",f1,330,1,1,0.009127637288642854,2.7659506935281375e-05
+haswell,cooperlake,B,train_only,model,q_cv_beta1,"quantum, beta = 1, C by CV",auc,330,63,63,0.00025100401606426015,1.8933424921406245e-05
+haswell,cooperlake,B,train_only,model,q_c1_beta1,"quantum, beta = 1, C = 1",f1,330,2,2,0.009127637288642854,5.276778639043159e-05
+haswell,cooperlake,B,train_only,model,q_c1_beta1,"quantum, beta = 1, C = 1",auc,330,74,73,0.0004183400267737669,2.3627376863451696e-05
+haswell,cooperlake,B,train_only,model,rbfcv,tuned RBF,f1,330,4,3,0.003399915002124887,2.9248446583147973e-05
+haswell,cooperlake,B,train_only,model,rbfcv,tuned RBF,auc,330,136,131,0.0003367003367004129,4.139777803180052e-05
+haswell,cooperlake,B,train_only,model,rbfwide,wide RBF,f1,330,12,12,0.034737542458941784,0.00040139321484040816
+haswell,cooperlake,B,train_only,model,rbfwide,wide RBF,auc,330,157,144,0.018239625167336015,0.00021533695484394228
+haswell,cooperlake,B,train_only,model,rbf_c1,"RBF, C = 1",f1,330,3,3,0.003252032520325243,2.826419573603418e-05
+haswell,cooperlake,B,train_only,model,rbf_c1,"RBF, C = 1",auc,330,114,108,0.00025662959794703344,3.252596803035529e-05
+haswell,cooperlake,B,train_only,model,lincv,tuned linear,f1,330,31,31,0.0625906735751296,0.0008447312905704607
+haswell,cooperlake,B,train_only,model,lincv,tuned linear,auc,330,177,170,0.0295348058902275,0.0002647655209622472
+haswell,cooperlake,B,train_only,model,lin_c1,"linear, C = 1",f1,330,33,33,0.017355134825014384,0.0005806646627924448
+haswell,cooperlake,B,train_only,model,lin_c1,"linear, C = 1",auc,330,243,230,0.0008554319931566301,0.00013605455006847724
+haswell,cooperlake,B,train_only,contrast,C2_primary_Qcv_rule_minus_RBFcv,C2_primary_Qcv_rule_minus_RBFcv,f1,330,5,4,0.003399915002124887,3.850128026346265e-05
+haswell,cooperlake,B,train_only,contrast,C2_primary_Qcv_rule_minus_RBFcv,C2_primary_Qcv_rule_minus_RBFcv,auc,330,175,158,0.0003367003367004129,5.3351583166685445e-05
+haswell,cooperlake,B,train_only,contrast,C3_Qcv_beta1_minus_RBFcv,C3_Qcv_beta1_minus_RBFcv,f1,330,5,4,0.009127637288642854,5.6907953518429344e-05
+haswell,cooperlake,B,train_only,contrast,C3_Qcv_beta1_minus_RBFcv,C3_Qcv_beta1_minus_RBFcv,auc,330,167,159,0.0003367003367004129,5.270950701341335e-05
+haswell,cooperlake,B,train_only,contrast,S1_QC1_rule_minus_RBFcv,S1_QC1_rule_minus_RBFcv,f1,330,5,4,0.003399915002124887,3.850128026346265e-05
+haswell,cooperlake,B,train_only,contrast,S1_QC1_rule_minus_RBFcv,S1_QC1_rule_minus_RBFcv,auc,330,181,161,0.0003367003367004129,5.5656517230946174e-05
+haswell,cooperlake,B,train_only,contrast,S2_QC1_rule_minus_RBFC1,S2_QC1_rule_minus_RBFC1,f1,330,4,4,0.003252032520325243,3.751702941634886e-05
+haswell,cooperlake,B,train_only,contrast,S2_QC1_rule_minus_RBFC1,S2_QC1_rule_minus_RBFC1,auc,330,167,157,0.0002566295979469224,4.9812348124529126e-05
+haswell,cooperlake,B,train_only,contrast,S3_Qsel_minus_RBFwide,S3_Qsel_minus_RBFwide,f1,330,16,16,0.034737542458941784,0.0004551219756119368
+haswell,cooperlake,B,train_only,contrast,S3_Qsel_minus_RBFwide,S3_Qsel_minus_RBFwide,auc,330,195,184,0.018155957161981262,0.00023364055834728385
+haswell,cooperlake,B,train_only,contrast,S4_Qcv_rule_minus_LINcv,S4_Qcv_rule_minus_LINcv,f1,330,32,32,0.0625906735751296,0.0008539841242507754
+haswell,cooperlake,B,train_only,contrast,S4_Qcv_rule_minus_LINcv,S4_Qcv_rule_minus_LINcv,auc,330,209,198,0.0295348058902275,0.00027872958853656873
+haswell,cooperlake,B,train_only,contrast,S5_QC1_beta1_minus_RBFcv,S5_QC1_beta1_minus_RBFcv,f1,330,6,5,0.009127637288642854,8.201623297357956e-05
+haswell,cooperlake,B,train_only,contrast,S5_QC1_beta1_minus_RBFcv,S5_QC1_beta1_minus_RBFcv,auc,330,171,160,0.0003367003367004129,5.587169965654441e-05
+haswell,cooperlake,B,transductive,model,q_cv_rule,"quantum, rule, C by CV",f1,330,2,1,0.0032171180607510896,9.748842608336803e-06
+haswell,cooperlake,B,transductive,model,q_cv_rule,"quantum, rule, C by CV",auc,330,111,108,0.00025100401606426015,3.227782994812782e-05
+haswell,cooperlake,B,transductive,model,q_sel,"quantum, jointly tuned",f1,330,4,3,0.07250141163184642,0.00026831072636581267
+haswell,cooperlake,B,transductive,model,q_sel,"quantum, jointly tuned",auc,330,113,111,0.028447121820615817,0.00011924380937664468
+haswell,cooperlake,B,transductive,model,q_c1_rule,"quantum, rule, C = 1",f1,330,2,1,0.0032171180607510896,9.748842608336803e-06
+haswell,cooperlake,B,transductive,model,q_c1_rule,"quantum, rule, C = 1",auc,330,119,115,0.00025100401606426015,3.404193563592545e-05
+haswell,cooperlake,B,transductive,model,q_cv_beta1,"quantum, beta = 1, C by CV",f1,330,2,0,5.551115123125783e-17,3.3643121958338077e-19
+haswell,cooperlake,B,transductive,model,q_cv_beta1,"quantum, beta = 1, C by CV",auc,330,82,78,0.0002505846976278425,2.363265668788827e-05
+haswell,cooperlake,B,transductive,model,q_c1_beta1,"quantum, beta = 1, C = 1",f1,330,5,0,8.326672684688674e-17,9.672397563022198e-19
+haswell,cooperlake,B,transductive,model,q_c1_beta1,"quantum, beta = 1, C = 1",auc,330,106,103,0.0005020080321286313,3.1757860696120706e-05
+haswell,cooperlake,B,transductive,model,rbfcv,tuned RBF,f1,330,7,7,0.031417624521072884,0.0001967106171817743
+haswell,cooperlake,B,transductive,model,rbfcv,tuned RBF,auc,330,140,135,0.014506198869865816,0.00011830794609219615
+haswell,cooperlake,B,transductive,model,rbfwide,wide RBF,f1,330,8,8,0.022346368715083886,0.00017835917326666532
+haswell,cooperlake,B,transductive,model,rbfwide,wide RBF,auc,330,141,132,0.005438420348058859,5.9392740548382744e-05
+haswell,cooperlake,B,transductive,model,rbf_c1,"RBF, C = 1",f1,330,2,2,0.008866995073891604,3.717226440676244e-05
+haswell,cooperlake,B,transductive,model,rbf_c1,"RBF, C = 1",auc,330,112,106,0.0002525252525252819,3.174594012226373e-05
+haswell,cooperlake,B,transductive,model,lincv,tuned linear,f1,330,31,31,0.01608247422680409,0.0005287663838067099
+haswell,cooperlake,B,transductive,model,lincv,tuned linear,auc,330,197,189,0.007271171941830579,0.00018302180021939014
+haswell,cooperlake,B,transductive,model,lin_c1,"linear, C = 1",f1,330,35,34,0.015336775050569074,0.0005502915326822022
+haswell,cooperlake,B,transductive,model,lin_c1,"linear, C = 1",auc,330,235,220,0.0006641760066418145,0.00012526256325083896
+haswell,cooperlake,B,transductive,contrast,C2_primary_Qcv_rule_minus_RBFcv,C2_primary_Qcv_rule_minus_RBFcv,f1,330,9,8,0.031417624521072884,0.0002064594597901111
+haswell,cooperlake,B,transductive,contrast,C2_primary_Qcv_rule_minus_RBFcv,C2_primary_Qcv_rule_minus_RBFcv,auc,330,191,177,0.014506198869865816,0.0001384040680303797
+haswell,cooperlake,B,transductive,contrast,C3_Qcv_beta1_minus_RBFcv,C3_Qcv_beta1_minus_RBFcv,f1,330,9,7,0.031417624521072884,0.00019671061718177466
+haswell,cooperlake,B,transductive,contrast,C3_Qcv_beta1_minus_RBFcv,C3_Qcv_beta1_minus_RBFcv,auc,330,172,164,0.014506198869865816,0.00013380000195903536
+haswell,cooperlake,B,transductive,contrast,S1_QC1_rule_minus_RBFcv,S1_QC1_rule_minus_RBFcv,f1,330,9,8,0.031417624521072884,0.0002064594597901111
+haswell,cooperlake,B,transductive,contrast,S1_QC1_rule_minus_RBFcv,S1_QC1_rule_minus_RBFcv,auc,330,197,182,0.014506198869865816,0.00014017600407605324
+haswell,cooperlake,B,transductive,contrast,S2_QC1_rule_minus_RBFC1,S2_QC1_rule_minus_RBFC1,f1,330,4,3,0.008866995073891604,4.692110701509924e-05
+haswell,cooperlake,B,transductive,contrast,S2_QC1_rule_minus_RBFC1,S2_QC1_rule_minus_RBFC1,auc,330,176,161,0.0002525252525252819,5.260406414948593e-05
+haswell,cooperlake,B,transductive,contrast,S3_Qsel_minus_RBFwide,S3_Qsel_minus_RBFwide,f1,330,12,11,0.07250141163184642,0.00044666989963247796
+haswell,cooperlake,B,transductive,contrast,S3_Qsel_minus_RBFwide,S3_Qsel_minus_RBFwide,auc,330,192,178,0.02853078982597057,0.00016494244894903814
+haswell,cooperlake,B,transductive,contrast,S4_Qcv_rule_minus_LINcv,S4_Qcv_rule_minus_LINcv,f1,330,32,31,0.01608247422680409,0.0005385152264150467
+haswell,cooperlake,B,transductive,contrast,S4_Qcv_rule_minus_LINcv,S4_Qcv_rule_minus_LINcv,auc,330,218,205,0.007271171941830579,0.00019445823912682075
+haswell,cooperlake,B,transductive,contrast,S5_QC1_beta1_minus_RBFcv,S5_QC1_beta1_minus_RBFcv,f1,330,9,7,0.031417624521072884,0.00019671061718177498
+haswell,cooperlake,B,transductive,contrast,S5_QC1_beta1_minus_RBFcv,S5_QC1_beta1_minus_RBFcv,auc,330,184,174,0.014506198869865816,0.00013987416106217213
+haswell,cooperlake,C,train_only,model,q_cv_rule,"quantum, rule, C by CV",f1,660,7,5,0.010064299692479795,3.5831734283889724e-05
+haswell,cooperlake,C,train_only,model,q_cv_rule,"quantum, rule, C by CV",auc,660,183,182,0.002844712182061615,2.941662650320314e-05
+haswell,cooperlake,C,train_only,model,q_sel,"quantum, jointly tuned",f1,660,8,8,0.008238655238854475,4.6316401732962504e-05
+haswell,cooperlake,C,train_only,model,q_sel,"quantum, jointly tuned",auc,660,217,208,0.0003320880033209628,3.15743799977747e-05
+haswell,cooperlake,C,train_only,model,q_c1_rule,"quantum, rule, C = 1",f1,660,5,5,0.010064299692479795,3.451753261005604e-05
+haswell,cooperlake,C,train_only,model,q_c1_rule,"quantum, rule, C = 1",auc,660,212,208,0.00025100401606437117,2.96883185834979e-05
+haswell,cooperlake,C,train_only,model,q_cv_beta1,"quantum, beta = 1, C by CV",f1,660,3,2,0.009127637288642854,2.716562280235577e-05
+haswell,cooperlake,C,train_only,model,q_cv_beta1,"quantum, beta = 1, C by CV",auc,660,133,130,0.0014223560910306965,2.1429438184429396e-05
+haswell,cooperlake,C,train_only,model,q_c1_beta1,"quantum, beta = 1, C = 1",f1,660,4,2,0.009127637288642854,2.6383893195216026e-05
+haswell,cooperlake,C,train_only,model,q_c1_beta1,"quantum, beta = 1, C = 1",auc,660,160,157,0.0012550200803213007,2.6528282337940812e-05
+haswell,cooperlake,C,train_only,model,rbfcv,tuned RBF,f1,660,9,8,0.021328130256341282,8.869827669579634e-05
+haswell,cooperlake,C,train_only,model,rbfcv,tuned RBF,auc,660,281,272,0.03478621834786211,0.000116059968586547
+haswell,cooperlake,C,train_only,model,rbfwide,wide RBF,f1,660,23,22,0.04004649811101424,0.00040238297377930254
+haswell,cooperlake,C,train_only,model,rbfwide,wide RBF,auc,660,300,280,0.018239625167336015,0.00017450941643916442
+haswell,cooperlake,C,train_only,model,rbf_c1,"RBF, C = 1",f1,660,9,8,0.00946795140343537,5.506760877764948e-05
+haswell,cooperlake,C,train_only,model,rbf_c1,"RBF, C = 1",auc,660,227,214,0.00025662959794703344,3.147171488809258e-05
+haswell,cooperlake,C,train_only,model,lincv,tuned linear,f1,660,51,50,0.0625906735751296,0.0007943151345345811
+haswell,cooperlake,C,train_only,model,lincv,tuned linear,auc,660,375,350,0.03410826404208389,0.00027594958813232897
+haswell,cooperlake,C,train_only,model,lin_c1,"linear, C = 1",f1,660,63,63,0.017355134825014384,0.0005269151425647984
+haswell,cooperlake,C,train_only,model,lin_c1,"linear, C = 1",auc,660,491,454,0.0009962640099625553,0.00014057054713390867
+haswell,cooperlake,C,train_only,contrast,C2_primary_Qcv_rule_minus_RBFcv,C2_primary_Qcv_rule_minus_RBFcv,f1,660,16,13,0.021328130256341282,0.00012453001097968608
+haswell,cooperlake,C,train_only,contrast,C2_primary_Qcv_rule_minus_RBFcv,C2_primary_Qcv_rule_minus_RBFcv,auc,660,359,328,0.03478621834786211,0.00013178876741129817
+haswell,cooperlake,C,train_only,contrast,C3_Qcv_beta1_minus_RBFcv,C3_Qcv_beta1_minus_RBFcv,f1,660,12,10,0.021328130256341282,0.00011586389949815211
+haswell,cooperlake,C,train_only,contrast,C3_Qcv_beta1_minus_RBFcv,C3_Qcv_beta1_minus_RBFcv,auc,660,351,333,0.03478621834786211,0.00013116461554239713
+haswell,cooperlake,C,train_only,contrast,S1_QC1_rule_minus_RBFcv,S1_QC1_rule_minus_RBFcv,f1,660,14,13,0.021328130256341282,0.0001232158093058524
+haswell,cooperlake,C,train_only,contrast,S1_QC1_rule_minus_RBFcv,S1_QC1_rule_minus_RBFcv,auc,660,370,334,0.03478621834786211,0.00013002497386713823
+haswell,cooperlake,C,train_only,contrast,S2_QC1_rule_minus_RBFC1,S2_QC1_rule_minus_RBFC1,f1,660,14,13,0.010064299692479795,8.958514138770552e-05
+haswell,cooperlake,C,train_only,contrast,S2_QC1_rule_minus_RBFC1,S2_QC1_rule_minus_RBFC1,auc,660,351,322,0.00033467202141901353,5.153135354811952e-05
+haswell,cooperlake,C,train_only,contrast,S3_Qsel_minus_RBFwide,S3_Qsel_minus_RBFwide,f1,660,31,30,0.04004649811101424,0.000448699375512265
+haswell,cooperlake,C,train_only,contrast,S3_Qsel_minus_RBFwide,S3_Qsel_minus_RBFwide,auc,660,396,373,0.018155957161981262,0.00019492094536273686
+haswell,cooperlake,C,train_only,contrast,S4_Qcv_rule_minus_LINcv,S4_Qcv_rule_minus_LINcv,f1,660,56,55,0.0625906735751296,0.0008301468688184709
+haswell,cooperlake,C,train_only,contrast,S4_Qcv_rule_minus_LINcv,S4_Qcv_rule_minus_LINcv,auc,660,430,400,0.03402341761411842,0.00029317303587729417
+haswell,cooperlake,C,train_only,contrast,S5_QC1_beta1_minus_RBFcv,S5_QC1_beta1_minus_RBFcv,f1,660,13,10,0.021328130256341282,0.00011508216989101248
+haswell,cooperlake,C,train_only,contrast,S5_QC1_beta1_minus_RBFcv,S5_QC1_beta1_minus_RBFcv,auc,660,358,337,0.03478621834786211,0.00013320716926753533
+haswell,cooperlake,C,transductive,model,q_cv_rule,"quantum, rule, C by CV",f1,660,4,3,0.003875968992248069,1.561083912483039e-05
+haswell,cooperlake,C,transductive,model,q_cv_rule,"quantum, rule, C by CV",auc,660,224,220,0.00025100401606426015,3.120457103260823e-05
+haswell,cooperlake,C,transductive,model,q_sel,"quantum, jointly tuned",f1,660,9,8,0.07250141163184642,0.00016712833913284887
+haswell,cooperlake,C,transductive,model,q_sel,"quantum, jointly tuned",auc,660,228,221,0.028447121820615817,7.571809759211136e-05
+haswell,cooperlake,C,transductive,model,q_c1_rule,"quantum, rule, C = 1",f1,660,4,3,0.003875968992248069,1.561083912483039e-05
+haswell,cooperlake,C,transductive,model,q_c1_rule,"quantum, rule, C = 1",auc,660,242,236,0.00025100401606426015,3.361527386329228e-05
+haswell,cooperlake,C,transductive,model,q_cv_beta1,"quantum, beta = 1, C by CV",f1,660,3,1,0.0037086092715232777,5.619104956853619e-06
+haswell,cooperlake,C,transductive,model,q_cv_beta1,"quantum, beta = 1, C by CV",auc,660,145,139,0.0003295978905735186,2.091977559597504e-05
+haswell,cooperlake,C,transductive,model,q_c1_beta1,"quantum, beta = 1, C = 1",f1,660,6,1,0.0037086092715232777,5.6191049568539345e-06
+haswell,cooperlake,C,transductive,model,q_c1_beta1,"quantum, beta = 1, C = 1",auc,660,204,199,0.0005020080321286313,3.0457408520701842e-05
+haswell,cooperlake,C,transductive,model,rbfcv,tuned RBF,f1,660,16,16,0.031417624521072884,0.0002053372180022319
+haswell,cooperlake,C,transductive,model,rbfcv,tuned RBF,auc,660,270,263,0.014506198869865816,9.730964848679538e-05
+haswell,cooperlake,C,transductive,model,rbfwide,wide RBF,f1,660,23,23,0.026779422128259345,0.0002919413232102175
+haswell,cooperlake,C,transductive,model,rbfwide,wide RBF,auc,660,290,277,0.011044176706827336,0.00011396781461338063
+haswell,cooperlake,C,transductive,model,rbf_c1,"RBF, C = 1",f1,660,6,6,0.010773201660868592,6.303466540797487e-05
+haswell,cooperlake,C,transductive,model,rbf_c1,"RBF, C = 1",auc,660,242,233,0.0002525252525252819,3.4376945255272646e-05
+haswell,cooperlake,C,transductive,model,lincv,tuned linear,f1,660,60,60,0.04152807827687538,0.0007235631850071797
+haswell,cooperlake,C,transductive,model,lincv,tuned linear,auc,660,396,379,0.03254685408299873,0.0002767224980410541
+haswell,cooperlake,C,transductive,model,lin_c1,"linear, C = 1",f1,660,68,67,0.015336775050569074,0.0005372588532714804
+haswell,cooperlake,C,transductive,model,lin_c1,"linear, C = 1",auc,660,480,453,0.0007636178516884362,0.00013110271629026491
+haswell,cooperlake,C,transductive,contrast,C2_primary_Qcv_rule_minus_RBFcv,C2_primary_Qcv_rule_minus_RBFcv,f1,660,20,19,0.031417624521072884,0.00022094805712706228
+haswell,cooperlake,C,transductive,contrast,C2_primary_Qcv_rule_minus_RBFcv,C2_primary_Qcv_rule_minus_RBFcv,auc,660,376,348,0.014506198869865816,0.00011583193772117352
+haswell,cooperlake,C,transductive,contrast,C3_Qcv_beta1_minus_RBFcv,C3_Qcv_beta1_minus_RBFcv,f1,660,19,17,0.031417624521072884,0.00021095632295908552
+haswell,cooperlake,C,transductive,contrast,C3_Qcv_beta1_minus_RBFcv,C3_Qcv_beta1_minus_RBFcv,auc,660,346,332,0.014506198869865816,0.00011214276149345962
+haswell,cooperlake,C,transductive,contrast,S1_QC1_rule_minus_RBFcv,S1_QC1_rule_minus_RBFcv,f1,660,20,19,0.031417624521072884,0.00022094805712706228
+haswell,cooperlake,C,transductive,contrast,S1_QC1_rule_minus_RBFcv,S1_QC1_rule_minus_RBFcv,auc,660,383,351,0.014506198869865816,0.00011672727685926932
+haswell,cooperlake,C,transductive,contrast,S2_QC1_rule_minus_RBFC1,S2_QC1_rule_minus_RBFC1,f1,660,10,9,0.010773201660868592,7.864550453280527e-05
+haswell,cooperlake,C,transductive,contrast,S2_QC1_rule_minus_RBFC1,S2_QC1_rule_minus_RBFC1,auc,660,371,340,0.00033467202141901353,5.557860329614021e-05
+haswell,cooperlake,C,transductive,contrast,S3_Qsel_minus_RBFwide,S3_Qsel_minus_RBFwide,f1,660,32,31,0.07250141163184642,0.00045906966234306634
+haswell,cooperlake,C,transductive,contrast,S3_Qsel_minus_RBFwide,S3_Qsel_minus_RBFwide,auc,660,386,352,0.02853078982597057,0.00017496341592329416
+haswell,cooperlake,C,transductive,contrast,S4_Qcv_rule_minus_LINcv,S4_Qcv_rule_minus_LINcv,f1,660,63,62,0.04152807827687538,0.0007391740241320101
+haswell,cooperlake,C,transductive,contrast,S4_Qcv_rule_minus_LINcv,S4_Qcv_rule_minus_LINcv,auc,660,450,421,0.032630522088353486,0.00029018564368615764
+haswell,cooperlake,C,transductive,contrast,S5_QC1_beta1_minus_RBFcv,S5_QC1_beta1_minus_RBFcv,f1,660,19,17,0.031417624521072884,0.00021095632295908568
+haswell,cooperlake,C,transductive,contrast,S5_QC1_beta1_minus_RBFcv,S5_QC1_beta1_minus_RBFcv,auc,660,369,349,0.014506198869865816,0.00011811057757522794
+haswell,skylakex,A,train_only,model,q_cv_rule,"quantum, rule, C by CV",f1,330,7,5,0.01116358952340063,9.55446152315991e-05
+haswell,skylakex,A,train_only,model,q_cv_rule,"quantum, rule, C by CV",auc,330,111,108,0.0027610441767068616,4.029939173951713e-05
+haswell,skylakex,A,train_only,model,q_sel,"quantum, jointly tuned",f1,330,6,6,0.01116358952340063,0.00010036490593182124
+haswell,skylakex,A,train_only,model,q_sel,"quantum, jointly tuned",auc,330,118,112,0.006693440428380271,6.946484319904886e-05
+haswell,skylakex,A,train_only,model,q_c1_rule,"quantum, rule, C = 1",f1,330,4,4,0.01116358952340063,6.307874889138854e-05
+haswell,skylakex,A,train_only,model,q_c1_rule,"quantum, rule, C = 1",auc,330,123,119,0.00025100401606426015,3.599482680331551e-05
+haswell,skylakex,A,train_only,model,q_cv_beta1,"quantum, beta = 1, C by CV",f1,330,2,1,0.003095975232198178,9.381743127873435e-06
+haswell,skylakex,A,train_only,model,q_cv_beta1,"quantum, beta = 1, C by CV",auc,330,76,74,0.0014223560910306965,2.57056304347392e-05
+haswell,skylakex,A,train_only,model,q_c1_beta1,"quantum, beta = 1, C = 1",f1,330,3,1,0.003095975232198178,9.38174312787373e-06
+haswell,skylakex,A,train_only,model,q_c1_beta1,"quantum, beta = 1, C = 1",auc,330,85,83,0.0010040160642569296,2.892925094731454e-05
+haswell,skylakex,A,train_only,model,rbfcv,tuned RBF,f1,330,6,6,0.014585635359115945,0.0001272504182658381
+haswell,skylakex,A,train_only,model,rbfcv,tuned RBF,auc,330,137,135,0.03478621834786211,0.00018123724450290623
+haswell,skylakex,A,train_only,model,rbfwide,wide RBF,f1,330,15,14,0.04004649811101424,0.0004651145497239344
+haswell,skylakex,A,train_only,model,rbfwide,wide RBF,auc,330,142,134,0.015442092154420828,0.00011521782005346027
+haswell,skylakex,A,train_only,model,rbf_c1,"RBF, C = 1",f1,330,4,3,0.008835341365461824,6.322581949326576e-05
+haswell,skylakex,A,train_only,model,rbf_c1,"RBF, C = 1",auc,330,115,110,0.00025453928389629343,3.17027208132301e-05
+haswell,skylakex,A,train_only,model,lincv,tuned linear,f1,330,30,29,0.05266348412517996,0.0008583202579630136
+haswell,skylakex,A,train_only,model,lincv,tuned linear,auc,330,192,178,0.03419311047004914,0.0003157889549225421
+haswell,skylakex,A,train_only,model,lin_c1,"linear, C = 1",f1,330,36,36,0.010996179293635278,0.0005873852374417273
+haswell,skylakex,A,train_only,model,lin_c1,"linear, C = 1",auc,330,239,225,0.0009887936717204449,0.0001345161377411996
+haswell,skylakex,A,train_only,contrast,C2_primary_Qcv_rule_minus_RBFcv,C2_primary_Qcv_rule_minus_RBFcv,f1,330,13,11,0.014585635359115945,0.0002227950334974372
+haswell,skylakex,A,train_only,contrast,C2_primary_Qcv_rule_minus_RBFcv,C2_primary_Qcv_rule_minus_RBFcv,auc,330,176,163,0.034703196347031895,0.00020687910662225468
+haswell,skylakex,A,train_only,contrast,C3_Qcv_beta1_minus_RBFcv,C3_Qcv_beta1_minus_RBFcv,f1,330,8,7,0.014585635359115945,0.00013663216139371152
+haswell,skylakex,A,train_only,contrast,C3_Qcv_beta1_minus_RBFcv,C3_Qcv_beta1_minus_RBFcv,auc,330,171,167,0.03478621834786211,0.00020085227789395585
+haswell,skylakex,A,train_only,contrast,S1_QC1_rule_minus_RBFcv,S1_QC1_rule_minus_RBFcv,f1,330,10,10,0.014585635359115945,0.00019032916715722663
+haswell,skylakex,A,train_only,contrast,S1_QC1_rule_minus_RBFcv,S1_QC1_rule_minus_RBFcv,auc,330,185,170,0.034703196347031895,0.0002015416447955473
+haswell,skylakex,A,train_only,contrast,S2_QC1_rule_minus_RBFC1,S2_QC1_rule_minus_RBFC1,f1,330,8,7,0.01116358952340063,0.0001263045683846543
+haswell,skylakex,A,train_only,contrast,S2_QC1_rule_minus_RBFC1,S2_QC1_rule_minus_RBFC1,auc,330,188,176,0.00033467202141912455,5.960060194987821e-05
+haswell,skylakex,A,train_only,contrast,S3_Qsel_minus_RBFwide,S3_Qsel_minus_RBFwide,f1,330,21,20,0.04004649811101424,0.0005654794556557556
+haswell,skylakex,A,train_only,contrast,S3_Qsel_minus_RBFwide,S3_Qsel_minus_RBFwide,auc,330,199,183,0.01552511415525093,0.0001710254561537983
+haswell,skylakex,A,train_only,contrast,S4_Qcv_rule_minus_LINcv,S4_Qcv_rule_minus_LINcv,f1,330,35,34,0.05266348412517996,0.0009538648731946124
+haswell,skylakex,A,train_only,contrast,S4_Qcv_rule_minus_LINcv,S4_Qcv_rule_minus_LINcv,auc,330,225,205,0.03419311047004914,0.00033986296128062164
+haswell,skylakex,A,train_only,contrast,S5_QC1_beta1_minus_RBFcv,S5_QC1_beta1_minus_RBFcv,f1,330,9,7,0.014585635359115945,0.00013663216139371204
+haswell,skylakex,A,train_only,contrast,S5_QC1_beta1_minus_RBFcv,S5_QC1_beta1_minus_RBFcv,auc,330,177,169,0.03478621834786211,0.00020203329921477495
+haswell,skylakex,A,transductive,model,q_cv_rule,"quantum, rule, C by CV",f1,330,3,3,0.003875968992248069,3.293941057539137e-05
+haswell,skylakex,A,transductive,model,q_cv_rule,"quantum, rule, C by CV",auc,330,106,101,0.00025100401606426015,2.8373801829727585e-05
+haswell,skylakex,A,transductive,model,q_sel,"quantum, jointly tuned",f1,330,5,5,0.008593970132431572,8.326762959107186e-05
+haswell,skylakex,A,transductive,model,q_sel,"quantum, jointly tuned",auc,330,114,109,0.0036195286195286336,4.4425127606828596e-05
+haswell,skylakex,A,transductive,model,q_c1_rule,"quantum, rule, C = 1",f1,330,3,3,0.003875968992248069,3.293941057539137e-05
+haswell,skylakex,A,transductive,model,q_c1_rule,"quantum, rule, C = 1",auc,330,118,112,0.00025100401606426015,3.219831884786641e-05
+haswell,skylakex,A,transductive,model,q_cv_beta1,"quantum, beta = 1, C by CV",f1,330,1,1,0.0037086092715232777,1.1238209913706902e-05
+haswell,skylakex,A,transductive,model,q_cv_beta1,"quantum, beta = 1, C by CV",auc,330,64,63,0.002175368139223699,2.6331648602282633e-05
+haswell,skylakex,A,transductive,model,q_c1_beta1,"quantum, beta = 1, C = 1",f1,330,1,1,0.0037086092715232777,1.1238209913706902e-05
+haswell,skylakex,A,transductive,model,q_c1_beta1,"quantum, beta = 1, C = 1",auc,330,97,96,0.0022590361445783413,3.829769323156468e-05
+haswell,skylakex,A,transductive,model,rbfcv,tuned RBF,f1,330,5,5,0.05045902754165249,0.0002141433005082615
+haswell,skylakex,A,transductive,model,rbfcv,tuned RBF,auc,330,141,133,0.01815595716198115,0.0001305439098656513
+haswell,skylakex,A,transductive,model,rbfwide,wide RBF,f1,330,15,15,0.01988165680473364,0.00037330103567195674
+haswell,skylakex,A,transductive,model,rbfwide,wide RBF,auc,330,160,151,0.013490582046495891,0.0002206275115542123
+haswell,skylakex,A,transductive,model,rbf_c1,"RBF, C = 1",f1,330,5,5,0.010773201660868592,8.991775104150252e-05
+haswell,skylakex,A,transductive,model,rbf_c1,"RBF, C = 1",auc,330,123,122,0.00016969285593082528,3.396877150557664e-05
+haswell,skylakex,A,transductive,model,lincv,tuned linear,f1,330,29,29,0.04152807827687538,0.0009911147479700643
+haswell,skylakex,A,transductive,model,lincv,tuned linear,auc,330,185,171,0.03254685408299873,0.0003773240280844675
+haswell,skylakex,A,transductive,model,lin_c1,"linear, C = 1",f1,330,34,34,0.017036811682385133,0.000599570441671632
+haswell,skylakex,A,transductive,model,lin_c1,"linear, C = 1",auc,330,250,235,0.0008366800535476449,0.00014522861630960262
+haswell,skylakex,A,transductive,contrast,C2_primary_Qcv_rule_minus_RBFcv,C2_primary_Qcv_rule_minus_RBFcv,f1,330,8,8,0.05045902754165249,0.0002470827110836529
+haswell,skylakex,A,transductive,contrast,C2_primary_Qcv_rule_minus_RBFcv,C2_primary_Qcv_rule_minus_RBFcv,auc,330,193,179,0.01815595716198115,0.00014931981581377339
+haswell,skylakex,A,transductive,contrast,C3_Qcv_beta1_minus_RBFcv,C3_Qcv_beta1_minus_RBFcv,f1,330,6,6,0.05045902754165249,0.00022538151042196842
+haswell,skylakex,A,transductive,contrast,C3_Qcv_beta1_minus_RBFcv,C3_Qcv_beta1_minus_RBFcv,auc,330,173,157,0.018239625167335904,0.0001488292475144949
+haswell,skylakex,A,transductive,contrast,S1_QC1_rule_minus_RBFcv,S1_QC1_rule_minus_RBFcv,f1,330,8,8,0.05045902754165249,0.0002470827110836529
+haswell,skylakex,A,transductive,contrast,S1_QC1_rule_minus_RBFcv,S1_QC1_rule_minus_RBFcv,auc,330,195,177,0.01815595716198115,0.00014756517324959447
+haswell,skylakex,A,transductive,contrast,S2_QC1_rule_minus_RBFC1,S2_QC1_rule_minus_RBFC1,f1,330,8,8,0.010773201660868592,0.0001228571616168939
+haswell,skylakex,A,transductive,contrast,S2_QC1_rule_minus_RBFC1,S2_QC1_rule_minus_RBFC1,auc,330,194,181,0.00033467202141912455,5.655351713650055e-05
+haswell,skylakex,A,transductive,contrast,S3_Qsel_minus_RBFwide,S3_Qsel_minus_RBFwide,f1,330,20,20,0.01988165680473364,0.0004565686652630286
+haswell,skylakex,A,transductive,contrast,S3_Qsel_minus_RBFwide,S3_Qsel_minus_RBFwide,auc,330,206,188,0.013490582046495891,0.0002503900607036956
+haswell,skylakex,A,transductive,contrast,S4_Qcv_rule_minus_LINcv,S4_Qcv_rule_minus_LINcv,f1,330,32,32,0.04152807827687538,0.0010240541585454558
+haswell,skylakex,A,transductive,contrast,S4_Qcv_rule_minus_LINcv,S4_Qcv_rule_minus_LINcv,auc,330,229,210,0.03254685408299873,0.00039355738668524166
+haswell,skylakex,A,transductive,contrast,S5_QC1_beta1_minus_RBFcv,S5_QC1_beta1_minus_RBFcv,f1,330,6,6,0.05045902754165249,0.00022538151042196842
+haswell,skylakex,A,transductive,contrast,S5_QC1_beta1_minus_RBFcv,S5_QC1_beta1_minus_RBFcv,auc,330,183,166,0.018239625167335904,0.00015671723571547357
+haswell,skylakex,B,train_only,model,q_cv_rule,"quantum, rule, C by CV",f1,330,7,2,0.008618012422360155,3.5368022838982656e-05
+haswell,skylakex,B,train_only,model,q_cv_rule,"quantum, rule, C by CV",auc,330,101,98,0.0003346720214189025,2.7934010079787676e-05
+haswell,skylakex,B,train_only,model,q_sel,"quantum, jointly tuned",f1,330,11,6,0.011494252873563204,9.958586586682422e-05
+haswell,skylakex,B,train_only,model,q_sel,"quantum, jointly tuned",auc,330,102,97,0.011719418306244789,6.623989427951063e-05
+haswell,skylakex,B,train_only,model,q_c1_rule,"quantum, rule, C = 1",f1,330,9,3,0.008618012422360155,4.39469481424421e-05
+haswell,skylakex,B,train_only,model,q_c1_rule,"quantum, rule, C = 1",auc,330,111,108,0.0003346720214189025,3.174463644677563e-05
+haswell,skylakex,B,train_only,model,q_cv_beta1,"quantum, beta = 1, C by CV",f1,330,1,0,5.551115123125783e-17,1.6821560979169038e-19
+haswell,skylakex,B,train_only,model,q_cv_beta1,"quantum, beta = 1, C by CV",auc,330,68,66,0.0008366800535475338,2.1334683127965768e-05
+haswell,skylakex,B,train_only,model,q_c1_beta1,"quantum, beta = 1, C = 1",f1,330,1,1,0.008285732220199571,2.5108279455150214e-05
+haswell,skylakex,B,train_only,model,q_c1_beta1,"quantum, beta = 1, C = 1",auc,330,87,84,0.0007530120481926694,2.9209725360504057e-05
+haswell,skylakex,B,train_only,model,rbfcv,tuned RBF,f1,330,5,4,0.003535098477743359,3.884767999830003e-05
+haswell,skylakex,B,train_only,model,rbfcv,tuned RBF,auc,330,145,138,0.004016064257028162,5.5355163285422585e-05
+haswell,skylakex,B,train_only,model,rbfwide,wide RBF,f1,330,14,14,0.0741828396322779,0.0007065974884355429
+haswell,skylakex,B,train_only,model,rbfwide,wide RBF,auc,330,153,148,0.016329966329966417,0.0002786230135038644
+haswell,skylakex,B,train_only,model,rbf_c1,"RBF, C = 1",f1,330,6,5,0.007904678872420745,6.268691910243861e-05
+haswell,skylakex,B,train_only,model,rbf_c1,"RBF, C = 1",auc,330,122,118,0.00025100401606426015,3.506416433898969e-05
+haswell,skylakex,B,train_only,model,lincv,tuned linear,f1,330,29,29,0.0625906735751296,0.0008301952706682565
+haswell,skylakex,B,train_only,model,lincv,tuned linear,auc,330,185,173,0.03003681392235613,0.0002775530120176792
+haswell,skylakex,B,train_only,model,lin_c1,"linear, C = 1",f1,330,38,36,0.010928961748633892,0.0005944309953623397
+haswell,skylakex,B,train_only,model,lin_c1,"linear, C = 1",auc,330,234,224,0.0011713520749665474,0.0001380025954597065
+haswell,skylakex,B,train_only,contrast,C2_primary_Qcv_rule_minus_RBFcv,C2_primary_Qcv_rule_minus_RBFcv,f1,330,11,6,0.008618012422360155,7.421570283728268e-05
+haswell,skylakex,B,train_only,contrast,C2_primary_Qcv_rule_minus_RBFcv,C2_primary_Qcv_rule_minus_RBFcv,auc,330,192,170,0.004016064257028162,6.705004926058734e-05
+haswell,skylakex,B,train_only,contrast,C3_Qcv_beta1_minus_RBFcv,C3_Qcv_beta1_minus_RBFcv,f1,330,6,4,0.003535098477743359,3.88476799983002e-05
+haswell,skylakex,B,train_only,contrast,C3_Qcv_beta1_minus_RBFcv,C3_Qcv_beta1_minus_RBFcv,auc,330,181,169,0.004016064257028162,7.0590480971716e-05
+haswell,skylakex,B,train_only,contrast,S1_QC1_rule_minus_RBFcv,S1_QC1_rule_minus_RBFcv,f1,330,13,7,0.008618012422360155,8.279462814074212e-05
+haswell,skylakex,B,train_only,contrast,S1_QC1_rule_minus_RBFcv,S1_QC1_rule_minus_RBFcv,auc,330,198,175,0.004016064257028162,7.035313555820517e-05
+haswell,skylakex,B,train_only,contrast,S2_QC1_rule_minus_RBFC1,S2_QC1_rule_minus_RBFC1,f1,330,13,8,0.008618012422360155,0.00010663386724488037
+haswell,skylakex,B,train_only,contrast,S2_QC1_rule_minus_RBFC1,S2_QC1_rule_minus_RBFC1,auc,330,169,153,0.00033735346209018413,5.260074639436916e-05
+haswell,skylakex,B,train_only,contrast,S3_Qsel_minus_RBFwide,S3_Qsel_minus_RBFwide,f1,330,25,20,0.0741828396322779,0.0008061833543023671
+haswell,skylakex,B,train_only,contrast,S3_Qsel_minus_RBFwide,S3_Qsel_minus_RBFwide,auc,330,195,184,0.016329966329966417,0.00033521812047411764
+haswell,skylakex,B,train_only,contrast,S4_Qcv_rule_minus_LINcv,S4_Qcv_rule_minus_LINcv,f1,330,36,31,0.0625906735751296,0.0008655632935072392
+haswell,skylakex,B,train_only,contrast,S4_Qcv_rule_minus_LINcv,S4_Qcv_rule_minus_LINcv,auc,330,222,209,0.03003681392235613,0.00029227340697607487
+haswell,skylakex,B,train_only,contrast,S5_QC1_beta1_minus_RBFcv,S5_QC1_beta1_minus_RBFcv,f1,330,6,5,0.008285732220199571,6.395595945345024e-05
+haswell,skylakex,B,train_only,contrast,S5_QC1_beta1_minus_RBFcv,S5_QC1_beta1_minus_RBFcv,auc,330,187,172,0.004016064257028162,7.591345985473292e-05
+haswell,skylakex,B,transductive,model,q_cv_rule,"quantum, rule, C by CV",f1,330,1,1,0.0032171180607510896,9.748842608336636e-06
+haswell,skylakex,B,transductive,model,q_cv_rule,"quantum, rule, C by CV",auc,330,112,108,0.00016867673104492553,3.0721399552661884e-05
+haswell,skylakex,B,transductive,model,q_sel,"quantum, jointly tuned",f1,330,6,6,0.07250141163184642,0.0003694676015561535
+haswell,skylakex,B,transductive,model,q_sel,"quantum, jointly tuned",auc,330,112,108,0.028447121820615817,0.00013039506195054433
+haswell,skylakex,B,transductive,model,q_c1_rule,"quantum, rule, C = 1",f1,330,1,1,0.0032171180607510896,9.748842608336636e-06
+haswell,skylakex,B,transductive,model,q_c1_rule,"quantum, rule, C = 1",auc,330,124,119,0.00016867673104492553,3.3761386550299e-05
+haswell,skylakex,B,transductive,model,q_cv_beta1,"quantum, beta = 1, C by CV",f1,330,2,2,0.00894596349469734,5.366147124251955e-05
+haswell,skylakex,B,transductive,model,q_cv_beta1,"quantum, beta = 1, C by CV",auc,330,83,83,0.003765060240963791,3.7100951245165476e-05
+haswell,skylakex,B,transductive,model,q_c1_beta1,"quantum, beta = 1, C = 1",f1,330,2,2,0.00894596349469734,5.366147124251955e-05
+haswell,skylakex,B,transductive,model,q_c1_beta1,"quantum, beta = 1, C = 1",auc,330,93,92,0.003514056224899531,4.0130498683961974e-05
+haswell,skylakex,B,transductive,model,rbfcv,tuned RBF,f1,330,8,8,0.031417624521072884,0.00026367982889176616
+haswell,skylakex,B,transductive,model,rbfcv,tuned RBF,auc,330,146,136,0.007781124497992065,9.61469751812529e-05
+haswell,skylakex,B,transductive,model,rbfwide,wide RBF,f1,330,9,9,0.022346368715083886,0.0001972045842984453
+haswell,skylakex,B,transductive,model,rbfwide,wide RBF,auc,330,134,129,0.010123828647924937,0.00012941708299367963
+haswell,skylakex,B,transductive,model,rbf_c1,"RBF, C = 1",f1,330,3,3,0.009865900383141835,4.9625064226829184e-05
+haswell,skylakex,B,transductive,model,rbf_c1,"RBF, C = 1",auc,330,124,119,0.0002525252525252819,3.431192782503196e-05
+haswell,skylakex,B,transductive,model,lincv,tuned linear,f1,330,28,28,0.016364070711896828,0.0004521716771511606
+haswell,skylakex,B,transductive,model,lincv,tuned linear,auc,330,189,178,0.007527801539777612,0.0001701304837274917
+haswell,skylakex,B,transductive,model,lin_c1,"linear, C = 1",f1,330,36,36,0.012121212121212088,0.0005759268810396284
+haswell,skylakex,B,transductive,model,lin_c1,"linear, C = 1",auc,330,232,216,0.0010265183917878007,0.00013142482524581094
+haswell,skylakex,B,transductive,contrast,C2_primary_Qcv_rule_minus_RBFcv,C2_primary_Qcv_rule_minus_RBFcv,f1,330,9,9,0.031417624521072884,0.0002734286715001028
+haswell,skylakex,B,transductive,contrast,C2_primary_Qcv_rule_minus_RBFcv,C2_primary_Qcv_rule_minus_RBFcv,auc,330,189,171,0.007781124497992065,0.00011212592590862717
+haswell,skylakex,B,transductive,contrast,C3_Qcv_beta1_minus_RBFcv,C3_Qcv_beta1_minus_RBFcv,f1,330,10,10,0.031417624521072884,0.0003173413001342857
+haswell,skylakex,B,transductive,contrast,C3_Qcv_beta1_minus_RBFcv,C3_Qcv_beta1_minus_RBFcv,auc,330,189,176,0.007781124497992065,0.00012511671124940907
+haswell,skylakex,B,transductive,contrast,S1_QC1_rule_minus_RBFcv,S1_QC1_rule_minus_RBFcv,f1,330,9,9,0.031417624521072884,0.0002734286715001028
+haswell,skylakex,B,transductive,contrast,S1_QC1_rule_minus_RBFcv,S1_QC1_rule_minus_RBFcv,auc,330,193,171,0.007781124497992065,0.00011313797834986528
+haswell,skylakex,B,transductive,contrast,S2_QC1_rule_minus_RBFC1,S2_QC1_rule_minus_RBFC1,f1,330,4,4,0.009865900383141835,5.937390683516582e-05
+haswell,skylakex,B,transductive,contrast,S2_QC1_rule_minus_RBFC1,S2_QC1_rule_minus_RBFC1,auc,330,190,174,0.0002525252525252819,5.590020647739509e-05
+haswell,skylakex,B,transductive,contrast,S3_Qsel_minus_RBFwide,S3_Qsel_minus_RBFwide,f1,330,15,15,0.07250141163184642,0.0005666721858545988
+haswell,skylakex,B,transductive,contrast,S3_Qsel_minus_RBFwide,S3_Qsel_minus_RBFwide,auc,330,187,174,0.02853078982597057,0.0002456018080138747
+haswell,skylakex,B,transductive,contrast,S4_Qcv_rule_minus_LINcv,S4_Qcv_rule_minus_LINcv,f1,330,28,28,0.016364070711896828,0.0004619205197594972
+haswell,skylakex,B,transductive,contrast,S4_Qcv_rule_minus_LINcv,S4_Qcv_rule_minus_LINcv,auc,330,224,206,0.007527801539777612,0.00018202632511862742
+haswell,skylakex,B,transductive,contrast,S5_QC1_beta1_minus_RBFcv,S5_QC1_beta1_minus_RBFcv,f1,330,10,10,0.031417624521072884,0.0003173413001342857
+haswell,skylakex,B,transductive,contrast,S5_QC1_beta1_minus_RBFcv,S5_QC1_beta1_minus_RBFcv,auc,330,188,175,0.007864792503346929,0.00012661058421035323
+haswell,skylakex,C,train_only,model,q_cv_rule,"quantum, rule, C by CV",f1,660,14,7,0.01116358952340063,6.545631903529088e-05
+haswell,skylakex,C,train_only,model,q_cv_rule,"quantum, rule, C by CV",auc,660,212,206,0.0027610441767068616,3.41167009096524e-05
+haswell,skylakex,C,train_only,model,q_sel,"quantum, jointly tuned",f1,660,17,12,0.011494252873563204,9.997538589932273e-05
+haswell,skylakex,C,train_only,model,q_sel,"quantum, jointly tuned",auc,660,220,209,0.011719418306244789,6.785236873927975e-05
+haswell,skylakex,C,train_only,model,q_c1_rule,"quantum, rule, C = 1",f1,660,13,7,0.01116358952340063,5.351284851691532e-05
+haswell,skylakex,C,train_only,model,q_c1_rule,"quantum, rule, C = 1",auc,660,234,227,0.0003346720214189025,3.386973162504557e-05
+haswell,skylakex,C,train_only,model,q_cv_beta1,"quantum, beta = 1, C by CV",f1,660,3,1,0.003095975232198178,4.690871563936802e-06
+haswell,skylakex,C,train_only,model,q_cv_beta1,"quantum, beta = 1, C by CV",auc,660,144,140,0.0014223560910306965,2.3520156781352486e-05
+haswell,skylakex,C,train_only,model,q_c1_beta1,"quantum, beta = 1, C = 1",f1,660,4,2,0.008285732220199571,1.724501129151197e-05
+haswell,skylakex,C,train_only,model,q_c1_beta1,"quantum, beta = 1, C = 1",auc,660,172,167,0.0010040160642569296,2.90694881539093e-05
+haswell,skylakex,C,train_only,model,rbfcv,tuned RBF,f1,660,11,10,0.014585635359115945,8.304904913206906e-05
+haswell,skylakex,C,train_only,model,rbfcv,tuned RBF,auc,660,282,273,0.03478621834786211,0.0001182962038941644
+haswell,skylakex,C,train_only,model,rbfwide,wide RBF,f1,660,29,28,0.0741828396322779,0.0005858560190797386
+haswell,skylakex,C,train_only,model,rbfwide,wide RBF,auc,660,295,282,0.016329966329966417,0.00019692041677866234
+haswell,skylakex,C,train_only,model,rbf_c1,"RBF, C = 1",f1,660,10,8,0.008835341365461824,6.295636929785218e-05
+haswell,skylakex,C,train_only,model,rbf_c1,"RBF, C = 1",auc,660,237,228,0.00025453928389629343,3.33834425761099e-05
+haswell,skylakex,C,train_only,model,lincv,tuned linear,f1,660,59,58,0.0625906735751296,0.0008442577643156351
+haswell,skylakex,C,train_only,model,lincv,tuned linear,auc,660,377,351,0.03419311047004914,0.00029667098347011065
+haswell,skylakex,C,train_only,model,lin_c1,"linear, C = 1",f1,660,74,72,0.010996179293635278,0.0005909081164020334
+haswell,skylakex,C,train_only,model,lin_c1,"linear, C = 1",auc,660,473,449,0.0011713520749665474,0.00013625936660045305
+haswell,skylakex,C,train_only,contrast,C2_primary_Qcv_rule_minus_RBFcv,C2_primary_Qcv_rule_minus_RBFcv,f1,660,24,17,0.014585635359115945,0.00014850536816735994
+haswell,skylakex,C,train_only,contrast,C2_primary_Qcv_rule_minus_RBFcv,C2_primary_Qcv_rule_minus_RBFcv,auc,660,368,333,0.034703196347031895,0.000136964577941421
+haswell,skylakex,C,train_only,contrast,C3_Qcv_beta1_minus_RBFcv,C3_Qcv_beta1_minus_RBFcv,f1,660,14,11,0.014585635359115945,8.773992069600587e-05
+haswell,skylakex,C,train_only,contrast,C3_Qcv_beta1_minus_RBFcv,C3_Qcv_beta1_minus_RBFcv,auc,660,352,336,0.03478621834786211,0.00013572137943283592
+haswell,skylakex,C,train_only,contrast,S1_QC1_rule_minus_RBFcv,S1_QC1_rule_minus_RBFcv,f1,660,23,17,0.014585635359115945,0.00013656189764898438
+haswell,skylakex,C,train_only,contrast,S1_QC1_rule_minus_RBFcv,S1_QC1_rule_minus_RBFcv,auc,660,383,345,0.034703196347031895,0.00013594739017687622
+haswell,skylakex,C,train_only,contrast,S2_QC1_rule_minus_RBFC1,S2_QC1_rule_minus_RBFC1,f1,660,21,15,0.01116358952340063,0.00011646921781476733
+haswell,skylakex,C,train_only,contrast,S2_QC1_rule_minus_RBFC1,S2_QC1_rule_minus_RBFC1,auc,660,357,329,0.00033735346209018413,5.610067417212369e-05
+haswell,skylakex,C,train_only,contrast,S3_Qsel_minus_RBFwide,S3_Qsel_minus_RBFwide,f1,660,46,40,0.0741828396322779,0.0006858314049790614
+haswell,skylakex,C,train_only,contrast,S3_Qsel_minus_RBFwide,S3_Qsel_minus_RBFwide,auc,660,394,367,0.016329966329966417,0.000253121788313958
+haswell,skylakex,C,train_only,contrast,S4_Qcv_rule_minus_LINcv,S4_Qcv_rule_minus_LINcv,f1,660,71,65,0.0625906735751296,0.0009097140833509258
+haswell,skylakex,C,train_only,contrast,S4_Qcv_rule_minus_LINcv,S4_Qcv_rule_minus_LINcv,auc,660,447,414,0.03419311047004914,0.0003160681841283482
+haswell,skylakex,C,train_only,contrast,S5_QC1_beta1_minus_RBFcv,S5_QC1_beta1_minus_RBFcv,f1,660,15,12,0.014585635359115945,0.00010029406042358114
+haswell,skylakex,C,train_only,contrast,S5_QC1_beta1_minus_RBFcv,S5_QC1_beta1_minus_RBFcv,auc,660,364,341,0.03478621834786211,0.00013897337953475394
+haswell,skylakex,C,transductive,model,q_cv_rule,"quantum, rule, C by CV",f1,660,4,4,0.003875968992248069,2.1344126591864003e-05
+haswell,skylakex,C,transductive,model,q_cv_rule,"quantum, rule, C by CV",auc,660,218,209,0.00025100401606426015,2.9547600691194736e-05
+haswell,skylakex,C,transductive,model,q_sel,"quantum, jointly tuned",f1,660,11,11,0.07250141163184642,0.00022636761557361267
+haswell,skylakex,C,transductive,model,q_sel,"quantum, jointly tuned",auc,660,226,217,0.028447121820615817,8.741009477868646e-05
+haswell,skylakex,C,transductive,model,q_c1_rule,"quantum, rule, C = 1",f1,660,4,4,0.003875968992248069,2.1344126591864003e-05
+haswell,skylakex,C,transductive,model,q_c1_rule,"quantum, rule, C = 1",auc,660,242,231,0.00025100401606426015,3.2979852699082706e-05
+haswell,skylakex,C,transductive,model,q_cv_beta1,"quantum, beta = 1, C by CV",f1,660,3,3,0.00894596349469734,3.2449840578113226e-05
+haswell,skylakex,C,transductive,model,q_cv_beta1,"quantum, beta = 1, C by CV",auc,660,147,146,0.003765060240963791,3.171629992372405e-05
+haswell,skylakex,C,transductive,model,q_c1_beta1,"quantum, beta = 1, C = 1",f1,660,3,3,0.00894596349469734,3.2449840578113226e-05
+haswell,skylakex,C,transductive,model,q_c1_beta1,"quantum, beta = 1, C = 1",auc,660,190,188,0.003514056224899531,3.921409595776333e-05
+haswell,skylakex,C,transductive,model,rbfcv,tuned RBF,f1,660,13,13,0.05045902754165249,0.00023891156470001384
+haswell,skylakex,C,transductive,model,rbfcv,tuned RBF,auc,660,287,269,0.01815595716198115,0.0001133454425234521
+haswell,skylakex,C,transductive,model,rbfwide,wide RBF,f1,660,24,24,0.022346368715083886,0.00028525280998520103
+haswell,skylakex,C,transductive,model,rbfwide,wide RBF,auc,660,294,280,0.013490582046495891,0.00017502229727394596
+haswell,skylakex,C,transductive,model,rbf_c1,"RBF, C = 1",f1,660,8,8,0.010773201660868592,6.977140763416585e-05
+haswell,skylakex,C,transductive,model,rbf_c1,"RBF, C = 1",auc,660,247,241,0.0002525252525252819,3.41403496653043e-05
+haswell,skylakex,C,transductive,model,lincv,tuned linear,f1,660,57,57,0.04152807827687538,0.0007216432125606125
+haswell,skylakex,C,transductive,model,lincv,tuned linear,auc,660,374,349,0.03254685408299873,0.0002737272559059796
+haswell,skylakex,C,transductive,model,lin_c1,"linear, C = 1",f1,660,70,70,0.017036811682385133,0.0005877486613556302
+haswell,skylakex,C,transductive,model,lin_c1,"linear, C = 1",auc,660,482,451,0.0010265183917878007,0.00013832672077770678
+haswell,skylakex,C,transductive,contrast,C2_primary_Qcv_rule_minus_RBFcv,C2_primary_Qcv_rule_minus_RBFcv,f1,660,17,17,0.05045902754165249,0.00026025569129187783
+haswell,skylakex,C,transductive,contrast,C2_primary_Qcv_rule_minus_RBFcv,C2_primary_Qcv_rule_minus_RBFcv,auc,660,382,350,0.01815595716198115,0.00013072287086120026
+haswell,skylakex,C,transductive,contrast,C3_Qcv_beta1_minus_RBFcv,C3_Qcv_beta1_minus_RBFcv,f1,660,16,16,0.05045902754165249,0.00027136140527812705
+haswell,skylakex,C,transductive,contrast,C3_Qcv_beta1_minus_RBFcv,C3_Qcv_beta1_minus_RBFcv,auc,660,362,333,0.018239625167335904,0.000136972979381952
+haswell,skylakex,C,transductive,contrast,S1_QC1_rule_minus_RBFcv,S1_QC1_rule_minus_RBFcv,f1,660,17,17,0.05045902754165249,0.00026025569129187783
+haswell,skylakex,C,transductive,contrast,S1_QC1_rule_minus_RBFcv,S1_QC1_rule_minus_RBFcv,auc,660,388,348,0.01815595716198115,0.00013035157579972988
+haswell,skylakex,C,transductive,contrast,S2_QC1_rule_minus_RBFC1,S2_QC1_rule_minus_RBFC1,f1,660,12,12,0.010773201660868592,9.111553422602985e-05
+haswell,skylakex,C,transductive,contrast,S2_QC1_rule_minus_RBFC1,S2_QC1_rule_minus_RBFC1,auc,660,384,355,0.00033467202141912455,5.622686180694782e-05
+haswell,skylakex,C,transductive,contrast,S3_Qsel_minus_RBFwide,S3_Qsel_minus_RBFwide,f1,660,35,35,0.07250141163184642,0.0005116204255588137
+haswell,skylakex,C,transductive,contrast,S3_Qsel_minus_RBFwide,S3_Qsel_minus_RBFwide,auc,660,393,362,0.02853078982597057,0.00024799593435878515
+haswell,skylakex,C,transductive,contrast,S4_Qcv_rule_minus_LINcv,S4_Qcv_rule_minus_LINcv,f1,660,60,60,0.04152807827687538,0.0007429873391524765
+haswell,skylakex,C,transductive,contrast,S4_Qcv_rule_minus_LINcv,S4_Qcv_rule_minus_LINcv,auc,660,453,416,0.03254685408299873,0.00028779185590193453
+haswell,skylakex,C,transductive,contrast,S5_QC1_beta1_minus_RBFcv,S5_QC1_beta1_minus_RBFcv,f1,660,16,16,0.05045902754165249,0.00027136140527812705
+haswell,skylakex,C,transductive,contrast,S5_QC1_beta1_minus_RBFcv,S5_QC1_beta1_minus_RBFcv,auc,660,371,341,0.018239625167335904,0.00014166390996291339
+cooperlake,skylakex,A,train_only,model,q_cv_rule,"quantum, rule, C by CV",f1,330,5,5,0.01116358952340063,0.00011690785279398082
+cooperlake,skylakex,A,train_only,model,q_cv_rule,"quantum, rule, C by CV",auc,330,98,95,0.0002545392838960714,2.790383691656719e-05
+cooperlake,skylakex,A,train_only,model,q_sel,"quantum, jointly tuned",f1,330,8,8,0.01116358952340063,0.00012228474622960904
+cooperlake,skylakex,A,train_only,model,q_sel,"quantum, jointly tuned",auc,330,110,107,0.006609772423025517,6.672395126714907e-05
+cooperlake,skylakex,A,train_only,model,q_c1_rule,"quantum, rule, C = 1",f1,330,4,4,0.01116358952340063,8.707038980143763e-05
+cooperlake,skylakex,A,train_only,model,q_c1_rule,"quantum, rule, C = 1",auc,330,107,101,0.0002545392838960714,2.992265445746035e-05
+cooperlake,skylakex,A,train_only,model,q_cv_beta1,"quantum, beta = 1, C by CV",f1,330,2,2,0.008801673760911899,3.605348179730326e-05
+cooperlake,skylakex,A,train_only,model,q_cv_beta1,"quantum, beta = 1, C by CV",auc,330,56,53,0.0006275100401607059,1.8726398743776604e-05
+cooperlake,skylakex,A,train_only,model,q_c1_beta1,"quantum, beta = 1, C = 1",f1,330,1,1,0.003095975232198178,9.381743127873267e-06
+cooperlake,skylakex,A,train_only,model,q_c1_beta1,"quantum, beta = 1, C = 1",auc,330,71,68,0.0012550200803213007,2.738839770344214e-05
+cooperlake,skylakex,A,train_only,model,rbfcv,tuned RBF,f1,330,3,3,0.021328130256341282,0.00010836370695037085
+cooperlake,skylakex,A,train_only,model,rbfcv,tuned RBF,auc,330,126,123,0.007222914072229303,7.740973437890752e-05
+cooperlake,skylakex,A,train_only,model,rbfwide,wide RBF,f1,330,10,10,0.011684466532727034,0.00015168691855859724
+cooperlake,skylakex,A,train_only,model,rbfwide,wide RBF,auc,330,137,132,0.00845046854082998,7.69669967914119e-05
+cooperlake,skylakex,A,train_only,model,rbf_c1,"RBF, C = 1",f1,330,6,6,0.00946795140343537,0.00012479113238406686
+cooperlake,skylakex,A,train_only,model,rbf_c1,"RBF, C = 1",auc,330,96,91,0.00025100401606437117,2.663155374625275e-05
+cooperlake,skylakex,A,train_only,model,lincv,tuned linear,f1,330,32,32,0.035046035046035096,0.0008195772366112009
+cooperlake,skylakex,A,train_only,model,lincv,tuned linear,auc,330,167,154,0.013615608136156143,0.00021436162905069667
+cooperlake,skylakex,A,train_only,model,lin_c1,"linear, C = 1",f1,330,24,24,0.009198113207547154,0.0003563889895282456
+cooperlake,skylakex,A,train_only,model,lin_c1,"linear, C = 1",auc,330,237,223,0.0009333107076190394,0.0001333199681418661
+cooperlake,skylakex,A,train_only,contrast,C2_primary_Qcv_rule_minus_RBFcv,C2_primary_Qcv_rule_minus_RBFcv,f1,330,8,8,0.021328130256341282,0.00022527155974435165
+cooperlake,skylakex,A,train_only,contrast,C2_primary_Qcv_rule_minus_RBFcv,C2_primary_Qcv_rule_minus_RBFcv,auc,330,159,148,0.007222914072229303,9.164446572086977e-05
+cooperlake,skylakex,A,train_only,contrast,C3_Qcv_beta1_minus_RBFcv,C3_Qcv_beta1_minus_RBFcv,f1,330,5,5,0.021328130256341282,0.0001444171887476741
+cooperlake,skylakex,A,train_only,contrast,C3_Qcv_beta1_minus_RBFcv,C3_Qcv_beta1_minus_RBFcv,auc,330,158,150,0.007222914072229303,9.258067394962408e-05
+cooperlake,skylakex,A,train_only,contrast,S1_QC1_rule_minus_RBFcv,S1_QC1_rule_minus_RBFcv,f1,330,7,7,0.021328130256341282,0.00019543409675180847
+cooperlake,skylakex,A,train_only,contrast,S1_QC1_rule_minus_RBFcv,S1_QC1_rule_minus_RBFcv,auc,330,169,155,0.007222914072229303,9.467744090242593e-05
+cooperlake,skylakex,A,train_only,contrast,S2_QC1_rule_minus_RBFC1,S2_QC1_rule_minus_RBFC1,f1,330,10,10,0.01116358952340063,0.00021186152218550448
+cooperlake,skylakex,A,train_only,contrast,S2_QC1_rule_minus_RBFC1,S2_QC1_rule_minus_RBFC1,auc,330,177,163,0.0002545392838961824,5.248720890956613e-05
+cooperlake,skylakex,A,train_only,contrast,S3_Qsel_minus_RBFwide,S3_Qsel_minus_RBFwide,f1,330,18,18,0.011684466532727034,0.0002739716647882063
+cooperlake,skylakex,A,train_only,contrast,S3_Qsel_minus_RBFwide,S3_Qsel_minus_RBFwide,auc,330,199,188,0.00845046854082998,0.00013656451127753072
+cooperlake,skylakex,A,train_only,contrast,S4_Qcv_rule_minus_LINcv,S4_Qcv_rule_minus_LINcv,f1,330,37,37,0.035046035046035096,0.0009364850894051817
+cooperlake,skylakex,A,train_only,contrast,S4_Qcv_rule_minus_LINcv,S4_Qcv_rule_minus_LINcv,auc,330,201,185,0.01353258613532593,0.00022753855399696937
+cooperlake,skylakex,A,train_only,contrast,S5_QC1_beta1_minus_RBFcv,S5_QC1_beta1_minus_RBFcv,f1,330,4,4,0.021328130256341282,0.00011774545007824412
+cooperlake,skylakex,A,train_only,contrast,S5_QC1_beta1_minus_RBFcv,S5_QC1_beta1_minus_RBFcv,auc,330,166,157,0.007139892071399201,9.91891588642139e-05
+cooperlake,skylakex,A,transductive,model,q_cv_rule,"quantum, rule, C by CV",f1,330,1,1,0.0037839697282422424,1.14665749340674e-05
+cooperlake,skylakex,A,transductive,model,q_cv_rule,"quantum, rule, C by CV",auc,330,90,85,0.00025100401606426015,2.5085665223960204e-05
+cooperlake,skylakex,A,transductive,model,q_sel,"quantum, jointly tuned",f1,330,4,4,0.008593970132431572,5.769613964623028e-05
+cooperlake,skylakex,A,transductive,model,q_sel,"quantum, jointly tuned",auc,330,116,107,0.0036195286195286336,4.315706419566871e-05
+cooperlake,skylakex,A,transductive,model,q_c1_rule,"quantum, rule, C = 1",f1,330,1,1,0.0037839697282422424,1.14665749340674e-05
+cooperlake,skylakex,A,transductive,model,q_c1_rule,"quantum, rule, C = 1",auc,330,103,97,0.00025100401606426015,3.0435484472663707e-05
+cooperlake,skylakex,A,transductive,model,q_cv_beta1,"quantum, beta = 1, C by CV",f1,330,0,0,0.0,0.0
+cooperlake,skylakex,A,transductive,model,q_cv_beta1,"quantum, beta = 1, C by CV",auc,330,53,53,0.002175368139223699,2.127963356815515e-05
+cooperlake,skylakex,A,transductive,model,q_c1_beta1,"quantum, beta = 1, C = 1",f1,330,0,0,0.0,0.0
+cooperlake,skylakex,A,transductive,model,q_c1_beta1,"quantum, beta = 1, C = 1",auc,330,80,80,0.0022590361445783413,2.939196955421889e-05
+cooperlake,skylakex,A,transductive,model,rbfcv,tuned RBF,f1,330,8,8,0.05045902754165249,0.00035893747172371286
+cooperlake,skylakex,A,transductive,model,rbfcv,tuned RBF,auc,330,123,117,0.01815595716198115,9.031282596782189e-05
+cooperlake,skylakex,A,transductive,model,rbfwide,wide RBF,f1,330,15,15,0.026779422128259345,0.00035132508895512456
+cooperlake,skylakex,A,transductive,model,rbfwide,wide RBF,auc,330,142,134,0.013490582046495891,0.00015677213677678817
+cooperlake,skylakex,A,transductive,model,rbf_c1,"RBF, C = 1",f1,330,2,2,0.0032374785755094893,1.8600397643499875e-05
+cooperlake,skylakex,A,transductive,model,rbf_c1,"RBF, C = 1",auc,330,118,113,0.00016969285593082528,3.0972101203335426e-05
+cooperlake,skylakex,A,transductive,model,lincv,tuned linear,f1,330,28,28,0.03754789272030645,0.0008554846268395282
+cooperlake,skylakex,A,transductive,model,lincv,tuned linear,auc,330,180,173,0.010373618959264586,0.00019964409494725426
+cooperlake,skylakex,A,transductive,model,lin_c1,"linear, C = 1",f1,330,23,23,0.015359621916999022,0.0003723378129186856
+cooperlake,skylakex,A,transductive,model,lin_c1,"linear, C = 1",auc,330,248,233,0.0009063941990770097,0.00013598462639800832
+cooperlake,skylakex,A,transductive,contrast,C2_primary_Qcv_rule_minus_RBFcv,C2_primary_Qcv_rule_minus_RBFcv,f1,330,9,9,0.05045902754165249,0.00037040404665778025
+cooperlake,skylakex,A,transductive,contrast,C2_primary_Qcv_rule_minus_RBFcv,C2_primary_Qcv_rule_minus_RBFcv,auc,330,170,154,0.01815595716198115,0.0001062647257008432
+cooperlake,skylakex,A,transductive,contrast,C3_Qcv_beta1_minus_RBFcv,C3_Qcv_beta1_minus_RBFcv,f1,330,8,8,0.05045902754165249,0.00035893747172371286
+cooperlake,skylakex,A,transductive,contrast,C3_Qcv_beta1_minus_RBFcv,C3_Qcv_beta1_minus_RBFcv,auc,330,147,133,0.018239625167335904,0.0001045474571522739
+cooperlake,skylakex,A,transductive,contrast,S1_QC1_rule_minus_RBFcv,S1_QC1_rule_minus_RBFcv,f1,330,9,9,0.05045902754165249,0.00037040404665778025
+cooperlake,skylakex,A,transductive,contrast,S1_QC1_rule_minus_RBFcv,S1_QC1_rule_minus_RBFcv,auc,330,174,158,0.01815595716198115,0.00010702212013573576
+cooperlake,skylakex,A,transductive,contrast,S2_QC1_rule_minus_RBFC1,S2_QC1_rule_minus_RBFC1,f1,330,3,3,0.0037839697282422424,3.0066972577567276e-05
+cooperlake,skylakex,A,transductive,contrast,S2_QC1_rule_minus_RBFC1,S2_QC1_rule_minus_RBFC1,auc,330,177,166,0.00033467202141912455,5.482925205657562e-05
+cooperlake,skylakex,A,transductive,contrast,S3_Qsel_minus_RBFwide,S3_Qsel_minus_RBFwide,f1,330,18,18,0.026779422128259345,0.00040902122860135483
+cooperlake,skylakex,A,transductive,contrast,S3_Qsel_minus_RBFwide,S3_Qsel_minus_RBFwide,auc,330,186,172,0.013490582046495891,0.00018470384289255462
+cooperlake,skylakex,A,transductive,contrast,S4_Qcv_rule_minus_LINcv,S4_Qcv_rule_minus_LINcv,f1,330,29,29,0.03754789272030645,0.0008669512017735956
+cooperlake,skylakex,A,transductive,contrast,S4_Qcv_rule_minus_LINcv,S4_Qcv_rule_minus_LINcv,auc,330,215,203,0.010289280593742123,0.00021411824744164276
+cooperlake,skylakex,A,transductive,contrast,S5_QC1_beta1_minus_RBFcv,S5_QC1_beta1_minus_RBFcv,f1,330,8,8,0.05045902754165249,0.00035893747172371286
+cooperlake,skylakex,A,transductive,contrast,S5_QC1_beta1_minus_RBFcv,S5_QC1_beta1_minus_RBFcv,auc,330,160,146,0.018239625167335904,0.00011012062613857676
+cooperlake,skylakex,B,train_only,model,q_cv_rule,"quantum, rule, C by CV",f1,330,6,1,0.008618012422360155,2.6115189158667977e-05
+cooperlake,skylakex,B,train_only,model,q_cv_rule,"quantum, rule, C by CV",auc,330,95,95,0.00033467202141912455,2.7687440369850494e-05
+cooperlake,skylakex,B,train_only,model,q_sel,"quantum, jointly tuned",f1,330,9,4,0.011494252873563204,9.57883489671409e-05
+cooperlake,skylakex,B,train_only,model,q_sel,"quantum, jointly tuned",auc,330,109,107,0.011719418306244789,6.827078797384668e-05
+cooperlake,skylakex,B,train_only,model,q_c1_rule,"quantum, rule, C = 1",f1,330,8,2,0.008618012422360155,3.4694114462127416e-05
+cooperlake,skylakex,B,train_only,model,q_c1_rule,"quantum, rule, C = 1",auc,330,102,102,0.00033467202141912455,3.07338779424157e-05
+cooperlake,skylakex,B,train_only,model,q_cv_beta1,"quantum, beta = 1, C by CV",f1,330,2,1,0.009127637288642854,2.7659506935281544e-05
+cooperlake,skylakex,B,train_only,model,q_cv_beta1,"quantum, beta = 1, C by CV",auc,330,58,58,0.0008366800535475338,1.9431279445319465e-05
+cooperlake,skylakex,B,train_only,model,q_c1_beta1,"quantum, beta = 1, C = 1",f1,330,1,1,0.009127637288642854,2.7659506935281375e-05
+cooperlake,skylakex,B,train_only,model,q_c1_beta1,"quantum, beta = 1, C = 1",auc,330,72,71,0.0007530120481926694,2.4897721186251613e-05
+cooperlake,skylakex,B,train_only,model,rbfcv,tuned RBF,f1,330,7,7,0.003535098477743359,6.809612658144767e-05
+cooperlake,skylakex,B,train_only,model,rbfcv,tuned RBF,auc,330,124,121,0.004183400267737669,5.054021235664095e-05
+cooperlake,skylakex,B,train_only,model,rbfwide,wide RBF,f1,330,10,10,0.0741828396322779,0.0005261511245825348
+cooperlake,skylakex,B,train_only,model,rbfwide,wide RBF,auc,330,151,141,0.018239625167336015,0.00021451347732664557
+cooperlake,skylakex,B,train_only,model,rbf_c1,"RBF, C = 1",f1,330,7,6,0.007904678872420745,7.252981982143259e-05
+cooperlake,skylakex,B,train_only,model,rbf_c1,"RBF, C = 1",auc,330,94,92,0.00025100401606426015,2.5935836360112305e-05
+cooperlake,skylakex,B,train_only,model,lincv,tuned linear,f1,330,32,32,0.026917293233082784,0.0006644728323077811
+cooperlake,skylakex,B,train_only,model,lincv,tuned linear,auc,330,166,158,0.013002566295979512,0.0002280634106193011
+cooperlake,skylakex,B,train_only,model,lin_c1,"linear, C = 1",f1,330,25,23,0.017355134825014384,0.000368944449751553
+cooperlake,skylakex,B,train_only,model,lin_c1,"linear, C = 1",auc,330,235,225,0.0009203480589022872,0.00013830467211270375
+cooperlake,skylakex,B,train_only,contrast,C2_primary_Qcv_rule_minus_RBFcv,C2_primary_Qcv_rule_minus_RBFcv,f1,330,12,8,0.008618012422360155,9.421131574011564e-05
+cooperlake,skylakex,B,train_only,contrast,C2_primary_Qcv_rule_minus_RBFcv,C2_primary_Qcv_rule_minus_RBFcv,auc,330,166,160,0.004183400267737669,6.759411606618069e-05
+cooperlake,skylakex,B,train_only,contrast,C3_Qcv_beta1_minus_RBFcv,C3_Qcv_beta1_minus_RBFcv,f1,330,9,8,0.009127637288642854,9.575563351672921e-05
+cooperlake,skylakex,B,train_only,contrast,C3_Qcv_beta1_minus_RBFcv,C3_Qcv_beta1_minus_RBFcv,auc,330,157,150,0.004183400267737669,6.438034237450172e-05
+cooperlake,skylakex,B,train_only,contrast,S1_QC1_rule_minus_RBFcv,S1_QC1_rule_minus_RBFcv,f1,330,14,9,0.008618012422360155,0.00010279024104357507
+cooperlake,skylakex,B,train_only,contrast,S1_QC1_rule_minus_RBFcv,S1_QC1_rule_minus_RBFcv,auc,330,171,165,0.004183400267737669,6.909136915204118e-05
+cooperlake,skylakex,B,train_only,contrast,S2_QC1_rule_minus_RBFC1,S2_QC1_rule_minus_RBFC1,f1,330,13,8,0.008618012422360155,0.00010722393428355967
+cooperlake,skylakex,B,train_only,contrast,S2_QC1_rule_minus_RBFC1,S2_QC1_rule_minus_RBFC1,auc,330,143,134,0.00033467202141912455,4.241821719879729e-05
+cooperlake,skylakex,B,train_only,contrast,S3_Qsel_minus_RBFwide,S3_Qsel_minus_RBFwide,f1,330,19,14,0.0741828396322779,0.0006219394735496757
+cooperlake,skylakex,B,train_only,contrast,S3_Qsel_minus_RBFwide,S3_Qsel_minus_RBFwide,auc,330,194,181,0.018155957161981262,0.00027111024496988143
+cooperlake,skylakex,B,train_only,contrast,S4_Qcv_rule_minus_LINcv,S4_Qcv_rule_minus_LINcv,f1,330,38,33,0.026917293233082784,0.0006905880214664491
+cooperlake,skylakex,B,train_only,contrast,S4_Qcv_rule_minus_LINcv,S4_Qcv_rule_minus_LINcv,auc,330,202,194,0.013002566295979512,0.00024456402809629326
+cooperlake,skylakex,B,train_only,contrast,S5_QC1_beta1_minus_RBFcv,S5_QC1_beta1_minus_RBFcv,f1,330,8,8,0.009127637288642854,9.575563351672903e-05
+cooperlake,skylakex,B,train_only,contrast,S5_QC1_beta1_minus_RBFcv,S5_QC1_beta1_minus_RBFcv,auc,330,163,154,0.004183400267737669,6.881818845791405e-05
+cooperlake,skylakex,B,transductive,model,q_cv_rule,"quantum, rule, C by CV",f1,330,1,0,5.551115123125783e-17,1.6821560979169038e-19
+cooperlake,skylakex,B,transductive,model,q_cv_rule,"quantum, rule, C by CV",auc,330,96,93,0.0001710863986312816,2.6421945082701365e-05
+cooperlake,skylakex,B,transductive,model,q_sel,"quantum, jointly tuned",f1,330,4,3,0.027395468959429792,0.00010115687519034113
+cooperlake,skylakex,B,transductive,model,q_sel,"quantum, jointly tuned",auc,330,101,98,0.003932396251673409,3.959915850685e-05
+cooperlake,skylakex,B,transductive,model,q_c1_rule,"quantum, rule, C = 1",f1,330,1,0,5.551115123125783e-17,1.6821560979169038e-19
+cooperlake,skylakex,B,transductive,model,q_c1_rule,"quantum, rule, C = 1",auc,330,104,100,0.0001710863986312816,2.8205833220875798e-05
+cooperlake,skylakex,B,transductive,model,q_cv_beta1,"quantum, beta = 1, C by CV",f1,330,4,2,0.00894596349469734,5.366147124251989e-05
+cooperlake,skylakex,B,transductive,model,q_cv_beta1,"quantum, beta = 1, C by CV",auc,330,59,57,0.003932396251673409,3.0202189789418908e-05
+cooperlake,skylakex,B,transductive,model,q_c1_beta1,"quantum, beta = 1, C = 1",f1,330,7,2,0.00894596349469734,5.366147124252052e-05
+cooperlake,skylakex,B,transductive,model,q_c1_beta1,"quantum, beta = 1, C = 1",auc,330,74,74,0.0035977242302542844,3.478141926184298e-05
+cooperlake,skylakex,B,transductive,model,rbfcv,tuned RBF,f1,330,9,9,0.022222222222222254,0.00020396231312207536
+cooperlake,skylakex,B,transductive,model,rbfcv,tuned RBF,auc,330,128,120,0.014506198869865816,0.00011748648638131567
+cooperlake,skylakex,B,transductive,model,rbfwide,wide RBF,f1,330,9,9,0.012841091492776902,0.00018120646468500572
+cooperlake,skylakex,B,transductive,model,rbfwide,wide RBF,auc,330,136,126,0.010040160642570184,0.00011372127516430275
+cooperlake,skylakex,B,transductive,model,rbf_c1,"RBF, C = 1",f1,330,3,3,0.009865900383141835,6.619216390425828e-05
+cooperlake,skylakex,B,transductive,model,rbf_c1,"RBF, C = 1",auc,330,90,86,0.00025100401606437117,2.6420870523131422e-05
+cooperlake,skylakex,B,transductive,model,lincv,tuned linear,f1,330,26,26,0.016364070711896828,0.0005520319091966057
+cooperlake,skylakex,B,transductive,model,lincv,tuned linear,auc,330,159,150,0.006241039048663355,0.0001389433156062036
+cooperlake,skylakex,B,transductive,model,lin_c1,"linear, C = 1",f1,330,28,27,0.015336775050569074,0.00044578494907542205
+cooperlake,skylakex,B,transductive,model,lin_c1,"linear, C = 1",auc,330,222,217,0.0008417508417507547,0.00012661549337393291
+cooperlake,skylakex,B,transductive,contrast,C2_primary_Qcv_rule_minus_RBFcv,C2_primary_Qcv_rule_minus_RBFcv,f1,330,10,9,0.022222222222222254,0.00020396231312207552
+cooperlake,skylakex,B,transductive,contrast,C2_primary_Qcv_rule_minus_RBFcv,C2_primary_Qcv_rule_minus_RBFcv,auc,330,182,168,0.014506198869865816,0.00013630254898391885
+cooperlake,skylakex,B,transductive,contrast,C3_Qcv_beta1_minus_RBFcv,C3_Qcv_beta1_minus_RBFcv,f1,330,13,11,0.022222222222222254,0.00025762378436459526
+cooperlake,skylakex,B,transductive,contrast,C3_Qcv_beta1_minus_RBFcv,C3_Qcv_beta1_minus_RBFcv,auc,330,161,149,0.014506198869865816,0.0001410981929783822
+cooperlake,skylakex,B,transductive,contrast,S1_QC1_rule_minus_RBFcv,S1_QC1_rule_minus_RBFcv,f1,330,10,9,0.022222222222222254,0.00020396231312207552
+cooperlake,skylakex,B,transductive,contrast,S1_QC1_rule_minus_RBFcv,S1_QC1_rule_minus_RBFcv,auc,330,186,171,0.014506198869865816,0.00013655467782317757
+cooperlake,skylakex,B,transductive,contrast,S2_QC1_rule_minus_RBFC1,S2_QC1_rule_minus_RBFC1,f1,330,4,3,0.009865900383141835,6.619216390425844e-05
+cooperlake,skylakex,B,transductive,contrast,S2_QC1_rule_minus_RBFC1,S2_QC1_rule_minus_RBFC1,auc,330,156,141,0.00025100401606426015,4.445471443665815e-05
+cooperlake,skylakex,B,transductive,contrast,S3_Qsel_minus_RBFwide,S3_Qsel_minus_RBFwide,f1,330,13,12,0.027395468959429792,0.0002823633398753468
+cooperlake,skylakex,B,transductive,contrast,S3_Qsel_minus_RBFwide,S3_Qsel_minus_RBFwide,auc,330,171,153,0.00995649263721543,0.00013910971088188894
+cooperlake,skylakex,B,transductive,contrast,S4_Qcv_rule_minus_LINcv,S4_Qcv_rule_minus_LINcv,f1,330,27,26,0.016364070711896828,0.0005520319091966058
+cooperlake,skylakex,B,transductive,contrast,S4_Qcv_rule_minus_LINcv,S4_Qcv_rule_minus_LINcv,auc,330,200,187,0.006241039048663355,0.0001562387039038185
+cooperlake,skylakex,B,transductive,contrast,S5_QC1_beta1_minus_RBFcv,S5_QC1_beta1_minus_RBFcv,f1,330,13,11,0.022222222222222254,0.0002576237843645956
+cooperlake,skylakex,B,transductive,contrast,S5_QC1_beta1_minus_RBFcv,S5_QC1_beta1_minus_RBFcv,auc,330,167,154,0.014506198869865816,0.0001451672704255038
+cooperlake,skylakex,C,train_only,model,q_cv_rule,"quantum, rule, C by CV",f1,660,11,6,0.01116358952340063,7.15115209763244e-05
+cooperlake,skylakex,C,train_only,model,q_cv_rule,"quantum, rule, C by CV",auc,660,193,190,0.00033467202141912455,2.7795638643208844e-05
+cooperlake,skylakex,C,train_only,model,q_sel,"quantum, jointly tuned",f1,660,17,12,0.011494252873563204,0.00010903654759837496
+cooperlake,skylakex,C,train_only,model,q_sel,"quantum, jointly tuned",auc,660,219,214,0.011719418306244789,6.749736962049787e-05
+cooperlake,skylakex,C,train_only,model,q_c1_rule,"quantum, rule, C = 1",f1,660,12,6,0.01116358952340063,6.0882252131782525e-05
+cooperlake,skylakex,C,train_only,model,q_c1_rule,"quantum, rule, C = 1",auc,660,209,203,0.00033467202141912455,3.0328266199938023e-05
+cooperlake,skylakex,C,train_only,model,q_cv_beta1,"quantum, beta = 1, C by CV",f1,660,4,3,0.009127637288642854,3.1856494366292404e-05
+cooperlake,skylakex,C,train_only,model,q_cv_beta1,"quantum, beta = 1, C by CV",auc,660,114,111,0.0008366800535475338,1.9078839094548034e-05
+cooperlake,skylakex,C,train_only,model,q_c1_beta1,"quantum, beta = 1, C = 1",f1,660,2,2,0.009127637288642854,1.8520625031577322e-05
+cooperlake,skylakex,C,train_only,model,q_c1_beta1,"quantum, beta = 1, C = 1",auc,660,143,139,0.0012550200803213007,2.6143059444846876e-05
+cooperlake,skylakex,C,train_only,model,rbfcv,tuned RBF,f1,660,10,10,0.021328130256341282,8.822991676590925e-05
+cooperlake,skylakex,C,train_only,model,rbfcv,tuned RBF,auc,660,250,244,0.007222914072229303,6.397497336777423e-05
+cooperlake,skylakex,C,train_only,model,rbfwide,wide RBF,f1,660,20,20,0.0741828396322779,0.000338919021570566
+cooperlake,skylakex,C,train_only,model,rbfwide,wide RBF,auc,660,288,273,0.018239625167336015,0.00014574023705902874
+cooperlake,skylakex,C,train_only,model,rbf_c1,"RBF, C = 1",f1,660,13,12,0.00946795140343537,9.866047610274972e-05
+cooperlake,skylakex,C,train_only,model,rbf_c1,"RBF, C = 1",auc,660,190,183,0.00025100401606437117,2.6283695053182526e-05
+cooperlake,skylakex,C,train_only,model,lincv,tuned linear,f1,660,64,64,0.035046035046035096,0.000742025034459491
+cooperlake,skylakex,C,train_only,model,lincv,tuned linear,auc,660,333,312,0.013615608136156143,0.00022121251983499887
+cooperlake,skylakex,C,train_only,model,lin_c1,"linear, C = 1",f1,660,49,47,0.017355134825014384,0.0003626667196398993
+cooperlake,skylakex,C,train_only,model,lin_c1,"linear, C = 1",auc,660,472,448,0.0009333107076190394,0.00013581232012728492
+cooperlake,skylakex,C,train_only,contrast,C2_primary_Qcv_rule_minus_RBFcv,C2_primary_Qcv_rule_minus_RBFcv,f1,660,20,16,0.021328130256341282,0.00015974143774223366
+cooperlake,skylakex,C,train_only,contrast,C2_primary_Qcv_rule_minus_RBFcv,C2_primary_Qcv_rule_minus_RBFcv,auc,660,325,308,0.007222914072229303,7.961929089352522e-05
+cooperlake,skylakex,C,train_only,contrast,C3_Qcv_beta1_minus_RBFcv,C3_Qcv_beta1_minus_RBFcv,f1,660,14,13,0.021328130256341282,0.00012008641113220165
+cooperlake,skylakex,C,train_only,contrast,C3_Qcv_beta1_minus_RBFcv,C3_Qcv_beta1_minus_RBFcv,auc,660,315,300,0.007222914072229303,7.848050816206289e-05
+cooperlake,skylakex,C,train_only,contrast,S1_QC1_rule_minus_RBFcv,S1_QC1_rule_minus_RBFcv,f1,660,21,16,0.021328130256341282,0.00014911216889769178
+cooperlake,skylakex,C,train_only,contrast,S1_QC1_rule_minus_RBFcv,S1_QC1_rule_minus_RBFcv,auc,660,340,320,0.007222914072229303,8.188440502723354e-05
+cooperlake,skylakex,C,train_only,contrast,S2_QC1_rule_minus_RBFC1,S2_QC1_rule_minus_RBFC1,f1,660,23,18,0.01116358952340063,0.00015954272823453207
+cooperlake,skylakex,C,train_only,contrast,S2_QC1_rule_minus_RBFC1,S2_QC1_rule_minus_RBFC1,auc,660,320,297,0.00033467202141912455,4.745271305418171e-05
+cooperlake,skylakex,C,train_only,contrast,S3_Qsel_minus_RBFwide,S3_Qsel_minus_RBFwide,f1,660,37,32,0.0741828396322779,0.00044795556916894097
+cooperlake,skylakex,C,train_only,contrast,S3_Qsel_minus_RBFwide,S3_Qsel_minus_RBFwide,auc,660,393,369,0.018155957161981262,0.00020383737812370607
+cooperlake,skylakex,C,train_only,contrast,S4_Qcv_rule_minus_LINcv,S4_Qcv_rule_minus_LINcv,f1,660,75,70,0.035046035046035096,0.0008135365554358154
+cooperlake,skylakex,C,train_only,contrast,S4_Qcv_rule_minus_LINcv,S4_Qcv_rule_minus_LINcv,auc,660,403,379,0.01353258613532593,0.00023605129104663133
+cooperlake,skylakex,C,train_only,contrast,S5_QC1_beta1_minus_RBFcv,S5_QC1_beta1_minus_RBFcv,f1,660,12,12,0.021328130256341282,0.00010675054179748657
+cooperlake,skylakex,C,train_only,contrast,S5_QC1_beta1_minus_RBFcv,S5_QC1_beta1_minus_RBFcv,auc,660,329,311,0.007139892071399201,8.400367366106397e-05
+cooperlake,skylakex,C,transductive,model,q_cv_rule,"quantum, rule, C by CV",f1,660,2,1,0.0037839697282422424,5.733287467033785e-06
+cooperlake,skylakex,C,transductive,model,q_cv_rule,"quantum, rule, C by CV",auc,660,186,178,0.00025100401606426015,2.5753805153330783e-05
+cooperlake,skylakex,C,transductive,model,q_sel,"quantum, jointly tuned",f1,660,8,7,0.027395468959429792,7.94265074182857e-05
+cooperlake,skylakex,C,transductive,model,q_sel,"quantum, jointly tuned",auc,660,217,205,0.003932396251673409,4.137811135125935e-05
+cooperlake,skylakex,C,transductive,model,q_c1_rule,"quantum, rule, C = 1",f1,660,2,1,0.0037839697282422424,5.733287467033785e-06
+cooperlake,skylakex,C,transductive,model,q_c1_rule,"quantum, rule, C = 1",auc,660,207,197,0.00025100401606426015,2.9320658846769754e-05
+cooperlake,skylakex,C,transductive,model,q_cv_beta1,"quantum, beta = 1, C by CV",f1,660,4,2,0.00894596349469734,2.6830735621259943e-05
+cooperlake,skylakex,C,transductive,model,q_cv_beta1,"quantum, beta = 1, C by CV",auc,660,112,110,0.003932396251673409,2.574091167878703e-05
+cooperlake,skylakex,C,transductive,model,q_c1_beta1,"quantum, beta = 1, C = 1",f1,660,7,2,0.00894596349469734,2.683073562126026e-05
+cooperlake,skylakex,C,transductive,model,q_c1_beta1,"quantum, beta = 1, C = 1",auc,660,154,154,0.0035977242302542844,3.208669440803093e-05
+cooperlake,skylakex,C,transductive,model,rbfcv,tuned RBF,f1,660,17,17,0.05045902754165249,0.0002814498924228941
+cooperlake,skylakex,C,transductive,model,rbfcv,tuned RBF,auc,660,251,237,0.01815595716198115,0.00010389965617456878
+cooperlake,skylakex,C,transductive,model,rbfwide,wide RBF,f1,660,24,24,0.026779422128259345,0.00026626577682006516
+cooperlake,skylakex,C,transductive,model,rbfwide,wide RBF,auc,660,278,260,0.013490582046495891,0.00013524670597054548
+cooperlake,skylakex,C,transductive,model,rbf_c1,"RBF, C = 1",f1,660,5,5,0.009865900383141835,4.239628077387908e-05
+cooperlake,skylakex,C,transductive,model,rbf_c1,"RBF, C = 1",auc,660,208,199,0.00025100401606437117,2.8696485863233426e-05
+cooperlake,skylakex,C,transductive,model,lincv,tuned linear,f1,660,54,54,0.03754789272030645,0.0007037582680180669
+cooperlake,skylakex,C,transductive,model,lincv,tuned linear,auc,660,339,323,0.010373618959264586,0.00016929370527672894
+cooperlake,skylakex,C,transductive,model,lin_c1,"linear, C = 1",f1,660,51,50,0.015359621916999022,0.0004090613809970538
+cooperlake,skylakex,C,transductive,model,lin_c1,"linear, C = 1",auc,660,470,450,0.0009063941990770097,0.0001313000598859706
+cooperlake,skylakex,C,transductive,contrast,C2_primary_Qcv_rule_minus_RBFcv,C2_primary_Qcv_rule_minus_RBFcv,f1,660,19,18,0.05045902754165249,0.0002871831798899279
+cooperlake,skylakex,C,transductive,contrast,C2_primary_Qcv_rule_minus_RBFcv,C2_primary_Qcv_rule_minus_RBFcv,auc,660,352,322,0.01815595716198115,0.00012128363734238103
+cooperlake,skylakex,C,transductive,contrast,C3_Qcv_beta1_minus_RBFcv,C3_Qcv_beta1_minus_RBFcv,f1,660,21,19,0.05045902754165249,0.00030828062804415403
+cooperlake,skylakex,C,transductive,contrast,C3_Qcv_beta1_minus_RBFcv,C3_Qcv_beta1_minus_RBFcv,auc,660,308,282,0.018239625167335904,0.00012282282506532804
+cooperlake,skylakex,C,transductive,contrast,S1_QC1_rule_minus_RBFcv,S1_QC1_rule_minus_RBFcv,f1,660,19,18,0.05045902754165249,0.0002871831798899279
+cooperlake,skylakex,C,transductive,contrast,S1_QC1_rule_minus_RBFcv,S1_QC1_rule_minus_RBFcv,auc,660,360,329,0.01815595716198115,0.00012178839897945666
+cooperlake,skylakex,C,transductive,contrast,S2_QC1_rule_minus_RBFC1,S2_QC1_rule_minus_RBFC1,f1,660,7,6,0.009865900383141835,4.812956824091286e-05
+cooperlake,skylakex,C,transductive,contrast,S2_QC1_rule_minus_RBFC1,S2_QC1_rule_minus_RBFC1,auc,660,333,307,0.00033467202141912455,4.9641983246616885e-05
+cooperlake,skylakex,C,transductive,contrast,S3_Qsel_minus_RBFwide,S3_Qsel_minus_RBFwide,f1,660,31,30,0.027395468959429792,0.00034569228423835083
+cooperlake,skylakex,C,transductive,contrast,S3_Qsel_minus_RBFwide,S3_Qsel_minus_RBFwide,auc,660,357,325,0.013490582046495891,0.00016190677688722178
+cooperlake,skylakex,C,transductive,contrast,S4_Qcv_rule_minus_LINcv,S4_Qcv_rule_minus_LINcv,f1,660,56,55,0.03754789272030645,0.0007094915554851008
+cooperlake,skylakex,C,transductive,contrast,S4_Qcv_rule_minus_LINcv,S4_Qcv_rule_minus_LINcv,auc,660,415,390,0.010289280593742123,0.00018517847567273065
+cooperlake,skylakex,C,transductive,contrast,S5_QC1_beta1_minus_RBFcv,S5_QC1_beta1_minus_RBFcv,f1,660,21,19,0.05045902754165249,0.00030828062804415425
+cooperlake,skylakex,C,transductive,contrast,S5_QC1_beta1_minus_RBFcv,S5_QC1_beta1_minus_RBFcv,auc,660,327,300,0.018239625167335904,0.00012764394828204028

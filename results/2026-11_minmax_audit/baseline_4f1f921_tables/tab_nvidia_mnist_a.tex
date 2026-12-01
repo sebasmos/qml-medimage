@@ -1,0 +1,18 @@
+% src: results/2026-11_method_mnist_fmnist/r5b_partA.csv
+% data: data/r5b_by_q.csv <- results/2026-11_method_mnist_fmnist/r5b_by_q.csv (commit f6fa4d8352, md5 75947f7376617993ae2c8366ac47f20c)
+% data: data/r5b_partA.csv <- results/2026-11_method_mnist_fmnist/r5b_partA.csv (commit f6fa4d8352, md5 e0134e88a8dc4d7ebba17f7b0c259776)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{The authors' kernel code on MNIST 7 against 9 with their literal protocol, run on six GPUs: agreement with the exact matrix-product-state kernel and validation accuracy (200 samples at $q=128$ with 800 training samples; 20 samples at $q=784$ raw pixels with 100 training samples).}
+\label{tab:nvidia_mnist_a}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{lrrrrrrrrr}
+\toprule
+$q$ & \textbf{Train / validation} & Largest diff. & Near-zero share & \textbf{Their kernel} & Exact kernel & Linear & RBF & Tuned RBF & Logistic \\
+\midrule
+128 & 800 / 200 & 0.0 & \pcn{0.185}{18.5} & \lcell{\pcn{0.925}{92.5}} & \pcn{0.925}{92.5} & \pcn{0.935}{93.5} & \pcn{0.915}{91.5} & \pcn{0.940}{94.0} & \pcn{0.940}{94.0} \\
+784 & 100 / 20 & 0.0 & \pcn{1.000}{100.0} & \slcell{\pcn{0.450}{45.0}} & \pcn{0.450}{45.0} & \pcn{0.950}{95.0} & \pcn{0.900}{90.0} & \pcn{0.900}{90.0} & \pcn{0.900}{90.0} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Largest diff.: largest absolute difference to the exact kernel over all entries (their code rounds to 8 decimals). Near-zero share: share of off-diagonal training-kernel entries below $10^{-3}$. At 784 qubits both kernels are the identity matrix, so the classifier predicts one class. Proportions in percent; differences in percentage points.}
+\end{table}

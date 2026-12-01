@@ -1,0 +1,26 @@
+% data: data/lv2_pooled.csv <- results/2026-11_tier3_labels_v2_train_only/labels_pooled_over_q.csv (commit 8674c7269e, md5 58718bb3a38a065bdec224f11c0f0352)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{Other labels on re-extracted embeddings: difference in test F$_1$ of the class-weighted quantum kernel SVM and the class-weighted classical SVMs for each label and encoder, mean over the qubit counts and seeds, with the bootstrap interval and the Holm-adjusted sign-flip $p$ value.}
+\label{tab:labels_v2}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{llrcrrcr}
+\toprule
+ & & \multicolumn{3}{c}{\textbf{QSVM $-$ class-weighted linear}} & \multicolumn{3}{c}{\textbf{QSVM $-$ class-weighted RBF}} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+\textbf{Label} & \textbf{Encoder} & Diff. & 95\% interval & Holm $p$ & Diff. & 95\% interval & Holm $p$ \\
+\midrule
+Age 65 or older & MedSigLIP & \tcell{\rev{+\pcn{0.004}{0.4}}} & [$-$\pcn{0.002}{0.2}, +\pcn{0.010}{1.0}] & 1.000 & \tcell{$-$\pcn{0.004}{0.4}} & \rev{[$-$\pcn{0.009}{0.9}, \pcn{0.000}{0.0}]} & 1.000 \\
+ & RAD-DINO & \tcell{+\pcn{0.004}{0.4}} & [$-$\pcn{0.004}{0.4}, +\pcn{0.013}{1.3}] & 1.000 & \tcell{\rev{+\pcn{0.001}{0.1}}} & \rev{[$-$\pcn{0.003}{0.3}, +\pcn{0.005}{0.5}]} & 1.000 \\
+Mortality & MedSigLIP & \tcell{\rev{+\pcn{0.005}{0.5}}} & \rev{[$-$\pcn{0.017}{1.7}, +\pcn{0.025}{2.5}]} & 1.000 & \tcell{+\pcn{0.003}{0.3}} & [$-$\pcn{0.007}{0.7}, +\pcn{0.015}{1.5}] & 1.000 \\
+ & RAD-DINO & \tcell{\rev{+\pcn{0.015}{1.5}}} & [+\pcn{0.005}{0.5}, +\pcn{0.024}{2.4}] & 0.398 & \tcell{\rev{$-$\pcn{0.001}{0.1}}} & \rev{[$-$\pcn{0.006}{0.6}, +\pcn{0.004}{0.4}]} & 1.000 \\
+Race recorded as other than white & MedSigLIP & \tcell{$-$\pcn{0.018}{1.8}} & \rev{[$-$\pcn{0.034}{3.4}, $-$\pcn{0.003}{0.3}]} & \rev{0.902} & \tcell{\rev{+\pcn{0.002}{0.2}}} & \rev{[$-$\pcn{0.006}{0.6}, +\pcn{0.009}{0.9}]} & 1.000 \\
+ & RAD-DINO & \tcell{+\pcn{0.028}{2.8}} & \rev{[+\pcn{0.010}{1.0}, +\pcn{0.047}{4.7}]} & \rev{0.406} & \tcell{\rev{$-$\pcn{0.013}{1.3}}} & \rev{[$-$\pcn{0.022}{2.2}, $-$\pcn{0.004}{0.4}]} & \rev{0.498} \\
+Sex & MedSigLIP & \tcell{\pcn{0.000}{0.0}} & [$-$\pcn{0.008}{0.8}, +\pcn{0.007}{0.7}] & 1.000 & \tcell{\pcn{0.000}{0.0}} & \rev{[$-$\pcn{0.003}{0.3}, +\pcn{0.003}{0.3}]} & 1.000 \\
+ & RAD-DINO & \tcell{+\pcn{0.007}{0.7}} & [+\pcn{0.003}{0.3}, +\pcn{0.011}{1.1}] & 0.260 & \tcell{$-$\pcn{0.001}{0.1}} & [$-$\pcn{0.005}{0.5}, +\pcn{0.003}{0.3}] & 1.000 \\
+View (PA against AP) & MedSigLIP & \scell{+\pcn{0.011}{1.1}} & [+\pcn{0.007}{0.7}, +\pcn{0.014}{1.4}] & 0.039 & \tcell{\pcn{0.000}{0.0}} & \rev{[$-$\pcn{0.004}{0.4}, +\pcn{0.002}{0.2}]} & 1.000 \\
+ & RAD-DINO & \tcell{+\pcn{0.002}{0.2}} & \rev{[$-$\pcn{0.002}{0.2}, +\pcn{0.005}{0.5}]} & 1.000 & \tcell{$-$\pcn{0.003}{0.3}} & \rev{[$-$\pcn{0.004}{0.4}, $-$\pcn{0.001}{0.1}]} & 0.281 \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Seeds per contrast: 10. Holm correction over all 20 contrasts of the table. Green: quantum kernel ahead after the correction, red: behind, no shading: no difference detected. All three classifiers are untuned ($C=1$); each value is a mean over $q=4$, 8 and 16; the smallest attainable adjusted $p$ is 0.039. Proportions in percent; differences in percentage points.}
+\end{table}

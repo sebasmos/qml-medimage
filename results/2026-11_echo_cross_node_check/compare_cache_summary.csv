@@ -1,0 +1,5 @@
+arm_tag,kernel,n_tasks,cv_cells_compared,max_abs_diff,mean_abs_diff,cells_only_in_one_run,all_within_00042
+amd_epyc_zen4,q,80,6480,2.416334420685118e-05,4.924081708250706e-08,0,True
+amd_epyc_zen4,r,80,6480,8.891053384441072e-05,1.3806855570658596e-06,0,True
+intel_xeon_gen4_5,q,80,6480,2.416334420685118e-05,5.170583672393153e-08,0,True
+intel_xeon_gen4_5,r,80,6480,8.934985173603138e-05,1.5240309178900029e-06,0,True

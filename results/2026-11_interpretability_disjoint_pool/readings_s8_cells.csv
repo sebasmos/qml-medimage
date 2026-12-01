@@ -1,0 +1,89 @@
+design,reading,description,encoder,q,holds,metric_point,boot_lo90,boot_hi90,p_signflip,detail
+original_20,R2,The fidelity kernel factorises over the qubits,medsiglip-v2,8,False,0.9998785504710341,,,,"max rel violation entangled=9.999e-01, noCX=5.334e-15"
+original_20,R1,Importance rankings of quantum and RBF models agree (Spearman >= 0.8),medsiglip-v2,8,True,0.9761904761904762,0.9845238095238095,0.9952380952380953,9.5367431640625e-07,Spearman(mean PI)=0.976
+original_20,R3,The most important component reflects patient age,medsiglip-v2,8,True,0.3504960781206575,0.3292867082222673,0.3721733731827886,0.0006456375122070312,top-SHAP |rho_age|=0.350; AUC_q-AUC_age=-0.0739
+original_20,R4,Attribution is concentrated (top 3 qubits >= 50% of Shapley share),medsiglip-v2,8,True,0.6544123566256721,0.7605432880941817,0.8299540429335431,9.5367431640625e-07,top-3 SHAP share=0.654
+original_20,R5,The rows on which quantum and RBF models disagree differ from the rest,medsiglip-v2,8,True,-0.2267033069957409,-0.4398298652516537,-0.024677556487811038,,"n_dis=74, age SMD=-0.227, covs>=5pt:white,asian"
+original_20,R6,Entanglement entropy relates to the margin,medsiglip-v2,8,False,-0.03379223195832765,-0.06790231303939384,0.00104159553880521,0.130035400390625,"Spearman(ent, |dq|)=-0.0338 [-0.0679, +0.0010]"
+original_20,R7,Two-qubit correlators matter,medsiglip-v2,8,False,0.0025260400733023826,0.0004102164138833311,0.0046082875739134,0.9634809494018555,LR_ALL-LR_SINGLE=+0.0025
+original_20,R8,Entanglement matters at circuit level,medsiglip-v2,8,False,0.0003628692639501718,-0.0007440838906551777,0.0015220272248399214,0.9999895095825195,entangled-noCX(retuned)=+0.0004
+original_20,R1,Importance rankings of quantum and RBF models agree (Spearman >= 0.8),medsiglip-v2,12,True,1.0,0.9786713286713287,0.9881976919445234,9.5367431640625e-07,Spearman(mean PI)=1.000
+original_20,R3,The most important component reflects patient age,medsiglip-v2,12,True,0.35899351091281295,0.33779740870313485,0.37961504645820265,0.00019359588623046875,top-SHAP |rho_age|=0.359; AUC_q-AUC_age=-0.0392
+original_20,R4,Attribution is concentrated (top 3 qubits >= 50% of Shapley share),medsiglip-v2,12,True,0.5857127259958732,0.6454628090887291,0.7103721847244943,9.5367431640625e-07,top-3 SHAP share=0.586
+original_20,R5,The rows on which quantum and RBF models disagree differ from the rest,medsiglip-v2,12,True,-0.20214817007834152,-0.36151097723151715,-0.05179918398742867,,"n_dis=90, age SMD=-0.202, covs>=5pt:portable"
+original_20,R6,Entanglement entropy relates to the margin,medsiglip-v2,12,False,0.009771821732439007,-0.020102501715385444,0.039934146371858416,0.6045646667480469,"Spearman(ent, |dq|)=+0.0098 [-0.0201, +0.0399]"
+original_20,R7,Two-qubit correlators matter,medsiglip-v2,12,False,0.003987873073051329,0.0013265025244987602,0.006728528230525865,0.7249689102172852,LR_ALL-LR_SINGLE=+0.0040
+original_20,R8,Entanglement matters at circuit level,medsiglip-v2,12,False,-0.00022923147720335657,-0.0013355744971206538,0.00079911915963316,1.0,entangled-noCX(retuned)=-0.0002
+original_20,R1,Importance rankings of quantum and RBF models agree (Spearman >= 0.8),medsiglip-v2,16,True,0.9882352941176471,0.9736339131216656,0.9860287149100118,9.5367431640625e-07,Spearman(mean PI)=0.988
+original_20,R3,The most important component reflects patient age,medsiglip-v2,16,True,0.3630405651722247,0.343841823733365,0.38236080901718106,6.103515625e-05,top-SHAP |rho_age|=0.363; AUC_q-AUC_age=-0.0360
+original_20,R4,Attribution is concentrated (top 3 qubits >= 50% of Shapley share),medsiglip-v2,16,True,0.5733104090620971,0.6189914346296266,0.6987678731796111,7.62939453125e-06,top-3 SHAP share=0.573
+original_20,R5,The rows on which quantum and RBF models disagree differ from the rest,medsiglip-v2,16,False,-0.13071854420079287,-0.2604470255240638,0.0025918323737910355,,"n_dis=79, age SMD=-0.131, covs>=5pt:none"
+original_20,R6,Entanglement entropy relates to the margin,medsiglip-v2,16,False,-0.024178003943936273,-0.04552527887182159,-0.003489222308635317,0.07788658142089844,"Spearman(ent, |dq|)=-0.0242 [-0.0455, -0.0035]"
+original_20,R7,Two-qubit correlators matter,medsiglip-v2,16,False,0.0034047788000039934,0.0004463951617902537,0.006584343307129431,0.7931184768676758,LR_ALL-LR_SINGLE=+0.0034
+original_20,R8,Entanglement matters at circuit level,medsiglip-v2,16,False,-0.0010016228860768805,-0.002026993404653791,7.63291378504201e-05,1.0,entangled-noCX(retuned)=-0.0010
+original_20,R2,The fidelity kernel factorises over the qubits,rad-dino,8,False,0.9999989171371073,,,,"max rel violation entangled=1.000e+00, noCX=4.510e-15"
+original_20,R1,Importance rankings of quantum and RBF models agree (Spearman >= 0.8),rad-dino,8,True,1.0,0.9809523809523808,0.995238095238095,9.5367431640625e-07,Spearman(mean PI)=1.000
+original_20,R3,The most important component reflects patient age,rad-dino,8,True,0.3371261709149848,0.31039574578227846,0.36377527777886615,0.017353057861328125,top-SHAP |rho_age|=0.337; AUC_q-AUC_age=-0.0563
+original_20,R4,Attribution is concentrated (top 3 qubits >= 50% of Shapley share),rad-dino,8,True,0.8029971074736179,0.8661503072168039,0.9491100454190886,9.5367431640625e-07,top-3 SHAP share=0.803
+original_20,R5,The rows on which quantum and RBF models disagree differ from the rest,rad-dino,8,False,-0.15528014246883914,-0.29174861857797557,-0.05087450404546437,,"n_dis=70, age SMD=-0.155, covs>=5pt:none"
+original_20,R6,Entanglement entropy relates to the margin,rad-dino,8,False,0.03583574693761294,0.00624388891931875,0.06436154351981092,0.06464385986328125,"Spearman(ent, |dq|)=+0.0358 [+0.0062, +0.0644]"
+original_20,R7,Two-qubit correlators matter,rad-dino,8,False,-0.00018728517027441494,-0.003602000138407025,0.0030176452170817864,0.9897890090942383,LR_ALL-LR_SINGLE=-0.0002
+original_20,R8,Entanglement matters at circuit level,rad-dino,8,False,-0.00011125231212505971,-0.00118270180378469,0.0008794637296822854,0.9999990463256836,entangled-noCX(retuned)=-0.0001
+original_20,R1,Importance rankings of quantum and RBF models agree (Spearman >= 0.8),rad-dino,12,True,0.9790209790209791,0.9559265734265734,0.9811188811188811,9.5367431640625e-07,Spearman(mean PI)=0.979
+original_20,R3,The most important component reflects patient age,rad-dino,12,True,0.33068630992685644,0.31033423499854335,0.3518279995014048,0.01571941375732422,top-SHAP |rho_age|=0.331; AUC_q-AUC_age=-0.0568
+original_20,R4,Attribution is concentrated (top 3 qubits >= 50% of Shapley share),rad-dino,12,True,0.7783682202279922,0.8489849282125189,0.9470709169689597,9.5367431640625e-07,top-3 SHAP share=0.778
+original_20,R5,The rows on which quantum and RBF models disagree differ from the rest,rad-dino,12,False,-0.09971253343865025,-0.2779716757620318,0.07651867807132991,,"n_dis=103, age SMD=-0.100, covs>=5pt:none"
+original_20,R6,Entanglement entropy relates to the margin,rad-dino,12,False,0.031054248861456975,0.0014122822540723332,0.06287294759399874,0.1195220947265625,"Spearman(ent, |dq|)=+0.0311 [+0.0014, +0.0629]"
+original_20,R7,Two-qubit correlators matter,rad-dino,12,False,0.00015265457459873733,-0.003575521920273515,0.003865481146442301,0.974644660949707,LR_ALL-LR_SINGLE=+0.0002
+original_20,R8,Entanglement matters at circuit level,rad-dino,12,False,-0.00011113507466042338,-0.0015345904038087334,0.0013688047588721873,0.9999618530273438,entangled-noCX(retuned)=-0.0001
+original_20,R1,Importance rankings of quantum and RBF models agree (Spearman >= 0.8),rad-dino,16,True,0.9941176470588236,0.9458749999999998,0.967205882352941,9.5367431640625e-07,Spearman(mean PI)=0.994
+original_20,R3,The most important component reflects patient age,rad-dino,16,True,0.32051429206727333,0.30065952249335093,0.341755592234799,0.06619071960449219,top-SHAP |rho_age|=0.321; AUC_q-AUC_age=-0.0475
+original_20,R4,Attribution is concentrated (top 3 qubits >= 50% of Shapley share),rad-dino,16,True,0.6893445843378924,0.77379677429043,0.8692399413794114,9.5367431640625e-07,top-3 SHAP share=0.689
+original_20,R5,The rows on which quantum and RBF models disagree differ from the rest,rad-dino,16,True,-0.11937551703906084,-0.26819261459664323,0.027469460785739093,,"n_dis=128, age SMD=-0.119, covs>=5pt:white,black,portable"
+original_20,R6,Entanglement entropy relates to the margin,rad-dino,16,False,0.02223422927703154,-0.012696354415458593,0.05703097829884562,0.315826416015625,"Spearman(ent, |dq|)=+0.0222 [-0.0127, +0.0570]"
+original_20,R7,Two-qubit correlators matter,rad-dino,16,False,-0.0004938118352991794,-0.0037728624047205714,0.002795376562856565,0.9922370910644531,LR_ALL-LR_SINGLE=-0.0005
+original_20,R8,Entanglement matters at circuit level,rad-dino,16,False,-0.0001904400282529084,-0.001779040499417182,0.0013067370939012348,0.9999599456787109,entangled-noCX(retuned)=-0.0002
+groups_18,R2,The fidelity kernel factorises over the qubits,medsiglip-v2,8,False,0.9999891830816038,,,,"max rel violation entangled=1.000e+00, noCX=5.573e-15"
+groups_18,R1,Importance rankings of quantum and RBF models agree (Spearman >= 0.8),medsiglip-v2,8,True,0.9761904761904762,0.9788359788359787,0.9947089947089948,3.814697265625e-06,Spearman(mean PI)=0.976
+groups_18,R3,The most important component reflects patient age,medsiglip-v2,8,True,0.3674402895423195,0.3507928564900786,0.38358237130527495,2.288818359375e-05,top-SHAP |rho_age|=0.367; AUC_q-AUC_age=-0.0549
+groups_18,R4,Attribution is concentrated (top 3 qubits >= 50% of Shapley share),medsiglip-v2,8,True,0.6901034049556098,0.7569041941470446,0.8420990745563361,3.814697265625e-06,top-3 SHAP share=0.690
+groups_18,R5,The rows on which quantum and RBF models disagree differ from the rest,medsiglip-v2,8,True,0.035591782871381726,-0.17443030014291627,0.27935565385791644,,"n_dis=90, age SMD=+0.036, covs>=5pt:sex_f"
+groups_18,R6,Entanglement entropy relates to the margin,medsiglip-v2,8,False,-0.022808308047527096,-0.04583854925078091,0.0022416350506447302,0.1546478271484375,"Spearman(ent, |dq|)=-0.0228 [-0.0458, +0.0022]"
+groups_18,R7,Two-qubit correlators matter,medsiglip-v2,8,False,0.003581859778220564,0.0004888366846774989,0.0066247758983593325,0.7690925598144531,LR_ALL-LR_SINGLE=+0.0036
+groups_18,R8,Entanglement matters at circuit level,medsiglip-v2,8,False,-0.0024598211860895245,-0.006336130926632781,2.2016466413829333e-05,1.0,entangled-noCX(retuned)=-0.0025
+groups_18,R1,Importance rankings of quantum and RBF models agree (Spearman >= 0.8),medsiglip-v2,12,True,1.0,0.9770784770784771,0.9895104895104896,3.814697265625e-06,Spearman(mean PI)=1.000
+groups_18,R3,The most important component reflects patient age,medsiglip-v2,12,True,0.37769380691584553,0.3567957131232094,0.39771609517412065,4.1961669921875e-05,top-SHAP |rho_age|=0.378; AUC_q-AUC_age=-0.0270
+groups_18,R4,Attribution is concentrated (top 3 qubits >= 50% of Shapley share),medsiglip-v2,12,True,0.5925438690315575,0.6699337530900618,0.7676620983610839,3.814697265625e-06,top-3 SHAP share=0.593
+groups_18,R5,The rows on which quantum and RBF models disagree differ from the rest,medsiglip-v2,12,False,-0.15104229601382213,-0.3184652710476548,0.01309363574215934,,"n_dis=75, age SMD=-0.151, covs>=5pt:none"
+groups_18,R6,Entanglement entropy relates to the margin,medsiglip-v2,12,False,0.004947934977466635,-0.02203084337503863,0.030720056026415428,0.769775390625,"Spearman(ent, |dq|)=+0.0049 [-0.0220, +0.0307]"
+groups_18,R7,Two-qubit correlators matter,medsiglip-v2,12,False,0.00451449284411059,0.0006927195889983522,0.008441818600680847,0.5759773254394531,LR_ALL-LR_SINGLE=+0.0045
+groups_18,R8,Entanglement matters at circuit level,medsiglip-v2,12,False,0.00022814375779239837,-0.0010881784246410107,0.0016107345093726016,0.9999809265136719,entangled-noCX(retuned)=+0.0002
+groups_18,R1,Importance rankings of quantum and RBF models agree (Spearman >= 0.8),medsiglip-v2,16,True,1.0,0.9656862745098039,0.9875816993464053,3.814697265625e-06,Spearman(mean PI)=1.000
+groups_18,R3,The most important component reflects patient age,medsiglip-v2,16,True,0.37769380691584553,0.3567957131232094,0.39771609517412065,4.1961669921875e-05,top-SHAP |rho_age|=0.378; AUC_q-AUC_age=-0.0226
+groups_18,R4,Attribution is concentrated (top 3 qubits >= 50% of Shapley share),medsiglip-v2,16,True,0.5747810677382306,0.6584223418106409,0.7505911457110973,3.814697265625e-06,top-3 SHAP share=0.575
+groups_18,R5,The rows on which quantum and RBF models disagree differ from the rest,medsiglip-v2,16,False,-0.12546069556960465,-0.34982750104800664,0.05862504675491123,,"n_dis=65, age SMD=-0.125, covs>=5pt:none"
+groups_18,R6,Entanglement entropy relates to the margin,medsiglip-v2,16,False,0.0009866923240725886,-0.03540467356219468,0.040294407114200896,0.96710205078125,"Spearman(ent, |dq|)=+0.0010 [-0.0354, +0.0403]"
+groups_18,R7,Two-qubit correlators matter,medsiglip-v2,16,False,0.0038330368678511054,-0.00038365684798115666,0.0079102459704283,0.6717758178710938,LR_ALL-LR_SINGLE=+0.0038
+groups_18,R8,Entanglement matters at circuit level,medsiglip-v2,16,False,0.0010635443691429103,1.3532899130303613e-05,0.0020815763695224915,0.9999923706054688,entangled-noCX(retuned)=+0.0011
+groups_18,R2,The fidelity kernel factorises over the qubits,rad-dino,8,False,0.9999923240025501,,,,"max rel violation entangled=1.000e+00, noCX=5.406e-15"
+groups_18,R1,Importance rankings of quantum and RBF models agree (Spearman >= 0.8),rad-dino,8,True,1.0,0.9616402116402116,0.9867724867724869,3.814697265625e-06,Spearman(mean PI)=1.000
+groups_18,R3,The most important component reflects patient age,rad-dino,8,True,0.3702374156349217,0.352955442849514,0.38855149981934295,1.9073486328125e-05,top-SHAP |rho_age|=0.370; AUC_q-AUC_age=-0.0627
+groups_18,R4,Attribution is concentrated (top 3 qubits >= 50% of Shapley share),rad-dino,8,True,0.7261684446588322,0.901914340190982,0.9731413569676494,3.814697265625e-06,top-3 SHAP share=0.726
+groups_18,R5,The rows on which quantum and RBF models disagree differ from the rest,rad-dino,8,False,-0.19296806979578254,-0.34476628241260127,-0.011985743701022763,,"n_dis=95, age SMD=-0.193, covs>=5pt:none"
+groups_18,R6,Entanglement entropy relates to the margin,rad-dino,8,False,0.026920494293691158,-0.0015583899296684985,0.05689523252625086,0.162933349609375,"Spearman(ent, |dq|)=+0.0269 [-0.0016, +0.0569]"
+groups_18,R7,Two-qubit correlators matter,rad-dino,8,False,9.877606438342863e-05,-0.0036144300103566887,0.0036032028533069245,0.9835548400878906,LR_ALL-LR_SINGLE=+0.0001
+groups_18,R8,Entanglement matters at circuit level,rad-dino,8,False,-0.0007054643694302593,-0.00252177834160278,0.0009347506399415798,1.0,entangled-noCX(retuned)=-0.0007
+groups_18,R1,Importance rankings of quantum and RBF models agree (Spearman >= 0.8),rad-dino,12,True,1.0,0.977855477855478,0.9910644910644911,3.814697265625e-06,Spearman(mean PI)=1.000
+groups_18,R3,The most important component reflects patient age,rad-dino,12,True,0.36586054124307676,0.34872111535464506,0.3838112738235223,1.9073486328125e-05,top-SHAP |rho_age|=0.366; AUC_q-AUC_age=-0.0499
+groups_18,R4,Attribution is concentrated (top 3 qubits >= 50% of Shapley share),rad-dino,12,True,0.6532273471901864,0.8144583654131236,0.9037604706258955,3.814697265625e-06,top-3 SHAP share=0.653
+groups_18,R5,The rows on which quantum and RBF models disagree differ from the rest,rad-dino,12,True,-0.1144280241694614,-0.3014739882823443,0.05875379020086134,,"n_dis=71, age SMD=-0.114, covs>=5pt:other,ap"
+groups_18,R6,Entanglement entropy relates to the margin,rad-dino,12,False,0.03999749796221142,-0.0012152436602188598,0.08208335862414765,0.13512420654296875,"Spearman(ent, |dq|)=+0.0400 [-0.0012, +0.0821]"
+groups_18,R7,Two-qubit correlators matter,rad-dino,12,False,0.003059789095363061,0.00023543400986891967,0.005965039457189056,0.852752685546875,LR_ALL-LR_SINGLE=+0.0031
+groups_18,R8,Entanglement matters at circuit level,rad-dino,12,False,-0.0014427356102821433,-0.0032898555666224347,0.0002514604603887536,0.9999885559082031,entangled-noCX(retuned)=-0.0014
+groups_18,R1,Importance rankings of quantum and RBF models agree (Spearman >= 0.8),rad-dino,16,True,0.9941176470588236,0.9344689542483661,0.972393790849673,3.814697265625e-06,Spearman(mean PI)=0.994
+groups_18,R3,The most important component reflects patient age,rad-dino,16,True,0.35939686213921673,0.3393739016032992,0.3797908355122947,0.000202178955078125,top-SHAP |rho_age|=0.359; AUC_q-AUC_age=-0.0426
+groups_18,R4,Attribution is concentrated (top 3 qubits >= 50% of Shapley share),rad-dino,16,True,0.6012514552977619,0.7566735476491339,0.8554208088427662,3.814697265625e-06,top-3 SHAP share=0.601
+groups_18,R5,The rows on which quantum and RBF models disagree differ from the rest,rad-dino,16,True,-0.20223740401699594,-0.32574780438478,-0.07228137282310396,,"n_dis=111, age SMD=-0.202, covs>=5pt:none"
+groups_18,R6,Entanglement entropy relates to the margin,rad-dino,16,False,0.025732777556420547,-0.010975582394868842,0.06229207695378803,0.27178955078125,"Spearman(ent, |dq|)=+0.0257 [-0.0110, +0.0623]"
+groups_18,R7,Two-qubit correlators matter,rad-dino,16,False,0.0020370494465561076,-0.0009709245767076429,0.005189810849436997,0.929046630859375,LR_ALL-LR_SINGLE=+0.0020
+groups_18,R8,Entanglement matters at circuit level,rad-dino,16,False,0.0011839194951529827,-0.0012480464536184298,0.0037598814286024865,0.9871482849121094,entangled-noCX(retuned)=+0.0012

@@ -1,0 +1,126 @@
+{
+  "status": "COMPLETE",
+  "role": "post hoc",
+  "units_expected": 1242,
+  "units_loaded": 1242,
+  "units_2enc_readonly": 828,
+  "units_vit_new": 414,
+  "partition": {
+    "shuffle_seed": 20261125,
+    "pool_rows": 42837,
+    "pool_unique_patients": 42837,
+    "pool_pos_count": 13626,
+    "pool_pos_rate": 0.31809,
+    "n_subsets": 18,
+    "subset_size": 2370,
+    "assigned_patients": 42660,
+    "unused_patients": 177,
+    "pairwise_pairs_checked": 153,
+    "max_pairwise_patient_overlap": 0,
+    "total_pairwise_patient_overlap": 0,
+    "subset_pos_rate_min": 0.304641,
+    "subset_pos_rate_mean": 0.318097,
+    "subset_pos_rate_max": 0.32827,
+    "encoders": [
+      "medsiglip-v2",
+      "rad-dino",
+      "vit-patch32-cls"
+    ],
+    "medsiglip_dim": 1152,
+    "raddino_dim": 768,
+    "vit_dim": 768,
+    "matches_2enc_partition_json": true
+  },
+  "vit_equality_check": {
+    "n_checked": 42837,
+    "dim": 768,
+    "max_abs_diff": 0.5719752311706543,
+    "p99_abs_diff": 0.015432170033454984,
+    "mean_abs_diff": 0.003217555724547073,
+    "max_l2_diff": 1.8252071284751368,
+    "mean_l2_diff": 0.11468733980218186,
+    "max_rel_l2_diff": 0.03845005653060061,
+    "mean_rel_l2_diff": 0.002418593259101862,
+    "norm_new_mean": 47.416658422208215,
+    "norm_stored_mean": 47.418295005091565,
+    "min_cosine": 0.9992674434795792,
+    "p01_cosine": 0.9999636482417934,
+    "median_cosine": 0.9999978224039817,
+    "mean_cosine": 0.999996104025827,
+    "n_cos_below_0_9999": 114,
+    "n_cos_below_0_999": 0,
+    "n_cos_below_0_99": 0
+  },
+  "primary_arm": "train_only",
+  "primary_metric": "f1",
+  "primary_families": [
+    "A",
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "C-pooled",
+    "D-b1",
+    "T-rbf",
+    "T-pool"
+  ],
+  "outcome_3enc": "PARTLY",
+  "n_matched_primary_11_3enc": 9,
+  "n_total_primary_11": 11,
+  "changed_families_3enc": [
+    {
+      "family": "D-b1",
+      "holm_group": "TunedQ_head",
+      "disjoint_3enc_verdict": "ahead",
+      "stored_s0_9_verdict": "not separated",
+      "stored_s10_19_verdict": "not separated",
+      "mean_delta": 0.003046,
+      "boot_lo90": 0.001205,
+      "boot_hi90": 0.004889,
+      "p_holm": 0.041428
+    },
+    {
+      "family": "T-rbf",
+      "holm_group": "TunedQ_head",
+      "disjoint_3enc_verdict": "not separated",
+      "stored_s0_9_verdict": "behind",
+      "stored_s10_19_verdict": "not separated",
+      "mean_delta": 0.001012,
+      "boot_lo90": 7.5e-05,
+      "boot_hi90": 0.001959,
+      "p_holm": 0.107384
+    }
+  ],
+  "outcome_2enc_side_by_side": "PARTLY",
+  "n_matched_primary_11_2enc": 9,
+  "changed_families_2enc": [
+    {
+      "family": "D-b1",
+      "holm_group": "TunedQ_head",
+      "disjoint_verdict": "ahead",
+      "stored_s0_9_verdict": "not separated",
+      "stored_s10_19_verdict": "not separated",
+      "mean_delta": 0.003399,
+      "boot_lo90": 0.001444,
+      "boot_hi90": 0.005525,
+      "p_holm": 0.02034
+    },
+    {
+      "family": "T-rbf",
+      "holm_group": "TunedQ_head",
+      "disjoint_verdict": "ahead",
+      "stored_s0_9_verdict": "behind",
+      "stored_s10_19_verdict": "not separated",
+      "mean_delta": 0.001672,
+      "boot_lo90": 0.000774,
+      "boot_hi90": 0.00259,
+      "p_holm": 0.02034
+    }
+  ],
+  "transductive_f1_matched_primary_11_3enc": 10,
+  "transductive_f1_changed_families_3enc": [
+    "T-rbf"
+  ]
+}

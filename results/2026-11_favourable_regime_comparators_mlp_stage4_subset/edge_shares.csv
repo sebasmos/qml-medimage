@@ -1,0 +1,57 @@
+set,hyperparameter,side,end_value_of_the_grid,share_of_units_with_the_pick_there,above_10_percent,bound_of_the_hyperparameter,end_of_the_extended_ladder,n_units
+"stage 4, medsiglip-448-v2",alpha (L2 penalty),lower,0.0,0.15,0,1,1,20
+"stage 4, medsiglip-448-v2",alpha (L2 penalty),upper,10.0,0.0,0,0,0,20
+"stage 4, medsiglip-448-v2",hidden layers,lower,256-128,0.0,0,0,0,20
+"stage 4, medsiglip-448-v2",hidden layers,upper,1280-640 and 640-320-160,0.3,1,0,0,20
+"stage 4, medsiglip-448-v2",initial learning rate,lower,0.0001,0.2,1,0,0,20
+"stage 4, medsiglip-448-v2",initial learning rate,upper,0.1,0.0,0,0,1,20
+"stage 4, medsiglip-448-v2",patience of the early stopping (epochs),lower,10,0.0,0,0,0,20
+"stage 4, medsiglip-448-v2",patience of the early stopping (epochs),upper,800,0.05,0,0,0,20
+"stage 4, rad-dino",alpha (L2 penalty),lower,0.0,0.2,0,1,1,20
+"stage 4, rad-dino",alpha (L2 penalty),upper,10.0,0.0,0,0,0,20
+"stage 4, rad-dino",hidden layers,lower,256-128,0.1,0,0,0,20
+"stage 4, rad-dino",hidden layers,upper,1280-640 and 640-320-160,0.25,1,0,0,20
+"stage 4, rad-dino",initial learning rate,lower,0.0001,0.05,0,0,0,20
+"stage 4, rad-dino",initial learning rate,upper,0.1,0.0,0,0,1,20
+"stage 4, rad-dino",patience of the early stopping (epochs),lower,10,0.0,0,0,0,20
+"stage 4, rad-dino",patience of the early stopping (epochs),upper,800,0.35,1,0,0,20
+"stage 4, both encoders",alpha (L2 penalty),lower,0.0,0.175,0,1,1,40
+"stage 4, both encoders",alpha (L2 penalty),upper,10.0,0.0,0,0,0,40
+"stage 4, both encoders",hidden layers,lower,256-128,0.05,0,0,0,40
+"stage 4, both encoders",hidden layers,upper,1280-640 and 640-320-160,0.275,1,0,0,40
+"stage 4, both encoders",initial learning rate,lower,0.0001,0.125,1,0,0,40
+"stage 4, both encoders",initial learning rate,upper,0.1,0.0,0,0,1,40
+"stage 4, both encoders",patience of the early stopping (epochs),lower,10,0.0,0,0,0,40
+"stage 4, both encoders",patience of the early stopping (epochs),upper,800,0.2,1,0,0,40
+"stage 3, same units, medsiglip-448-v2",alpha (L2 penalty),lower,0.0,0.15,0,1,1,20
+"stage 3, same units, medsiglip-448-v2",alpha (L2 penalty),upper,10.0,0.0,0,0,0,20
+"stage 3, same units, medsiglip-448-v2",hidden layers,lower,128-64,0.0,0,0,0,20
+"stage 3, same units, medsiglip-448-v2",hidden layers,upper,1024-512 and 512-256-128,0.2,1,0,0,20
+"stage 3, same units, medsiglip-448-v2",initial learning rate,lower,0.0001,0.2,1,0,0,20
+"stage 3, same units, medsiglip-448-v2",initial learning rate,upper,0.1,0.0,0,0,1,20
+"stage 3, same units, medsiglip-448-v2",patience of the early stopping (epochs),lower,10,0.0,0,0,0,20
+"stage 3, same units, medsiglip-448-v2",patience of the early stopping (epochs),upper,400,0.45,1,0,0,20
+"stage 3, same units, rad-dino",alpha (L2 penalty),lower,0.0,0.2,0,1,1,20
+"stage 3, same units, rad-dino",alpha (L2 penalty),upper,10.0,0.0,0,0,0,20
+"stage 3, same units, rad-dino",hidden layers,lower,128-64,0.1,0,0,0,20
+"stage 3, same units, rad-dino",hidden layers,upper,1024-512 and 512-256-128,0.1,0,0,0,20
+"stage 3, same units, rad-dino",initial learning rate,lower,0.0001,0.0,0,0,0,20
+"stage 3, same units, rad-dino",initial learning rate,upper,0.1,0.0,0,0,1,20
+"stage 3, same units, rad-dino",patience of the early stopping (epochs),lower,10,0.05,0,0,0,20
+"stage 3, same units, rad-dino",patience of the early stopping (epochs),upper,400,0.3,1,0,0,20
+"stage 3, same units, both encoders",alpha (L2 penalty),lower,0.0,0.175,0,1,1,40
+"stage 3, same units, both encoders",alpha (L2 penalty),upper,10.0,0.0,0,0,0,40
+"stage 3, same units, both encoders",hidden layers,lower,128-64,0.05,0,0,0,40
+"stage 3, same units, both encoders",hidden layers,upper,1024-512 and 512-256-128,0.15,1,0,0,40
+"stage 3, same units, both encoders",initial learning rate,lower,0.0001,0.1,0,0,0,40
+"stage 3, same units, both encoders",initial learning rate,upper,0.1,0.0,0,0,1,40
+"stage 3, same units, both encoders",patience of the early stopping (epochs),lower,10,0.025,0,0,0,40
+"stage 3, same units, both encoders",patience of the early stopping (epochs),upper,400,0.375,1,0,0,40
+"stage 3, all 200 units (stored)",alpha (L2 penalty),lower,0.0,0.165,0,1,1,200
+"stage 3, all 200 units (stored)",alpha (L2 penalty),upper,10.0,0.0,0,0,0,200
+"stage 3, all 200 units (stored)",hidden layers,lower,128-64,0.06,0,0,0,200
+"stage 3, all 200 units (stored)",hidden layers,upper,1024-512 and 512-256-128,0.295,1,0,0,200
+"stage 3, all 200 units (stored)",initial learning rate,lower,0.0001,0.065,0,0,0,200
+"stage 3, all 200 units (stored)",initial learning rate,upper,0.1,0.0,0,0,1,200
+"stage 3, all 200 units (stored)",patience of the early stopping (epochs),lower,10,0.035,0,0,0,200
+"stage 3, all 200 units (stored)",patience of the early stopping (epochs),upper,400,0.315,1,0,0,200

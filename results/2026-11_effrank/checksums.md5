@@ -1,0 +1,11 @@
+dd66c0356d0ddd3f520ce9a753dff976  _original/effrank_multiseed.py
+45b94c28727eca2959a88a6d1b3d9f28  _original/effrank_multiseed.sbatch
+694e6302a8dea7a2ad938f75905b1be9  effrank_11.csv
+b3422a8d7a756096fbcd5337f1146e1c  effrank_16.csv
+92c01b748affd067c7edf4eb0d1c5a71  effrank_4.csv
+c823cbee7d1a46e815419ef4489b502f  effrank_6.csv
+0a08b8c57e06c3c054258588ac56e2e8  effrank_8.csv
+b56b6aacae573631d2d4786b6b516dbc  effrank_all.csv
+4814eb6cf664dd64bda905373a9966f3  effrank_summary.csv
+da7e79c457210fdc5b4bc90fbe2f2510  run.py
+7bcb6749868007c6a973d916bb4a4e67  run_effrank.sbatch

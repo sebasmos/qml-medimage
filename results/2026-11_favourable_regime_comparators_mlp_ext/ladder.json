@@ -1,0 +1,213 @@
+{
+ "note": "ladder positions (first, last) per hyperparameter, extended ladders of mlx_grid.py",
+ "ladders": {
+  "alpha": [
+   "0.0",
+   "1e-06",
+   "0.0001",
+   "0.01",
+   "1.0",
+   "10.0",
+   "100.0",
+   "1000.0"
+  ],
+  "net": [
+   "8",
+   "16",
+   "32",
+   "64",
+   "256",
+   "128-64",
+   "256-128",
+   "512-256 and 256-128-64",
+   "768-384 and 384-192-96",
+   "1024-512 and 512-256-128",
+   "1280-640 and 640-320-160",
+   "1536-768 and 768-384-192",
+   "1792-896 and 896-448-224"
+  ],
+  "lr": [
+   "1e-05",
+   "3e-05",
+   "0.0001",
+   "0.0003",
+   "0.001",
+   "0.003",
+   "0.01",
+   "0.03",
+   "0.1"
+  ],
+  "pat": [
+   "1",
+   "2",
+   "5",
+   "10",
+   "50",
+   "100",
+   "200",
+   "400",
+   "800",
+   "1600",
+   "3200"
+  ]
+ },
+ "stage4_by_the_rule": {
+  "lists_stage3": {
+   "alpha": [
+    0,
+    5
+   ],
+   "net": [
+    5,
+    9
+   ],
+   "lr": [
+    2,
+    8
+   ],
+   "pat": [
+    3,
+    7
+   ]
+  },
+  "edges_stage3": [
+   {
+    "axis": "alpha",
+    "side": "lower",
+    "position": 0,
+    "value": "0.0",
+    "share": 0.165,
+    "hit": false,
+    "bound_of_the_hyperparameter": true,
+    "end_of_the_ladder": true
+   },
+   {
+    "axis": "alpha",
+    "side": "upper",
+    "position": 5,
+    "value": "10.0",
+    "share": 0.0,
+    "hit": false,
+    "bound_of_the_hyperparameter": false,
+    "end_of_the_ladder": false
+   },
+   {
+    "axis": "net",
+    "side": "lower",
+    "position": 5,
+    "value": "128-64",
+    "share": 0.06,
+    "hit": false,
+    "bound_of_the_hyperparameter": false,
+    "end_of_the_ladder": false
+   },
+   {
+    "axis": "net",
+    "side": "upper",
+    "position": 9,
+    "value": "1024-512 and 512-256-128",
+    "share": 0.295,
+    "hit": true,
+    "bound_of_the_hyperparameter": false,
+    "end_of_the_ladder": false
+   },
+   {
+    "axis": "lr",
+    "side": "lower",
+    "position": 2,
+    "value": "0.0001",
+    "share": 0.065,
+    "hit": false,
+    "bound_of_the_hyperparameter": false,
+    "end_of_the_ladder": false
+   },
+   {
+    "axis": "lr",
+    "side": "upper",
+    "position": 8,
+    "value": "0.1",
+    "share": 0.0,
+    "hit": false,
+    "bound_of_the_hyperparameter": false,
+    "end_of_the_ladder": true
+   },
+   {
+    "axis": "pat",
+    "side": "lower",
+    "position": 3,
+    "value": "10",
+    "share": 0.035,
+    "hit": false,
+    "bound_of_the_hyperparameter": false,
+    "end_of_the_ladder": false
+   },
+   {
+    "axis": "pat",
+    "side": "upper",
+    "position": 7,
+    "value": "400",
+    "share": 0.315,
+    "hit": true,
+    "bound_of_the_hyperparameter": false,
+    "end_of_the_ladder": false
+   }
+  ],
+  "pick_shares_stage3": {
+   "alpha": {
+    "0.0": 0.165,
+    "1e-06": 0.14,
+    "0.0001": 0.165,
+    "0.01": 0.375,
+    "1.0": 0.155
+   },
+   "net": {
+    "128-64": 0.06,
+    "256-128": 0.08,
+    "512-256 and 256-128-64": 0.295,
+    "768-384 and 384-192-96": 0.27,
+    "1024-512 and 512-256-128": 0.295
+   },
+   "lr": {
+    "0.0001": 0.065,
+    "0.0003": 0.155,
+    "0.001": 0.175,
+    "0.003": 0.28,
+    "0.01": 0.22,
+    "0.03": 0.105
+   },
+   "pat": {
+    "10": 0.035,
+    "50": 0.205,
+    "100": 0.23,
+    "200": 0.215,
+    "400": 0.315
+   }
+  },
+  "lists_stage4": {
+   "alpha": [
+    0,
+    5
+   ],
+   "net": [
+    6,
+    10
+   ],
+   "lr": [
+    2,
+    8
+   ],
+   "pat": [
+    3,
+    8
+   ]
+  },
+  "describe_stage4": "alpha (L2 penalty): 0.0, 1e-06, 0.0001, 0.01, 1.0, 10.0; hidden layers: 256-128, 512-256, 256-128-64, 768-384, 384-192-96, 1024-512, 512-256-128, 1280-640, 640-320-160; initial learning rate: 0.0001, 0.0003, 0.001, 0.003, 0.01, 0.03, 0.1; patience of the early stopping (epochs): 10, 50, 100, 200, 400, 800 [2268 points, 378 fits per fold]",
+  "n_points": 2268,
+  "n_new_points": 798,
+  "n_fits_per_fold": 378,
+  "n_fits_per_fold_new_networks": 84,
+  "share_of_units_where_the_full_embedding_is_the_perceptron_pick_at_stage3": 0.0
+ },
+ "stage4_run": false,
+ "reason": "clause (e) of the runbook of this folder at stage 4: the rule asks for stage 4, its cost is above the ceiling, the stage is not run"
+}

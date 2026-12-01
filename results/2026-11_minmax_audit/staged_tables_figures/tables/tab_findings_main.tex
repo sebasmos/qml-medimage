@@ -1,0 +1,24 @@
+% data: data/g2_all_results.csv <- results/2026-11_method_chexpert_labels_train_only/all_results.csv (commit 49fcc6ac0e, md5 582d66cc5d769ab3ffb03771916d1446)
+% data: data/g2_cell_means.csv <- results/2026-11_method_chexpert_labels_train_only/cell_means.csv (commit 49fcc6ac0e, md5 d2763a2e5c4585d5d9e885779c1545b7)
+% data: data/g2_comparison.csv <- results/2026-11_method_chexpert_labels_train_only/comparison.csv (commit 49fcc6ac0e, md5 fefbf97f143cccbea45d8c44bcfc97e1)
+\begin{table}[!tb]
+\centering\footnotesize
+\caption{Six chest finding labels on MIMIC-CXR: the tuned RBF SVM and the quantum kernel SVM on the same features, by test F$_1$ and AUC, with their difference and the result under the pre-specified rule.}
+\label{tab:findings_main}
+\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{lrrrrrrl}
+\toprule
+ & \multicolumn{3}{c}{\textbf{Test F$_1$ (\%)}} & \multicolumn{3}{c}{\textbf{Test AUC (\%)}} & \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+\textbf{Finding label} & Tuned RBF SVM & QSVM & Difference (points) & Tuned RBF SVM & QSVM & Difference (points) & \textbf{Result} \\
+\midrule
+Atelectasis & \rev{\pcn{0.437}{43.7}} & \pcn{0.437}{43.7} & \rev{\pcn{0.000}{0.0}} & \textbf{\pcn{0.747}{74.7}} & \pcn{0.746}{74.6} & $-$\pcn{0.001}{0.1} & inconclusive \\
+Cardiomegaly & \textbf{\rev{\pcn{0.449}{44.9}}} & \pcn{0.439}{43.9} & \rev{$-$\pcn{0.010}{1.0}} & \textbf{\pcn{0.780}{78.0}} & \pcn{0.772}{77.2} & \rev{$-$\pcn{0.008}{0.8}} & inconclusive \\
+Lung Opacity & \textbf{\pcn{0.465}{46.5}} & \pcn{0.461}{46.1} & \rev{$-$\pcn{0.005}{0.5}} & \textbf{\pcn{0.735}{73.5}} & \pcn{0.730}{73.0} & \rev{$-$\pcn{0.005}{0.5}} & inconclusive \\
+No Finding & \textbf{\rev{\pcn{0.729}{72.9}}} & \pcn{0.726}{72.6} & \rev{$-$\pcn{0.003}{0.3}} & \textbf{\pcn{0.833}{83.3}} & \pcn{0.828}{82.8} & $-$\pcn{0.005}{0.5} & inconclusive \\
+Pleural Effusion & \textbf{\pcn{0.564}{56.4}} & \pcn{0.562}{56.2} & $-$\pcn{0.002}{0.2} & \textbf{\rev{\pcn{0.873}{87.3}}} & \pcn{0.870}{87.0} & \rev{$-$\pcn{0.003}{0.3}} & inconclusive \\
+Support Devices & \textbf{\pcn{0.659}{65.9}} & \rev{\pcn{0.656}{65.6}} & \rev{$-$\pcn{0.003}{0.3}} & \rev{\pcn{0.889}{88.9}} & \rev{\pcn{0.889}{88.9}} & \pcn{0.000}{0.0} & inconclusive \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Mean over three encoders, three qubit counts and ten seeds. QSVM at $C=1$. Result: ahead only if the QSVM is ahead of both class-weighted SVMs after the Holm correction in at least two of the three encoders at one qubit count; otherwise inconclusive. Bold: the higher of each pair. By cell: Supplementary Table~\ref{tab:findings}. Every other dataset, label and encoder: Supplementary Tables~\ref{tab:datasets_full} and~\ref{tab:datasets}. Proportions in percent; differences in percentage points.}
+\end{table}

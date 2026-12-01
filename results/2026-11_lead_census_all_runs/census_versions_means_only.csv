@@ -1,0 +1,9 @@
+block,version,contrasts,families,contrasts_with_p,ahead_on_mean,behind_on_mean,equal_on_mean,no_mean_stored,ahead_raw_p_lt_0_05,behind_raw_p_lt_0_05,ahead_after_holm,behind_after_holm,ahead_after_holm_and_stored_holm,interval_above_0_no_p,interval_below_0_no_p
+"pairings stored as means only, every pairing",V1 all stored contrasts,69735,5649,0,27768,41510,457,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V2 without the mis-scaled kernel arms and the mixed-weight contrasts,46800,4432,0,20041,26309,450,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V3 additionally without the experiments on the earlier embedding files,42407,4237,0,17450,24509,448,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,44947,4431,0,18885,25612,450,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V1 all stored contrasts,39166,4081,0,16269,22462,435,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V2 without the mis-scaled kernel arms and the mixed-weight contrasts,28547,3402,0,12190,15929,428,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V3 additionally without the experiments on the earlier embedding files,24400,3215,0,9707,14267,426,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,26738,3389,0,11052,15258,428,0,0,0,0,0,0,0,0

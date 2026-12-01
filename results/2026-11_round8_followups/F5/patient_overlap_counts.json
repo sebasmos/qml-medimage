@@ -1,0 +1,52 @@
+{
+ "rad-dino": {
+  "pool_rows": 42837,
+  "pool_patients": 42837,
+  "pool_unique_studies": 42837,
+  "train_rows": 36837,
+  "train_patients": 36837,
+  "rows_per_patient_max": 1,
+  "rows_per_patient_mean": 1.0,
+  "rows_per_patient_quantiles": {
+   "0.5": 1.0,
+   "0.9": 1.0,
+   "0.99": 1.0
+  },
+  "patients_with_more_than_one_row": 0,
+  "rows_with_repeated_patient": 0,
+  "share_rows_with_repeated_patient": 0.0,
+  "test_rows": 6000,
+  "test_patients": 6000,
+  "test_rows_per_patient_max": 1,
+  "test_train_patient_overlap_patients": 0,
+  "test_rows_with_patient_in_train": 0,
+  "distribution_rows_per_patient": {
+   "1": 36837
+  }
+ },
+ "medsiglip": {
+  "pool_rows": 42837,
+  "pool_patients": 42837,
+  "pool_unique_studies": 42837,
+  "train_rows": 36837,
+  "train_patients": 36837,
+  "rows_per_patient_max": 1,
+  "rows_per_patient_mean": 1.0,
+  "rows_per_patient_quantiles": {
+   "0.5": 1.0,
+   "0.9": 1.0,
+   "0.99": 1.0
+  },
+  "patients_with_more_than_one_row": 0,
+  "rows_with_repeated_patient": 0,
+  "share_rows_with_repeated_patient": 0.0,
+  "test_rows": 6000,
+  "test_patients": 6000,
+  "test_rows_per_patient_max": 1,
+  "test_train_patient_overlap_patients": 0,
+  "test_rows_with_patient_in_train": 0,
+  "distribution_rows_per_patient": {
+   "1": 36837
+  }
+ }
+}

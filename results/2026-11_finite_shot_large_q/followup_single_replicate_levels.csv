@@ -1,0 +1,6 @@
+shots,n_cells,behind_exact_kernels,behind_mean_of_20,behind_single_replicate_min,behind_single_replicate_median,behind_single_replicate_max,behind_single_replicate_mean,behind_single_replicate_counts,behind_single_replicate_raw_p05_min,behind_single_replicate_raw_p05_max,gap_exact_mean_over_cells,gap_sampled_mean_over_cells,shift_of_mean_over_cells,sd_diff_exact_mean_over_cells,sd_diff_mean_of_20_mean_over_cells,sd_diff_single_replicate_mean_over_cells
+64,10,0,10,10,10,10,10,10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10,10,10,-0.0166136,-0.119177,-0.102563,0.0236356,0.0276547,0.0469619
+256,10,0,10,10,10,10,10,10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10,10,10,-0.0166136,-0.0795757,-0.062962,0.0236356,0.0264532,0.0434644
+1024,10,0,10,1,5,8,5.1,6 5 6 7 8 4 6 5 3 5 5 1 8 5 3 6 7 4 7 1,7,10,-0.0166136,-0.0418138,-0.0252002,0.0236356,0.0209584,0.0358658
+4096,10,0,8,0,1.5,3,1.75,2 1 1 2 1 1 2 2 3 0 3 3 1 1 3 1 3 3 1 1,3,7,-0.0166136,-0.0220634,-0.00544978,0.0236356,0.0175523,0.0284949
+16384,10,0,1,0,1,2,0.8,1 1 2 1 1 1 0 1 0 1 0 0 1 1 2 0 1 1 1 0,3,6,-0.0166136,-0.0168494,-0.00023573,0.0236356,0.0174308,0.0241593

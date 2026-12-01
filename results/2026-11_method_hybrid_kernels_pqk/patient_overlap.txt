@@ -1,0 +1,15 @@
+Patient, study and image overlap between the 20 seed files (data type 9) of each encoder.
+Share of the identifiers of seed file s that also occur in seed file t, over the 380 ordered pairs s != t (aggregates only).
+
+| encoder | identifier | rows per file | distinct per file (mean) | shared share, mean | min | max |
+|---|---|---|---|---|---|---|
+| rad-dino | subject_id | 2370 | 2371 | 6.4% | 5.0% | 7.6% |
+| rad-dino | study_id | 2370 | 2371 | 6.4% | 5.0% | 7.6% |
+| rad-dino | dicom_id | 2370 | 2371 | 6.4% | 5.0% | 7.6% |
+| medsiglip-448-v2 | subject_id | 2370 | 2371 | 6.4% | 5.0% | 7.6% |
+| medsiglip-448-v2 | study_id | 2370 | 2371 | 6.4% | 5.0% | 7.6% |
+| medsiglip-448-v2 | dicom_id | 2370 | 2371 | 6.4% | 5.0% | 7.6% |
+
+Seed files in which one patient (subject_id) occurs in more than one row, so that the same patient could sit in the training and the test rows of one split: 0 of 40.
+
+A share of a few percent means that two seeds draw mostly different patients: the 20 splits are close to independent but not exactly so, which is how the seed-level tests treat them.

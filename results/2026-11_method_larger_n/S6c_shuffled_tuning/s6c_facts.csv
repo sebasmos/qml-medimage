@@ -1,0 +1,68 @@
+key,value,note
+level_shrinkage_quantum,-0.02050389315711798,"1 minus (S6c deficit / stored deficit), mean over the cells, quantum kernel"
+level_shrinkage_rbf,-0.011340112750471976,the same for the tuned RBF kernel
+level_reading,is not explained by the tuning subset,"sentence by the thresholds of the runbook (below 0.25, above 0.75, in between)"
+cells,48,"cells (selection encoder, method, N, downstream encoder, q)"
+tasks_done,240,downstream tasks finished of 240
+combinations_complete,8,"(selection encoder, method, N) combinations with 6 cells of 5 draws"
+combinations_matter,0,combinations where the choice of rows matters by the fixed rule
+cells_matter,0,cells that matter by the cell rule
+max_abs_diff,0.0021218689174348215,"largest absolute coreset minus random difference of the gap, S6c"
+max_abs_diff_first4000_stored,0.002289839109448,"the same cells with the first-4,000 tuning (stored S6 and S6b)"
+mean_diff,-0.0003748144886305769,"mean difference over the cells, S6c"
+mean_diff_first4000_stored,-0.00029438905975148034,"mean difference, stored"
+cells_interval_excludes_zero,20,"cells whose 90 percent interval excludes zero, S6c"
+cells_interval_excludes_zero_negative,16,"of these, negative"
+cells_interval_excludes_zero_positive,4,"of these, positive"
+cells_interval_excludes_zero_first4000_stored,21,"the same count with the first-4,000 tuning"
+gap_coreset_min_cell,-0.001689151683946788,"smallest quantum minus tuned RBF gap on the selected rows, cell means"
+gap_coreset_max_cell,0.000748656897898492,largest
+diff_change_mean,-8.042542887906855e-05,"mean change of the difference, S6c minus stored"
+diff_change_max_abs,0.0022675847876217903,largest absolute change of the difference
+level_quantum_first4000,-0.008412142186763281,"mean test AUC of the tuned quantum kernel, selected minus random rows, first-4,000 tuning"
+level_quantum_shuffled,-0.00858462385138316,the same with the random tuning subset
+level_rbf_first4000,-0.008117753127011773,"tuned RBF kernel, first-4,000 tuning"
+level_rbf_shuffled,-0.008209809362752583,"tuned RBF kernel, random tuning subset"
+level_quantum_change_mean,-0.00017248166461987977,"mean paired change of the quantum level, S6c minus stored"
+level_rbf_change_mean,-9.205623574081122e-05,the same for the tuned RBF kernel
+level_quantum_change_cells_above_zero,10,cells whose interval of the quantum level change lies above zero
+level_rbf_change_cells_above_zero,9,the same for the tuned RBF kernel
+stored_mismatch_max,3.169665051261372e-16,largest absolute deviation of the recomputed from the stored S6 and S6b cell values
+selections,40,"stored selections reused (2 selection encoders, 2 methods, 2 sizes, 5 seeds)"
+pathology_share_tuning_rows_shuffled_mean,0.49060000000000004,"share of studies with a pathology finding among the tuning rows after the shuffle, mean"
+pathology_share_tuning_rows_shuffled_min,0.478,min over the selections
+pathology_share_tuning_rows_shuffled_max,0.5105,max over the selections
+pathology_share_tuning_rows_first4000_max,0.0,largest share before the shuffle
+private_share_tuning_rows_shuffled_mean,0.27656875,share of privately insured among the tuning rows after the shuffle
+private_share_tuning_rows_first4000_mean,0.26636249999999995,before the shuffle
+private_share_selection_mean,0.277779775,in the whole selections
+edge_bandwidth_lower_s6c_quantum,113,"tasks of 240 at the smallest bandwidth value of the grid; S6c: coreset rows, random tuning subset"
+edge_bandwidth_upper_s6c_quantum,0,at the largest
+edge_C_lower_s6c_quantum,7,at the smallest C
+edge_C_upper_s6c_quantum,15,at the largest C
+tasks_s6c_quantum,240,tasks
+edge_bandwidth_lower_s6c_rbf,118,"tasks of 240 at the smallest bandwidth value of the grid; S6c: coreset rows, random tuning subset"
+edge_bandwidth_upper_s6c_rbf,0,at the largest
+edge_C_lower_s6c_rbf,18,at the smallest C
+edge_C_upper_s6c_rbf,7,at the largest C
+tasks_s6c_rbf,240,tasks
+edge_bandwidth_lower_first4000_quantum,92,"tasks of 240 at the smallest bandwidth value of the grid; S6 and S6b: same coreset rows, first 4,000 tuning"
+edge_bandwidth_upper_first4000_quantum,0,at the largest
+edge_C_lower_first4000_quantum,6,at the smallest C
+edge_C_upper_first4000_quantum,3,at the largest C
+tasks_first4000_quantum,240,tasks
+edge_bandwidth_lower_first4000_rbf,101,"tasks of 240 at the smallest bandwidth value of the grid; S6 and S6b: same coreset rows, first 4,000 tuning"
+edge_bandwidth_upper_first4000_rbf,0,at the largest
+edge_C_lower_first4000_rbf,21,at the smallest C
+edge_C_upper_first4000_rbf,1,at the largest C
+tasks_first4000_rbf,240,tasks
+edge_bandwidth_lower_random_quantum,27,tasks of 60 at the smallest bandwidth value of the grid; S5: random rows (stored)
+edge_bandwidth_upper_random_quantum,0,at the largest
+edge_C_lower_random_quantum,0,at the smallest C
+edge_C_upper_random_quantum,0,at the largest C
+tasks_random_quantum,60,tasks
+edge_bandwidth_lower_random_rbf,30,tasks of 60 at the smallest bandwidth value of the grid; S5: random rows (stored)
+edge_bandwidth_upper_random_rbf,0,at the largest
+edge_C_lower_random_rbf,0,at the smallest C
+edge_C_upper_random_rbf,1,at the largest C
+tasks_random_rbf,60,tasks

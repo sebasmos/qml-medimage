@@ -1,0 +1,40 @@
+% src: results/2026-11_method_encoding_range/ (comparison.csv; family level, pooled over q = 4, 8, 11)
+% data: data/r3_comparison.csv <- results/2026-11_method_encoding_range_train_only/comparison.csv (commit f5dc503f7c, md5 06aa782be78b82f7991fb576fc53f99e)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{Eight angle encodings of the QSVM, pooled over $q=4$, 8 and 11 and 10 seeds: test $F_1$ of the positive class, the paired difference to the paper's encoding E0 ($\Delta$E0), and to a class-balanced linear and RBF SVM on the encoding's own features ($\Delta$lin, $\Delta$RBF). MIMIC-CXR insurance with two encoders; two generality checks below.}
+\label{tab:encoding}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{lrrrrrrrr}
+\toprule
+\textbf{Encoding} & \multicolumn{4}{c}{MedSigLIP v2} & \multicolumn{4}{c}{RAD-DINO} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+ & $F_1$ & $\Delta$E0 & $\Delta$lin & $\Delta$RBF & $F_1$ & $\Delta$E0 & $\Delta$lin & $\Delta$RBF \\
+\midrule
+E0: paper, MinMax to $[-1,1]$ & \pcn{0.526}{52.6} & -- & \rev{$-$\pcn{0.007}{0.7}} & \pcn{0.000}{0.0} & \pcn{0.535}{53.5} & -- & +\pcn{0.014}{1.4} & $-$\pcn{0.002}{0.2} \\
+E0, MinMax fitted on train only & \pcn{0.526}{52.6} & \pcn{0.000}{0.0} & $-$\pcn{0.007}{0.7} & \pcn{0.000}{0.0} & \pcn{0.535}{53.5} & \pcn{0.000}{0.0} & +\pcn{0.014}{1.4} & $-$\pcn{0.002}{0.2} \\
+E1: linear to $[-\pi,\pi]$ & \pcn{0.453}{45.3} & \slcell{\rev{$-$\pcn{0.072}{7.2}}} & $-$\pcn{0.079}{7.9} & \rev{$-$\pcn{0.073}{7.3}} & \rev{\pcn{0.460}{46.0}} & \slcell{\rev{$-$\pcn{0.075}{7.5}}} & \rev{$-$\pcn{0.063}{6.3}} & $-$\pcn{0.077}{7.7} \\
+E2: linear to $[-\pi/2,\pi/2]$ & \pcn{0.510}{51.0} & \slcell{$-$\pcn{0.016}{1.6}} & $-$\pcn{0.024}{2.4} & $-$\pcn{0.016}{1.6} & \pcn{0.534}{53.4} & \rev{$-$\pcn{0.002}{0.2}} & \rev{+\pcn{0.011}{1.1}} & $-$\pcn{0.004}{0.4} \\
+E3: $n$ repeats, angles to $[-\pi/n,\pi/n]$ & \pcn{0.490}{49.0} & \slcell{$-$\pcn{0.036}{3.6}} & $-$\pcn{0.042}{4.2} & $-$\pcn{0.036}{3.6} & \pcn{0.513}{51.3} & \slcell{\rev{$-$\pcn{0.023}{2.3}}} & \rev{$-$\pcn{0.011}{1.1}} & $-$\pcn{0.025}{2.5} \\
+E4: $n$ repeats, E0 angles over $n$ & \rev{\pcn{0.531}{53.1}} & +\pcn{0.005}{0.5} & $-$\pcn{0.002}{0.2} & \rev{+\pcn{0.005}{0.5}} & \pcn{0.533}{53.3} & $-$\pcn{0.002}{0.2} & \scell{+\pcn{0.012}{1.2}} & $-$\pcn{0.004}{0.4} \\
+E5: quantile to uniform, $[-\pi,\pi]$ & \pcn{0.321}{32.1} & \slcell{$-$\pcn{0.205}{20.5}} & $-$\pcn{0.211}{21.1} & $-$\pcn{0.202}{20.2} & \pcn{0.291}{29.1} & \slcell{$-$\pcn{0.244}{24.4}} & $-$\pcn{0.230}{23.0} & $-$\pcn{0.236}{23.6} \\
+E6: arctan of standardised features & \rev{\pcn{0.461}{46.1}} & \slcell{$-$\pcn{0.065}{6.5}} & \rev{$-$\pcn{0.069}{6.9}} & $-$\pcn{0.064}{6.4} & \pcn{0.457}{45.7} & \slcell{$-$\pcn{0.078}{7.8}} & $-$\pcn{0.061}{6.1} & $-$\pcn{0.067}{6.7} \\
+E7: rank-gauss, $\pi x/3$ & \rev{\pcn{0.429}{42.9}} & \slcell{\rev{$-$\pcn{0.097}{9.7}}} & \rev{$-$\pcn{0.102}{10.2}} & \rev{$-$\pcn{0.094}{9.4}} & \rev{\pcn{0.427}{42.7}} & \slcell{\rev{$-$\pcn{0.108}{10.8}}} & \rev{$-$\pcn{0.095}{9.5}} & \rev{$-$\pcn{0.105}{10.5}} \\
+\midrule
+\textbf{Encoding} & \multicolumn{4}{c}{Breast cancer (WDBC)} & \multicolumn{4}{c}{Noisy synthetic set} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+ & $F_1$ & $\Delta$E0 & $\Delta$lin & $\Delta$RBF & $F_1$ & $\Delta$E0 & $\Delta$lin & $\Delta$RBF \\
+\midrule
+E0: paper, MinMax to $[-1,1]$ & \pcn{0.953}{95.3} & -- & $-$\pcn{0.001}{0.1} & \rev{\pcn{0.000}{0.0}} & \rev{\pcn{0.763}{76.3}} & -- & \scell{+\pcn{0.027}{2.7}} & \rev{$-$\pcn{0.002}{0.2}} \\
+E0, MinMax fitted on train only & \pcn{0.953}{95.3} & \pcn{0.000}{0.0} & $-$\pcn{0.001}{0.1} & \rev{\pcn{0.000}{0.0}} & \pcn{0.763}{76.3} & \pcn{0.000}{0.0} & +\pcn{0.027}{2.7} & $-$\pcn{0.002}{0.2} \\
+E1: linear to $[-\pi,\pi]$ & \pcn{0.849}{84.9} & \slcell{$-$\pcn{0.104}{10.4}} & \rev{$-$\pcn{0.098}{9.8}} & \rev{$-$\pcn{0.104}{10.4}} & \pcn{0.661}{66.1} & \slcell{$-$\pcn{0.103}{10.3}} & $-$\pcn{0.075}{7.5} & $-$\pcn{0.105}{10.5} \\
+E2: linear to $[-\pi/2,\pi/2]$ & \pcn{0.941}{94.1} & \rev{$-$\pcn{0.012}{1.2}} & \rev{$-$\pcn{0.011}{1.1}} & \rev{$-$\pcn{0.012}{1.2}} & \pcn{0.765}{76.5} & +\pcn{0.001}{0.1} & \scell{+\pcn{0.028}{2.8}} & \pcn{0.000}{0.0} \\
+E3: $n$ repeats, angles to $[-\pi/n,\pi/n]$ & \rev{\pcn{0.898}{89.8}} & \slcell{\rev{$-$\pcn{0.054}{5.4}}} & \rev{$-$\pcn{0.048}{4.8}} & \rev{$-$\pcn{0.054}{5.4}} & \pcn{0.715}{71.5} & \slcell{$-$\pcn{0.048}{4.8}} & $-$\pcn{0.020}{2.0} & $-$\pcn{0.050}{5.0} \\
+E4: $n$ repeats, E0 angles over $n$ & \pcn{0.936}{93.6} & \rev{$-$\pcn{0.017}{1.7}} & $-$\pcn{0.017}{1.7} & \rev{$-$\pcn{0.016}{1.6}} & \pcn{0.752}{75.2} & \slcell{$-$\pcn{0.012}{1.2}} & \scell{+\pcn{0.015}{1.5}} & $-$\pcn{0.013}{1.3} \\
+E5: quantile to uniform, $[-\pi,\pi]$ & \pcn{0.390}{39.0} & \slcell{$-$\pcn{0.563}{56.3}} & $-$\pcn{0.562}{56.2} & $-$\pcn{0.555}{55.5} & \pcn{0.390}{39.0} & \slcell{$-$\pcn{0.374}{37.4}} & $-$\pcn{0.338}{33.8} & $-$\pcn{0.368}{36.8} \\
+E6: arctan of standardised features & \pcn{0.818}{81.8} & \slcell{$-$\pcn{0.135}{13.5}} & $-$\pcn{0.131}{13.1} & $-$\pcn{0.119}{11.9} & \pcn{0.657}{65.7} & \slcell{$-$\pcn{0.107}{10.7}} & $-$\pcn{0.068}{6.8} & $-$\pcn{0.095}{9.5} \\
+E7: rank-gauss, $\pi x/3$ & \rev{\pcn{0.735}{73.5}} & \slcell{\rev{$-$\pcn{0.218}{21.8}}} & \rev{$-$\pcn{0.214}{21.4}} & \rev{$-$\pcn{0.196}{19.6}} & \rev{\pcn{0.598}{59.8}} & \slcell{\rev{$-$\pcn{0.166}{16.6}}} & \rev{$-$\pcn{0.135}{13.5}} & \rev{$-$\pcn{0.171}{17.1}} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{\colorbox{winstrong}{\strut\ \ }\,better than E0, or QSVM ahead of the classical model\quad\colorbox{lossstrong}{\strut\ \ }\,worse than E0. Cells are coloured only when the Holm-adjusted test is below 0.05: $\Delta$E0 two-sided over the 7 other families; $\Delta$lin and $\Delta$RBF one-sided over 8 families (a loss against a classical model is not tested one-sided and is never coloured).  Family values are the means over the variants (E3: $n=1$ to 4, E4: $n=2$ to 4, E6: two scales). The QSVM has an edge over both its own linear and its own RBF model in 0 of 128 family-level cells (pooled and per qubit count, four data sets) and over the best of four classical models in 0. Proportions in percent; differences in percentage points. A dash marks a cell that was not run or does not apply.}
+\end{table}

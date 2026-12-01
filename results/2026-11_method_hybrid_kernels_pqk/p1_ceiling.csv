@@ -1,0 +1,9 @@
+planted,flip,model,auc
+pqk,0.0,medsiglip-448-v2,0.9966
+pqk,0.0,rad-dino,0.9938
+pqk,0.1,medsiglip-448-v2,0.8974
+pqk,0.1,rad-dino,0.8933
+rbf,0.0,medsiglip-448-v2,0.9967
+rbf,0.0,rad-dino,0.9942
+rbf,0.1,medsiglip-448-v2,0.8943
+rbf,0.1,rad-dino,0.8762

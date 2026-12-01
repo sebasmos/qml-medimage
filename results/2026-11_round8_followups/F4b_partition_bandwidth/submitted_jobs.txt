@@ -1,0 +1,15 @@
+2026-11-14 14:00:29 smoke 29106504 nodecheck_p1 29106505
+2026-11-14 14:00:50 nodecheck_p1 resubmitted on mit_preemptable only 29106518 (29106505 cancelled by id: BadConstraints with two partitions)
+2026-11-14 14:10:17 smoke 29106504 requeued by id (8 minutes RUNNING on node4207 without a log file), node4207 excluded
+2026-11-14 14:12:57 smoke 29106504 stayed in COMPLETING after the requeue and was cancelled by id; new smoke 29107274, node4207 added to the excluded nodes of f4b_job.sbatch
+2026-11-14 14:16:36 foldpin 29107414 kernels 29107415 fits_p2 29107416 fits_p1  workers  agg 
+2026-11-14 14:17:23 production: foldpin 29107414 kernels 29107415; fit array 29107416 cancelled by id before start (submit limit of the account reached, fits_p1 array refused); fits as worker loops: fits_p2 :29107461:29107462:29107464:29107465:29107466:29107468:29107469:29107470:29107471:29107472 fits_p1 :29107473:29107474 workers 29107475 agg 29107476
+2026-11-14 14:20:32 second node of the other type against the stored p2 folds: foldchk2 29107645
+2026-11-14 15:00:49 fit loops 29107465 (node2300) and 29107469 (node2104) requeued by id: RUNNING 31 to 40 minutes without a log file; 29107464 (node4410, same pattern) was requeued by the scheduler; node4410, node2300, node2104 excluded for the three
+2026-11-14 15:10:14 fit loop 29107465 stayed in COMPLETING after the requeue, cancelled by id; replacement loop 29111458 (tasks I mod 10 = 3)
+2026-11-14 15:10:15 fit loop 29107469 stayed in COMPLETING after the requeue, cancelled by id; replacement loop 29111460 (tasks I mod 10 = 6)
+2026-11-14 15:28:05 fit loop 29111460 (node2416): 14 minutes RUNNING without a log file, requeued by id, stayed in COMPLETING, cancelled by id; replacement loop 29112541 (tasks I mod 10 = 6), node2416 excluded
+2026-11-14 16:33:49 scoring job 29107475 pending 35 minutes for a GPU (GPU limit of the account in use by other projects); request reduced to 16 CPUs and 64G by scontrol update
+2026-11-14 16:39:09 correction of the line above: that update was refused; scoring job 29107475 (reason QOSMaxCpuPerUserLimit) now reduced to 8 CPUs by scontrol update
+2026-11-14 17:46:25 scoring job 29107475 pending 100 minutes with free l40s on both partitions (reason None); cancelled by id together with its aggregation 29107476 and resubmitted smaller (8 CPUs, 48G, 2 h): workers 29122922 agg 29122923
+2026-11-15 06:19:11 aggregation repeated after Amendment 3 (control compared exactly, tables file): agg2 29184083

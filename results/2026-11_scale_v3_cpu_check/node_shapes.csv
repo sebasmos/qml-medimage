@@ -1,0 +1,104 @@
+shape_cpus/mem,family_in_the_survey,nodes_in_partitions
+120/2055006,cooperlake,14
+120/2055009,cooperlake,8
+120/2055021,cooperlake,4
+120/2055024,not surveyed,2
+128/1022949,not surveyed,1
+128/1023000,not surveyed,1
+128/1023177,not surveyed,1
+128/1031141,not surveyed,3
+128/1031394,not surveyed,1
+128/1538438,not surveyed,2
+128/2055020,cooperlake,7
+128/2055056,cooperlake,7
+128/507116,haswell,15
+128/507118,not surveyed,1
+128/764294,cooperlake,4
+128/764295,not surveyed,2
+152/2055145,not surveyed,2
+192/1031352,haswell,12
+192/1538451,not surveyed,1
+192/1538854,cooperlake,4
+192/1538935,not surveyed,1
+192/1538936,not surveyed,3
+192/377108,not surveyed,1
+192/377761,cooperlake,6
+192/377765,not surveyed,2
+192/378026,not surveyed,1
+192/378039,cooperlake,10
+192/764884,not surveyed,2
+224/2000000,not surveyed,12
+224/2055024,not surveyed,2
+240/2055009,not surveyed,3
+240/2055521,not surveyed,2
+256/1023294,not surveyed,1
+256/1031222,not surveyed,1
+256/1031349,not surveyed,2
+256/1538048,not surveyed,1
+256/1538948,not surveyed,1
+256/2000000,not surveyed,1
+256/2043257,not surveyed,1
+256/507116,haswell,4
+256/763904,cooperlake,4
+32/248837,not surveyed,8
+32/506935,not surveyed,2
+40/248000,skylakex,24
+40/506978,not surveyed,1
+40/506987,not surveyed,4
+40/764217,not surveyed,2
+48/1023129,not surveyed,10
+48/119600,haswell,13
+48/120000,haswell,26
+48/378065,cooperlake,5
+48/510000,haswell,16
+56/248982,not surveyed,3
+56/380000,not surveyed,4
+64/1022858,not surveyed,1
+64/1022859,cooperlake,46
+64/1022870,not surveyed,1
+64/1022965,not surveyed,2
+64/1023119,not surveyed,1
+64/1023121,cooperlake,5
+64/1023122,cooperlake,23
+64/1023123,not surveyed,1
+64/1023230,not surveyed,3
+64/1031050,not surveyed,1
+64/184302,not surveyed,1
+64/184304,haswell,7
+64/2055058,not surveyed,1
+64/2055159,not surveyed,1
+64/2055166,haswell,8
+64/247808,haswell,5
+64/248813,not surveyed,2
+64/248826,haswell,6
+64/249077,haswell,5
+64/249087,not surveyed,11
+64/249088,not surveyed,3
+64/249089,not surveyed,1
+64/249092,haswell,12
+64/377288,not surveyed,2
+64/377791,not surveyed,2
+64/377840,not surveyed,1
+64/378058,not surveyed,2
+64/378097,haswell,6
+64/378098,haswell,19
+64/378099,not surveyed,1
+64/378100,haswell,32
+64/385480,not surveyed,3
+64/386000,haswell,5
+64/507002,haswell,28
+64/507040,cooperlake,4
+64/507135,haswell,27
+64/765009,not surveyed,1
+64/772552,not surveyed,1
+80/1022265,not surveyed,1
+96/1023099,cooperlake,5
+96/1023129,not surveyed,1
+96/1538454,not surveyed,2
+96/1538990,cooperlake,4
+96/360338,not surveyed,1
+96/377765,cooperlake,47
+96/378030,cooperlake,20
+96/378031,cooperlake,29
+96/764837,not surveyed,1
+96/765102,not surveyed,2

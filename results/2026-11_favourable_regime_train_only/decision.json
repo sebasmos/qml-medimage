@@ -1,0 +1,34 @@
+{
+  "complete": true,
+  "units_present": 200,
+  "units_expected": 200,
+  "missing": [],
+  "T1_lead_holds_seeds_0_9": true,
+  "T1_cells": {
+    "medsiglip-448-v2/rbf_tuned": true,
+    "medsiglip-448-v2/lin_tuned": true,
+    "medsiglip-448-v2/bestpooled": true,
+    "rad-dino/rbf_tuned": true,
+    "rad-dino/lin_tuned": true,
+    "rad-dino/bestpooled": true
+  },
+  "same_check_seeds_10_19": true,
+  "seeds_10_19_cells": {
+    "medsiglip-448-v2/rbf_tuned": true,
+    "medsiglip-448-v2/lin_tuned": true,
+    "medsiglip-448-v2/bestpooled": true,
+    "rad-dino/rbf_tuned": true,
+    "rad-dino/lin_tuned": true,
+    "rad-dino/bestpooled": true
+  },
+  "T2_size_holds": true,
+  "ratio_to_transductive_lead_20_seeds": {
+    "medsiglip-448-v2": 1.0234219341843103,
+    "rad-dino": 1.0105114066578178
+  },
+  "floor": 0.5,
+  "outcome": "T1 and T2 hold",
+  "family_size_for_adjustment": 12,
+  "stored_contrasts_recomputed_rows": 18,
+  "stored_contrasts_largest_abs_difference": 1.1102230246251565e-16
+}

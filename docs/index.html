@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Validating Quantum Kernels on Medical Foundation Model Embeddings</title>
+<meta name="description" content="A map of where a quantum kernel SVM leads, matches or keeps pace with classical models on medical foundation model embeddings, and one rule that predicts it.">
+<meta property="og:title" content="Validating Quantum Kernels on Medical Foundation Model Embeddings">
+<meta property="og:description" content="Where a quantum kernel leads, where it matches, and one rule that predicts which, testable before any quantum run.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sebasmos.github.io/qml-medimage/">
+<meta property="og:site_name" content="MIT Critical Data">
+<meta property="og:image" content="https://sebasmos.github.io/qml-medimage/figures/og-image.jpg">
+<meta property="og:image:secure_url" content="https://sebasmos.github.io/qml-medimage/figures/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MIT Critical Data: Validating Quantum Kernels on Medical Foundation Model Embeddings">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Validating Quantum Kernels on Medical Foundation Model Embeddings">
+<meta name="twitter:description" content="Where a quantum kernel leads, where it matches classical models, and one rule that predicts which.">
+<meta name="twitter:image" content="https://sebasmos.github.io/qml-medimage/figures/og-image.jpg">
+<link rel="apple-touch-icon" href="figures/mit-critical-data-logo.png">
+<link rel="icon" href="figures/mit-critical-data-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fbfaf7; --surface:#ffffff; --ink:#1d2129; --muted:#5d6471; --line:#e4e1da;
+  --accent:#a31f34; --accent-soft:#f6e7ea; --q:#2b5fd9; --q-soft:#e8eefc; --c:#6b7280; --c-soft:#eef0f3;
+  --lead:#1f8a5b; --lead-soft:#e4f4ec; --tie:#2b5fd9; --tie-soft:#e8eefc; --edge:#b7791f; --edge-soft:#fbf1df;
+  --shadow:0 1px 2px rgba(20,20,30,.05),0 8px 24px rgba(20,20,30,.06);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#121417; --surface:#1a1d22; --ink:#e8e9ec; --muted:#a3a9b5; --line:#2b2f36;
+    --accent:#e2647a; --accent-soft:#3a1f26; --q:#7aa2ff; --q-soft:#1d2a47; --c:#9aa1ad; --c-soft:#262a31;
+    --lead:#4cc38a; --lead-soft:#183326; --tie:#7aa2ff; --tie-soft:#1d2a47; --edge:#e0a84a; --edge-soft:#3a2d16;
+    --shadow:none;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#121417; --surface:#1a1d22; --ink:#e8e9ec; --muted:#a3a9b5; --line:#2b2f36;
+  --accent:#e2647a; --accent-soft:#3a1f26; --q:#7aa2ff; --q-soft:#1d2a47; --c:#9aa1ad; --c-soft:#262a31;
+  --lead:#4cc38a; --lead-soft:#183326; --tie:#7aa2ff; --tie-soft:#1d2a47; --edge:#e0a84a; --edge-soft:#3a2d16;
+  --shadow:none;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--q);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:920px;margin:0 auto;padding:0 20px}
+header.hero{padding:56px 0 28px;text-align:center}
+.logo{width:72px;height:72px;border-radius:8px;display:block;margin:0 auto 18px}
+.kicker{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:600;margin:0 0 10px}
+h1{font-family:"Source Serif 4",Georgia,serif;font-weight:600;font-size:clamp(30px,5vw,46px);line-height:1.12;margin:0 auto 16px;max-width:760px;letter-spacing:-.01em}
+.lede{font-size:19px;color:var(--muted);max-width:660px;margin:0 auto 22px}
+.authors{font-size:14.5px;max-width:780px;margin:0 auto;color:var(--ink)}
+.authors a{color:var(--ink)}
+.authors sup{color:var(--muted);font-size:10px;margin-left:1px}
+details.affil{max-width:780px;margin:10px auto 0;font-size:12.5px;color:var(--muted)}
+details.affil summary{cursor:pointer;list-style:none;display:inline-block;padding:2px 10px;border:1px solid var(--line);border-radius:999px}
+details.affil summary::-webkit-details-marker{display:none}
+details.affil div{margin-top:10px;line-height:1.75;text-align:left}
+.buttons{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;background:var(--ink);color:var(--bg);font-weight:600;font-size:14.5px}
+.btn:hover{text-decoration:none;opacity:.9}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+nav.toc{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.toc .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:none}
+nav.toc a{white-space:nowrap;font-size:13.5px;color:var(--muted);padding:5px 12px;border-radius:999px}
+nav.toc a:hover,nav.toc a.on{background:var(--surface);color:var(--ink);text-decoration:none;box-shadow:var(--shadow)}
+section{padding:56px 0 8px}
+.step{font-size:12.5px;font-weight:700;color:var(--accent);letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}
+h2{font-family:"Source Serif 4",Georgia,serif;font-weight:600;font-size:clamp(24px,3.4vw,32px);line-height:1.2;margin:0 0 14px}
+p{margin:0 0 14px}
+.muted{color:var(--muted)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px;box-shadow:var(--shadow)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+@media (max-width:760px){.grid3,.grid2{grid-template-columns:1fr}}
+.pill{display:inline-block;font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px}
+.stat{font-family:"Source Serif 4",Georgia,serif;font-size:34px;font-weight:600;line-height:1.1;margin:6px 0 4px}
+.stat small{font-family:Inter,sans-serif;font-size:14px;font-weight:500;color:var(--muted)}
+.proto li{margin-bottom:8px}
+.datasets{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.datasets span{font-size:13px;padding:5px 11px;border-radius:999px;background:var(--c-soft);color:var(--ink)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 14px}
+.tab{cursor:pointer;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:600 14px Inter,sans-serif;padding:10px 16px;border-radius:12px;display:flex;align-items:center;gap:8px}
+.tab .dot{width:10px;height:10px;border-radius:50%}
+.tab[aria-selected="true"]{border-color:transparent;box-shadow:0 0 0 2px var(--ink) inset}
+.panel{display:none}
+.panel.on{display:block;animation:fade .25s ease}
+@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+.panel .cols{display:grid;grid-template-columns:1.05fr 1fr;gap:20px;align-items:start}
+@media (max-width:760px){.panel .cols{grid-template-columns:1fr}}
+figure{margin:0}
+figure img{width:100%;height:auto;border-radius:10px;border:1px solid var(--line);background:#fff}
+figcaption{font-size:13px;color:var(--muted);margin-top:8px}
+.rule{border-left:4px solid var(--accent);background:var(--accent-soft);padding:18px 20px;border-radius:0 12px 12px 0;font-size:17.5px}
+.decider{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}
+@media (max-width:760px){.decider{grid-template-columns:1fr}}
+.q{font-weight:600;margin-bottom:8px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.seg button{border:0;background:var(--surface);color:var(--ink);font:600 13.5px Inter,sans-serif;padding:8px 14px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.verdict{margin-top:16px;padding:16px 18px;border-radius:12px;font-weight:500;transition:background .2s}
+.check{counter-reset:c;list-style:none;padding:0;margin:0}
+.check li{counter-increment:c;position:relative;padding:14px 16px 14px 54px;border:1px solid var(--line);border-radius:12px;background:var(--surface);margin-bottom:10px}
+.check li::before{content:counter(c);position:absolute;left:16px;top:13px;width:26px;height:26px;border-radius:50%;background:var(--ink);color:var(--bg);font-weight:700;font-size:13px;display:grid;place-items:center}
+.next .card h3{margin:6px 0 8px;font-size:17px}
+.next .ico{font-size:22px}
+pre{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;overflow:auto;font-size:12.5px;line-height:1.5}
+.copy{float:right;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:8px;padding:5px 10px;font:600 12.5px Inter,sans-serif;cursor:pointer}
+footer{padding:40px 0 56px;text-align:center;color:var(--muted);font-size:13.5px}
+footer img{width:44px;height:44px;border-radius:6px;vertical-align:middle;margin-right:8px}
+.theme{position:fixed;right:14px;bottom:14px;z-index:9;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;width:40px;height:40px;cursor:pointer;font-size:16px;box-shadow:var(--shadow)}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <img class="logo" src="figures/mit-critical-data-logo.png" alt="MIT Critical Data">
+    <p class="kicker">Quantum machine learning for medical imaging</p>
+    <h1>Validating Quantum Kernels on Medical Foundation Model Embeddings</h1>
+    <p class="lede">A map of where a quantum kernel leads, where it matches classical models, and one rule, testable before any quantum run, that tells you which to expect.</p>
+    <div class="authors">
+      <a href="https://orcid.org/0000-0003-0579-6178">Sebastian Cajas Ord&oacute;&ntilde;ez</a><sup>1</sup>,
+      <a href="https://orcid.org/0000-0002-5250-4636">Felipe Ocampo Osorio</a><sup>1</sup>,
+      <a href="https://orcid.org/0000-0002-8968-591X">Dax Enshan Koh</a><sup>2,3,4</sup>,
+      <a href="https://orcid.org/0009-0005-0479-7437">Rafi Al Attrach</a><sup>1</sup>,
+      <a href="https://orcid.org/0000-0002-9651-7156">Aldo Marzullo</a><sup>5</sup>,
+      <a href="https://orcid.org/0000-0002-7881-8246">Ariel Guerra-Adames</a><sup>6,7,*</sup>,
+      <a href="https://orcid.org/0000-0003-1406-3064">J. Alejandro Andrade</a><sup>8</sup>,
+      <a href="https://orcid.org/0000-0001-7563-0961">Siong Thye Goh</a><sup>9,10</sup>,
+      <a href="https://orcid.org/0009-0004-7481-0185">Chi-Yu Chen</a><sup>11</sup>,
+      <a href="https://orcid.org/0000-0002-4386-957X">Rahul Gorijavolu</a><sup>1,12,13,14</sup>,
+      <a href="https://orcid.org/0009-0006-8132-2686">Xue Yang</a><sup>2,10,15,16</sup>,
+      <a href="https://orcid.org/0000-0002-2855-0798">Noah Dane Hebdon</a><sup>2</sup>,
+      <a href="https://orcid.org/0000-0001-6712-6626">Leo Anthony Celi</a><sup>1,17,18</sup>
+    </div>
+    <details class="affil">
+      <summary>Affiliations</summary>
+      <div>
+        <sup>1</sup>MIT Critical Data, Massachusetts Institute of Technology, USA &middot;
+        <sup>2</sup>Quantum Innovation Centre (Q.InC), A*STAR, Singapore &middot;
+        <sup>3</sup>Singapore Institute of Technology &middot;
+        <sup>4</sup>Singapore University of Technology and Design &middot;
+        <sup>5</sup>Politecnico di Milano, Italy &middot;
+        <sup>6</sup>Bordeaux Population Health, Inserm U1219, Universit&eacute; de Bordeaux, France &middot;
+        <sup>7</sup>Inria Bordeaux, France &middot;
+        <sup>8</sup>Universidad del Cauca, Colombia &middot;
+        <sup>9</sup>Singapore Management University &middot;
+        <sup>10</sup>IAIC, A*STAR, Singapore &middot;
+        <sup>11</sup>National Taiwan University Hospital &middot;
+        <sup>12</sup>School of Medicine, Johns Hopkins University, USA &middot;
+        <sup>13</sup>Biomedical Engineering, Johns Hopkins University, USA &middot;
+        <sup>14</sup>ARGOS Research Group, Baltimore, USA &middot;
+        <sup>15</sup>Shanghai Maritime University, China &middot;
+        <sup>16</sup>Research Center of Intelligent Information Processing and Quantum Intelligent Computing, Shanghai, China &middot;
+        <sup>17</sup>Laboratory for Computational Physiology, MIT, USA &middot;
+        <sup>18</sup>Beth Israel Deaconess Medical Center, Boston, USA
+        <br><sup>*</sup>Corresponding author
+      </div>
+    </details>
+    <div class="buttons">
+      <a class="btn" href="https://arxiv.org/abs/2604.24597">Read the paper (arXiv)</a>
+      <a class="btn ghost" href="https://github.com/sebasmos/qml-medimage">Code</a>
+      <a class="btn ghost" href="https://huggingface.co/datasets/MITCriticalData/qml-mimic-cxr-embeddings">Embeddings dataset</a>
+    </div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Sections">
+  <div class="wrap">
+    <a href="#question">1. The question</a>
+    <a href="#test">2. A fair test</a>
+    <a href="#map">3. The map</a>
+    <a href="#why">4. Why</a>
+    <a href="#rule">5. One rule</a>
+    <a href="#checklist">6. Checklist</a>
+    <a href="#next">7. Where next</a>
+    <a href="#cite">Cite</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<section id="question">
+  <div class="step">Step 1</div>
+  <h2>Can a quantum kernel read a chest X-ray embedding better?</h2>
+  <p>Medical foundation models turn each image into a vector of numbers, an <em>embedding</em>. A support vector machine (SVM) then learns a label from those vectors, and its kernel decides what "similar" means. A <strong>quantum kernel</strong> measures similarity by loading two embeddings into a quantum circuit and comparing the states.</p>
+  <p>That raises a practical question for anyone building clinical AI: <strong>when does the quantum kernel help, and when is a well-tuned classical kernel just as good?</strong> We answer it in simulation, with the same embeddings, labels and care given to both sides.</p>
+</section>
+
+<section id="test">
+  <div class="step">Step 2</div>
+  <h2>A fair test: same data, same care, both sides</h2>
+  <div class="grid2">
+    <div class="card">
+      <strong>The matched protocol</strong>
+      <ul class="proto">
+        <li>Both models see the <strong>same features</strong> (principal components, one per qubit) and the same splits and seeds.</li>
+        <li>Both get <strong>class weights</strong> and a <strong>tuned</strong> hyperparameter grid.</li>
+        <li>Kernels are <strong>scaled the same way</strong> for training and test.</li>
+        <li>A tie is claimed only with an <strong>equivalence test</strong> and a margin fixed beforehand; leads survive <strong>Holm correction</strong>.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <strong>Where we looked</strong>
+      <p class="muted" style="margin-top:6px">Three medical encoders and a wide set of labels and datasets, all in simulation.</p>
+      <div class="datasets">
+        <span>MIMIC-CXR</span><span>MedSigLIP</span><span>RAD-DINO</span><span>ViT-B/32</span>
+        <span>Insurance type</span><span>Six findings</span><span>CheXpert</span><span>MIMIC-IV-ECHO</span>
+        <span>10 OpenML datasets</span><span>MNIST</span><span>Fashion-MNIST</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="map">
+  <div class="step">Step 3</div>
+  <h2>The map: where the quantum kernel stands</h2>
+  <p>Pick a region of the map. Differences are in percentage points (pp).</p>
+  <div class="tabs" role="tablist">
+    <button class="tab" role="tab" aria-selected="true" data-p="lead"><span class="dot" style="background:var(--lead)"></span>Where it leads</button>
+    <button class="tab" role="tab" aria-selected="false" data-p="tie"><span class="dot" style="background:var(--tie)"></span>Where it matches</button>
+    <button class="tab" role="tab" aria-selected="false" data-p="edge"><span class="dot" style="background:var(--edge)"></span>Where classical keeps an edge</button>
+  </div>
+
+  <div class="panel on" id="p-lead">
+    <div class="cols">
+      <div>
+        <span class="pill" style="background:var(--lead-soft);color:var(--lead)">Leads</span>
+        <p style="margin-top:10px"><strong>When the label follows the kernel's own geometry.</strong> On labels engineered from that geometry, a two-repetition feature map beats the best tuned classical model.</p>
+        <div class="grid2">
+          <div class="card"><div class="stat">+2.1 <small>pp</small></div><div class="muted">accuracy, MedSigLIP</div></div>
+          <div class="card"><div class="stat">+1.2 <small>pp</small></div><div class="muted">accuracy, RAD-DINO</div></div>
+        </div>
+        <p style="margin-top:14px"><strong>And with very little data.</strong> On real labels, two settings with only 100 and 200 training rows led comparators on reduced features, by <strong>4.4</strong> and <strong>2.2</strong> F1 points, and the leads replicated on new patients of the same cohort.</p>
+      </div>
+      <figure><img src="figures/fig_favourable.png" alt="Leads of the quantum kernel on engineered labels across qubit counts" loading="lazy"><figcaption>The two-repetition map on labels built from its own kernel geometry.</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="panel" id="p-tie">
+    <div class="cols">
+      <div>
+        <span class="pill" style="background:var(--tie-soft);color:var(--tie)">Matches</span>
+        <p style="margin-top:10px"><strong>On the same features, it performs like a class-weighted SVM.</strong> We detect no difference from class-weighted linear and radial basis function (RBF) SVMs.</p>
+        <div class="grid2">
+          <div class="card"><div class="stat">&le; 1.2 <small>F1 pts</small></div><div class="muted">every interval against class-weighted SVMs</div></div>
+          <div class="card"><div class="stat">0.5 <small>AUC pts</small></div><div class="muted">equivalence margin met against a tuned RBF SVM with the most training rows</div></div>
+        </div>
+        <p style="margin-top:14px">At scale, a simple Gaussian kernel reproduces the quantum kernel's results in <strong>all 33</strong> scale settings.</p>
+      </div>
+      <figure><img src="figures/fig_overview.png" alt="Overview of quantum against classical results" loading="lazy"><figcaption>The matched comparison at a glance.</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="panel" id="p-edge">
+    <div class="cols">
+      <div>
+        <span class="pill" style="background:var(--edge-soft);color:var(--edge)">Classical edge</span>
+        <p style="margin-top:10px"><strong>When the classical model reads the full embedding.</strong> Tuned classical models on all features stay <strong>3.7 to 4.1</strong> F1 points ahead of the quantum kernel on a few principal components.</p>
+        <p><strong>Compression explains it.</strong> Given the full embedding, the quantum kernel reaches the same AUC, within the pre-specified margin. The gap is about how many features each side reads, not about quantum against classical.</p>
+      </div>
+      <figure><img src="figures/fig_scale_gap.png" alt="Gap between quantum kernel and classical models as qubits grow" loading="lazy"><figcaption>The quantum kernel against tuned classical models as the number of qubits grows.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="why">
+  <div class="step">Step 4</div>
+  <h2>Why: this quantum kernel is close to a Gaussian</h2>
+  <div class="grid3">
+    <div class="card">
+      <span class="pill" style="background:var(--q-soft);color:var(--q)">Proposition 1</span>
+      <p style="margin-top:10px">The circuit studied here is easy to simulate (a matrix product state of bond dimension 2). For small angles its kernel is <strong>nearly Gaussian</strong>, so it behaves much like a classical RBF kernel. Parity is the expected outcome.</p>
+    </div>
+    <div class="card">
+      <span class="pill" style="background:var(--q-soft);color:var(--q)">Scaling</span>
+      <p style="margin-top:10px">Between <strong>48 and 96 qubits</strong> the kernel concentrates: all entries drift toward the same value. A bandwidth that shrinks with qubit count prevents it, and keeps the kernel near-Gaussian.</p>
+    </div>
+    <div class="card">
+      <span class="pill" style="background:var(--q-soft);color:var(--q)">Shots</span>
+      <p style="margin-top:10px">Estimating each kernel entry with <strong>4,096 shots</strong> keeps the mean F1 within <strong>2 points</strong> of the exact kernel at every size tested, and under simulated noise up to 8 qubits.</p>
+    </div>
+  </div>
+  <figure style="margin-top:18px"><img src="figures/fig_finite_shot.png" alt="F1 against number of shots per kernel entry" loading="lazy"><figcaption>F1 with a finite number of shots per kernel entry, against the exact kernel.</figcaption></figure>
+</section>
+
+<section id="rule">
+  <div class="step">Step 5</div>
+  <h2>One rule you can check before any quantum run</h2>
+  <div class="rule">A quantum kernel can lead only where the <strong>label follows its geometry</strong> and that geometry <strong>differs from a classical kernel's</strong>.</div>
+  <p style="margin-top:14px" class="muted">Both conditions are measurable on a laptop: the geometric difference between the quantum and RBF kernels, and how well the label aligns with each. Try it:</p>
+  <div class="card">
+    <div class="decider">
+      <div>
+        <div class="q">Does the label follow the quantum kernel's geometry?</div>
+        <div class="seg" data-k="align"><button aria-pressed="false" data-v="1">Yes</button><button aria-pressed="true" data-v="0">No</button></div>
+      </div>
+      <div>
+        <div class="q">Does that geometry differ from an RBF kernel's?</div>
+        <div class="seg" data-k="diff"><button aria-pressed="false" data-v="1">Yes</button><button aria-pressed="true" data-v="0">No</button></div>
+      </div>
+    </div>
+    <div class="verdict" id="verdict"></div>
+  </div>
+</section>
+
+<section id="checklist">
+  <div class="step">Step 6</div>
+  <h2>A checklist for quantum kernel benchmarks</h2>
+  <ol class="check">
+    <li><strong>Same scale for every kernel.</strong> Fit and score each kernel on the same scale, and confirm the training score is not degenerate.</li>
+    <li><strong>Same care for the classical side.</strong> Give it the class weights and tuning of the quantum side, plus a tuned nonlinear kernel on the same features and a tuned model on the full input.</li>
+    <li><strong>Test ties properly.</strong> Use an equivalence test with a margin stated in advance.</li>
+    <li><strong>Watch the grid edges.</strong> Report where each selected hyperparameter sits, and widen a grid whose edge is chosen.</li>
+    <li><strong>Check concentration first.</strong> Inspect the kernel for concentration before scaling up the qubit count.</li>
+  </ol>
+</section>
+
+<section id="next" class="next">
+  <div class="step">Step 7</div>
+  <h2>Where to look next</h2>
+  <div class="grid3">
+    <div class="card"><div class="ico">&#x1F9ED;</div><h3>Supervised features</h3><p class="muted">The variant that placed a quantum kernel above a tuned RBF kernel on the insurance label. Learned, task-aware inputs may move the geometry where the rule says a lead is possible.</p></div>
+    <div class="card"><div class="ico">&#x1F4C8;</div><h3>Bandwidth beyond 28 qubits</h3><p class="muted">A bandwidth designed for the two-repetition map at larger sizes, to keep growing its lead on labels aligned with its geometry.</p></div>
+    <div class="card"><div class="ico">&#x1FA7A;</div><h3>Small data and rare conditions</h3><p class="muted">The regime where leads on real labels replicated on new patients, and where clinical data are scarcest.</p></div>
+    <div class="card"><div class="ico">&#x1F9EA;</div><h3>Richer circuit families</h3><p class="muted">Circuits whose kernels sit further from a Gaussian, screened with the geometric difference before any expensive run.</p></div>
+    <div class="card"><div class="ico">&#x269B;&#xFE0F;</div><h3>Real quantum hardware</h3><p class="muted">With the shot budget known, the next step is measuring these kernels on devices with realistic noise.</p></div>
+    <div class="card"><div class="ico">&#x1F4CA;</div><h3>More clinical labels</h3><p class="muted">The open question: a clinical label on which a quantum kernel leads the best classical model. The released embeddings and code make the search reproducible.</p></div>
+  </div>
+</section>
+
+<section id="cite">
+  <div class="step">Use it</div>
+  <h2>Data, code and citation</h2>
+  <p>The embeddings are in a gated <a href="https://huggingface.co/datasets/MITCriticalData/qml-mimic-cxr-embeddings">Hugging Face dataset</a> for PhysioNet-credentialed users. All code and results, with a step-by-step guide to reproduce every table and figure, are on <a href="https://github.com/sebasmos/qml-medimage">GitHub</a>.</p>
+  <button class="copy" id="copy">Copy</button>
+<pre id="bib">@misc{cajasordonez2026validating,
+  title         = {Validating Quantum Kernels on Medical Foundation Model Embeddings},
+  author        = {Cajas Ord{\'o}{\~n}ez, Sebasti{\'a}n and Ocampo Osorio, Felipe and Koh, Dax Enshan and Al Attrach, Rafi and Marzullo, Aldo and Guerra-Adames, Ariel and Andrade, J. Alejandro and Goh, Siong Thye and Chen, Chi-Yu and Gorijavolu, Rahul and Yang, Xue and Hebdon, Noah Dane and Celi, Leo Anthony},
+  year          = {2026},
+  eprint        = {2604.24597},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2604.24597}
+}</pre>
+</section>
+
+</main>
+
+<footer>
+  <img src="figures/mit-critical-data-logo.png" alt="">MIT Critical Data &middot; <a href="https://github.com/sebasmos/qml-medimage">Code</a> &middot; <a href="https://arxiv.org/abs/2604.24597">Paper</a>
+</footer>
+
+<button class="theme" id="theme" aria-label="Toggle dark mode">&#x25D0;</button>
+
+<script>
+(function(){
+  // map tabs
+  var tabs=document.querySelectorAll('.tab');
+  tabs.forEach(function(t){t.addEventListener('click',function(){
+    tabs.forEach(function(x){x.setAttribute('aria-selected','false')});
+    t.setAttribute('aria-selected','true');
+    document.querySelectorAll('.panel').forEach(function(p){p.classList.remove('on')});
+    document.getElementById('p-'+t.dataset.p).classList.add('on');
+  })});
+  // rule decider
+  var st={align:0,diff:0};
+  var V=document.getElementById('verdict');
+  function render(){
+    var s,bg,fg;
+    if(st.align&&st.diff){s='A lead is possible. Now compare against a tuned classical model on the full embedding to confirm it.';bg='var(--lead-soft)';fg='var(--lead)'}
+    else if(st.align&&!st.diff){s='Expect parity: the quantum kernel sees the data like an RBF kernel would, so a tuned classical kernel will match it.';bg='var(--tie-soft)';fg='var(--tie)'}
+    else if(!st.align&&st.diff){s='Expect no lead: the geometry is different, but the label does not follow it.';bg='var(--edge-soft)';fg='var(--edge)'}
+    else{s='Expect parity or a classical edge. This is the situation of the clinical labels we tested.';bg='var(--c-soft)';fg='var(--ink)'}
+    V.textContent=s;V.style.background=bg;V.style.color=fg;
+  }
+  document.querySelectorAll('.seg').forEach(function(g){
+    g.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){
+      g.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed','false')});
+      b.setAttribute('aria-pressed','true');st[g.dataset.k]=+b.dataset.v;render();
+    })});
+  });
+  render();
+  // copy bibtex
+  document.getElementById('copy').addEventListener('click',function(){
+    var b=this;try{navigator.clipboard.writeText(document.getElementById('bib').textContent).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1500)})}catch(e){}
+  });
+  // theme toggle
+  var root=document.documentElement;
+  try{var saved=localStorage.getItem('qml-theme');if(saved)root.setAttribute('data-theme',saved)}catch(e){}
+  document.getElementById('theme').addEventListener('click',function(){
+    var cur=root.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+    var nx=cur==='dark'?'light':'dark';root.setAttribute('data-theme',nx);try{localStorage.setItem('qml-theme',nx)}catch(e){}
+  });
+  // active section in nav
+  var links=document.querySelectorAll('nav.toc a');
+  var obs=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(l){l.classList.toggle('on',l.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-40% 0px -55% 0px'});
+  document.querySelectorAll('main section').forEach(function(s){obs.observe(s)});
+})();
+</script>
+</body>
+</html>

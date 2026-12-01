@@ -1,0 +1,14 @@
+2026-11-25T14:05:03-05:00 QFDP_smoke 30495789 mit_quicktest 16cpu commit=556ddde5 --smoke
+2026-11-25T14:08:14-05:00 QFDP_smoke 30496007 mit_quicktest 16cpu commit=556ddde5+smoke_tol --smoke
+2026-11-25T14:08:14-05:00 QFDP_csmk 30496008 mit_quicktest 16cpu commit=556ddde5 --smoke
+2026-11-25T14:11:25-05:00 QFDP_smoke 30496279 mit_quicktest 16cpu commit=c33a7e7a+cloudpickle_fix --smoke
+2026-11-25T14:11:25-05:00 QFDP_csmk 30496280 mit_quicktest 16cpu commit=c33a7e7a+cloudpickle_fix --smoke
+2026-11-25T14:35:41-05:00 QFDP_t2a 30499229 mit_normal,mit_preemptable 16cpu array=0-11 commit=f7f6607d
+2026-11-25T14:35:42-05:00 QFDP_t2a 30499261 mit_normal 16cpu array=12-71 commit=f7f6607d
+2026-11-25T14:35:42-05:00 QFDP_t2b 30499262 mit_normal 16cpu array=0-59 commit=f7f6607d
+2026-11-25T14:49:50-05:00 QFDP_s20sm 30501454 mit_quicktest 16cpu commit=68825f60 --smoke
+2026-11-25T14:58:03-05:00 QFDP_s20 30502350 mit_normal 16cpu array=0-49 commit=68825f60
+2026-11-25T21:37:31Z 30513076 fdp_s20_array.sbatch array=0-49 part=mit_normal,mit_preemptable commit=e0815dcb (resubmit after 30502350 pickling fix)
+2026-11-26T00:02:28Z 30532454 fdp_s20_array.sbatch array=19,24,44 part=mit_normal,mit_preemptable commit=e0815dcb (retry after brief pool inode quota spike)
+2026-11-26T01:26:55Z 30542988 fdp_s20_array.sbatch array=5 part=mit_normal,mit_preemptable commit=e0815dcb (retry after silent node2020 on 30513076_5)
+2026-11-26T02:24:42Z 30550406 fdp_agg.sbatch part=mit_quicktest commit=e0815dcb

@@ -1,0 +1,46 @@
+representation,target,model,auc_inner_folds,auc_validation,config,n_grid,C_on_grid_edge,kernel_parameter_on_grid_edge,share_of_fits_at_iteration_cap
+all,hf_sub,lin_pooled_1024,0.795413,0.762993,0.01,6,0,,
+all,hf_sub,lin_pooled_3,0.636166,0.686883,0.0001,6,1,,
+all,hf_sub,gbdt_pooled_pca64,0.740386,0.726727,"(0.03, 7)",4,1,,
+all,hf_sub,mlp_pooled_pca64,0.747574,0.701645,"((64,), 1.0)",6,0,,
+all,hf_sub,set_stats_logreg,0.752373,0.724424,0.001,6,0,,
+all,hf_sub,set_stats_gbdt,0.731714,0.717845,"(0.03, 15)",4,0,,
+all,hf_sub,set_mean_embedding_rff,0.741438,0.695107,0.01,6,0,,
+all,hf_sub,pseudo_view_concat_logreg,0.71699,0.715049,0.1,6,0,,
+all,hf_sub,pseudo_view_concat_gbdt,0.672728,0.685485,"(0.03, 7)",4,1,,
+u4,hf_sub,quantum_covariant,0.624279,0.649794,s=0.3; alpha=0.8; C=10,36,0,1,0.0
+u4,hf_sub,quantum_no_coupling,0.615283,0.642558,s=0.3; C=10,18,0,1,0.0
+u4,hf_sub,classical_group_averaged_rbf,0.631318,0.619079,gamma=0.03; C=100,36,0,0,0.0
+pv4,hf_sub,quantum_covariant,0.619715,0.64301,s=0.3; alpha=0.3; C=0.1,36,0,1,0.0
+pv4,hf_sub,quantum_no_coupling,0.621858,0.648725,s=0.3; C=0.01,18,1,1,0.0
+pv4,hf_sub,classical_group_averaged_rbf,0.630164,0.620271,gamma=0.003; C=10,36,0,1,0.0
+all,af,lin_pooled_1024,0.807504,0.799031,0.1,6,0,,
+all,af,lin_pooled_3,0.549676,0.523353,0.001,6,0,,
+all,af,gbdt_pooled_pca64,0.742625,0.748063,"(0.03, 7)",4,1,,
+all,af,mlp_pooled_pca64,0.752697,0.762637,"((64,), 1.0)",6,0,,
+all,af,set_stats_logreg,0.769065,0.759036,0.01,6,0,,
+all,af,set_stats_gbdt,0.737665,0.740317,"(0.1, 15)",4,1,,
+all,af,set_mean_embedding_rff,0.74746,0.729252,0.001,6,0,,
+all,af,pseudo_view_concat_logreg,0.713395,0.706013,1.0,6,0,,
+all,af,pseudo_view_concat_gbdt,0.66024,0.636535,"(0.03, 7)",4,1,,
+u4,af,quantum_covariant,0.574361,0.567075,s=0.3; alpha=0.8; C=100,36,0,1,0.0
+u4,af,quantum_no_coupling,0.597444,0.569991,s=0.6; C=1,18,0,0,0.0
+u4,af,classical_group_averaged_rbf,0.574013,0.554799,gamma=0.01; C=1000,36,1,0,0.0
+pv4,af,quantum_covariant,0.580762,0.565629,s=0.3; alpha=0.8; C=0.01,36,1,1,0.0
+pv4,af,quantum_no_coupling,0.580612,0.556829,s=0.3; C=0.01,18,1,1,0.0
+pv4,af,classical_group_averaged_rbf,0.583439,0.569356,gamma=0.1; C=0.01,36,1,0,0.0
+all,hf_any,lin_pooled_1024,0.789535,0.801444,0.1,6,0,,
+all,hf_any,lin_pooled_3,0.545105,0.532317,0.0001,6,1,,
+all,hf_any,gbdt_pooled_pca64,0.726664,0.711528,"(0.1, 7)",4,0,,
+all,hf_any,mlp_pooled_pca64,0.721923,0.711216,"((64,), 1.0)",6,0,,
+all,hf_any,set_stats_logreg,0.742987,0.732112,0.001,6,0,,
+all,hf_any,set_stats_gbdt,0.714317,0.696242,"(0.03, 15)",4,0,,
+all,hf_any,set_mean_embedding_rff,0.75623,0.73127,0.001,6,0,,
+all,hf_any,pseudo_view_concat_logreg,0.699352,0.701142,1.0,6,0,,
+all,hf_any,pseudo_view_concat_gbdt,0.647421,0.654131,"(0.1, 7)",4,0,,
+u4,hf_any,quantum_covariant,0.529412,0.556742,s=0.3; alpha=0.3; C=0.1,36,0,1,0.0
+u4,hf_any,quantum_no_coupling,0.549373,0.546154,s=1.2; C=100,18,0,1,0.0
+u4,hf_any,classical_group_averaged_rbf,0.559594,0.587003,gamma=0.03; C=1000,36,1,0,0.0
+pv4,hf_any,quantum_covariant,0.562112,0.524931,s=0.6; alpha=0.8; C=0.1,36,0,0,0.0
+pv4,hf_any,quantum_no_coupling,0.559942,0.522462,s=0.3; C=0.01,18,1,1,0.0
+pv4,hf_any,classical_group_averaged_rbf,0.563429,0.531928,gamma=0.3; C=0.01,36,1,0,0.0

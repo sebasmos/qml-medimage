@@ -1,0 +1,3 @@
+arm_tag,hosts,cpu_models,n_tasks_checked,n_tasks_exact_fold_match,n_tasks_fold_differing,total_row_fold_assignments_checked,total_diff_rows_train,total_diff_rows_val,total_diff_rows,max_share_rows_in_another_fold,fold_exact_equality_verified
+amd_epyc_zen4,node1620;node1629;node1631;node1911;node2511,AMD EPYC 9474F 48-Core Processor;AMD EPYC 9654 96-Core Processor,80,80,0,636216,0,0,0,0.0,True
+intel_xeon_gen4_5,node2703;node2902;node3004;node3005;node3201,INTEL(R) XEON(R) PLATINUM 8562Y+;INTEL(R) XEON(R) PLATINUM 8568Y+;INTEL(R) XEON(R) PLATINUM 8580;Intel(R) Xeon(R) Platinum 8462Y+,80,80,0,636216,0,0,0,0.0,True

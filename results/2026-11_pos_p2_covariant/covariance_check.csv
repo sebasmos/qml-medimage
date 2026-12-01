@@ -1,0 +1,3 @@
+circuit,max_abs_change_of_twirled_kernel_under_permutations,max_deviation_from_covariance,max_abs_change_of_untwirled_fidelity_under_one_swap
+with couplings,5.886125056114855e-09,3.5762786865234375e-07,0.07334092831039557
+without couplings,1.421274037072262e-07,4.172325134277344e-07,0.10899207184972237

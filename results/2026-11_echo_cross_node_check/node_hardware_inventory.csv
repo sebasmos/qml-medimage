@@ -1,0 +1,12 @@
+arm_tag,host,cpu_model,vendor_id,cpu_family,model,stepping,sockets,cores_per_socket,threads_per_core,cpus_total,l3_cache,avx512f,avx2,gpu,backend,n_tasks_run
+S9_rerun_baseline,node3800,Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz,GenuineIntel,6,85,7,2,20,2,40,27.5 MiB,True,True,NVIDIA RTX A6000,cuda:NVIDIA RTX A6000,80
+amd_epyc_zen4,node1620,AMD EPYC 9654 96-Core Processor,AuthenticAMD,25,17,1,2,96,2,384,32768K,True,True,none (CPU-only),cpu:openmp_fp64,7
+amd_epyc_zen4,node1629,AMD EPYC 9474F 48-Core Processor,AuthenticAMD,25,17,1,2,48,2,192,32768K,True,True,none (CPU-only),cpu:openmp_fp64,9
+amd_epyc_zen4,node1631,AMD EPYC 9474F 48-Core Processor,AuthenticAMD,25,17,1,2,48,2,192,32768K,True,True,none (CPU-only),cpu:openmp_fp64,30
+amd_epyc_zen4,node1911,AMD EPYC 9654 96-Core Processor,AuthenticAMD,25,17,1,2,96,1,192,32768K,True,True,none (CPU-only),cpu:openmp_fp64,29
+amd_epyc_zen4,node2511,AMD EPYC 9474F 48-Core Processor,AuthenticAMD,25,17,1,2,48,2,192,32768K,True,True,none (CPU-only),cpu:openmp_fp64,5
+intel_xeon_gen4_5,node2703,Intel(R) Xeon(R) Platinum 8462Y+,GenuineIntel,6,143,8,2,32,2,128,61440K,True,True,none (CPU-only),cpu:openmp_fp64,20
+intel_xeon_gen4_5,node2902,INTEL(R) XEON(R) PLATINUM 8568Y+,GenuineIntel,6,207,2,2,48,2,192,307200K,True,True,none (CPU-only),cpu:openmp_fp64,17
+intel_xeon_gen4_5,node3004,INTEL(R) XEON(R) PLATINUM 8562Y+,GenuineIntel,6,207,2,2,32,2,128,61440K,True,True,none (CPU-only),cpu:openmp_fp64,5
+intel_xeon_gen4_5,node3005,INTEL(R) XEON(R) PLATINUM 8562Y+,GenuineIntel,6,207,2,2,32,2,128,61440K,True,True,none (CPU-only),cpu:openmp_fp64,22
+intel_xeon_gen4_5,node3201,INTEL(R) XEON(R) PLATINUM 8580,GenuineIntel,6,207,2,2,60,2,240,307200K,True,True,none (CPU-only),cpu:openmp_fp64,16

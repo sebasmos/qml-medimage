@@ -1,0 +1,13 @@
+6159882269630d367a42d9f2ff7022f0  jobs_submitted.txt
+6df45e424d0b8b9f0fae6e0b7f8bed6e  fto_run.py
+720bfa4649506364d38176902d77b3f5  fto_aggregate.py
+3107b77e5452efd353b582eb83456686  fto_array.sbatch
+b35e05618985d8f8fd3e2ad8f1ac8923  fto_unit.sbatch
+df2db17f0e6810d0d5f67ab11c79c227  fto_agg.sbatch
+fed1831cab5799a1e7855d3df1e25665  per_seed.csv
+7bce9271a9afa79cccb0500ed9b01526  contrasts.csv
+4975d042343770bf1ad562e74d6b02a8  variant_comparison.csv
+5b45211b991d740913b29abba0c134cf  by_q.csv
+25f08fc00b00a40578fa020204f1a7ef  units.csv
+9a8a3d38e198e1808687c29bfadcb9e5  decision.json
+e29354658f6fdc689784241cc83748ba  parts_checksums.md5

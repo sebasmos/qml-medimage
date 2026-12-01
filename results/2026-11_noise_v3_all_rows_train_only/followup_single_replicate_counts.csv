@@ -1,0 +1,9 @@
+metric,contrast,level,n_cells,label_counted,cells_with_label_mean_of_20,cells_with_label_single_replicate_min,cells_with_label_single_replicate_median,cells_with_label_single_replicate_max,cells_with_label_single_replicate_counts,cells_behind_exact_kernel_vs_rbf
+test_f1,q_minus_rbfcv,noiseless,2,behind,0,0,0.0,0,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0,0
+test_f1,q_minus_noiseless,noiseless,2,degraded,0,0,0.0,0,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0,0
+test_f1,q_minus_rbfcv,base,2,behind,0,0,0.0,0,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0,0
+test_f1,q_minus_noiseless,base,2,degraded,0,0,0.0,0,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0,0
+test_auc,q_minus_rbfcv,noiseless,2,behind,1,0,1.0,2,0 0 1 1 1 1 0 1 1 1 2 1 0 1 1 1 0 1 1 1,0
+test_auc,q_minus_noiseless,noiseless,2,degraded,0,0,0.0,0,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0,0
+test_auc,q_minus_rbfcv,base,2,behind,1,0,0.0,1,0 0 0 1 0 0 0 0 0 1 0 0 1 1 1 1 1 0 0 1,0
+test_auc,q_minus_noiseless,base,2,degraded,0,0,0.0,0,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0,0

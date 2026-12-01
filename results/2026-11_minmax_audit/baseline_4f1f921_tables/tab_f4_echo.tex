@@ -1,0 +1,19 @@
+% data: data/f4_edge_rates.csv <- results/2026-11_round8_followups/F4/edge_rates_F4.csv (commit 2995f1c3d7, md5 8f2c78eb33d335d7cea9e97afec4c10c)
+% data: data/f4_reading.csv <- results/2026-11_round8_followups/F4/reading_F4.csv (commit 2995f1c3d7, md5 fcb88e5f73b81663c4c499d3546ab133)
+\begin{sidewaystable}[!htbp]
+\centering\footnotesize
+\caption{Echocardiography, third round, with wider grids: test AUC of the tuned quantum kernel SVM and the tuned RBF SVM at the full pool, their difference with its 90\% interval (test rows grouped by patient), and the differences to logistic regression and to the RBF SVM on the capped grid of the second round.}
+\label{tab:f4_echo}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{lllrrrccrr}
+\toprule
+\textbf{Label} & \textbf{Encoder} & Input dim. & Quantum & RBF & Diff. & 90\% interval & Within 0.5 points & \shortstack{Diff. to\\logistic} & \shortstack{Diff., capped\\grid} \\
+\midrule
+Sex & V-JEPA 2 ViT-L & full & \pcn{0.9105}{91.05} & \pcn{0.9077}{90.77} & +\pcn{0.0028}{0.28} & [\pcn{0.0000}{0.00}, +\pcn{0.0057}{0.57}] & \lcell{no} & $-$\pcn{0.0021}{0.21} & $-$\pcn{0.00002}{0.002} \\
+Sex & V-JEPA 2.1 ViT-L (MIMIC) & full & \pcn{0.9233}{92.33} & \pcn{0.9233}{92.33} & \tcell{\pcn{0.0000}{0.00}} & [$-$\pcn{0.0002}{0.02}, +\pcn{0.0002}{0.02}] & \tcell{yes} & +\pcn{0.0074}{0.74} & +\pcn{0.00010}{0.010} \\
+Insurance & V-JEPA 2 ViT-L & full & \pcn{0.6975}{69.75} & \pcn{0.6960}{69.60} & +\pcn{0.0014}{0.14} & [$-$\pcn{0.0024}{0.24}, +\pcn{0.0054}{0.54}] & \lcell{no} & $-$\pcn{0.0003}{0.03} & $-$\pcn{0.00002}{0.002} \\
+Insurance & V-JEPA 2.1 ViT-L (MIMIC) & full & \pcn{0.7101}{71.01} & \pcn{0.7100}{71.00} & \tcell{+\pcn{0.0001}{0.01}} & [\pcn{0.0000}{0.00}, +\pcn{0.0003}{0.03}] & \tcell{yes} & $-$\pcn{0.0033}{0.33} & +\pcn{0.00013}{0.013} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Grids: regularisation of both kernels extended from 1000 to $10^6$, bandwidth by two smaller values; input dimension chosen by cross-validation. Within \pts{0.005}{0.5}: the difference and its interval lie inside $\pm$\ptsu{0.005}{0.5}{AUC} (2 of 4 cells). No interval excludes zero. Over the 80 tasks of the round the selected $C$ is at the upper end of its grid in 5 (quantum) and 6 (RBF), and the selected bandwidth is the smallest of its grid in 7 and 9; in the full-pool tasks neither is at an edge for either kernel. Same held-out patients as the two earlier rounds. No shading: equivalent. Proportions in percent; differences in percentage points.}
+\end{sidewaystable}

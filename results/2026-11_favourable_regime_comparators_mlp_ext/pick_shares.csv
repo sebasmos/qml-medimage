@@ -1,0 +1,114 @@
+feature_set,last_stage,scope,hyperparameter,value,share_of_units_with_the_pick_there,n_units
+pca,3,both encoders,alpha (L2 penalty),0.0,0.165,200
+pca,3,both encoders,alpha (L2 penalty),1e-06,0.14,200
+pca,3,both encoders,alpha (L2 penalty),0.0001,0.165,200
+pca,3,both encoders,alpha (L2 penalty),0.01,0.375,200
+pca,3,both encoders,alpha (L2 penalty),1.0,0.155,200
+pca,3,both encoders,hidden layers,128-64,0.06,200
+pca,3,both encoders,hidden layers,256-128,0.08,200
+pca,3,both encoders,hidden layers,512-256 and 256-128-64,0.295,200
+pca,3,both encoders,hidden layers,768-384 and 384-192-96,0.27,200
+pca,3,both encoders,hidden layers,1024-512 and 512-256-128,0.295,200
+pca,3,both encoders,initial learning rate,0.0001,0.065,200
+pca,3,both encoders,initial learning rate,0.0003,0.155,200
+pca,3,both encoders,initial learning rate,0.001,0.175,200
+pca,3,both encoders,initial learning rate,0.003,0.28,200
+pca,3,both encoders,initial learning rate,0.01,0.22,200
+pca,3,both encoders,initial learning rate,0.03,0.105,200
+pca,3,both encoders,patience of the early stopping (epochs),10,0.035,200
+pca,3,both encoders,patience of the early stopping (epochs),50,0.205,200
+pca,3,both encoders,patience of the early stopping (epochs),100,0.23,200
+pca,3,both encoders,patience of the early stopping (epochs),200,0.215,200
+pca,3,both encoders,patience of the early stopping (epochs),400,0.315,200
+pca,3,medsiglip-448-v2,alpha (L2 penalty),0.0,0.14,100
+pca,3,medsiglip-448-v2,alpha (L2 penalty),1e-06,0.12,100
+pca,3,medsiglip-448-v2,alpha (L2 penalty),0.0001,0.14,100
+pca,3,medsiglip-448-v2,alpha (L2 penalty),0.01,0.44,100
+pca,3,medsiglip-448-v2,alpha (L2 penalty),1.0,0.16,100
+pca,3,medsiglip-448-v2,hidden layers,128-64,0.03,100
+pca,3,medsiglip-448-v2,hidden layers,256-128,0.07,100
+pca,3,medsiglip-448-v2,hidden layers,512-256 and 256-128-64,0.26,100
+pca,3,medsiglip-448-v2,hidden layers,768-384 and 384-192-96,0.29,100
+pca,3,medsiglip-448-v2,hidden layers,1024-512 and 512-256-128,0.35,100
+pca,3,medsiglip-448-v2,initial learning rate,0.0001,0.08,100
+pca,3,medsiglip-448-v2,initial learning rate,0.0003,0.18,100
+pca,3,medsiglip-448-v2,initial learning rate,0.001,0.16,100
+pca,3,medsiglip-448-v2,initial learning rate,0.003,0.27,100
+pca,3,medsiglip-448-v2,initial learning rate,0.01,0.2,100
+pca,3,medsiglip-448-v2,initial learning rate,0.03,0.11,100
+pca,3,medsiglip-448-v2,patience of the early stopping (epochs),10,0.05,100
+pca,3,medsiglip-448-v2,patience of the early stopping (epochs),50,0.14,100
+pca,3,medsiglip-448-v2,patience of the early stopping (epochs),100,0.25,100
+pca,3,medsiglip-448-v2,patience of the early stopping (epochs),200,0.26,100
+pca,3,medsiglip-448-v2,patience of the early stopping (epochs),400,0.3,100
+pca,3,rad-dino,alpha (L2 penalty),0.0,0.19,100
+pca,3,rad-dino,alpha (L2 penalty),1e-06,0.16,100
+pca,3,rad-dino,alpha (L2 penalty),0.0001,0.19,100
+pca,3,rad-dino,alpha (L2 penalty),0.01,0.31,100
+pca,3,rad-dino,alpha (L2 penalty),1.0,0.15,100
+pca,3,rad-dino,hidden layers,128-64,0.09,100
+pca,3,rad-dino,hidden layers,256-128,0.09,100
+pca,3,rad-dino,hidden layers,512-256 and 256-128-64,0.33,100
+pca,3,rad-dino,hidden layers,768-384 and 384-192-96,0.25,100
+pca,3,rad-dino,hidden layers,1024-512 and 512-256-128,0.24,100
+pca,3,rad-dino,initial learning rate,0.0001,0.05,100
+pca,3,rad-dino,initial learning rate,0.0003,0.13,100
+pca,3,rad-dino,initial learning rate,0.001,0.19,100
+pca,3,rad-dino,initial learning rate,0.003,0.29,100
+pca,3,rad-dino,initial learning rate,0.01,0.24,100
+pca,3,rad-dino,initial learning rate,0.03,0.1,100
+pca,3,rad-dino,patience of the early stopping (epochs),10,0.02,100
+pca,3,rad-dino,patience of the early stopping (epochs),50,0.27,100
+pca,3,rad-dino,patience of the early stopping (epochs),100,0.21,100
+pca,3,rad-dino,patience of the early stopping (epochs),200,0.17,100
+pca,3,rad-dino,patience of the early stopping (epochs),400,0.33,100
+full,1,both encoders,alpha (L2 penalty),0.0,0.12,200
+full,1,both encoders,alpha (L2 penalty),1e-06,0.055,200
+full,1,both encoders,alpha (L2 penalty),0.0001,0.115,200
+full,1,both encoders,alpha (L2 penalty),0.01,0.205,200
+full,1,both encoders,alpha (L2 penalty),1.0,0.19,200
+full,1,both encoders,alpha (L2 penalty),10.0,0.315,200
+full,1,both encoders,hidden layers,64,0.025,200
+full,1,both encoders,hidden layers,256,0.055,200
+full,1,both encoders,hidden layers,128-64,0.135,200
+full,1,both encoders,hidden layers,256-128,0.205,200
+full,1,both encoders,hidden layers,512-256 and 256-128-64,0.58,200
+full,1,both encoders,initial learning rate,0.0003,0.02,200
+full,1,both encoders,initial learning rate,0.001,0.095,200
+full,1,both encoders,initial learning rate,0.003,0.315,200
+full,1,both encoders,initial learning rate,0.01,0.57,200
+full,1,both encoders,patience of the early stopping (epochs),5,0.17,200
+full,1,both encoders,patience of the early stopping (epochs),10,0.135,200
+full,1,both encoders,patience of the early stopping (epochs),50,0.285,200
+full,1,both encoders,patience of the early stopping (epochs),100,0.41,200
+full,1,medsiglip-448-v2,alpha (L2 penalty),0.0,0.24,100
+full,1,medsiglip-448-v2,alpha (L2 penalty),1e-06,0.11,100
+full,1,medsiglip-448-v2,alpha (L2 penalty),0.0001,0.23,100
+full,1,medsiglip-448-v2,alpha (L2 penalty),0.01,0.39,100
+full,1,medsiglip-448-v2,alpha (L2 penalty),1.0,0.03,100
+full,1,medsiglip-448-v2,hidden layers,128-64,0.09,100
+full,1,medsiglip-448-v2,hidden layers,256-128,0.22,100
+full,1,medsiglip-448-v2,hidden layers,512-256 and 256-128-64,0.69,100
+full,1,medsiglip-448-v2,initial learning rate,0.0003,0.04,100
+full,1,medsiglip-448-v2,initial learning rate,0.001,0.16,100
+full,1,medsiglip-448-v2,initial learning rate,0.003,0.37,100
+full,1,medsiglip-448-v2,initial learning rate,0.01,0.43,100
+full,1,medsiglip-448-v2,patience of the early stopping (epochs),5,0.29,100
+full,1,medsiglip-448-v2,patience of the early stopping (epochs),10,0.22,100
+full,1,medsiglip-448-v2,patience of the early stopping (epochs),50,0.28,100
+full,1,medsiglip-448-v2,patience of the early stopping (epochs),100,0.21,100
+full,1,rad-dino,alpha (L2 penalty),0.01,0.02,100
+full,1,rad-dino,alpha (L2 penalty),1.0,0.35,100
+full,1,rad-dino,alpha (L2 penalty),10.0,0.63,100
+full,1,rad-dino,hidden layers,64,0.05,100
+full,1,rad-dino,hidden layers,256,0.11,100
+full,1,rad-dino,hidden layers,128-64,0.18,100
+full,1,rad-dino,hidden layers,256-128,0.19,100
+full,1,rad-dino,hidden layers,512-256 and 256-128-64,0.47,100
+full,1,rad-dino,initial learning rate,0.001,0.03,100
+full,1,rad-dino,initial learning rate,0.003,0.26,100
+full,1,rad-dino,initial learning rate,0.01,0.71,100
+full,1,rad-dino,patience of the early stopping (epochs),5,0.05,100
+full,1,rad-dino,patience of the early stopping (epochs),10,0.05,100
+full,1,rad-dino,patience of the early stopping (epochs),50,0.29,100
+full,1,rad-dino,patience of the early stopping (epochs),100,0.61,100

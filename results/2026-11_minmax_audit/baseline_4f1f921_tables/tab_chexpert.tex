@@ -1,0 +1,25 @@
+% src: results/2026-11_method_chexpert_insurance/ (comparison.csv, test_f1; 16 cells = 4 encoders x 4 qubit counts)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{Second chest X-ray set (CheXpert), QSVM against classical SVMs: mean test $F_1$ over the 16 cells (4 encoders, $q=4$, 8, 11, 16; 10 patient-grouped splits each), the mean paired difference, and the number of cells in which the QSVM is ahead or behind, in total and at $p<0.05$ (per-cell exact sign-flip test, two-sided, not adjusted across cells).}
+\label{tab:chexpert}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{llccccrccc}
+\toprule
+\textbf{Band} & \textbf{QSVM} & \textbf{Baseline} & $F_1$ QSVM & $F_1$ base & Mean $\Delta$ & Ahead & Behind & Ahead $p<0.05$ & Behind $p<0.05$ \\
+\midrule
+A & QSVM & Linear & \pcn{0.559}{55.9} & \pcn{0.565}{56.5} & $-$\pcn{0.007}{0.7} & 6 & 10 & \scell{2} & \slcell{3} \\
+A & QSVM & RBF & \pcn{0.559}{55.9} & \pcn{0.550}{55.0} & +\pcn{0.009}{0.9} & 12 & 4 & \scell{3} & 0 \\
+\midrule
+B & QSVM & Linear & \pcn{0.531}{53.1} & \pcn{0.544}{54.4} & $-$\pcn{0.013}{1.3} & 7 & 9 & 0 & \slcell{3} \\
+B & QSVM & RBF & \pcn{0.531}{53.1} & \pcn{0.527}{52.7} & +\pcn{0.004}{0.4} & 10 & 6 & 0 & 0 \\
+B & QSVM & Tuned RBF & \pcn{0.531}{53.1} & \pcn{0.524}{52.4} & +\pcn{0.007}{0.7} & 11 & 5 & 0 & 0 \\
+B & QSVM & Logistic & \pcn{0.531}{53.1} & \pcn{0.548}{54.8} & $-$\pcn{0.017}{1.7} & 5 & 11 & 0 & \slcell{4} \\
+B & QSVM, $\beta=0.25$ & Linear & \pcn{0.544}{54.4} & \pcn{0.544}{54.4} & \pcn{0.000}{0.0} & 9 & 7 & \scell{1} & \slcell{1} \\
+B & QSVM, $\beta=0.25$ & RBF & \pcn{0.544}{54.4} & \pcn{0.527}{52.7} & +\pcn{0.017}{1.7} & 11 & 5 & \scell{2} & 0 \\
+B & QSVM, $\beta=0.25$ & Tuned RBF & \pcn{0.544}{54.4} & \pcn{0.524}{52.4} & +\pcn{0.020}{2.0} & 12 & 4 & 0 & 0 \\
+B & QSVM, $\beta=0.25$ & Logistic & \pcn{0.544}{54.4} & \pcn{0.548}{54.8} & $-$\pcn{0.004}{0.4} & 5 & 11 & \scell{3} & \slcell{2} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Bands as in the main text: A unweighted, B class-weighted. $\Delta$ is QSVM minus the baseline. With 16 cells and no adjustment about one cell in twenty is expected below 0.05 by chance in each direction. The tuned RBF predicts no positive in 10 percent of its runs in this set. Proportions in percent; differences in percentage points.}
+\end{table}

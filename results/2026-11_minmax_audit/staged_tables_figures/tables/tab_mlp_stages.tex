@@ -1,0 +1,26 @@
+% data: data/mlp_best_picks.csv <- results/2026-11_minmax_audit/paper_data_to/mlp_best_picks.csv (commit c4dcda9585, md5 072b91e84f307800e39d962ae18a1039)
+% data: data/mlp_contrasts.csv <- results/2026-11_minmax_audit/paper_data_to/mlp_contrasts.csv (commit c4dcda9585, md5 1d7264e4eb8738a1603ab7ec1ab599e7)
+% data: data/mlp_decision.json <- results/2026-11_minmax_audit/paper_data_to/mlp_decision.json (commit c4dcda9585, md5 603bf4b6828884c861caafd78ac19647)
+% data: data/mlp_edge_shares.csv <- results/2026-11_minmax_audit/paper_data_to/mlp_edge_shares.csv (commit c4dcda9585, md5 f1f99e8573552db5865898d1888514af)
+% data: data/mlp_stage_means.csv <- results/2026-11_minmax_audit/paper_data_to/mlp_stage_means.csv (commit c4dcda9585, md5 75db3c6db82629e64f4376236bb43846)
+\begin{sidewaystable}[!htbp]
+\centering\footnotesize
+\caption{\rev{Labels engineered from the kernel geometry (not a clinical task), widened-perceptron control of the lead of the two-repetition feature map: the multilayer perceptron on a grid widened in four stages by a pre-specified rule, with the same rule read at every stage.}}
+\label{tab:mlp_stages}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{lrrrrrccrrrrc}
+\toprule
+ & & \multicolumn{4}{c}{\textbf{Lead of the quantum SVM over the best classical model}} & \multicolumn{2}{c}{\textbf{Perceptron accuracy}} & \multicolumn{3}{c}{\textbf{Selections at the upper end}} & & \\
+\cmidrule(lr){3-6}\cmidrule(lr){7-8}\cmidrule(lr){9-11}
+\textbf{Grid of the perceptron} & \shortstack{Grid\\points} & MedSigLIP & RAD-DINO & \shortstack{Share of the\\original lead} & \shortstack{Cells\\ahead} & Test & \shortstack{Cross-\\validation} & \shortstack{Largest\\networks} & \shortstack{Largest\\learning rate} & \shortstack{Longest\\patience} & \shortstack{Best classical\\model in} & \shortstack{Result by\\the rule} \\
+\midrule
+First control, stored fits & 96 & \scell{\rev{+\pcn{0.0235}{2.35}}} & \scell{\rev{+\pcn{0.0144}{1.44}}} & \rev{\pcn{0.71}{71} / \pcn{0.72}{72}} & 4 of 4 & \rev{\pcn{0.9462}{94.62} / \pcn{0.9578}{95.78}} & \rev{\pcn{0.9479}{94.79} / \pcn{0.9551}{95.51}} & \rev{62.5\%} & \rev{74.5\%} & \rev{97.0\%} & \rev{124} & \wcell{survives} \\
+Stage 0, same grid fitted again & 96 & \scell{\rev{+\pcn{0.0235}{2.35}}} & \scell{\rev{+\pcn{0.0144}{1.44}}} & \rev{\pcn{0.71}{71} / \pcn{0.72}{72}} & 4 of 4 & \rev{\pcn{0.9462}{94.62} / \pcn{0.9578}{95.78}} & \rev{\pcn{0.9479}{94.79} / \pcn{0.9551}{95.51}} & \rev{62.5\%} & \rev{74.5\%} & \rev{97.0\%} & \rev{124} & \wcell{survives} \\
+Stage 1 & 300 & \scell{\rev{+\pcn{0.0201}{2.01}}} & \scell{\rev{+\pcn{0.0153}{1.53}}} & \rev{\pcn{0.61}{61} / \pcn{0.76}{76}} & \rev{4 of 4} & \rev{\pcn{0.9504}{95.04} / \pcn{0.9576}{95.76}} & \rev{\pcn{0.9527}{95.27} / \pcn{0.9594}{95.94}} & \rev{58.5\%} & \rev{34.5\%} & 48.5\% & \rev{147} & \wcell{\rev{survives}} \\
+Stage 2 & 720 & \scell{+\pcn{0.0203}{2.03}} & \scell{\rev{+\pcn{0.0142}{1.42}}} & \rev{\pcn{0.61}{61} / \pcn{0.71}{71}} & 4 of 4 & \rev{\pcn{0.9501}{95.01} / \pcn{0.9584}{95.84}} & \rev{\pcn{0.9543}{95.43} / \pcn{0.9611}{96.11}} & \rev{35.0\%} & \rev{11.0\%} & \rev{34.0\%} & \rev{155} & \wcell{survives} \\
+Stage 3 & 1,680 & \scell{\rev{+\pcn{0.0211}{2.11}}} & \scell{\rev{+\pcn{0.0139}{1.39}}} & \rev{\pcn{0.64}{64} / \pcn{0.69}{69}} & 4 of 4 & \rev{\pcn{0.9496}{94.96} / \pcn{0.9584}{95.84}} & \rev{\pcn{0.9557}{95.57} / \pcn{0.9619}{96.19}} & \rev{28.0\%} & \rev{1.0\%} & \rev{33.0\%} & \rev{161} & \wcell{survives} \\
+\rev{Stage 4} & \rev{2,268} & \scell{\rev{+\pcn{0.0209}{2.09}}} & \scell{\rev{+\pcn{0.0125}{1.25}}} & \rev{\pcn{0.63}{63} / \pcn{0.62}{62}} & \rev{4 of 4} & \rev{\pcn{0.9499}{94.99} / \pcn{0.9601}{96.01}} & \rev{\pcn{0.9564}{95.64} / \pcn{0.9626}{96.26}} & \rev{22.5\%} & \rev{1.0\%} & \rev{29.5\%} & \rev{163} & \wcell{\rev{survives}} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{200 units (two encoders, five qubit counts, seeds 0 to 19); perceptron on the reduced features, which is the selected perceptron in every unit. \rev{Grid points: size of the grid of the stage; a unit selects among all points fitted for it up to that stage (2,562 at stage 4).} Lead: difference in test accuracy over the 20 seeds, quantum kernel SVM minus the best classical model with the perceptron of the row. \rev{Share of the original lead: MedSigLIP / RAD-DINO, against +\pcn{0.0331}{3.31} and +\pts{0.0201}{2.01} in the original run (floor set in the protocol: \pct{0.5}{50}).} Cells ahead: encoder and seed-set cells in which the quantum kernel SVM is ahead after the adjustment (twelve times the exact sign-flip $p$). Perceptron accuracy: MedSigLIP / RAD-DINO, 20 seeds. Selections at the upper end: share of the 200 units that select the largest networks, the largest learning rate and the longest patience of the grid of the row; the rule widens an end that is selected in more than 10 percent of the units. Best classical model in: units of 200 in which the perceptron of the row has the highest cross-validated accuracy of the fifteen classical candidates. \rev{Result by the rule: survives if all four cells are ahead and both shares of the original lead are at least the floor; the outcome of the run is the row of stage 4.} Proportions in percent; differences in percentage points.}
+\end{sidewaystable}

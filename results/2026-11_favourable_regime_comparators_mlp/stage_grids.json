@@ -1,0 +1,1087 @@
+{
+ "note": "ladder positions (first, last) per hyperparameter; null = the feature set is not run at that stage",
+ "ladders": {
+  "alpha": [
+   "0.0",
+   "1e-06",
+   "0.0001",
+   "0.01",
+   "1.0",
+   "10.0",
+   "100.0",
+   "1000.0"
+  ],
+  "net": [
+   "8",
+   "16",
+   "32",
+   "64",
+   "256",
+   "128-64",
+   "256-128",
+   "512-256 and 256-128-64",
+   "768-384 and 384-192-96",
+   "1024-512 and 512-256-128"
+  ],
+  "lr": [
+   "1e-05",
+   "3e-05",
+   "0.0001",
+   "0.0003",
+   "0.001",
+   "0.003",
+   "0.01",
+   "0.03",
+   "0.1"
+  ],
+  "pat": [
+   "1",
+   "2",
+   "5",
+   "10",
+   "50",
+   "100",
+   "200",
+   "400"
+  ]
+ },
+ "stages": {
+  "0": {
+   "pca": {
+    "alpha": [
+     1,
+     4
+    ],
+    "net": [
+     3,
+     6
+    ],
+    "lr": [
+     3,
+     5
+    ],
+    "pat": [
+     3,
+     4
+    ]
+   },
+   "full": {
+    "alpha": [
+     1,
+     4
+    ],
+    "net": [
+     3,
+     6
+    ],
+    "lr": [
+     3,
+     5
+    ],
+    "pat": [
+     3,
+     4
+    ]
+   }
+  },
+  "1": {
+   "pca": {
+    "alpha": [
+     0,
+     4
+    ],
+    "net": [
+     4,
+     7
+    ],
+    "lr": [
+     3,
+     6
+    ],
+    "pat": [
+     3,
+     5
+    ]
+   },
+   "full": {
+    "alpha": [
+     0,
+     5
+    ],
+    "net": [
+     3,
+     7
+    ],
+    "lr": [
+     3,
+     6
+    ],
+    "pat": [
+     2,
+     5
+    ]
+   }
+  },
+  "2": {
+   "pca": {
+    "alpha": [
+     0,
+     5
+    ],
+    "net": [
+     5,
+     8
+    ],
+    "lr": [
+     3,
+     7
+    ],
+    "pat": [
+     3,
+     6
+    ]
+   },
+   "full": null
+  },
+  "3": {
+   "pca": {
+    "alpha": [
+     0,
+     5
+    ],
+    "net": [
+     5,
+     9
+    ],
+    "lr": [
+     2,
+     8
+    ],
+    "pat": [
+     3,
+     7
+    ]
+   },
+   "full": null
+  }
+ },
+ "log": {
+  "0 (picks of the comparators run)": {
+   "pca": {
+    "grid": "alpha (L2 penalty): 1e-06, 0.0001, 0.01, 1.0; hidden layers: 64, 256, 128-64, 256-128; initial learning rate: 0.0003, 0.001, 0.003; patience of the early stopping (epochs): 10, 50 [96 points, 48 fits per fold]",
+    "edges": [
+     {
+      "axis": "alpha",
+      "side": "lower",
+      "position": 1,
+      "value": "1e-06",
+      "share": 0.31,
+      "hit": true,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "alpha",
+      "side": "upper",
+      "position": 4,
+      "value": "1.0",
+      "share": 0.07,
+      "hit": false,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "net",
+      "side": "lower",
+      "position": 3,
+      "value": "64",
+      "share": 0.0,
+      "hit": false,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "net",
+      "side": "upper",
+      "position": 6,
+      "value": "256-128",
+      "share": 0.57,
+      "hit": true,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "lr",
+      "side": "lower",
+      "position": 3,
+      "value": "0.0003",
+      "share": 0.03,
+      "hit": false,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "lr",
+      "side": "upper",
+      "position": 5,
+      "value": "0.003",
+      "share": 0.75,
+      "hit": true,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "pat",
+      "side": "lower",
+      "position": 3,
+      "value": "10",
+      "share": 0.025,
+      "hit": false,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "pat",
+      "side": "upper",
+      "position": 4,
+      "value": "50",
+      "share": 0.975,
+      "hit": true,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     }
+    ],
+    "pick_shares": {
+     "alpha": {
+      "1e-06": 0.31,
+      "0.0001": 0.255,
+      "0.01": 0.365,
+      "1.0": 0.07
+     },
+     "net": {
+      "256": 0.015,
+      "128-64": 0.415,
+      "256-128": 0.57
+     },
+     "lr": {
+      "0.0003": 0.03,
+      "0.001": 0.22,
+      "0.003": 0.75
+     },
+     "pat": {
+      "10": 0.025,
+      "50": 0.975
+     }
+    }
+   },
+   "full": {
+    "grid": "alpha (L2 penalty): 1e-06, 0.0001, 0.01, 1.0; hidden layers: 64, 256, 128-64, 256-128; initial learning rate: 0.0003, 0.001, 0.003; patience of the early stopping (epochs): 10, 50 [96 points, 48 fits per fold]",
+    "edges": [
+     {
+      "axis": "alpha",
+      "side": "lower",
+      "position": 1,
+      "value": "1e-06",
+      "share": 0.14,
+      "hit": true,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "alpha",
+      "side": "upper",
+      "position": 4,
+      "value": "1.0",
+      "share": 0.56,
+      "hit": true,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "net",
+      "side": "lower",
+      "position": 3,
+      "value": "64",
+      "share": 0.02,
+      "hit": false,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "net",
+      "side": "upper",
+      "position": 6,
+      "value": "256-128",
+      "share": 0.525,
+      "hit": true,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "lr",
+      "side": "lower",
+      "position": 3,
+      "value": "0.0003",
+      "share": 0.015,
+      "hit": false,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "lr",
+      "side": "upper",
+      "position": 5,
+      "value": "0.003",
+      "share": 0.865,
+      "hit": true,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "pat",
+      "side": "lower",
+      "position": 3,
+      "value": "10",
+      "share": 0.35,
+      "hit": true,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "pat",
+      "side": "upper",
+      "position": 4,
+      "value": "50",
+      "share": 0.65,
+      "hit": true,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     }
+    ],
+    "pick_shares": {
+     "alpha": {
+      "1e-06": 0.14,
+      "0.0001": 0.13,
+      "0.01": 0.17,
+      "1.0": 0.56
+     },
+     "net": {
+      "64": 0.02,
+      "256": 0.125,
+      "128-64": 0.33,
+      "256-128": 0.525
+     },
+     "lr": {
+      "0.0003": 0.015,
+      "0.001": 0.12,
+      "0.003": 0.865
+     },
+     "pat": {
+      "10": 0.35,
+      "50": 0.65
+     }
+    }
+   }
+  },
+  "1": {
+   "pca": {
+    "grid": "alpha (L2 penalty): 0.0, 1e-06, 0.0001, 0.01, 1.0; hidden layers: 256, 128-64, 256-128, 512-256, 256-128-64; initial learning rate: 0.0003, 0.001, 0.003, 0.01; patience of the early stopping (epochs): 10, 50, 100 [300 points, 100 fits per fold]",
+    "edges": [
+     {
+      "axis": "alpha",
+      "side": "lower",
+      "position": 0,
+      "value": "0.0",
+      "share": 0.175,
+      "hit": false,
+      "bound_of_the_hyperparameter": true,
+      "end_of_the_ladder": true
+     },
+     {
+      "axis": "alpha",
+      "side": "upper",
+      "position": 4,
+      "value": "1.0",
+      "share": 0.135,
+      "hit": true,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "net",
+      "side": "lower",
+      "position": 4,
+      "value": "256",
+      "share": 0.005,
+      "hit": false,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "net",
+      "side": "upper",
+      "position": 7,
+      "value": "512-256 and 256-128-64",
+      "share": 0.67,
+      "hit": true,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "lr",
+      "side": "lower",
+      "position": 3,
+      "value": "0.0003",
+      "share": 0.09,
+      "hit": false,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "lr",
+      "side": "upper",
+      "position": 6,
+      "value": "0.01",
+      "share": 0.32,
+      "hit": true,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "pat",
+      "side": "lower",
+      "position": 3,
+      "value": "10",
+      "share": 0.05,
+      "hit": false,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "pat",
+      "side": "upper",
+      "position": 5,
+      "value": "100",
+      "share": 0.485,
+      "hit": true,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     }
+    ],
+    "pick_shares": {
+     "alpha": {
+      "0.0": 0.175,
+      "1e-06": 0.16,
+      "0.0001": 0.25,
+      "0.01": 0.28,
+      "1.0": 0.135
+     },
+     "net": {
+      "256": 0.005,
+      "128-64": 0.1,
+      "256-128": 0.225,
+      "512-256 and 256-128-64": 0.67
+     },
+     "lr": {
+      "0.0003": 0.09,
+      "0.001": 0.155,
+      "0.003": 0.435,
+      "0.01": 0.32
+     },
+     "pat": {
+      "10": 0.05,
+      "50": 0.465,
+      "100": 0.485
+     }
+    },
+    "share_of_units_where_this_feature_set_is_the_perceptron_pick": 1.0,
+    "status": "continues: 480 new points"
+   },
+   "full": {
+    "grid": "alpha (L2 penalty): 0.0, 1e-06, 0.0001, 0.01, 1.0, 10.0; hidden layers: 64, 256, 128-64, 256-128, 512-256, 256-128-64; initial learning rate: 0.0003, 0.001, 0.003, 0.01; patience of the early stopping (epochs): 5, 10, 50, 100 [576 points, 144 fits per fold]",
+    "edges": [
+     {
+      "axis": "alpha",
+      "side": "lower",
+      "position": 0,
+      "value": "0.0",
+      "share": 0.12,
+      "hit": false,
+      "bound_of_the_hyperparameter": true,
+      "end_of_the_ladder": true
+     },
+     {
+      "axis": "alpha",
+      "side": "upper",
+      "position": 5,
+      "value": "10.0",
+      "share": 0.315,
+      "hit": true,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "net",
+      "side": "lower",
+      "position": 3,
+      "value": "64",
+      "share": 0.025,
+      "hit": false,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "net",
+      "side": "upper",
+      "position": 7,
+      "value": "512-256 and 256-128-64",
+      "share": 0.58,
+      "hit": true,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "lr",
+      "side": "lower",
+      "position": 3,
+      "value": "0.0003",
+      "share": 0.02,
+      "hit": false,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "lr",
+      "side": "upper",
+      "position": 6,
+      "value": "0.01",
+      "share": 0.57,
+      "hit": true,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "pat",
+      "side": "lower",
+      "position": 2,
+      "value": "5",
+      "share": 0.17,
+      "hit": true,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "pat",
+      "side": "upper",
+      "position": 5,
+      "value": "100",
+      "share": 0.41,
+      "hit": true,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     }
+    ],
+    "pick_shares": {
+     "alpha": {
+      "0.0": 0.12,
+      "1e-06": 0.055,
+      "0.0001": 0.115,
+      "0.01": 0.205,
+      "1.0": 0.19,
+      "10.0": 0.315
+     },
+     "net": {
+      "64": 0.025,
+      "256": 0.055,
+      "128-64": 0.135,
+      "256-128": 0.205,
+      "512-256 and 256-128-64": 0.58
+     },
+     "lr": {
+      "0.0003": 0.02,
+      "0.001": 0.095,
+      "0.003": 0.315,
+      "0.01": 0.57
+     },
+     "pat": {
+      "5": 0.17,
+      "10": 0.135,
+      "50": 0.285,
+      "100": 0.41
+     }
+    },
+    "share_of_units_where_this_feature_set_is_the_perceptron_pick": 0.0,
+    "status": "stopped with an end value still selected in more than 10 percent of the units: this feature set is the perceptron pick in at most 10 percent of the units"
+   }
+  },
+  "2": {
+   "pca": {
+    "grid": "alpha (L2 penalty): 0.0, 1e-06, 0.0001, 0.01, 1.0, 10.0; hidden layers: 128-64, 256-128, 512-256, 256-128-64, 768-384, 384-192-96; initial learning rate: 0.0003, 0.001, 0.003, 0.01, 0.03; patience of the early stopping (epochs): 10, 50, 100, 200 [720 points, 180 fits per fold]",
+    "edges": [
+     {
+      "axis": "alpha",
+      "side": "lower",
+      "position": 0,
+      "value": "0.0",
+      "share": 0.215,
+      "hit": false,
+      "bound_of_the_hyperparameter": true,
+      "end_of_the_ladder": true
+     },
+     {
+      "axis": "alpha",
+      "side": "upper",
+      "position": 5,
+      "value": "10.0",
+      "share": 0.0,
+      "hit": false,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "net",
+      "side": "lower",
+      "position": 5,
+      "value": "128-64",
+      "share": 0.07,
+      "hit": false,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "net",
+      "side": "upper",
+      "position": 8,
+      "value": "768-384 and 384-192-96",
+      "share": 0.38,
+      "hit": true,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "lr",
+      "side": "lower",
+      "position": 3,
+      "value": "0.0003",
+      "share": 0.17,
+      "hit": true,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "lr",
+      "side": "upper",
+      "position": 7,
+      "value": "0.03",
+      "share": 0.13,
+      "hit": true,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "pat",
+      "side": "lower",
+      "position": 3,
+      "value": "10",
+      "share": 0.035,
+      "hit": false,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "pat",
+      "side": "upper",
+      "position": 6,
+      "value": "200",
+      "share": 0.36,
+      "hit": true,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     }
+    ],
+    "pick_shares": {
+     "alpha": {
+      "0.0": 0.215,
+      "1e-06": 0.155,
+      "0.0001": 0.17,
+      "0.01": 0.29,
+      "1.0": 0.17
+     },
+     "net": {
+      "128-64": 0.07,
+      "256-128": 0.12,
+      "512-256 and 256-128-64": 0.43,
+      "768-384 and 384-192-96": 0.38
+     },
+     "lr": {
+      "0.0003": 0.17,
+      "0.001": 0.185,
+      "0.003": 0.285,
+      "0.01": 0.23,
+      "0.03": 0.13
+     },
+     "pat": {
+      "10": 0.035,
+      "50": 0.33,
+      "100": 0.275,
+      "200": 0.36
+     }
+    },
+    "share_of_units_where_this_feature_set_is_the_perceptron_pick": 1.0,
+    "status": "continues: 960 new points"
+   },
+   "full": {
+    "grid": "alpha (L2 penalty): 0.0, 1e-06, 0.0001, 0.01, 1.0, 10.0; hidden layers: 64, 256, 128-64, 256-128, 512-256, 256-128-64; initial learning rate: 0.0003, 0.001, 0.003, 0.01; patience of the early stopping (epochs): 5, 10, 50, 100 [576 points, 144 fits per fold]",
+    "edges": [
+     {
+      "axis": "alpha",
+      "side": "lower",
+      "position": 0,
+      "value": "0.0",
+      "share": 0.12,
+      "hit": false,
+      "bound_of_the_hyperparameter": true,
+      "end_of_the_ladder": true
+     },
+     {
+      "axis": "alpha",
+      "side": "upper",
+      "position": 5,
+      "value": "10.0",
+      "share": 0.315,
+      "hit": true,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "net",
+      "side": "lower",
+      "position": 3,
+      "value": "64",
+      "share": 0.025,
+      "hit": false,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "net",
+      "side": "upper",
+      "position": 7,
+      "value": "512-256 and 256-128-64",
+      "share": 0.58,
+      "hit": true,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "lr",
+      "side": "lower",
+      "position": 3,
+      "value": "0.0003",
+      "share": 0.02,
+      "hit": false,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "lr",
+      "side": "upper",
+      "position": 6,
+      "value": "0.01",
+      "share": 0.57,
+      "hit": true,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "pat",
+      "side": "lower",
+      "position": 2,
+      "value": "5",
+      "share": 0.17,
+      "hit": true,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "pat",
+      "side": "upper",
+      "position": 5,
+      "value": "100",
+      "share": 0.41,
+      "hit": true,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     }
+    ],
+    "pick_shares": {
+     "alpha": {
+      "0.0": 0.12,
+      "1e-06": 0.055,
+      "0.0001": 0.115,
+      "0.01": 0.205,
+      "1.0": 0.19,
+      "10.0": 0.315
+     },
+     "net": {
+      "64": 0.025,
+      "256": 0.055,
+      "128-64": 0.135,
+      "256-128": 0.205,
+      "512-256 and 256-128-64": 0.58
+     },
+     "lr": {
+      "0.0003": 0.02,
+      "0.001": 0.095,
+      "0.003": 0.315,
+      "0.01": 0.57
+     },
+     "pat": {
+      "5": 0.17,
+      "10": 0.135,
+      "50": 0.285,
+      "100": 0.41
+     }
+    },
+    "share_of_units_where_this_feature_set_is_the_perceptron_pick": 0.0,
+    "status": "stopped with an end value still selected in more than 10 percent of the units: this feature set is the perceptron pick in at most 10 percent of the units"
+   }
+  },
+  "3": {
+   "pca": {
+    "grid": "alpha (L2 penalty): 0.0, 1e-06, 0.0001, 0.01, 1.0, 10.0; hidden layers: 128-64, 256-128, 512-256, 256-128-64, 768-384, 384-192-96, 1024-512, 512-256-128; initial learning rate: 0.0001, 0.0003, 0.001, 0.003, 0.01, 0.03, 0.1; patience of the early stopping (epochs): 10, 50, 100, 200, 400 [1680 points, 336 fits per fold]",
+    "edges": [
+     {
+      "axis": "alpha",
+      "side": "lower",
+      "position": 0,
+      "value": "0.0",
+      "share": 0.165,
+      "hit": false,
+      "bound_of_the_hyperparameter": true,
+      "end_of_the_ladder": true
+     },
+     {
+      "axis": "alpha",
+      "side": "upper",
+      "position": 5,
+      "value": "10.0",
+      "share": 0.0,
+      "hit": false,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "net",
+      "side": "lower",
+      "position": 5,
+      "value": "128-64",
+      "share": 0.06,
+      "hit": false,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "net",
+      "side": "upper",
+      "position": 9,
+      "value": "1024-512 and 512-256-128",
+      "share": 0.295,
+      "hit": true,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": true
+     },
+     {
+      "axis": "lr",
+      "side": "lower",
+      "position": 2,
+      "value": "0.0001",
+      "share": 0.065,
+      "hit": false,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "lr",
+      "side": "upper",
+      "position": 8,
+      "value": "0.1",
+      "share": 0.0,
+      "hit": false,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": true
+     },
+     {
+      "axis": "pat",
+      "side": "lower",
+      "position": 3,
+      "value": "10",
+      "share": 0.035,
+      "hit": false,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "pat",
+      "side": "upper",
+      "position": 7,
+      "value": "400",
+      "share": 0.315,
+      "hit": true,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": true
+     }
+    ],
+    "pick_shares": {
+     "alpha": {
+      "0.0": 0.165,
+      "1e-06": 0.14,
+      "0.0001": 0.165,
+      "0.01": 0.375,
+      "1.0": 0.155
+     },
+     "net": {
+      "128-64": 0.06,
+      "256-128": 0.08,
+      "512-256 and 256-128-64": 0.295,
+      "768-384 and 384-192-96": 0.27,
+      "1024-512 and 512-256-128": 0.295
+     },
+     "lr": {
+      "0.0001": 0.065,
+      "0.0003": 0.155,
+      "0.001": 0.175,
+      "0.003": 0.28,
+      "0.01": 0.22,
+      "0.03": 0.105
+     },
+     "pat": {
+      "10": 0.035,
+      "50": 0.205,
+      "100": 0.23,
+      "200": 0.215,
+      "400": 0.315
+     }
+    },
+    "share_of_units_where_this_feature_set_is_the_perceptron_pick": 1.0,
+    "status": "finished with an end value still selected in more than 10 percent of the units: the ladder ends there"
+   },
+   "full": {
+    "grid": "alpha (L2 penalty): 0.0, 1e-06, 0.0001, 0.01, 1.0, 10.0; hidden layers: 64, 256, 128-64, 256-128, 512-256, 256-128-64; initial learning rate: 0.0003, 0.001, 0.003, 0.01; patience of the early stopping (epochs): 5, 10, 50, 100 [576 points, 144 fits per fold]",
+    "edges": [
+     {
+      "axis": "alpha",
+      "side": "lower",
+      "position": 0,
+      "value": "0.0",
+      "share": 0.12,
+      "hit": false,
+      "bound_of_the_hyperparameter": true,
+      "end_of_the_ladder": true
+     },
+     {
+      "axis": "alpha",
+      "side": "upper",
+      "position": 5,
+      "value": "10.0",
+      "share": 0.315,
+      "hit": true,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "net",
+      "side": "lower",
+      "position": 3,
+      "value": "64",
+      "share": 0.025,
+      "hit": false,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "net",
+      "side": "upper",
+      "position": 7,
+      "value": "512-256 and 256-128-64",
+      "share": 0.58,
+      "hit": true,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "lr",
+      "side": "lower",
+      "position": 3,
+      "value": "0.0003",
+      "share": 0.02,
+      "hit": false,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "lr",
+      "side": "upper",
+      "position": 6,
+      "value": "0.01",
+      "share": 0.57,
+      "hit": true,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "pat",
+      "side": "lower",
+      "position": 2,
+      "value": "5",
+      "share": 0.17,
+      "hit": true,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     },
+     {
+      "axis": "pat",
+      "side": "upper",
+      "position": 5,
+      "value": "100",
+      "share": 0.41,
+      "hit": true,
+      "bound_of_the_hyperparameter": false,
+      "end_of_the_ladder": false
+     }
+    ],
+    "pick_shares": {
+     "alpha": {
+      "0.0": 0.12,
+      "1e-06": 0.055,
+      "0.0001": 0.115,
+      "0.01": 0.205,
+      "1.0": 0.19,
+      "10.0": 0.315
+     },
+     "net": {
+      "64": 0.025,
+      "256": 0.055,
+      "128-64": 0.135,
+      "256-128": 0.205,
+      "512-256 and 256-128-64": 0.58
+     },
+     "lr": {
+      "0.0003": 0.02,
+      "0.001": 0.095,
+      "0.003": 0.315,
+      "0.01": 0.57
+     },
+     "pat": {
+      "5": 0.17,
+      "10": 0.135,
+      "50": 0.285,
+      "100": 0.41
+     }
+    },
+    "share_of_units_where_this_feature_set_is_the_perceptron_pick": 0.0,
+    "status": "stopped with an end value still selected in more than 10 percent of the units: this feature set is the perceptron pick in at most 10 percent of the units"
+   }
+  }
+ }
+}

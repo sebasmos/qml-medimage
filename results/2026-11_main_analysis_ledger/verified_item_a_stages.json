@@ -1,0 +1,57 @@
+{
+  "full_hgb_rt": {
+    "stage_code": "C0_full_hgb",
+    "nocap_code": "M1_with_full_hgb_nocap",
+    "label": "Full-embedding gradient boosting",
+    "s20_verified": true,
+    "g18_verified": true,
+    "s20_commit": "b04f5f5b",
+    "s20_verifier_post": "#447",
+    "g18_commit": "b04f5f5b",
+    "g18_verifier_post": "#447"
+  },
+  "full_mlp_s1": {
+    "stage_code": "M1_full",
+    "nocap_code": "M1_full_nocap",
+    "label": "Full-embedding perceptron, stage 1",
+    "s20_verified": true,
+    "s20_commit": "8020a26f",
+    "s20_verifier_post": "#368",
+    "g18_verified": true,
+    "g18_commit": "e5c2823c",
+    "g18_verifier_post": "#373"
+  },
+  "pca_mlp_s2": {
+    "stage_code": "M2_pca_mlp_s2",
+    "nocap_code": "M2_pca_mlp_s2_nocap",
+    "label": "Widened perceptron on PCA, stage 2",
+    "s20_verified": true,
+    "g18_verified": true,
+    "s20_commit": "1781aea6",
+    "s20_verifier_post": "#381",
+    "g18_commit": "1f53ed81",
+    "g18_verifier_post": "#390"
+  },
+  "pca_mlp_s3": {
+    "stage_code": "M3_pca_mlp_s3",
+    "nocap_code": "M3_pca_mlp_s3_nocap",
+    "label": "Widened perceptron on PCA, stage 3",
+    "s20_verified": true,
+    "g18_verified": true,
+    "g18_commit": "6244040a",
+    "g18_verifier_post": "#473",
+    "s20_commit": "6d22bb11",
+    "s20_verifier_post": "#486"
+  },
+  "pca_mlp_s4": {
+    "stage_code": "M4_pca_mlp_s4",
+    "nocap_code": "M4_pca_mlp_s4_nocap",
+    "label": "Widened perceptron on PCA, stage 4",
+    "s20_verified": true,
+    "g18_verified": true,
+    "s20_commit": "b618b2ca",
+    "s20_verifier_post": "#538",
+    "g18_commit": "dc89c027",
+    "g18_verifier_post": "#544"
+  }
+}

@@ -1,0 +1,999 @@
+{
+ "rule": "RUNBOOK_F4.md Amendment 3",
+ "n_chains": 54,
+ "chains_with_plateau": 36,
+ "chains_censored": 0,
+ "chains_other": 0,
+ "mean_call_core_hours": {
+  "full": {
+   "extrapolated": 0.26,
+   "lower_bound": 0.23,
+   "calls_probed": 6
+  },
+  "4000": {
+   "extrapolated": 0.14,
+   "lower_bound": 0.12,
+   "calls_probed": 12
+  }
+ },
+ "P_gpu_hours_extrapolated": 3.2,
+ "P_gpu_hours_lower_bound": 2.9,
+ "max_single_fit_hours_extrapolated": 0.17,
+ "go": true,
+ "cap_gpu_hours": 36,
+ "first_plan_cap_gpu_hours": 72,
+ "chains": [
+  {
+   "task": "echopilot_gender_vjepa2-vitl_128_4000_0",
+   "model": "q",
+   "bw": 0.0015625,
+   "fold": 0,
+   "plateau_at": null,
+   "censored_at": null,
+   "other": [],
+   "exponent": 0.82,
+   "est_sec": 437.0,
+   "low_sec": 423.6,
+   "max_fit_est_sec": 180.4,
+   "measured": {
+    "1000": 0.2,
+    "10000": 0.6,
+    "100000": 4.4,
+    "1000000": 116.5,
+    "10000000": 180.4
+   }
+  },
+  {
+   "task": "echopilot_gender_vjepa2-vitl_128_4000_0",
+   "model": "q",
+   "bw": 0.0015625,
+   "fold": 1,
+   "plateau_at": null,
+   "censored_at": null,
+   "other": [],
+   "exponent": 0.834,
+   "est_sec": 454.7,
+   "low_sec": 401.4,
+   "max_fit_est_sec": 292.6,
+   "measured": {
+    "1000": 0.2,
+    "10000": 0.5,
+    "100000": 3.1,
+    "1000000": 50.7,
+    "10000000": 292.6
+   }
+  },
+  {
+   "task": "echopilot_gender_vjepa2-vitl_128_4000_0",
+   "model": "q",
+   "bw": 0.0015625,
+   "fold": 2,
+   "plateau_at": null,
+   "censored_at": null,
+   "other": [],
+   "exponent": 0.811,
+   "est_sec": 413.1,
+   "low_sec": 359.6,
+   "max_fit_est_sec": 257.2,
+   "measured": {
+    "1000": 0.2,
+    "10000": 0.6,
+    "100000": 3.9,
+    "1000000": 46.6,
+    "10000000": 257.2
+   }
+  },
+  {
+   "task": "echopilot_gender_vjepa2-vitl_128_4000_0",
+   "model": "q",
+   "bw": 0.1,
+   "fold": 0,
+   "plateau_at": 100000,
+   "censored_at": null,
+   "other": [],
+   "exponent": 0.635,
+   "est_sec": 31.6,
+   "low_sec": 23.0,
+   "max_fit_est_sec": 13.9,
+   "measured": {
+    "1000": 1.6,
+    "10000": 6.9,
+    "100000": 7.6
+   }
+  },
+  {
+   "task": "echopilot_gender_vjepa2-vitl_128_4000_0",
+   "model": "q",
+   "bw": 0.1,
+   "fold": 1,
+   "plateau_at": 100000,
+   "censored_at": null,
+   "other": [],
+   "exponent": 0.693,
+   "est_sec": 32.1,
+   "low_sec": 22.6,
+   "max_fit_est_sec": 14.8,
+   "measured": {
+    "1000": 1.4,
+    "10000": 6.9,
+    "100000": 7.4
+   }
+  },
+  {
+   "task": "echopilot_gender_vjepa2-vitl_128_4000_0",
+   "model": "q",
+   "bw": 0.1,
+   "fold": 2,
+   "plateau_at": 100000,
+   "censored_at": null,
+   "other": [],
+   "exponent": 0.705,
+   "est_sec": 33.2,
+   "low_sec": 23.3,
+   "max_fit_est_sec": 15.4,
+   "measured": {
+    "1000": 1.4,
+    "10000": 7.1,
+    "100000": 7.7
+   }
+  },
+  {
+   "task": "echopilot_gender_vjepa2-vitl_128_4000_0",
+   "model": "q",
+   "bw": 3.0,
+   "fold": 0,
+   "plateau_at": 1000,
+   "censored_at": null,
+   "other": [],
+   "exponent": null,
+   "est_sec": 0.0,
+   "low_sec": 0.0,
+   "max_fit_est_sec": 0.0,
+   "measured": {
+    "1000": 0.4
+   }
+  },
+  {
+   "task": "echopilot_gender_vjepa2-vitl_128_4000_0",
+   "model": "q",
+   "bw": 3.0,
+   "fold": 1,
+   "plateau_at": 1000,
+   "censored_at": null,
+   "other": [],
+   "exponent": null,
+   "est_sec": 0.0,
+   "low_sec": 0.0,
+   "max_fit_est_sec": 0.0,
+   "measured": {
+    "1000": 0.2
+   }
+  },
+  {
+   "task": "echopilot_gender_vjepa2-vitl_128_4000_0",
+   "model": "q",
+   "bw": 3.0,
+   "fold": 2,
+   "plateau_at": 1000,
+   "censored_at": null,
+   "other": [],
+   "exponent": null,
+   "est_sec": 0.0,
+   "low_sec": 0.0,
+   "max_fit_est_sec": 0.0,
+   "measured": {
+    "1000": 0.3
+   }
+  },
+  {
+   "task": "echopilot_gender_vjepa2-vitl_128_4000_0",
+   "model": "r",
+   "bw": 0.0015625,
+   "fold": 0,
+   "plateau_at": null,
+   "censored_at": null,
+   "other": [],
+   "exponent": 0.811,
+   "est_sec": 371.6,
+   "low_sec": 337.8,
+   "max_fit_est_sec": 201.6,
+   "measured": {
+    "1000": 0.2,
+    "10000": 0.5,
+    "100000": 3.8,
+    "1000000": 63.7,
+    "10000000": 201.6
+   }
+  },
+  {
+   "task": "echopilot_gender_vjepa2-vitl_128_4000_0",
+   "model": "r",
+   "bw": 0.0015625,
+   "fold": 1,
+   "plateau_at": null,
+   "censored_at": null,
+   "other": [],
+   "exponent": 0.818,
+   "est_sec": 382.0,
+   "low_sec": 334.7,
+   "max_fit_est_sec": 253.5,
+   "measured": {
+    "1000": 0.2,
+    "10000": 0.4,
+    "100000": 2.8,
+    "1000000": 37.3,
+    "10000000": 253.5
+   }
+  },
+  {
+   "task": "echopilot_gender_vjepa2-vitl_128_4000_0",
+   "model": "r",
+   "bw": 0.0015625,
+   "fold": 2,
+   "plateau_at": null,
+   "censored_at": null,
+   "other": [],
+   "exponent": 0.853,
+   "est_sec": 479.4,
+   "low_sec": 466.0,
+   "max_fit_est_sec": 210.2,
+   "measured": {
+    "1000": 0.2,
+    "10000": 0.4,
+    "100000": 3.3,
+    "1000000": 124.1,
+    "10000000": 210.2
+   }
+  },
+  {
+   "task": "echopilot_gender_vjepa2-vitl_128_4000_0",
+   "model": "r",
+   "bw": 0.1,
+   "fold": 0,
+   "plateau_at": 100000,
+   "censored_at": null,
+   "other": [],
+   "exponent": 0.667,
+   "est_sec": 30.3,
+   "low_sec": 21.8,
+   "max_fit_est_sec": 13.5,
+   "measured": {
+    "1000": 1.4,
+    "10000": 6.5,
+    "100000": 7.4
+   }
+  },
+  {
+   "task": "echopilot_gender_vjepa2-vitl_128_4000_0",
+   "model": "r",
+   "bw": 0.1,
+   "fold": 1,
+   "plateau_at": 100000,
+   "censored_at": null,
+   "other": [],
+   "exponent": 0.649,
+   "est_sec": 24.5,
+   "low_sec": 17.1,
+   "max_fit_est_sec": 11.8,
+   "measured": {
+    "1000": 1.3,
+    "10000": 5.8,
+    "100000": 4.2
+   }
+  },
+  {
+   "task": "echopilot_gender_vjepa2-vitl_128_4000_0",
+   "model": "r",
+   "bw": 0.1,
+   "fold": 2,
+   "plateau_at": 100000,
+   "censored_at": null,
+   "other": [],
+   "exponent": 0.412,
+   "est_sec": 15.9,
+   "low_sec": 13.4,
+   "max_fit_est_sec": 6.0,
+   "measured": {
+    "1000": 1.2,
+    "10000": 3.1,
+    "100000": 6.0
+   }
+  },
+  {
+   "task": "echopilot_gender_vjepa2-vitl_128_4000_0",
+   "model": "r",
+   "bw": 3.0,
+   "fold": 0,
+   "plateau_at": 1000,
+   "censored_at": null,
+   "other": [],
+   "exponent": null,
+   "est_sec": 0.0,
+   "low_sec": 0.0,
+   "max_fit_est_sec": 0.0,
+   "measured": {
+    "1000": 0.2
+   }
+  },
+  {
+   "task": "echopilot_gender_vjepa2-vitl_128_4000_0",
+   "model": "r",
+   "bw": 3.0,
+   "fold": 1,
+   "plateau_at": 1000,
+   "censored_at": null,
+   "other": [],
+   "exponent": null,
+   "est_sec": 0.0,
+   "low_sec": 0.0,
+   "max_fit_est_sec": 0.0,
+   "measured": {
+    "1000": 0.4
+   }
+  },
+  {
+   "task": "echopilot_gender_vjepa2-vitl_128_4000_0",
+   "model": "r",
+   "bw": 3.0,
+   "fold": 2,
+   "plateau_at": 1000,
+   "censored_at": null,
+   "other": [],
+   "exponent": null,
+   "est_sec": 0.0,
+   "low_sec": 0.0,
+   "max_fit_est_sec": 0.0,
+   "measured": {
+    "1000": 0.2
+   }
+  },
+  {
+   "task": "echopilot_ins_vjepa2-vitl_128_4000_0",
+   "model": "q",
+   "bw": 0.0015625,
+   "fold": 0,
+   "plateau_at": null,
+   "censored_at": null,
+   "other": [],
+   "exponent": 0.826,
+   "est_sec": 488.9,
+   "low_sec": 424.5,
+   "max_fit_est_sec": 301.3,
+   "measured": {
+    "1000": 0.2,
+    "10000": 0.7,
+    "100000": 4.8,
+    "1000000": 56.0,
+    "10000000": 301.3
+   }
+  },
+  {
+   "task": "echopilot_ins_vjepa2-vitl_128_4000_0",
+   "model": "q",
+   "bw": 0.0015625,
+   "fold": 1,
+   "plateau_at": null,
+   "censored_at": null,
+   "other": [],
+   "exponent": 0.922,
+   "est_sec": 606.9,
+   "low_sec": 549.8,
+   "max_fit_est_sec": 337.3,
+   "measured": {
+    "1000": 0.1,
+    "10000": 0.7,
+    "100000": 4.0,
+    "1000000": 101.5,
+    "10000000": 337.3
+   }
+  },
+  {
+   "task": "echopilot_ins_vjepa2-vitl_128_4000_0",
+   "model": "q",
+   "bw": 0.0015625,
+   "fold": 2,
+   "plateau_at": null,
+   "censored_at": null,
+   "other": [],
+   "exponent": 0.891,
+   "est_sec": 694.1,
+   "low_sec": 618.6,
+   "max_fit_est_sec": 444.6,
+   "measured": {
+    "1000": 0.2,
+    "10000": 0.5,
+    "100000": 4.1,
+    "1000000": 82.3,
+    "10000000": 444.6
+   }
+  },
+  {
+   "task": "echopilot_ins_vjepa2-vitl_128_4000_0",
+   "model": "q",
+   "bw": 0.1,
+   "fold": 0,
+   "plateau_at": 100000,
+   "censored_at": null,
+   "other": [],
+   "exponent": 0.899,
+   "est_sec": 50.1,
+   "low_sec": 30.6,
+   "max_fit_est_sec": 27.7,
+   "measured": {
+    "1000": 1.3,
+    "10000": 10.3,
+    "100000": 8.7
+   }
+  },
+  {
+   "task": "echopilot_ins_vjepa2-vitl_128_4000_0",
+   "model": "q",
+   "bw": 0.1,
+   "fold": 1,
+   "plateau_at": 100000,
+   "censored_at": null,
+   "other": [],
+   "exponent": 0.833,
+   "est_sec": 63.2,
+   "low_sec": 38.6,
+   "max_fit_est_sec": 35.7,
+   "measured": {
+    "1000": 2.1,
+    "10000": 14.3,
+    "100000": 7.9
+   }
+  },
+  {
+   "task": "echopilot_ins_vjepa2-vitl_128_4000_0",
+   "model": "q",
+   "bw": 0.1,
+   "fold": 2,
+   "plateau_at": 100000,
+   "censored_at": null,
+   "other": [],
+   "exponent": 0.828,
+   "est_sec": 51.9,
+   "low_sec": 34.7,
+   "max_fit_est_sec": 25.1,
+   "measured": {
+    "1000": 1.5,
+    "10000": 10.1,
+    "100000": 13.0
+   }
+  },
+  {
+   "task": "echopilot_ins_vjepa2-vitl_128_4000_0",
+   "model": "q",
+   "bw": 3.0,
+   "fold": 0,
+   "plateau_at": 1000,
+   "censored_at": null,
+   "other": [],
+   "exponent": null,
+   "est_sec": 0.0,
+   "low_sec": 0.0,
+   "max_fit_est_sec": 0.0,
+   "measured": {
+    "1000": 0.2
+   }
+  },
+  {
+   "task": "echopilot_ins_vjepa2-vitl_128_4000_0",
+   "model": "q",
+   "bw": 3.0,
+   "fold": 1,
+   "plateau_at": 1000,
+   "censored_at": null,
+   "other": [],
+   "exponent": null,
+   "est_sec": 0.0,
+   "low_sec": 0.0,
+   "max_fit_est_sec": 0.0,
+   "measured": {
+    "1000": 0.3
+   }
+  },
+  {
+   "task": "echopilot_ins_vjepa2-vitl_128_4000_0",
+   "model": "q",
+   "bw": 3.0,
+   "fold": 2,
+   "plateau_at": 1000,
+   "censored_at": null,
+   "other": [],
+   "exponent": null,
+   "est_sec": 0.0,
+   "low_sec": 0.0,
+   "max_fit_est_sec": 0.0,
+   "measured": {
+    "1000": 0.3
+   }
+  },
+  {
+   "task": "echopilot_ins_vjepa2-vitl_128_4000_0",
+   "model": "r",
+   "bw": 0.0015625,
+   "fold": 0,
+   "plateau_at": null,
+   "censored_at": null,
+   "other": [],
+   "exponent": 0.857,
+   "est_sec": 535.9,
+   "low_sec": 475.8,
+   "max_fit_est_sec": 327.2,
+   "measured": {
+    "1000": 0.2,
+    "10000": 0.5,
+    "100000": 4.3,
+    "1000000": 69.4,
+    "10000000": 327.2
+   }
+  },
+  {
+   "task": "echopilot_ins_vjepa2-vitl_128_4000_0",
+   "model": "r",
+   "bw": 0.0015625,
+   "fold": 1,
+   "plateau_at": null,
+   "censored_at": null,
+   "other": [],
+   "exponent": 0.778,
+   "est_sec": 299.0,
+   "low_sec": 276.3,
+   "max_fit_est_sec": 164.3,
+   "measured": {
+    "1000": 0.2,
+    "10000": 0.6,
+    "100000": 2.1,
+    "1000000": 53.2,
+    "10000000": 164.3
+   }
+  },
+  {
+   "task": "echopilot_ins_vjepa2-vitl_128_4000_0",
+   "model": "r",
+   "bw": 0.0015625,
+   "fold": 2,
+   "plateau_at": null,
+   "censored_at": null,
+   "other": [],
+   "exponent": 0.774,
+   "est_sec": 364.1,
+   "low_sec": 353.1,
+   "max_fit_est_sec": 119.1,
+   "measured": {
+    "1000": 0.2,
+    "10000": 0.6,
+    "100000": 4.4,
+    "1000000": 119.1,
+    "10000000": 104.7
+   }
+  },
+  {
+   "task": "echopilot_ins_vjepa2-vitl_128_4000_0",
+   "model": "r",
+   "bw": 0.1,
+   "fold": 0,
+   "plateau_at": 100000,
+   "censored_at": null,
+   "other": [],
+   "exponent": 0.544,
+   "est_sec": 30.5,
+   "low_sec": 23.9,
+   "max_fit_est_sec": 11.5,
+   "measured": {
+    "1000": 1.8,
+    "10000": 6.3,
+    "100000": 9.5
+   }
+  },
+  {
+   "task": "echopilot_ins_vjepa2-vitl_128_4000_0",
+   "model": "r",
+   "bw": 0.1,
+   "fold": 1,
+   "plateau_at": 100000,
+   "censored_at": null,
+   "other": [],
+   "exponent": 0.987,
+   "est_sec": 55.2,
+   "low_sec": 34.3,
+   "max_fit_est_sec": 28.7,
+   "measured": {
+    "1000": 1.0,
+    "10000": 9.7,
+    "100000": 13.9
+   }
+  },
+  {
+   "task": "echopilot_ins_vjepa2-vitl_128_4000_0",
+   "model": "r",
+   "bw": 0.1,
+   "fold": 2,
+   "plateau_at": 100000,
+   "censored_at": null,
+   "other": [],
+   "exponent": 1.0,
+   "est_sec": 50.2,
+   "low_sec": 30.4,
+   "max_fit_est_sec": 27.0,
+   "measured": {
+    "1000": 0.9,
+    "10000": 9.0,
+    "100000": 11.5
+   }
+  },
+  {
+   "task": "echopilot_ins_vjepa2-vitl_128_4000_0",
+   "model": "r",
+   "bw": 3.0,
+   "fold": 0,
+   "plateau_at": 1000,
+   "censored_at": null,
+   "other": [],
+   "exponent": null,
+   "est_sec": 0.0,
+   "low_sec": 0.0,
+   "max_fit_est_sec": 0.0,
+   "measured": {
+    "1000": 0.3
+   }
+  },
+  {
+   "task": "echopilot_ins_vjepa2-vitl_128_4000_0",
+   "model": "r",
+   "bw": 3.0,
+   "fold": 1,
+   "plateau_at": 1000,
+   "censored_at": null,
+   "other": [],
+   "exponent": null,
+   "est_sec": 0.0,
+   "low_sec": 0.0,
+   "max_fit_est_sec": 0.0,
+   "measured": {
+    "1000": 0.2
+   }
+  },
+  {
+   "task": "echopilot_ins_vjepa2-vitl_128_4000_0",
+   "model": "r",
+   "bw": 3.0,
+   "fold": 2,
+   "plateau_at": 1000,
+   "censored_at": null,
+   "other": [],
+   "exponent": null,
+   "est_sec": 0.0,
+   "low_sec": 0.0,
+   "max_fit_est_sec": 0.0,
+   "measured": {
+    "1000": 0.3
+   }
+  },
+  {
+   "task": "echopilot_ins_vjepa2-vitl_128_full_0",
+   "model": "q",
+   "bw": 0.0015625,
+   "fold": 0,
+   "plateau_at": null,
+   "censored_at": null,
+   "other": [],
+   "exponent": 0.899,
+   "est_sec": 1260.4,
+   "low_sec": 1228.1,
+   "max_fit_est_sec": 531.8,
+   "measured": {
+    "1000": 0.3,
+    "10000": 1.1,
+    "100000": 6.5,
+    "1000000": 340.4,
+    "10000000": 531.8
+   }
+  },
+  {
+   "task": "echopilot_ins_vjepa2-vitl_128_full_0",
+   "model": "q",
+   "bw": 0.0015625,
+   "fold": 1,
+   "plateau_at": null,
+   "censored_at": null,
+   "other": [],
+   "exponent": 0.922,
+   "est_sec": 1114.6,
+   "low_sec": 1056.6,
+   "max_fit_est_sec": 598.6,
+   "measured": {
+    "1000": 0.2,
+    "10000": 1.2,
+    "100000": 5.0,
+    "1000000": 222.7,
+    "10000000": 598.6
+   }
+  },
+  {
+   "task": "echopilot_ins_vjepa2-vitl_128_full_0",
+   "model": "q",
+   "bw": 0.0015625,
+   "fold": 2,
+   "plateau_at": null,
+   "censored_at": null,
+   "other": [],
+   "exponent": 0.804,
+   "est_sec": 641.5,
+   "low_sec": 559.3,
+   "max_fit_est_sec": 393.2,
+   "measured": {
+    "1000": 0.3,
+    "10000": 1.2,
+    "100000": 5.7,
+    "1000000": 76.0,
+    "10000000": 393.2
+   }
+  },
+  {
+   "task": "echopilot_ins_vjepa2-vitl_128_full_0",
+   "model": "q",
+   "bw": 0.1,
+   "fold": 0,
+   "plateau_at": 100000,
+   "censored_at": null,
+   "other": [],
+   "exponent": 1.007,
+   "est_sec": 131.2,
+   "low_sec": 72.6,
+   "max_fit_est_sec": 79.8,
+   "measured": {
+    "1000": 2.6,
+    "10000": 26.4,
+    "100000": 17.2
+   }
+  },
+  {
+   "task": "echopilot_ins_vjepa2-vitl_128_full_0",
+   "model": "q",
+   "bw": 0.1,
+   "fold": 1,
+   "plateau_at": 100000,
+   "censored_at": null,
+   "other": [],
+   "exponent": 0.989,
+   "est_sec": 153.7,
+   "low_sec": 94.6,
+   "max_fit_est_sec": 80.9,
+   "measured": {
+    "1000": 2.8,
+    "10000": 27.3,
+    "100000": 37.2
+   }
+  },
+  {
+   "task": "echopilot_ins_vjepa2-vitl_128_full_0",
+   "model": "q",
+   "bw": 0.1,
+   "fold": 2,
+   "plateau_at": 100000,
+   "censored_at": null,
+   "other": [],
+   "exponent": 0.987,
+   "est_sec": 127.0,
+   "low_sec": 78.9,
+   "max_fit_est_sec": 65.9,
+   "measured": {
+    "1000": 2.3,
+    "10000": 22.3,
+    "100000": 32.0
+   }
+  },
+  {
+   "task": "echopilot_ins_vjepa2-vitl_128_full_0",
+   "model": "q",
+   "bw": 3.0,
+   "fold": 0,
+   "plateau_at": 1000,
+   "censored_at": null,
+   "other": [],
+   "exponent": null,
+   "est_sec": 0.0,
+   "low_sec": 0.0,
+   "max_fit_est_sec": 0.0,
+   "measured": {
+    "1000": 0.3
+   }
+  },
+  {
+   "task": "echopilot_ins_vjepa2-vitl_128_full_0",
+   "model": "q",
+   "bw": 3.0,
+   "fold": 1,
+   "plateau_at": 1000,
+   "censored_at": null,
+   "other": [],
+   "exponent": null,
+   "est_sec": 0.0,
+   "low_sec": 0.0,
+   "max_fit_est_sec": 0.0,
+   "measured": {
+    "1000": 0.3
+   }
+  },
+  {
+   "task": "echopilot_ins_vjepa2-vitl_128_full_0",
+   "model": "q",
+   "bw": 3.0,
+   "fold": 2,
+   "plateau_at": 1000,
+   "censored_at": null,
+   "other": [],
+   "exponent": null,
+   "est_sec": 0.0,
+   "low_sec": 0.0,
+   "max_fit_est_sec": 0.0,
+   "measured": {
+    "1000": 0.5
+   }
+  },
+  {
+   "task": "echopilot_ins_vjepa2-vitl_128_full_0",
+   "model": "r",
+   "bw": 0.0015625,
+   "fold": 0,
+   "plateau_at": null,
+   "censored_at": null,
+   "other": [],
+   "exponent": 0.766,
+   "est_sec": 556.9,
+   "low_sec": 492.2,
+   "max_fit_est_sec": 314.0,
+   "measured": {
+    "1000": 0.4,
+    "10000": 1.1,
+    "100000": 6.7,
+    "1000000": 81.1,
+    "10000000": 314.0
+   }
+  },
+  {
+   "task": "echopilot_ins_vjepa2-vitl_128_full_0",
+   "model": "r",
+   "bw": 0.0015625,
+   "fold": 1,
+   "plateau_at": null,
+   "censored_at": null,
+   "other": [],
+   "exponent": 0.789,
+   "est_sec": 667.6,
+   "low_sec": 601.3,
+   "max_fit_est_sec": 380.9,
+   "measured": {
+    "1000": 0.4,
+    "10000": 1.2,
+    "100000": 5.6,
+    "1000000": 103.2,
+    "10000000": 380.9
+   }
+  },
+  {
+   "task": "echopilot_ins_vjepa2-vitl_128_full_0",
+   "model": "r",
+   "bw": 0.0015625,
+   "fold": 2,
+   "plateau_at": null,
+   "censored_at": null,
+   "other": [],
+   "exponent": 0.846,
+   "est_sec": 632.0,
+   "low_sec": 613.4,
+   "max_fit_est_sec": 262.2,
+   "measured": {
+    "1000": 0.2,
+    "10000": 1.0,
+    "100000": 6.7,
+    "1000000": 167.8,
+    "10000000": 262.2
+   }
+  },
+  {
+   "task": "echopilot_ins_vjepa2-vitl_128_full_0",
+   "model": "r",
+   "bw": 0.1,
+   "fold": 0,
+   "plateau_at": 100000,
+   "censored_at": null,
+   "other": [],
+   "exponent": 1.081,
+   "est_sec": 115.8,
+   "low_sec": 68.1,
+   "max_fit_est_sec": 63.3,
+   "measured": {
+    "1000": 1.6,
+    "10000": 19.3,
+    "100000": 27.9
+   }
+  },
+  {
+   "task": "echopilot_ins_vjepa2-vitl_128_full_0",
+   "model": "r",
+   "bw": 0.1,
+   "fold": 1,
+   "plateau_at": 100000,
+   "censored_at": null,
+   "other": [],
+   "exponent": 1.108,
+   "est_sec": 125.1,
+   "low_sec": 69.2,
+   "max_fit_est_sec": 73.6,
+   "measured": {
+    "1000": 1.7,
+    "10000": 21.8,
+    "100000": 23.9
+   }
+  },
+  {
+   "task": "echopilot_ins_vjepa2-vitl_128_full_0",
+   "model": "r",
+   "bw": 0.1,
+   "fold": 2,
+   "plateau_at": 100000,
+   "censored_at": null,
+   "other": [],
+   "exponent": 0.979,
+   "est_sec": 100.2,
+   "low_sec": 57.5,
+   "max_fit_est_sec": 58.6,
+   "measured": {
+    "1000": 2.1,
+    "10000": 20.0,
+    "100000": 15.4
+   }
+  },
+  {
+   "task": "echopilot_ins_vjepa2-vitl_128_full_0",
+   "model": "r",
+   "bw": 3.0,
+   "fold": 0,
+   "plateau_at": 1000,
+   "censored_at": null,
+   "other": [],
+   "exponent": null,
+   "est_sec": 0.0,
+   "low_sec": 0.0,
+   "max_fit_est_sec": 0.0,
+   "measured": {
+    "1000": 0.6
+   }
+  },
+  {
+   "task": "echopilot_ins_vjepa2-vitl_128_full_0",
+   "model": "r",
+   "bw": 3.0,
+   "fold": 1,
+   "plateau_at": 1000,
+   "censored_at": null,
+   "other": [],
+   "exponent": null,
+   "est_sec": 0.0,
+   "low_sec": 0.0,
+   "max_fit_est_sec": 0.0,
+   "measured": {
+    "1000": 0.6
+   }
+  },
+  {
+   "task": "echopilot_ins_vjepa2-vitl_128_full_0",
+   "model": "r",
+   "bw": 3.0,
+   "fold": 2,
+   "plateau_at": 1000,
+   "censored_at": null,
+   "other": [],
+   "exponent": null,
+   "est_sec": 0.0,
+   "low_sec": 0.0,
+   "max_fit_est_sec": 0.0,
+   "measured": {
+    "1000": 0.3
+   }
+  }
+ ]
+}

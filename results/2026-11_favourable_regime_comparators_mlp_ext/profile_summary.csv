@@ -1,0 +1,26 @@
+quantity,n_fits,median,min,max
+"seconds per epoch, 1280-640 over 1024-512, same unit, setting, fold and node",135,1.6838804429551597,0.920935234236226,3.626673185022694
+"seconds per epoch, 640-320-160 over 512-256-128, same unit, setting, fold and node",135,1.724984662031192,1.093888257556217,2.336974070200686
+"seconds of one fit to patience 800, 1280-640",135,439.21,221.85,1209.59
+"epochs to patience 800, 1280-640",135,901.0,812.0,2492.0
+"further epochs from patience 400 to 800, 1280-640",135,400.0,400.0,1814.0
+"fits at the epoch limit of 20,000 at patience 800, 1280-640",135,0.0,,
+"seconds of one fit to patience 800, 1024-512",135,260.66,116.91,588.69
+"epochs to patience 800, 1024-512",135,887.0,808.0,2184.0
+"further epochs from patience 400 to 800, 1024-512",135,400.0,400.0,1653.0
+"fits at the epoch limit of 20,000 at patience 800, 1024-512",135,0.0,,
+"seconds of one fit to patience 800, 640-320-160",135,103.63,57.83,195.39
+"epochs to patience 800, 640-320-160",135,887.0,802.0,1743.0
+"further epochs from patience 400 to 800, 640-320-160",135,400.0,400.0,1195.0
+"fits at the epoch limit of 20,000 at patience 800, 640-320-160",135,0.0,,
+"seconds of one fit to patience 800, 512-256-128",135,60.4,38.33,141.36
+"epochs to patience 800, 512-256-128",135,886.0,802.0,2061.0
+"further epochs from patience 400 to 800, 512-256-128",135,400.0,400.0,1585.0
+"fits at the epoch limit of 20,000 at patience 800, 512-256-128",135,0.0,,
+"seconds of one fit to patience 3200, 1792-896 (largest network of the extended ladder)",20,2735.145,1900.37,5778.17
+"epochs to patience 3200, 1792-896",20,3419.0,3208.0,9526.0
+"fits at the epoch limit of 20,000 at patience 3200, 1792-896",20,0.0,,
+"seconds of one fit to patience 3200, 896-448-224 (largest network of the extended ladder)",20,1031.8850000000002,773.36,1386.94
+"epochs to patience 3200, 896-448-224",20,3873.5,3208.0,5536.0
+"fits at the epoch limit of 20,000 at patience 3200, 896-448-224",20,0.0,,
+units and nodes of the profile,540,3.0,2.0,

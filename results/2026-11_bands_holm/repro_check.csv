@@ -1,0 +1,9 @@
+file,rows_new,rows_reported,rows_matched,rows_unmatched,rows_differing_test_f1,max_abs_diff,column_of_max,max_abs_diff_test_f1,differing_strings,byte_identical,rows_differing_delta,raw_verdicts_changed
+rerun_v2/all_results.csv,3190.0,3190.0,3190.0,0.0,37.0,275.0,n_sv,0.1457269322437862,40.0,False,,
+rerun_v2/cell_means.csv,319.0,319.0,319.0,0.0,,27.200000000000045,n_sv_mean,0.012348928261534498,0.0,False,,
+rerun_v2/comparison.csv,968.0,968.0,968.0,0.0,,2.0,wins,0.012348928261534501,0.0,False,159.0,1.0
+best_classical/all_results.csv,520.0,520.0,520.0,0.0,42.0,21.0,n_pred_pos,0.04274179888205076,135.0,False,,
+best_classical/comparison.csv,72.0,72.0,72.0,0.0,,1.0,wins,0.004205134029644602,12.0,False,20.0,0.0
+rerun_v2/summary.md,,,,,,,,,,False,,
+rerun_v2/tier1_v2.tex,,,,,,,,,,False,,
+best_classical/summary.md,,,,,,,,,,False,,

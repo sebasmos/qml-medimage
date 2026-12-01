@@ -1,0 +1,10 @@
+QFX_svc_profile 29764516 (array 0-7, smoke test and profile before the runbook was fixed: eight units, 32 CPUs each, limit 3,600 s per fit, output under /orcd/pool/005/sebasmos/qfx_controls/svm_converged/profile, not used in any result; all 8 tasks completed)
+QFX_svc_unit 29765837 (array 0-119, at most 40 at a time, production: one unit per task, limit 7,200 s per fit with no cap; submitted after commit c8b00bf2 with the runbook was pushed. A first submission of the full array 0-199 was refused by the scheduler, submit limit of the account, so the 200 units go in two arrays)
+QFX_svc_unit 29766575 (array 120-199, at most 40 at a time, production: the other 80 units, same command and limit)
+QFX_svc_unit 29765837 tasks 12 (node3508), 27 (node1705), 58 (node2009), 81 and 82 (node1632) and 29766575 task 187 (node2303): no log file after 34 to 70 minutes; cancelled by their job ids at 08:07 EST; no fit and no part file had been written. Their units (medsiglip-448:11:1 rad-dino:6:2 medsiglip-448:4:5 rad-dino:16:8 medsiglip-448:11:8 rad-dino:6:18 ) submitted again as QFX_svc_unit 29769924 (array 0-5) with these five nodes excluded
+QFX_svc_unit 29769924 task 3 (unit rad-dino:16:8, node1928): no log file after 10:19; cancelled by its job id; no fit and no part file had been written. The unit submitted again as QFX_svc_unit 29770838 (array 0-0) with that node excluded as well
+QFX_svc_aggtest 29766851 (test of svc_aggregate.py and svc_readme.py in subset mode on the 39 units finished at that time, output outside this folder; only the exit status of the two scripts was read)
+QFX_svc_unit 29765837, 29766575, 29769924, 29770838: all tasks ended; 200 of 200 units have one part file (20 Nov 2026, 08:43 EST); no fit failed
+QFX_svc_agg 29772037 (first aggregation of the complete set: outcome, recount of 75 numbers, README; read to write amendment 1)
+QFX_svc_agg 29772545 (aggregation after the descriptive additions of RUNBOOK amendment 1, with the combined table: recount of 103 numbers in agreement)
+QFX_svc_agg 29773053 (final aggregation: README with the sentence for the paper, checksums; aggregates identical to 29772545)

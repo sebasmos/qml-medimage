@@ -1,0 +1,31 @@
+% src: results/2026-11_method_uci_datasets/ (comparison.csv, all_results.csv, datasets.csv; primary = qsvm_b1 at q = min(8, d), balanced accuracy)
+% data: data/r2_all_results.csv <- results/2026-11_method_uci_datasets/all_results.csv (commit 1f5c3f2df1, md5 ca671999f460f4e1ac0e6ddffba6f673)
+% data: data/r2_comparison.csv <- results/2026-11_method_uci_datasets/comparison.csv (commit 1f5c3f2df1, md5 6a4ea6bb50bc807c9791116cb5bf42a4)
+% data: data/r2_datasets.csv <- results/2026-11_method_uci_datasets/datasets.csv (commit 85804998de, md5 26e5575762af3744a1dc4bbbb4bc1669)
+\begin{sidewaystable}[!htbp]
+\centering\footnotesize
+\caption{Ten public binary datasets (specified in advance): balanced accuracy of the class-balanced QSVM ($\beta=1$, $q=8$, and $q=4$ for banknote) against class-balanced linear, RBF and tuned RBF SVMs on the same features, and random forest and gradient boosting on the original features; mean over 10 seeds.}
+\label{tab:uci}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{lrrccccccrrrrrr}
+\toprule
+\textbf{Dataset} & \textbf{Rows} & $q$ & \textbf{QSVM} & Linear & RBF & Tuned RBF & Random forest & Boosting & \multicolumn{2}{c}{QSVM minus RBF} & \multicolumn{2}{c}{QSVM minus linear} & \multicolumn{2}{c}{QSVM minus tuned RBF} \\
+\cmidrule(lr){10-11}\cmidrule(lr){12-13}\cmidrule(lr){14-15}
+ & & & & & & & & & $\Delta$ & $p$ & $\Delta$ & $p$ & $\Delta$ & $p$ \\
+\midrule
+Breast cancer (WDBC) & 569 & 8 & \pcn{0.962}{96.2} & \pcn{0.962}{96.2} & \pcn{0.962}{96.2} & \pcn{0.961}{96.1} & \pcn{0.951}{95.1} & \pcn{0.961}{96.1} & \wcell{\pcn{0.000}{0.0}} & \wcell{1.000} & \tcell{\pcn{0.000}{0.0}} & \tcell{1.000} & \wcell{+\pcn{0.001}{0.1}} & \wcell{1.000} \\
+Ionosphere & 351 & 8 & \pcn{0.890}{89.0} & \pcn{0.841}{84.1} & \pcn{0.906}{90.6} & \pcn{0.907}{90.7} & \pcn{0.923}{92.3} & \pcn{0.905}{90.5} & \lcell{$-$\pcn{0.015}{1.5}} & \lcell{1.000} & \wcell{+\pcn{0.049}{4.9}} & \wcell{0.078} & \lcell{$-$\pcn{0.016}{1.6}} & \lcell{1.000} \\
+Sonar & 208 & 8 & \pcn{0.778}{77.8} & \pcn{0.741}{74.1} & \pcn{0.803}{80.3} & \pcn{0.788}{78.8} & \pcn{0.783}{78.3} & \pcn{0.797}{79.7} & \lcell{$-$\pcn{0.025}{2.5}} & \lcell{0.844} & \wcell{+\pcn{0.036}{3.6}} & \wcell{0.369} & \lcell{$-$\pcn{0.010}{1.0}} & \lcell{1.000} \\
+Spambase & 4601 & 8 & \pcn{0.885}{88.5} & \pcn{0.880}{88.0} & \pcn{0.890}{89.0} & \pcn{0.905}{90.5} & \pcn{0.955}{95.5} & \pcn{0.956}{95.6} & \slcell{$-$\pcn{0.005}{0.5}} & \slcell{0.020} & \wcell{+\pcn{0.006}{0.6}} & \wcell{0.141} & \slcell{$-$\pcn{0.020}{2.0}} & \slcell{0.020} \\
+Banknote & 1372 & 4 & \pcn{0.999}{99.9} & \pcn{0.986}{98.6} & \pcn{0.999}{99.9} & \pcn{0.999}{99.9} & \pcn{0.993}{99.3} & \pcn{0.995}{99.5} & \tcell{\pcn{0.000}{0.0}} & \tcell{1.000} & \wcell{+\pcn{0.012}{1.2}} & \wcell{0.078} & \tcell{\pcn{0.000}{0.0}} & \tcell{1.000} \\
+Pima diabetes & 768 & 8 & \pcn{0.735}{73.5} & \pcn{0.726}{72.6} & \pcn{0.728}{72.8} & \pcn{0.724}{72.4} & \pcn{0.742}{74.2} & \pcn{0.743}{74.3} & \wcell{+\pcn{0.007}{0.7}} & \wcell{1.000} & \wcell{+\pcn{0.010}{1.0}} & \wcell{1.000} & \wcell{+\pcn{0.011}{1.1}} & \wcell{1.000} \\
+Statlog heart & 270 & 8 & \pcn{0.848}{84.8} & \pcn{0.849}{84.9} & \pcn{0.837}{83.7} & \pcn{0.842}{84.2} & \pcn{0.847}{84.7} & \pcn{0.818}{81.8} & \wcell{+\pcn{0.012}{1.2}} & \wcell{1.000} & \lcell{$-$\pcn{0.001}{0.1}} & \lcell{1.000} & \wcell{+\pcn{0.007}{0.7}} & \wcell{1.000} \\
+Statlog Australian & 690 & 8 & \pcn{0.848}{84.8} & \pcn{0.843}{84.3} & \pcn{0.846}{84.6} & \pcn{0.853}{85.3} & \pcn{0.882}{88.2} & \pcn{0.877}{87.7} & \wcell{+\pcn{0.002}{0.2}} & \wcell{1.000} & \wcell{+\pcn{0.005}{0.5}} & \wcell{1.000} & \lcell{$-$\pcn{0.005}{0.5}} & \lcell{1.000} \\
+Statlog German & 1000 & 8 & \pcn{0.701}{70.1} & \pcn{0.711}{71.1} & \pcn{0.709}{70.9} & \pcn{0.706}{70.6} & \pcn{0.718}{71.8} & \pcn{0.714}{71.4} & \lcell{$-$\pcn{0.007}{0.7}} & \lcell{1.000} & \lcell{$-$\pcn{0.010}{1.0}} & \lcell{1.000} & \lcell{$-$\pcn{0.005}{0.5}} & \lcell{1.000} \\
+ILPD (liver) & 583 & 8 & \pcn{0.679}{67.9} & \pcn{0.675}{67.5} & \pcn{0.676}{67.6} & \pcn{0.669}{66.9} & \pcn{0.624}{62.4} & \pcn{0.589}{58.9} & \wcell{+\pcn{0.002}{0.2}} & \wcell{1.000} & \wcell{+\pcn{0.004}{0.4}} & \wcell{1.000} & \wcell{+\pcn{0.009}{0.9}} & \wcell{1.000} \\
+\midrule
+\rowcolor{gainblue}\textbf{Mean difference} & & & & & & & & & \textbf{$-$\pcn{0.003}{0.3}} & & \textbf{+\pcn{0.011}{1.1}} & & \textbf{$-$\pcn{0.003}{0.3}} & \\
+\bottomrule
+\end{tabular}}
+\tablelegend{\keyall{} Differences are QSVM minus the baseline in balanced accuracy; $p$ is Holm-adjusted over the ten datasets (two-sided against the two RBF SVMs, one-sided in the direction of the difference against linear). Tuned RBF: $C$ and bandwidth chosen by inner cross-validation on the training rows. Random forest and boosting see the original, unscaled features and are a ceiling, not a like-for-like comparator. Proportions in percent; differences in percentage points.}
+\end{sidewaystable}

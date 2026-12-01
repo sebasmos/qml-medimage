@@ -1,0 +1,87 @@
+reading,enc,q,N,holds,detail
+R1,rad-dino,8,2000,True,Spearman PI quantum vs RBF 0.976; vs LR 0.976; control quantum vs component rank 0.738
+R3,rad-dino,8,2000,True,top-component |rho_age| 0.365; AUC quantum 0.7151 age-only 0.7743 diff -0.0592
+R4,rad-dino,8,2000,True,top-3 SHAP share 0.762 (uniform 0.375)
+R7,rad-dino,8,2000,False,"LR_ALL minus LR_SINGLE +0.0004 [-0.0008, +0.0017]"
+R8,rad-dino,8,2000,False,"entangled minus noCX -0.0004 [-0.0010, +0.0001]"
+R5,rad-dino,8,2000,True,"age SMD -0.121 [-0.190, -0.060]; share gaps >= 5 points: sex_f; set size 0.024"
+R6,rad-dino,8,2000,False,"Spearman(entropy, |decision|) +0.037 [+0.027, +0.049]"
+R1,rad-dino,8,8000,True,Spearman PI quantum vs RBF 1.000; vs LR 0.905; control quantum vs component rank 0.762
+R3,rad-dino,8,8000,True,top-component |rho_age| 0.367; AUC quantum 0.7215 age-only 0.7743 diff -0.0527
+R4,rad-dino,8,8000,True,top-3 SHAP share 0.759 (uniform 0.375)
+R7,rad-dino,8,8000,False,"LR_ALL minus LR_SINGLE +0.0007 [-0.0002, +0.0015]"
+R8,rad-dino,8,8000,False,"entangled minus noCX -0.0005 [-0.0010, +0.0000]"
+R5,rad-dino,8,8000,True,"age SMD -0.078 [-0.160, -0.008]; share gaps >= 5 points: ap,portable; set size 0.021"
+R6,rad-dino,8,8000,False,"Spearman(entropy, |decision|) +0.062 [+0.043, +0.081]"
+R1,rad-dino,12,2000,True,Spearman PI quantum vs RBF 0.993; vs LR 0.986; control quantum vs component rank 0.545
+R3,rad-dino,12,2000,True,top-component |rho_age| 0.365; AUC quantum 0.7285 age-only 0.7743 diff -0.0457
+R4,rad-dino,12,2000,True,top-3 SHAP share 0.674 (uniform 0.250)
+R7,rad-dino,12,2000,False,"LR_ALL minus LR_SINGLE +0.0002 [-0.0011, +0.0013]"
+R8,rad-dino,12,2000,False,"entangled minus noCX +0.0003 [-0.0004, +0.0011]"
+R5,rad-dino,12,2000,False,"age SMD -0.054 [-0.121, +0.015]; share gaps >= 5 points: none; set size 0.029"
+R6,rad-dino,12,2000,False,"Spearman(entropy, |decision|) -0.004 [-0.015, +0.006]"
+R1,rad-dino,12,8000,True,Spearman PI quantum vs RBF 0.993; vs LR 0.860; control quantum vs component rank 0.636
+R3,rad-dino,12,8000,True,top-component |rho_age| 0.367; AUC quantum 0.7340 age-only 0.7743 diff -0.0402
+R4,rad-dino,12,8000,True,top-3 SHAP share 0.668 (uniform 0.250)
+R7,rad-dino,12,8000,False,"LR_ALL minus LR_SINGLE +0.0008 [-0.0002, +0.0018]"
+R8,rad-dino,12,8000,False,"entangled minus noCX +0.0001 [-0.0005, +0.0007]"
+R5,rad-dino,12,8000,True,"age SMD -0.092 [-0.170, -0.015]; share gaps >= 5 points: ap,portable; set size 0.014"
+R6,rad-dino,12,8000,False,"Spearman(entropy, |decision|) +0.008 [-0.006, +0.020]"
+R1,rad-dino,16,2000,True,Spearman PI quantum vs RBF 0.997; vs LR 0.959; control quantum vs component rank 0.550
+R3,rad-dino,16,2000,True,top-component |rho_age| 0.365; AUC quantum 0.7341 age-only 0.7743 diff -0.0402
+R4,rad-dino,16,2000,True,top-3 SHAP share 0.686 (uniform 0.188)
+R7,rad-dino,16,2000,False,"LR_ALL minus LR_SINGLE -0.0005 [-0.0018, +0.0007]"
+R8,rad-dino,16,2000,False,"entangled minus noCX +0.0005 [-0.0005, +0.0014]"
+R5,rad-dino,16,2000,True,"age SMD -0.117 [-0.195, -0.045]; share gaps >= 5 points: sex_f,portable; set size 0.020"
+R6,rad-dino,16,2000,False,"Spearman(entropy, |decision|) +0.074 [+0.064, +0.084]"
+R1,rad-dino,16,8000,True,Spearman PI quantum vs RBF 0.997; vs LR 0.874; control quantum vs component rank 0.609
+R3,rad-dino,16,8000,True,top-component |rho_age| 0.367; AUC quantum 0.7420 age-only 0.7743 diff -0.0322
+R4,rad-dino,16,8000,True,top-3 SHAP share 0.633 (uniform 0.188)
+R7,rad-dino,16,8000,False,"LR_ALL minus LR_SINGLE +0.0012 [-0.0000, +0.0023]"
+R8,rad-dino,16,8000,False,"entangled minus noCX +0.0013 [+0.0007, +0.0018]"
+R5,rad-dino,16,8000,True,"age SMD -0.049 [-0.121, +0.033]; share gaps >= 5 points: portable; set size 0.021"
+R6,rad-dino,16,8000,False,"Spearman(entropy, |decision|) +0.032 [+0.020, +0.044]"
+R1,medsiglip,8,2000,True,Spearman PI quantum vs RBF 1.000; vs LR 0.976; control quantum vs component rank 0.452
+R3,medsiglip,8,2000,True,top-component |rho_age| 0.408; AUC quantum 0.7305 age-only 0.7743 diff -0.0438
+R4,medsiglip,8,2000,True,top-3 SHAP share 0.722 (uniform 0.375)
+R7,medsiglip,8,2000,False,"LR_ALL minus LR_SINGLE +0.0025 [+0.0014, +0.0035]"
+R8,medsiglip,8,2000,False,"entangled minus noCX +0.0013 [+0.0007, +0.0020]"
+R5,medsiglip,8,2000,True,"age SMD -0.230 [-0.314, -0.142]; share gaps >= 5 points: sex_f,ap,portable; set size 0.019"
+R6,medsiglip,8,2000,False,"Spearman(entropy, |decision|) -0.068 [-0.084, -0.051]"
+R1,medsiglip,8,8000,True,Spearman PI quantum vs RBF 1.000; vs LR 1.000; control quantum vs component rank 0.476
+R3,medsiglip,8,8000,True,top-component |rho_age| 0.408; AUC quantum 0.7346 age-only 0.7743 diff -0.0396
+R4,medsiglip,8,8000,True,top-3 SHAP share 0.726 (uniform 0.375)
+R7,medsiglip,8,8000,False,"LR_ALL minus LR_SINGLE +0.0011 [-0.0003, +0.0024]"
+R8,medsiglip,8,8000,False,"entangled minus noCX +0.0000 [-0.0003, +0.0004]"
+R5,medsiglip,8,8000,True,"age SMD +0.022 [-0.060, +0.103]; share gaps >= 5 points: sex_f,ap,portable; set size 0.017"
+R6,medsiglip,8,8000,False,"Spearman(entropy, |decision|) -0.038 [-0.056, -0.018]"
+R1,medsiglip,12,2000,True,Spearman PI quantum vs RBF 1.000; vs LR 1.000; control quantum vs component rank 0.531
+R3,medsiglip,12,2000,True,top-component |rho_age| 0.408; AUC quantum 0.7530 age-only 0.7743 diff -0.0212
+R4,medsiglip,12,2000,True,top-3 SHAP share 0.596 (uniform 0.250)
+R7,medsiglip,12,2000,False,"LR_ALL minus LR_SINGLE +0.0034 [+0.0019, +0.0049]"
+R8,medsiglip,12,2000,False,"entangled minus noCX -0.0003 [-0.0008, +0.0002]"
+R5,medsiglip,12,2000,True,"age SMD -0.136 [-0.194, -0.073]; share gaps >= 5 points: sex_f; set size 0.026"
+R6,medsiglip,12,2000,False,"Spearman(entropy, |decision|) -0.008 [-0.024, +0.007]"
+R1,medsiglip,12,8000,True,Spearman PI quantum vs RBF 1.000; vs LR 0.979; control quantum vs component rank 0.580
+R3,medsiglip,12,8000,True,top-component |rho_age| 0.408; AUC quantum 0.7586 age-only 0.7743 diff -0.0157
+R4,medsiglip,12,8000,True,top-3 SHAP share 0.593 (uniform 0.250)
+R7,medsiglip,12,8000,False,"LR_ALL minus LR_SINGLE +0.0011 [-0.0001, +0.0021]"
+R8,medsiglip,12,8000,False,"entangled minus noCX +0.0000 [-0.0004, +0.0005]"
+R5,medsiglip,12,8000,True,"age SMD -0.033 [-0.122, +0.055]; share gaps >= 5 points: sex_f,ap,portable; set size 0.013"
+R6,medsiglip,12,8000,False,"Spearman(entropy, |decision|) +0.020 [-0.002, +0.039]"
+R1,medsiglip,16,2000,True,Spearman PI quantum vs RBF 0.997; vs LR 0.991; control quantum vs component rank 0.650
+R3,medsiglip,16,2000,True,top-component |rho_age| 0.408; AUC quantum 0.7554 age-only 0.7743 diff -0.0189
+R4,medsiglip,16,2000,True,top-3 SHAP share 0.580 (uniform 0.188)
+R7,medsiglip,16,2000,False,"LR_ALL minus LR_SINGLE +0.0024 [+0.0010, +0.0039]"
+R8,medsiglip,16,2000,False,"entangled minus noCX +0.0003 [-0.0003, +0.0008]"
+R5,medsiglip,16,2000,True,"age SMD -0.135 [-0.212, -0.060]; share gaps >= 5 points: sex_f; set size 0.015"
+R6,medsiglip,16,2000,False,"Spearman(entropy, |decision|) -0.026 [-0.042, -0.011]"
+R1,medsiglip,16,8000,True,Spearman PI quantum vs RBF 0.991; vs LR 0.953; control quantum vs component rank 0.744
+R3,medsiglip,16,8000,True,top-component |rho_age| 0.408; AUC quantum 0.7614 age-only 0.7743 diff -0.0128
+R4,medsiglip,16,8000,True,top-3 SHAP share 0.589 (uniform 0.188)
+R7,medsiglip,16,8000,False,"LR_ALL minus LR_SINGLE +0.0008 [-0.0004, +0.0019]"
+R8,medsiglip,16,8000,False,"entangled minus noCX -0.0005 [-0.0010, -0.0000]"
+R5,medsiglip,16,8000,True,"age SMD -0.100 [-0.164, -0.037]; share gaps >= 5 points: ap,portable; set size 0.023"
+R6,medsiglip,16,8000,False,"Spearman(entropy, |decision|) -0.028 [-0.047, -0.007]"
+R2,rad-dino,8,2000,False,max relative violation entangled 9.991e-01; noCX 4.311e-15
+R2,medsiglip,8,2000,False,max relative violation entangled 9.998e-01; noCX 5.357e-15

@@ -1,0 +1,90 @@
+{
+  "status": "COMPLETE",
+  "post_hoc": true,
+  "zero_new_model_fits": true,
+  "r_boot": 2000,
+  "n_shards": 11,
+  "total_contrasts": 1344,
+  "group_I_total_contrasts": 1078,
+  "group_I_seed_only_contrasts": 352,
+  "group_I_clu_only_contrasts": 726,
+  "group_II_calibration_contrasts": 266,
+  "total_changed_seed_vs_two": 153,
+  "total_changed_stored_vs_two": 201,
+  "group_I_changed_seed_vs_two": 117,
+  "group_I_changed_stored_vs_two": 199,
+  "group_II_changed_seed_vs_two": 36,
+  "group_II_changed_stored_vs_two": 2,
+  "median_width_ratio_two_over_seed_t_all": 1.2701895570634927,
+  "median_width_ratio_two_over_seed_t_group_I": 1.1822563171754905,
+  "median_width_ratio_two_over_seed_t_group_II": 1.4905004500526835,
+  "median_width_ratio_clu_over_seed_t_all": 0.727706787437728,
+  "median_width_ratio_two_over_nested_s20": 1.0023363668862824,
+  "inventory_total_rows": 62,
+  "inventory_counts_by_status": {
+    "NO_PER_ROW_SCORES_STORED_NO_NEW_FITS": 34,
+    "ALREADY_DISJOINT_GROUPS_G18": 10,
+    "VERIFIED_ALREADY_TWO_LEVEL": 6,
+    "RECOMPUTED_PREVIOUSLY_SEED_ONLY": 5,
+    "N/A_DESCRIPTIVE_OR_SIMULATOR": 4,
+    "RECOMPUTED_UPGRADED_CLU_TO_TWO": 2,
+    "SINGLE_SPLIT_PATIENT_CLUSTER_ALREADY_EXACT": 1
+  },
+  "shards": {
+    "00_t07c_to": {
+      "rows": 60,
+      "slurm_job_id": "30957270",
+      "slurm_node": "node1610"
+    },
+    "01_t07d_to": {
+      "rows": 256,
+      "slurm_job_id": "30957631",
+      "slurm_node": "node2507"
+    },
+    "02_hybrid_b_c13": {
+      "rows": 96,
+      "slurm_job_id": "30957632",
+      "slurm_node": "node2507"
+    },
+    "03_hybrid_l56_t07b": {
+      "rows": 80,
+      "slurm_job_id": "30958272",
+      "slurm_node": "node1610"
+    },
+    "04_echo_10splits": {
+      "rows": 16,
+      "slurm_job_id": "30957274",
+      "slurm_node": "node1610"
+    },
+    "05_pool_s5_s6": {
+      "rows": 174,
+      "slurm_job_id": "30957275",
+      "slurm_node": "node1610"
+    },
+    "06_p4_bottleneck": {
+      "rows": 396,
+      "slurm_job_id": "30957276",
+      "slurm_node": "node1611"
+    },
+    "07_bands_tunedq": {
+      "rows": 78,
+      "slurm_job_id": "30957934",
+      "slurm_node": "node2704"
+    },
+    "08_bands_widegrid_ab": {
+      "rows": 96,
+      "slurm_job_id": "30958043",
+      "slurm_node": "node2704"
+    },
+    "09_bands_2rep_ins_find": {
+      "rows": 60,
+      "slurm_job_id": "30957628",
+      "slurm_node": "node3111"
+    },
+    "10_bands_pool_x8": {
+      "rows": 32,
+      "slurm_job_id": "30957245",
+      "slurm_node": "node1611"
+    }
+  }
+}

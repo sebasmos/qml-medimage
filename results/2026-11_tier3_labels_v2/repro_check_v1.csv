@@ -1,0 +1,4 @@
+group,n_rows_compared,max_abs_diff_test_f1,mean_abs_diff_test_f1,n_identical_1e9,same_file_name,same_n_rows,check
+medsiglip-448 seed 0 (MedSigLIP in both folders),45,0.005289291882556224,0.00011753981961236054,44,True,True,
+medsiglip-448 seeds 1 to 4 (old = generic SigLIP),180,0.4223187858177467,0.09134100808209074,0,True,True,
+rad-dino seeds 0 to 4 (same files),225,0.04525418748163387,0.006247248489120539,68,True,True,FAIL

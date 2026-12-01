@@ -1,0 +1,37 @@
+quantity,recount,aggregate,agree
+"lead over the best classical model, medsiglip-448-v2",0.021579264617239306,0.0215792646172393,1
+"two-sided sign-flip p, medsiglip-448-v2",0.015625,0.015625,1
+"adjusted p (two encoders), medsiglip-448-v2",0.03125,0.03125,1
+"draws ahead, medsiglip-448-v2",7.0,7.0,1
+"draws behind, medsiglip-448-v2",0.0,0.0,1
+"ratio to the stored 20-seed lead, medsiglip-448-v2",1.0711488537862457,1.071148853786245,1
+"stored range, lower end, medsiglip-448-v2",0.01549379245369035,0.0154937924536903,1
+"stored range, upper end, medsiglip-448-v2",0.02486513592778883,0.0248651359277888,1
+"lead at 4 qubits, medsiglip-448-v2",0.005424954792043428,0.0054249547920434,1
+"draws ahead at 4 qubits, medsiglip-448-v2",5.0,5.0,1
+"lead at 6 qubits, medsiglip-448-v2",0.019891500904159126,0.0198915009041591,1
+"draws ahead at 6 qubits, medsiglip-448-v2",7.0,7.0,1
+"lead at 8 qubits, medsiglip-448-v2",0.019891500904159126,0.0198915009041591,1
+"draws ahead at 8 qubits, medsiglip-448-v2",6.0,6.0,1
+"lead at 11 qubits, medsiglip-448-v2",0.027124773960217,0.027124773960217,1
+"draws ahead at 11 qubits, medsiglip-448-v2",7.0,7.0,1
+"lead at 16 qubits, medsiglip-448-v2",0.03556359252561785,0.0355635925256178,1
+"draws ahead at 16 qubits, medsiglip-448-v2",7.0,7.0,1
+"lead over the best classical model, rad-dino",0.0212176009644364,0.0212176009644364,1
+"two-sided sign-flip p, rad-dino",0.015625,0.015625,1
+"adjusted p (two encoders), rad-dino",0.03125,0.03125,1
+"draws ahead, rad-dino",7.0,7.0,1
+"draws behind, rad-dino",0.0,0.0,1
+"ratio to the stored 20-seed lead, rad-dino",1.6058825108015997,1.6058825108015895,1
+"stored range, lower end, rad-dino",0.009376358138191973,0.0093763581381919,1
+"stored range, upper end, rad-dino",0.017066573464828955,0.0170665734648289,1
+"lead at 4 qubits, rad-dino",0.001205545509342947,0.0012055455093429,1
+"draws ahead at 4 qubits, rad-dino",3.0,3.0,1
+"lead at 6 qubits, rad-dino",0.012055455093429772,0.0120554550934297,1
+"draws ahead at 6 qubits, rad-dino",5.0,5.0,1
+"lead at 8 qubits, rad-dino",0.02471368294153104,0.024713682941531,1
+"draws ahead at 8 qubits, rad-dino",7.0,7.0,1
+"lead at 11 qubits, rad-dino",0.027124773960216984,0.0271247739602169,1
+"draws ahead at 11 qubits, rad-dino",7.0,7.0,1
+"lead at 16 qubits, rad-dino",0.040988547317661266,0.0409885473176612,1
+"draws ahead at 16 qubits, rad-dino",7.0,7.0,1

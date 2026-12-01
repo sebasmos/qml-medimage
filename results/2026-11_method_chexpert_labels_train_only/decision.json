@@ -1,0 +1,55 @@
+{
+  "folder": "results/2026-11_method_chexpert_labels_train_only",
+  "gap_id": "GAP-2b",
+  "post_hoc": true,
+  "n_units_core": 540,
+  "n_units_null": 540,
+  "n_units_s1": 45,
+  "folder_verdict": "SAME",
+  "favourable_b1_to": 0,
+  "favourable_b1_t": 0,
+  "favourable_b025_to": 0,
+  "favourable_b025_t": 0,
+  "favourable_null_to": 0,
+  "favourable_null_t": 0,
+  "null_holm_sig_to": 2,
+  "null_holm_sig_t": 2,
+  "top3_q8_to": [
+    "No Finding",
+    "Atelectasis",
+    "Pleural Effusion"
+  ],
+  "top3_q8_t": [
+    "No Finding",
+    "Atelectasis",
+    "Pleural Effusion"
+  ],
+  "main_table_verdict_changes": 0,
+  "qsvm_bal_cell_verdict_changes_162": 0,
+  "all_core_cell_verdict_changes_324": 0,
+  "changed_cell_rows": [],
+  "holm_sig_counts_to": {
+    "qsvm_bal_svm_linear_bal": 3,
+    "qsvm_bal_svm_rbf_bal": 0,
+    "qsvm_bal_svm_rbf_cv": 0,
+    "qsvm_bal_b0.25_svm_linear_bal": 0,
+    "qsvm_bal_b0.25_svm_rbf_bal": 0,
+    "qsvm_bal_b0.25_svm_rbf_cv": 0
+  },
+  "holm_sig_counts_t": {
+    "qsvm_bal_svm_linear_bal": 3,
+    "qsvm_bal_svm_rbf_bal": 0,
+    "qsvm_bal_svm_rbf_cv": 0,
+    "qsvm_bal_b0.25_svm_linear_bal": 0,
+    "qsvm_bal_b0.25_svm_rbf_bal": 0,
+    "qsvm_bal_b0.25_svm_rbf_cv": 0
+  },
+  "stored_t_recompute_max_diff": 9.974659986866641e-17,
+  "units_with_test_outside_minus1_1": 398,
+  "units_with_zero_outside_range": 142,
+  "zero_outside_det_identical_rows": "564/568",
+  "zero_outside_det_max_abs_diff": 0.006658075601374658,
+  "mean_test_rows_outside_per_unit": 1.7907407407407407,
+  "max_abs_test_angle": 1.463779091835022,
+  "clean_export_verdict": "REPRODUCED"
+}

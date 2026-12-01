@@ -1,0 +1,14 @@
+family,headline,R1_tracked,R1_clean,R2_tracked,R2_clean,replicates_tracked,replicates_clean,changed
+A,True,True,True,True,True,True,True,False
+B1,True,True,True,True,True,True,True,False
+B2,True,True,True,True,True,True,True,False
+B3,True,True,True,True,True,True,True,False
+B4,False,True,True,True,True,True,True,False
+B5,False,True,True,True,True,True,True,False
+B6,False,True,True,True,True,True,True,False
+C-pca,False,True,True,True,True,True,True,False
+C-full,False,False,False,True,True,False,False,False
+C-pooled,True,False,False,True,True,False,False,False
+C-pca-oracle,False,True,True,True,True,True,True,False
+C-full-oracle,False,True,True,True,True,True,True,False
+C-pooled-oracle,False,True,True,True,True,True,True,False

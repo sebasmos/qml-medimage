@@ -1,0 +1,77 @@
+{
+ "init_time": 1794437016.433223,
+ "init_time_text": "2026-11-11 17:43:36 EST",
+ "git_head": "bf9142af976daccb77e983a06b015cbc414eab78",
+ "work": "/orcd/pool/005/sebasmos/s9r_scale",
+ "parts": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/results/2026-11_method_larger_n/S9_rerun/parts",
+ "grids": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/results/2026-11_method_larger_n/S9/grids.json",
+ "code_md5": {
+  "S9/s9_run.py": "0c92d048eb951c8c2e7dc868a374e368",
+  "S9/s9_lib.py": "32727f068062ad2dd7471738ac15604d",
+  "S9/grids.json": "0e5b6b2a15f7f2016497a0fb833ed085",
+  "S9_rerun/s9r_run.py": "086d3835f4b57dd7245b66727c56b223"
+ },
+ "input_md5": {
+  "pub_covtype_c2.npz": "2cf2ea68b1cc86675453a5a18befe477",
+  "split.npz": "4bc353edfc4f2357649bd42d76d88196",
+  "pool_rad-dino.npz": "0f1720beedcf58d149b3850c66f9974b",
+  "pool_medsiglip.npz": "6c243dd308c3a863c3f88e813649821c",
+  "echo_vjepa2-vitl.npz": "c6f5a75f888213bdf112e1abccda8ce4",
+  "echo_vjepa2.1-vitl-mimic-pt-100.npz": "d87bfc308af28b08ecb28f6d6d39e509"
+ },
+ "input_mtime": {
+  "pub_covtype_c2.npz": "2026-11-08 15:54:11",
+  "split.npz": "2026-11-08 16:11:06",
+  "pool_rad-dino.npz": "2026-11-08 16:10:13",
+  "pool_medsiglip.npz": "2026-11-08 16:10:13",
+  "echo_vjepa2-vitl.npz": "2026-11-09 17:05:16",
+  "echo_vjepa2.1-vitl-mimic-pt-100.npz": "2026-11-09 17:05:23"
+ },
+ "versions_at_init": {
+  "python": "3.11.14",
+  "numpy": "2.2.6",
+  "scipy": "1.14.1",
+  "sklearn": "1.6.1",
+  "libsvm": "bundled with scikit-learn 1.6.1",
+  "joblib": "1.4.2",
+  "pandas": "3.0.1",
+  "torch": "2.6.0+cu124",
+  "triton": "3.2.0",
+  "torch_cuda": "12.4",
+  "gpu": null,
+  "host": "login008",
+  "job": null,
+  "env": "/home/sebasmos/orcd/pool/envs/qml-embed",
+  "threads": {
+   "OMP_NUM_THREADS": null,
+   "OPENBLAS_NUM_THREADS": null,
+   "MKL_NUM_THREADS": null,
+   "S9_THREADS": null
+  },
+  "time": "2026-11-11 17:43:37 EST",
+  "cupy": "13.6.0 (installed, not used by S9)",
+  "blas": [
+   {
+    "api": "openblas",
+    "version": "0.3.29",
+    "threads": 64
+   },
+   {
+    "api": "openmp",
+    "version": null,
+    "threads": 32
+   },
+   {
+    "api": "openblas",
+    "version": "0.3.27.dev",
+    "threads": 64
+   },
+   {
+    "api": "openmp",
+    "version": null,
+    "threads": 64
+   }
+  ]
+ },
+ "n_tasks": 169
+}

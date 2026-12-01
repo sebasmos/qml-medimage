@@ -1,0 +1,38 @@
+{
+  "status": "REPRODUCED",
+  "export_commit": "757742b44352c69e527b16d529e2eebca58a1f3e",
+  "shards_checked": 2,
+  "total_shards": 11,
+  "coverage_pct": 18.18,
+  "all_nodes_disjoint": true,
+  "max_abs_diff": 0.0,
+  "total_verdict_or_string_changes": 0,
+  "per_shard": [
+    {
+      "shard_id": 0,
+      "shard_tag": "t07c_to",
+      "n_rows": 60,
+      "prod_job_id": "30957270",
+      "prod_node": "node1610",
+      "clean_job_id": "30959148",
+      "clean_node": "node1603",
+      "node_disjoint": true,
+      "max_abs_diff": 0.0,
+      "verdict_or_string_changes": 0,
+      "pass": true
+    },
+    {
+      "shard_id": 2,
+      "shard_tag": "hybrid_b_c13",
+      "n_rows": 96,
+      "prod_job_id": "30957632",
+      "prod_node": "node2507",
+      "clean_job_id": "30959148",
+      "clean_node": "node1603",
+      "node_disjoint": true,
+      "max_abs_diff": 0.0,
+      "verdict_or_string_changes": 0,
+      "pass": true
+    }
+  ]
+}

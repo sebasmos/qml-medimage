@@ -1,0 +1,46 @@
+{
+  "exact_form": {
+    "p_d_symbolic_diff": 0,
+    "m_d_symbolic_diff": 0,
+    "H_Md_H_equals_Td": true,
+    "q1_overlap_symbolic_diff": 0,
+    "q2_overlap_symbolic_diff": 0,
+    "q3_overlap_60digit_diff": 8.361093117310696e-199
+  },
+  "step_constants": {
+    "k3_min_rational": "29/32",
+    "k3_true_at_quarter": 0.9096065335014388,
+    "f_min_rational": "27/32",
+    "r_coeff_rational": "64/27",
+    "r_max_exact_rational": "16/27",
+    "step2_D_coeff_using_0p6": "184/135 (1.362963)",
+    "step2_D_coeff_exact": "992/729 (1.360768)",
+    "step2_rho_coeff": "8/27 (0.296296)",
+    "step3_first_term_at_quarter_over_D4": 0.03178091975708234,
+    "step3_d1_rational_bound": "14462/21025 (0.687848)",
+    "step3_d2_a_lower_bound": "12/145 (0.082759)",
+    "step3_d2_M_inv": "145/133 (1.090226)",
+    "step3_d2_M_log": 1.0438140882357494,
+    "step3_d2_D2_with_Minv_crude": 1.8379731656728027,
+    "step3_d2_Dr_with_Minv": 1.2030075187969924,
+    "step3_d2_D2_naive_r1_diagnostic": 1.9446855463887693,
+    "step4_young_const": 2,
+    "step4_paper_sum_const": 4.56,
+    "step4_tighter_proof_const": 3.9515949068269043,
+    "corollary_const": "20/3",
+    "rule_c4_at_256": 1.6666666666666667,
+    "rule_c4_at_1152": 0.7856742013183862
+  },
+  "cubic_and_asymptotic": {
+    "order1": "0",
+    "order2": "5*d1**2/4 + 3*d2**2/4 + 3*d3**2/4",
+    "order3": "-d1*d2*s2 - d2**2*s1/2 - d2*d3*s3/2",
+    "order4": "23*d1**4/96 - d1**2*s1**2/4 - d1*d2*d3**2/4 + d1*d3*s2*s3 + d2**4/32 - d2**2*s2**2/4 + d2*d3*s1*s3/2 + d3**4/32 + d3**2*s1*s2/2 - d3**2*s3**2/4",
+    "lambda_q2_exact": "0.8090169943749474",
+    "lambda_inf_exact": "0.8674850621292915",
+    "alpha_inf_decay": "0.3171826465067717",
+    "mu_rel_q2_exact": "0.9479696304861925",
+    "mu_rel_inf_exact": "1.042840107106986"
+  },
+  "status": "PASS"
+}

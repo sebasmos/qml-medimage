@@ -1,0 +1,409 @@
+item,recount,table,agree
+k0j0 | s0_9 | train_only | edge C low | share,0.0,0.0,True
+k0j0 | s0_9 | train_only | edge C low | difference of the two means,0.2560302005155798,0.2560302005155798,True
+k0j0 | s0_9 | train_only | edge C low | status,closed (share),closed (share),True
+k0j0 | s0_9 | train_only | edge C high | share,0.08,0.08,True
+k0j0 | s0_9 | train_only | edge C high | difference of the two means,0.005990520787276021,0.005990520787276,True
+k0j0 | s0_9 | train_only | edge C high | status,closed (share),closed (share),True
+k0j0 | s0_9 | train_only | edge bandwidth low | share,0.43333333333333335,0.4333333333333333,True
+k0j0 | s0_9 | train_only | edge bandwidth low | difference of the two means,9.277184554279394e-05,9.277184554279394e-05,True
+k0j0 | s0_9 | train_only | edge bandwidth low | status,closed (flat),closed (flat),True
+k0j0 | s0_9 | train_only | edge bandwidth high | share,0.0,0.0,True
+k0j0 | s0_9 | train_only | edge bandwidth high | difference of the two means,0.053658527702920955,0.0536585277029207,True
+k0j0 | s0_9 | train_only | edge bandwidth high | status,closed (share),closed (share),True
+k0j0 | s0_9 | train_only | W-rbf | difference,0.00010120243869009453,0.00010120243869,True
+k0j0 | s0_9 | train_only | W-rbf | sign-flip p,0.87890625,0.87890625,True
+k0j0 | s0_9 | train_only | W-rbf | adjusted p,0.87890625,0.87890625,True
+k0j0 | s0_9 | train_only | W-rbf | interval low,-0.00321718326569158,-0.0032171832656915,True
+k0j0 | s0_9 | train_only | W-rbf | interval high,0.0032505657499418855,0.0032505657499418,True
+k0j0 | s0_9 | train_only | W-rbf | word,level,level,True
+k0j0 | s0_9 | train_only | W-pool | difference,-0.029121807427058728,-0.0291218074270587,True
+k0j0 | s0_9 | train_only | W-pool | sign-flip p,0.001953125,0.001953125,True
+k0j0 | s0_9 | train_only | W-pool | adjusted p,0.009765625,0.009765625,True
+k0j0 | s0_9 | train_only | W-pool | interval low,-0.04393123280894405,-0.043931232808944,True
+k0j0 | s0_9 | train_only | W-pool | interval high,-0.014340015641905391,-0.0143400156419053,True
+k0j0 | s0_9 | train_only | W-pool | word,behind,behind,True
+k1j0 | s0_9 | train_only | edge C low | share,0.0,0.0,True
+k1j0 | s0_9 | train_only | edge C low | difference of the two means,0.2560302005155798,0.2560302005155798,True
+k1j0 | s0_9 | train_only | edge C low | status,closed (share),closed (share),True
+k1j0 | s0_9 | train_only | edge C high | share,0.16666666666666666,0.1666666666666666,True
+k1j0 | s0_9 | train_only | edge C high | difference of the two means,0.0014820131594502906,0.0014820131594502,True
+k1j0 | s0_9 | train_only | edge C high | status,open,open,True
+k1j0 | s0_9 | train_only | edge bandwidth low | share,0.26666666666666666,0.2666666666666666,True
+k1j0 | s0_9 | train_only | edge bandwidth low | difference of the two means,0.0012373923962770705,0.001237392396277,True
+k1j0 | s0_9 | train_only | edge bandwidth low | status,open,open,True
+k1j0 | s0_9 | train_only | edge bandwidth high | share,0.0,0.0,True
+k1j0 | s0_9 | train_only | edge bandwidth high | difference of the two means,0.053658527702920955,0.0536585277029207,True
+k1j0 | s0_9 | train_only | edge bandwidth high | status,closed (share),closed (share),True
+k1j0 | s0_9 | train_only | W-rbf | difference,-0.00010191932578455486,-0.0001019193257845,True
+k1j0 | s0_9 | train_only | W-rbf | sign-flip p,0.923828125,0.923828125,True
+k1j0 | s0_9 | train_only | W-rbf | adjusted p,0.923828125,0.923828125,True
+k1j0 | s0_9 | train_only | W-rbf | interval low,-0.0035508370022354543,-0.0035508370022354,True
+k1j0 | s0_9 | train_only | W-rbf | interval high,0.003329798885225472,0.0033297988852254,True
+k1j0 | s0_9 | train_only | W-rbf | word,level,level,True
+k1j0 | s0_9 | train_only | W-pool | difference,-0.02932492919153338,-0.0293249291915333,True
+k1j0 | s0_9 | train_only | W-pool | sign-flip p,0.001953125,0.001953125,True
+k1j0 | s0_9 | train_only | W-pool | adjusted p,0.009765625,0.009765625,True
+k1j0 | s0_9 | train_only | W-pool | interval low,-0.04369041993502699,-0.0436904199350269,True
+k1j0 | s0_9 | train_only | W-pool | interval high,-0.014567130810778981,-0.0145671308107789,True
+k1j0 | s0_9 | train_only | W-pool | word,behind,behind,True
+k2j0 | s0_9 | train_only | edge C low | share,0.0,0.0,True
+k2j0 | s0_9 | train_only | edge C low | difference of the two means,0.2560302005155798,0.2560302005155798,True
+k2j0 | s0_9 | train_only | edge C low | status,closed (share),closed (share),True
+k2j0 | s0_9 | train_only | edge C high | share,0.21333333333333335,0.2133333333333333,True
+k2j0 | s0_9 | train_only | edge C high | difference of the two means,0.00023751737525945504,0.0002375173752594,True
+k2j0 | s0_9 | train_only | edge C high | status,closed (flat),closed (flat),True
+k2j0 | s0_9 | train_only | edge bandwidth low | share,0.18,0.18,True
+k2j0 | s0_9 | train_only | edge bandwidth low | difference of the two means,0.001131625120182056,0.0011316251201821,True
+k2j0 | s0_9 | train_only | edge bandwidth low | status,open,open,True
+k2j0 | s0_9 | train_only | edge bandwidth high | share,0.0,0.0,True
+k2j0 | s0_9 | train_only | edge bandwidth high | difference of the two means,0.053658527702920955,0.0536585277029207,True
+k2j0 | s0_9 | train_only | edge bandwidth high | status,closed (share),closed (share),True
+k2j0 | s0_9 | train_only | W-rbf | difference,-0.0004859186189515899,-0.0004859186189515,True
+k2j0 | s0_9 | train_only | W-rbf | sign-flip p,0.6328125,0.6328125,True
+k2j0 | s0_9 | train_only | W-rbf | adjusted p,0.6328125,0.6328125,True
+k2j0 | s0_9 | train_only | W-rbf | interval low,-0.0038677395765745336,-0.0038677395765745,True
+k2j0 | s0_9 | train_only | W-rbf | interval high,0.002808624186720401,0.0028086241867204,True
+k2j0 | s0_9 | train_only | W-rbf | word,level,level,True
+k2j0 | s0_9 | train_only | W-pool | difference,-0.029708928484700414,-0.0297089284847004,True
+k2j0 | s0_9 | train_only | W-pool | sign-flip p,0.001953125,0.001953125,True
+k2j0 | s0_9 | train_only | W-pool | adjusted p,0.009765625,0.009765625,True
+k2j0 | s0_9 | train_only | W-pool | interval low,-0.04423357596807805,-0.044233575968078,True
+k2j0 | s0_9 | train_only | W-pool | interval high,-0.014728009856516346,-0.0147280098565163,True
+k2j0 | s0_9 | train_only | W-pool | word,behind,behind,True
+k3j0 | s0_9 | train_only | edge C low | share,0.0,0.0,True
+k3j0 | s0_9 | train_only | edge C low | difference of the two means,0.2560302005155798,0.2560302005155798,True
+k3j0 | s0_9 | train_only | edge C low | status,closed (share),closed (share),True
+k3j0 | s0_9 | train_only | edge C high | share,0.26,0.26,True
+k3j0 | s0_9 | train_only | edge C high | difference of the two means,0.00012133673081715646,0.0001213367308172,True
+k3j0 | s0_9 | train_only | edge C high | status,closed (flat),closed (flat),True
+k3j0 | s0_9 | train_only | edge bandwidth low | share,0.08666666666666667,0.0866666666666666,True
+k3j0 | s0_9 | train_only | edge bandwidth low | difference of the two means,0.0006916801364185154,0.0006916801364184,True
+k3j0 | s0_9 | train_only | edge bandwidth low | status,closed (share),closed (share),True
+k3j0 | s0_9 | train_only | edge bandwidth high | share,0.0,0.0,True
+k3j0 | s0_9 | train_only | edge bandwidth high | difference of the two means,0.053658527702920955,0.0536585277029207,True
+k3j0 | s0_9 | train_only | edge bandwidth high | status,closed (share),closed (share),True
+k3j0 | s0_9 | train_only | W-rbf | difference,-6.7006994539199e-05,-6.7006994539199e-05,True
+k3j0 | s0_9 | train_only | W-rbf | sign-flip p,0.935546875,0.935546875,True
+k3j0 | s0_9 | train_only | W-rbf | adjusted p,0.935546875,0.935546875,True
+k3j0 | s0_9 | train_only | W-rbf | interval low,-0.0033615471942562295,-0.0033615471942562,True
+k3j0 | s0_9 | train_only | W-rbf | interval high,0.003320141751121917,0.0033201417511219,True
+k3j0 | s0_9 | train_only | W-rbf | word,level,level,True
+k3j0 | s0_9 | train_only | W-pool | difference,-0.029290016860288027,-0.029290016860288,True
+k3j0 | s0_9 | train_only | W-pool | sign-flip p,0.001953125,0.001953125,True
+k3j0 | s0_9 | train_only | W-pool | adjusted p,0.009765625,0.009765625,True
+k3j0 | s0_9 | train_only | W-pool | interval low,-0.04385219257960414,-0.0438521925796041,True
+k3j0 | s0_9 | train_only | W-pool | interval high,-0.01442094070480353,-0.0144209407048035,True
+k3j0 | s0_9 | train_only | W-pool | word,behind,behind,True
+k0j0 | s10_19 | train_only | edge C low | share,0.0,0.0,True
+k0j0 | s10_19 | train_only | edge C low | difference of the two means,0.1819156703671998,0.1819156703671999,True
+k0j0 | s10_19 | train_only | edge C low | status,closed (share),closed (share),True
+k0j0 | s10_19 | train_only | edge C high | share,0.16,0.16,True
+k0j0 | s10_19 | train_only | edge C high | difference of the two means,0.0040722092786135144,0.0040722092786136,True
+k0j0 | s10_19 | train_only | edge C high | status,open,open,True
+k0j0 | s10_19 | train_only | edge bandwidth low | share,0.3933333333333333,0.3933333333333333,True
+k0j0 | s10_19 | train_only | edge bandwidth low | difference of the two means,0.0002454076718846343,0.0002454076718845,True
+k0j0 | s10_19 | train_only | edge bandwidth low | status,closed (flat),closed (flat),True
+k0j0 | s10_19 | train_only | edge bandwidth high | share,0.0,0.0,True
+k0j0 | s10_19 | train_only | edge bandwidth high | difference of the two means,0.061993087154726234,0.0619930871547261,True
+k0j0 | s10_19 | train_only | edge bandwidth high | status,closed (share),closed (share),True
+k0j0 | s10_19 | train_only | W-rbf | difference,0.00018042695055822086,0.0001804269505582,True
+k0j0 | s10_19 | train_only | W-rbf | sign-flip p,0.931640625,0.931640625,True
+k0j0 | s10_19 | train_only | W-rbf | adjusted p,0.931640625,0.931640625,True
+k0j0 | s10_19 | train_only | W-rbf | interval low,-0.004341129913869822,-0.0043411299138698,True
+k0j0 | s10_19 | train_only | W-rbf | interval high,0.004567526317188907,0.0045675263171889,True
+k0j0 | s10_19 | train_only | W-rbf | word,level,level,True
+k0j0 | s10_19 | train_only | W-pool | difference,-0.026990995409767272,-0.0269909954097672,True
+k0j0 | s10_19 | train_only | W-pool | sign-flip p,0.00390625,0.00390625,True
+k0j0 | s10_19 | train_only | W-pool | adjusted p,0.015625,0.015625,True
+k0j0 | s10_19 | train_only | W-pool | interval low,-0.04116785531178697,-0.0411678553117869,True
+k0j0 | s10_19 | train_only | W-pool | interval high,-0.013108413453232303,-0.0131084134532323,True
+k0j0 | s10_19 | train_only | W-pool | word,behind,behind,True
+k1j0 | s10_19 | train_only | edge C low | share,0.0,0.0,True
+k1j0 | s10_19 | train_only | edge C low | difference of the two means,0.1819156703671998,0.1819156703671999,True
+k1j0 | s10_19 | train_only | edge C low | status,closed (share),closed (share),True
+k1j0 | s10_19 | train_only | edge C high | share,0.24,0.24,True
+k1j0 | s10_19 | train_only | edge C high | difference of the two means,0.0007513972093092791,0.0007513972093092,True
+k1j0 | s10_19 | train_only | edge C high | status,closed (flat),closed (flat),True
+k1j0 | s10_19 | train_only | edge bandwidth low | share,0.24666666666666667,0.2466666666666666,True
+k1j0 | s10_19 | train_only | edge bandwidth low | difference of the two means,0.0015272920305174909,0.0015272920305173,True
+k1j0 | s10_19 | train_only | edge bandwidth low | status,open,open,True
+k1j0 | s10_19 | train_only | edge bandwidth high | share,0.0,0.0,True
+k1j0 | s10_19 | train_only | edge bandwidth high | difference of the two means,0.061993087154726234,0.0619930871547261,True
+k1j0 | s10_19 | train_only | edge bandwidth high | status,closed (share),closed (share),True
+k1j0 | s10_19 | train_only | W-rbf | difference,0.0016044724099032962,0.0016044724099032,True
+k1j0 | s10_19 | train_only | W-rbf | sign-flip p,0.330078125,0.330078125,True
+k1j0 | s10_19 | train_only | W-rbf | adjusted p,0.66015625,0.66015625,True
+k1j0 | s10_19 | train_only | W-rbf | interval low,-0.0023282015978232148,-0.0023282015978232,True
+k1j0 | s10_19 | train_only | W-rbf | interval high,0.0054681929810373,0.0054681929810373,True
+k1j0 | s10_19 | train_only | W-rbf | word,level,level,True
+k1j0 | s10_19 | train_only | W-pool | difference,-0.025566949950422198,-0.0255669499504221,True
+k1j0 | s10_19 | train_only | W-pool | sign-flip p,0.005859375,0.005859375,True
+k1j0 | s10_19 | train_only | W-pool | adjusted p,0.0234375,0.0234375,True
+k1j0 | s10_19 | train_only | W-pool | interval low,-0.04005851328239138,-0.0400585132823913,True
+k1j0 | s10_19 | train_only | W-pool | interval high,-0.011600755923080141,-0.0116007559230801,True
+k1j0 | s10_19 | train_only | W-pool | word,behind,behind,True
+k2j0 | s10_19 | train_only | edge C low | share,0.0,0.0,True
+k2j0 | s10_19 | train_only | edge C low | difference of the two means,0.1819156703671998,0.1819156703671999,True
+k2j0 | s10_19 | train_only | edge C low | status,closed (share),closed (share),True
+k2j0 | s10_19 | train_only | edge C high | share,0.25333333333333335,0.2533333333333333,True
+k2j0 | s10_19 | train_only | edge C high | difference of the two means,0.00014006900254781574,0.0001400690025479,True
+k2j0 | s10_19 | train_only | edge C high | status,closed (flat),closed (flat),True
+k2j0 | s10_19 | train_only | edge bandwidth low | share,0.10666666666666667,0.1066666666666666,True
+k2j0 | s10_19 | train_only | edge bandwidth low | difference of the two means,0.0020549363223464345,0.0020549363223464,True
+k2j0 | s10_19 | train_only | edge bandwidth low | status,open,open,True
+k2j0 | s10_19 | train_only | edge bandwidth high | share,0.0,0.0,True
+k2j0 | s10_19 | train_only | edge bandwidth high | difference of the two means,0.061993087154726234,0.0619930871547261,True
+k2j0 | s10_19 | train_only | edge bandwidth high | status,closed (share),closed (share),True
+k2j0 | s10_19 | train_only | W-rbf | difference,0.0015129250544840237,0.001512925054484,True
+k2j0 | s10_19 | train_only | W-rbf | sign-flip p,0.296875,0.296875,True
+k2j0 | s10_19 | train_only | W-rbf | adjusted p,0.59375,0.59375,True
+k2j0 | s10_19 | train_only | W-rbf | interval low,-0.002121587731641842,-0.0021215877316418,True
+k2j0 | s10_19 | train_only | W-rbf | interval high,0.005194936246329517,0.0051949362463295,True
+k2j0 | s10_19 | train_only | W-rbf | word,level,level,True
+k2j0 | s10_19 | train_only | W-pool | difference,-0.025658497305841473,-0.0256584973058414,True
+k2j0 | s10_19 | train_only | W-pool | sign-flip p,0.00390625,0.00390625,True
+k2j0 | s10_19 | train_only | W-pool | adjusted p,0.015625,0.015625,True
+k2j0 | s10_19 | train_only | W-pool | interval low,-0.0396959862722391,-0.0396959862722391,True
+k2j0 | s10_19 | train_only | W-pool | interval high,-0.012212463911839111,-0.0122124639118391,True
+k2j0 | s10_19 | train_only | W-pool | word,behind,behind,True
+k3j0 | s10_19 | train_only | edge C low | share,0.0,0.0,True
+k3j0 | s10_19 | train_only | edge C low | difference of the two means,0.1819156703671998,0.1819156703671999,True
+k3j0 | s10_19 | train_only | edge C low | status,closed (share),closed (share),True
+k3j0 | s10_19 | train_only | edge C high | share,0.30666666666666664,0.3066666666666666,True
+k3j0 | s10_19 | train_only | edge C high | difference of the two means,0.00023734516728324273,0.0002373451672832,True
+k3j0 | s10_19 | train_only | edge C high | status,closed (flat),closed (flat),True
+k3j0 | s10_19 | train_only | edge bandwidth low | share,0.12,0.12,True
+k3j0 | s10_19 | train_only | edge bandwidth low | difference of the two means,0.00023286635163588532,0.0002328663516358,True
+k3j0 | s10_19 | train_only | edge bandwidth low | status,closed (flat),closed (flat),True
+k3j0 | s10_19 | train_only | edge bandwidth high | share,0.0,0.0,True
+k3j0 | s10_19 | train_only | edge bandwidth high | difference of the two means,0.061993087154726234,0.0619930871547261,True
+k3j0 | s10_19 | train_only | edge bandwidth high | status,closed (share),closed (share),True
+k3j0 | s10_19 | train_only | W-rbf | difference,0.0022668509598097247,0.0022668509598097,True
+k3j0 | s10_19 | train_only | W-rbf | sign-flip p,0.22265625,0.22265625,True
+k3j0 | s10_19 | train_only | W-rbf | adjusted p,0.4453125,0.4453125,True
+k3j0 | s10_19 | train_only | W-rbf | interval low,-0.0016543006745360401,-0.001654300674536,True
+k3j0 | s10_19 | train_only | W-rbf | interval high,0.006232728041135628,0.0062327280411356,True
+k3j0 | s10_19 | train_only | W-rbf | word,level,level,True
+k3j0 | s10_19 | train_only | W-pool | difference,-0.024904571400515767,-0.0249045714005157,True
+k3j0 | s10_19 | train_only | W-pool | sign-flip p,0.005859375,0.005859375,True
+k3j0 | s10_19 | train_only | W-pool | adjusted p,0.0234375,0.0234375,True
+k3j0 | s10_19 | train_only | W-pool | interval low,-0.039133725540350335,-0.0391337255403503,True
+k3j0 | s10_19 | train_only | W-pool | interval high,-0.011522869191325894,-0.0115228691913258,True
+k3j0 | s10_19 | train_only | W-pool | word,behind,behind,True
+k0j0 | s0_9 | transductive | edge C low | share,0.0,0.0,True
+k0j0 | s0_9 | transductive | edge C low | difference of the two means,0.25468941493172403,0.2546894149317242,True
+k0j0 | s0_9 | transductive | edge C low | status,closed (share),closed (share),True
+k0j0 | s0_9 | transductive | edge C high | share,0.08666666666666667,0.0866666666666666,True
+k0j0 | s0_9 | transductive | edge C high | difference of the two means,0.005910612175295871,0.0059106121752958,True
+k0j0 | s0_9 | transductive | edge C high | status,closed (share),closed (share),True
+k0j0 | s0_9 | transductive | edge bandwidth low | share,0.44,0.44,True
+k0j0 | s0_9 | transductive | edge bandwidth low | difference of the two means,0.0001664804200242065,0.0001664804200243,True
+k0j0 | s0_9 | transductive | edge bandwidth low | status,closed (flat),closed (flat),True
+k0j0 | s0_9 | transductive | edge bandwidth high | share,0.0,0.0,True
+k0j0 | s0_9 | transductive | edge bandwidth high | difference of the two means,0.0538908286786165,0.0538908286786163,True
+k0j0 | s0_9 | transductive | edge bandwidth high | status,closed (share),closed (share),True
+k0j0 | s0_9 | transductive | W-rbf | difference,0.0007023217143770509,0.000702321714377,True
+k0j0 | s0_9 | transductive | W-rbf | sign-flip p,0.486328125,0.486328125,True
+k0j0 | s0_9 | transductive | W-rbf | adjusted p,0.97265625,0.97265625,True
+k0j0 | s0_9 | transductive | W-rbf | interval low,-0.0028242113855848983,-0.0028242113855848,True
+k0j0 | s0_9 | transductive | W-rbf | interval high,0.004176067520909889,0.0041760675209098,True
+k0j0 | s0_9 | transductive | W-rbf | word,level,level,True
+k0j0 | s0_9 | transductive | W-pool | difference,-0.02873537285445834,-0.0287353728544583,True
+k0j0 | s0_9 | transductive | W-pool | sign-flip p,0.001953125,0.001953125,True
+k0j0 | s0_9 | transductive | W-pool | adjusted p,0.009765625,0.009765625,True
+k0j0 | s0_9 | transductive | W-pool | interval low,-0.04383448679590132,-0.0438344867959013,True
+k0j0 | s0_9 | transductive | W-pool | interval high,-0.01393155888992494,-0.0139315588899249,True
+k0j0 | s0_9 | transductive | W-pool | word,behind,behind,True
+k1j0 | s0_9 | transductive | edge C low | share,0.0,0.0,True
+k1j0 | s0_9 | transductive | edge C low | difference of the two means,0.25468941493172403,0.2546894149317242,True
+k1j0 | s0_9 | transductive | edge C low | status,closed (share),closed (share),True
+k1j0 | s0_9 | transductive | edge C high | share,0.19333333333333333,0.1933333333333333,True
+k1j0 | s0_9 | transductive | edge C high | difference of the two means,0.0012798882490036023,0.0012798882490037,True
+k1j0 | s0_9 | transductive | edge C high | status,open,open,True
+k1j0 | s0_9 | transductive | edge bandwidth low | share,0.2866666666666667,0.2866666666666667,True
+k1j0 | s0_9 | transductive | edge bandwidth low | difference of the two means,0.001096553892450891,0.0010965538924507,True
+k1j0 | s0_9 | transductive | edge bandwidth low | status,open,open,True
+k1j0 | s0_9 | transductive | edge bandwidth high | share,0.0,0.0,True
+k1j0 | s0_9 | transductive | edge bandwidth high | difference of the two means,0.0538908286786165,0.0538908286786163,True
+k1j0 | s0_9 | transductive | edge bandwidth high | status,closed (share),closed (share),True
+k1j0 | s0_9 | transductive | W-rbf | difference,0.0007361416107536657,0.0007361416107536,True
+k1j0 | s0_9 | transductive | W-rbf | sign-flip p,0.54296875,0.54296875,True
+k1j0 | s0_9 | transductive | W-rbf | adjusted p,1.0,1.0,True
+k1j0 | s0_9 | transductive | W-rbf | interval low,-0.00287299269375516,-0.0028729926937551,True
+k1j0 | s0_9 | transductive | W-rbf | interval high,0.004406501228197904,0.0044065012281979,True
+k1j0 | s0_9 | transductive | W-rbf | word,level,level,True
+k1j0 | s0_9 | transductive | W-pool | difference,-0.028701552958081723,-0.0287015529580817,True
+k1j0 | s0_9 | transductive | W-pool | sign-flip p,0.001953125,0.001953125,True
+k1j0 | s0_9 | transductive | W-pool | adjusted p,0.009765625,0.009765625,True
+k1j0 | s0_9 | transductive | W-pool | interval low,-0.043215510036556125,-0.0432155100365561,True
+k1j0 | s0_9 | transductive | W-pool | interval high,-0.01405750003801959,-0.0140575000380195,True
+k1j0 | s0_9 | transductive | W-pool | word,behind,behind,True
+k2j0 | s0_9 | transductive | edge C low | share,0.0,0.0,True
+k2j0 | s0_9 | transductive | edge C low | difference of the two means,0.25468941493172403,0.2546894149317242,True
+k2j0 | s0_9 | transductive | edge C low | status,closed (share),closed (share),True
+k2j0 | s0_9 | transductive | edge C high | share,0.26666666666666666,0.2666666666666666,True
+k2j0 | s0_9 | transductive | edge C high | difference of the two means,3.3642242214915186e-05,3.3642242214915186e-05,True
+k2j0 | s0_9 | transductive | edge C high | status,closed (flat),closed (flat),True
+k2j0 | s0_9 | transductive | edge bandwidth low | share,0.21333333333333335,0.2133333333333333,True
+k2j0 | s0_9 | transductive | edge bandwidth low | difference of the two means,0.001203978212985679,0.0012039782129857,True
+k2j0 | s0_9 | transductive | edge bandwidth low | status,open,open,True
+k2j0 | s0_9 | transductive | edge bandwidth high | share,0.0,0.0,True
+k2j0 | s0_9 | transductive | edge bandwidth high | difference of the two means,0.0538908286786165,0.0538908286786163,True
+k2j0 | s0_9 | transductive | edge bandwidth high | status,closed (share),closed (share),True
+k2j0 | s0_9 | transductive | W-rbf | difference,0.0008943954161806638,0.0008943954161806,True
+k2j0 | s0_9 | transductive | W-rbf | sign-flip p,0.416015625,0.416015625,True
+k2j0 | s0_9 | transductive | W-rbf | adjusted p,0.83203125,0.83203125,True
+k2j0 | s0_9 | transductive | W-rbf | interval low,-0.002580717131124857,-0.0025807171311248,True
+k2j0 | s0_9 | transductive | W-rbf | interval high,0.004288163523216585,0.0042881635232165,True
+k2j0 | s0_9 | transductive | W-rbf | word,level,level,True
+k2j0 | s0_9 | transductive | W-pool | difference,-0.028543299152654727,-0.0285432991526547,True
+k2j0 | s0_9 | transductive | W-pool | sign-flip p,0.001953125,0.001953125,True
+k2j0 | s0_9 | transductive | W-pool | adjusted p,0.009765625,0.009765625,True
+k2j0 | s0_9 | transductive | W-pool | interval low,-0.04342459648995026,-0.0434245964899502,True
+k2j0 | s0_9 | transductive | W-pool | interval high,-0.013914403256016993,-0.0139144032560169,True
+k2j0 | s0_9 | transductive | W-pool | word,behind,behind,True
+k3j0 | s0_9 | transductive | edge C low | share,0.0,0.0,True
+k3j0 | s0_9 | transductive | edge C low | difference of the two means,0.25468941493172403,0.2546894149317242,True
+k3j0 | s0_9 | transductive | edge C low | status,closed (share),closed (share),True
+k3j0 | s0_9 | transductive | edge C high | share,0.30666666666666664,0.3066666666666666,True
+k3j0 | s0_9 | transductive | edge C high | difference of the two means,9.893999540666609e-05,9.893999540677711e-05,True
+k3j0 | s0_9 | transductive | edge C high | status,closed (flat),closed (flat),True
+k3j0 | s0_9 | transductive | edge bandwidth low | share,0.07333333333333333,0.0733333333333333,True
+k3j0 | s0_9 | transductive | edge bandwidth low | difference of the two means,0.0007264497999298625,0.0007264497999299,True
+k3j0 | s0_9 | transductive | edge bandwidth low | status,closed (share),closed (share),True
+k3j0 | s0_9 | transductive | edge bandwidth high | share,0.0,0.0,True
+k3j0 | s0_9 | transductive | edge bandwidth high | difference of the two means,0.0538908286786165,0.0538908286786163,True
+k3j0 | s0_9 | transductive | edge bandwidth high | status,closed (share),closed (share),True
+k3j0 | s0_9 | transductive | W-rbf | difference,0.0006757345866280717,0.000675734586628,True
+k3j0 | s0_9 | transductive | W-rbf | sign-flip p,0.58203125,0.58203125,True
+k3j0 | s0_9 | transductive | W-rbf | adjusted p,1.0,1.0,True
+k3j0 | s0_9 | transductive | W-rbf | interval low,-0.002858005770047804,-0.0028580057700478,True
+k3j0 | s0_9 | transductive | W-rbf | interval high,0.004181289248036521,0.0041812892480365,True
+k3j0 | s0_9 | transductive | W-rbf | word,level,level,True
+k3j0 | s0_9 | transductive | W-pool | difference,-0.02876195998220732,-0.0287619599822073,True
+k3j0 | s0_9 | transductive | W-pool | sign-flip p,0.001953125,0.001953125,True
+k3j0 | s0_9 | transductive | W-pool | adjusted p,0.009765625,0.009765625,True
+k3j0 | s0_9 | transductive | W-pool | interval low,-0.04359978279447624,-0.0435997827944762,True
+k3j0 | s0_9 | transductive | W-pool | interval high,-0.014050484054481876,-0.0140504840544818,True
+k3j0 | s0_9 | transductive | W-pool | word,behind,behind,True
+k0j0 | s10_19 | transductive | edge C low | share,0.0,0.0,True
+k0j0 | s10_19 | transductive | edge C low | difference of the two means,0.18118615853914022,0.1811861585391403,True
+k0j0 | s10_19 | transductive | edge C low | status,closed (share),closed (share),True
+k0j0 | s10_19 | transductive | edge C high | share,0.13333333333333333,0.1333333333333333,True
+k0j0 | s10_19 | transductive | edge C high | difference of the two means,0.0038448223900875433,0.0038448223900875,True
+k0j0 | s10_19 | transductive | edge C high | status,open,open,True
+k0j0 | s10_19 | transductive | edge bandwidth low | share,0.4066666666666667,0.4066666666666667,True
+k0j0 | s10_19 | transductive | edge bandwidth low | difference of the two means,0.0003289970327148284,0.0003289970327148,True
+k0j0 | s10_19 | transductive | edge bandwidth low | status,closed (flat),closed (flat),True
+k0j0 | s10_19 | transductive | edge bandwidth high | share,0.0,0.0,True
+k0j0 | s10_19 | transductive | edge bandwidth high | difference of the two means,0.06140016529347686,0.0614001652934769,True
+k0j0 | s10_19 | transductive | edge bandwidth high | status,closed (share),closed (share),True
+k0j0 | s10_19 | transductive | W-rbf | difference,0.0016325934492552787,0.0016325934492552,True
+k0j0 | s10_19 | transductive | W-rbf | sign-flip p,0.328125,0.328125,True
+k0j0 | s10_19 | transductive | W-rbf | adjusted p,0.65625,0.65625,True
+k0j0 | s10_19 | transductive | W-rbf | interval low,-0.0022551420496821524,-0.0022551420496821,True
+k0j0 | s10_19 | transductive | W-rbf | interval high,0.0055723262069035315,0.0055723262069035,True
+k0j0 | s10_19 | transductive | W-rbf | word,level,level,True
+k0j0 | s10_19 | transductive | W-pool | difference,-0.026690503836017176,-0.0266905038360171,True
+k0j0 | s10_19 | transductive | W-pool | sign-flip p,0.005859375,0.005859375,True
+k0j0 | s10_19 | transductive | W-pool | adjusted p,0.0234375,0.0234375,True
+k0j0 | s10_19 | transductive | W-pool | interval low,-0.041260028730897326,-0.0412600287308973,True
+k0j0 | s10_19 | transductive | W-pool | interval high,-0.012639425941515124,-0.0126394259415151,True
+k0j0 | s10_19 | transductive | W-pool | word,behind,behind,True
+k1j0 | s10_19 | transductive | edge C low | share,0.0,0.0,True
+k1j0 | s10_19 | transductive | edge C low | difference of the two means,0.18118615853914022,0.1811861585391403,True
+k1j0 | s10_19 | transductive | edge C low | status,closed (share),closed (share),True
+k1j0 | s10_19 | transductive | edge C high | share,0.20666666666666667,0.2066666666666666,True
+k1j0 | s10_19 | transductive | edge C high | difference of the two means,0.0008447288110254858,0.0008447288110253,True
+k1j0 | s10_19 | transductive | edge C high | status,closed (flat),closed (flat),True
+k1j0 | s10_19 | transductive | edge bandwidth low | share,0.22,0.22,True
+k1j0 | s10_19 | transductive | edge bandwidth low | difference of the two means,0.0016480974843690044,0.001648097484369,True
+k1j0 | s10_19 | transductive | edge bandwidth low | status,open,open,True
+k1j0 | s10_19 | transductive | edge bandwidth high | share,0.0,0.0,True
+k1j0 | s10_19 | transductive | edge bandwidth high | difference of the two means,0.06140016529347686,0.0614001652934769,True
+k1j0 | s10_19 | transductive | edge bandwidth high | status,closed (share),closed (share),True
+k1j0 | s10_19 | transductive | W-rbf | difference,0.0021132644190074443,0.0021132644190074,True
+k1j0 | s10_19 | transductive | W-rbf | sign-flip p,0.19140625,0.19140625,True
+k1j0 | s10_19 | transductive | W-rbf | adjusted p,0.57421875,0.57421875,True
+k1j0 | s10_19 | transductive | W-rbf | interval low,-0.0013431173525405159,-0.0013431173525405,True
+k1j0 | s10_19 | transductive | W-rbf | interval high,0.005695137058151779,0.0056951370581517,True
+k1j0 | s10_19 | transductive | W-rbf | word,level,level,True
+k1j0 | s10_19 | transductive | W-pool | difference,-0.02620983286626501,-0.026209832866265,True
+k1j0 | s10_19 | transductive | W-pool | sign-flip p,0.005859375,0.005859375,True
+k1j0 | s10_19 | transductive | W-pool | adjusted p,0.0234375,0.0234375,True
+k1j0 | s10_19 | transductive | W-pool | interval low,-0.04035326273431257,-0.0403532627343125,True
+k1j0 | s10_19 | transductive | W-pool | interval high,-0.012920174297414985,-0.0129201742974149,True
+k1j0 | s10_19 | transductive | W-pool | word,behind,behind,True
+k2j0 | s10_19 | transductive | edge C low | share,0.0,0.0,True
+k2j0 | s10_19 | transductive | edge C low | difference of the two means,0.18118615853914022,0.1811861585391403,True
+k2j0 | s10_19 | transductive | edge C low | status,closed (share),closed (share),True
+k2j0 | s10_19 | transductive | edge C high | share,0.24,0.24,True
+k2j0 | s10_19 | transductive | edge C high | difference of the two means,0.0001116478138788457,0.0001116478138788,True
+k2j0 | s10_19 | transductive | edge C high | status,closed (flat),closed (flat),True
+k2j0 | s10_19 | transductive | edge bandwidth low | share,0.14,0.14,True
+k2j0 | s10_19 | transductive | edge bandwidth low | difference of the two means,0.0017669611266313279,0.0017669611266314,True
+k2j0 | s10_19 | transductive | edge bandwidth low | status,open,open,True
+k2j0 | s10_19 | transductive | edge bandwidth high | share,0.0,0.0,True
+k2j0 | s10_19 | transductive | edge bandwidth high | difference of the two means,0.06140016529347686,0.0614001652934769,True
+k2j0 | s10_19 | transductive | edge bandwidth high | status,closed (share),closed (share),True
+k2j0 | s10_19 | transductive | W-rbf | difference,0.0025980071809773037,0.0025980071809773,True
+k2j0 | s10_19 | transductive | W-rbf | sign-flip p,0.0859375,0.0859375,True
+k2j0 | s10_19 | transductive | W-rbf | adjusted p,0.2578125,0.2578125,True
+k2j0 | s10_19 | transductive | W-rbf | interval low,-0.0007847080692663138,-0.0007847080692663,True
+k2j0 | s10_19 | transductive | W-rbf | interval high,0.00605000349984873,0.0060500034998487,True
+k2j0 | s10_19 | transductive | W-rbf | word,level,level,True
+k2j0 | s10_19 | transductive | W-pool | difference,-0.02572509010429515,-0.0257250901042951,True
+k2j0 | s10_19 | transductive | W-pool | sign-flip p,0.005859375,0.005859375,True
+k2j0 | s10_19 | transductive | W-pool | adjusted p,0.0234375,0.0234375,True
+k2j0 | s10_19 | transductive | W-pool | interval low,-0.03974598110809233,-0.0397459811080923,True
+k2j0 | s10_19 | transductive | W-pool | interval high,-0.012676189713740056,-0.01267618971374,True
+k2j0 | s10_19 | transductive | W-pool | word,behind,behind,True
+k3j0 | s10_19 | transductive | edge C low | share,0.0,0.0,True
+k3j0 | s10_19 | transductive | edge C low | difference of the two means,0.18118615853914022,0.1811861585391403,True
+k3j0 | s10_19 | transductive | edge C low | status,closed (share),closed (share),True
+k3j0 | s10_19 | transductive | edge C high | share,0.2733333333333333,0.2733333333333333,True
+k3j0 | s10_19 | transductive | edge C high | difference of the two means,0.00021681771672843464,0.0002168177167284,True
+k3j0 | s10_19 | transductive | edge C high | status,closed (flat),closed (flat),True
+k3j0 | s10_19 | transductive | edge bandwidth low | share,0.09333333333333334,0.0933333333333333,True
+k3j0 | s10_19 | transductive | edge bandwidth low | difference of the two means,0.0003918910775553286,0.0003918910775551,True
+k3j0 | s10_19 | transductive | edge bandwidth low | status,closed (share),closed (share),True
+k3j0 | s10_19 | transductive | edge bandwidth high | share,0.0,0.0,True
+k3j0 | s10_19 | transductive | edge bandwidth high | difference of the two means,0.06140016529347686,0.0614001652934769,True
+k3j0 | s10_19 | transductive | edge bandwidth high | status,closed (share),closed (share),True
+k3j0 | s10_19 | transductive | W-rbf | difference,0.003089878288968897,0.0030898782889688,True
+k3j0 | s10_19 | transductive | W-rbf | sign-flip p,0.052734375,0.052734375,True
+k3j0 | s10_19 | transductive | W-rbf | adjusted p,0.158203125,0.158203125,True
+k3j0 | s10_19 | transductive | W-rbf | interval low,-0.0003962269204592571,-0.0003962269204592,True
+k3j0 | s10_19 | transductive | W-rbf | interval high,0.006598802780873528,0.0065988027808735,True
+k3j0 | s10_19 | transductive | W-rbf | word,level,level,True
+k3j0 | s10_19 | transductive | W-pool | difference,-0.025233218996303552,-0.0252332189963035,True
+k3j0 | s10_19 | transductive | W-pool | sign-flip p,0.005859375,0.005859375,True
+k3j0 | s10_19 | transductive | W-pool | adjusted p,0.0234375,0.0234375,True
+k3j0 | s10_19 | transductive | W-pool | interval low,-0.0395231655691493,-0.0395231655691493,True
+k3j0 | s10_19 | transductive | W-pool | interval high,-0.011886142154050422,-0.0118861421540504,True
+k3j0 | s10_19 | transductive | W-pool | word,behind,behind,True
+k0j0 | train_only | W-rbf | word over both seed sets,level,level,True
+k0j0 | train_only | W-pool | word over both seed sets,behind,behind,True
+"k0j0 | train_only | outcome is ""unchanged""",True,True,True
+k0j0 | transductive | W-rbf | word over both seed sets,level,level,True
+k0j0 | transductive | W-pool | word over both seed sets,behind,behind,True
+"k0j0 | transductive | outcome is ""unchanged""",True,True,True
+k1j0 | train_only | W-rbf | word over both seed sets,level,level,True
+k1j0 | train_only | W-pool | word over both seed sets,behind,behind,True
+"k1j0 | train_only | outcome is ""unchanged""",True,True,True
+k1j0 | transductive | W-rbf | word over both seed sets,level,level,True
+k1j0 | transductive | W-pool | word over both seed sets,behind,behind,True
+"k1j0 | transductive | outcome is ""unchanged""",True,True,True
+k2j0 | train_only | W-rbf | word over both seed sets,level,level,True
+k2j0 | train_only | W-pool | word over both seed sets,behind,behind,True
+"k2j0 | train_only | outcome is ""unchanged""",True,True,True
+k2j0 | transductive | W-rbf | word over both seed sets,level,level,True
+k2j0 | transductive | W-pool | word over both seed sets,behind,behind,True
+"k2j0 | transductive | outcome is ""unchanged""",True,True,True
+k3j0 | train_only | W-rbf | word over both seed sets,level,level,True
+k3j0 | train_only | W-pool | word over both seed sets,behind,behind,True
+"k3j0 | train_only | outcome is ""unchanged""",True,True,True
+k3j0 | transductive | W-rbf | word over both seed sets,level,level,True
+k3j0 | transductive | W-pool | word over both seed sets,behind,behind,True
+"k3j0 | transductive | outcome is ""unchanged""",True,True,True

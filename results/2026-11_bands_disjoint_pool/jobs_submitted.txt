@@ -1,0 +1,5 @@
+2026-11-25T16:01:56Z smoke job 30476791 (mit_quicktest): results/2026-11_bands_disjoint_pool/dp_smoke.sbatch --smoke, commit 2b1d52cc
+2026-11-25T16:05:50Z array job 30477137 (mit_normal,mit_preemptable): results/2026-11_bands_disjoint_pool/dp_array.sbatch --array=0-59, commit 29745ea6
+2026-11-25T16:22:53Z unit job 30479472 (mit_quicktest): results/2026-11_bands_disjoint_pool/dp_unit.sbatch tasks=53, commit 29745ea6
+2026-11-25T16:43:28Z aggregate job 30481275 (mit_quicktest): results/2026-11_bands_disjoint_pool/dp_agg.sbatch, commit 29745ea6
+2026-11-25T16:55:58Z verify job 30482373 (mit_quicktest): python results/tools/repro_pass.py verify, commit 29745ea6

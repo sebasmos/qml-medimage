@@ -1,0 +1,32 @@
+{
+  "note": "Pre-registered 20 pilot units (all 5 stages, GPU equivalence pilot and cross-machine ORCD vs Brev pilot) and 5 thread-tuning benchmark units.",
+  "pilot_20_units": [
+    "s20:medsiglip-448:q4:0",
+    "s20:medsiglip-448:q6:0",
+    "s20:medsiglip-448:q8:0",
+    "s20:medsiglip-448:q11:0",
+    "s20:medsiglip-448:q16:0",
+    "s20:rad-dino:q4:0",
+    "s20:rad-dino:q6:0",
+    "s20:rad-dino:q8:0",
+    "s20:rad-dino:q11:0",
+    "s20:rad-dino:q16:0",
+    "g18:medsiglip-448:q4:0",
+    "g18:medsiglip-448:q6:0",
+    "g18:medsiglip-448:q8:0",
+    "g18:medsiglip-448:q11:0",
+    "g18:medsiglip-448:q16:0",
+    "g18:rad-dino:q4:0",
+    "g18:rad-dino:q6:0",
+    "g18:rad-dino:q8:0",
+    "g18:rad-dino:q11:0",
+    "g18:rad-dino:q16:0"
+  ],
+  "bench_5_units": [
+    "s20:medsiglip-448:q4:0",
+    "s20:rad-dino:q8:0",
+    "s20:medsiglip-448:q16:0",
+    "g18:rad-dino:q4:0",
+    "g18:medsiglip-448:q16:0"
+  ]
+}

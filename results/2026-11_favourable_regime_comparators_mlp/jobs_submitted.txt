@@ -1,0 +1,63 @@
+QCP_smoke 29218387 (array 0-9, smoke test, ten units, stages 0 and 1, output under /orcd/pool/005/sebasmos/qcp_mlp_work/smoke, not used in any result)
+QCP_run 29220085 (array 0-49, production, stages 0 and 1): cancelled by job id 37 seconds after submission, before a task started (RUNBOOK amendment 1, exact CSV reader); nothing written
+QCP_run 29220149 (array 0-49, production, stages 0 and 1)
+QCP_run 29220149: tasks 5 6 7 10 11 16 44 cancelled by job id (slow node), their 28 units without stage 1 taken over by QCP_unit 29223240 (array 0-27, one unit each)
+QCP_run 29220149: tasks 23 0 13 15 17 3 8 26 38 40 46 49 cancelled by job id (slow node), their 36 units without stage 1 taken over by QCP_unit 29224929 (array 0-35, one unit each)
+QCP_run 29220149: task 19 had ended normally (exit 0, four units complete) seconds before a cancel by its job id was sent at 15:25; nothing was cancelled and no unit was taken over
+QCP_unit 29223240: tasks 14, 17, 20 (no log file after 54 to 59 minutes; node2635, node2803, node1321) and 13 (node2621, no progress after 59 minutes) requeued by job id with these nodes excluded; QCP_unit 29224929: tasks 12 and 18 (no log file after 32 to 40 minutes; node2601, node1345) requeued by job id with these nodes excluded
+QCP_unit 29223240 tasks 14, 17, 20 and QCP_unit 29224929 tasks 12, 18 stayed in the completing state on their nodes after the requeue; cancelled by job id, their five units submitted again as QCP_unit 29228716 (array 0-4)
+QCP_unit 29224929: task 28 (unit medsiglip-448:11:10, node2021) cancelled by job id after 48 minutes (slow node, three of five blocks of stage 1 on the full embedding stored); the unit submitted again as QCP_unit 29229903 with that node excluded
+QCP_s2 29230964 (array 0-199, one unit each, stage 2)
+QCP_agg 29230965 (aggregation of stages 0 and 1 while stage 2 runs, check of the scripts on the full set)
+QCP_s2 29230964_19 (unit rad-dino:16:9, node2419): cancelled by job id by mistake after 11:26 (the helper took a log holding only its header line for a stalled job; at stage 2 a job writes its first result line when its unit is finished); the unit resumes from its stored blocks of fits, submitted again as QCP_s2 29232190
+QCP_s2 29230964_18 (unit medsiglip-448:16:9, node2413): cancelled by job id by mistake after 11:26 (the helper took a log holding only its header line for a stalled job; at stage 2 a job writes its first result line when its unit is finished); the unit resumes from its stored blocks of fits, submitted again as QCP_s2 29232191
+QCP_s2 29230964_17 (unit rad-dino:16:8, node2410): cancelled by job id by mistake after 11:26 (the helper took a log holding only its header line for a stalled job; at stage 2 a job writes its first result line when its unit is finished); the unit resumes from its stored blocks of fits, submitted again as QCP_s2 29232192
+QCP_s2 29230964_16 (unit medsiglip-448:16:8, node2404): cancelled by job id by mistake after 11:26 (the helper took a log holding only its header line for a stalled job; at stage 2 a job writes its first result line when its unit is finished); the unit resumes from its stored blocks of fits, submitted again as QCP_s2 29232193
+QCP_s2 29230964_14 (unit medsiglip-448:16:7, node2110): cancelled by job id by mistake after 11:26 (the helper took a log holding only its header line for a stalled job; at stage 2 a job writes its first result line when its unit is finished); the unit resumes from its stored blocks of fits, submitted again as QCP_s2 29232194
+QCP_s2 29230964_12 (unit medsiglip-448:16:6, node2022): cancelled by job id by mistake after 11:26 (the helper took a log holding only its header line for a stalled job; at stage 2 a job writes its first result line when its unit is finished); the unit resumes from its stored blocks of fits, submitted again as QCP_s2 29232195
+QCP_s2 29230964_11 (unit rad-dino:16:5, node2008): cancelled by job id by mistake after 11:26 (the helper took a log holding only its header line for a stalled job; at stage 2 a job writes its first result line when its unit is finished); the unit resumes from its stored blocks of fits, submitted again as QCP_s2 29232196
+QCP_s2 29230964_10 (unit medsiglip-448:16:5, node2008): cancelled by job id by mistake after 11:26 (the helper took a log holding only its header line for a stalled job; at stage 2 a job writes its first result line when its unit is finished); the unit resumes from its stored blocks of fits, submitted again as QCP_s2 29232197
+QCP_s2 29230964_6 (unit medsiglip-448:16:3, node1632): cancelled by job id by mistake after 11:27 (the helper took a log holding only its header line for a stalled job; at stage 2 a job writes its first result line when its unit is finished); the unit resumes from its stored blocks of fits, submitted again as QCP_s2 29232198
+QCP_s2 29230964_3 (unit rad-dino:16:1, node1413): cancelled by job id by mistake after 11:27 (the helper took a log holding only its header line for a stalled job; at stage 2 a job writes its first result line when its unit is finished); the unit resumes from its stored blocks of fits, submitted again as QCP_s2 29232199
+QCP_s2 29230964_2 (unit medsiglip-448:16:1, node1399): cancelled by job id by mistake after 11:27 (the helper took a log holding only its header line for a stalled job; at stage 2 a job writes its first result line when its unit is finished); the unit resumes from its stored blocks of fits, submitted again as QCP_s2 29232200
+QCP_s2 29230964_1 (unit rad-dino:16:0, node1398): cancelled by job id by mistake after 11:27 (the helper took a log holding only its header line for a stalled job; at stage 2 a job writes its first result line when its unit is finished); the unit resumes from its stored blocks of fits, submitted again as QCP_s2 29232201
+QCP_s2 29230964_0 (unit medsiglip-448:16:0, node1338): cancelled by job id by mistake after 11:27 (the helper took a log holding only its header line for a stalled job; at stage 2 a job writes its first result line when its unit is finished); the unit resumes from its stored blocks of fits, submitted again as QCP_s2 29232202
+QCP_s2 29230964_63 (unit rad-dino:11:11, node1320): no output after 11:18, cancelled by job id; the unit submitted again as QCP_s2 29233157 with that node excluded
+QCP_s2 29230964_68 (unit medsiglip-448:11:14, node2611): no output after 10:04, cancelled by job id; the unit submitted again as QCP_s2 29233158 with that node excluded
+QCP_s2 29230964_57 (unit rad-dino:11:8, node4002): no output after 18:12, cancelled by job id; the unit submitted again as QCP_s2 29233159 with that node excluded
+QCP_s2 29230964_56 (unit medsiglip-448:11:8, node4002): no output after 18:12, cancelled by job id; the unit submitted again as QCP_s2 29233160 with that node excluded
+QCP_s2 29230964_37 (unit rad-dino:16:18, node3208): no output after 19:42, cancelled by job id; the unit submitted again as QCP_s2 29233161 with that node excluded
+QCP_s2 29230964_36 (unit medsiglip-448:16:18, node3208): no output after 19:42, cancelled by job id; the unit submitted again as QCP_s2 29233162 with that node excluded
+QCP_s2 29230964_35 (unit rad-dino:16:17, node3207): no output after 19:42, cancelled by job id; the unit submitted again as QCP_s2 29233163 with that node excluded
+QCP_s2 29230964_34 (unit medsiglip-448:16:17, node3207): no output after 19:42, cancelled by job id; the unit submitted again as QCP_s2 29233164 with that node excluded
+QCP_s2 29230964_102 (unit medsiglip-448:8:11, node3202): no output after 12:47, cancelled by job id; the unit submitted again as QCP_s2 29233628 with that node excluded
+QCP_s2 29230964_98 (unit medsiglip-448:8:9, node2633): no output after 12:47, cancelled by job id; the unit submitted again as QCP_s2 29233629 with that node excluded
+QCP_s2 29230964_115 (unit rad-dino:8:17, node2613): no output after 11:59, cancelled by job id; the unit submitted again as QCP_s2 29234086 with that node excluded
+QCP_s2 29230964_129 (unit rad-dino:6:4, node4004): no output after 10:27, cancelled by job id; the unit submitted again as QCP_s2 29234087 with that node excluded
+QCP_s2 29232202_0 (unit medsiglip-448:16:0, node1386): no output after 11:50, cancelled by job id; the unit submitted again as QCP_s2 29235395 with that node excluded
+QCP_s2 29230964_154 (unit medsiglip-448:6:17, node3509): no output after 12:03, cancelled by job id; the unit submitted again as QCP_s2 29235762 with that node excluded
+QCP_s2 29233159_0 (unit rad-dino:11:8, node4009): no output after 12:03, cancelled by job id; the unit submitted again as QCP_s2 29235763 with that node excluded
+QCP_s2 29230964_181 (unit rad-dino:4:10, node1320): no output after 10:09, cancelled by job id; the unit submitted again as QCP_s2 29236300 with that node excluded
+QCP_s2 29230964_177 (unit rad-dino:4:8, node2603): no output after 11:48, cancelled by job id; the unit submitted again as QCP_s2 29236301 with that node excluded
+QCP_s2 29230964_178 (unit medsiglip-448:4:9, node2902): no output after 11:48, cancelled by job id; the unit submitted again as QCP_s2 29236302 with that node excluded
+QCP_s3 29238536 (array 0-199, one unit each in the order of the seeds, stage 3)
+QCP_agg 29238568 (aggregation of stages 0 to 2 while stage 3 runs)
+QCP_s3 29238536_15 (unit rad-dino:8:1, node4203): no output after 13:11, cancelled by job id; the unit submitted again as QCP_s3 29239729 with that node excluded
+QCP_s3 29238536_45 (unit rad-dino:8:4, node2640): no output after 10:56, cancelled by job id; the unit submitted again as QCP_s3 29240306 with that node excluded
+QCP_s3 29238536_66 (unit medsiglip-448:6:6, node3309): no output after 11:47, cancelled by job id; the unit submitted again as QCP_s3 29240956 with that node excluded
+QCP_s3 29238536_69 cancelled by job id at 18:04 to free CPUs under the limit of the account for a test of the aggregation scripts (its unit, started last, resumes from its stored blocks when stage 3 is continued); the pending tasks of stage 3 were held meanwhile
+QCP_s3 29238536_79 (unit rad-dino:4:7, node4407): no output after 10:19, cancelled by job id; the unit submitted again as QCP_s3 29243945 with that node excluded
+QCP_s3 29238536_105 (unit rad-dino:8:10, node3309): no output after 11:08, cancelled by job id; the unit submitted again as QCP_s3 29245069 with that node excluded
+QCP_s3 29238536 and its replacement jobs 29239729, 29240306, 29240956, 29243945, 29245069: cancelled by their job ids at 19:06 EST as fixed in RUNBOOK amendment 3 (43 of 200 units of stage 3 finished; the stored fits of the others are kept)
+QCP_aggtest 29221797 and 29239866 (tests of the aggregation scripts, output outside this folder: nine smoke units in subset mode; the closing path on stages 0 to 2)
+QCP_agg 29245910 (final aggregation: outcome at stage 2, README, checksums)
+QCP_agg 29246418 (aggregation run again for the corrected paragraph of the README on run-to-run noise and the checksums; aggregates unchanged)
+QCP_s3 29247513 (array 0-156, at most 48 at a time, one unit each: continuation of stage 3 for the 157 units without a stage 3 file, RUNBOOK amendment 5)
+QCP_aggtest 29249901 (test of the extended aggregation scripts on stages 0 to 2 while stage 3 runs, output outside this folder)
+QCP_s3 29247513_119 (unit medsiglip-448:11:16, node1300): no output after 11:38, cancelled by job id; the unit submitted again as QCP_s3 29261076 with that node excluded
+QCP_s3 29247513_150 (unit rad-dino:11:19, node3403): no output after 11:56, cancelled by job id; the unit submitted again as QCP_s3 29265310 with that node excluded
+QCP_s3 29247513_155 (unit medsiglip-448:4:19, node3901): no output after 10:17, cancelled by job id; the unit submitted again as QCP_s3 29265311 with that node excluded
+QCP_agg 29282667 (aggregation with stage 3 complete on all 200 units: outcome read at stage 3; first pass, before the closing amendment and the sentence for the paper)
+QCP_s3 29247513 and its three replacement jobs: all tasks ended, 200 of 200 units have a stage 3 file (16 Nov 2026, 01:31 EST); some tasks were preempted by the scheduler and resumed from their stored fits
+QCP_cmptest 29248096, QCP_cmpagg 29248617 (amendment 3 of the comparators folder: test outside that folder, then its aggregation; no file of this folder written)
+QCP_agg 29283000 (final aggregation: outcome read at stage 3, README with the sentence for the paper, checksums; aggregates identical to the first pass)

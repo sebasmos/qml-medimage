@@ -1,0 +1,12 @@
+29142791
+29144040
+29144332
+29145428 shift cells
+29146442 smoke2
+29147558 smoke3
+29147559 shift cell 7 again
+29148460 classification cells
+29149972 shift cell 6 again
+29151161 classification cells 2 to 4 again (newer nodes only)
+29155020 classification cells 2 and 3, third submission (two nodes never started the script)
+29155798 classification cell 2, fourth submission (node never started the script)

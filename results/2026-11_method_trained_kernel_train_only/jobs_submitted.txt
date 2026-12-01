@@ -1,0 +1,9 @@
+2026-11-28T16:40:06Z smoke job_id=30846986 script=tk_to_smoke.sbatch commit=46af2a5a
+2026-11-28T16:42:10Z prod_array job_id=30847162 script=tk_to_array.sbatch array=0-17%6 commit=46af2a5a
+2026-11-28T16:42:10Z baselines job_id=30847163 script=tk_to_baselines.sbatch commit=46af2a5a
+2026-11-28T18:12:52Z clean_export job_id=30854080 script=tk_to_clean_export.sbatch export_commit=74788b3a8b1d63dc0446e4f06be255c21f907b37 prod_s0_nodes=node1309,node1314,node1323,node1324,node1366,node1378,node1412,node1621,node1702
+2026-11-28T18:19:57Z clean_export_retry job_id=30854574 script=tk_to_clean_export.sbatch export_commit=66d0060b3955a74a35ed1da68c7f76c0005e4bf0 prod_s0_nodes=node1309,node1314,node1323,node1324,node1366,node1378,node1412,node1621,node1702
+2026-11-28T19:08:26Z agg job_id=30857962 script=tk_to_agg.sbatch
+2026-11-28T19:38:29Z finalize job_id=30860623 export_commit=66d0060b3955a74a35ed1da68c7f76c0005e4bf0
+2026-11-28T19:41:55Z finalize_resubmit job_id=30860924 export_commit=66d0060b3955a74a35ed1da68c7f76c0005e4bf0
+2026-11-28T19:42:31Z finalize_quicktest job_id=30860973 export_commit=66d0060b3955a74a35ed1da68c7f76c0005e4bf0

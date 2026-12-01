@@ -1,0 +1,5 @@
+prep,metric,headline_families,R1_all,R2_all,answer_replicates,verdicts_disc,verdicts_hold
+train_only,f1,T-rbf T-pool D-b1,True,False,False,behind | behind | not separated,not separated | behind | not separated
+train_only,auc,T-rbf T-pool D-b1,True,False,False,not separated | behind | ahead,not separated | behind | not separated
+transductive,f1,T-rbf T-pool D-b1,True,False,False,behind | behind | not separated,not separated | behind | not separated
+transductive,auc,T-rbf T-pool D-b1,True,False,False,not separated | behind | ahead,not separated | behind | not separated

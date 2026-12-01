@@ -1,0 +1,26 @@
+reference,label,this_run,stored,units,rows_differing_f1,max_abs_diff_f1,max_abs_diff_auc,max_abs_diff_cv_f1,picks_differing
+results/2026-11_bands_two_repetition (per-unit files),insurance,r1_C1,r1_C1,6,0,0.0,0.0,,
+results/2026-11_bands_two_repetition (per-unit files),insurance,r2_C1,r2_C1,6,1,0.0030959752321981227,8.366800535475338e-05,0.0,
+results/2026-11_bands_two_repetition (per-unit files),insurance,r2_tuned,r2_tuned,6,0,0.0,0.00025100401606426015,0.0,0.0
+results/2026-11_bands_two_repetition (per-unit files),insurance,r2_tuned_base,r2_tuned_base,6,0,0.0,0.0,0.0,0.0
+results/2026-11_bands_two_repetition (per-unit files),insurance,svm_linear_bal,svm_linear_bal,6,0,0.0,8.366800535475338e-05,,
+results/2026-11_bands_two_repetition (per-unit files),insurance,svm_rbf_bal,svm_rbf_bal,6,0,0.0,0.0001673360107096178,,
+results/2026-11_bands_two_repetition (per-unit files),insurance,svm_rbf_cv,svm_rbf_cv,6,0,0.0,0.00025100401606426015,0.0,0.0
+"results/2026-11_bands_tuned_quantum (PCA candidates, band-table preprocessing)",insurance,pca:hgb,pca:hgb,6,1,0.0018083182640143969,0.0022590361445782303,0.0,
+"results/2026-11_bands_tuned_quantum (PCA candidates, band-table preprocessing)",insurance,pca:logreg,pca:logreg,6,0,0.0,0.0,0.0,
+"results/2026-11_bands_tuned_quantum (PCA candidates, band-table preprocessing)",insurance,pca:mlp,pca:mlp,6,0,0.0,8.36680053548644e-05,0.0034162150888739085,
+"results/2026-11_bands_tuned_quantum (PCA candidates, band-table preprocessing)",insurance,pca:rf,pca:rf,6,1,0.010322177040975933,8.366800535475338e-05,0.0,
+"results/2026-11_bands_tuned_quantum (PCA candidates, band-table preprocessing)",insurance,pca:svm_rbf,pca:svm_rbf,6,0,0.0,0.00025100401606426015,0.0,
+results/2026-11_bands_tuned_quantum (full-embedding candidates),insurance,full:hgb,full:hgb,2,0,0.0,0.0,0.0,
+results/2026-11_bands_tuned_quantum (full-embedding candidates),insurance,full:logreg,full:logreg,2,0,0.0,0.0,0.0,
+results/2026-11_bands_tuned_quantum (full-embedding candidates),insurance,full:mlp,full:mlp,2,0,0.0,0.0,0.0,
+results/2026-11_bands_tuned_quantum (full-embedding candidates),insurance,full:rf,full:rf,2,0,0.0,0.0,0.0,
+results/2026-11_bands_tuned_quantum (full-embedding candidates),insurance,full:svm_rbf,full:svm_rbf,2,0,0.0,0.0,0.0,
+results/2026-11_method_chexpert_labels (tracked unit rows),Atelectasis,r1_C1,qsvm_bal,4,0,0.0,0.0,,
+results/2026-11_method_chexpert_labels (tracked unit rows),Atelectasis,svm_linear_bal,svm_linear_bal,4,0,0.0,0.00014224751066860275,,
+results/2026-11_method_chexpert_labels (tracked unit rows),Atelectasis,svm_rbf_bal,svm_rbf_bal,4,0,0.0,0.00042674253200569723,,
+results/2026-11_method_chexpert_labels (tracked unit rows),Atelectasis,svm_rbf_cv,svm_rbf_cv,4,0,0.0,0.00013513513513507824,,
+results/2026-11_method_chexpert_labels (tracked unit rows),No Finding,r1_C1,qsvm_bal,1,0,0.0,0.0,,
+results/2026-11_method_chexpert_labels (tracked unit rows),No Finding,svm_linear_bal,svm_linear_bal,1,0,0.0,0.0,,
+results/2026-11_method_chexpert_labels (tracked unit rows),No Finding,svm_rbf_bal,svm_rbf_bal,1,0,0.0,7.387706855788156e-05,,
+results/2026-11_method_chexpert_labels (tracked unit rows),No Finding,svm_rbf_cv,svm_rbf_cv,1,0,0.0,0.0,,

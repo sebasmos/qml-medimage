@@ -1,0 +1,8 @@
+item,clips,studies,patients,note
+source,525328,7251,4585.0,all clips with a stored embedding
+cohort (study inside an admission),245790,3437,2369.0,"hf_any 1659; af 1348; hf_sub systolic 705, diastolic only 873"
+train,146163,2033,1421.0,"hf_any 995; af 805; hf_sub systolic 424, diastolic only 525"
+validation,50738,735,474.0,"hf_any 341; af 273; hf_sub systolic 154, diastolic only 163"
+test (not read by the gate),48889,669,474.0,"hf_any 323; af 270; hf_sub systolic 127, diastolic only 185"
+R2 clip list,40671,3437,,video file found for 40671 of 40671 clips
+R1 sequences,77424,3226,,studies with at least 24 clips

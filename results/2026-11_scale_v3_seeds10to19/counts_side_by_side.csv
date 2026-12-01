@@ -1,0 +1,113 @@
+contrast,role,metric,prep,encoder,tie_A,lower_A,higher_A,not_settled_A,one_class_in_more_than_half_the_seeds_A,cells_A,tie_B,lower_B,higher_B,not_settled_B,one_class_in_more_than_half_the_seeds_B,cells_B,tie_C,lower_C,higher_C,not_settled_C,one_class_in_more_than_half_the_seeds_C,cells_C
+C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,train_only,medsiglip-448,1,4,0,6,0,11,1,1,0,9,0,11,3,7,0,1,0,11
+C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,train_only,rad-dino,8,0,0,3,0,11,9,1,0,1,0,11,9,0,0,2,0,11
+C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,train_only,vit-patch32-cls,3,0,0,8,0,11,0,0,0,11,0,11,3,0,0,8,0,11
+C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,train_only,all,12,4,0,17,0,33,10,2,0,21,0,33,15,7,0,11,0,33
+C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,transductive,medsiglip-448,1,3,0,7,0,11,1,1,0,9,0,11,2,6,0,3,0,11
+C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,transductive,rad-dino,7,0,0,4,0,11,8,0,0,3,0,11,9,0,0,2,0,11
+C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,transductive,vit-patch32-cls,3,0,0,8,0,11,0,0,0,11,0,11,4,0,0,7,0,11
+C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,transductive,all,11,3,0,19,0,33,9,1,0,23,0,33,15,6,0,12,0,33
+C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,train_only,medsiglip-448,9,0,0,2,0,11,11,0,0,0,0,11,11,0,0,0,0,11
+C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,train_only,rad-dino,11,0,0,0,0,11,11,0,0,0,0,11,11,0,0,0,0,11
+C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,train_only,vit-patch32-cls,10,0,0,1,0,11,10,0,0,1,0,11,10,1,0,0,0,11
+C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,train_only,all,30,0,0,3,0,33,32,0,0,1,0,33,32,1,0,0,0,33
+C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,transductive,medsiglip-448,11,0,0,0,0,11,11,0,0,0,0,11,11,0,0,0,0,11
+C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,transductive,rad-dino,11,0,0,0,0,11,11,0,0,0,0,11,11,0,0,0,0,11
+C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,transductive,vit-patch32-cls,11,0,0,0,0,11,10,0,0,1,0,11,10,0,0,1,0,11
+C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,transductive,all,33,0,0,0,0,33,32,0,0,1,0,33,32,0,0,1,0,33
+C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,train_only,medsiglip-448,0,10,0,1,5,11,0,2,0,9,6,11,0,11,0,0,6,11
+C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,train_only,rad-dino,1,4,0,6,6,11,0,1,0,10,6,11,2,7,0,2,6,11
+C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,train_only,vit-patch32-cls,0,7,0,4,5,11,0,4,0,7,5,11,0,10,0,1,5,11
+C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,train_only,all,1,21,0,11,16,33,0,7,0,26,17,33,2,28,0,3,17,33
+C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,transductive,medsiglip-448,0,11,0,0,5,11,0,2,0,9,6,11,0,11,0,0,6,11
+C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,transductive,rad-dino,1,6,0,4,6,11,0,5,0,6,6,11,2,7,0,2,6,11
+C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,transductive,vit-patch32-cls,0,4,0,7,5,11,0,1,0,10,5,11,0,9,0,2,5,11
+C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,transductive,all,1,21,0,11,16,33,0,8,0,25,17,33,2,27,0,4,17,33
+C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,train_only,medsiglip-448,0,11,0,0,5,11,1,9,0,1,6,11,3,8,0,0,6,11
+C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,train_only,rad-dino,5,6,0,0,6,11,5,4,0,2,6,11,5,6,0,0,6,11
+C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,train_only,vit-patch32-cls,0,10,0,1,5,11,0,5,0,6,5,11,1,10,0,0,5,11
+C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,train_only,all,5,27,0,1,16,33,6,18,0,9,17,33,9,24,0,0,17,33
+C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,transductive,medsiglip-448,0,11,0,0,5,11,2,8,0,1,6,11,3,8,0,0,6,11
+C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,transductive,rad-dino,5,6,0,0,6,11,4,4,0,3,6,11,5,6,0,0,6,11
+C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,transductive,vit-patch32-cls,0,10,0,1,5,11,0,5,0,6,5,11,1,10,0,0,5,11
+C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,transductive,all,5,27,0,1,16,33,6,17,0,10,17,33,9,24,0,0,17,33
+S1_QC1_rule_minus_RBFcv,secondary,f1,train_only,medsiglip-448,1,3,0,7,0,11,1,1,0,9,0,11,3,6,0,2,0,11
+S1_QC1_rule_minus_RBFcv,secondary,f1,train_only,rad-dino,8,1,0,2,0,11,6,0,0,5,0,11,9,0,0,2,0,11
+S1_QC1_rule_minus_RBFcv,secondary,f1,train_only,vit-patch32-cls,2,1,0,8,0,11,0,0,0,11,0,11,4,0,0,7,0,11
+S1_QC1_rule_minus_RBFcv,secondary,f1,train_only,all,11,5,0,17,0,33,7,1,0,25,0,33,16,6,0,11,0,33
+S1_QC1_rule_minus_RBFcv,secondary,f1,transductive,medsiglip-448,1,3,0,7,0,11,1,1,0,9,0,11,3,6,0,2,0,11
+S1_QC1_rule_minus_RBFcv,secondary,f1,transductive,rad-dino,8,0,0,3,0,11,7,0,0,4,0,11,9,1,0,1,0,11
+S1_QC1_rule_minus_RBFcv,secondary,f1,transductive,vit-patch32-cls,3,1,0,7,0,11,4,0,0,7,0,11,7,0,0,4,0,11
+S1_QC1_rule_minus_RBFcv,secondary,f1,transductive,all,12,4,0,17,0,33,12,1,0,20,0,33,19,7,0,7,0,33
+S1_QC1_rule_minus_RBFcv,secondary,auc,train_only,medsiglip-448,10,0,0,1,0,11,11,0,0,0,0,11,11,0,0,0,0,11
+S1_QC1_rule_minus_RBFcv,secondary,auc,train_only,rad-dino,11,0,0,0,0,11,11,0,0,0,0,11,11,0,0,0,0,11
+S1_QC1_rule_minus_RBFcv,secondary,auc,train_only,vit-patch32-cls,9,0,0,2,0,11,5,0,0,6,0,11,11,0,0,0,0,11
+S1_QC1_rule_minus_RBFcv,secondary,auc,train_only,all,30,0,0,3,0,33,27,0,0,6,0,33,33,0,0,0,0,33
+S1_QC1_rule_minus_RBFcv,secondary,auc,transductive,medsiglip-448,10,0,0,1,0,11,11,0,0,0,0,11,11,0,0,0,0,11
+S1_QC1_rule_minus_RBFcv,secondary,auc,transductive,rad-dino,11,0,0,0,0,11,11,0,0,0,0,11,11,0,0,0,0,11
+S1_QC1_rule_minus_RBFcv,secondary,auc,transductive,vit-patch32-cls,9,0,0,2,0,11,8,0,0,3,0,11,11,0,0,0,0,11
+S1_QC1_rule_minus_RBFcv,secondary,auc,transductive,all,30,0,0,3,0,33,30,0,0,3,0,33,33,0,0,0,0,33
+S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,train_only,medsiglip-448,11,0,0,0,0,11,11,0,0,0,0,11,11,0,0,0,0,11
+S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,train_only,rad-dino,11,0,0,0,0,11,11,0,0,0,0,11,11,0,0,0,0,11
+S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,train_only,vit-patch32-cls,11,0,0,0,0,11,10,0,1,0,0,11,11,0,0,0,0,11
+S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,train_only,all,33,0,0,0,0,33,32,0,1,0,0,33,33,0,0,0,0,33
+S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,transductive,medsiglip-448,10,0,0,1,0,11,10,0,1,0,0,11,10,0,1,0,0,11
+S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,transductive,rad-dino,11,0,0,0,0,11,11,0,0,0,0,11,11,0,0,0,0,11
+S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,transductive,vit-patch32-cls,10,0,0,1,0,11,10,0,0,1,0,11,11,0,0,0,0,11
+S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,transductive,all,31,0,0,2,0,33,31,0,1,1,0,33,32,0,1,0,0,33
+S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,train_only,medsiglip-448,11,0,0,0,0,11,11,0,0,0,0,11,11,0,0,0,0,11
+S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,train_only,rad-dino,11,0,0,0,0,11,11,0,0,0,0,11,11,0,0,0,0,11
+S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,train_only,vit-patch32-cls,11,0,0,0,0,11,11,0,0,0,0,11,11,0,0,0,0,11
+S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,train_only,all,33,0,0,0,0,33,33,0,0,0,0,33,33,0,0,0,0,33
+S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,transductive,medsiglip-448,11,0,0,0,0,11,11,0,0,0,0,11,11,0,0,0,0,11
+S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,transductive,rad-dino,11,0,0,0,0,11,11,0,0,0,0,11,11,0,0,0,0,11
+S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,transductive,vit-patch32-cls,11,0,0,0,0,11,11,0,0,0,0,11,11,0,0,0,0,11
+S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,transductive,all,33,0,0,0,0,33,33,0,0,0,0,33,33,0,0,0,0,33
+S3_Qsel_minus_RBFwide,secondary,f1,train_only,medsiglip-448,8,1,0,2,0,11,7,1,0,3,0,11,9,2,0,0,0,11
+S3_Qsel_minus_RBFwide,secondary,f1,train_only,rad-dino,8,0,0,3,0,11,8,0,0,3,0,11,9,2,0,0,0,11
+S3_Qsel_minus_RBFwide,secondary,f1,train_only,vit-patch32-cls,6,0,0,5,0,11,9,0,0,2,0,11,10,0,0,1,0,11
+S3_Qsel_minus_RBFwide,secondary,f1,train_only,all,22,1,0,10,0,33,24,1,0,8,0,33,28,4,0,1,0,33
+S3_Qsel_minus_RBFwide,secondary,f1,transductive,medsiglip-448,8,0,0,3,0,11,7,1,0,3,0,11,9,2,0,0,0,11
+S3_Qsel_minus_RBFwide,secondary,f1,transductive,rad-dino,8,0,0,3,0,11,6,0,0,5,0,11,9,0,0,2,0,11
+S3_Qsel_minus_RBFwide,secondary,f1,transductive,vit-patch32-cls,10,1,0,0,0,11,9,0,0,2,0,11,10,1,0,0,0,11
+S3_Qsel_minus_RBFwide,secondary,f1,transductive,all,26,1,0,6,0,33,22,1,0,10,0,33,28,3,0,2,0,33
+S3_Qsel_minus_RBFwide,secondary,auc,train_only,medsiglip-448,11,0,0,0,0,11,11,0,0,0,0,11,11,0,0,0,0,11
+S3_Qsel_minus_RBFwide,secondary,auc,train_only,rad-dino,10,0,0,1,0,11,10,0,0,1,0,11,10,0,0,1,0,11
+S3_Qsel_minus_RBFwide,secondary,auc,train_only,vit-patch32-cls,10,0,0,1,0,11,10,0,0,1,0,11,10,1,0,0,0,11
+S3_Qsel_minus_RBFwide,secondary,auc,train_only,all,31,0,0,2,0,33,31,0,0,2,0,33,31,1,0,1,0,33
+S3_Qsel_minus_RBFwide,secondary,auc,transductive,medsiglip-448,11,0,0,0,0,11,11,0,0,0,0,11,11,0,0,0,0,11
+S3_Qsel_minus_RBFwide,secondary,auc,transductive,rad-dino,11,0,0,0,0,11,10,0,0,1,0,11,11,0,0,0,0,11
+S3_Qsel_minus_RBFwide,secondary,auc,transductive,vit-patch32-cls,11,0,0,0,0,11,10,1,0,0,0,11,10,1,0,0,0,11
+S3_Qsel_minus_RBFwide,secondary,auc,transductive,all,33,0,0,0,0,33,31,1,0,1,0,33,32,1,0,0,0,33
+S4_Qcv_rule_minus_LINcv,secondary,f1,train_only,medsiglip-448,0,5,0,6,0,11,0,1,0,10,0,11,1,5,0,5,0,11
+S4_Qcv_rule_minus_LINcv,secondary,f1,train_only,rad-dino,5,0,0,6,0,11,4,0,0,7,0,11,8,2,0,1,0,11
+S4_Qcv_rule_minus_LINcv,secondary,f1,train_only,vit-patch32-cls,0,1,0,10,0,11,0,1,0,10,0,11,1,1,0,9,0,11
+S4_Qcv_rule_minus_LINcv,secondary,f1,train_only,all,5,6,0,22,0,33,4,2,0,27,0,33,10,8,0,15,0,33
+S4_Qcv_rule_minus_LINcv,secondary,f1,transductive,medsiglip-448,0,4,0,7,0,11,0,1,0,10,0,11,1,3,0,7,0,11
+S4_Qcv_rule_minus_LINcv,secondary,f1,transductive,rad-dino,6,0,0,5,0,11,4,0,0,7,0,11,8,0,0,3,0,11
+S4_Qcv_rule_minus_LINcv,secondary,f1,transductive,vit-patch32-cls,2,2,0,7,0,11,0,0,0,11,0,11,3,1,0,7,0,11
+S4_Qcv_rule_minus_LINcv,secondary,f1,transductive,all,8,6,0,19,0,33,4,1,0,28,0,33,12,4,0,17,0,33
+S4_Qcv_rule_minus_LINcv,secondary,auc,train_only,medsiglip-448,9,0,0,2,0,11,11,0,0,0,0,11,11,0,0,0,0,11
+S4_Qcv_rule_minus_LINcv,secondary,auc,train_only,rad-dino,11,0,0,0,0,11,11,0,0,0,0,11,11,0,0,0,0,11
+S4_Qcv_rule_minus_LINcv,secondary,auc,train_only,vit-patch32-cls,10,0,0,1,0,11,10,0,0,1,0,11,10,1,0,0,0,11
+S4_Qcv_rule_minus_LINcv,secondary,auc,train_only,all,30,0,0,3,0,33,32,0,0,1,0,33,32,1,0,0,0,33
+S4_Qcv_rule_minus_LINcv,secondary,auc,transductive,medsiglip-448,9,0,0,2,0,11,11,0,0,0,0,11,11,0,0,0,0,11
+S4_Qcv_rule_minus_LINcv,secondary,auc,transductive,rad-dino,11,0,0,0,0,11,11,0,0,0,0,11,11,0,0,0,0,11
+S4_Qcv_rule_minus_LINcv,secondary,auc,transductive,vit-patch32-cls,11,0,0,0,0,11,10,0,0,1,0,11,10,0,0,1,0,11
+S4_Qcv_rule_minus_LINcv,secondary,auc,transductive,all,31,0,0,2,0,33,32,0,0,1,0,33,32,0,0,1,0,33
+S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,train_only,medsiglip-448,0,10,0,1,4,11,0,8,0,3,4,11,0,11,0,0,4,11
+S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,train_only,rad-dino,0,7,0,4,4,11,0,7,0,4,4,11,2,7,0,2,4,11
+S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,train_only,vit-patch32-cls,0,9,0,2,3,11,0,9,0,2,3,11,0,9,0,2,3,11
+S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,train_only,all,0,26,0,7,11,33,0,24,0,9,11,33,2,27,0,4,11,33
+S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,transductive,medsiglip-448,0,10,0,1,4,11,0,7,0,4,4,11,0,11,0,0,4,11
+S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,transductive,rad-dino,0,7,0,4,4,11,0,7,0,4,4,11,2,8,0,1,4,11
+S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,transductive,vit-patch32-cls,0,9,0,2,3,11,0,7,0,4,3,11,0,9,0,2,3,11
+S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,transductive,all,0,26,0,7,11,33,0,21,0,12,11,33,2,28,0,3,11,33
+S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,train_only,medsiglip-448,0,8,0,3,4,11,3,7,0,1,4,11,5,6,0,0,4,11
+S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,train_only,rad-dino,6,5,0,0,4,11,6,4,0,1,4,11,6,5,0,0,4,11
+S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,train_only,vit-patch32-cls,0,11,0,0,3,11,0,4,0,7,3,11,0,11,0,0,3,11
+S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,train_only,all,6,24,0,3,11,33,9,15,0,9,11,33,11,22,0,0,11,33
+S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,transductive,medsiglip-448,0,6,0,5,4,11,2,5,0,4,4,11,4,7,0,0,4,11
+S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,transductive,rad-dino,6,4,0,1,4,11,6,4,0,1,4,11,6,5,0,0,4,11
+S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,transductive,vit-patch32-cls,0,10,0,1,3,11,0,4,0,7,3,11,0,11,0,0,3,11
+S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,transductive,all,6,20,0,7,11,33,8,13,0,12,11,33,10,23,0,0,11,33

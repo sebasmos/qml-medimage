@@ -1,0 +1,7 @@
+label_class,source_file,data_or_label,comparator,comparator_class,metric,rows,ahead_after_holm_as_counted,behind_after_holm_as_counted,rows_on_a_lead_cell_of_the_status_table
+engineered,2026-11_favourable_regime_widegrid/cells.csv,"engineered huang label, map bsp_r2","best classical model (10 candidates, CV pick)",best tuned classical set,accuracy,1,0,0,0
+engineered,2026-11_favourable_regime_widegrid/cells.csv,"engineered huang label, map bsp_r2",tuned RBF SVM,tuned or matched classical,accuracy,1,0,0,0
+engineered,2026-11_favourable_regime_widegrid/cells.csv,"engineered huang label, map bsp_r2",tuned linear SVM,tuned or matched classical,accuracy,4,4,0,0
+engineered,2026-11_favourable_regime_widegrid/cells.csv,"engineered huang label, map proj_bsp","best classical model (10 candidates, CV pick)",best tuned classical set,accuracy,2,0,0,0
+engineered,2026-11_favourable_regime_widegrid/cells.csv,"engineered huang label, map proj_bsp",tuned RBF SVM,tuned or matched classical,accuracy,1,0,0,0
+engineered,2026-11_favourable_regime_widegrid/cells.csv,"engineered huang label, map proj_bsp",tuned linear SVM,tuned or matched classical,accuracy,9,5,0,0

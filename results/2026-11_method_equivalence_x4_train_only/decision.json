@@ -1,0 +1,28 @@
+{
+  "prod_host": "node1609",
+  "n_paper_rows": 11,
+  "n_summary_rows": 366,
+  "n_cell_rows": 1700,
+  "tie_counts_s20_to": {
+    "0.01": 3,
+    "0.02": 7,
+    "0.03": 7,
+    "0.05": 10
+  },
+  "tie_counts_s20_t": {
+    "0.01": 3,
+    "0.02": 7,
+    "0.03": 7,
+    "0.05": 10
+  },
+  "tie_counts_g18_to": {
+    "0.01": 6,
+    "0.02": 7,
+    "0.03": 7,
+    "0.05": 10
+  },
+  "n_verdicts_checked": 44,
+  "n_changed": 0,
+  "overall_status": "SAME",
+  "changed_items": []
+}

@@ -1,0 +1,1996 @@
+{
+ "folders": {
+  "medsiglip-448": "/orcd/pool/006/lceli_shared/DATASET/qml-mimic-cxr-embeddings/medsiglip-448-embeddings-v2/20-seeds",
+  "rad-dino": "/orcd/pool/006/lceli_shared/DATASET/qml-mimic-cxr-embeddings/rad-dino-embeddings/20-seeds"
+ },
+ "need_columns": [
+  "gender",
+  "age_at_study",
+  "race",
+  "hospital_expire_flag",
+  "ViewPosition"
+ ],
+ "per_seed": [
+  {
+   "seed": 0,
+   "medsiglip-448": {
+    "file": "data_type9_n2371.parquet",
+    "n_columns": 49,
+    "n_rows": 2371,
+    "missing_label_columns": [],
+    "n_missing_values": {
+     "gender": 0,
+     "age_at_study": 0,
+     "race": 0,
+     "hospital_expire_flag": 0,
+     "ViewPosition": 0
+    },
+    "embedding_width": 1152,
+    "dicom_id_unique": true,
+    "label_balance": {
+     "sex_F": {
+      "n": 2371,
+      "n_pos": 1152,
+      "share": 0.4859
+     },
+     "age_ge65": {
+      "n": 2371,
+      "n_pos": 1153,
+      "share": 0.4863
+     },
+     "view_PA": {
+      "n": 2371,
+      "n_pos": 969,
+      "share": 0.4087
+     },
+     "race_nonwhite": {
+      "n": 2371,
+      "n_pos": 753,
+      "share": 0.3176
+     },
+     "mortality": {
+      "n": 2371,
+      "n_pos": 118,
+      "share": 0.0498
+     }
+    }
+   },
+   "rad-dino": {
+    "file": "data_type9_n2370_seed0_rad_dino.parquet",
+    "n_columns": 50,
+    "n_rows": 2370,
+    "missing_label_columns": [],
+    "n_missing_values": {
+     "gender": 0,
+     "age_at_study": 0,
+     "race": 0,
+     "hospital_expire_flag": 0,
+     "ViewPosition": 0
+    },
+    "embedding_width": 768,
+    "dicom_id_unique": true,
+    "label_balance": {
+     "sex_F": {
+      "n": 2370,
+      "n_pos": 1151,
+      "share": 0.4857
+     },
+     "age_ge65": {
+      "n": 2370,
+      "n_pos": 1152,
+      "share": 0.4861
+     },
+     "view_PA": {
+      "n": 2370,
+      "n_pos": 969,
+      "share": 0.4089
+     },
+     "race_nonwhite": {
+      "n": 2370,
+      "n_pos": 753,
+      "share": 0.3177
+     },
+     "mortality": {
+      "n": 2370,
+      "n_pos": 118,
+      "share": 0.0498
+     }
+    }
+   },
+   "cross_encoder": {
+    "n_medsiglip": 2371,
+    "n_rad_dino": 2370,
+    "n_shared_images": 2370,
+    "label_values_agree_on_shared": {
+     "gender": 2370,
+     "age_at_study": 2370,
+     "race": 2370,
+     "hospital_expire_flag": 2370,
+     "ViewPosition": 2370
+    }
+   }
+  },
+  {
+   "seed": 1,
+   "medsiglip-448": {
+    "file": "data_type9_n2371.parquet",
+    "n_columns": 49,
+    "n_rows": 2369,
+    "missing_label_columns": [],
+    "n_missing_values": {
+     "gender": 0,
+     "age_at_study": 0,
+     "race": 0,
+     "hospital_expire_flag": 0,
+     "ViewPosition": 0
+    },
+    "embedding_width": 1152,
+    "dicom_id_unique": true,
+    "label_balance": {
+     "sex_F": {
+      "n": 2369,
+      "n_pos": 1217,
+      "share": 0.5137
+     },
+     "age_ge65": {
+      "n": 2369,
+      "n_pos": 1104,
+      "share": 0.466
+     },
+     "view_PA": {
+      "n": 2369,
+      "n_pos": 977,
+      "share": 0.4124
+     },
+     "race_nonwhite": {
+      "n": 2369,
+      "n_pos": 770,
+      "share": 0.325
+     },
+     "mortality": {
+      "n": 2369,
+      "n_pos": 119,
+      "share": 0.0502
+     }
+    }
+   },
+   "rad-dino": {
+    "file": "data_type9_n2369_seed1_rad_dino.parquet",
+    "n_columns": 50,
+    "n_rows": 2369,
+    "missing_label_columns": [],
+    "n_missing_values": {
+     "gender": 0,
+     "age_at_study": 0,
+     "race": 0,
+     "hospital_expire_flag": 0,
+     "ViewPosition": 0
+    },
+    "embedding_width": 768,
+    "dicom_id_unique": true,
+    "label_balance": {
+     "sex_F": {
+      "n": 2369,
+      "n_pos": 1217,
+      "share": 0.5137
+     },
+     "age_ge65": {
+      "n": 2369,
+      "n_pos": 1104,
+      "share": 0.466
+     },
+     "view_PA": {
+      "n": 2369,
+      "n_pos": 977,
+      "share": 0.4124
+     },
+     "race_nonwhite": {
+      "n": 2369,
+      "n_pos": 770,
+      "share": 0.325
+     },
+     "mortality": {
+      "n": 2369,
+      "n_pos": 119,
+      "share": 0.0502
+     }
+    }
+   },
+   "cross_encoder": {
+    "n_medsiglip": 2369,
+    "n_rad_dino": 2369,
+    "n_shared_images": 2369,
+    "label_values_agree_on_shared": {
+     "gender": 2369,
+     "age_at_study": 2369,
+     "race": 2369,
+     "hospital_expire_flag": 2369,
+     "ViewPosition": 2369
+    }
+   }
+  },
+  {
+   "seed": 2,
+   "medsiglip-448": {
+    "file": "data_type9_n2372.parquet",
+    "n_columns": 49,
+    "n_rows": 2372,
+    "missing_label_columns": [],
+    "n_missing_values": {
+     "gender": 0,
+     "age_at_study": 0,
+     "race": 0,
+     "hospital_expire_flag": 0,
+     "ViewPosition": 0
+    },
+    "embedding_width": 1152,
+    "dicom_id_unique": true,
+    "label_balance": {
+     "sex_F": {
+      "n": 2372,
+      "n_pos": 1187,
+      "share": 0.5004
+     },
+     "age_ge65": {
+      "n": 2372,
+      "n_pos": 1119,
+      "share": 0.4718
+     },
+     "view_PA": {
+      "n": 2372,
+      "n_pos": 961,
+      "share": 0.4051
+     },
+     "race_nonwhite": {
+      "n": 2372,
+      "n_pos": 749,
+      "share": 0.3158
+     },
+     "mortality": {
+      "n": 2372,
+      "n_pos": 116,
+      "share": 0.0489
+     }
+    }
+   },
+   "rad-dino": {
+    "file": "data_type9_n2372_seed2_rad_dino.parquet",
+    "n_columns": 50,
+    "n_rows": 2372,
+    "missing_label_columns": [],
+    "n_missing_values": {
+     "gender": 0,
+     "age_at_study": 0,
+     "race": 0,
+     "hospital_expire_flag": 0,
+     "ViewPosition": 0
+    },
+    "embedding_width": 768,
+    "dicom_id_unique": true,
+    "label_balance": {
+     "sex_F": {
+      "n": 2372,
+      "n_pos": 1187,
+      "share": 0.5004
+     },
+     "age_ge65": {
+      "n": 2372,
+      "n_pos": 1119,
+      "share": 0.4718
+     },
+     "view_PA": {
+      "n": 2372,
+      "n_pos": 961,
+      "share": 0.4051
+     },
+     "race_nonwhite": {
+      "n": 2372,
+      "n_pos": 749,
+      "share": 0.3158
+     },
+     "mortality": {
+      "n": 2372,
+      "n_pos": 116,
+      "share": 0.0489
+     }
+    }
+   },
+   "cross_encoder": {
+    "n_medsiglip": 2372,
+    "n_rad_dino": 2372,
+    "n_shared_images": 2372,
+    "label_values_agree_on_shared": {
+     "gender": 2372,
+     "age_at_study": 2372,
+     "race": 2372,
+     "hospital_expire_flag": 2372,
+     "ViewPosition": 2372
+    }
+   }
+  },
+  {
+   "seed": 3,
+   "medsiglip-448": {
+    "file": "data_type9_n2371.parquet",
+    "n_columns": 49,
+    "n_rows": 2371,
+    "missing_label_columns": [],
+    "n_missing_values": {
+     "gender": 0,
+     "age_at_study": 0,
+     "race": 0,
+     "hospital_expire_flag": 0,
+     "ViewPosition": 0
+    },
+    "embedding_width": 1152,
+    "dicom_id_unique": true,
+    "label_balance": {
+     "sex_F": {
+      "n": 2371,
+      "n_pos": 1172,
+      "share": 0.4943
+     },
+     "age_ge65": {
+      "n": 2371,
+      "n_pos": 1112,
+      "share": 0.469
+     },
+     "view_PA": {
+      "n": 2371,
+      "n_pos": 999,
+      "share": 0.4213
+     },
+     "race_nonwhite": {
+      "n": 2371,
+      "n_pos": 793,
+      "share": 0.3345
+     },
+     "mortality": {
+      "n": 2371,
+      "n_pos": 134,
+      "share": 0.0565
+     }
+    }
+   },
+   "rad-dino": {
+    "file": "data_type9_n2371_seed3_rad_dino.parquet",
+    "n_columns": 50,
+    "n_rows": 2371,
+    "missing_label_columns": [],
+    "n_missing_values": {
+     "gender": 0,
+     "age_at_study": 0,
+     "race": 0,
+     "hospital_expire_flag": 0,
+     "ViewPosition": 0
+    },
+    "embedding_width": 768,
+    "dicom_id_unique": true,
+    "label_balance": {
+     "sex_F": {
+      "n": 2371,
+      "n_pos": 1172,
+      "share": 0.4943
+     },
+     "age_ge65": {
+      "n": 2371,
+      "n_pos": 1112,
+      "share": 0.469
+     },
+     "view_PA": {
+      "n": 2371,
+      "n_pos": 999,
+      "share": 0.4213
+     },
+     "race_nonwhite": {
+      "n": 2371,
+      "n_pos": 793,
+      "share": 0.3345
+     },
+     "mortality": {
+      "n": 2371,
+      "n_pos": 134,
+      "share": 0.0565
+     }
+    }
+   },
+   "cross_encoder": {
+    "n_medsiglip": 2371,
+    "n_rad_dino": 2371,
+    "n_shared_images": 2371,
+    "label_values_agree_on_shared": {
+     "gender": 2371,
+     "age_at_study": 2371,
+     "race": 2371,
+     "hospital_expire_flag": 2371,
+     "ViewPosition": 2371
+    }
+   }
+  },
+  {
+   "seed": 4,
+   "medsiglip-448": {
+    "file": "data_type9_n2371.parquet",
+    "n_columns": 49,
+    "n_rows": 2371,
+    "missing_label_columns": [],
+    "n_missing_values": {
+     "gender": 0,
+     "age_at_study": 0,
+     "race": 0,
+     "hospital_expire_flag": 0,
+     "ViewPosition": 0
+    },
+    "embedding_width": 1152,
+    "dicom_id_unique": true,
+    "label_balance": {
+     "sex_F": {
+      "n": 2371,
+      "n_pos": 1143,
+      "share": 0.4821
+     },
+     "age_ge65": {
+      "n": 2371,
+      "n_pos": 1140,
+      "share": 0.4808
+     },
+     "view_PA": {
+      "n": 2371,
+      "n_pos": 974,
+      "share": 0.4108
+     },
+     "race_nonwhite": {
+      "n": 2371,
+      "n_pos": 795,
+      "share": 0.3353
+     },
+     "mortality": {
+      "n": 2371,
+      "n_pos": 107,
+      "share": 0.0451
+     }
+    }
+   },
+   "rad-dino": {
+    "file": "data_type9_n2371_seed4_rad_dino.parquet",
+    "n_columns": 50,
+    "n_rows": 2371,
+    "missing_label_columns": [],
+    "n_missing_values": {
+     "gender": 0,
+     "age_at_study": 0,
+     "race": 0,
+     "hospital_expire_flag": 0,
+     "ViewPosition": 0
+    },
+    "embedding_width": 768,
+    "dicom_id_unique": true,
+    "label_balance": {
+     "sex_F": {
+      "n": 2371,
+      "n_pos": 1143,
+      "share": 0.4821
+     },
+     "age_ge65": {
+      "n": 2371,
+      "n_pos": 1140,
+      "share": 0.4808
+     },
+     "view_PA": {
+      "n": 2371,
+      "n_pos": 974,
+      "share": 0.4108
+     },
+     "race_nonwhite": {
+      "n": 2371,
+      "n_pos": 795,
+      "share": 0.3353
+     },
+     "mortality": {
+      "n": 2371,
+      "n_pos": 107,
+      "share": 0.0451
+     }
+    }
+   },
+   "cross_encoder": {
+    "n_medsiglip": 2371,
+    "n_rad_dino": 2371,
+    "n_shared_images": 2371,
+    "label_values_agree_on_shared": {
+     "gender": 2371,
+     "age_at_study": 2371,
+     "race": 2371,
+     "hospital_expire_flag": 2371,
+     "ViewPosition": 2371
+    }
+   }
+  },
+  {
+   "seed": 5,
+   "medsiglip-448": {
+    "file": "data_type9_n2372.parquet",
+    "n_columns": 49,
+    "n_rows": 2370,
+    "missing_label_columns": [],
+    "n_missing_values": {
+     "gender": 0,
+     "age_at_study": 0,
+     "race": 0,
+     "hospital_expire_flag": 0,
+     "ViewPosition": 0
+    },
+    "embedding_width": 1152,
+    "dicom_id_unique": true,
+    "label_balance": {
+     "sex_F": {
+      "n": 2370,
+      "n_pos": 1196,
+      "share": 0.5046
+     },
+     "age_ge65": {
+      "n": 2370,
+      "n_pos": 1172,
+      "share": 0.4945
+     },
+     "view_PA": {
+      "n": 2370,
+      "n_pos": 997,
+      "share": 0.4207
+     },
+     "race_nonwhite": {
+      "n": 2370,
+      "n_pos": 752,
+      "share": 0.3173
+     },
+     "mortality": {
+      "n": 2370,
+      "n_pos": 138,
+      "share": 0.0582
+     }
+    }
+   },
+   "rad-dino": {
+    "file": "data_type9_n2370_seed5_rad_dino.parquet",
+    "n_columns": 50,
+    "n_rows": 2370,
+    "missing_label_columns": [],
+    "n_missing_values": {
+     "gender": 0,
+     "age_at_study": 0,
+     "race": 0,
+     "hospital_expire_flag": 0,
+     "ViewPosition": 0
+    },
+    "embedding_width": 768,
+    "dicom_id_unique": true,
+    "label_balance": {
+     "sex_F": {
+      "n": 2370,
+      "n_pos": 1196,
+      "share": 0.5046
+     },
+     "age_ge65": {
+      "n": 2370,
+      "n_pos": 1172,
+      "share": 0.4945
+     },
+     "view_PA": {
+      "n": 2370,
+      "n_pos": 997,
+      "share": 0.4207
+     },
+     "race_nonwhite": {
+      "n": 2370,
+      "n_pos": 752,
+      "share": 0.3173
+     },
+     "mortality": {
+      "n": 2370,
+      "n_pos": 138,
+      "share": 0.0582
+     }
+    }
+   },
+   "cross_encoder": {
+    "n_medsiglip": 2370,
+    "n_rad_dino": 2370,
+    "n_shared_images": 2370,
+    "label_values_agree_on_shared": {
+     "gender": 2370,
+     "age_at_study": 2370,
+     "race": 2370,
+     "hospital_expire_flag": 2370,
+     "ViewPosition": 2370
+    }
+   }
+  },
+  {
+   "seed": 6,
+   "medsiglip-448": {
+    "file": "data_type9_n2372.parquet",
+    "n_columns": 49,
+    "n_rows": 2371,
+    "missing_label_columns": [],
+    "n_missing_values": {
+     "gender": 0,
+     "age_at_study": 0,
+     "race": 0,
+     "hospital_expire_flag": 0,
+     "ViewPosition": 0
+    },
+    "embedding_width": 1152,
+    "dicom_id_unique": true,
+    "label_balance": {
+     "sex_F": {
+      "n": 2371,
+      "n_pos": 1170,
+      "share": 0.4935
+     },
+     "age_ge65": {
+      "n": 2371,
+      "n_pos": 1168,
+      "share": 0.4926
+     },
+     "view_PA": {
+      "n": 2371,
+      "n_pos": 929,
+      "share": 0.3918
+     },
+     "race_nonwhite": {
+      "n": 2371,
+      "n_pos": 767,
+      "share": 0.3235
+     },
+     "mortality": {
+      "n": 2371,
+      "n_pos": 134,
+      "share": 0.0565
+     }
+    }
+   },
+   "rad-dino": {
+    "file": "data_type9_n2371_seed6_rad_dino.parquet",
+    "n_columns": 50,
+    "n_rows": 2371,
+    "missing_label_columns": [],
+    "n_missing_values": {
+     "gender": 0,
+     "age_at_study": 0,
+     "race": 0,
+     "hospital_expire_flag": 0,
+     "ViewPosition": 0
+    },
+    "embedding_width": 768,
+    "dicom_id_unique": true,
+    "label_balance": {
+     "sex_F": {
+      "n": 2371,
+      "n_pos": 1170,
+      "share": 0.4935
+     },
+     "age_ge65": {
+      "n": 2371,
+      "n_pos": 1168,
+      "share": 0.4926
+     },
+     "view_PA": {
+      "n": 2371,
+      "n_pos": 929,
+      "share": 0.3918
+     },
+     "race_nonwhite": {
+      "n": 2371,
+      "n_pos": 767,
+      "share": 0.3235
+     },
+     "mortality": {
+      "n": 2371,
+      "n_pos": 134,
+      "share": 0.0565
+     }
+    }
+   },
+   "cross_encoder": {
+    "n_medsiglip": 2371,
+    "n_rad_dino": 2371,
+    "n_shared_images": 2371,
+    "label_values_agree_on_shared": {
+     "gender": 2371,
+     "age_at_study": 2371,
+     "race": 2371,
+     "hospital_expire_flag": 2371,
+     "ViewPosition": 2371
+    }
+   }
+  },
+  {
+   "seed": 7,
+   "medsiglip-448": {
+    "file": "data_type9_n2371.parquet",
+    "n_columns": 49,
+    "n_rows": 2371,
+    "missing_label_columns": [],
+    "n_missing_values": {
+     "gender": 0,
+     "age_at_study": 0,
+     "race": 0,
+     "hospital_expire_flag": 0,
+     "ViewPosition": 0
+    },
+    "embedding_width": 1152,
+    "dicom_id_unique": true,
+    "label_balance": {
+     "sex_F": {
+      "n": 2371,
+      "n_pos": 1156,
+      "share": 0.4876
+     },
+     "age_ge65": {
+      "n": 2371,
+      "n_pos": 1171,
+      "share": 0.4939
+     },
+     "view_PA": {
+      "n": 2371,
+      "n_pos": 951,
+      "share": 0.4011
+     },
+     "race_nonwhite": {
+      "n": 2371,
+      "n_pos": 809,
+      "share": 0.3412
+     },
+     "mortality": {
+      "n": 2371,
+      "n_pos": 119,
+      "share": 0.0502
+     }
+    }
+   },
+   "rad-dino": {
+    "file": "data_type9_n2371_seed7_rad_dino.parquet",
+    "n_columns": 50,
+    "n_rows": 2371,
+    "missing_label_columns": [],
+    "n_missing_values": {
+     "gender": 0,
+     "age_at_study": 0,
+     "race": 0,
+     "hospital_expire_flag": 0,
+     "ViewPosition": 0
+    },
+    "embedding_width": 768,
+    "dicom_id_unique": true,
+    "label_balance": {
+     "sex_F": {
+      "n": 2371,
+      "n_pos": 1156,
+      "share": 0.4876
+     },
+     "age_ge65": {
+      "n": 2371,
+      "n_pos": 1171,
+      "share": 0.4939
+     },
+     "view_PA": {
+      "n": 2371,
+      "n_pos": 951,
+      "share": 0.4011
+     },
+     "race_nonwhite": {
+      "n": 2371,
+      "n_pos": 809,
+      "share": 0.3412
+     },
+     "mortality": {
+      "n": 2371,
+      "n_pos": 119,
+      "share": 0.0502
+     }
+    }
+   },
+   "cross_encoder": {
+    "n_medsiglip": 2371,
+    "n_rad_dino": 2371,
+    "n_shared_images": 2371,
+    "label_values_agree_on_shared": {
+     "gender": 2371,
+     "age_at_study": 2371,
+     "race": 2371,
+     "hospital_expire_flag": 2371,
+     "ViewPosition": 2371
+    }
+   }
+  },
+  {
+   "seed": 8,
+   "medsiglip-448": {
+    "file": "data_type9_n2372.parquet",
+    "n_columns": 49,
+    "n_rows": 2372,
+    "missing_label_columns": [],
+    "n_missing_values": {
+     "gender": 0,
+     "age_at_study": 0,
+     "race": 0,
+     "hospital_expire_flag": 0,
+     "ViewPosition": 0
+    },
+    "embedding_width": 1152,
+    "dicom_id_unique": true,
+    "label_balance": {
+     "sex_F": {
+      "n": 2372,
+      "n_pos": 1207,
+      "share": 0.5089
+     },
+     "age_ge65": {
+      "n": 2372,
+      "n_pos": 1149,
+      "share": 0.4844
+     },
+     "view_PA": {
+      "n": 2372,
+      "n_pos": 962,
+      "share": 0.4056
+     },
+     "race_nonwhite": {
+      "n": 2372,
+      "n_pos": 772,
+      "share": 0.3255
+     },
+     "mortality": {
+      "n": 2372,
+      "n_pos": 125,
+      "share": 0.0527
+     }
+    }
+   },
+   "rad-dino": {
+    "file": "data_type9_n2372_seed8_rad_dino.parquet",
+    "n_columns": 50,
+    "n_rows": 2372,
+    "missing_label_columns": [],
+    "n_missing_values": {
+     "gender": 0,
+     "age_at_study": 0,
+     "race": 0,
+     "hospital_expire_flag": 0,
+     "ViewPosition": 0
+    },
+    "embedding_width": 768,
+    "dicom_id_unique": true,
+    "label_balance": {
+     "sex_F": {
+      "n": 2372,
+      "n_pos": 1207,
+      "share": 0.5089
+     },
+     "age_ge65": {
+      "n": 2372,
+      "n_pos": 1149,
+      "share": 0.4844
+     },
+     "view_PA": {
+      "n": 2372,
+      "n_pos": 962,
+      "share": 0.4056
+     },
+     "race_nonwhite": {
+      "n": 2372,
+      "n_pos": 772,
+      "share": 0.3255
+     },
+     "mortality": {
+      "n": 2372,
+      "n_pos": 125,
+      "share": 0.0527
+     }
+    }
+   },
+   "cross_encoder": {
+    "n_medsiglip": 2372,
+    "n_rad_dino": 2372,
+    "n_shared_images": 2372,
+    "label_values_agree_on_shared": {
+     "gender": 2372,
+     "age_at_study": 2372,
+     "race": 2372,
+     "hospital_expire_flag": 2372,
+     "ViewPosition": 2372
+    }
+   }
+  },
+  {
+   "seed": 9,
+   "medsiglip-448": {
+    "file": "data_type9_n2372.parquet",
+    "n_columns": 49,
+    "n_rows": 2370,
+    "missing_label_columns": [],
+    "n_missing_values": {
+     "gender": 1,
+     "age_at_study": 1,
+     "race": 1,
+     "hospital_expire_flag": 1,
+     "ViewPosition": 0
+    },
+    "embedding_width": 1152,
+    "dicom_id_unique": true,
+    "label_balance": {
+     "sex_F": {
+      "n": 2369,
+      "n_pos": 1194,
+      "share": 0.504
+     },
+     "age_ge65": {
+      "n": 2369,
+      "n_pos": 1144,
+      "share": 0.4829
+     },
+     "view_PA": {
+      "n": 2370,
+      "n_pos": 930,
+      "share": 0.3924
+     },
+     "race_nonwhite": {
+      "n": 2369,
+      "n_pos": 827,
+      "share": 0.3491
+     },
+     "mortality": {
+      "n": 2369,
+      "n_pos": 109,
+      "share": 0.046
+     }
+    }
+   },
+   "rad-dino": {
+    "file": "data_type9_n2369_seed9_rad_dino.parquet",
+    "n_columns": 50,
+    "n_rows": 2369,
+    "missing_label_columns": [],
+    "n_missing_values": {
+     "gender": 0,
+     "age_at_study": 0,
+     "race": 0,
+     "hospital_expire_flag": 0,
+     "ViewPosition": 0
+    },
+    "embedding_width": 768,
+    "dicom_id_unique": true,
+    "label_balance": {
+     "sex_F": {
+      "n": 2369,
+      "n_pos": 1194,
+      "share": 0.504
+     },
+     "age_ge65": {
+      "n": 2369,
+      "n_pos": 1144,
+      "share": 0.4829
+     },
+     "view_PA": {
+      "n": 2369,
+      "n_pos": 930,
+      "share": 0.3926
+     },
+     "race_nonwhite": {
+      "n": 2369,
+      "n_pos": 827,
+      "share": 0.3491
+     },
+     "mortality": {
+      "n": 2369,
+      "n_pos": 109,
+      "share": 0.046
+     }
+    }
+   },
+   "cross_encoder": {
+    "n_medsiglip": 2370,
+    "n_rad_dino": 2369,
+    "n_shared_images": 2369,
+    "label_values_agree_on_shared": {
+     "gender": 2369,
+     "age_at_study": 2369,
+     "race": 2369,
+     "hospital_expire_flag": 2369,
+     "ViewPosition": 2369
+    }
+   }
+  },
+  {
+   "seed": 10,
+   "medsiglip-448": {
+    "file": "data_type9_n2371.parquet",
+    "n_columns": 49,
+    "n_rows": 2371,
+    "missing_label_columns": [],
+    "n_missing_values": {
+     "gender": 0,
+     "age_at_study": 0,
+     "race": 0,
+     "hospital_expire_flag": 0,
+     "ViewPosition": 0
+    },
+    "embedding_width": 1152,
+    "dicom_id_unique": true,
+    "label_balance": {
+     "sex_F": {
+      "n": 2371,
+      "n_pos": 1125,
+      "share": 0.4745
+     },
+     "age_ge65": {
+      "n": 2371,
+      "n_pos": 1156,
+      "share": 0.4876
+     },
+     "view_PA": {
+      "n": 2371,
+      "n_pos": 989,
+      "share": 0.4171
+     },
+     "race_nonwhite": {
+      "n": 2371,
+      "n_pos": 747,
+      "share": 0.3151
+     },
+     "mortality": {
+      "n": 2371,
+      "n_pos": 121,
+      "share": 0.051
+     }
+    }
+   },
+   "rad-dino": {
+    "file": "data_type9_n2371_seed10_rad_dino.parquet",
+    "n_columns": 50,
+    "n_rows": 2371,
+    "missing_label_columns": [],
+    "n_missing_values": {
+     "gender": 0,
+     "age_at_study": 0,
+     "race": 0,
+     "hospital_expire_flag": 0,
+     "ViewPosition": 0
+    },
+    "embedding_width": 768,
+    "dicom_id_unique": true,
+    "label_balance": {
+     "sex_F": {
+      "n": 2371,
+      "n_pos": 1125,
+      "share": 0.4745
+     },
+     "age_ge65": {
+      "n": 2371,
+      "n_pos": 1156,
+      "share": 0.4876
+     },
+     "view_PA": {
+      "n": 2371,
+      "n_pos": 989,
+      "share": 0.4171
+     },
+     "race_nonwhite": {
+      "n": 2371,
+      "n_pos": 747,
+      "share": 0.3151
+     },
+     "mortality": {
+      "n": 2371,
+      "n_pos": 121,
+      "share": 0.051
+     }
+    }
+   },
+   "cross_encoder": {
+    "n_medsiglip": 2371,
+    "n_rad_dino": 2371,
+    "n_shared_images": 2371,
+    "label_values_agree_on_shared": {
+     "gender": 2371,
+     "age_at_study": 2371,
+     "race": 2371,
+     "hospital_expire_flag": 2371,
+     "ViewPosition": 2371
+    }
+   }
+  },
+  {
+   "seed": 11,
+   "medsiglip-448": {
+    "file": "data_type9_n2372.parquet",
+    "n_columns": 49,
+    "n_rows": 2371,
+    "missing_label_columns": [],
+    "n_missing_values": {
+     "gender": 0,
+     "age_at_study": 0,
+     "race": 0,
+     "hospital_expire_flag": 0,
+     "ViewPosition": 0
+    },
+    "embedding_width": 1152,
+    "dicom_id_unique": true,
+    "label_balance": {
+     "sex_F": {
+      "n": 2371,
+      "n_pos": 1170,
+      "share": 0.4935
+     },
+     "age_ge65": {
+      "n": 2371,
+      "n_pos": 1165,
+      "share": 0.4914
+     },
+     "view_PA": {
+      "n": 2371,
+      "n_pos": 1025,
+      "share": 0.4323
+     },
+     "race_nonwhite": {
+      "n": 2371,
+      "n_pos": 731,
+      "share": 0.3083
+     },
+     "mortality": {
+      "n": 2371,
+      "n_pos": 114,
+      "share": 0.0481
+     }
+    }
+   },
+   "rad-dino": {
+    "file": "data_type9_n2371_seed11_rad_dino.parquet",
+    "n_columns": 50,
+    "n_rows": 2371,
+    "missing_label_columns": [],
+    "n_missing_values": {
+     "gender": 0,
+     "age_at_study": 0,
+     "race": 0,
+     "hospital_expire_flag": 0,
+     "ViewPosition": 0
+    },
+    "embedding_width": 768,
+    "dicom_id_unique": true,
+    "label_balance": {
+     "sex_F": {
+      "n": 2371,
+      "n_pos": 1170,
+      "share": 0.4935
+     },
+     "age_ge65": {
+      "n": 2371,
+      "n_pos": 1165,
+      "share": 0.4914
+     },
+     "view_PA": {
+      "n": 2371,
+      "n_pos": 1025,
+      "share": 0.4323
+     },
+     "race_nonwhite": {
+      "n": 2371,
+      "n_pos": 731,
+      "share": 0.3083
+     },
+     "mortality": {
+      "n": 2371,
+      "n_pos": 114,
+      "share": 0.0481
+     }
+    }
+   },
+   "cross_encoder": {
+    "n_medsiglip": 2371,
+    "n_rad_dino": 2371,
+    "n_shared_images": 2371,
+    "label_values_agree_on_shared": {
+     "gender": 2371,
+     "age_at_study": 2371,
+     "race": 2371,
+     "hospital_expire_flag": 2371,
+     "ViewPosition": 2371
+    }
+   }
+  },
+  {
+   "seed": 12,
+   "medsiglip-448": {
+    "file": "data_type9_n2372.parquet",
+    "n_columns": 49,
+    "n_rows": 2371,
+    "missing_label_columns": [],
+    "n_missing_values": {
+     "gender": 0,
+     "age_at_study": 0,
+     "race": 0,
+     "hospital_expire_flag": 0,
+     "ViewPosition": 0
+    },
+    "embedding_width": 1152,
+    "dicom_id_unique": true,
+    "label_balance": {
+     "sex_F": {
+      "n": 2371,
+      "n_pos": 1193,
+      "share": 0.5032
+     },
+     "age_ge65": {
+      "n": 2371,
+      "n_pos": 1147,
+      "share": 0.4838
+     },
+     "view_PA": {
+      "n": 2371,
+      "n_pos": 989,
+      "share": 0.4171
+     },
+     "race_nonwhite": {
+      "n": 2371,
+      "n_pos": 801,
+      "share": 0.3378
+     },
+     "mortality": {
+      "n": 2371,
+      "n_pos": 115,
+      "share": 0.0485
+     }
+    }
+   },
+   "rad-dino": {
+    "file": "data_type9_n2371_seed12_rad_dino.parquet",
+    "n_columns": 50,
+    "n_rows": 2371,
+    "missing_label_columns": [],
+    "n_missing_values": {
+     "gender": 0,
+     "age_at_study": 0,
+     "race": 0,
+     "hospital_expire_flag": 0,
+     "ViewPosition": 0
+    },
+    "embedding_width": 768,
+    "dicom_id_unique": true,
+    "label_balance": {
+     "sex_F": {
+      "n": 2371,
+      "n_pos": 1193,
+      "share": 0.5032
+     },
+     "age_ge65": {
+      "n": 2371,
+      "n_pos": 1147,
+      "share": 0.4838
+     },
+     "view_PA": {
+      "n": 2371,
+      "n_pos": 989,
+      "share": 0.4171
+     },
+     "race_nonwhite": {
+      "n": 2371,
+      "n_pos": 801,
+      "share": 0.3378
+     },
+     "mortality": {
+      "n": 2371,
+      "n_pos": 115,
+      "share": 0.0485
+     }
+    }
+   },
+   "cross_encoder": {
+    "n_medsiglip": 2371,
+    "n_rad_dino": 2371,
+    "n_shared_images": 2371,
+    "label_values_agree_on_shared": {
+     "gender": 2371,
+     "age_at_study": 2371,
+     "race": 2371,
+     "hospital_expire_flag": 2371,
+     "ViewPosition": 2371
+    }
+   }
+  },
+  {
+   "seed": 13,
+   "medsiglip-448": {
+    "file": "data_type9_n2371.parquet",
+    "n_columns": 49,
+    "n_rows": 2370,
+    "missing_label_columns": [],
+    "n_missing_values": {
+     "gender": 0,
+     "age_at_study": 0,
+     "race": 0,
+     "hospital_expire_flag": 0,
+     "ViewPosition": 0
+    },
+    "embedding_width": 1152,
+    "dicom_id_unique": true,
+    "label_balance": {
+     "sex_F": {
+      "n": 2370,
+      "n_pos": 1222,
+      "share": 0.5156
+     },
+     "age_ge65": {
+      "n": 2370,
+      "n_pos": 1169,
+      "share": 0.4932
+     },
+     "view_PA": {
+      "n": 2370,
+      "n_pos": 968,
+      "share": 0.4084
+     },
+     "race_nonwhite": {
+      "n": 2370,
+      "n_pos": 781,
+      "share": 0.3295
+     },
+     "mortality": {
+      "n": 2370,
+      "n_pos": 117,
+      "share": 0.0494
+     }
+    }
+   },
+   "rad-dino": {
+    "file": "data_type9_n2370_seed13_rad_dino.parquet",
+    "n_columns": 50,
+    "n_rows": 2370,
+    "missing_label_columns": [],
+    "n_missing_values": {
+     "gender": 0,
+     "age_at_study": 0,
+     "race": 0,
+     "hospital_expire_flag": 0,
+     "ViewPosition": 0
+    },
+    "embedding_width": 768,
+    "dicom_id_unique": true,
+    "label_balance": {
+     "sex_F": {
+      "n": 2370,
+      "n_pos": 1222,
+      "share": 0.5156
+     },
+     "age_ge65": {
+      "n": 2370,
+      "n_pos": 1169,
+      "share": 0.4932
+     },
+     "view_PA": {
+      "n": 2370,
+      "n_pos": 968,
+      "share": 0.4084
+     },
+     "race_nonwhite": {
+      "n": 2370,
+      "n_pos": 781,
+      "share": 0.3295
+     },
+     "mortality": {
+      "n": 2370,
+      "n_pos": 117,
+      "share": 0.0494
+     }
+    }
+   },
+   "cross_encoder": {
+    "n_medsiglip": 2370,
+    "n_rad_dino": 2370,
+    "n_shared_images": 2370,
+    "label_values_agree_on_shared": {
+     "gender": 2370,
+     "age_at_study": 2370,
+     "race": 2370,
+     "hospital_expire_flag": 2370,
+     "ViewPosition": 2370
+    }
+   }
+  },
+  {
+   "seed": 14,
+   "medsiglip-448": {
+    "file": "data_type9_n2372.parquet",
+    "n_columns": 49,
+    "n_rows": 2371,
+    "missing_label_columns": [],
+    "n_missing_values": {
+     "gender": 1,
+     "age_at_study": 1,
+     "race": 1,
+     "hospital_expire_flag": 1,
+     "ViewPosition": 0
+    },
+    "embedding_width": 1152,
+    "dicom_id_unique": true,
+    "label_balance": {
+     "sex_F": {
+      "n": 2370,
+      "n_pos": 1194,
+      "share": 0.5038
+     },
+     "age_ge65": {
+      "n": 2370,
+      "n_pos": 1127,
+      "share": 0.4755
+     },
+     "view_PA": {
+      "n": 2371,
+      "n_pos": 975,
+      "share": 0.4112
+     },
+     "race_nonwhite": {
+      "n": 2370,
+      "n_pos": 788,
+      "share": 0.3325
+     },
+     "mortality": {
+      "n": 2370,
+      "n_pos": 118,
+      "share": 0.0498
+     }
+    }
+   },
+   "rad-dino": {
+    "file": "data_type9_n2370_seed14_rad_dino.parquet",
+    "n_columns": 50,
+    "n_rows": 2370,
+    "missing_label_columns": [],
+    "n_missing_values": {
+     "gender": 0,
+     "age_at_study": 0,
+     "race": 0,
+     "hospital_expire_flag": 0,
+     "ViewPosition": 0
+    },
+    "embedding_width": 768,
+    "dicom_id_unique": true,
+    "label_balance": {
+     "sex_F": {
+      "n": 2370,
+      "n_pos": 1194,
+      "share": 0.5038
+     },
+     "age_ge65": {
+      "n": 2370,
+      "n_pos": 1127,
+      "share": 0.4755
+     },
+     "view_PA": {
+      "n": 2370,
+      "n_pos": 975,
+      "share": 0.4114
+     },
+     "race_nonwhite": {
+      "n": 2370,
+      "n_pos": 788,
+      "share": 0.3325
+     },
+     "mortality": {
+      "n": 2370,
+      "n_pos": 118,
+      "share": 0.0498
+     }
+    }
+   },
+   "cross_encoder": {
+    "n_medsiglip": 2371,
+    "n_rad_dino": 2370,
+    "n_shared_images": 2370,
+    "label_values_agree_on_shared": {
+     "gender": 2370,
+     "age_at_study": 2370,
+     "race": 2370,
+     "hospital_expire_flag": 2370,
+     "ViewPosition": 2370
+    }
+   }
+  },
+  {
+   "seed": 15,
+   "medsiglip-448": {
+    "file": "data_type9_n2372.parquet",
+    "n_columns": 49,
+    "n_rows": 2371,
+    "missing_label_columns": [],
+    "n_missing_values": {
+     "gender": 1,
+     "age_at_study": 1,
+     "race": 1,
+     "hospital_expire_flag": 1,
+     "ViewPosition": 0
+    },
+    "embedding_width": 1152,
+    "dicom_id_unique": true,
+    "label_balance": {
+     "sex_F": {
+      "n": 2370,
+      "n_pos": 1204,
+      "share": 0.508
+     },
+     "age_ge65": {
+      "n": 2370,
+      "n_pos": 1141,
+      "share": 0.4814
+     },
+     "view_PA": {
+      "n": 2371,
+      "n_pos": 962,
+      "share": 0.4057
+     },
+     "race_nonwhite": {
+      "n": 2370,
+      "n_pos": 786,
+      "share": 0.3316
+     },
+     "mortality": {
+      "n": 2370,
+      "n_pos": 143,
+      "share": 0.0603
+     }
+    }
+   },
+   "rad-dino": {
+    "file": "data_type9_n2370_seed15_rad_dino.parquet",
+    "n_columns": 50,
+    "n_rows": 2370,
+    "missing_label_columns": [],
+    "n_missing_values": {
+     "gender": 0,
+     "age_at_study": 0,
+     "race": 0,
+     "hospital_expire_flag": 0,
+     "ViewPosition": 0
+    },
+    "embedding_width": 768,
+    "dicom_id_unique": true,
+    "label_balance": {
+     "sex_F": {
+      "n": 2370,
+      "n_pos": 1204,
+      "share": 0.508
+     },
+     "age_ge65": {
+      "n": 2370,
+      "n_pos": 1141,
+      "share": 0.4814
+     },
+     "view_PA": {
+      "n": 2370,
+      "n_pos": 962,
+      "share": 0.4059
+     },
+     "race_nonwhite": {
+      "n": 2370,
+      "n_pos": 786,
+      "share": 0.3316
+     },
+     "mortality": {
+      "n": 2370,
+      "n_pos": 143,
+      "share": 0.0603
+     }
+    }
+   },
+   "cross_encoder": {
+    "n_medsiglip": 2371,
+    "n_rad_dino": 2370,
+    "n_shared_images": 2370,
+    "label_values_agree_on_shared": {
+     "gender": 2370,
+     "age_at_study": 2370,
+     "race": 2370,
+     "hospital_expire_flag": 2370,
+     "ViewPosition": 2370
+    }
+   }
+  },
+  {
+   "seed": 16,
+   "medsiglip-448": {
+    "file": "data_type9_n2372.parquet",
+    "n_columns": 49,
+    "n_rows": 2372,
+    "missing_label_columns": [],
+    "n_missing_values": {
+     "gender": 0,
+     "age_at_study": 0,
+     "race": 0,
+     "hospital_expire_flag": 0,
+     "ViewPosition": 0
+    },
+    "embedding_width": 1152,
+    "dicom_id_unique": true,
+    "label_balance": {
+     "sex_F": {
+      "n": 2372,
+      "n_pos": 1208,
+      "share": 0.5093
+     },
+     "age_ge65": {
+      "n": 2372,
+      "n_pos": 1148,
+      "share": 0.484
+     },
+     "view_PA": {
+      "n": 2372,
+      "n_pos": 969,
+      "share": 0.4085
+     },
+     "race_nonwhite": {
+      "n": 2372,
+      "n_pos": 752,
+      "share": 0.317
+     },
+     "mortality": {
+      "n": 2372,
+      "n_pos": 126,
+      "share": 0.0531
+     }
+    }
+   },
+   "rad-dino": {
+    "file": "data_type9_n2372_seed16_rad_dino.parquet",
+    "n_columns": 50,
+    "n_rows": 2372,
+    "missing_label_columns": [],
+    "n_missing_values": {
+     "gender": 0,
+     "age_at_study": 0,
+     "race": 0,
+     "hospital_expire_flag": 0,
+     "ViewPosition": 0
+    },
+    "embedding_width": 768,
+    "dicom_id_unique": true,
+    "label_balance": {
+     "sex_F": {
+      "n": 2372,
+      "n_pos": 1208,
+      "share": 0.5093
+     },
+     "age_ge65": {
+      "n": 2372,
+      "n_pos": 1148,
+      "share": 0.484
+     },
+     "view_PA": {
+      "n": 2372,
+      "n_pos": 969,
+      "share": 0.4085
+     },
+     "race_nonwhite": {
+      "n": 2372,
+      "n_pos": 752,
+      "share": 0.317
+     },
+     "mortality": {
+      "n": 2372,
+      "n_pos": 126,
+      "share": 0.0531
+     }
+    }
+   },
+   "cross_encoder": {
+    "n_medsiglip": 2372,
+    "n_rad_dino": 2372,
+    "n_shared_images": 2372,
+    "label_values_agree_on_shared": {
+     "gender": 2372,
+     "age_at_study": 2372,
+     "race": 2372,
+     "hospital_expire_flag": 2372,
+     "ViewPosition": 2372
+    }
+   }
+  },
+  {
+   "seed": 17,
+   "medsiglip-448": {
+    "file": "data_type9_n2372.parquet",
+    "n_columns": 49,
+    "n_rows": 2372,
+    "missing_label_columns": [],
+    "n_missing_values": {
+     "gender": 0,
+     "age_at_study": 0,
+     "race": 0,
+     "hospital_expire_flag": 0,
+     "ViewPosition": 0
+    },
+    "embedding_width": 1152,
+    "dicom_id_unique": true,
+    "label_balance": {
+     "sex_F": {
+      "n": 2372,
+      "n_pos": 1186,
+      "share": 0.5
+     },
+     "age_ge65": {
+      "n": 2372,
+      "n_pos": 1143,
+      "share": 0.4819
+     },
+     "view_PA": {
+      "n": 2372,
+      "n_pos": 997,
+      "share": 0.4203
+     },
+     "race_nonwhite": {
+      "n": 2372,
+      "n_pos": 761,
+      "share": 0.3208
+     },
+     "mortality": {
+      "n": 2372,
+      "n_pos": 103,
+      "share": 0.0434
+     }
+    }
+   },
+   "rad-dino": {
+    "file": "data_type9_n2372_seed17_rad_dino.parquet",
+    "n_columns": 50,
+    "n_rows": 2372,
+    "missing_label_columns": [],
+    "n_missing_values": {
+     "gender": 0,
+     "age_at_study": 0,
+     "race": 0,
+     "hospital_expire_flag": 0,
+     "ViewPosition": 0
+    },
+    "embedding_width": 768,
+    "dicom_id_unique": true,
+    "label_balance": {
+     "sex_F": {
+      "n": 2372,
+      "n_pos": 1186,
+      "share": 0.5
+     },
+     "age_ge65": {
+      "n": 2372,
+      "n_pos": 1143,
+      "share": 0.4819
+     },
+     "view_PA": {
+      "n": 2372,
+      "n_pos": 997,
+      "share": 0.4203
+     },
+     "race_nonwhite": {
+      "n": 2372,
+      "n_pos": 761,
+      "share": 0.3208
+     },
+     "mortality": {
+      "n": 2372,
+      "n_pos": 103,
+      "share": 0.0434
+     }
+    }
+   },
+   "cross_encoder": {
+    "n_medsiglip": 2372,
+    "n_rad_dino": 2372,
+    "n_shared_images": 2372,
+    "label_values_agree_on_shared": {
+     "gender": 2372,
+     "age_at_study": 2372,
+     "race": 2372,
+     "hospital_expire_flag": 2372,
+     "ViewPosition": 2372
+    }
+   }
+  },
+  {
+   "seed": 18,
+   "medsiglip-448": {
+    "file": "data_type9_n2371.parquet",
+    "n_columns": 49,
+    "n_rows": 2370,
+    "missing_label_columns": [],
+    "n_missing_values": {
+     "gender": 0,
+     "age_at_study": 0,
+     "race": 0,
+     "hospital_expire_flag": 0,
+     "ViewPosition": 0
+    },
+    "embedding_width": 1152,
+    "dicom_id_unique": true,
+    "label_balance": {
+     "sex_F": {
+      "n": 2370,
+      "n_pos": 1165,
+      "share": 0.4916
+     },
+     "age_ge65": {
+      "n": 2370,
+      "n_pos": 1138,
+      "share": 0.4802
+     },
+     "view_PA": {
+      "n": 2370,
+      "n_pos": 943,
+      "share": 0.3979
+     },
+     "race_nonwhite": {
+      "n": 2370,
+      "n_pos": 736,
+      "share": 0.3105
+     },
+     "mortality": {
+      "n": 2370,
+      "n_pos": 116,
+      "share": 0.0489
+     }
+    }
+   },
+   "rad-dino": {
+    "file": "data_type9_n2370_seed18_rad_dino.parquet",
+    "n_columns": 50,
+    "n_rows": 2370,
+    "missing_label_columns": [],
+    "n_missing_values": {
+     "gender": 0,
+     "age_at_study": 0,
+     "race": 0,
+     "hospital_expire_flag": 0,
+     "ViewPosition": 0
+    },
+    "embedding_width": 768,
+    "dicom_id_unique": true,
+    "label_balance": {
+     "sex_F": {
+      "n": 2370,
+      "n_pos": 1165,
+      "share": 0.4916
+     },
+     "age_ge65": {
+      "n": 2370,
+      "n_pos": 1138,
+      "share": 0.4802
+     },
+     "view_PA": {
+      "n": 2370,
+      "n_pos": 943,
+      "share": 0.3979
+     },
+     "race_nonwhite": {
+      "n": 2370,
+      "n_pos": 736,
+      "share": 0.3105
+     },
+     "mortality": {
+      "n": 2370,
+      "n_pos": 116,
+      "share": 0.0489
+     }
+    }
+   },
+   "cross_encoder": {
+    "n_medsiglip": 2370,
+    "n_rad_dino": 2370,
+    "n_shared_images": 2370,
+    "label_values_agree_on_shared": {
+     "gender": 2370,
+     "age_at_study": 2370,
+     "race": 2370,
+     "hospital_expire_flag": 2370,
+     "ViewPosition": 2370
+    }
+   }
+  },
+  {
+   "seed": 19,
+   "medsiglip-448": {
+    "file": "data_type9_n2371.parquet",
+    "n_columns": 49,
+    "n_rows": 2371,
+    "missing_label_columns": [],
+    "n_missing_values": {
+     "gender": 0,
+     "age_at_study": 0,
+     "race": 0,
+     "hospital_expire_flag": 0,
+     "ViewPosition": 0
+    },
+    "embedding_width": 1152,
+    "dicom_id_unique": true,
+    "label_balance": {
+     "sex_F": {
+      "n": 2371,
+      "n_pos": 1180,
+      "share": 0.4977
+     },
+     "age_ge65": {
+      "n": 2371,
+      "n_pos": 1136,
+      "share": 0.4791
+     },
+     "view_PA": {
+      "n": 2371,
+      "n_pos": 973,
+      "share": 0.4104
+     },
+     "race_nonwhite": {
+      "n": 2371,
+      "n_pos": 782,
+      "share": 0.3298
+     },
+     "mortality": {
+      "n": 2371,
+      "n_pos": 122,
+      "share": 0.0515
+     }
+    }
+   },
+   "rad-dino": {
+    "file": "data_type9_n2371_seed19_rad_dino.parquet",
+    "n_columns": 50,
+    "n_rows": 2371,
+    "missing_label_columns": [],
+    "n_missing_values": {
+     "gender": 0,
+     "age_at_study": 0,
+     "race": 0,
+     "hospital_expire_flag": 0,
+     "ViewPosition": 0
+    },
+    "embedding_width": 768,
+    "dicom_id_unique": true,
+    "label_balance": {
+     "sex_F": {
+      "n": 2371,
+      "n_pos": 1180,
+      "share": 0.4977
+     },
+     "age_ge65": {
+      "n": 2371,
+      "n_pos": 1136,
+      "share": 0.4791
+     },
+     "view_PA": {
+      "n": 2371,
+      "n_pos": 973,
+      "share": 0.4104
+     },
+     "race_nonwhite": {
+      "n": 2371,
+      "n_pos": 782,
+      "share": 0.3298
+     },
+     "mortality": {
+      "n": 2371,
+      "n_pos": 122,
+      "share": 0.0515
+     }
+    }
+   },
+   "cross_encoder": {
+    "n_medsiglip": 2371,
+    "n_rad_dino": 2371,
+    "n_shared_images": 2371,
+    "label_values_agree_on_shared": {
+     "gender": 2371,
+     "age_at_study": 2371,
+     "race": 2371,
+     "hospital_expire_flag": 2371,
+     "ViewPosition": 2371
+    }
+   }
+  }
+ ],
+ "all_seeds_carry_all_label_columns": true
+}

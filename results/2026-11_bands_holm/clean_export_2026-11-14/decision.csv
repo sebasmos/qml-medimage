@@ -1,0 +1,7 @@
+scope,role,families,family_verdicts_changed,headline_family_verdicts_changed,cells,cells_with_changed_delta,max_abs_change_cell_delta,family_of_max,limit,cells_above_limit,raw_cell_verdicts_changed,holm_cell_verdicts_changed,outcome
+disc,primary,13,0,0.0,303.0,68.0,0.004895715183911,C-pca-oracle,0.0042,4.0,2.0,0.0,"family verdicts reproduced, cell limit exceeded"
+holdout,secondary,13,0,0.0,303.0,70.0,0.0029767018826007,B6,0.0042,0.0,2.0,0.0,reproduced
+pooled20,secondary,13,0,0.0,303.0,116.0,0.0034419393370862996,C-pca-oracle,0.0042,0.0,2.0,2.0,reproduced
+"replication table (R1, R2 per family)",secondary,13,0,0.0,,,,,,,,,reproduced
+"bands_auc family table, metric f1, three seed sets",secondary,33,0,,,,,,,,,,reproduced
+"bands_auc family table, metric auc, three seed sets",secondary,33,0,,,,,,,,,,reproduced

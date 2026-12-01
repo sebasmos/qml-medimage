@@ -1,0 +1,133 @@
+stored_run,task,prep,model,q_label,cpu_logged_by_the_stored_job,seeds_equal_to
+seeds 0 to 9 (2026-11_scale_v3),7,train_only,medsiglip-448,128,not recorded,haswell: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),0,train_only,medsiglip-448,20,not recorded,skylakex: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),1,train_only,medsiglip-448,24,not recorded,skylakex: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),8,train_only,medsiglip-448,256,not recorded,haswell: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),2,train_only,medsiglip-448,28,not recorded,haswell: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),3,train_only,medsiglip-448,32,not recorded,cooperlake: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),4,train_only,medsiglip-448,48,not recorded,cooperlake: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),9,train_only,medsiglip-448,512,not recorded,haswell: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),5,train_only,medsiglip-448,64,not recorded,haswell: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),6,train_only,medsiglip-448,96,not recorded,haswell: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),10,train_only,medsiglip-448,full,not recorded,cooperlake and skylakex: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),18,train_only,rad-dino,128,not recorded,haswell: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),11,train_only,rad-dino,20,not recorded,skylakex: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),12,train_only,rad-dino,24,not recorded,skylakex: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),19,train_only,rad-dino,256,not recorded,haswell: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),13,train_only,rad-dino,28,not recorded,skylakex: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),14,train_only,rad-dino,32,not recorded,haswell: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),15,train_only,rad-dino,48,not recorded,haswell: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),20,train_only,rad-dino,512,not recorded,haswell: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),16,train_only,rad-dino,64,not recorded,haswell: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),17,train_only,rad-dino,96,not recorded,haswell: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),21,train_only,rad-dino,full,not recorded,haswell: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),29,train_only,vit-patch32-cls,128,not recorded,cooperlake: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),22,train_only,vit-patch32-cls,20,not recorded,haswell: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),23,train_only,vit-patch32-cls,24,not recorded,haswell: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),30,train_only,vit-patch32-cls,256,not recorded,cooperlake: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),24,train_only,vit-patch32-cls,28,not recorded,haswell: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),25,train_only,vit-patch32-cls,32,not recorded,haswell: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),26,train_only,vit-patch32-cls,48,not recorded,cooperlake: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),31,train_only,vit-patch32-cls,512,not recorded,cooperlake: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),27,train_only,vit-patch32-cls,64,not recorded,haswell: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),28,train_only,vit-patch32-cls,96,not recorded,haswell: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),32,train_only,vit-patch32-cls,full,not recorded,cooperlake and skylakex: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),40,transductive,medsiglip-448,128,not recorded,cooperlake: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),33,transductive,medsiglip-448,20,not recorded,cooperlake: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),34,transductive,medsiglip-448,24,not recorded,cooperlake: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),41,transductive,medsiglip-448,256,not recorded,cooperlake: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),35,transductive,medsiglip-448,28,not recorded,cooperlake: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),36,transductive,medsiglip-448,32,not recorded,cooperlake: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),37,transductive,medsiglip-448,48,not recorded,cooperlake: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),42,transductive,medsiglip-448,512,not recorded,cooperlake: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),38,transductive,medsiglip-448,64,not recorded,cooperlake: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),39,transductive,medsiglip-448,96,not recorded,cooperlake: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),43,transductive,medsiglip-448,full,not recorded,cooperlake and skylakex: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),51,transductive,rad-dino,128,not recorded,cooperlake: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),44,transductive,rad-dino,20,not recorded,haswell: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),45,transductive,rad-dino,24,not recorded,haswell: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),52,transductive,rad-dino,256,not recorded,cooperlake: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),46,transductive,rad-dino,28,not recorded,haswell: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),47,transductive,rad-dino,32,not recorded,cooperlake: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),48,transductive,rad-dino,48,not recorded,haswell: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),53,transductive,rad-dino,512,not recorded,"cooperlake: 6 seeds, no side exactly, cooperlake within 1e-9: 4 seeds"
+seeds 0 to 9 (2026-11_scale_v3),49,transductive,rad-dino,64,not recorded,skylakex: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),50,transductive,rad-dino,96,not recorded,haswell: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),54,transductive,rad-dino,full,not recorded,haswell: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),62,transductive,vit-patch32-cls,128,not recorded,skylakex: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),55,transductive,vit-patch32-cls,20,not recorded,haswell: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),56,transductive,vit-patch32-cls,24,not recorded,haswell: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),63,transductive,vit-patch32-cls,256,not recorded,cooperlake: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),57,transductive,vit-patch32-cls,28,not recorded,haswell: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),58,transductive,vit-patch32-cls,32,not recorded,haswell: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),59,transductive,vit-patch32-cls,48,not recorded,haswell: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),64,transductive,vit-patch32-cls,512,not recorded,haswell: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),60,transductive,vit-patch32-cls,64,not recorded,cooperlake: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),61,transductive,vit-patch32-cls,96,not recorded,cooperlake: 10 seeds
+seeds 0 to 9 (2026-11_scale_v3),65,transductive,vit-patch32-cls,full,not recorded,haswell: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),7,train_only,medsiglip-448,128,AMD EPYC 7513 32-Core Processor,haswell: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),0,train_only,medsiglip-448,20,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,skylakex: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),1,train_only,medsiglip-448,24,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),8,train_only,medsiglip-448,256,AMD EPYC 7513 32-Core Processor,haswell: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),2,train_only,medsiglip-448,28,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),3,train_only,medsiglip-448,32,AMD EPYC 9654 96-Core Processor,cooperlake: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),4,train_only,medsiglip-448,48,AMD EPYC 9654 96-Core Processor,cooperlake: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),9,train_only,medsiglip-448,512,AMD EPYC 7763 64-Core Processor,haswell: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),5,train_only,medsiglip-448,64,AMD EPYC 7763 64-Core Processor,haswell: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),6,train_only,medsiglip-448,96,AMD EPYC 7452 32-Core Processor,haswell: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),10,train_only,medsiglip-448,full,AMD EPYC 7543 32-Core Processor,haswell: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),18,train_only,rad-dino,128,AMD EPYC 9654 96-Core Processor,cooperlake: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),11,train_only,rad-dino,20,AMD EPYC 7542 32-Core Processor,haswell: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),12,train_only,rad-dino,24,AMD EPYC 7542 32-Core Processor,haswell: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),19,train_only,rad-dino,256,Intel(R) Xeon(R) Gold 6448Y,cooperlake: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),13,train_only,rad-dino,28,AMD EPYC 7542 32-Core Processor,haswell: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),14,train_only,rad-dino,32,AMD EPYC 7542 32-Core Processor,haswell: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),15,train_only,rad-dino,48,AMD EPYC 7513 32-Core Processor,haswell: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),20,train_only,rad-dino,512,AMD EPYC 7513 32-Core Processor,haswell: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),16,train_only,rad-dino,64,AMD EPYC 9554 64-Core Processor,cooperlake: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),17,train_only,rad-dino,96,AMD EPYC 7513 32-Core Processor,haswell: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),21,train_only,rad-dino,full,AMD EPYC 7513 32-Core Processor,haswell: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),29,train_only,vit-patch32-cls,128,AMD EPYC 7513 32-Core Processor,haswell: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),22,train_only,vit-patch32-cls,20,AMD EPYC 9474F 48-Core Processor,cooperlake: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),23,train_only,vit-patch32-cls,24,AMD EPYC 7513 32-Core Processor,haswell: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),30,train_only,vit-patch32-cls,256,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),24,train_only,vit-patch32-cls,28,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),25,train_only,vit-patch32-cls,32,AMD EPYC 7513 32-Core Processor,haswell: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),26,train_only,vit-patch32-cls,48,AMD EPYC 7513 32-Core Processor,haswell: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),31,train_only,vit-patch32-cls,512,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),27,train_only,vit-patch32-cls,64,AMD EPYC 7513 32-Core Processor,haswell: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),28,train_only,vit-patch32-cls,96,AMD EPYC 7513 32-Core Processor,haswell: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),32,train_only,vit-patch32-cls,full,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake and skylakex: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),40,transductive,medsiglip-448,128,INTEL(R) XEON(R) PLATINUM 8580,cooperlake: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),33,transductive,medsiglip-448,20,AMD EPYC 9474F 48-Core Processor,cooperlake: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),34,transductive,medsiglip-448,24,Intel(R) Xeon(R) Gold 6448Y,cooperlake: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),41,transductive,medsiglip-448,256,Intel(R) Xeon(R) Platinum 8468,cooperlake: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),35,transductive,medsiglip-448,28,Intel(R) Xeon(R) Gold 6448Y,cooperlake: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),36,transductive,medsiglip-448,32,Intel(R) Xeon(R) Platinum 8462Y+,cooperlake: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),37,transductive,medsiglip-448,48,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),42,transductive,medsiglip-448,512,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),38,transductive,medsiglip-448,64,INTEL(R) XEON(R) PLATINUM 8580,cooperlake: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),39,transductive,medsiglip-448,96,Intel(R) Xeon(R) Platinum 8462Y+,cooperlake: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),43,transductive,medsiglip-448,full,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake and skylakex: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),51,transductive,rad-dino,128,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),44,transductive,rad-dino,20,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),45,transductive,rad-dino,24,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),52,transductive,rad-dino,256,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),46,transductive,rad-dino,28,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),47,transductive,rad-dino,32,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),48,transductive,rad-dino,48,INTEL(R) XEON(R) PLATINUM 8580,cooperlake: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),53,transductive,rad-dino,512,AMD EPYC 9654 96-Core Processor,cooperlake: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),49,transductive,rad-dino,64,INTEL(R) XEON(R) PLATINUM 8580,cooperlake: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),50,transductive,rad-dino,96,INTEL(R) XEON(R) PLATINUM 8562Y+,"no side exactly, cooperlake within 1e-9: 8 seeds, cooperlake: 2 seeds"
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),54,transductive,rad-dino,full,AMD EPYC 9654 96-Core Processor,cooperlake and skylakex: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),62,transductive,vit-patch32-cls,128,Intel(R) Xeon(R) Gold 6448Y,cooperlake: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),55,transductive,vit-patch32-cls,20,AMD EPYC 9654 96-Core Processor,cooperlake: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),56,transductive,vit-patch32-cls,24,AMD EPYC 7542 32-Core Processor,haswell: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),63,transductive,vit-patch32-cls,256,Intel(R) Xeon(R) Gold 6448Y,cooperlake: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),57,transductive,vit-patch32-cls,28,AMD EPYC 9474F 48-Core Processor,cooperlake: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),58,transductive,vit-patch32-cls,32,AMD EPYC 7763 64-Core Processor,haswell: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),59,transductive,vit-patch32-cls,48,Intel(R) Xeon(R) Gold 6448Y,cooperlake: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),64,transductive,vit-patch32-cls,512,AMD EPYC 7513 32-Core Processor,haswell: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),60,transductive,vit-patch32-cls,64,Intel(R) Xeon(R) Gold 6448Y,cooperlake: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),61,transductive,vit-patch32-cls,96,Intel(R) Xeon(R) Gold 6448Y,cooperlake: 10 seeds
+seeds 10 to 19 (2026-11_scale_v3_seeds10to19),65,transductive,vit-patch32-cls,full,AMD EPYC 7513 32-Core Processor,haswell: 10 seeds

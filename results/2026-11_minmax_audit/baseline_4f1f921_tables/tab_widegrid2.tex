@@ -1,0 +1,21 @@
+% data: data/wg2_cv_by_C.csv <- results/2026-11_favourable_regime_widegrid2/cv_by_C.csv (commit 95731fabbe, md5 1dd01bb1fdee4a55216517d856016cd0)
+% data: data/wg2_decision.json <- results/2026-11_favourable_regime_widegrid2/decision.json (commit 95731fabbe, md5 ac6981726c30ff60f1d1d096d59a32dc)
+% data: data/wg2_stage_table.csv <- results/2026-11_favourable_regime_widegrid2/stage_table.csv (commit 95731fabbe, md5 5c3530e364aeaadc7658ba5688ed7e5a)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{Labels engineered from the kernel geometry (not a clinical task), second post hoc widening for the two-repetition feature map: the tuned RBF SVM and the quantum kernel SVM with $C$ up to $10^{6}$, $10^{8}$ and $10^{10}$ and an iteration cap of 50,000,000.}
+\label{tab:widegrid2}
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{lrrrrcrrrr}
+\toprule
+ & \multicolumn{5}{c}{\textbf{Tuned RBF SVM}} & \multicolumn{2}{c}{\textbf{Lead over tuned RBF}} & \multicolumn{2}{c}{\textbf{Lead over best classical}} \\
+\cmidrule(lr){2-6}\cmidrule(lr){7-8}\cmidrule(lr){9-10}
+\shortstack{\textbf{Largest}\\\textbf{$C$}} & \shortstack{Picks at\\an edge} & \shortstack{Upper end\\of $C$} & \shortstack{Scored fit\\at the cap} & \shortstack{CV fits at\\the cap} & \shortstack{Criterion\\met} & MedSigLIP & RAD-DINO & MedSigLIP & RAD-DINO \\
+\midrule
+$10^{6}$ & 16.5\% & 16.0\% & 0.5\% & 0.3\% & \tcell{no} & \scell{+\pcn{0.038}{3.8}} & \scell{+\pcn{0.022}{2.2}} & \scell{+\pcn{0.032}{3.2}} & \scell{+\pcn{0.019}{1.9}} \\
+$10^{8}$ & 1.0\% & 0.5\% & 0.5\% & 15.4\% & \wcell{yes} & \scell{+\pcn{0.038}{3.8}} & \scell{+\pcn{0.022}{2.2}} & \scell{+\pcn{0.032}{3.2}} & \scell{+\pcn{0.019}{1.9}} \\
+$10^{10}$ & 0.5\% & 0.0\% & 0.5\% & 18.6\% & \wcell{yes} & \scell{+\pcn{0.038}{3.8}} & \scell{+\pcn{0.022}{2.2}} & \scell{+\pcn{0.032}{3.2}} & \scell{+\pcn{0.019}{1.9}} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{200 units (two encoders, five qubit counts, seeds 0 to 19). Picks at a grid edge: share of units in which the tuned RBF SVM selects a value at an end of its $C$ or bandwidth grid. Scored fit at the cap: share of units whose selected RBF model stopped at the iteration cap. CV fits at the cap: share of the cross-validation fits of the RBF SVM at the largest $C$ of the row that stopped at the cap. Criterion (fixed before this run): at most 10 percent of picks at an edge, as in the first rerun, and at most 5 percent of scored fits at the cap. Leads: difference in test accuracy, quantum kernel SVM minus comparator, mean over five qubit counts and 20 seeds; the quantum kernel SVM selects no edge value and none of its fits is capped. The random forest, gradient boosting and the multilayer perceptron kept the grids of the original run. Green: ahead in every seed of both sets of ten. Proportions in percent; differences in percentage points.}
+\end{table}

@@ -1,0 +1,9 @@
+file,model,q,seed,n_rows,prod_node,clean_node,different_node,mean_abs_diff_f1,max_abs_diff_f1,mean_abs_diff_auc,max_abs_diff_auc
+res_medsiglip-448-v2_q11_seed0.csv,medsiglip-448-v2,11,0,10,node1390,node3313,1,0.0,0.0,0.0,0.0
+res_medsiglip-448-v2_q16_seed0.csv,medsiglip-448-v2,16,0,10,node1408,node3313,1,0.0,0.0,5.020080321285203e-05,0.00016733601070950677
+res_medsiglip-448-v2_q4_seed0.csv,medsiglip-448-v2,4,0,10,node1314,node3313,1,0.0,0.0,0.00012550200803209676,0.00033467202141901353
+res_medsiglip-448-v2_q8_seed0.csv,medsiglip-448-v2,8,0,10,node1390,node3313,1,0.0,0.0,2.510040160643712e-05,8.36680053548644e-05
+res_rad-dino_q11_seed0.csv,rad-dino,11,0,10,node1921,node3313,1,0.00034840566537908124,0.0034840566537908124,9.259259259257746e-05,0.0002525252525251709
+res_rad-dino_q16_seed0.csv,rad-dino,16,0,10,node1924,node3313,1,0.0,0.0,5.050505050505638e-05,8.417508417513098e-05
+res_rad-dino_q4_seed0.csv,rad-dino,4,0,10,node1709,node3313,1,0.0,0.0,0.0,0.0
+res_rad-dino_q8_seed0.csv,rad-dino,8,0,10,node1805,node3313,1,0.0,0.0,0.0,0.0

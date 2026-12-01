@@ -1,0 +1,67 @@
+{
+ "encoder": "xraysiglip",
+ "seed": 10,
+ "model_id": "StanfordAIMI/XraySigLIP__vit-b-16-siglip-512__webli",
+ "revision": "e2ad64eee3c2a2ec746f4c0934b018c718917714",
+ "library": "transformers 5.3.0",
+ "torch": "2.6.0+cu124",
+ "preprocessing": "SiglipImageProcessor: resize 512x512 bicubic, /255, mean = std = 0.5",
+ "preprocessing_params": {
+  "do_resize": true,
+  "size": {
+   "height": 512,
+   "width": 512
+  },
+  "resample": 3,
+  "do_rescale": true,
+  "rescale_factor": 0.00392156862745098,
+  "do_normalize": true,
+  "image_mean": [
+   0.5,
+   0.5,
+   0.5
+  ],
+  "image_std": [
+   0.5,
+   0.5,
+   0.5
+  ]
+ },
+ "pooling": {
+  "pooler": "SiglipVisionModel pooler_output (attention-pool head = get_image_features, 768-d)"
+ },
+ "dtype": "float32 weights and activations, stored as float64 (list<double>)",
+ "batch": 32,
+ "image_mode": "PIL .convert('RGB')",
+ "rows_reference": "medsiglip-448-embeddings-v2/20-seeds/seed_10/data_type9_n2371.parquet",
+ "n_rows_reference": 2371,
+ "n_images_found": 2371,
+ "n_images_missing": 0,
+ "n_rows_written": 2371,
+ "n_cols": 49,
+ "out_files": [
+  "data_type9_n2371.parquet"
+ ],
+ "stats": {
+  "pooler": {
+   "dim": 768,
+   "norm_mean": 13.062189385628724,
+   "norm_std": 0.6190943497463139,
+   "vmin": -3.3457655906677246,
+   "vmax": 6.436257362365723
+  }
+ },
+ "date": "2026-10-31 11:04",
+ "script": "/orcd/pool/005/sebasmos/code/quantum/_baselines_branch_worktree/scripts/extraction/extract_embeddings.py",
+ "script_sha256": "10d2f1e925bf55392216804afca2825f89f0b66f782ebb8f2f400fe578a1639f",
+ "git_commit": "c982a43dcd2053b68e88a07e3345aa5774b730be",
+ "git_dirty": false,
+ "env": "/home/sebasmos/orcd/pool/envs/qml-embed",
+ "device": "cpu",
+ "gpu": "",
+ "host": "node1307",
+ "slurm_job": "27454034",
+ "t_extract_s": 1331.5,
+ "t_total_s": 1341.2,
+ "data_use": "PhysioNet DUA (MIMIC-CXR-JPG 2.0.0): embeddings stay on ORCD / the gated HF repo"
+}

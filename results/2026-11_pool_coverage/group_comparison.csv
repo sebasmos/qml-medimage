@@ -1,0 +1,7 @@
+definition,group,n_patients,private_n,private_share,age_valid_n,age_mean,age_sd,age_ge_65_share,sex_valid_n,female_share,rep_study_frontal_share,any_study_frontal_share,rep_study_chexpert_share,rep_study_has_pathology_share
+S0_notebook_all_views,all_eligible,50118,16278,0.324793,50118,61.976,18.346,0.477792,50118,0.526238,0.928229,0.981923,0.99996,0.468453
+S0_notebook_all_views,in_pool_eligible,42837,13626,0.31809,42837,62.673,18.222,0.492798,42837,0.517403,1.0,1.0,0.999953,0.489926
+S0_notebook_all_views,outside_pool_eligible,7281,2652,0.364236,7281,57.878,18.542,0.389507,7281,0.578217,0.505974,0.875567,1.0,0.342123
+S3_frontal_chexpert_jpg,all_eligible,49201,15900,0.323164,49201,61.978,18.36,0.477734,49201,0.52501,0.945408,1.0,0.999959,0.470294
+S3_frontal_chexpert_jpg,in_pool_eligible,42837,13626,0.31809,42837,62.673,18.222,0.492798,42837,0.517403,1.0,1.0,0.999953,0.489926
+S3_frontal_chexpert_jpg,outside_pool_eligible,6364,2274,0.357322,6364,57.304,18.603,0.376336,6364,0.57621,0.577938,1.0,1.0,0.338152

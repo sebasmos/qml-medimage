@@ -1,0 +1,345 @@
+gate,model,q,seed,host,cpu_model,passed,quantity,value
+"convergence in the bond dimension, sample of pairs",medsiglip-448-v2,16,0,node1617,AMD EPYC 9474F 48-Core Processor,1,n_rows_unit,2134
+"convergence in the bond dimension, sample of pairs",medsiglip-448-v2,16,0,node1617,AMD EPYC 9474F 48-Core Processor,1,n_rows_sample,64
+"convergence in the bond dimension, sample of pairs",medsiglip-448-v2,16,0,node1617,AMD EPYC 9474F 48-Core Processor,1,n_pairs_sample,2016
+"convergence in the bond dimension, sample of pairs",medsiglip-448-v2,16,0,node1617,AMD EPYC 9474F 48-Core Processor,1,tolerance,1e-10
+"convergence in the bond dimension, sample of pairs",medsiglip-448-v2,16,0,node1617,AMD EPYC 9474F 48-Core Processor,1,full_kernel,0
+"convergence in the bond dimension, sample of pairs",medsiglip-448-v2,16,0,node1617,AMD EPYC 9474F 48-Core Processor,1,discarded_weight_chi4_max,3.5597395461496933e-31
+"convergence in the bond dimension, sample of pairs",medsiglip-448-v2,16,0,node1617,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi4_vs_circuit_tensor_network,5.162537064506978e-15
+"convergence in the bond dimension, sample of pairs",medsiglip-448-v2,16,0,node1617,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_diag_minus_1_chi4,3.6637359812630166e-14
+"convergence in the bond dimension, sample of pairs",medsiglip-448-v2,16,0,node1617,AMD EPYC 9474F 48-Core Processor,1,discarded_weight_chi8_max,3.171177674194773e-35
+"convergence in the bond dimension, sample of pairs",medsiglip-448-v2,16,0,node1617,AMD EPYC 9474F 48-Core Processor,1,discarded_weight_chi2_max,0.12561875135554373
+"convergence in the bond dimension, sample of pairs",medsiglip-448-v2,16,0,node1617,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi8_vs_chi4,1.9317880628477724e-14
+"convergence in the bond dimension, sample of pairs",medsiglip-448-v2,16,0,node1617,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi2_vs_chi4,0.22500495625880956
+"convergence in the bond dimension, sample of pairs",medsiglip-448-v2,16,0,node1617,AMD EPYC 9474F 48-Core Processor,1,control_chi2_differs,1
+"convergence in the bond dimension, sample of pairs",medsiglip-448-v2,20,0,node1617,AMD EPYC 9474F 48-Core Processor,1,n_rows_unit,2134
+"convergence in the bond dimension, sample of pairs",medsiglip-448-v2,20,0,node1617,AMD EPYC 9474F 48-Core Processor,1,n_rows_sample,64
+"convergence in the bond dimension, sample of pairs",medsiglip-448-v2,20,0,node1617,AMD EPYC 9474F 48-Core Processor,1,n_pairs_sample,2016
+"convergence in the bond dimension, sample of pairs",medsiglip-448-v2,20,0,node1617,AMD EPYC 9474F 48-Core Processor,1,tolerance,1e-10
+"convergence in the bond dimension, sample of pairs",medsiglip-448-v2,20,0,node1617,AMD EPYC 9474F 48-Core Processor,1,full_kernel,0
+"convergence in the bond dimension, sample of pairs",medsiglip-448-v2,20,0,node1617,AMD EPYC 9474F 48-Core Processor,1,discarded_weight_chi4_max,5.117915595670202e-31
+"convergence in the bond dimension, sample of pairs",medsiglip-448-v2,20,0,node1617,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi4_vs_circuit_tensor_network,3.7192471324942744e-15
+"convergence in the bond dimension, sample of pairs",medsiglip-448-v2,20,0,node1617,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_diag_minus_1_chi4,2.8199664825478976e-14
+"convergence in the bond dimension, sample of pairs",medsiglip-448-v2,20,0,node1617,AMD EPYC 9474F 48-Core Processor,1,discarded_weight_chi8_max,3.4625610419596375e-34
+"convergence in the bond dimension, sample of pairs",medsiglip-448-v2,20,0,node1617,AMD EPYC 9474F 48-Core Processor,1,discarded_weight_chi2_max,0.1068843837984683
+"convergence in the bond dimension, sample of pairs",medsiglip-448-v2,20,0,node1617,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi8_vs_chi4,1.6431300764452317e-14
+"convergence in the bond dimension, sample of pairs",medsiglip-448-v2,20,0,node1617,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi2_vs_chi4,0.19526863427492458
+"convergence in the bond dimension, sample of pairs",medsiglip-448-v2,20,0,node1617,AMD EPYC 9474F 48-Core Processor,1,control_chi2_differs,1
+"convergence in the bond dimension, sample of pairs",medsiglip-448-v2,24,0,node1604,AMD EPYC 9474F 48-Core Processor,1,n_rows_unit,2134
+"convergence in the bond dimension, sample of pairs",medsiglip-448-v2,24,0,node1604,AMD EPYC 9474F 48-Core Processor,1,n_rows_sample,64
+"convergence in the bond dimension, sample of pairs",medsiglip-448-v2,24,0,node1604,AMD EPYC 9474F 48-Core Processor,1,n_pairs_sample,2016
+"convergence in the bond dimension, sample of pairs",medsiglip-448-v2,24,0,node1604,AMD EPYC 9474F 48-Core Processor,1,tolerance,1e-10
+"convergence in the bond dimension, sample of pairs",medsiglip-448-v2,24,0,node1604,AMD EPYC 9474F 48-Core Processor,1,full_kernel,0
+"convergence in the bond dimension, sample of pairs",medsiglip-448-v2,24,0,node1604,AMD EPYC 9474F 48-Core Processor,1,discarded_weight_chi4_max,1.220960807903306e-30
+"convergence in the bond dimension, sample of pairs",medsiglip-448-v2,24,0,node1604,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi4_vs_circuit_tensor_network,3.3584246494910985e-15
+"convergence in the bond dimension, sample of pairs",medsiglip-448-v2,24,0,node1604,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_diag_minus_1_chi4,4.063416270128073e-14
+"convergence in the bond dimension, sample of pairs",medsiglip-448-v2,24,0,node1604,AMD EPYC 9474F 48-Core Processor,1,discarded_weight_chi8_max,4.003120663328581e-34
+"convergence in the bond dimension, sample of pairs",medsiglip-448-v2,24,0,node1604,AMD EPYC 9474F 48-Core Processor,1,discarded_weight_chi2_max,0.22738823750735296
+"convergence in the bond dimension, sample of pairs",medsiglip-448-v2,24,0,node1604,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi8_vs_chi4,2.1538326677728037e-14
+"convergence in the bond dimension, sample of pairs",medsiglip-448-v2,24,0,node1604,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi2_vs_chi4,0.3791603888432479
+"convergence in the bond dimension, sample of pairs",medsiglip-448-v2,24,0,node1604,AMD EPYC 9474F 48-Core Processor,1,control_chi2_differs,1
+"convergence in the bond dimension, full kernel of the unit",medsiglip-448-v2,28,0,node1607,AMD EPYC 9474F 48-Core Processor,1,n_rows_unit,2134
+"convergence in the bond dimension, full kernel of the unit",medsiglip-448-v2,28,0,node1607,AMD EPYC 9474F 48-Core Processor,1,n_rows_sample,64
+"convergence in the bond dimension, full kernel of the unit",medsiglip-448-v2,28,0,node1607,AMD EPYC 9474F 48-Core Processor,1,n_pairs_sample,2016
+"convergence in the bond dimension, full kernel of the unit",medsiglip-448-v2,28,0,node1607,AMD EPYC 9474F 48-Core Processor,1,tolerance,1e-10
+"convergence in the bond dimension, full kernel of the unit",medsiglip-448-v2,28,0,node1607,AMD EPYC 9474F 48-Core Processor,1,full_kernel,1
+"convergence in the bond dimension, full kernel of the unit",medsiglip-448-v2,28,0,node1607,AMD EPYC 9474F 48-Core Processor,1,discarded_weight_chi4_max,5.3575384401849205e-31
+"convergence in the bond dimension, full kernel of the unit",medsiglip-448-v2,28,0,node1607,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi4_vs_circuit_tensor_network,2.3037127760972e-15
+"convergence in the bond dimension, full kernel of the unit",medsiglip-448-v2,28,0,node1607,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_diag_minus_1_chi4,5.284661597215745e-14
+"convergence in the bond dimension, full kernel of the unit",medsiglip-448-v2,28,0,node1607,AMD EPYC 9474F 48-Core Processor,1,discarded_weight_chi8_max,1.7504008361969192e-33
+"convergence in the bond dimension, full kernel of the unit",medsiglip-448-v2,28,0,node1607,AMD EPYC 9474F 48-Core Processor,1,discarded_weight_chi2_max,0.21020356006164062
+"convergence in the bond dimension, full kernel of the unit",medsiglip-448-v2,28,0,node1607,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi8_vs_chi4,3.375077994860476e-14
+"convergence in the bond dimension, full kernel of the unit",medsiglip-448-v2,28,0,node1607,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi2_vs_chi4,0.35370394652141957
+"convergence in the bond dimension, full kernel of the unit",medsiglip-448-v2,28,0,node1607,AMD EPYC 9474F 48-Core Processor,1,full_n_pairs,2275911
+"convergence in the bond dimension, full kernel of the unit",medsiglip-448-v2,28,0,node1607,AMD EPYC 9474F 48-Core Processor,1,full_max_abs_chi8_vs_chi4,3.375077994860476e-14
+"convergence in the bond dimension, full kernel of the unit",medsiglip-448-v2,28,0,node1607,AMD EPYC 9474F 48-Core Processor,1,full_max_abs_chi4_vs_circuit_tensor_network,3.241851231905457e-14
+"convergence in the bond dimension, full kernel of the unit",medsiglip-448-v2,28,0,node1607,AMD EPYC 9474F 48-Core Processor,1,full_discarded_weight_chi4_max,2.5788841903734928e-30
+"convergence in the bond dimension, full kernel of the unit",medsiglip-448-v2,28,0,node1607,AMD EPYC 9474F 48-Core Processor,1,full_discarded_weight_chi8_max,8.39803747767202e-33
+"convergence in the bond dimension, full kernel of the unit",medsiglip-448-v2,28,0,node1607,AMD EPYC 9474F 48-Core Processor,1,full_n_rounded_entries_differ_chi8_vs_chi4,0
+"convergence in the bond dimension, full kernel of the unit",medsiglip-448-v2,28,0,node1607,AMD EPYC 9474F 48-Core Processor,1,control_chi2_differs,1
+"convergence in the bond dimension, full kernel of the unit",medsiglip-448-v2,32,0,node1604,AMD EPYC 9474F 48-Core Processor,1,n_rows_unit,2134
+"convergence in the bond dimension, full kernel of the unit",medsiglip-448-v2,32,0,node1604,AMD EPYC 9474F 48-Core Processor,1,n_rows_sample,64
+"convergence in the bond dimension, full kernel of the unit",medsiglip-448-v2,32,0,node1604,AMD EPYC 9474F 48-Core Processor,1,n_pairs_sample,2016
+"convergence in the bond dimension, full kernel of the unit",medsiglip-448-v2,32,0,node1604,AMD EPYC 9474F 48-Core Processor,1,tolerance,1e-10
+"convergence in the bond dimension, full kernel of the unit",medsiglip-448-v2,32,0,node1604,AMD EPYC 9474F 48-Core Processor,1,full_kernel,1
+"convergence in the bond dimension, full kernel of the unit",medsiglip-448-v2,32,0,node1604,AMD EPYC 9474F 48-Core Processor,1,discarded_weight_chi4_max,8.907920805558115e-31
+"convergence in the bond dimension, full kernel of the unit",medsiglip-448-v2,32,0,node1604,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi4_vs_circuit_tensor_network,1.3600232051658168e-15
+"convergence in the bond dimension, full kernel of the unit",medsiglip-448-v2,32,0,node1604,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_diag_minus_1_chi4,4.884981308350689e-14
+"convergence in the bond dimension, full kernel of the unit",medsiglip-448-v2,32,0,node1604,AMD EPYC 9474F 48-Core Processor,1,discarded_weight_chi8_max,1.2499655664693032e-33
+"convergence in the bond dimension, full kernel of the unit",medsiglip-448-v2,32,0,node1604,AMD EPYC 9474F 48-Core Processor,1,discarded_weight_chi2_max,0.16453388475238123
+"convergence in the bond dimension, full kernel of the unit",medsiglip-448-v2,32,0,node1604,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi8_vs_chi4,2.4868995751603507e-14
+"convergence in the bond dimension, full kernel of the unit",medsiglip-448-v2,32,0,node1604,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi2_vs_chi4,0.2841165826221017
+"convergence in the bond dimension, full kernel of the unit",medsiglip-448-v2,32,0,node1604,AMD EPYC 9474F 48-Core Processor,1,full_n_pairs,2275911
+"convergence in the bond dimension, full kernel of the unit",medsiglip-448-v2,32,0,node1604,AMD EPYC 9474F 48-Core Processor,1,full_max_abs_chi8_vs_chi4,4.3076653355456074e-14
+"convergence in the bond dimension, full kernel of the unit",medsiglip-448-v2,32,0,node1604,AMD EPYC 9474F 48-Core Processor,1,full_max_abs_chi4_vs_circuit_tensor_network,3.8191672047105385e-14
+"convergence in the bond dimension, full kernel of the unit",medsiglip-448-v2,32,0,node1604,AMD EPYC 9474F 48-Core Processor,1,full_discarded_weight_chi4_max,3.474012461261114e-30
+"convergence in the bond dimension, full kernel of the unit",medsiglip-448-v2,32,0,node1604,AMD EPYC 9474F 48-Core Processor,1,full_discarded_weight_chi8_max,2.009056188632222e-32
+"convergence in the bond dimension, full kernel of the unit",medsiglip-448-v2,32,0,node1604,AMD EPYC 9474F 48-Core Processor,1,full_n_rounded_entries_differ_chi8_vs_chi4,0
+"convergence in the bond dimension, full kernel of the unit",medsiglip-448-v2,32,0,node1604,AMD EPYC 9474F 48-Core Processor,1,control_chi2_differs,1
+"convergence in the bond dimension, sample of pairs",rad-dino,16,0,node1603,AMD EPYC 9474F 48-Core Processor,1,n_rows_unit,2133
+"convergence in the bond dimension, sample of pairs",rad-dino,16,0,node1603,AMD EPYC 9474F 48-Core Processor,1,n_rows_sample,64
+"convergence in the bond dimension, sample of pairs",rad-dino,16,0,node1603,AMD EPYC 9474F 48-Core Processor,1,n_pairs_sample,2016
+"convergence in the bond dimension, sample of pairs",rad-dino,16,0,node1603,AMD EPYC 9474F 48-Core Processor,1,tolerance,1e-10
+"convergence in the bond dimension, sample of pairs",rad-dino,16,0,node1603,AMD EPYC 9474F 48-Core Processor,1,full_kernel,0
+"convergence in the bond dimension, sample of pairs",rad-dino,16,0,node1603,AMD EPYC 9474F 48-Core Processor,1,discarded_weight_chi4_max,1.0240131642088456e-31
+"convergence in the bond dimension, sample of pairs",rad-dino,16,0,node1603,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi4_vs_circuit_tensor_network,4.551914400963142e-15
+"convergence in the bond dimension, sample of pairs",rad-dino,16,0,node1603,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_diag_minus_1_chi4,3.108624468950438e-14
+"convergence in the bond dimension, sample of pairs",rad-dino,16,0,node1603,AMD EPYC 9474F 48-Core Processor,1,discarded_weight_chi8_max,4.6511117927199714e-35
+"convergence in the bond dimension, sample of pairs",rad-dino,16,0,node1603,AMD EPYC 9474F 48-Core Processor,1,discarded_weight_chi2_max,0.09675957612626589
+"convergence in the bond dimension, sample of pairs",rad-dino,16,0,node1603,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi8_vs_chi4,1.6653345369377348e-14
+"convergence in the bond dimension, sample of pairs",rad-dino,16,0,node1603,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi2_vs_chi4,0.18264664315775958
+"convergence in the bond dimension, sample of pairs",rad-dino,16,0,node1603,AMD EPYC 9474F 48-Core Processor,1,control_chi2_differs,1
+"convergence in the bond dimension, sample of pairs",rad-dino,20,0,node1603,AMD EPYC 9474F 48-Core Processor,1,n_rows_unit,2133
+"convergence in the bond dimension, sample of pairs",rad-dino,20,0,node1603,AMD EPYC 9474F 48-Core Processor,1,n_rows_sample,64
+"convergence in the bond dimension, sample of pairs",rad-dino,20,0,node1603,AMD EPYC 9474F 48-Core Processor,1,n_pairs_sample,2016
+"convergence in the bond dimension, sample of pairs",rad-dino,20,0,node1603,AMD EPYC 9474F 48-Core Processor,1,tolerance,1e-10
+"convergence in the bond dimension, sample of pairs",rad-dino,20,0,node1603,AMD EPYC 9474F 48-Core Processor,1,full_kernel,0
+"convergence in the bond dimension, sample of pairs",rad-dino,20,0,node1603,AMD EPYC 9474F 48-Core Processor,1,discarded_weight_chi4_max,3.123735767819343e-31
+"convergence in the bond dimension, sample of pairs",rad-dino,20,0,node1603,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi4_vs_circuit_tensor_network,4.6629367034256575e-15
+"convergence in the bond dimension, sample of pairs",rad-dino,20,0,node1603,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_diag_minus_1_chi4,3.6637359812630166e-14
+"convergence in the bond dimension, sample of pairs",rad-dino,20,0,node1603,AMD EPYC 9474F 48-Core Processor,1,discarded_weight_chi8_max,3.616656036809698e-34
+"convergence in the bond dimension, sample of pairs",rad-dino,20,0,node1603,AMD EPYC 9474F 48-Core Processor,1,discarded_weight_chi2_max,0.13316406311428244
+"convergence in the bond dimension, sample of pairs",rad-dino,20,0,node1603,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi8_vs_chi4,1.7319479184152442e-14
+"convergence in the bond dimension, sample of pairs",rad-dino,20,0,node1603,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi2_vs_chi4,0.2399288680781898
+"convergence in the bond dimension, sample of pairs",rad-dino,20,0,node1603,AMD EPYC 9474F 48-Core Processor,1,control_chi2_differs,1
+"convergence in the bond dimension, sample of pairs",rad-dino,24,0,node1612,AMD EPYC 9474F 48-Core Processor,1,n_rows_unit,2133
+"convergence in the bond dimension, sample of pairs",rad-dino,24,0,node1612,AMD EPYC 9474F 48-Core Processor,1,n_rows_sample,64
+"convergence in the bond dimension, sample of pairs",rad-dino,24,0,node1612,AMD EPYC 9474F 48-Core Processor,1,n_pairs_sample,2016
+"convergence in the bond dimension, sample of pairs",rad-dino,24,0,node1612,AMD EPYC 9474F 48-Core Processor,1,tolerance,1e-10
+"convergence in the bond dimension, sample of pairs",rad-dino,24,0,node1612,AMD EPYC 9474F 48-Core Processor,1,full_kernel,0
+"convergence in the bond dimension, sample of pairs",rad-dino,24,0,node1612,AMD EPYC 9474F 48-Core Processor,1,discarded_weight_chi4_max,1.4478998407793756e-30
+"convergence in the bond dimension, sample of pairs",rad-dino,24,0,node1612,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi4_vs_circuit_tensor_network,2.220446049250313e-15
+"convergence in the bond dimension, sample of pairs",rad-dino,24,0,node1612,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_diag_minus_1_chi4,3.8191672047105385e-14
+"convergence in the bond dimension, sample of pairs",rad-dino,24,0,node1612,AMD EPYC 9474F 48-Core Processor,1,discarded_weight_chi8_max,4.634059543890373e-34
+"convergence in the bond dimension, sample of pairs",rad-dino,24,0,node1612,AMD EPYC 9474F 48-Core Processor,1,discarded_weight_chi2_max,0.19271171090813777
+"convergence in the bond dimension, sample of pairs",rad-dino,24,0,node1612,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi8_vs_chi4,2.531308496145357e-14
+"convergence in the bond dimension, sample of pairs",rad-dino,24,0,node1612,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi2_vs_chi4,0.32563117047979084
+"convergence in the bond dimension, sample of pairs",rad-dino,24,0,node1612,AMD EPYC 9474F 48-Core Processor,1,control_chi2_differs,1
+"convergence in the bond dimension, full kernel of the unit",rad-dino,28,0,node1617,AMD EPYC 9474F 48-Core Processor,1,n_rows_unit,2133
+"convergence in the bond dimension, full kernel of the unit",rad-dino,28,0,node1617,AMD EPYC 9474F 48-Core Processor,1,n_rows_sample,64
+"convergence in the bond dimension, full kernel of the unit",rad-dino,28,0,node1617,AMD EPYC 9474F 48-Core Processor,1,n_pairs_sample,2016
+"convergence in the bond dimension, full kernel of the unit",rad-dino,28,0,node1617,AMD EPYC 9474F 48-Core Processor,1,tolerance,1e-10
+"convergence in the bond dimension, full kernel of the unit",rad-dino,28,0,node1617,AMD EPYC 9474F 48-Core Processor,1,full_kernel,1
+"convergence in the bond dimension, full kernel of the unit",rad-dino,28,0,node1617,AMD EPYC 9474F 48-Core Processor,1,discarded_weight_chi4_max,1.368872506128512e-30
+"convergence in the bond dimension, full kernel of the unit",rad-dino,28,0,node1617,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi4_vs_circuit_tensor_network,3.885780586188048e-15
+"convergence in the bond dimension, full kernel of the unit",rad-dino,28,0,node1617,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_diag_minus_1_chi4,4.907185768843192e-14
+"convergence in the bond dimension, full kernel of the unit",rad-dino,28,0,node1617,AMD EPYC 9474F 48-Core Processor,1,discarded_weight_chi8_max,8.123008887534255e-34
+"convergence in the bond dimension, full kernel of the unit",rad-dino,28,0,node1617,AMD EPYC 9474F 48-Core Processor,1,discarded_weight_chi2_max,0.22913745655937529
+"convergence in the bond dimension, full kernel of the unit",rad-dino,28,0,node1617,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi8_vs_chi4,2.353672812205332e-14
+"convergence in the bond dimension, full kernel of the unit",rad-dino,28,0,node1617,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi2_vs_chi4,0.38667384709962127
+"convergence in the bond dimension, full kernel of the unit",rad-dino,28,0,node1617,AMD EPYC 9474F 48-Core Processor,1,full_n_pairs,2273778
+"convergence in the bond dimension, full kernel of the unit",rad-dino,28,0,node1617,AMD EPYC 9474F 48-Core Processor,1,full_max_abs_chi8_vs_chi4,3.597122599785507e-14
+"convergence in the bond dimension, full kernel of the unit",rad-dino,28,0,node1617,AMD EPYC 9474F 48-Core Processor,1,full_max_abs_chi4_vs_circuit_tensor_network,3.68594044175552e-14
+"convergence in the bond dimension, full kernel of the unit",rad-dino,28,0,node1617,AMD EPYC 9474F 48-Core Processor,1,full_discarded_weight_chi4_max,5.995062791743086e-30
+"convergence in the bond dimension, full kernel of the unit",rad-dino,28,0,node1617,AMD EPYC 9474F 48-Core Processor,1,full_discarded_weight_chi8_max,2.1222657077930365e-32
+"convergence in the bond dimension, full kernel of the unit",rad-dino,28,0,node1617,AMD EPYC 9474F 48-Core Processor,1,full_n_rounded_entries_differ_chi8_vs_chi4,0
+"convergence in the bond dimension, full kernel of the unit",rad-dino,28,0,node1617,AMD EPYC 9474F 48-Core Processor,1,control_chi2_differs,1
+"convergence in the bond dimension, full kernel of the unit",rad-dino,32,0,node1612,AMD EPYC 9474F 48-Core Processor,1,n_rows_unit,2133
+"convergence in the bond dimension, full kernel of the unit",rad-dino,32,0,node1612,AMD EPYC 9474F 48-Core Processor,1,n_rows_sample,64
+"convergence in the bond dimension, full kernel of the unit",rad-dino,32,0,node1612,AMD EPYC 9474F 48-Core Processor,1,n_pairs_sample,2016
+"convergence in the bond dimension, full kernel of the unit",rad-dino,32,0,node1612,AMD EPYC 9474F 48-Core Processor,1,tolerance,1e-10
+"convergence in the bond dimension, full kernel of the unit",rad-dino,32,0,node1612,AMD EPYC 9474F 48-Core Processor,1,full_kernel,1
+"convergence in the bond dimension, full kernel of the unit",rad-dino,32,0,node1612,AMD EPYC 9474F 48-Core Processor,1,discarded_weight_chi4_max,3.547613882378589e-30
+"convergence in the bond dimension, full kernel of the unit",rad-dino,32,0,node1612,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi4_vs_circuit_tensor_network,2.3869795029440866e-15
+"convergence in the bond dimension, full kernel of the unit",rad-dino,32,0,node1612,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_diag_minus_1_chi4,4.618527782440651e-14
+"convergence in the bond dimension, full kernel of the unit",rad-dino,32,0,node1612,AMD EPYC 9474F 48-Core Processor,1,discarded_weight_chi8_max,1.2120183187925086e-32
+"convergence in the bond dimension, full kernel of the unit",rad-dino,32,0,node1612,AMD EPYC 9474F 48-Core Processor,1,discarded_weight_chi2_max,0.19415428565997345
+"convergence in the bond dimension, full kernel of the unit",rad-dino,32,0,node1612,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi8_vs_chi4,2.0650148258027912e-14
+"convergence in the bond dimension, full kernel of the unit",rad-dino,32,0,node1612,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi2_vs_chi4,0.3264975205862348
+"convergence in the bond dimension, full kernel of the unit",rad-dino,32,0,node1612,AMD EPYC 9474F 48-Core Processor,1,full_n_pairs,2273778
+"convergence in the bond dimension, full kernel of the unit",rad-dino,32,0,node1612,AMD EPYC 9474F 48-Core Processor,1,full_max_abs_chi8_vs_chi4,4.063416270128073e-14
+"convergence in the bond dimension, full kernel of the unit",rad-dino,32,0,node1612,AMD EPYC 9474F 48-Core Processor,1,full_max_abs_chi4_vs_circuit_tensor_network,4.218847493575595e-14
+"convergence in the bond dimension, full kernel of the unit",rad-dino,32,0,node1612,AMD EPYC 9474F 48-Core Processor,1,full_discarded_weight_chi4_max,1.1238728935168694e-29
+"convergence in the bond dimension, full kernel of the unit",rad-dino,32,0,node1612,AMD EPYC 9474F 48-Core Processor,1,full_discarded_weight_chi8_max,3.328598860311728e-32
+"convergence in the bond dimension, full kernel of the unit",rad-dino,32,0,node1612,AMD EPYC 9474F 48-Core Processor,1,full_n_rounded_entries_differ_chi8_vs_chi4,0
+"convergence in the bond dimension, full kernel of the unit",rad-dino,32,0,node1612,AMD EPYC 9474F 48-Core Processor,1,control_chi2_differs,1
+"matrix product state against exact state vectors, full kernel of the unit",medsiglip-448-v2,16,0,node1617,AMD EPYC 9474F 48-Core Processor,1,n_rows_unit,2134
+"matrix product state against exact state vectors, full kernel of the unit",medsiglip-448-v2,16,0,node1617,AMD EPYC 9474F 48-Core Processor,1,n_rows_sample,64
+"matrix product state against exact state vectors, full kernel of the unit",medsiglip-448-v2,16,0,node1617,AMD EPYC 9474F 48-Core Processor,1,n_pairs_sample,2016
+"matrix product state against exact state vectors, full kernel of the unit",medsiglip-448-v2,16,0,node1617,AMD EPYC 9474F 48-Core Processor,1,tolerance,1e-10
+"matrix product state against exact state vectors, full kernel of the unit",medsiglip-448-v2,16,0,node1617,AMD EPYC 9474F 48-Core Processor,1,full_kernel,1
+"matrix product state against exact state vectors, full kernel of the unit",medsiglip-448-v2,16,0,node1617,AMD EPYC 9474F 48-Core Processor,1,discarded_weight_chi4_max,3.5597395461496933e-31
+"matrix product state against exact state vectors, full kernel of the unit",medsiglip-448-v2,16,0,node1617,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi4_vs_circuit_tensor_network,5.162537064506978e-15
+"matrix product state against exact state vectors, full kernel of the unit",medsiglip-448-v2,16,0,node1617,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_diag_minus_1_chi4,3.6637359812630166e-14
+"matrix product state against exact state vectors, full kernel of the unit",medsiglip-448-v2,16,0,node1617,AMD EPYC 9474F 48-Core Processor,1,exact_by,"new state-vector code, CPU"
+"matrix product state against exact state vectors, full kernel of the unit",medsiglip-448-v2,16,0,node1617,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi4_vs_exact,4.884981308350689e-15
+"matrix product state against exact state vectors, full kernel of the unit",medsiglip-448-v2,16,0,node1617,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi4_vs_exact_diagonal,2.3314683517128287e-14
+"matrix product state against exact state vectors, full kernel of the unit",medsiglip-448-v2,16,0,node1617,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_circuit_tensor_network_vs_exact,1.609823385706477e-15
+"matrix product state against exact state vectors, full kernel of the unit",medsiglip-448-v2,16,0,node1617,AMD EPYC 9474F 48-Core Processor,1,sample_n_rounded_entries_differ_chi4_vs_exact,0
+"matrix product state against exact state vectors, full kernel of the unit",medsiglip-448-v2,16,0,node1617,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_new_state_vector_vs_stored_code,1.2212453270876722e-15
+"matrix product state against exact state vectors, full kernel of the unit",medsiglip-448-v2,16,0,node1617,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi4_vs_stored_code,4.551914400963142e-15
+"matrix product state against exact state vectors, full kernel of the unit",medsiglip-448-v2,16,0,node1617,AMD EPYC 9474F 48-Core Processor,1,full_exact_by,"stored state-vector code (qml_exact.kernels, CPU)"
+"matrix product state against exact state vectors, full kernel of the unit",medsiglip-448-v2,16,0,node1617,AMD EPYC 9474F 48-Core Processor,1,full_n_pairs,2275911
+"matrix product state against exact state vectors, full kernel of the unit",medsiglip-448-v2,16,0,node1617,AMD EPYC 9474F 48-Core Processor,1,full_max_abs_chi4_vs_exact,1.2101430968414206e-14
+"matrix product state against exact state vectors, full kernel of the unit",medsiglip-448-v2,16,0,node1617,AMD EPYC 9474F 48-Core Processor,1,full_max_abs_chi4_vs_exact_diagonal,2.930988785010413e-14
+"matrix product state against exact state vectors, full kernel of the unit",medsiglip-448-v2,16,0,node1617,AMD EPYC 9474F 48-Core Processor,1,full_discarded_weight_chi4_max,9.435280222962326e-31
+"matrix product state against exact state vectors, full kernel of the unit",medsiglip-448-v2,16,0,node1617,AMD EPYC 9474F 48-Core Processor,1,full_n_rounded_entries_differ_chi4_vs_exact,0
+"matrix product state against exact state vectors, full kernel of the unit",medsiglip-448-v2,20,0,node1617,AMD EPYC 9474F 48-Core Processor,1,n_rows_unit,2134
+"matrix product state against exact state vectors, full kernel of the unit",medsiglip-448-v2,20,0,node1617,AMD EPYC 9474F 48-Core Processor,1,n_rows_sample,64
+"matrix product state against exact state vectors, full kernel of the unit",medsiglip-448-v2,20,0,node1617,AMD EPYC 9474F 48-Core Processor,1,n_pairs_sample,2016
+"matrix product state against exact state vectors, full kernel of the unit",medsiglip-448-v2,20,0,node1617,AMD EPYC 9474F 48-Core Processor,1,tolerance,1e-10
+"matrix product state against exact state vectors, full kernel of the unit",medsiglip-448-v2,20,0,node1617,AMD EPYC 9474F 48-Core Processor,1,full_kernel,1
+"matrix product state against exact state vectors, full kernel of the unit",medsiglip-448-v2,20,0,node1617,AMD EPYC 9474F 48-Core Processor,1,discarded_weight_chi4_max,5.117915595670202e-31
+"matrix product state against exact state vectors, full kernel of the unit",medsiglip-448-v2,20,0,node1617,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi4_vs_circuit_tensor_network,3.7192471324942744e-15
+"matrix product state against exact state vectors, full kernel of the unit",medsiglip-448-v2,20,0,node1617,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_diag_minus_1_chi4,2.8199664825478976e-14
+"matrix product state against exact state vectors, full kernel of the unit",medsiglip-448-v2,20,0,node1617,AMD EPYC 9474F 48-Core Processor,1,exact_by,"new state-vector code, CPU"
+"matrix product state against exact state vectors, full kernel of the unit",medsiglip-448-v2,20,0,node1617,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi4_vs_exact,5.10702591327572e-15
+"matrix product state against exact state vectors, full kernel of the unit",medsiglip-448-v2,20,0,node1617,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi4_vs_exact_diagonal,2.6423307986078726e-14
+"matrix product state against exact state vectors, full kernel of the unit",medsiglip-448-v2,20,0,node1617,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_circuit_tensor_network_vs_exact,3.0808688933348094e-15
+"matrix product state against exact state vectors, full kernel of the unit",medsiglip-448-v2,20,0,node1617,AMD EPYC 9474F 48-Core Processor,1,sample_n_rounded_entries_differ_chi4_vs_exact,0
+"matrix product state against exact state vectors, full kernel of the unit",medsiglip-448-v2,20,0,node1617,AMD EPYC 9474F 48-Core Processor,1,full_exact_by,"new state-vector code, CPU"
+"matrix product state against exact state vectors, full kernel of the unit",medsiglip-448-v2,20,0,node1617,AMD EPYC 9474F 48-Core Processor,1,full_n_pairs,2275911
+"matrix product state against exact state vectors, full kernel of the unit",medsiglip-448-v2,20,0,node1617,AMD EPYC 9474F 48-Core Processor,1,full_max_abs_chi4_vs_exact,1.84297022087776e-14
+"matrix product state against exact state vectors, full kernel of the unit",medsiglip-448-v2,20,0,node1617,AMD EPYC 9474F 48-Core Processor,1,full_max_abs_chi4_vs_exact_diagonal,3.5083047578154947e-14
+"matrix product state against exact state vectors, full kernel of the unit",medsiglip-448-v2,20,0,node1617,AMD EPYC 9474F 48-Core Processor,1,full_discarded_weight_chi4_max,1.7417575712081096e-30
+"matrix product state against exact state vectors, full kernel of the unit",medsiglip-448-v2,20,0,node1617,AMD EPYC 9474F 48-Core Processor,1,full_n_rounded_entries_differ_chi4_vs_exact,0
+"matrix product state against exact state vectors, sample of pairs",medsiglip-448-v2,24,0,node1607,AMD EPYC 9474F 48-Core Processor,1,n_rows_unit,2134
+"matrix product state against exact state vectors, sample of pairs",medsiglip-448-v2,24,0,node1607,AMD EPYC 9474F 48-Core Processor,1,n_rows_sample,64
+"matrix product state against exact state vectors, sample of pairs",medsiglip-448-v2,24,0,node1607,AMD EPYC 9474F 48-Core Processor,1,n_pairs_sample,2016
+"matrix product state against exact state vectors, sample of pairs",medsiglip-448-v2,24,0,node1607,AMD EPYC 9474F 48-Core Processor,1,tolerance,1e-10
+"matrix product state against exact state vectors, sample of pairs",medsiglip-448-v2,24,0,node1607,AMD EPYC 9474F 48-Core Processor,1,full_kernel,0
+"matrix product state against exact state vectors, sample of pairs",medsiglip-448-v2,24,0,node1607,AMD EPYC 9474F 48-Core Processor,1,discarded_weight_chi4_max,1.220960807903306e-30
+"matrix product state against exact state vectors, sample of pairs",medsiglip-448-v2,24,0,node1607,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi4_vs_circuit_tensor_network,3.3584246494910985e-15
+"matrix product state against exact state vectors, sample of pairs",medsiglip-448-v2,24,0,node1607,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_diag_minus_1_chi4,4.063416270128073e-14
+"matrix product state against exact state vectors, sample of pairs",medsiglip-448-v2,24,0,node1607,AMD EPYC 9474F 48-Core Processor,1,exact_by,"new state-vector code, CPU"
+"matrix product state against exact state vectors, sample of pairs",medsiglip-448-v2,24,0,node1607,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi4_vs_exact,1.0685896612017132e-14
+"matrix product state against exact state vectors, sample of pairs",medsiglip-448-v2,24,0,node1607,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi4_vs_exact_diagonal,2.489120021209601e-13
+"matrix product state against exact state vectors, sample of pairs",medsiglip-448-v2,24,0,node1607,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_circuit_tensor_network_vs_exact,1.071365218763276e-14
+"matrix product state against exact state vectors, sample of pairs",medsiglip-448-v2,24,0,node1607,AMD EPYC 9474F 48-Core Processor,1,sample_n_rounded_entries_differ_chi4_vs_exact,0
+"matrix product state against exact state vectors, full kernel of the unit",rad-dino,16,0,node1603,AMD EPYC 9474F 48-Core Processor,1,n_rows_unit,2133
+"matrix product state against exact state vectors, full kernel of the unit",rad-dino,16,0,node1603,AMD EPYC 9474F 48-Core Processor,1,n_rows_sample,64
+"matrix product state against exact state vectors, full kernel of the unit",rad-dino,16,0,node1603,AMD EPYC 9474F 48-Core Processor,1,n_pairs_sample,2016
+"matrix product state against exact state vectors, full kernel of the unit",rad-dino,16,0,node1603,AMD EPYC 9474F 48-Core Processor,1,tolerance,1e-10
+"matrix product state against exact state vectors, full kernel of the unit",rad-dino,16,0,node1603,AMD EPYC 9474F 48-Core Processor,1,full_kernel,1
+"matrix product state against exact state vectors, full kernel of the unit",rad-dino,16,0,node1603,AMD EPYC 9474F 48-Core Processor,1,discarded_weight_chi4_max,1.0240131642088456e-31
+"matrix product state against exact state vectors, full kernel of the unit",rad-dino,16,0,node1603,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi4_vs_circuit_tensor_network,4.551914400963142e-15
+"matrix product state against exact state vectors, full kernel of the unit",rad-dino,16,0,node1603,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_diag_minus_1_chi4,3.108624468950438e-14
+"matrix product state against exact state vectors, full kernel of the unit",rad-dino,16,0,node1603,AMD EPYC 9474F 48-Core Processor,1,exact_by,"new state-vector code, CPU"
+"matrix product state against exact state vectors, full kernel of the unit",rad-dino,16,0,node1603,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi4_vs_exact,6.217248937900877e-15
+"matrix product state against exact state vectors, full kernel of the unit",rad-dino,16,0,node1603,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi4_vs_exact_diagonal,1.9095836023552692e-14
+"matrix product state against exact state vectors, full kernel of the unit",rad-dino,16,0,node1603,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_circuit_tensor_network_vs_exact,3.6637359812630166e-15
+"matrix product state against exact state vectors, full kernel of the unit",rad-dino,16,0,node1603,AMD EPYC 9474F 48-Core Processor,1,sample_n_rounded_entries_differ_chi4_vs_exact,0
+"matrix product state against exact state vectors, full kernel of the unit",rad-dino,16,0,node1603,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_new_state_vector_vs_stored_code,1.9984014443252818e-15
+"matrix product state against exact state vectors, full kernel of the unit",rad-dino,16,0,node1603,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi4_vs_stored_code,6.661338147750939e-15
+"matrix product state against exact state vectors, full kernel of the unit",rad-dino,16,0,node1603,AMD EPYC 9474F 48-Core Processor,1,full_exact_by,"stored state-vector code (qml_exact.kernels, CPU)"
+"matrix product state against exact state vectors, full kernel of the unit",rad-dino,16,0,node1603,AMD EPYC 9474F 48-Core Processor,1,full_n_pairs,2273778
+"matrix product state against exact state vectors, full kernel of the unit",rad-dino,16,0,node1603,AMD EPYC 9474F 48-Core Processor,1,full_max_abs_chi4_vs_exact,1.532107773982716e-14
+"matrix product state against exact state vectors, full kernel of the unit",rad-dino,16,0,node1603,AMD EPYC 9474F 48-Core Processor,1,full_max_abs_chi4_vs_exact_diagonal,3.064215547965432e-14
+"matrix product state against exact state vectors, full kernel of the unit",rad-dino,16,0,node1603,AMD EPYC 9474F 48-Core Processor,1,full_discarded_weight_chi4_max,6.798203500152675e-31
+"matrix product state against exact state vectors, full kernel of the unit",rad-dino,16,0,node1603,AMD EPYC 9474F 48-Core Processor,1,full_n_rounded_entries_differ_chi4_vs_exact,0
+"matrix product state against exact state vectors, full kernel of the unit",rad-dino,20,0,node1603,AMD EPYC 9474F 48-Core Processor,1,n_rows_unit,2133
+"matrix product state against exact state vectors, full kernel of the unit",rad-dino,20,0,node1603,AMD EPYC 9474F 48-Core Processor,1,n_rows_sample,64
+"matrix product state against exact state vectors, full kernel of the unit",rad-dino,20,0,node1603,AMD EPYC 9474F 48-Core Processor,1,n_pairs_sample,2016
+"matrix product state against exact state vectors, full kernel of the unit",rad-dino,20,0,node1603,AMD EPYC 9474F 48-Core Processor,1,tolerance,1e-10
+"matrix product state against exact state vectors, full kernel of the unit",rad-dino,20,0,node1603,AMD EPYC 9474F 48-Core Processor,1,full_kernel,1
+"matrix product state against exact state vectors, full kernel of the unit",rad-dino,20,0,node1603,AMD EPYC 9474F 48-Core Processor,1,discarded_weight_chi4_max,3.123735767819343e-31
+"matrix product state against exact state vectors, full kernel of the unit",rad-dino,20,0,node1603,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi4_vs_circuit_tensor_network,4.6629367034256575e-15
+"matrix product state against exact state vectors, full kernel of the unit",rad-dino,20,0,node1603,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_diag_minus_1_chi4,3.6637359812630166e-14
+"matrix product state against exact state vectors, full kernel of the unit",rad-dino,20,0,node1603,AMD EPYC 9474F 48-Core Processor,1,exact_by,"new state-vector code, CPU"
+"matrix product state against exact state vectors, full kernel of the unit",rad-dino,20,0,node1603,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi4_vs_exact,1.0325074129013956e-14
+"matrix product state against exact state vectors, full kernel of the unit",rad-dino,20,0,node1603,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi4_vs_exact_diagonal,2.7977620220553945e-14
+"matrix product state against exact state vectors, full kernel of the unit",rad-dino,20,0,node1603,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_circuit_tensor_network_vs_exact,1.1435297153639112e-14
+"matrix product state against exact state vectors, full kernel of the unit",rad-dino,20,0,node1603,AMD EPYC 9474F 48-Core Processor,1,sample_n_rounded_entries_differ_chi4_vs_exact,0
+"matrix product state against exact state vectors, full kernel of the unit",rad-dino,20,0,node1603,AMD EPYC 9474F 48-Core Processor,1,full_exact_by,"new state-vector code, CPU"
+"matrix product state against exact state vectors, full kernel of the unit",rad-dino,20,0,node1603,AMD EPYC 9474F 48-Core Processor,1,full_n_pairs,2273778
+"matrix product state against exact state vectors, full kernel of the unit",rad-dino,20,0,node1603,AMD EPYC 9474F 48-Core Processor,1,full_max_abs_chi4_vs_exact,1.5654144647214707e-14
+"matrix product state against exact state vectors, full kernel of the unit",rad-dino,20,0,node1603,AMD EPYC 9474F 48-Core Processor,1,full_max_abs_chi4_vs_exact_diagonal,3.7969627442180354e-14
+"matrix product state against exact state vectors, full kernel of the unit",rad-dino,20,0,node1603,AMD EPYC 9474F 48-Core Processor,1,full_discarded_weight_chi4_max,3.064044899251522e-30
+"matrix product state against exact state vectors, full kernel of the unit",rad-dino,20,0,node1603,AMD EPYC 9474F 48-Core Processor,1,full_n_rounded_entries_differ_chi4_vs_exact,0
+"matrix product state against exact state vectors, sample of pairs",rad-dino,24,0,node1617,AMD EPYC 9474F 48-Core Processor,1,n_rows_unit,2133
+"matrix product state against exact state vectors, sample of pairs",rad-dino,24,0,node1617,AMD EPYC 9474F 48-Core Processor,1,n_rows_sample,64
+"matrix product state against exact state vectors, sample of pairs",rad-dino,24,0,node1617,AMD EPYC 9474F 48-Core Processor,1,n_pairs_sample,2016
+"matrix product state against exact state vectors, sample of pairs",rad-dino,24,0,node1617,AMD EPYC 9474F 48-Core Processor,1,tolerance,1e-10
+"matrix product state against exact state vectors, sample of pairs",rad-dino,24,0,node1617,AMD EPYC 9474F 48-Core Processor,1,full_kernel,0
+"matrix product state against exact state vectors, sample of pairs",rad-dino,24,0,node1617,AMD EPYC 9474F 48-Core Processor,1,discarded_weight_chi4_max,1.4478998407793756e-30
+"matrix product state against exact state vectors, sample of pairs",rad-dino,24,0,node1617,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi4_vs_circuit_tensor_network,2.220446049250313e-15
+"matrix product state against exact state vectors, sample of pairs",rad-dino,24,0,node1617,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_diag_minus_1_chi4,3.8191672047105385e-14
+"matrix product state against exact state vectors, sample of pairs",rad-dino,24,0,node1617,AMD EPYC 9474F 48-Core Processor,1,exact_by,"new state-vector code, CPU"
+"matrix product state against exact state vectors, sample of pairs",rad-dino,24,0,node1617,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi4_vs_exact,1.837419105754634e-14
+"matrix product state against exact state vectors, sample of pairs",rad-dino,24,0,node1617,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_chi4_vs_exact_diagonal,3.1818991885756986e-13
+"matrix product state against exact state vectors, sample of pairs",rad-dino,24,0,node1617,AMD EPYC 9474F 48-Core Processor,1,sample_max_abs_circuit_tensor_network_vs_exact,1.8318679906315083e-14
+"matrix product state against exact state vectors, sample of pairs",rad-dino,24,0,node1617,AMD EPYC 9474F 48-Core Processor,1,sample_n_rounded_entries_differ_chi4_vs_exact,0
+new kernel code against the stored kernel code on the same node (stored unit),medsiglip-448-v2,16,0,node1604,AMD EPYC 9474F 48-Core Processor,1,gate_max_abs_features_this_node_vs_stored_svm_run,2.6561319828033447e-05
+new kernel code against the stored kernel code on the same node (stored unit),medsiglip-448-v2,16,0,node1604,AMD EPYC 9474F 48-Core Processor,1,gate_max_abs_features_stored_svm_run_vs_stored_perceptron_run,2.6561319828033447e-05
+new kernel code against the stored kernel code on the same node (stored unit),medsiglip-448-v2,16,0,node1604,AMD EPYC 9474F 48-Core Processor,1,gate_label_rows_differ_stored_svm_run_vs_stored_perceptron_run,0
+new kernel code against the stored kernel code on the same node (stored unit),medsiglip-448-v2,16,0,node1604,AMD EPYC 9474F 48-Core Processor,1,stored_svm_run_host_build,node2407
+new kernel code against the stored kernel code on the same node (stored unit),medsiglip-448-v2,16,0,node1604,AMD EPYC 9474F 48-Core Processor,1,kernel_method,exact state vectors
+new kernel code against the stored kernel code on the same node (stored unit),medsiglip-448-v2,16,0,node1604,AMD EPYC 9474F 48-Core Processor,1,tol_kernel,1e-10
+new kernel code against the stored kernel code on the same node (stored unit),medsiglip-448-v2,16,0,node1604,AMD EPYC 9474F 48-Core Processor,1,mps_discarded_weight_max,9.97723696470524e-31
+new kernel code against the stored kernel code on the same node (stored unit),medsiglip-448-v2,16,0,node1604,AMD EPYC 9474F 48-Core Processor,1,mps_discarded_weight_mean,1.4403016499721452e-32
+new kernel code against the stored kernel code on the same node (stored unit),medsiglip-448-v2,16,0,node1604,AMD EPYC 9474F 48-Core Processor,1,check_max_abs_mps_vs_circuit_tensor_network,2.7977620220553945e-14
+new kernel code against the stored kernel code on the same node (stored unit),medsiglip-448-v2,16,0,node1604,AMD EPYC 9474F 48-Core Processor,1,sv_device,CPU
+new kernel code against the stored kernel code on the same node (stored unit),medsiglip-448-v2,16,0,node1604,AMD EPYC 9474F 48-Core Processor,1,check_max_abs_state_vector_vs_mps,2.930988785010413e-14
+new kernel code against the stored kernel code on the same node (stored unit),medsiglip-448-v2,16,0,node1604,AMD EPYC 9474F 48-Core Processor,1,check_max_abs_state_vector_vs_circuit_tensor_network,5.773159728050814e-15
+new kernel code against the stored kernel code on the same node (stored unit),medsiglip-448-v2,16,0,node1604,AMD EPYC 9474F 48-Core Processor,1,check_n_rounded_entries_differ_state_vector_vs_mps,0
+new kernel code against the stored kernel code on the same node (stored unit),medsiglip-448-v2,16,0,node1604,AMD EPYC 9474F 48-Core Processor,1,check_n_rounded_entries_differ_mps_vs_circuit_tensor_network,0
+new kernel code against the stored kernel code on the same node (stored unit),medsiglip-448-v2,16,0,node1604,AMD EPYC 9474F 48-Core Processor,1,gate_max_abs_new_kernel_vs_stored_code,8.881784197001252e-15
+new kernel code against the stored kernel code on the same node (stored unit),medsiglip-448-v2,16,0,node1604,AMD EPYC 9474F 48-Core Processor,1,gate_max_abs_mps_vs_stored_code,2.930988785010413e-14
+new kernel code against the stored kernel code on the same node (stored unit),medsiglip-448-v2,16,0,node1604,AMD EPYC 9474F 48-Core Processor,1,gate_n_rounded_entries_differ_new_vs_stored_code,0
+new kernel code against the stored kernel code on the same node (stored unit),medsiglip-448-v2,16,0,node1604,AMD EPYC 9474F 48-Core Processor,1,gate_max_abs_rounded_new_vs_stored_code,0.0
+new kernel code against the stored kernel code on the same node (stored unit),medsiglip-448-v2,16,0,node1604,AMD EPYC 9474F 48-Core Processor,1,gate_stored_code_sec,258.6
+new kernel code against the stored kernel code on the same node (stored unit),medsiglip-448-v2,16,0,node1604,AMD EPYC 9474F 48-Core Processor,1,gate_label_rows_differ_new_kernel_vs_stored_code,0
+new kernel code against the stored kernel code on the same node (stored unit),medsiglip-448-v2,16,0,node1604,AMD EPYC 9474F 48-Core Processor,1,gate_label_rows_differ_new_kernel_vs_stored_svm_run,0
+new kernel code against the stored kernel code on the same node (stored unit),medsiglip-448-v2,16,10,node1604,AMD EPYC 9474F 48-Core Processor,1,gate_max_abs_features_this_node_vs_stored_svm_run,2.7388334274291992e-05
+new kernel code against the stored kernel code on the same node (stored unit),medsiglip-448-v2,16,10,node1604,AMD EPYC 9474F 48-Core Processor,1,gate_max_abs_features_stored_svm_run_vs_stored_perceptron_run,2.7388334274291992e-05
+new kernel code against the stored kernel code on the same node (stored unit),medsiglip-448-v2,16,10,node1604,AMD EPYC 9474F 48-Core Processor,1,gate_label_rows_differ_stored_svm_run_vs_stored_perceptron_run,0
+new kernel code against the stored kernel code on the same node (stored unit),medsiglip-448-v2,16,10,node1604,AMD EPYC 9474F 48-Core Processor,1,stored_svm_run_host_build,node2008
+new kernel code against the stored kernel code on the same node (stored unit),medsiglip-448-v2,16,10,node1604,AMD EPYC 9474F 48-Core Processor,1,kernel_method,exact state vectors
+new kernel code against the stored kernel code on the same node (stored unit),medsiglip-448-v2,16,10,node1604,AMD EPYC 9474F 48-Core Processor,1,tol_kernel,1e-10
+new kernel code against the stored kernel code on the same node (stored unit),medsiglip-448-v2,16,10,node1604,AMD EPYC 9474F 48-Core Processor,1,mps_discarded_weight_max,1.4008879695190975e-30
+new kernel code against the stored kernel code on the same node (stored unit),medsiglip-448-v2,16,10,node1604,AMD EPYC 9474F 48-Core Processor,1,mps_discarded_weight_mean,1.3152331478319538e-32
+new kernel code against the stored kernel code on the same node (stored unit),medsiglip-448-v2,16,10,node1604,AMD EPYC 9474F 48-Core Processor,1,check_max_abs_mps_vs_circuit_tensor_network,2.6645352591003757e-14
+new kernel code against the stored kernel code on the same node (stored unit),medsiglip-448-v2,16,10,node1604,AMD EPYC 9474F 48-Core Processor,1,sv_device,CPU
+new kernel code against the stored kernel code on the same node (stored unit),medsiglip-448-v2,16,10,node1604,AMD EPYC 9474F 48-Core Processor,1,check_max_abs_state_vector_vs_mps,2.531308496145357e-14
+new kernel code against the stored kernel code on the same node (stored unit),medsiglip-448-v2,16,10,node1604,AMD EPYC 9474F 48-Core Processor,1,check_max_abs_state_vector_vs_circuit_tensor_network,6.217248937900877e-15
+new kernel code against the stored kernel code on the same node (stored unit),medsiglip-448-v2,16,10,node1604,AMD EPYC 9474F 48-Core Processor,1,check_n_rounded_entries_differ_state_vector_vs_mps,0
+new kernel code against the stored kernel code on the same node (stored unit),medsiglip-448-v2,16,10,node1604,AMD EPYC 9474F 48-Core Processor,1,check_n_rounded_entries_differ_mps_vs_circuit_tensor_network,0
+new kernel code against the stored kernel code on the same node (stored unit),medsiglip-448-v2,16,10,node1604,AMD EPYC 9474F 48-Core Processor,1,gate_max_abs_new_kernel_vs_stored_code,8.659739592076221e-15
+new kernel code against the stored kernel code on the same node (stored unit),medsiglip-448-v2,16,10,node1604,AMD EPYC 9474F 48-Core Processor,1,gate_max_abs_mps_vs_stored_code,2.6867397195928788e-14
+new kernel code against the stored kernel code on the same node (stored unit),medsiglip-448-v2,16,10,node1604,AMD EPYC 9474F 48-Core Processor,1,gate_n_rounded_entries_differ_new_vs_stored_code,0
+new kernel code against the stored kernel code on the same node (stored unit),medsiglip-448-v2,16,10,node1604,AMD EPYC 9474F 48-Core Processor,1,gate_max_abs_rounded_new_vs_stored_code,0.0
+new kernel code against the stored kernel code on the same node (stored unit),medsiglip-448-v2,16,10,node1604,AMD EPYC 9474F 48-Core Processor,1,gate_stored_code_sec,259.7
+new kernel code against the stored kernel code on the same node (stored unit),medsiglip-448-v2,16,10,node1604,AMD EPYC 9474F 48-Core Processor,1,gate_label_rows_differ_new_kernel_vs_stored_code,0
+new kernel code against the stored kernel code on the same node (stored unit),medsiglip-448-v2,16,10,node1604,AMD EPYC 9474F 48-Core Processor,1,gate_label_rows_differ_new_kernel_vs_stored_svm_run,0
+new kernel code against the stored kernel code on the same node (stored unit),rad-dino,16,0,node1604,AMD EPYC 9474F 48-Core Processor,1,gate_max_abs_features_this_node_vs_stored_svm_run,3.17692756652832e-05
+new kernel code against the stored kernel code on the same node (stored unit),rad-dino,16,0,node1604,AMD EPYC 9474F 48-Core Processor,1,gate_max_abs_features_stored_svm_run_vs_stored_perceptron_run,0.0
+new kernel code against the stored kernel code on the same node (stored unit),rad-dino,16,0,node1604,AMD EPYC 9474F 48-Core Processor,1,gate_label_rows_differ_stored_svm_run_vs_stored_perceptron_run,0
+new kernel code against the stored kernel code on the same node (stored unit),rad-dino,16,0,node1604,AMD EPYC 9474F 48-Core Processor,1,stored_svm_run_host_build,node2410
+new kernel code against the stored kernel code on the same node (stored unit),rad-dino,16,0,node1604,AMD EPYC 9474F 48-Core Processor,1,kernel_method,exact state vectors
+new kernel code against the stored kernel code on the same node (stored unit),rad-dino,16,0,node1604,AMD EPYC 9474F 48-Core Processor,1,tol_kernel,1e-10
+new kernel code against the stored kernel code on the same node (stored unit),rad-dino,16,0,node1604,AMD EPYC 9474F 48-Core Processor,1,mps_discarded_weight_max,1.0455907722041399e-30
+new kernel code against the stored kernel code on the same node (stored unit),rad-dino,16,0,node1604,AMD EPYC 9474F 48-Core Processor,1,mps_discarded_weight_mean,1.3605346491473607e-32
+new kernel code against the stored kernel code on the same node (stored unit),rad-dino,16,0,node1604,AMD EPYC 9474F 48-Core Processor,1,check_max_abs_mps_vs_circuit_tensor_network,3.019806626980426e-14
+new kernel code against the stored kernel code on the same node (stored unit),rad-dino,16,0,node1604,AMD EPYC 9474F 48-Core Processor,1,sv_device,CPU
+new kernel code against the stored kernel code on the same node (stored unit),rad-dino,16,0,node1604,AMD EPYC 9474F 48-Core Processor,1,check_max_abs_state_vector_vs_mps,3.3084646133829665e-14
+new kernel code against the stored kernel code on the same node (stored unit),rad-dino,16,0,node1604,AMD EPYC 9474F 48-Core Processor,1,check_max_abs_state_vector_vs_circuit_tensor_network,5.995204332975845e-15
+new kernel code against the stored kernel code on the same node (stored unit),rad-dino,16,0,node1604,AMD EPYC 9474F 48-Core Processor,1,check_n_rounded_entries_differ_state_vector_vs_mps,0
+new kernel code against the stored kernel code on the same node (stored unit),rad-dino,16,0,node1604,AMD EPYC 9474F 48-Core Processor,1,check_n_rounded_entries_differ_mps_vs_circuit_tensor_network,0
+new kernel code against the stored kernel code on the same node (stored unit),rad-dino,16,0,node1604,AMD EPYC 9474F 48-Core Processor,1,gate_max_abs_new_kernel_vs_stored_code,8.215650382226158e-15
+new kernel code against the stored kernel code on the same node (stored unit),rad-dino,16,0,node1604,AMD EPYC 9474F 48-Core Processor,1,gate_max_abs_mps_vs_stored_code,3.019806626980426e-14
+new kernel code against the stored kernel code on the same node (stored unit),rad-dino,16,0,node1604,AMD EPYC 9474F 48-Core Processor,1,gate_n_rounded_entries_differ_new_vs_stored_code,0
+new kernel code against the stored kernel code on the same node (stored unit),rad-dino,16,0,node1604,AMD EPYC 9474F 48-Core Processor,1,gate_max_abs_rounded_new_vs_stored_code,0.0
+new kernel code against the stored kernel code on the same node (stored unit),rad-dino,16,0,node1604,AMD EPYC 9474F 48-Core Processor,1,gate_stored_code_sec,259.6
+new kernel code against the stored kernel code on the same node (stored unit),rad-dino,16,0,node1604,AMD EPYC 9474F 48-Core Processor,1,gate_label_rows_differ_new_kernel_vs_stored_code,0
+new kernel code against the stored kernel code on the same node (stored unit),rad-dino,16,0,node1604,AMD EPYC 9474F 48-Core Processor,1,gate_label_rows_differ_new_kernel_vs_stored_svm_run,0
+new kernel code against the stored kernel code on the same node (stored unit),rad-dino,16,10,node1604,AMD EPYC 9474F 48-Core Processor,1,gate_max_abs_features_this_node_vs_stored_svm_run,6.677210330963135e-05
+new kernel code against the stored kernel code on the same node (stored unit),rad-dino,16,10,node1604,AMD EPYC 9474F 48-Core Processor,1,gate_max_abs_features_stored_svm_run_vs_stored_perceptron_run,6.677210330963135e-05
+new kernel code against the stored kernel code on the same node (stored unit),rad-dino,16,10,node1604,AMD EPYC 9474F 48-Core Processor,1,gate_label_rows_differ_stored_svm_run_vs_stored_perceptron_run,0
+new kernel code against the stored kernel code on the same node (stored unit),rad-dino,16,10,node1604,AMD EPYC 9474F 48-Core Processor,1,stored_svm_run_host_build,node1461
+new kernel code against the stored kernel code on the same node (stored unit),rad-dino,16,10,node1604,AMD EPYC 9474F 48-Core Processor,1,kernel_method,exact state vectors
+new kernel code against the stored kernel code on the same node (stored unit),rad-dino,16,10,node1604,AMD EPYC 9474F 48-Core Processor,1,tol_kernel,1e-10
+new kernel code against the stored kernel code on the same node (stored unit),rad-dino,16,10,node1604,AMD EPYC 9474F 48-Core Processor,1,mps_discarded_weight_max,1.3164277196976638e-30
+new kernel code against the stored kernel code on the same node (stored unit),rad-dino,16,10,node1604,AMD EPYC 9474F 48-Core Processor,1,mps_discarded_weight_mean,1.239599335720203e-32
+new kernel code against the stored kernel code on the same node (stored unit),rad-dino,16,10,node1604,AMD EPYC 9474F 48-Core Processor,1,check_max_abs_mps_vs_circuit_tensor_network,2.90878432451791e-14
+new kernel code against the stored kernel code on the same node (stored unit),rad-dino,16,10,node1604,AMD EPYC 9474F 48-Core Processor,1,sv_device,CPU
+new kernel code against the stored kernel code on the same node (stored unit),rad-dino,16,10,node1604,AMD EPYC 9474F 48-Core Processor,1,check_max_abs_state_vector_vs_mps,2.842170943040401e-14
+new kernel code against the stored kernel code on the same node (stored unit),rad-dino,16,10,node1604,AMD EPYC 9474F 48-Core Processor,1,check_max_abs_state_vector_vs_circuit_tensor_network,6.439293542825908e-15
+new kernel code against the stored kernel code on the same node (stored unit),rad-dino,16,10,node1604,AMD EPYC 9474F 48-Core Processor,1,check_n_rounded_entries_differ_state_vector_vs_mps,0
+new kernel code against the stored kernel code on the same node (stored unit),rad-dino,16,10,node1604,AMD EPYC 9474F 48-Core Processor,1,check_n_rounded_entries_differ_mps_vs_circuit_tensor_network,0
+new kernel code against the stored kernel code on the same node (stored unit),rad-dino,16,10,node1604,AMD EPYC 9474F 48-Core Processor,1,gate_max_abs_new_kernel_vs_stored_code,7.993605777301127e-15
+new kernel code against the stored kernel code on the same node (stored unit),rad-dino,16,10,node1604,AMD EPYC 9474F 48-Core Processor,1,gate_max_abs_mps_vs_stored_code,2.842170943040401e-14
+new kernel code against the stored kernel code on the same node (stored unit),rad-dino,16,10,node1604,AMD EPYC 9474F 48-Core Processor,1,gate_n_rounded_entries_differ_new_vs_stored_code,0
+new kernel code against the stored kernel code on the same node (stored unit),rad-dino,16,10,node1604,AMD EPYC 9474F 48-Core Processor,1,gate_max_abs_rounded_new_vs_stored_code,0.0
+new kernel code against the stored kernel code on the same node (stored unit),rad-dino,16,10,node1604,AMD EPYC 9474F 48-Core Processor,1,gate_stored_code_sec,256.6
+new kernel code against the stored kernel code on the same node (stored unit),rad-dino,16,10,node1604,AMD EPYC 9474F 48-Core Processor,1,gate_label_rows_differ_new_kernel_vs_stored_code,0
+new kernel code against the stored kernel code on the same node (stored unit),rad-dino,16,10,node1604,AMD EPYC 9474F 48-Core Processor,1,gate_label_rows_differ_new_kernel_vs_stored_svm_run,0

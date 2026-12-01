@@ -1,0 +1,16 @@
+folder,scope,cell,orig_value,clean_value,abs_diff,exceeds_00042,verdict_orig,verdict_clean
+2026-11_repro_20_original,dt5/s0_9/auc,A|medsiglip-448|q=4,0.071463,0.084889,0.013426000000000007,True,no difference,no difference
+2026-11_repro_20_original,dt5/s0_9/auc,A|medsiglip-448|q=8,-0.002675,0.007839,0.010514,True,no difference,no difference
+2026-11_repro_20_original,dt5/s0_19/auc,A|medsiglip-448|q=4,0.085566,0.092279,0.006712999999999997,True,ahead,ahead
+2026-11_repro_20_original,dt5/s0_19/auc,A|medsiglip-448|q=8,0.010392,0.015649,0.0052569999999999995,True,no difference,no difference
+2026-11_repro_20_original,dt5/s0_9/auc,A|medsiglip-448|q=4,0.098992,0.111301,0.012309,True,ahead,ahead
+2026-11_repro_20_original,dt5/s0_9/auc,A|medsiglip-448|q=8,0.013483,0.024489,0.011006,True,no difference,no difference
+2026-11_repro_20_original,dt5/s0_19/auc,A|medsiglip-448|q=4,0.091784,0.097938,0.006153999999999993,True,ahead,ahead
+2026-11_repro_20_original,dt5/s0_19/auc,A|medsiglip-448|q=8,0.012344,0.017846,0.005502,True,no difference,no difference
+2026-11_repro_20_original,dt11/s0_9/f1,P1_trace_vs_raw_unbal|rad-dino|q=16,0.068227,0.073192,0.004964999999999997,True,ahead,ahead
+2026-11_repro_20_original,dt11/s0_9/auc,A|rad-dino|q=4,0.083348,0.076765,0.0065830000000000055,True,no difference,no difference
+2026-11_repro_20_original,dt11/s0_9/auc,A|rad-dino|q=8,0.012664,0.002084,0.010579999999999999,True,no difference,no difference
+2026-11_repro_20_original,dt11/s0_9/auc,A|rad-dino|q=16,-0.001711,0.004651,0.006362,True,no difference,no difference
+2026-11_repro_20_original,dt11/s0_19/auc,A|rad-dino|q=8,0.011068,0.005778,0.0052899999999999996,True,no difference,no difference
+2026-11_repro_20_original,dt11/s0_9/auc,A|rad-dino|q=8,0.004522,-0.000865,0.005387,True,no difference,no difference
+2026-11_repro_20_original,dt11/s0_9/auc,P1_trace_vs_raw_unbal|rad-dino|q=8,-0.007976,-0.012916,0.00494,True,no difference,no difference

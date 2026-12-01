@@ -1,0 +1,56 @@
+{
+  "export_commit": "86e5739f",
+  "check_seeds": [
+    0
+  ],
+  "n_units_checked": 54,
+  "n_core_checked": 27,
+  "n_null_checked": 27,
+  "n_different_nodes": 54,
+  "prod_nodes": [
+    "node1617",
+    "node4006",
+    "node4007",
+    "node4008",
+    "node4213",
+    "node4303",
+    "node4304",
+    "node4305",
+    "node4306",
+    "node4500",
+    "node4510",
+    "node4512",
+    "node4514",
+    "node4700",
+    "node4702"
+  ],
+  "clean_nodes": [
+    "node1302",
+    "node1306",
+    "node1326",
+    "node1333",
+    "node1337",
+    "node1339",
+    "node2507",
+    "node2704",
+    "node3314"
+  ],
+  "tolerance": 0.0042,
+  "mean_abs_diff_f1_by_arm": {
+    "core_qsvm_bal": 0.0,
+    "core_qsvm_bal_b0.25": 0.0,
+    "core_svm_linear_bal": 0.0,
+    "core_svm_rbf_bal": 0.0,
+    "core_svm_rbf_cv": 0.0,
+    "null_qsvm_bal": 0.00035717425493729066,
+    "null_svm_linear_bal": 0.0002859122442357112,
+    "null_svm_rbf_bal": 0.0
+  },
+  "deterministic_fixed_c_max_abs_diff_f1": 0.008225729316116648,
+  "max_mean_abs_diff": 0.00035717425493729066,
+  "substituted_core_cell_verdict_changes": 0,
+  "substituted_null_cell_verdict_changes": 0,
+  "substituted_census_changes": 0,
+  "substituted_favourable_changes": 0,
+  "verdict": "REPRODUCED"
+}

@@ -1,0 +1,29 @@
+comparator,group,unit,source,metric,contrast,n_cells,n_seeds,ratio_test_train,y,sd_seed,v_naive,v_nb,n_seeds_positive
+"class-weighted RBF, default C (primary)",tabular,banknote,2026-11_method_uci_datasets,bal_acc,qsvm_b1 minus rbf_bal,1,10,0.125798,0,0,0,0,0
+"class-weighted RBF, default C (primary)",tabular,breast_cancer_wdbc,2026-11_method_uci_datasets,bal_acc,qsvm_b1 minus rbf_bal,2,10,0.125275,-0.000992063,0.012739,1.62282e-05,3.6558e-05,3
+"class-weighted RBF, default C (primary)",tabular,ilpd,2026-11_method_uci_datasets,bal_acc,qsvm_b1 minus rbf_bal,1,10,0.126609,0.00238095,0.0159968,2.55898e-05,5.79888e-05,4
+"class-weighted RBF, default C (primary)",tabular,ionosphere,2026-11_method_uci_datasets,bal_acc,qsvm_b1 minus rbf_bal,2,10,0.128571,-0.00660535,0.0145326,2.11197e-05,4.82737e-05,1
+"class-weighted RBF, default C (primary)",tabular,pima_diabetes,2026-11_method_uci_datasets,bal_acc,qsvm_b1 minus rbf_bal,1,10,0.125407,0.00685185,0.0255697,6.5381e-05,0.000147374,5
+"class-weighted RBF, default C (primary)",tabular,sonar,2026-11_method_uci_datasets,bal_acc,qsvm_b1 minus rbf_bal,2,10,0.126506,-0.00840909,0.0420171,0.000176544,0.000399882,3
+"class-weighted RBF, default C (primary)",tabular,spambase,2026-11_method_uci_datasets,bal_acc,qsvm_b1 minus rbf_bal,2,10,0.125272,-0.00179162,0.00304032,9.24356e-07,2.08231e-06,3
+"class-weighted RBF, default C (primary)",tabular,statlog_australian,2026-11_method_uci_datasets,bal_acc,qsvm_b1 minus rbf_bal,2,10,0.125,-0.000236059,0.0137997,1.90431e-05,4.28469e-05,5
+"class-weighted RBF, default C (primary)",tabular,statlog_german,2026-11_method_uci_datasets,bal_acc,qsvm_b1 minus rbf_bal,2,10,0.125,-0.00285714,0.0199458,3.97833e-05,8.95125e-05,4
+"class-weighted RBF, default C (primary)",tabular,statlog_heart,2026-11_method_uci_datasets,bal_acc,qsvm_b1 minus rbf_bal,1,10,0.125,0.0116667,0.0189215,3.58025e-05,8.05556e-05,3
+"class-weighted RBF, default C (primary)",image,fashion_mnist,2026-11_method_mnist_fmnist,acc,qsvm_b1 minus rbf,18,10,2.16667,-0.000955556,0.00130626,1.70631e-07,3.86764e-06,3
+"class-weighted RBF, default C (primary)",image,mnist,2026-11_method_mnist_fmnist,acc,qsvm_b1 minus rbf,30,10,2.16667,-0.000406667,0.00086507,7.48346e-08,1.69625e-06,3
+"class-weighted RBF, default C (primary)",chest,mimic_cxr,2026-11_rerun_v2,test_f1,qsvm_bal minus svm_rbf_bal,33,10,0.125382,0.000669671,0.00386106,1.49078e-06,3.35996e-06,7
+"class-weighted RBF, default C (primary)",chest,chexpert,2026-11_method_chexpert_insurance,test_f1,qsvm_bal minus svm_rbf_bal,16,10,0.128108,0.0039833,0.0137852,1.90032e-05,4.3348e-05,7
+tuned RBF (sensitivity),tabular,banknote,2026-11_method_uci_datasets,bal_acc,qsvm_b1 minus rbf_cv,1,10,0.125798,0,0,0,0,0
+tuned RBF (sensitivity),tabular,breast_cancer_wdbc,2026-11_method_uci_datasets,bal_acc,qsvm_b1 minus rbf_cv,2,10,0.125275,-0.00188492,0.0144632,2.09184e-05,4.71239e-05,2
+tuned RBF (sensitivity),tabular,ilpd,2026-11_method_uci_datasets,bal_acc,qsvm_b1 minus rbf_cv,1,10,0.126609,0.00945378,0.02515,6.32524e-05,0.000143336,6
+tuned RBF (sensitivity),tabular,ionosphere,2026-11_method_uci_datasets,bal_acc,qsvm_b1 minus rbf_cv,2,10,0.128571,-0.0109532,0.0167709,2.81262e-05,6.42885e-05,1
+tuned RBF (sensitivity),tabular,pima_diabetes,2026-11_method_uci_datasets,bal_acc,qsvm_b1 minus rbf_cv,1,10,0.125407,0.0106667,0.0342035,0.000116988,0.000263699,6
+tuned RBF (sensitivity),tabular,sonar,2026-11_method_uci_datasets,bal_acc,qsvm_b1 minus rbf_cv,2,10,0.126506,0.00636364,0.0570027,0.000324931,0.000735989,4
+tuned RBF (sensitivity),tabular,spambase,2026-11_method_uci_datasets,bal_acc,qsvm_b1 minus rbf_cv,2,10,0.125272,-0.0168853,0.00602496,3.63002e-06,8.1774e-06,0
+tuned RBF (sensitivity),tabular,statlog_australian,2026-11_method_uci_datasets,bal_acc,qsvm_b1 minus rbf_cv,2,10,0.125,0.000874037,0.0179859,3.23491e-05,7.27856e-05,6
+tuned RBF (sensitivity),tabular,statlog_german,2026-11_method_uci_datasets,bal_acc,qsvm_b1 minus rbf_cv,2,10,0.125,-0.00297619,0.0209022,4.36902e-05,9.83029e-05,5
+tuned RBF (sensitivity),tabular,statlog_heart,2026-11_method_uci_datasets,bal_acc,qsvm_b1 minus rbf_cv,1,10,0.125,0.00666667,0.0384499,0.00014784,0.000332639,3
+tuned RBF (sensitivity),image,fashion_mnist,2026-11_method_mnist_fmnist,acc,qsvm_b1_cvC minus rbf_cv,18,10,2.16667,-0.00208333,0.00319435,1.02039e-06,2.31288e-05,2
+tuned RBF (sensitivity),image,mnist,2026-11_method_mnist_fmnist,acc,qsvm_b1_cvC minus rbf_cv,30,10,2.16667,-0.000993333,0.00141577,2.0044e-07,4.5433e-06,2
+tuned RBF (sensitivity),chest,mimic_cxr,2026-11_rerun_v2,test_f1,qsvm_bal minus svm_rbf_cv,33,10,0.125382,-0.00556391,0.00601511,3.61815e-06,8.15467e-06,3
+tuned RBF (sensitivity),chest,chexpert,2026-11_method_chexpert_insurance,test_f1,qsvm_bal minus svm_rbf_cv,16,10,0.128108,0.00660225,0.223008,0.00497326,0.0113444,4

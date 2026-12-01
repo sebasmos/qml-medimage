@@ -1,0 +1,34 @@
+% src: results/2026-11_scale_v2/scale_summary.csv (3 seeds per cell, seeds 0-2; beta = 1 and the bandwidth rule beta = 1/sqrt(q/16))
+% data: data/scale_summary.csv <- results/2026-11_scale_v2/scale_summary.csv (commit b0e4e1b3fa, md5 ca68e187f2372b97cd0e46023d8e326b)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{Scale regime: concentration of the fidelity kernel and balanced-SVM F1 as the number of qubits $q$ grows from 20 to the full embedding (3 seeds).}
+\label{tab:scale}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{rrrrrcccc}
+\toprule
+\multirow{2}{*}{\textbf{$q$}} & \multicolumn{4}{c}{\textbf{Concentration of $K_Q$ ($\beta=1$)}} & \multicolumn{4}{c}{\textbf{Balanced test F1 (train F1)}} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+ & Off-diag. mean & Frac. $<10^{-3}$ & Eff. rank $K_Q$ & Eff. rank $K_{\mathrm{RBF}}$ & QSVM $\beta{=}1$ & QSVM rule & Linear & RBF \\
+\midrule
+\multicolumn{9}{l}{\textbf{MedSigLIP v2}} \\
+20 & 0.0668 & \pcn{0.023}{2.3} & 509 & 157 & \pcn{0.528}{52.8} (\pcn{0.796}{79.6}) & \pcn{0.536}{53.6} (\pcn{0.755}{75.5}) & \best{\pcn{0.581}{58.1} (\pcn{0.595}{59.5})} & \pcn{0.545}{54.5} (\pcn{0.715}{71.5}) \\
+32 & 0.0206 & \pcn{0.078}{7.8} & 1327 & 246 & \pcn{0.489}{48.9} (\pcn{0.923}{92.3}) & \pcn{0.544}{54.4} (\pcn{0.793}{79.3}) & \best{\pcn{0.574}{57.4} (\pcn{0.599}{59.9})} & \pcn{0.550}{55.0} (\pcn{0.761}{76.1}) \\
+64 & \cellcolor{concgold}0.0016 & \cellcolor{concgold}\pcn{0.699}{69.9} & \cellcolor{concgold}1868 & \cellcolor{concgold}353 & \pcn{0.332}{33.2} (\pcn{0.996}{99.6}) & \pcn{0.556}{55.6} (\pcn{0.830}{83.0}) & \best{\pcn{0.567}{56.7} (\pcn{0.612}{61.2})} & \pcn{0.562}{56.2} (\pcn{0.819}{81.9}) \\
+128 & \cellcolor{concgold}2.5e-05 & \cellcolor{concgold}\pcn{0.997}{99.7} & \cellcolor{concgold}1896 & \cellcolor{concgold}425 & \pcn{0.000}{0.0} (\pcn{1.000}{100.0}) & \pcn{0.557}{55.7} (\pcn{0.847}{84.7}) & \pcn{0.548}{54.8} (\pcn{0.634}{63.4}) & \best{\pcn{0.558}{55.8} (\pcn{0.848}{84.8})} \\
+256 & \cellcolor{concgold}6.9e-09 & \cellcolor{concgold}\pcn{1.000}{100.0} & \cellcolor{concgold}1896 & \cellcolor{concgold}537 & \pcn{0.000}{0.0} (\pcn{1.000}{100.0}) & \pcn{0.529}{52.9} (\pcn{0.879}{87.9}) & \pcn{0.539}{53.9} (\pcn{0.679}{67.9}) & \best{\pcn{0.542}{54.2} (\pcn{0.883}{88.3})} \\
+512 & \cellcolor{concgold}1.6e-15 & \cellcolor{concgold}\pcn{1.000}{100.0} & \cellcolor{concgold}1896 & \cellcolor{concgold}646 & \pcn{0.000}{0.0} (\pcn{1.000}{100.0}) & \best{\pcn{0.526}{52.6} (\pcn{0.916}{91.6})} & \pcn{0.472}{47.2} (\pcn{0.786}{78.6}) & \pcn{0.478}{47.8} (\pcn{0.926}{92.6}) \\
+full & \cellcolor{concgold}1.3e-12 & \cellcolor{concgold}\pcn{1.000}{100.0} & \cellcolor{concgold}1896 & \cellcolor{concgold}258 & \pcn{0.000}{0.0} (\pcn{1.000}{100.0}) & \pcn{0.551}{55.1} (\pcn{0.816}{81.6}) & \pcn{0.481}{48.1} (\pcn{0.806}{80.6}) & \best{\pcn{0.564}{56.4} (\pcn{0.781}{78.1})} \\
+\midrule
+\multicolumn{9}{l}{\textbf{RAD-DINO}} \\
+20 & 0.1151 & \pcn{0.008}{0.8} & 296 & 84 & \best{\pcn{0.565}{56.5} (\pcn{0.728}{72.8})} & \pcn{0.554}{55.4} (\pcn{0.696}{69.6}) & \pcn{0.555}{55.5} (\pcn{0.569}{56.9}) & \pcn{0.563}{56.3} (\pcn{0.662}{66.2}) \\
+32 & 0.0395 & \pcn{0.027}{2.7} & 1029 & 115 & \pcn{0.566}{56.6} (\pcn{0.882}{88.2}) & \best{\pcn{0.579}{57.9} (\pcn{0.742}{74.2})} & \pcn{0.561}{56.1} (\pcn{0.591}{59.1}) & \pcn{0.578}{57.8} (\pcn{0.702}{70.2}) \\
+64 & \cellcolor{concgold}0.0018 & \cellcolor{concgold}\pcn{0.609}{60.9} & \cellcolor{concgold}1871 & \cellcolor{concgold}236 & \pcn{0.372}{37.2} (\pcn{0.999}{99.9}) & \pcn{0.592}{59.2} (\pcn{0.804}{80.4}) & \pcn{0.564}{56.4} (\pcn{0.609}{60.9}) & \best{\pcn{0.593}{59.3} (\pcn{0.766}{76.6})} \\
+128 & \cellcolor{concgold}9.5e-06 & \cellcolor{concgold}\pcn{0.999}{99.9} & \cellcolor{concgold}1896 & \cellcolor{concgold}373 & \pcn{0.000}{0.0} (\pcn{1.000}{100.0}) & \pcn{0.561}{56.1} (\pcn{0.854}{85.4}) & \pcn{0.545}{54.5} (\pcn{0.634}{63.4}) & \best{\pcn{0.568}{56.8} (\pcn{0.834}{83.4})} \\
+256 & \cellcolor{concgold}6.3e-08 & \cellcolor{concgold}\pcn{1.000}{100.0} & \cellcolor{concgold}1896 & \cellcolor{concgold}522 & \pcn{0.000}{0.0} (\pcn{1.000}{100.0}) & \best{\pcn{0.550}{55.0} (\pcn{0.895}{89.5})} & \pcn{0.548}{54.8} (\pcn{0.678}{67.8}) & \pcn{0.546}{54.6} (\pcn{0.890}{89.0}) \\
+512 & \cellcolor{concgold}1.6e-11 & \cellcolor{concgold}\pcn{1.000}{100.0} & \cellcolor{concgold}1896 & \cellcolor{concgold}659 & \pcn{0.000}{0.0} (\pcn{1.000}{100.0}) & \pcn{0.481}{48.1} (\pcn{0.939}{93.9}) & \best{\pcn{0.491}{49.1} (\pcn{0.791}{79.1})} & \pcn{0.479}{47.9} (\pcn{0.945}{94.5}) \\
+full & \cellcolor{concgold}3.2e-11 & \cellcolor{concgold}\pcn{1.000}{100.0} & \cellcolor{concgold}1896 & \cellcolor{concgold}613 & \pcn{0.000}{0.0} (\pcn{1.000}{100.0}) & \pcn{0.541}{54.1} (\pcn{0.904}{90.4}) & \pcn{0.469}{46.9} (\pcn{0.895}{89.5}) & \best{\pcn{0.544}{54.4} (\pcn{0.900}{90.0})} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Gold: concentrated regime (more than half of the off-diagonal entries below $10^{-3}$). Cells read test F1 (train F1); bold: best test F1 in the row. QSVM rule: $\beta=1/\sqrt{q/16}$. Eff. rank near 1896 (the training size): the Gram matrix is nearly the identity. Proportions in percent; differences in percentage points.}
+\end{table}

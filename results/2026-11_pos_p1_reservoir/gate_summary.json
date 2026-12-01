@@ -1,0 +1,24 @@
+{
+ "smoke": false,
+ "reps": [
+  "r2",
+  "r1"
+ ],
+ "thresholds": {
+  "g1_min_gap": 0.03,
+  "g2_max_corr": 0.8,
+  "g2_min_g": 1.5,
+  "g3_min_drop": 0.015
+ },
+ "cells": 6,
+ "cells_pass_g1": 0,
+ "cells_pass_g2": 6,
+ "cells_pass_g3": 1,
+ "cells_pass_all": 0,
+ "passing_cells": [],
+ "decision": "SCREENED OUT: no cell passes all three checks; stage 2 is not run",
+ "linear_C_edge_share": 0.16666666666666666,
+ "reservoir_C_edge_share": 0.23333333333333334,
+ "device": "cuda",
+ "host": "node3510"
+}

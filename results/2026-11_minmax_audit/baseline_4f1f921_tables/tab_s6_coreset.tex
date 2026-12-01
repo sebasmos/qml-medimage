@@ -1,0 +1,23 @@
+% data: data/s6_verdict.csv <- results/2026-11_method_larger_n/S6/verdict_s6.csv (commit d00594743d, md5 8c70a4f1f48e01198588fb7b8c459a04)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{Does the choice of training rows matter? The original coreset selection code (GradMatch and Uncertainty coresets) rerun on RAD-DINO embeddings against random draws of the same size: change of the quantum-minus-tuned-RBF difference in test AUC (coreset minus random), over six cells (two encoders, 8, 12 and 16 qubits).}
+\label{tab:s6_coreset}
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{lrrccrrr}
+\toprule
+\textbf{Selection} & \textbf{Training rows} & Cells & Cells higher & Cells lower & Mean change & Smallest & Largest \\
+\midrule
+GradMatch & 2,000 & 6 & \tcell{0} & \tcell{0} & $-$\pcn{0.0012}{0.12} & $-$\pcn{0.0018}{0.18} & +\pcn{0.0006}{0.06} \\
+ & 2,370 & 6 & \tcell{0} & \tcell{0} & $-$\pcn{0.0005}{0.05} & $-$\pcn{0.0027}{0.27} & +\pcn{0.0011}{0.11} \\
+ & 8,000 & 6 & \tcell{0} & \tcell{0} & $-$\pcn{0.0005}{0.05} & $-$\pcn{0.0019}{0.19} & +\pcn{0.0009}{0.09} \\
+ & 16,000 & 6 & \tcell{0} & \tcell{0} & +\pcn{0.0001}{0.01} & $-$\pcn{0.0007}{0.07} & +\pcn{0.0009}{0.09} \\
+\midrule
+Uncertainty & 2,000 & 6 & \tcell{0} & \tcell{0} & $-$\pcn{0.0004}{0.04} & $-$\pcn{0.0013}{0.13} & +\pcn{0.0002}{0.02} \\
+ & 2,370 & 6 & \tcell{0} & \tcell{0} & $-$\pcn{0.0004}{0.04} & $-$\pcn{0.0010}{0.10} & +\pcn{0.0009}{0.09} \\
+ & 8,000 & 6 & \tcell{0} & \tcell{0} & $-$\pcn{0.0002}{0.02} & $-$\pcn{0.0010}{0.10} & +\pcn{0.0007}{0.07} \\
+ & 16,000 & 6 & \tcell{0} & \tcell{0} & $-$\pcn{0.0002}{0.02} & $-$\pcn{0.0013}{0.13} & +\pcn{0.0006}{0.06} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{The choice matters in a cell when the change exceeds \ptsu{0.005}{0.5}{AUC} in absolute value and its 90\% interval excludes zero (set in the protocol). The statement is bounded: these are selections made by the original code on our embeddings and our reconstruction of the pool; the rows saved by the original study design were not reproduced (overlap at chance level), so nothing is claimed about those rows. Proportions in percent; differences in percentage points.}
+\end{table}

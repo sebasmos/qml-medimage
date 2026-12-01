@@ -1,0 +1,9 @@
+seeds_set,reference,this_run,stored,metric,rows_this_run,rows_compared,rows_differing,max_abs_diff,max_abs_diff_of_a_cell_mean,mean_this_run,mean_stored
+disc,tracked unit rows of results/2026-11_method_chexpert_labels,r1_C1,qsvm_bal,f1,600,360,5,0.003591067220289512,0.0003591067220289512,0.5249052219668477,0.5249278642427507
+disc,tracked unit rows of results/2026-11_method_chexpert_labels,r1_C1,qsvm_bal,auc,600,360,128,0.00039551746868826676,8.2141614497655e-05,0.7888206443083148,0.7888228156047047
+disc,tracked unit rows of results/2026-11_method_chexpert_labels,svm_linear_bal,svm_linear_bal,f1,600,360,14,0.011228208411307006,0.001416992563873848,0.5245435991609455,0.5245535259411477
+disc,tracked unit rows of results/2026-11_method_chexpert_labels,svm_linear_bal,svm_linear_bal,auc,600,360,160,0.0006664001066239988,9.400785841040538e-05,0.7876957697687534,0.7876977181250876
+disc,tracked unit rows of results/2026-11_method_chexpert_labels,svm_rbf_bal,svm_rbf_bal,f1,600,360,4,0.0037690751976465764,0.00037690751976465764,0.5275784623733477,0.5275795431731211
+disc,tracked unit rows of results/2026-11_method_chexpert_labels,svm_rbf_bal,svm_rbf_bal,auc,600,360,152,0.0005204267499347992,7.080202104152722e-05,0.7878313570208187,0.7878313304942405
+disc,tracked unit rows of results/2026-11_method_chexpert_labels,svm_rbf_cv,svm_rbf_cv,f1,600,360,9,0.02206001622060022,0.002206001622060022,0.5280333616104868,0.5279958049882503
+disc,tracked unit rows of results/2026-11_method_chexpert_labels,svm_rbf_cv,svm_rbf_cv,auc,600,360,116,0.013529139685476421,0.0013186730234496236,0.7918923107989826,0.7919114593177425

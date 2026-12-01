@@ -1,0 +1,64 @@
+{
+  "n_units": 120,
+  "n_family_cells": 128,
+  "edge_own_both_to": 0,
+  "edge_own_both_t": 0,
+  "edge_best_to": 0,
+  "edge_best_t": 0,
+  "better_than_E0_to": 0,
+  "better_than_E0_t": 0,
+  "max_abs_diff_E0_vs_E0t_f1": 0.0,
+  "total_test_rows_outside_range": 1716,
+  "max_abs_test_angle_E0": 1.6848285077587888,
+  "max_abs_test_angle_E7": 5.444733584451459,
+  "n_checks": 640,
+  "n_changed": 4,
+  "n_changed_pooled": 0,
+  "overall_status": "CHANGED",
+  "changed_items": [
+    {
+      "dataset": "mimic",
+      "model": "medsiglip-448-v2",
+      "q": "4",
+      "family": "E2",
+      "check": "vs_E0",
+      "verdict_t": "no difference",
+      "verdict_to": "worse",
+      "value_t": -0.0242049268458957,
+      "value_to": -0.024289224118861592
+    },
+    {
+      "dataset": "mimic",
+      "model": "medsiglip-448-v2",
+      "q": "4",
+      "family": "E3",
+      "check": "vs_E0",
+      "verdict_t": "no difference",
+      "verdict_to": "worse",
+      "value_t": -0.0294576458231477,
+      "value_to": -0.029824020839491573
+    },
+    {
+      "dataset": "mimic",
+      "model": "medsiglip-448-v2",
+      "q": "4",
+      "family": "E5",
+      "check": "vs_E0",
+      "verdict_t": "no difference",
+      "verdict_to": "worse",
+      "value_t": -0.0575988009840247,
+      "value_to": -0.057965176000368566
+    },
+    {
+      "dataset": "mimic",
+      "model": "medsiglip-448-v2",
+      "q": "4",
+      "family": "E7",
+      "check": "vs_E0",
+      "verdict_t": "no difference",
+      "verdict_to": "worse",
+      "value_t": -0.0570928646182899,
+      "value_to": -0.06196029025329712
+    }
+  ]
+}

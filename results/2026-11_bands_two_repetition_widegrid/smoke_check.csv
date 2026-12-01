@@ -1,0 +1,7 @@
+reference,prep,this_run,stored,units,rows_differing_f1,max_abs_diff_f1,max_abs_diff_auc,fold_signatures_differing,max_abs_diff_cv_f1,picks_differing
+results/2026-11_bands_two_repetition (per-unit files),transductive,q_base,r2_tuned_base,5,0,0.0,1.1102230246251565e-16,0,0.0,0.0
+results/2026-11_bands_two_repetition (per-unit files),transductive,q_rep,r2_tuned,5,0,0.0,8.302200083021294e-05,0,0.0,0.0
+results/2026-11_bands_two_repetition (per-unit files),transductive,qsvm_bal,r2_C1,5,0,0.0,8.302200083021294e-05,0,,
+results/2026-11_bands_two_repetition (per-unit files),transductive,rbf_rep,svm_rbf_cv,5,0,0.0,8.484642796535713e-05,0,0.0003364969801552542,0.0
+results/2026-11_bands_two_repetition (per-unit files),transductive,svm_linear_bal,svm_linear_bal,5,0,0.0,8.484642796535713e-05,0,,
+results/2026-11_bands_two_repetition (per-unit files),transductive,svm_rbf_bal,svm_rbf_bal,5,0,0.0,8.417508417513098e-05,0,,

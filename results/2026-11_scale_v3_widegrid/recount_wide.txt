@@ -1,0 +1,24 @@
+Independent recount of the wide-grid run (written by recount_wide.py from the part files)
+
+Control on the stored part files of seeds 0 to 9 (primary arm, test F1): primary contrast (12, 4, 0, 17) (stored 12, 4, 0, 17), jointly tuned contrast (22, 1, 0, 10) (stored 22, 1, 0, 10): ok
+
+Grid-point rows read: 126720 from 132 files (126,720 from 132 expected); left out because a fit reached the solver cap: 0; stored-design fits read: 660 (660 expected).
+Final stage per family (model, encoder: stage; bandwidth steps, C steps): Q medsiglip-448: 3; 3, 2; Q rad-dino: 3; 2, 1; Q vit-patch32-cls: 3; 2, 1; RBFW medsiglip-448: 1; 0, 1; RBFW rad-dino: 1; 0, 1; RBFW vit-patch32-cls: 1; 0, 1; RBFCV medsiglip-448: 1; 1, 1; RBFCV rad-dino: 2; 1, 1; RBFCV vit-patch32-cls: 2; 1, 1
+Stages of the rule compared with wide_rule.csv (steps, the two end shares, final stage): 26 stage rows, 0 differ.
+Picks compared with picks_by_stage.csv (selected bandwidth value and C): 9900 picks, 0 differ.
+
+Verdict counts recomputed (tie, quantum lower, quantum higher, not settled):
+  jointly tuned, test F1, stage 0: A (22, 1, 0, 10); B (24, 1, 0, 8); C (28, 4, 0, 1)
+  jointly tuned, test F1, final stage: A (32, 0, 0, 1); B (33, 0, 0, 0); C (33, 0, 0, 0)
+  jointly tuned, test F1, every ladder value (sensitivity): A (33, 0, 0, 0); B (33, 0, 0, 0); C (33, 0, 0, 0)
+  jointly tuned, test AUC, stage 0: A (31, 0, 0, 2); B (31, 0, 0, 2); C (31, 1, 0, 1)
+  jointly tuned, test AUC, final stage: A (33, 0, 0, 0); B (33, 0, 0, 0); C (33, 0, 0, 0)
+  jointly tuned, test AUC, every ladder value (sensitivity): A (33, 0, 0, 0); B (33, 0, 0, 0); C (33, 0, 0, 0)
+  primary with the widened RBF, test F1, stage 0: A (12, 4, 0, 17); B (10, 2, 0, 21); C (15, 7, 0, 11)
+  primary with the widened RBF, test F1, final stage: A (11, 4, 0, 18); B (7, 1, 0, 25); C (15, 9, 0, 9)
+  primary with the widened RBF, test F1, every ladder value (sensitivity): A (9, 2, 0, 22); B (7, 1, 0, 25); C (17, 8, 0, 8)
+  primary with the widened RBF, test AUC, stage 0: A (30, 0, 0, 3); B (32, 0, 0, 1); C (32, 1, 0, 0)
+  primary with the widened RBF, test AUC, final stage: A (32, 0, 0, 1); B (32, 0, 0, 1); C (32, 1, 0, 0)
+  primary with the widened RBF, test AUC, every ladder value (sensitivity): A (32, 0, 0, 1); B (32, 0, 0, 1); C (32, 1, 0, 0)
+
+Result: 1188 verdicts recomputed, 0 differ from paired_tests_wide.csv (largest difference of a mean 4.2e-17); rule stages that differ 0; picks that differ 0; control on the stored parts holds. ALL AGREE

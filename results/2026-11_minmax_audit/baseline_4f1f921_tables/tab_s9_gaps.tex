@@ -1,0 +1,21 @@
+% data: data/s9_reading.csv <- results/2026-11_method_larger_n/S9/reading.csv (commit 957fe6db1e, md5 6c0f6d88d7db986da41530c04e059478)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{The same questions in a second round (grids frozen beforehand by a pilot rule, twenty independent draws on Covertype): outcomes set in the protocol, difference in test AUC and its interval.}
+\label{tab:s9_gaps}
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{>{\raggedright\arraybackslash}p{0.44\linewidth}>{\raggedright\arraybackslash}p{0.2\linewidth}rcc}
+\toprule
+\textbf{Analysis} & \textbf{Label, encoder} & Diff. in AUC & 90\% interval & Result \\
+\midrule
+Covertype, 20 draws, grids frozen by a pilot rule: quantum kernel minus tuned RBF & -- & +\pcn{0.0011}{0.11} & lower bound $-$\pcn{0.0018}{0.18} & \tcell{not supported} \\
+Echocardiography, second-round grids ($C$ up to 1000): quantum kernel minus tuned RBF & Sex, V-JEPA 2 ViT-L & \pcn{0.0000}{0.00} & [$-$\pcn{0.0002}{0.02}, +\pcn{0.0001}{0.01}] & \tcell{not supported} \\
+Echocardiography, second-round grids ($C$ up to 1000): quantum kernel minus tuned RBF & Sex, V-JEPA 2.1 ViT-L (MIMIC) & +\pcn{0.0001}{0.01} & [\pcn{0.0000}{0.00}, +\pcn{0.0002}{0.02}] & \tcell{not supported} \\
+Echocardiography, second-round grids ($C$ up to 1000): quantum kernel minus tuned RBF & Insurance, V-JEPA 2 ViT-L & \pcn{0.0000}{0.00} & [$-$\pcn{0.0002}{0.02}, +\pcn{0.0002}{0.02}] & \tcell{not supported} \\
+Echocardiography, second-round grids ($C$ up to 1000): quantum kernel minus tuned RBF & Insurance, V-JEPA 2.1 ViT-L (MIMIC) & +\pcn{0.0001}{0.01} & [\pcn{0.0000}{0.00}, +\pcn{0.0003}{0.03}] & \tcell{not supported} \\
+Insurance, full embedding, same tuning effort: quantum kernel exceeds the best classical model & RAD-DINO & $-$\pcn{0.0001}{0.01} & [$-$\pcn{0.0002}{0.02}, \pcn{0.0000}{0.00}] & \tcell{not supported} \\
+Insurance, full embedding, same tuning effort: quantum kernel exceeds the best classical model & MedSigLIP & \pcn{0.0000}{0.00} & [\pcn{0.0000}{0.00}, \pcn{0.0000}{0.00}] & \tcell{not supported} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Where only a lower bound is given it is the lower end of the 90\% two-level interval (draws and test rows). Green: supported; no shading: not supported. Proportions in percent; differences in percentage points. A dash marks a cell that was not run or does not apply.}
+\end{table}

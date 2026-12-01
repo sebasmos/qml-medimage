@@ -1,0 +1,72 @@
+{
+ "about": "Data units of the reading groups of the stage 3c readers (amendment 10; same format and unit naming as lca_reading_units_stage3.json).",
+ "units": [
+  {
+   "source_file": "2026-11_favourable_regime_large_q/series.csv",
+   "protocol": "large-q run, seeds 0 to 9",
+   "cell_prefix": "",
+   "data_unit": "engineered-label units of the favourable regime (stored rows and split of the favourable-regime runs, label built from the quantum kernel at each q), seeds 0-9",
+   "contains": [],
+   "overlaps": [
+    "engineered-label units of the favourable regime (stored rows and split of the favourable-regime runs, label built from the quantum kernel at each q), seeds 10-19"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Cells at q 20 to 32 that did not exist (labels engineered at each q); the stored-grid and widened-grid rows of the quantum SVM are the same fits (same pick and test accuracy in 160 of 160 units).",
+   "readme_presents_as": "main run",
+   "readme_quote": "README.md:3: **Status.** Post hoc. Labels engineered from the quantum kernel itself (not a clinical task).",
+   "evidence": "2026-11_favourable_regime_large_q/RUNBOOK.md section 2 (units: the stored ones extended in q, seeds 0 to 19, the stored rows and split); section 0 (seeds 10 to 19 share about 48 percent of their images with seeds 0 to 9); flq_aggregate.py:39 (seed sets)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_favourable_regime_large_q/series.csv",
+   "protocol": "large-q run, seeds 10 to 19",
+   "cell_prefix": "",
+   "data_unit": "engineered-label units of the favourable regime (stored rows and split of the favourable-regime runs, label built from the quantum kernel at each q), seeds 10-19",
+   "contains": [],
+   "overlaps": [
+    "engineered-label units of the favourable regime (stored rows and split of the favourable-regime runs, label built from the quantum kernel at each q), seeds 0-9"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Cells at q 20 to 32 that did not exist (labels engineered at each q); the stored-grid and widened-grid rows of the quantum SVM are the same fits (same pick and test accuracy in 160 of 160 units).",
+   "readme_presents_as": "main run",
+   "readme_quote": "README.md:3: **Status.** Post hoc. Labels engineered from the quantum kernel itself (not a clinical task).",
+   "evidence": "2026-11_favourable_regime_large_q/RUNBOOK.md section 2 (units: the stored ones extended in q, seeds 0 to 19, the stored rows and split); section 0 (seeds 10 to 19 share about 48 percent of their images with seeds 0 to 9); flq_aggregate.py:39 (seed sets)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_favourable_regime_large_q/series.csv",
+   "protocol": "large-q run, seeds 0 to 19 pooled",
+   "cell_prefix": "",
+   "data_unit": "engineered-label units of the favourable regime (stored rows and split of the favourable-regime runs, label built from the quantum kernel at each q), seeds 0-19",
+   "contains": [
+    "engineered-label units of the favourable regime (stored rows and split of the favourable-regime runs, label built from the quantum kernel at each q), seeds 0-9",
+    "engineered-label units of the favourable regime (stored rows and split of the favourable-regime runs, label built from the quantum kernel at each q), seeds 10-19"
+   ],
+   "overlaps": [],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Cells at q 20 to 32 that did not exist (labels engineered at each q); the stored-grid and widened-grid rows of the quantum SVM are the same fits (same pick and test accuracy in 160 of 160 units).",
+   "readme_presents_as": "main run",
+   "readme_quote": "README.md:3: **Status.** Post hoc. Labels engineered from the quantum kernel itself (not a clinical task).",
+   "evidence": "2026-11_favourable_regime_large_q/RUNBOOK.md section 2 (units: the stored ones extended in q, seeds 0 to 19, the stored rows and split); section 0 (seeds 10 to 19 share about 48 percent of their images with seeds 0 to 9); flq_aggregate.py:39 (seed sets)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_favourable_regime_large_q/stage4_screen.csv",
+   "protocol": "stage 4 check of the large-q run, 4 units per cell (seeds 0, 1, 10, 11)",
+   "cell_prefix": "",
+   "data_unit": "engineered-label units of the favourable regime (stored rows and split of the favourable-regime runs, label built from the quantum kernel at each q), seeds 0, 1, 10, 11",
+   "contains": [],
+   "overlaps": [
+    "engineered-label units of the favourable regime (stored rows and split of the favourable-regime runs, label built from the quantum kernel at each q), seeds 0-9",
+    "engineered-label units of the favourable regime (stored rows and split of the favourable-regime runs, label built from the quantum kernel at each q), seeds 10-19",
+    "engineered-label units of the favourable regime (stored rows and split of the favourable-regime runs, label built from the quantum kernel at each q), seeds 0-19"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "The best classical model of 20 candidates (a stage 4 perceptron added) on four of the 20 seeds; the quantum side and the 19 candidates are the fits of the main run (at 16 qubits the stored ones).",
+   "readme_presents_as": "sensitivity check",
+   "readme_quote": "RUNBOOK.md, amendment 8: \"Post hoc, asked for by the coordinator after part 1 was reported. It is a sensitivity check of a known result.\"",
+   "evidence": "2026-11_favourable_regime_large_q/RUNBOOK.md amendment 8 (units fixed: seeds 0, 1, 10 and 11 x both encoders x 16 to 32 qubits); flq_stage4_agg.py:84-104, 173-177",
+   "not_used_for_status": ""
+  }
+ ]
+}

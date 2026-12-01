@@ -1,0 +1,8 @@
+73a9f29565a6194aa6cfdd8f92700944  f3b.sbatch
+f894ebd96c2640c6ab1611a5a0b60e26  f3b_check.py
+8e6846fcae4bd6620fd47f0d3559dcd8  f3b_finalize.py
+8eb93e2b6204facf50d846a3e36dc400  f3b_finalize.sh
+7d1178641efcbf3624285ebc25cd8187  solver_check_medsiglip.csv
+938d2a3cc9faaa2dfca1601537d262c5  solver_check_medsiglip.json
+d27f8a271aef19679c0ab15df615303b  solver_check_medsiglip_a100.csv
+616b1dc5b0bdbacd3ffc666f6474a997  solver_check_medsiglip_a100.json

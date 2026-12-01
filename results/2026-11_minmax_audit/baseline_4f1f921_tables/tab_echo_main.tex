@@ -1,0 +1,20 @@
+% data: data/f4_reading.csv <- results/2026-11_round8_followups/F4/reading_F4.csv (commit 2995f1c3d7, md5 fcb88e5f73b81663c4c499d3546ab133)
+\begin{table}[!tb]
+\centering\footnotesize
+\caption{Echocardiography cohort (MIMIC-IV-ECHO) with two video encoders: test AUC of the tuned RBF SVM and of the tuned quantum kernel SVM, their difference with its 90\% interval, and the result.}
+\label{tab:echo_main}
+\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{llrrcl}
+\toprule
+ & & \multicolumn{3}{c}{\textbf{Test AUC (\%)}} & \\
+\cmidrule(lr){3-5}
+\textbf{Video encoder} & \textbf{Label} & Tuned RBF SVM & QSVM & Difference (points) {[}90\% interval{]} & \textbf{Result} \\
+\midrule
+V-JEPA 2 & Sex & \pcn{0.908}{90.8} & \textbf{\pcn{0.911}{91.1}} & +\pcn{0.0028}{0.28} [\pcn{0.0000}{0.00}, +\pcn{0.0057}{0.57}] & inconclusive \\
+V-JEPA 2.1 & Sex & \pcn{0.923}{92.3} & \pcn{0.923}{92.3} & \pcn{0.0000}{0.00} [$-$\pcn{0.0002}{0.02}, +\pcn{0.0002}{0.02}] & within margin \\
+V-JEPA 2 & Insurance & \pcn{0.696}{69.6} & \textbf{\pcn{0.697}{69.7}} & +\pcn{0.0014}{0.14} [$-$\pcn{0.0024}{0.24}, +\pcn{0.0054}{0.54}] & inconclusive \\
+V-JEPA 2.1 & Insurance & \pcn{0.710}{71.0} & \pcn{0.710}{71.0} & +\pcn{0.0001}{0.01} [\pcn{0.0000}{0.00}, +\pcn{0.0003}{0.03}] & within margin \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Both encoders are video models of the V-JEPA~2 family, applied here to echocardiography studies. Both kernels tuned. Result: within margin if the 90\% interval lies inside $\pm$\ptsu{0.005}{0.5}{AUC}, otherwise inconclusive; no interval excludes zero. Intervals over test rows grouped by patient. Bold: the higher of each pair. Detail: Supplementary Table~\ref{tab:f4_echo}. Proportions in percent; differences in percentage points.}
+\end{table}

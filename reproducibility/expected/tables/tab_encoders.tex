@@ -1,0 +1,28 @@
+% src: results/2026-11_extract/summary.csv (rows with q = 8; seeds 0-9; g and s at lambda = 0.01 N; exact two-sided sign-flip p)
+% data: data/enc_summary.csv <- results/2026-11_extract_train_only/summary.csv (commit b3c0cff9de, md5 731a9e975630faa7acb03ec1c18c5141)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{Nine image encoders at $q=8$, insurance label: kernel geometry and balanced test F1 (mean of 10 seeds) of the QSVM, linear and RBF SVMs.}
+\label{tab:encoders}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{lrrrrccccrcr}
+\toprule
+\multirow{2}{*}{\textbf{Encoder}} & \multirow{2}{*}{\textbf{Dim}} & \multirow{2}{*}{\textbf{$g$(RBF$\to$Q)}} & \multirow{2}{*}{\textbf{$s_Q$}} & \multirow{2}{*}{\textbf{$s_{\mathrm{RBF}}$}} & \multicolumn{3}{c}{\textbf{Test F1}} & \multicolumn{2}{c}{\textbf{QSVM $-$ linear}} & \multicolumn{2}{c}{\textbf{QSVM $-$ RBF}} \\
+\cmidrule(lr){6-8}\cmidrule(lr){9-10}\cmidrule(lr){11-12}
+ & & & & & QSVM & Linear & RBF & $\Delta$ F1 & $p$ & $\Delta$ F1 & $p$ \\
+\midrule
+MedSigLIP v2 & 1152 & 1.17 & 2.7 & 3.3 & \pcn{0.522}{52.2} & \pcn{0.526}{52.6} & \best{\pcn{0.527}{52.7}} & \lcell{$-$\pcn{0.004}{0.4}} & \lcell{0.662} & \lcell{$-$\pcn{0.005}{0.5}} & \lcell{0.311} \\
+RAD-DINO & 768 & 1.21 & 2.5 & 3.0 & \best{\pcn{0.539}{53.9}} & \pcn{0.524}{52.4} & \pcn{0.536}{53.6} & \wcell{+\pcn{0.015}{1.5}} & \wcell{0.070} & \wcell{+\pcn{0.003}{0.3}} & \wcell{0.559} \\
+ViT-B/32 timm (CLS) & 768 & 1.19 & 2.5 & 3.0 & \pcn{0.524}{52.4} & \best{\pcn{0.548}{54.8}} & \pcn{0.525}{52.5} & \slcell{$-$\pcn{0.023}{2.3}} & \slcell{0.029} & \lcell{$-$\pcn{0.001}{0.1}} & \lcell{0.844} \\
+ViT-B/32 in21k (CLS) & 768 & 1.22 & 2.2 & 2.5 & \pcn{0.516}{51.6} & \best{\pcn{0.540}{54.0}} & \pcn{0.512}{51.2} & \slcell{$-$\pcn{0.025}{2.5}} & \slcell{0.027} & \wcell{+\pcn{0.004}{0.4}} & \wcell{0.375} \\
+ViT-B/32 in21k (mean) & 768 & 1.21 & 2.1 & 2.5 & \pcn{0.497}{49.7} & \best{\pcn{0.508}{50.8}} & \pcn{0.490}{49.0} & \lcell{$-$\pcn{0.011}{1.1}} & \lcell{0.109} & \wcell{+\pcn{0.006}{0.6}} & \wcell{0.234} \\
+DINOv2-B (CLS) & 768 & 1.16 & 2.4 & 2.9 & \pcn{0.528}{52.8} & \pcn{0.528}{52.8} & \best{\pcn{0.530}{53.0}} & \wcell{+\pcn{0.001}{0.1}} & \wcell{0.947} & \lcell{$-$\pcn{0.002}{0.2}} & \lcell{0.707} \\
+DINOv2-B (mean) & 768 & 1.14 & 2.5 & 2.9 & \best{\pcn{0.528}{52.8}} & \pcn{0.522}{52.2} & \pcn{0.525}{52.5} & \wcell{+\pcn{0.006}{0.6}} & \wcell{0.270} & \wcell{+\pcn{0.004}{0.4}} & \wcell{0.219} \\
+BiomedCLIP & 512 & 1.20 & 1.8 & 2.5 & \pcn{0.450}{45.0} & \best{\pcn{0.464}{46.4}} & \pcn{0.454}{45.4} & \slcell{$-$\pcn{0.014}{1.4}} & \slcell{0.016} & \lcell{$-$\pcn{0.004}{0.4}} & \lcell{0.596} \\
+XraySigLIP & 768 & 1.19 & 3.0 & 3.6 & \best{\pcn{0.568}{56.8}} & \pcn{0.566}{56.6} & \pcn{0.563}{56.3} & \wcell{+\pcn{0.002}{0.2}} & \wcell{0.750} & \wcell{+\pcn{0.005}{0.5}} & \wcell{0.141} \\
+\midrule
+\rowcolor{gainblue}\textbf{Mean, 9 encoders} & & \textbf{1.19} & \textbf{2.4} & \textbf{2.9} & \textbf{\pcn{0.519}{51.9}} & \textbf{\pcn{0.525}{52.5}} & \textbf{\pcn{0.518}{51.8}} & \textbf{$-$\pcn{0.006}{0.6}} &  & \textbf{+\pcn{0.001}{0.1}} &  \\
+\bottomrule
+\end{tabular}}
+\tablelegend{\keyall{} Bold F1: best of the three. MedSigLIP v2, RAD-DINO and ViT-B/32 timm are the three Band A to C encoders; the other six were re-extracted on 31 Oct 2026. Proportions in percent; differences in percentage points.}
+\end{table}

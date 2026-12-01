@@ -1,0 +1,50 @@
+{
+  "experiment": "2026-11_method_hybrid_mkl_ard_train_only",
+  "gap_id": "GAP-10f",
+  "paper_tags": [
+    "ABL-mkl4",
+    "ABL-bw24",
+    "ABL-pls6"
+  ],
+  "post_hoc": true,
+  "runs_completed": {
+    "l55": 160,
+    "l57": 120,
+    "l57b": 120,
+    "total": 400
+  },
+  "matched_to_baseline_store": "results/2026-11_method_hybrid_kernels_pqk/parts_m22b (240 runs)",
+  "test_rows_outside_minus1_plus1_total": 768,
+  "max_abs_test_angle": 1.5750285387039185,
+  "readings": {
+    "L55": {
+      "to": "no learned-weight gain",
+      "t": "no learned-weight gain",
+      "status": "SAME"
+    },
+    "L57": {
+      "to": "no lift",
+      "t": "no lift",
+      "status": "SAME"
+    },
+    "L57b": {
+      "to": "no lift",
+      "t": "no lift",
+      "status": "SAME"
+    },
+    "L56c_pls_vs_best_classical": {
+      "to": "0/6 exceed",
+      "t": "0/6 exceed",
+      "status": "SAME"
+    }
+  },
+  "primary_verdict_status": "CHANGED",
+  "folder_verdict_status": "CHANGED",
+  "primary_cells_total": 38,
+  "primary_cells_same": 36,
+  "primary_cells_changed": 2,
+  "all_rows_total": 98,
+  "all_rows_same": 95,
+  "all_rows_changed": 3,
+  "clean_export_verdict": "REPRODUCED"
+}

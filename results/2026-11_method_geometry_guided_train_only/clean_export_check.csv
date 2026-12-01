@@ -1,0 +1,11 @@
+model,q,seed,prod_node,clean_node,disjoint_node,mean_abs_diff_f1_36k,max_abs_diff_f1_36k,mean_abs_diff_auc_36k,max_abs_diff_auc_36k,max_abs_diff_f1_selected,max_abs_diff_auc_selected
+medsiglip-448-v2,4,0,node1336,node1339,True,0.0,0.0,0.0,0.0,0.0,0.0
+medsiglip-448-v2,6,0,node1335,node1339,True,0.0,0.0,0.0,0.0,0.0,0.0
+medsiglip-448-v2,8,0,node1343,node1339,True,0.0,0.0,0.0,0.0,0.0,0.0
+medsiglip-448-v2,11,0,node1342,node1339,True,0.0,0.0,0.0,0.0,0.0,0.0
+medsiglip-448-v2,16,0,node1306,node1338,True,0.0,0.0,0.0,0.0,0.0,0.0
+rad-dino,4,0,node1345,node1339,True,0.0,0.0,0.0,0.0,0.0,0.0
+rad-dino,6,0,node1336,node1339,True,0.0,0.0,0.0,0.0,0.0,0.0
+rad-dino,8,0,node1335,node1339,True,0.0,0.0,0.0,0.0,0.0,0.0
+rad-dino,11,0,node1342,node1339,True,0.0,0.0,0.0,0.0,0.0,0.0
+rad-dino,16,0,node1414,node1323,True,0.0,0.0,2.3381967826425273e-06,8.417508417501995e-05,0.0,0.0

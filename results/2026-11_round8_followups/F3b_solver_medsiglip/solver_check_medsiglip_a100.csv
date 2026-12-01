@@ -1,0 +1,3 @@
+N,draw,selection_encoder,n_original,n_fast,overlap_share_original_vs_fast_identical_gradients,rows_differing_original_vs_fast,nnls_shortcut_used_per_class,budget_per_class,gradient_dim,max_abs_weight_difference,seconds_original_per_class,seconds_fast_per_class,seconds_total,host,gpu,torch,n_stored_s6b,overlap_share_fast_rerun_vs_stored_s6b,overlap_share_original_vs_stored_s6b
+2000,0,medsiglip,2000,2000,1.0,0,"[True, True]","[1020, 980]",258,1.5352270565927029e-09,"[62.4, 52.5]","[0.8, 0.7]",123.3,node4309,NVIDIA A100-SXM4-80GB,2.6.0+cu124,2000,1.0,1.0
+8000,0,medsiglip,8000,8000,1.0,0,"[True, True]","[4079, 3921]",258,1.5497789718210697e-09,"[1167.5, 1079.1]","[5.1, 4.9]",2262.5,node4309,NVIDIA A100-SXM4-80GB,2.6.0+cu124,8000,1.0,1.0

@@ -1,0 +1,119 @@
+{
+  "experiment": "2026-11_trained_circuit_t07c_train_only",
+  "post_hoc": true,
+  "design": "s20",
+  "runs_complete": 80,
+  "runs_expected": 80,
+  "stage1_passed_cells": 7,
+  "stage2_moved_cells": 7,
+  "validity_ok": true,
+  "reading_id_TO": 3,
+  "reading_id_T": 3,
+  "reading_verdict": "CHANGED",
+  "trained_vs_untrained_counts_TO": {
+    "ahead": 0,
+    "tied": 14,
+    "behind": 0
+  },
+  "trained_vs_untrained_counts_T": {
+    "ahead": 0,
+    "tied": 14,
+    "behind": 2
+  },
+  "trained_vs_rbf_counts_TO": {
+    "ahead": 0,
+    "tied": 14,
+    "behind": 0
+  },
+  "trained_vs_rbf_counts_T": {
+    "ahead": 0,
+    "tied": 14,
+    "behind": 2
+  },
+  "primary_cells_changed": 4,
+  "tab_trained_circuit_2_cells_changed": 0,
+  "all_cells_changed": 8,
+  "overall_verdict": "CHANGED",
+  "changed_cells_detail": [
+    {
+      "contrast": "fidT minus fidU",
+      "model": "medsiglip-448-v2",
+      "cell": "q64",
+      "mean_T": -0.0244361633593091,
+      "cls_T": "behind",
+      "mean_TO": NaN,
+      "cls_TO": "not_run",
+      "p_holm_TO": NaN
+    },
+    {
+      "contrast": "fidT minus fidU",
+      "model": "rad-dino",
+      "cell": "q64",
+      "mean_T": -0.0240286733958266,
+      "cls_T": "behind",
+      "mean_TO": NaN,
+      "cls_TO": "not_run",
+      "p_holm_TO": NaN
+    },
+    {
+      "contrast": "fidT minus rbf_cv",
+      "model": "medsiglip-448-v2",
+      "cell": "q64",
+      "mean_T": -0.0269122531495545,
+      "cls_T": "behind",
+      "mean_TO": NaN,
+      "cls_TO": "not_run",
+      "p_holm_TO": NaN
+    },
+    {
+      "contrast": "fidT minus rbf_cv",
+      "model": "rad-dino",
+      "cell": "q64",
+      "mean_T": -0.0251680609891704,
+      "cls_T": "behind",
+      "mean_TO": NaN,
+      "cls_TO": "not_run",
+      "p_holm_TO": NaN
+    },
+    {
+      "contrast": "fidT minus fid_cv",
+      "model": "medsiglip-448-v2",
+      "cell": "q64",
+      "mean_T": -0.027881122835191,
+      "cls_T": "behind",
+      "mean_TO": NaN,
+      "cls_TO": "not_run",
+      "p_holm_TO": NaN
+    },
+    {
+      "contrast": "fidT minus fid_cv",
+      "model": "rad-dino",
+      "cell": "q64",
+      "mean_T": -0.0225596488001709,
+      "cls_T": "behind",
+      "mean_TO": NaN,
+      "cls_TO": "not_run",
+      "p_holm_TO": NaN
+    },
+    {
+      "contrast": "fidU minus rbf_cv",
+      "model": "medsiglip-448-v2",
+      "cell": "q64",
+      "mean_T": -0.0024760897902454,
+      "cls_T": "tied",
+      "mean_TO": NaN,
+      "cls_TO": "not_run",
+      "p_holm_TO": NaN
+    },
+    {
+      "contrast": "fidU minus rbf_cv",
+      "model": "rad-dino",
+      "cell": "q64",
+      "mean_T": -0.0011393875933437,
+      "cls_T": "tied",
+      "mean_TO": NaN,
+      "cls_TO": "not_run",
+      "p_holm_TO": NaN
+    }
+  ]
+}

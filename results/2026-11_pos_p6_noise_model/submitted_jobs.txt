@@ -1,0 +1,14 @@
+29145326 QP6_prep prep 2026-11-14_22:34:37
+29145573 QP6_smoke task0 2026-11-14_22:39:04
+29145575 QP6_smoke task80 2026-11-14_22:39:04
+29146730 QP6_smoke task80 again, 29145575 cancelled after 10 minutes without a log line on node1702 2026-11-14_22:53:55
+29146997 QP6_prod array 0-119 2026-11-14_22:58:28 commit 2534405b
+29148912 QP6_prod array 4,17,38,46,47,96,97,99 again: these tasks of 29146997 sat 10 to 30 minutes without a log line on node1705, node1300, node2102, node2415, node2104, node2103, node2301 and were cancelled by id; nothing of the first attempt existed 2026-11-14_23:33:04
+29149708 QP6_agg 2026-11-14_23:37:38
+29149956 QP6_agg again (one descriptive contrast added, amendment 2b) 2026-11-14_23:42:20
+29150068 QP6_wide array 0-119 QP6_WIDE=1 2026-11-14_23:45:51 commit 44d7738a
+29151584 QP6_wide array 3,43 again: these tasks of 29150068 sat 10 and 18 minutes on node1312 without a log line and were cancelled by id 2026-11-15_00:04:41
+29152128 QP6_wide array 87,88,89,90 again: these tasks of 29150068 sat more than 10 minutes on node1320 and node1321 without a log line and were cancelled by id 2026-11-15_00:13:33
+29152826 QP6_agg QP6_WIDE=1 (sensitivity_widegrid) 2026-11-15_00:22:36
+29153290 QP6_agg final (hand notes appended) 2026-11-15_00:26:27
+29153291 QP6_agg QP6_WIDE=1 final (hand notes appended) 2026-11-15_00:26:27

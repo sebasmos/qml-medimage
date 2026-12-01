@@ -1,0 +1,2 @@
+rows,max_abs_diff_auc,max_abs_diff_cv_auc,hyper_mismatches,reading_cells,reading_max_abs_diff,reading_equivalent_mismatches,B_rows,B_max_abs_diff,parts_rows,parts_max_abs_diff,parts_mismatches,reproduced
+240,0.0,0.0,0,4,0.0,0,32,0.0,240,0.0,0,True

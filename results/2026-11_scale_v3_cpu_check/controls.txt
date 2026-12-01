@@ -1,0 +1,8 @@
+Controls of aggregate_cpu.py (written by the script)
+
+0. Part files per side (264 expected for a complete side): haswell 264, cooperlake 264, skylakex 264. Sides used: haswell, cooperlake, skylakex.
+1. Rows per side and reading (2,640, 2,640 and 5,280 expected): haswell A 2640; haswell B 2640; haswell C 5280; cooperlake A 2640; cooperlake B 2640; cooperlake C 5280; skylakex A 2640; skylakex B 2640; skylakex C 5280.
+2. The stored parts of seeds 0 to 9 through the same code path: 6 of 6 stored tables reproduced byte for byte.
+3. Stored (cell, seed) units against the sides, every column other than the two timing columns. Equal to no side exactly: 4 of 660 at seeds 0 to 9, 8 of 660 at seeds 10 to 19; of these, within 1e-9 of no side either: 0 and 0.
+
+Status: COMPLETE

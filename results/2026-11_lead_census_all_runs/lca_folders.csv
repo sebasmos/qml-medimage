@@ -1,0 +1,89 @@
+folder,first_commit,first_table_commit,class,files_read,files_read_by_the_stored_census,rows_of_the_stored_census,rows_read_now,rows_added,of_these_means_only,duplicates,pooled_copies,set_aside,class_now,copy_tables_checked,copy_rows,copy_rows_identical,reason
+2026-11_audit,31 Oct 2026 03:52,31 Oct 2026 03:52,v,2,0,0,94,94,94,0,0,0,"v, now read as means only (amendment 5)",0,0,0,"audit of the earlier study: per-method mean scores (two tables with the mean of both sides and no paired difference, 6 and 55 cells) and reproduction checks"
+2026-11_balanced_qsvm,30 Oct 2026 21:27,30 Oct 2026 21:27,iii,2,0,0,891,891,363,0,0,0,iii,0,0,0,holds contrasts that qualify and were not in the table
+2026-11_bands_auc,12 Nov 2026 08:15,12 Nov 2026 08:25,iii,1,0,0,933,933,0,0,0,0,iii,5,867,867,holds contrasts that qualify and were not in the table
+2026-11_bands_holdout,11 Nov 2026 17:26,12 Nov 2026 03:25,iii,4,0,0,2784,2289,1188,495,0,0,iii,0,0,0,holds contrasts that qualify and were not in the table
+2026-11_bands_holm,11 Nov 2026 17:26,11 Nov 2026 17:26,iii,13,0,0,8967,7266,3636,1701,0,0,iii,5,867,867,holds contrasts that qualify and were not in the table
+2026-11_bands_pool,11 Nov 2026 17:25,11 Nov 2026 18:27,iii,2,0,0,736,512,288,224,0,0,iii,0,0,0,holds contrasts that qualify and were not in the table
+2026-11_bands_tuned_quantum,12 Nov 2026 08:29,12 Nov 2026 10:16,iii,3,0,0,3564,3302,0,262,0,0,iii,3,144,144,holds contrasts that qualify and were not in the table
+2026-11_bands_tuned_quantum_widegrid,14 Nov 2026 13:57,15 Nov 2026 06:17,iii,2,0,0,5544,5520,0,24,0,0,iii,0,0,0,holds contrasts that qualify and were not in the table
+2026-11_bands_two_repetition,15 Nov 2026 08:46,15 Nov 2026 10:30,iii,3,0,0,1530,1412,0,118,0,0,iii,3,90,90,holds contrasts that qualify and were not in the table
+2026-11_bands_two_repetition_edges,20 Nov 2026 11:25,20 Nov 2026 15:26,vi,1,0,0,2160,1860,0,300,0,0,"vi, released and read in stage 3 (amendment 8)",1,2160,2160,"open run, read in stage 3"
+2026-11_bands_two_repetition_widegrid,20 Nov 2026 06:42,20 Nov 2026 07:33,ii,3,0,0,3816,3276,456,420,120,0,ii,0,0,0,added in stage 1
+2026-11_baselines,30 Oct 2026 17:24,30 Oct 2026 17:24,iii,1,0,0,693,693,462,0,0,0,iii,0,0,0,holds contrasts that qualify and were not in the table
+2026-11_candidate_leads_new_data,22 Nov 2026 10:16,,vi,1,0,0,50,50,0,0,0,0,"vi, released and read in stage 4 (amendment 11)",2,5,5,"open run (run 17, candidate leads on new data), its replication readings are added by amendment 11"
+2026-11_echo_new_splits,20 Nov 2026 07:26,20 Nov 2026 07:26,ii,2,0,0,168,168,8,0,0,0,ii,0,0,0,added in stage 1
+2026-11_effrank,30 Oct 2026 17:24,30 Oct 2026 17:24,v,0,0,0,0,0,0,0,0,0,v,0,0,0,effective rank and concentration of kernels; no classifier score
+2026-11_effrank_v2,10 Nov 2026 14:30,10 Nov 2026 14:30,v,0,0,0,0,0,0,0,0,0,v,0,0,0,effective rank and concentration of kernels; no classifier score
+2026-11_extract,10 Nov 2026 14:30,10 Nov 2026 14:30,"i, with tables added",2,1,142,372,284,284,88,0,0,"i, with tables added",0,0,0,read by the stored census; further tables of the folder are read now
+2026-11_favourable_regime,11 Nov 2026 17:32,11 Nov 2026 17:49,iii,1,0,0,23760,21472,0,2288,0,0,iii,0,0,0,holds contrasts that qualify and were not in the table
+2026-11_favourable_regime_comparators,15 Nov 2026 08:35,15 Nov 2026 13:15,iii,4,0,0,512,266,172,130,0,116,iii,0,0,0,holds contrasts that qualify and were not in the table
+2026-11_favourable_regime_comparators_mlp,15 Nov 2026 13:43,15 Nov 2026 19:12,iii,2,0,0,156,59,12,95,2,0,iii,0,0,0,holds contrasts that qualify and were not in the table
+2026-11_favourable_regime_comparators_mlp_ext,20 Nov 2026 08:29,20 Nov 2026 08:29,ii,1,0,0,18,0,0,18,0,0,ii,0,0,0,added in stage 1
+2026-11_favourable_regime_comparators_mlp_stage4_subset,20 Nov 2026 09:43,21 Nov 2026 02:45,iii,1,0,0,2,2,0,0,0,0,iii,0,0,0,holds contrasts that qualify and were not in the table
+2026-11_favourable_regime_fresh_patients,20 Nov 2026 11:14,20 Nov 2026 11:14,iii,1,0,0,10,10,0,0,0,0,iii,0,0,0,holds contrasts that qualify and were not in the table
+2026-11_favourable_regime_large_q,20 Nov 2026 12:49,20 Nov 2026 14:56,vi,2,0,0,82,58,0,24,0,0,"vi, released and read in stage 3c (amendment 10)",2,20,20,"open run, read in stage 3"
+2026-11_favourable_regime_svm_converged,20 Nov 2026 06:49,20 Nov 2026 06:49,"ii, with tables added",5,0,0,172,110,0,54,8,0,"ii, with tables added",0,0,0,added in stage 1; further tables of the folder are read now
+2026-11_favourable_regime_widegrid,12 Nov 2026 08:23,12 Nov 2026 11:27,iii,2,0,0,3150,2652,0,498,0,0,iii,0,0,0,holds contrasts that qualify and were not in the table
+2026-11_favourable_regime_widegrid2,14 Nov 2026 14:05,14 Nov 2026 18:18,iii,1,0,0,378,298,0,80,0,0,iii,0,0,0,holds contrasts that qualify and were not in the table
+2026-11_featuremap_screen,30 Oct 2026 21:27,30 Oct 2026 21:27,v,2,0,0,2880,2880,2880,0,0,0,"v, now read as means only (amendment 5)",0,0,0,"screen of feature maps: mean scores per model on CV folds, no paired difference (120 cells on the insurance label, 240 on synthetic labels)"
+2026-11_featuremap_screen_v2,10 Nov 2026 14:30,10 Nov 2026 14:30,v,2,0,0,2880,2880,2880,0,0,0,"v, now read as means only (amendment 5)",0,0,0,"screen of feature maps on the clean files: mean scores per model, no paired difference (120 and 240 cells)"
+2026-11_finite_shot,11 Nov 2026 17:24,12 Nov 2026 03:10,iii,2,0,0,528,528,264,0,0,0,iii,0,0,0,holds contrasts that qualify and were not in the table
+2026-11_finite_shot_large_q,20 Nov 2026 07:19,20 Nov 2026 08:18,ii,2,0,0,440,440,220,0,0,0,ii,0,0,0,added in stage 1
+2026-11_hybrid_selection_picks,21 Nov 2026 07:47,21 Nov 2026 08:00,v,0,0,0,0,0,0,0,0,0,v,0,0,0,"source of facts, no contrast: which kernel the selecting and weighting arms of the hybrid study used in each fit, read from the part files without a refit (amendment 9, point 1); its table picks_by_row_all.csv resolves the flags of the census"
+2026-11_issues_55_56_57_exact,15 Nov 2026 08:10,15 Nov 2026 09:45,iii,5,0,0,1920,1817,624,103,0,0,iii,0,0,0,holds contrasts that qualify and were not in the table
+2026-11_kernel_geometry,30 Oct 2026 21:27,30 Oct 2026 21:27,v,1,0,0,2376,2376,2376,0,0,0,"v, now read as means only (amendment 5)",0,0,0,"kernel geometry and learning curves: mean scores per model, no paired difference (198 cells)"
+2026-11_kernel_geometry_v2,10 Nov 2026 14:30,10 Nov 2026 14:30,v,1,0,0,2376,2376,2376,0,0,0,"v, now read as means only (amendment 5)",0,0,0,"kernel geometry and learning curves on the clean files: mean scores per model, no paired difference (198 cells)"
+2026-11_lead_census,12 Nov 2026 08:15,12 Nov 2026 08:25,v,0,0,0,0,0,0,0,0,0,v,0,0,0,the stored census of 12 Nov 2026 (counts of the stored table)
+2026-11_lead_census_all_runs,21 Nov 2026 02:27,21 Nov 2026 02:55,v,0,0,0,0,0,0,0,0,0,v,0,0,0,this census
+2026-11_method_best_classical,01 Nov 2026 00:26,01 Nov 2026 01:09,i,1,1,72,72,72,72,0,0,0,i,0,0,0,read by the stored census; no further table qualifies
+2026-11_method_chexpert_insurance,01 Nov 2026 01:05,01 Nov 2026 01:43,i,2,1,340,864,544,544,320,0,0,i,0,0,0,read by the stored census; no further table qualifies
+2026-11_method_chexpert_labels,31 Oct 2026 12:21,31 Oct 2026 13:18,"i, with tables added",3,1,324,126,126,0,0,0,0,"i, with tables added",0,0,0,read by the stored census; further tables of the folder are read now
+2026-11_method_comorbidity_labels,31 Oct 2026 15:37,31 Oct 2026 15:41,"i, with tables added",3,1,162,126,54,0,72,0,0,"i, with tables added",0,0,0,read by the stored census; further tables of the folder are read now
+2026-11_method_data_matched_entanglement,01 Nov 2026 00:29,01 Nov 2026 00:48,iii,1,0,0,144,144,24,0,0,0,iii,0,0,0,holds contrasts that qualify and were not in the table
+2026-11_method_encoding_range,01 Nov 2026 00:29,01 Nov 2026 01:05,iii,1,0,0,636,636,0,0,0,0,iii,0,0,0,holds contrasts that qualify and were not in the table
+2026-11_method_equivalence,01 Nov 2026 03:17,01 Nov 2026 03:18,iii,1,0,0,60,60,0,0,0,0,iii,16,5796,5770,holds contrasts that qualify and were not in the table
+2026-11_method_geometry_guided,31 Oct 2026 12:16,31 Oct 2026 12:16,iii,2,0,0,300,216,156,84,0,0,iii,0,0,0,holds contrasts that qualify and were not in the table
+2026-11_method_hybrid_kernels_pqk,02 Nov 2026 07:13,02 Nov 2026 10:37,"i, with tables added",44,9,1308,13514,13161,10316,211,0,142,"i, with tables added",15,916,904,read by the stored census; further tables of the folder are read now
+2026-11_method_interpretability,09 Nov 2026 17:02,09 Nov 2026 22:06,iii,4,0,0,196,156,132,40,0,0,iii,0,0,0,holds contrasts that qualify and were not in the table
+2026-11_method_larger_n,31 Oct 2026 15:42,01 Nov 2026 06:47,"i, with tables added",17,4,582,970,970,47,0,0,0,"i, with tables added",12,295,295,read by the stored census; further tables of the folder are read now
+2026-11_method_mnist_fmnist,01 Nov 2026 02:36,01 Nov 2026 03:00,i,5,2,6000,1664,1552,1552,112,0,0,i,0,0,0,read by the stored census; no further table qualifies
+2026-11_method_mpi_scaling,10 Nov 2026 14:30,10 Nov 2026 14:30,v,0,0,0,0,0,0,0,0,0,v,0,0,0,simulator timing and memory
+2026-11_method_pooled_edge,01 Nov 2026 00:32,01 Nov 2026 00:33,iv,0,0,0,0,0,0,0,0,0,iv,1,31,31,tests pooled over q on the cells of 2026-11_rerun_v2/comparison.csv; its regenerated copy is identical (duplicate check)
+2026-11_method_q2sar_replication,02 Nov 2026 17:44,02 Nov 2026 17:44,iii,2,0,0,1920,1536,1443,228,0,156,iii,0,0,0,holds contrasts that qualify and were not in the table
+2026-11_method_reopen_dead_ends,31 Oct 2026 16:12,31 Oct 2026 16:12,iii,1,0,0,252,252,0,0,0,0,iii,0,0,0,holds contrasts that qualify and were not in the table
+2026-11_method_stacking_diversity,31 Oct 2026 15:37,31 Oct 2026 16:02,iii,1,0,0,32,32,0,0,0,0,iii,0,0,0,holds contrasts that qualify and were not in the table
+2026-11_method_subgroup_behaviour,31 Oct 2026 15:38,31 Oct 2026 16:02,iii,1,0,0,180,180,0,0,0,0,iii,0,0,0,holds contrasts that qualify and were not in the table
+2026-11_method_trained_kernel,31 Oct 2026 11:52,31 Oct 2026 11:52,iii,1,0,0,72,72,0,0,0,0,iii,0,0,0,holds contrasts that qualify and were not in the table
+2026-11_method_uci_datasets,01 Nov 2026 00:32,01 Nov 2026 00:44,i,1,1,288,0,0,0,0,0,0,i,0,0,0,read by the stored census; no further table qualifies
+2026-11_multigpu_h200_same_node,14 Nov 2026 05:50,14 Nov 2026 06:00,v,0,0,0,0,0,0,0,0,0,v,0,0,0,simulator timing on several GPUs
+2026-11_multigpu_l40s_same_node,14 Nov 2026 13:57,14 Nov 2026 14:11,v,0,0,0,0,0,0,0,0,0,v,0,0,0,simulator timing on several GPUs
+2026-11_noise,30 Oct 2026 17:24,30 Oct 2026 21:27,iii,1,0,0,6,6,0,0,0,0,iii,0,0,0,holds contrasts that qualify and were not in the table
+2026-11_noise_v2,10 Nov 2026 14:30,10 Nov 2026 14:30,iii,1,0,0,6,6,0,0,0,0,iii,0,0,0,holds contrasts that qualify and were not in the table
+2026-11_noise_v3,14 Nov 2026 05:55,14 Nov 2026 07:13,iii,3,0,0,540,540,276,0,0,0,iii,0,0,0,holds contrasts that qualify and were not in the table
+2026-11_noise_v3_all_rows,20 Nov 2026 07:31,20 Nov 2026 11:06,ii,2,0,0,84,84,56,0,0,0,ii,0,0,0,added in stage 1
+2026-11_pooling,11 Nov 2026 17:23,12 Nov 2026 03:28,iv,0,0,0,0,0,0,0,0,0,iv,0,0,0,tests pooled over q and cells on the fits of 2026-11_rerun_v2/comparison.csv and related stored files; no cell-level row of its own
+2026-11_pos_p1_reservoir,14 Nov 2026 20:30,14 Nov 2026 21:09,v,0,0,0,0,0,0,0,0,0,v,0,0,0,reservoir features with a logistic read-out: no classifier uses a quantum kernel
+2026-11_pos_p2_covariant,14 Nov 2026 20:40,14 Nov 2026 21:12,iii,2,0,0,132,132,114,0,0,0,iii,0,0,0,holds contrasts that qualify and were not in the table
+2026-11_pos_p3_residual,14 Nov 2026 20:56,14 Nov 2026 21:45,iii,2,0,0,2012,1824,1540,188,0,0,iii,0,0,0,holds contrasts that qualify and were not in the table
+2026-11_pos_p4_bottleneck,14 Nov 2026 21:19,14 Nov 2026 22:00,iii,2,0,0,1452,1452,1232,0,0,0,iii,0,0,0,holds contrasts that qualify and were not in the table
+2026-11_pos_p5_density,14 Nov 2026 21:59,14 Nov 2026 22:36,iii,3,0,0,534,534,504,0,0,0,iii,0,0,0,holds contrasts that qualify and were not in the table
+2026-11_pos_p6_noise_model,14 Nov 2026 22:58,14 Nov 2026 22:58,iii,4,0,0,3168,2880,2592,288,0,0,iii,0,0,0,holds contrasts that qualify and were not in the table
+2026-11_proposition_check,14 Nov 2026 14:05,15 Nov 2026 07:17,v,0,0,0,0,0,0,0,0,0,v,0,0,0,numerical check of a kernel approximation; no classifier
+2026-11_rerun_v2,31 Oct 2026 09:31,31 Oct 2026 09:31,i,2,1,726,1452,1452,1452,0,0,0,i,0,0,0,read by the stored census; no further table qualifies
+2026-11_round8_followups,10 Nov 2026 14:34,10 Nov 2026 14:52,iii,5,0,0,320,147,0,173,0,0,iii,5,84,84,holds contrasts that qualify and were not in the table
+2026-11_sanity,,,v,0,0,0,0,0,0,0,0,0,v,0,0,0,working folder on the cluster with no tracked file
+2026-11_scale,30 Oct 2026 21:27,30 Oct 2026 21:27,v,1,0,0,1584,1584,1584,0,0,0,"v, now read as means only (amendment 5)",0,0,0,"first scale run: mean scores per model and qubit count, no paired difference (132 cells)"
+2026-11_scale_gpu,10 Nov 2026 14:30,10 Nov 2026 14:30,v,1,0,0,80,80,80,0,0,0,"v, now read as means only (amendment 5)",0,0,0,"GPU scale run: timing, and mean F1 per model with no paired difference (20 cells)"
+2026-11_scale_v2,10 Nov 2026 14:30,10 Nov 2026 14:30,v,1,0,0,504,504,504,0,0,0,"v, now read as means only (amendment 5)",0,0,0,"second scale run: mean scores per model, no paired difference (42 cells)"
+2026-11_scale_v3,11 Nov 2026 17:30,12 Nov 2026 03:33,iii,2,0,0,10428,9636,8712,792,0,0,iii,0,0,0,holds contrasts that qualify and were not in the table
+2026-11_scale_v3_cpu_check,20 Nov 2026 08:57,20 Nov 2026 08:57,ii,9,0,0,8316,8052,0,264,0,0,ii,0,0,0,added in stage 1
+2026-11_scale_v3_seeds10to19,20 Nov 2026 06:21,20 Nov 2026 06:47,ii,4,0,0,20856,19272,17424,1584,0,0,ii,0,0,0,added in stage 1
+2026-11_scale_v3_widegrid,20 Nov 2026 08:37,20 Nov 2026 08:37,ii,1,0,0,1980,1462,0,518,0,0,ii,0,0,0,added in stage 1
+2026-11_tier3_labels,30 Oct 2026 21:27,30 Oct 2026 21:27,i,2,2,105,210,210,210,0,0,0,i,0,0,0,read by the stored census; no further table qualifies
+2026-11_tier3_labels_v2,11 Nov 2026 17:21,12 Nov 2026 03:55,iii,1,0,0,180,180,120,0,0,0,iii,0,0,0,holds contrasts that qualify and were not in the table
+2026-11_trained_circuit_t07c,11 Nov 2026 17:24,12 Nov 2026 04:24,iii,1,0,0,32,32,0,0,0,0,iii,0,0,0,holds contrasts that qualify and were not in the table
+2026-11_trained_circuit_t07d,14 Nov 2026 14:04,15 Nov 2026 06:16,iii,4,0,0,224,82,34,142,0,0,iii,0,0,0,holds contrasts that qualify and were not in the table
+2026-11_two_repetition_finding_labels,20 Nov 2026 06:42,20 Nov 2026 07:33,ii,6,0,0,4824,4206,216,330,288,0,ii,0,0,0,added in stage 1
+2026-11_two_repetition_finding_labels_widegrid,20 Nov 2026 11:25,20 Nov 2026 15:26,vi,12,0,0,9018,8080,216,776,162,0,"vi, released and read in stage 3 (amendment 8)",0,0,0,"open run, read in stage 3"
+tools,11 Nov 2026 17:30,,v,0,0,0,0,0,0,0,0,0,v,0,0,0,scripts of the results tree

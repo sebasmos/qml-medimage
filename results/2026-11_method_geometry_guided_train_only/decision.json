@@ -1,0 +1,90 @@
+{
+  "experiment": "2026-11_method_geometry_guided_train_only",
+  "gap_id": "GAP-10h",
+  "paper_tags": [
+    "ABL-sel36",
+    "tab_methods"
+  ],
+  "post_hoc": true,
+  "units_completed": 100,
+  "kernels_evaluated": 3600,
+  "bsp_r1_b1_vs_baselines_max_abs_diff": 0.0,
+  "test_rows_outside_minus1_plus1_total": 132,
+  "max_abs_test_angle": 1.2136791944503784,
+  "primary_verdict_status": "SAME",
+  "folder_verdict_status": "CHANGED",
+  "ahead_of_classical_holm_to": 0,
+  "ahead_of_classical_holm_t": 0,
+  "ahead_of_classical_raw_to": 0,
+  "ahead_of_classical_raw_t": 0,
+  "cell_holm_180_same": 166,
+  "cell_holm_180_changed": 14,
+  "cell_raw_180_same": 163,
+  "cell_raw_180_changed": 17,
+  "mean_f1_over_10_cells_to": {
+    "rule_A": 0.5290540911816507,
+    "rule_B": 0.5308220690453141,
+    "rule_C": 0.5319426488216619,
+    "null_B": 0.5293720509472261,
+    "null_C": 0.4015226751533268,
+    "random_pick": 0.49926253654847663,
+    "oracle": 0.5646129131237337,
+    "qsvm_bal_beta1": 0.5333064642451226,
+    "linear_bal": 0.5317987210857454,
+    "rbf_cv_bal": 0.5365518843613786
+  },
+  "mean_f1_over_10_cells_t": {
+    "rule_A": 0.5300773685069872,
+    "rule_B": 0.5317729264319272,
+    "rule_C": 0.531584287107157,
+    "null_B": 0.5304075509817701,
+    "null_C": 0.3952588930387235,
+    "random_pick": 0.49954515310204906,
+    "oracle": 0.5642762232027854,
+    "qsvm_bal_beta1": 0.5320537747975421,
+    "linear_bal": 0.5345180801244289,
+    "rbf_cv_bal": 0.5373323527073502
+  },
+  "rules": {
+    "rule_A": {
+      "mean_f1_to": 0.5290540911816507,
+      "mean_f1_t": 0.5300773685069872,
+      "diff_mean_f1": -0.001023277325336469,
+      "wins_raw_30_to": 0,
+      "losses_raw_30_to": 3,
+      "wins_raw_30_t": 0,
+      "losses_raw_30_t": 1,
+      "ahead_vs_classical_holm_to": 0,
+      "verdict_to": "tie",
+      "verdict_t": "tie",
+      "status": "SAME"
+    },
+    "rule_B": {
+      "mean_f1_to": 0.5308220690453141,
+      "mean_f1_t": 0.5317729264319272,
+      "diff_mean_f1": -0.0009508573866130465,
+      "wins_raw_30_to": 0,
+      "losses_raw_30_to": 1,
+      "wins_raw_30_t": 0,
+      "losses_raw_30_t": 0,
+      "ahead_vs_classical_holm_to": 0,
+      "verdict_to": "tie",
+      "verdict_t": "tie",
+      "status": "SAME"
+    },
+    "rule_C": {
+      "mean_f1_to": 0.5319426488216619,
+      "mean_f1_t": 0.531584287107157,
+      "diff_mean_f1": 0.0003583617145048734,
+      "wins_raw_30_to": 0,
+      "losses_raw_30_to": 0,
+      "wins_raw_30_t": 0,
+      "losses_raw_30_t": 0,
+      "ahead_vs_classical_holm_to": 0,
+      "verdict_to": "tie",
+      "verdict_t": "tie",
+      "status": "SAME"
+    }
+  },
+  "clean_export_verdict": "REPRODUCED"
+}

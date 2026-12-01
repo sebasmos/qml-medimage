@@ -1,0 +1,8 @@
+round,family,family_wide_grid_run,units_and_arms
+r1,cooperlake (AVX-512 with BF16),cooperlake (AVX-512 with BF16),262
+r1,cooperlake (AVX-512 with BF16),haswell (AVX2),41
+r1,cooperlake (AVX-512 with BF16),not surveyed,40
+r1,haswell (AVX2),cooperlake (AVX-512 with BF16),118
+r1,haswell (AVX2),haswell (AVX2),39
+r1,not surveyed,cooperlake (AVX-512 with BF16),20
+r1,not surveyed,haswell (AVX2),80

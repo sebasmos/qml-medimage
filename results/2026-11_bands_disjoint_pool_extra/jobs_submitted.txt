@@ -1,0 +1,15 @@
+30496659 mit_quicktest extra_smoke.sbatch --smoke commit=85cdb8d2
+30497218 mit_quicktest extra_smoke.sbatch --smoke PYTHONFAULTHANDLER=1 commit=85cdb8d2
+30497511 mit_quicktest extra_smoke.sbatch --smoke threadpool1_fix
+30498967 mit_normal,mit_preemptable extra_array.sbatch --array=0-107 commit=7a740e2c
+30500569 mit_normal extra_array.sbatch --array=108-161 commit=7a740e2c
+30508690 mit_normal extra_array.sbatch --array=8,18 exclude_silent_node2020_node2515
+30515492 mit_normal,mit_preemptable extra_array.sbatch --array=69 exclude_silent_node2413
+30518098 mit_quicktest extra_unit.sbatch TASKS="96 97"
+30518099 mit_quicktest extra_unit.sbatch TASKS="98 99"
+30518100 mit_quicktest extra_unit.sbatch TASKS="100 101"
+30518101 mit_quicktest extra_unit.sbatch TASKS="102 103"
+30521846 mit_quicktest extra_unit.sbatch TASKS="28" exclude_silent_node2020
+30529884 mit_quicktest extra_unit.sbatch TASKS="111" moved_from_slow_node4701
+30531534 mit_quicktest extra_agg.sbatch --require-vit
+30532064 mit_quicktest extra_agg.sbatch --require-vit series_loc_fix

@@ -1,0 +1,348 @@
+{
+  "repo_id": "MITCriticalData/qml-mimic-cxr-embeddings",
+  "tested_hf_revision": "3b80fddbfb1f4a845b63987d09c435a56f58365e",
+  "tested_code_commit": "57971ed7618c9725e4e48c1c2a2dfcd01cb28655",
+  "setup_job_id": "30606344",
+  "setup_host": "node1608",
+  "aggregate_job_id": "30608478",
+  "aggregate_host": "node1620",
+  "pool_footprint_du": "14G\t/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test",
+  "pool_footprint_inodes": 35462,
+  "pool_df": "Filesystem                      Size  Used Avail Use% Mounted on\nhstor012-n2:/pool/005/sebasmos  1.0T  632G  393G  62% /orcd/pool/005/sebasmos",
+  "n_checks_total": 23,
+  "n_checks_pass": 23,
+  "n_checks_fail": 0,
+  "missing_checks": [],
+  "total_forbidden_cluster_path_hits_across_all_strace_logs": 0,
+  "strace_log_dir": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/strace",
+  "overall": "PASS_ALL",
+  "checks": [
+    {
+      "name": "00_setup_hf_links_and_manifest_md5",
+      "rc": 0,
+      "elapsed_s": 21.34,
+      "log_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/00_setup_hf_links_and_manifest_md5.log",
+      "strace_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/strace/00_setup_hf_links_and_manifest_md5.strace",
+      "hf_files_opened": 748,
+      "forbidden_hits_count": 0,
+      "forbidden_hits_sample": [],
+      "upstream_non_redistributable_reads": [],
+      "pass": true
+    },
+    {
+      "name": "01_rebuild_all_verify_only",
+      "rc": 0,
+      "elapsed_s": 104.38,
+      "log_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/01_rebuild_all_verify_only.log",
+      "strace_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/strace/01_rebuild_all_verify_only.strace",
+      "hf_files_opened": 744,
+      "forbidden_hits_count": 0,
+      "forbidden_hits_sample": [],
+      "upstream_non_redistributable_reads": [
+        "/orcd/pool/006/lceli_shared/data/ChestXray/Resplit_ExcludeSD_CheXpert_test_insurance.tfrecord",
+        "/orcd/pool/006/lceli_shared/data/mimic-cxr-labels/mimic-cxr-2.0.0-chexpert.csv.gz",
+        "/orcd/pool/006/lceli_shared/data/mimic-cxr-labels/mimic-cxr-2.0.0-metadata.csv.gz",
+        "/orcd/pool/006/lceli_shared/mimic-iv-clinical-dua/physionet.org/files/mimiciv/2.2/hosp/admissions.csv.gz",
+        "/orcd/pool/006/lceli_shared/mimic-iv-clinical-dua/physionet.org/files/mimiciv/3.1/hosp/admissions.csv.gz",
+        "/orcd/pool/006/lceli_shared/mimic-iv-clinical-dua/physionet.org/files/mimiciv/3.1/hosp/patients.csv.gz",
+        "/orcd/pool/006/lceli_shared/models/hf/hub/<model_cache>"
+      ],
+      "pass": true
+    },
+    {
+      "name": "02_smoke_2026-11_pool_coverage",
+      "rc": 0,
+      "elapsed_s": 12.13,
+      "log_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/02_smoke_2026-11_pool_coverage.log",
+      "strace_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/strace/02_smoke_2026-11_pool_coverage.strace",
+      "hf_files_opened": 2,
+      "forbidden_hits_count": 0,
+      "forbidden_hits_sample": [],
+      "upstream_non_redistributable_reads": [
+        "/orcd/pool/006/lceli_shared/data/mimic-cxr-labels/mimic-cxr-2.0.0-chexpert.csv.gz",
+        "/orcd/pool/006/lceli_shared/data/mimic-cxr-labels/mimic-cxr-2.0.0-metadata.csv.gz",
+        "/orcd/pool/006/lceli_shared/mimic-iv-clinical-dua/physionet.org/files/mimiciv/2.2/hosp/admissions.csv.gz",
+        "/orcd/pool/006/lceli_shared/mimic-iv-clinical-dua/physionet.org/files/mimiciv/3.1/hosp/admissions.csv.gz",
+        "/orcd/pool/006/lceli_shared/mimic-iv-clinical-dua/physionet.org/files/mimiciv/3.1/hosp/patients.csv.gz"
+      ],
+      "pass": true
+    },
+    {
+      "name": "03_smoke_2026-11_pool_provenance",
+      "rc": 0,
+      "elapsed_s": 325.85,
+      "log_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/03_smoke_2026-11_pool_provenance.log",
+      "strace_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/strace/03_smoke_2026-11_pool_provenance.strace",
+      "hf_files_opened": 3,
+      "forbidden_hits_count": 0,
+      "forbidden_hits_sample": [],
+      "upstream_non_redistributable_reads": [
+        "/orcd/pool/006/lceli_shared/data/mimic-cxr-images/files/mimic-cxr-jpg/2.0.0/files/<jpg>",
+        "/orcd/pool/006/lceli_shared/data/mimic-cxr-labels/mimic-cxr-2.0.0-metadata.csv.gz",
+        "/orcd/pool/006/lceli_shared/models/hf/hub/<model_cache>"
+      ],
+      "pass": true
+    },
+    {
+      "name": "04_smoke_2026-11_repro_20_original",
+      "rc": 0,
+      "elapsed_s": 169.26,
+      "log_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/04_smoke_2026-11_repro_20_original.log",
+      "strace_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/strace/04_smoke_2026-11_repro_20_original.strace",
+      "hf_files_opened": 298,
+      "forbidden_hits_count": 0,
+      "forbidden_hits_sample": [],
+      "upstream_non_redistributable_reads": [
+        "/orcd/pool/006/lceli_shared/data/mimic-cxr-labels/mimic-cxr-2.0.0-metadata.csv.gz"
+      ],
+      "pass": true
+    },
+    {
+      "name": "05_smoke_2026-11_bands_disjoint_pool",
+      "rc": 0,
+      "elapsed_s": 139.16,
+      "log_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/05_smoke_2026-11_bands_disjoint_pool.log",
+      "strace_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/strace/05_smoke_2026-11_bands_disjoint_pool.strace",
+      "hf_files_opened": 2,
+      "forbidden_hits_count": 0,
+      "forbidden_hits_sample": [],
+      "upstream_non_redistributable_reads": [
+        "/orcd/pool/006/lceli_shared/data/mimic-cxr-labels/mimic-cxr-2.0.0-metadata.csv.gz"
+      ],
+      "pass": true
+    },
+    {
+      "name": "06a_smoke_2026-11_bands_disjoint_pool_vit_extract",
+      "rc": 0,
+      "elapsed_s": 654.67,
+      "log_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/06a_smoke_2026-11_bands_disjoint_pool_vit_extract.log",
+      "strace_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/strace/06a_smoke_2026-11_bands_disjoint_pool_vit_extract.strace",
+      "hf_files_opened": 22,
+      "forbidden_hits_count": 0,
+      "forbidden_hits_sample": [],
+      "upstream_non_redistributable_reads": [
+        "/orcd/pool/006/lceli_shared/data/mimic-cxr-images/files/mimic-cxr-jpg/2.0.0/files/<jpg>",
+        "/orcd/pool/006/lceli_shared/data/mimic-cxr-labels/mimic-cxr-2.0.0-metadata.csv.gz",
+        "/orcd/pool/006/lceli_shared/models/hf/hub/<model_cache>"
+      ],
+      "pass": true
+    },
+    {
+      "name": "06b_smoke_2026-11_bands_disjoint_pool_vit_pool_rebuild",
+      "rc": 0,
+      "elapsed_s": 51.86,
+      "log_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/06b_smoke_2026-11_bands_disjoint_pool_vit_pool_rebuild.log",
+      "strace_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/strace/06b_smoke_2026-11_bands_disjoint_pool_vit_pool_rebuild.strace",
+      "hf_files_opened": 121,
+      "forbidden_hits_count": 0,
+      "forbidden_hits_sample": [],
+      "upstream_non_redistributable_reads": [
+        "/orcd/pool/006/lceli_shared/data/mimic-cxr-images/files/mimic-cxr-jpg/2.0.0/files/<jpg>",
+        "/orcd/pool/006/lceli_shared/data/mimic-cxr-labels/mimic-cxr-2.0.0-metadata.csv.gz",
+        "/orcd/pool/006/lceli_shared/models/hf/hub/<model_cache>"
+      ],
+      "pass": true
+    },
+    {
+      "name": "07_smoke_2026-11_bands_disjoint_pool_extra",
+      "rc": 0,
+      "elapsed_s": 281.89,
+      "log_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/07_smoke_2026-11_bands_disjoint_pool_extra.log",
+      "strace_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/strace/07_smoke_2026-11_bands_disjoint_pool_extra.strace",
+      "hf_files_opened": 3,
+      "forbidden_hits_count": 0,
+      "forbidden_hits_sample": [],
+      "upstream_non_redistributable_reads": [
+        "/orcd/pool/006/lceli_shared/data/mimic-cxr-labels/mimic-cxr-2.0.0-metadata.csv.gz"
+      ],
+      "pass": true
+    },
+    {
+      "name": "08a_smoke_2026-11_favourable_regime_disjoint_pool_g18",
+      "rc": 0,
+      "elapsed_s": 119.57,
+      "log_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/08a_smoke_2026-11_favourable_regime_disjoint_pool_g18.log",
+      "strace_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/strace/08a_smoke_2026-11_favourable_regime_disjoint_pool_g18.strace",
+      "hf_files_opened": 1,
+      "forbidden_hits_count": 0,
+      "forbidden_hits_sample": [],
+      "upstream_non_redistributable_reads": [],
+      "pass": true
+    },
+    {
+      "name": "08b_smoke_2026-11_favourable_regime_disjoint_pool_s20",
+      "rc": 0,
+      "elapsed_s": 445.14,
+      "log_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/08b_smoke_2026-11_favourable_regime_disjoint_pool_s20.log",
+      "strace_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/strace/08b_smoke_2026-11_favourable_regime_disjoint_pool_s20.strace",
+      "hf_files_opened": 1,
+      "forbidden_hits_count": 0,
+      "forbidden_hits_sample": [],
+      "upstream_non_redistributable_reads": [],
+      "pass": true
+    },
+    {
+      "name": "09_smoke_2026-11_favourable_regime_controls_ext",
+      "rc": 0,
+      "elapsed_s": 478.56,
+      "log_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/09_smoke_2026-11_favourable_regime_controls_ext.log",
+      "strace_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/strace/09_smoke_2026-11_favourable_regime_controls_ext.strace",
+      "hf_files_opened": 1,
+      "forbidden_hits_count": 0,
+      "forbidden_hits_sample": [],
+      "upstream_non_redistributable_reads": [],
+      "pass": true
+    },
+    {
+      "name": "10_smoke_2026-11_scale_disjoint_pool",
+      "rc": 0,
+      "elapsed_s": 178.82,
+      "log_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/10_smoke_2026-11_scale_disjoint_pool.log",
+      "strace_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/strace/10_smoke_2026-11_scale_disjoint_pool.strace",
+      "hf_files_opened": 3,
+      "forbidden_hits_count": 0,
+      "forbidden_hits_sample": [],
+      "upstream_non_redistributable_reads": [
+        "/orcd/pool/006/lceli_shared/data/mimic-cxr-labels/mimic-cxr-2.0.0-metadata.csv.gz"
+      ],
+      "pass": true
+    },
+    {
+      "name": "11_smoke_2026-11_finite_shot_disjoint_pool",
+      "rc": 0,
+      "elapsed_s": 13.38,
+      "log_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/11_smoke_2026-11_finite_shot_disjoint_pool.log",
+      "strace_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/strace/11_smoke_2026-11_finite_shot_disjoint_pool.strace",
+      "hf_files_opened": 1,
+      "forbidden_hits_count": 0,
+      "forbidden_hits_sample": [],
+      "upstream_non_redistributable_reads": [],
+      "pass": true
+    },
+    {
+      "name": "12_smoke_2026-11_finite_shot_large_q_train_only",
+      "rc": 0,
+      "elapsed_s": 16.85,
+      "log_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/12_smoke_2026-11_finite_shot_large_q_train_only.log",
+      "strace_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/strace/12_smoke_2026-11_finite_shot_large_q_train_only.strace",
+      "hf_files_opened": 1,
+      "forbidden_hits_count": 0,
+      "forbidden_hits_sample": [],
+      "upstream_non_redistributable_reads": [],
+      "pass": true
+    },
+    {
+      "name": "13_smoke_2026-11_finite_shot_large_q_disjoint_pool",
+      "rc": 0,
+      "elapsed_s": 15.77,
+      "log_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/13_smoke_2026-11_finite_shot_large_q_disjoint_pool.log",
+      "strace_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/strace/13_smoke_2026-11_finite_shot_large_q_disjoint_pool.strace",
+      "hf_files_opened": 1,
+      "forbidden_hits_count": 0,
+      "forbidden_hits_sample": [],
+      "upstream_non_redistributable_reads": [],
+      "pass": true
+    },
+    {
+      "name": "14_smoke_2026-11_larger_n_disjoint_cpu",
+      "rc": 0,
+      "elapsed_s": 165.03,
+      "log_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/14_smoke_2026-11_larger_n_disjoint_cpu.log",
+      "strace_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/strace/14_smoke_2026-11_larger_n_disjoint_cpu.strace",
+      "hf_files_opened": 4,
+      "forbidden_hits_count": 0,
+      "forbidden_hits_sample": [],
+      "upstream_non_redistributable_reads": [
+        "/orcd/pool/006/lceli_shared/data/mimic-cxr-labels/mimic-cxr-2.0.0-metadata.csv.gz"
+      ],
+      "pass": true
+    },
+    {
+      "name": "15_smoke_2026-11_interpretability_disjoint_pool",
+      "rc": 0,
+      "elapsed_s": 184.17,
+      "log_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/15_smoke_2026-11_interpretability_disjoint_pool.log",
+      "strace_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/strace/15_smoke_2026-11_interpretability_disjoint_pool.strace",
+      "hf_files_opened": 4,
+      "forbidden_hits_count": 0,
+      "forbidden_hits_sample": [],
+      "upstream_non_redistributable_reads": [
+        "/orcd/pool/006/lceli_shared/data/mimic-cxr-labels/mimic-cxr-2.0.0-metadata.csv.gz",
+        "/orcd/pool/006/lceli_shared/mimic-iv-clinical-dua/physionet.org/files/mimiciv/3.1/hosp/admissions.csv.gz",
+        "/orcd/pool/006/lceli_shared/mimic-iv-clinical-dua/physionet.org/files/mimiciv/3.1/hosp/patients.csv.gz"
+      ],
+      "pass": true
+    },
+    {
+      "name": "16a_smoke_2026-11_elixr_coreset_repro_extract",
+      "rc": 0,
+      "elapsed_s": 114.63,
+      "log_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/16a_smoke_2026-11_elixr_coreset_repro_extract.log",
+      "strace_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/strace/16a_smoke_2026-11_elixr_coreset_repro_extract.strace",
+      "hf_files_opened": 1,
+      "forbidden_hits_count": 0,
+      "forbidden_hits_sample": [],
+      "upstream_non_redistributable_reads": [
+        "/orcd/pool/006/lceli_shared/data/mimic-cxr-images/files/mimic-cxr-jpg/2.0.0/files/<jpg>",
+        "/orcd/pool/006/lceli_shared/models/hf/hub/<model_cache>"
+      ],
+      "pass": true
+    },
+    {
+      "name": "16b_smoke_2026-11_elixr_coreset_repro_deepcore",
+      "rc": 0,
+      "elapsed_s": 7.17,
+      "log_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/16b_smoke_2026-11_elixr_coreset_repro_deepcore.log",
+      "strace_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/strace/16b_smoke_2026-11_elixr_coreset_repro_deepcore.strace",
+      "hf_files_opened": 0,
+      "forbidden_hits_count": 0,
+      "forbidden_hits_sample": [],
+      "upstream_non_redistributable_reads": [],
+      "pass": true
+    },
+    {
+      "name": "17a_smoke_2026-11_repro_determinism_check_export",
+      "rc": 0,
+      "elapsed_s": 12.41,
+      "log_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/17a_smoke_2026-11_repro_determinism_check_export.log",
+      "strace_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/strace/17a_smoke_2026-11_repro_determinism_check_export.strace",
+      "hf_files_opened": 0,
+      "forbidden_hits_count": 0,
+      "forbidden_hits_sample": [],
+      "upstream_non_redistributable_reads": [],
+      "pass": true
+    },
+    {
+      "name": "17b_smoke_2026-11_repro_determinism_check_unit",
+      "rc": 0,
+      "elapsed_s": 52.08,
+      "log_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/17b_smoke_2026-11_repro_determinism_check_unit.log",
+      "strace_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/strace/17b_smoke_2026-11_repro_determinism_check_unit.strace",
+      "hf_files_opened": 1,
+      "forbidden_hits_count": 0,
+      "forbidden_hits_sample": [],
+      "upstream_non_redistributable_reads": [],
+      "pass": true
+    },
+    {
+      "name": "18_smoke_new_hf_folders_schema",
+      "rc": 0,
+      "elapsed_s": 4.83,
+      "log_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/18_smoke_new_hf_folders_schema.log",
+      "strace_file": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/hf_step4_pool_test/proof_logs/strace/18_smoke_new_hf_folders_schema.strace",
+      "hf_files_opened": 12,
+      "forbidden_hits_count": 0,
+      "forbidden_hits_sample": [],
+      "upstream_non_redistributable_reads": [],
+      "pass": true
+    }
+  ],
+  "slurm_jobs": {
+    "download": "30605593 (node1614)",
+    "setup_and_00_01": "30606344 (node1608)",
+    "smoke_shards_0_4": "30606346_[0-4] (node1615)",
+    "smoke_shard_5": "30606348 (node1621)",
+    "finish_and_aggregate": "30607738, 30608478 (node1620)"
+  },
+  "pool_test_dir_cleaned_up": true
+}

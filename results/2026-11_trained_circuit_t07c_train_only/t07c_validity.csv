@@ -1,0 +1,3 @@
+check,mean_abs_auc_diff,max_abs_auc_diff,entries,valid
+parts_m22b TO reference completeness and split match,0.0,0.0,240,True
+descriptive TO untrained vs transductive parts_t07b (informational only),0.0004082037928778434,0.00678771423723068,70,True

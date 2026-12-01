@@ -1,0 +1,5 @@
+smoke_ext=30841004
+prod_ext=30841144
+retry_ext5=30843314 (excluded node1920)
+clean_export_ext_part1=30845038 (2 units on node3112, cancelled during path-scoped switch)
+clean_export_ext=30845147 (69 remaining units on node2503) commit=09a0a170 excluded_prod_nodes=node1339,node1610,node1630,node1805,node1912,node1917,node1920,node1926,node2010,node2013,node2109,node2302,node2319

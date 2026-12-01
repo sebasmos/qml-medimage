@@ -1,0 +1,32 @@
+% data: data/ba_family.csv <- results/2026-11_bands_auc/family_level.csv (commit 568eccb346, md5 ed8df3dcd7c80d34997a176b0e57ea8b)
+% data: data/tq_family.csv <- results/2026-11_bands_tuned_quantum/family_level.csv (commit 805a7e65a1, md5 c988f4905edd96faf64972d866090570)
+% data: data/tq_hold_family.csv <- results/2026-11_bands_tuned_quantum/holdout_family_level.csv (commit 03774f3510, md5 ac180af293007208a178d665f2861b03)
+\begin{table}[!tb]
+\centering\footnotesize
+\caption{The matched comparison on the insurance label: quantum kernel SVM minus each comparator, family mean with its 90\% two-level interval, by test F$_1$ on both seed sets. Bands A to C: quantum SVM not tuned; last block: tuned like its comparators.}
+\label{tab:main_bands}
+\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.18}
+\fit{\begin{tabular}{l>{\raggedright\arraybackslash}p{0.23\linewidth}cc}
+\toprule
+ & & \multicolumn{2}{c}{\textbf{Test F$_1$}: QSVM/comparator (\%): difference (points) {[}90\% interval{]}} \\
+\cmidrule(lr){3-4}
+ & \textbf{Quantum SVM minus} & Seeds 0 to 9 & Seeds 10 to 19 \\
+\midrule
+Band A & unweighted linear SVM\,$\star$ & \pcn{0.230}{23.0}/\pcn{0.050}{5.0}: \scell{+\pcn{0.180}{18.0} [+\pcn{0.156}{15.6}, +\pcn{0.202}{20.2}]\upmark} & \pcn{0.206}{20.6}/\pcn{0.041}{4.1}: \scell{+\pcn{0.165}{16.5} [+\pcn{0.140}{14.0}, +\pcn{0.187}{18.7}]\upmark} \\
+ & unweighted RBF SVM\,$\dagger$ & \pcn{0.230}{23.0}/\pcn{0.275}{27.5}: \slcell{$-$\pcn{0.044}{4.4} [$-$\pcn{0.053}{5.3}, $-$\pcn{0.035}{3.5}]\downmark} & \pcn{0.206}{20.6}/\pcn{0.247}{24.7}: \slcell{$-$\pcn{0.041}{4.1} [$-$\pcn{0.051}{5.1}, $-$\pcn{0.032}{3.2}]\downmark} \\
+\midrule
+Band B & class-weighted linear SVM\,$\star$ & \pcn{0.522}{52.2}/\pcn{0.526}{52.6}: \tcell{$-$\pcn{0.004}{0.4} [$-$\pcn{0.011}{1.1}, +\pcn{0.003}{0.3}]} & \pcn{0.532}{53.2}/\pcn{0.536}{53.6}: \tcell{$-$\pcn{0.004}{0.4} [$-$\pcn{0.011}{1.1}, +\pcn{0.003}{0.3}]} \\
+ & class-weighted RBF SVM\,$\star$ & \pcn{0.522}{52.2}/\pcn{0.522}{52.2}: \tcell{+\pcn{0.001}{0.1} [$-$\pcn{0.003}{0.3}, +\pcn{0.004}{0.4}]} & \pcn{0.532}{53.2}/\pcn{0.530}{53.0}: \tcell{+\pcn{0.002}{0.2} [$-$\pcn{0.002}{0.2}, +\pcn{0.005}{0.5}]} \\
+ & tuned RBF SVM\,$\star$ & \pcn{0.522}{52.2}/\pcn{0.528}{52.8}: \tcell{$-$\pcn{0.006}{0.6} [$-$\pcn{0.011}{1.1}, $-$\pcn{0.001}{0.1}]} & \pcn{0.532}{53.2}/\pcn{0.535}{53.5}: \tcell{$-$\pcn{0.003}{0.3} [$-$\pcn{0.007}{0.7}, +\pcn{0.001}{0.1}]} \\
+\midrule
+Band C & best tuned classical, reduced features & \pcn{0.532}{53.2}/\pcn{0.533}{53.3}: \tcell{\pcn{0.000}{0.0} [$-$\pcn{0.008}{0.8}, +\pcn{0.007}{0.7}]} & \pcn{0.541}{54.1}/\pcn{0.541}{54.1}: \tcell{$-$\pcn{0.001}{0.1} [$-$\pcn{0.007}{0.7}, +\pcn{0.006}{0.6}]} \\
+ & best of ten tuned classical\,$\star$ & \pcn{0.532}{53.2}/\pcn{0.573}{57.3}: \slcell{$-$\pcn{0.040}{4.0} [$-$\pcn{0.058}{5.8}, $-$\pcn{0.023}{2.3}]\downmark} & \pcn{0.541}{54.1}/\pcn{0.577}{57.7}: \slcell{$-$\pcn{0.036}{3.6} [$-$\pcn{0.053}{5.3}, $-$\pcn{0.020}{2.0}]\downmark} \\
+\midrule
+\multirow{4}{16mm}{\raggedright Tuned quantum SVM} & untuned quantum SVM ($C=1$, $\beta=1$)\,$\star$ & \pcn{0.524}{52.4}/\pcn{0.522}{52.2}: \tcell{+\pcn{0.002}{0.2} [$-$\pcn{0.003}{0.3}, +\pcn{0.008}{0.8}]} & \pcn{0.535}{53.5}/\pcn{0.532}{53.2}: \tcell{+\pcn{0.003}{0.3} [$-$\pcn{0.003}{0.3}, +\pcn{0.008}{0.8}]} \\
+ & tuned RBF SVM\,$\star$ & \pcn{0.524}{52.4}/\pcn{0.528}{52.8}: \slcell{$-$\pcn{0.004}{0.4} [$-$\pcn{0.007}{0.7}, $-$\pcn{0.002}{0.2}]\downmark} & \pcn{0.535}{53.5}/\pcn{0.535}{53.5}: \tcell{\pcn{0.000}{0.0} [$-$\pcn{0.004}{0.4}, +\pcn{0.003}{0.3}]} \\
+ & best tuned classical, reduced features & \pcn{0.524}{52.4}/\pcn{0.526}{52.6}: \tcell{$-$\pcn{0.002}{0.2} [$-$\pcn{0.005}{0.5}, \pcn{0.000}{0.0}]} & \pcn{0.535}{53.5}/\pcn{0.535}{53.5}: \tcell{\pcn{0.000}{0.0} [$-$\pcn{0.004}{0.4}, +\pcn{0.004}{0.4}]} \\
+ & best of ten tuned classical\,$\star$ & \pcn{0.524}{52.4}/\pcn{0.563}{56.3}: \slcell{$-$\pcn{0.039}{3.9} [$-$\pcn{0.054}{5.4}, $-$\pcn{0.025}{2.5}]\downmark} & \pcn{0.535}{53.5}/\pcn{0.565}{56.5}: \slcell{$-$\pcn{0.031}{3.1} [$-$\pcn{0.044}{4.4}, $-$\pcn{0.018}{1.8}]\downmark} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Family mean over encoders, qubit counts and ten seeds, with its 90\% two-level interval over seeds and test patients. Green and \upmark: quantum kernel ahead (Holm-adjusted $p<0.05$, interval excluding zero); red and \downmark: behind; no shading: no difference detected, which is not a claim of equivalence. $\star$ pre-specified headline family; $\dagger$ descriptive contrast. Band A: no class weights; all other rows: class weights on both sides. Bands A, B and the last block average over 33 cells (three encoders, 11 qubit counts); Band C averages over 12 cells (MedSigLIP and RAD-DINO at $q \in \{4, 8, 16\}$). Proportions in percent; differences in percentage points.}
+\end{table}

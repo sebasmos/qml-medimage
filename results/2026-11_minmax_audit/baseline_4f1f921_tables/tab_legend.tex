@@ -1,0 +1,26 @@
+% src: definitions only (no data); sign-flip statistics from qml_exact.stats.paired_summary in the result folders cited in the other tables
+\begin{table}[!htbp]
+\centering\small
+\caption{Legend: colour code, significance test and the three comparison bands.}
+\label{tab:legend}
+\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{cl}
+\toprule
+\textbf{Colour} & \textbf{Meaning} \\
+\midrule
+\scell{\phantom{00}} & QSVM above the classical comparator, $p<0.05$ (exact sign-flip test) \\
+\wcell{\phantom{00}} & QSVM above the comparator, not significant \\
+\tcell{\phantom{00}} & Tie (identical F1 in every seed) \\
+\lcell{\phantom{00}} & QSVM below the comparator, not significant \\
+\slcell{\phantom{00}} & QSVM below the comparator, $p<0.05$ (also: training F1 = 0.000, different extraction) \\
+\bcell{\phantom{00}} & Largest gain in the table \\
+\cellcolor{concgold}\phantom{00} & Concentrated kernel regime (scale tables) \\
+-- & Not run, or not defined for this cell \\
+\midrule
+\textbf{Test} & \multicolumn{1}{p{0.78\linewidth}}{Test F1 of the minority class (Private insurance), 10 seeds (0 to 9); per-cell difference tested with the exact paired sign-flip test on the 10 seed differences (two-sided, $2^{10}$ sign patterns), no multiplicity correction unless stated; W/T/L counts seeds above, equal, below.} \\
+\textbf{Band A} & \multicolumn{1}{p{0.78\linewidth}}{Untuned, the unmatched design: unweighted SVMs, $C=1$, same PCA-$q$ features; QSVM against the unweighted linear SVM.} \\
+\textbf{Band B} & \multicolumn{1}{p{0.78\linewidth}}{Class-weighted: the same features and the same balanced class weights on both sides; QSVM ($\beta=1$ and $\beta=\frac14$) against balanced linear, balanced RBF and CV-tuned RBF SVMs.} \\
+\textbf{Band C} & \multicolumn{1}{p{0.78\linewidth}}{Best tuned classical model: logistic regression, RBF SVM, random forest, gradient boosting and MLP, each tuned by 5-fold CV on the training split; best chosen by CV F1, never on test.} \\
+\bottomrule
+\end{tabular}
+\end{table}

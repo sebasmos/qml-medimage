@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper."
+title: "Validating Quantum Kernels on Medical Foundation Model Embeddings"
+type: software
+license: MIT
+repository-code: "https://github.com/sebasmos/qml-medimage"
+url: "https://sebasmos.github.io/qml-medimage/"
+authors:
+  - {family-names: "Cajas Ordóñez", given-names: "Sebastián", orcid: "https://orcid.org/0000-0003-0579-6178"}
+  - {family-names: "Ocampo Osorio", given-names: "Felipe", orcid: "https://orcid.org/0000-0002-5250-4636"}
+  - {family-names: "Koh", given-names: "Dax Enshan", orcid: "https://orcid.org/0000-0002-8968-591X"}
+  - {family-names: "Al Attrach", given-names: "Rafi", orcid: "https://orcid.org/0009-0005-0479-7437"}
+  - {family-names: "Marzullo", given-names: "Aldo", orcid: "https://orcid.org/0000-0002-9651-7156"}
+  - {family-names: "Guerra-Adames", given-names: "Ariel", orcid: "https://orcid.org/0000-0002-7881-8246"}
+  - {family-names: "Andrade", given-names: "J. Alejandro", orcid: "https://orcid.org/0000-0003-1406-3064"}
+  - {family-names: "Goh", given-names: "Siong Thye", orcid: "https://orcid.org/0000-0001-7563-0961"}
+  - {family-names: "Chen", given-names: "Chi-Yu", orcid: "https://orcid.org/0009-0004-7481-0185"}
+  - {family-names: "Gorijavolu", given-names: "Rahul", orcid: "https://orcid.org/0000-0002-4386-957X"}
+  - {family-names: "Yang", given-names: "Xue", orcid: "https://orcid.org/0009-0006-8132-2686"}
+  - {family-names: "Hebdon", given-names: "Noah Dane", orcid: "https://orcid.org/0000-0002-2855-0798"}
+  - {family-names: "Celi", given-names: "Leo Anthony", orcid: "https://orcid.org/0000-0001-6712-6626"}
+preferred-citation:
+  type: generic
+  title: "Validating Quantum Kernels on Medical Foundation Model Embeddings"
+  year: 2026
+  identifiers:
+    - {type: other, value: "arXiv:2604.24597", description: "arXiv preprint"}
+  url: "https://arxiv.org/abs/2604.24597"
+  authors:
+    - {family-names: "Cajas Ordóñez", given-names: "Sebastián"}
+    - {family-names: "Ocampo Osorio", given-names: "Felipe"}
+    - {family-names: "Koh", given-names: "Dax Enshan"}
+    - {family-names: "Al Attrach", given-names: "Rafi"}
+    - {family-names: "Marzullo", given-names: "Aldo"}
+    - {family-names: "Guerra-Adames", given-names: "Ariel"}
+    - {family-names: "Andrade", given-names: "J. Alejandro"}
+    - {family-names: "Goh", given-names: "Siong Thye"}
+    - {family-names: "Chen", given-names: "Chi-Yu"}
+    - {family-names: "Gorijavolu", given-names: "Rahul"}
+    - {family-names: "Yang", given-names: "Xue"}
+    - {family-names: "Hebdon", given-names: "Noah Dane"}
+    - {family-names: "Celi", given-names: "Leo Anthony"}

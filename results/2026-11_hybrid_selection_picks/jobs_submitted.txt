@@ -1,0 +1,11 @@
+Jobs submitted for results/2026-11_hybrid_selection_picks
+
+The picks and weights are read from the stored part files of the source run (RUNBOOK.md, section 2): no job was needed for them.
+
+One job, on the coordinator's instruction (RUNBOOK.md, amendment 2, point 2):
+
+29943912  QHP_refit  mit_quicktest  4 CPUs, no GPU  node1615  submitted and run 21 Nov 2026 08:08 EST  elapsed 00:00:44 (176 CPU seconds)  COMPLETED, exit 0:0
+  command: sbatch qhp_refit.sbatch
+  what: the unit RAD-DINO, insurance, q 4, seed 3 refitted with the stored run_b.py, unchanged; output in work/qhp_picks/refit/
+
+No job was cancelled.

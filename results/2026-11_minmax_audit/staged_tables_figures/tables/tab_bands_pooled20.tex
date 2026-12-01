@@ -1,0 +1,31 @@
+% data: data/xo_pooled20_counts.csv <- results/2026-11_minmax_audit/paper_data_to/xo_pooled20_counts.csv (commit c4dcda9585, md5 914c4e9b837da3365a2754de59e2494a)
+% data: data/xo_pooled20_family.csv <- results/2026-11_minmax_audit/paper_data_to/xo_pooled20_family.csv (commit c4dcda9585, md5 13d4944a9ce0887126f2de67923cabff)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{The three comparison bands on all twenty seeds together (a secondary analysis; the two arms of ten seeds are the ones set in the protocol): family-level difference in test F$_1$, interval, Holm-adjusted $p$ value and cells ahead and behind (raw / adjusted).}
+\label{tab:bands_pooled20}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{llrrcrcc}
+\toprule
+\textbf{Band} & \textbf{Comparator} & Cells & Difference & 90\% interval & Holm $p$ & Cells ahead & Cells behind \\
+\midrule
+Band A & unweighted linear SVM$^{\star}$ & 33 & \scell{\rev{+\pcn{0.173}{17.3}}} & \rev{[+\pcn{0.154}{15.4}, +\pcn{0.189}{18.9}]} & $<$0.001 & 24 / 23 & 0 / 0 \\
+\midrule
+Band B & class-weighted linear SVM$^{\star}$ & 33 & \tcell{$-$\pcn{0.004}{0.4}} & [$-$\pcn{0.009}{0.9}, +\pcn{0.001}{0.1}] & \rev{0.214} & 0 / 0 & \rev{6 / 0} \\
+ & class-weighted RBF SVM$^{\star}$ & 33 & \tcell{+\pcn{0.001}{0.1}} & \rev{[$-$\pcn{0.002}{0.2}, +\pcn{0.003}{0.3}]} & \rev{1.000} & 1 / 0 & 0 / 0 \\
+ & tuned RBF SVM$^{\star}$ & 33 & \slcell{\rev{$-$\pcn{0.005}{0.5}}} & \rev{[$-$\pcn{0.009}{0.9}, $-$\pcn{0.001}{0.1}]} & \rev{0.006} & 0 / 0 & \rev{8 / 0} \\
+ & class-weighted linear SVM, QSVM at $\beta=\frac14$ & 33 & \tcell{\pcn{0.000}{0.0}} & [$-$\pcn{0.003}{0.3}, +\pcn{0.002}{0.2}] & \rev{1.000} & 0 / 0 & \rev{3 / 0} \\
+ & class-weighted RBF SVM, QSVM at $\beta=\frac14$ & 33 & \tcell{+\pcn{0.004}{0.4}} & \rev{[$-$\pcn{0.001}{0.1}, +\pcn{0.009}{0.9}]} & \rev{0.008} & \rev{6 / 1} & 0 / 0 \\
+ & tuned RBF SVM, QSVM at $\beta=\frac14$ & 33 & \tcell{$-$\pcn{0.001}{0.1}} & \rev{[$-$\pcn{0.005}{0.5}, +\pcn{0.002}{0.2}]} & \rev{0.762} & 0 / 0 & \rev{0 / 0} \\
+\midrule
+Band C & best tuned classical, reduced features & 12 & \tcell{\pcn{0.000}{0.0}} & [$-$\pcn{0.005}{0.5}, +\pcn{0.004}{0.4}] & 0.831 & 1 / 0 & 0 / 0 \\
+ & best tuned classical, full embedding & 12 & \slcell{$-$\pcn{0.040}{4.0}} & [$-$\pcn{0.052}{5.2}, $-$\pcn{0.027}{2.7}] & $<$0.001 & 0 / 0 & 10 / 10 \\
+ & best tuned classical, both feature sets$^{\star}$ & 12 & \slcell{$-$\pcn{0.038}{3.8}} & [$-$\pcn{0.051}{5.1}, $-$\pcn{0.026}{2.6}] & $<$0.001 & 0 / 0 & 9 / 9 \\
+\midrule
+Band C, bound & best classical picked on the test set, reduced features & 12 & \slcell{$-$\pcn{0.017}{1.7}} & [$-$\pcn{0.022}{2.2}, $-$\pcn{0.011}{1.1}] & $<$0.001 & 0 / 0 & 10 / 9 \\
+ & best classical picked on the test set, full embedding & 12 & \slcell{$-$\pcn{0.048}{4.8}} & [$-$\pcn{0.060}{6.0}, $-$\pcn{0.035}{3.5}] & $<$0.001 & 0 / 0 & 12 / 12 \\
+ & best classical picked on the test set, both feature sets & 12 & \slcell{$-$\pcn{0.050}{5.0}} & [$-$\pcn{0.062}{6.2}, $-$\pcn{0.039}{3.9}] & $<$0.001 & 0 / 0 & 12 / 12 \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Difference: test F$_1$ of the positive class, quantum kernel SVM minus comparator, mean over the cells (encoder and number of qubits) and seeds; interval: 90\% two-level bootstrap (seeds and test rows grouped by patient); Holm $p$: sign-flip test on the seed means, Holm-adjusted within the band. Cells ahead and behind: number of cells with a two-sided sign-flip $p<0.05$ before the correction, and after the Holm correction over the cells of the family. $^{\star}$ headline family of the band, pre-specified. The rows marked as picked on the test set give the classical side an advantage it cannot have in practice and are a bound, not a comparison. Green: quantum kernel ahead at family level, red: behind, no shading: no difference detected. Proportions in percent; differences in percentage points.}
+\end{table}

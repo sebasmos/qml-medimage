@@ -1,0 +1,23 @@
+{
+  "experiment": "2026-11_finite_shot_large_q_disjoint_pool",
+  "status": "post_hoc",
+  "n_units": 180,
+  "T1_4096_shots": {
+    "cells": 10,
+    "within_boot90": 10,
+    "within_t90": 10,
+    "cells_outside_boot90": []
+  },
+  "T2_S_tol_psd_same_boot90_vs_10seed_to": 7,
+  "T3_parity_psd": {
+    "ahead_total": 0,
+    "behind_by_level": {
+      "exact": 4,
+      "psd_64": 10,
+      "psd_256": 10,
+      "psd_1024": 10,
+      "psd_4096": 9,
+      "psd_16384": 8
+    }
+  }
+}

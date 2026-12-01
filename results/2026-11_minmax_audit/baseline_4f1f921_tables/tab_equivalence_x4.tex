@@ -1,0 +1,27 @@
+% data: data/x4_paper_rows.csv <- results/2026-11_method_equivalence/x4/paper_rows_x4.csv (commit 298f0b4a5f, md5 dd3ab1eb9e79329a4c87f0de8a0135d0)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{How tight are the ties, at four margins: mean paired difference (quantum kernel SVM minus classical model), its 90\% interval, the smallest margin that contains the interval (bound), whether the comparison is a tie at each margin, and the number of single cells that are tied at \pct{0.02}{2} after the Holm correction.}
+\label{tab:equivalence_x4}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{>{\raggedright\arraybackslash}p{0.3\linewidth}rrcrccccc}
+\toprule
+ & & & & & \multicolumn{3}{c}{\textbf{Tie at margin}} & & \\
+\cmidrule(lr){6-8}
+\textbf{Comparison} & Cells & Mean diff. & 90\% interval & Bound & 0.01 & 0.02 & 0.03 & \shortstack{Within 0.05\\(post hoc)} & \shortstack{Cells tied\\at 0.02} \\
+\midrule
+Band B: QSVM against class-weighted RBF & 33 & +\pcn{0.0007}{0.07} & [$-$\pcn{0.0013}{0.13}, +\pcn{0.0025}{0.25}] & \pcn{0.0025}{0.25} & \tcell{yes} & \tcell{yes} & \tcell{yes} & yes & 8 of 33 \\
+Band B: QSVM against class-weighted linear & 33 & $-$\pcn{0.0035}{0.35} & [$-$\pcn{0.0073}{0.73}, +\pcn{0.0004}{0.04}] & \pcn{0.0073}{0.73} & \lcell{no} & \tcell{yes} & \tcell{yes} & yes & 2 of 33 \\
+Band B: QSVM against tuned RBF & 33 & $-$\pcn{0.0056}{0.56} & [$-$\pcn{0.0087}{0.87}, $-$\pcn{0.0027}{0.27}] & \pcn{0.0087}{0.87} & \lcell{no} & \tcell{yes} & \tcell{yes} & yes & 0 of 33 \\
+Best tuned classical model on the same reduced features & 6 & $-$\pcn{0.0021}{0.21} & [$-$\pcn{0.0088}{0.88}, +\pcn{0.0046}{0.46}] & \pcn{0.0088}{0.88} & \lcell{no} & \tcell{yes} & \tcell{yes} & yes & 1 of 6 \\
+Ten public datasets: QSVM against class-balanced RBF & 16 & $-$\pcn{0.0013}{0.13} & [$-$\pcn{0.0061}{0.61}, +\pcn{0.0036}{0.36}] & \pcn{0.0061}{0.61} & \lcell{no} & \tcell{yes} & \tcell{yes} & yes & 8 of 16 \\
+MNIST and Fashion-MNIST: QSVM (tuned C) against tuned RBF, unweighted & 48 & $-$\pcn{0.0012}{0.12} & [$-$\pcn{0.0020}{0.20}, $-$\pcn{0.0004}{0.04}] & \pcn{0.0020}{0.20} & \tcell{yes} & \tcell{yes} & \tcell{yes} & yes & 46 of 48 \\
+MNIST and Fashion-MNIST: QSVM (tuned C) against tuned RBF, class-weighted & 48 & $-$\pcn{0.0014}{0.14} & [$-$\pcn{0.0021}{0.21}, $-$\pcn{0.0006}{0.06}] & \pcn{0.0021}{0.21} & \tcell{yes} & \tcell{yes} & \tcell{yes} & yes & 45 of 48 \\
+Ten public datasets: QSVM against class-balanced linear & 16 & +\pcn{0.0184}{1.84} & [+\pcn{0.0065}{0.65}, +\pcn{0.0319}{3.19}] & \pcn{0.0319}{3.19} & \lcell{no} & \lcell{no} & \lcell{no} & yes & 2 of 16 \\
+Second chest set: QSVM against class-weighted linear & 16 & $-$\pcn{0.0130}{1.30} & [$-$\pcn{0.0281}{2.81}, +\pcn{0.0020}{0.20}] & \pcn{0.0281}{2.81} & \lcell{no} & \lcell{no} & \lcell{no} & yes & 0 of 16 \\
+Band A: QSVM against unweighted linear & 33 & +\pcn{0.1802}{18.02} & [+\pcn{0.1443}{14.43}, +\pcn{0.2152}{21.52}] & \pcn{0.2152}{21.52} & \lcell{no} & \lcell{no} & \lcell{no} & no & 4 of 33 \\
+QSVM against random forest (reduced features) & 6 & +\pcn{0.0319}{3.19} & [+\pcn{0.0200}{2.00}, +\pcn{0.0431}{4.31}] & \pcn{0.0431}{4.31} & \lcell{no} & \lcell{no} & \lcell{no} & yes & 0 of 6 \\
+\bottomrule
+\end{tabular}}
+\tablelegend{A tie at a margin needs the 90\% interval inside the margin and a seed-clustered equivalence test (two one-sided tests) below 0.05 after the Holm correction over the 11 rows. The margins \pcn{0.01}{1}, \pcn{0.02}{2} and \pts{0.03}{3} were set in the protocol; the widest margin (last column) was added afterwards and is shown for reference, without colour. Rows tied at the margins set in the protocol: 3 at \pct{0.01}{1}, 7 at \pct{0.02}{2}, 7 at 0.03. Further rows within \pts{0.05}{5} (post hoc): 3; they are not ties, and two of them are leads of the quantum kernel (class-balanced linear SVM on the public datasets, random forest; see the sign of the mean difference). No shading: tie; red: not a tie at that margin. Proportions in percent; differences in percentage points.}
+\end{table}

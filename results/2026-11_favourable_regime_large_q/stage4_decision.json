@@ -1,0 +1,56 @@
+{
+ "sizes_with_all_eight_units": [
+  16,
+  20,
+  24,
+  28,
+  32
+ ],
+ "clause1": {
+  "16": {
+   "medsiglip-448-v2": 0,
+   "rad-dino": 0
+  },
+  "20": {
+   "medsiglip-448-v2": 0,
+   "rad-dino": 0
+  },
+  "24": {
+   "medsiglip-448-v2": 0,
+   "rad-dino": 0
+  },
+  "28": {
+   "medsiglip-448-v2": 0,
+   "rad-dino": 0
+  },
+  "32": {
+   "medsiglip-448-v2": 0,
+   "rad-dino": 0
+  }
+ },
+ "clause2": {
+  "20": {
+   "medsiglip-448-v2": 0,
+   "rad-dino": 0
+  },
+  "24": {
+   "medsiglip-448-v2": 0,
+   "rad-dino": 0
+  },
+  "28": {
+   "medsiglip-448-v2": 0,
+   "rad-dino": 0
+  },
+  "32": {
+   "medsiglip-448-v2": 0,
+   "rad-dino": 0
+  }
+ },
+ "escalate": [],
+ "screen_complete_16_20_24": true,
+ "cpu_hours_per_unit_measured": 73.83933472222222,
+ "cpu_hours_of_the_units_finished": 2953.573388888889,
+ "further_units_per_escalated_size": 32,
+ "cpu_hours_of_the_escalation_estimate": 0.0,
+ "note": "Screen on four seeds per encoder: descriptive, no paired test can be read (smallest two-sided p 0.125). The headline outcome of this folder is the one by the rule fixed in advance (decision.json); an escalation is started only after the coordinator has answered."
+}

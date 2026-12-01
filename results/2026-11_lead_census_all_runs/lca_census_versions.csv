@@ -1,0 +1,97 @@
+scope,version,contrasts,families,contrasts_with_p,ahead_on_mean,behind_on_mean,equal_on_mean,no_mean_stored,ahead_raw_p_lt_0_05,behind_raw_p_lt_0_05,ahead_after_holm,behind_after_holm,ahead_after_holm_and_stored_holm,interval_above_0_no_p,interval_below_0_no_p
+"stored rows (11 Nov 2026), stored expression for the one-sided p (as stored)",V1 all stored contrasts,10049,422,9857,5123,4819,75,32,2658,2127,462,351,430,40,20
+"stored rows (11 Nov 2026), stored expression for the one-sided p (as stored)",V2 without the mis-scaled kernel arms and the mixed-weight contrasts,9653,402,9461,4941,4605,75,32,2483,1940,419,308,387,40,20
+"stored rows (11 Nov 2026), stored expression for the one-sided p (as stored)",V3 additionally without the experiments on the earlier embedding files,9548,397,9356,4891,4550,75,32,2482,1938,419,308,387,40,20
+"stored rows (11 Nov 2026), stored expression for the one-sided p (as stored)",V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,9608,402,9416,4922,4579,75,32,2483,1939,419,308,387,40,20
+"stored rows (11 Nov 2026), exact relation for the one-sided p",V1 all stored contrasts,10049,422,9857,5123,4819,75,32,2658,2129,462,353,430,40,20
+"stored rows (11 Nov 2026), exact relation for the one-sided p",V2 without the mis-scaled kernel arms and the mixed-weight contrasts,9653,402,9461,4941,4605,75,32,2483,1942,419,310,387,40,20
+"stored rows (11 Nov 2026), exact relation for the one-sided p",V3 additionally without the experiments on the earlier embedding files,9548,397,9356,4891,4550,75,32,2482,1940,419,310,387,40,20
+"stored rows (11 Nov 2026), exact relation for the one-sided p",V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,9608,402,9416,4922,4579,75,32,2483,1941,419,310,387,40,20
+count 1: stored rows and every new row,V1 all stored contrasts,89288,3821,85262,40953,48168,135,32,19833,21711,3891,7052,3702,570,1284
+count 1: stored rows and every new row,V2 without the mis-scaled kernel arms and the mixed-weight contrasts,86647,3663,82890,39909,46571,135,32,18888,20493,3607,6797,3419,515,1095
+count 1: stored rows and every new row,V3 additionally without the experiments on the earlier embedding files,86338,3649,82587,39837,46334,135,32,18884,20380,3607,6797,3419,515,1095
+count 1: stored rows and every new row,V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,86530,3660,82779,39884,46479,135,32,18888,20459,3607,6863,3419,515,1095
+count 2: stored rows and first readings of new cells,V1 all stored contrasts,31824,1770,29211,15514,16196,82,32,8157,6996,710,2092,658,450,1030
+count 2: stored rows and first readings of new cells,V2 without the mis-scaled kernel arms and the mixed-weight contrasts,30871,1711,28527,15218,15539,82,32,7939,6621,624,2006,572,395,841
+count 2: stored rows and first readings of new cells,V3 additionally without the experiments on the earlier embedding files,30628,1697,28290,15162,15352,82,32,7938,6520,624,2006,572,395,841
+count 2: stored rows and first readings of new cells,V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,30754,1705,28416,15193,15447,82,32,7939,6587,624,2072,572,395,841
+"new rows alone, every reading",V1 all stored contrasts,79239,3399,75405,35830,43349,60,0,17175,19582,3429,6699,3272,530,1264
+"new rows alone, every reading",V2 without the mis-scaled kernel arms and the mixed-weight contrasts,76994,3261,73429,34968,41966,60,0,16405,18551,3188,6487,3032,475,1075
+"new rows alone, every reading",V3 additionally without the experiments on the earlier embedding files,76790,3252,73231,34946,41784,60,0,16402,18440,3188,6487,3032,475,1075
+"new rows alone, every reading",V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,76922,3258,73363,34962,41900,60,0,16405,18518,3188,6553,3032,475,1075
+"new rows alone, first readings",V1 all stored contrasts,21775,1348,19354,10391,11377,7,0,5499,4867,248,1739,228,410,1010
+"new rows alone, first readings",V2 without the mis-scaled kernel arms and the mixed-weight contrasts,21218,1309,19066,10277,10934,7,0,5456,4679,205,1696,185,355,821
+"new rows alone, first readings",V3 additionally without the experiments on the earlier embedding files,21080,1300,18934,10271,10802,7,0,5456,4580,205,1696,185,355,821
+"new rows alone, first readings",V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,21146,1303,19000,10271,10868,7,0,5456,4646,205,1762,185,355,821
+count 1 without the readers whose quantum side is not a plain kernel SVM,V1 all stored contrasts,89217,3803,85230,40933,48117,135,32,19833,21710,3891,7052,3702,561,1258
+count 1 without the readers whose quantum side is not a plain kernel SVM,V2 without the mis-scaled kernel arms and the mixed-weight contrasts,86582,3646,82858,39889,46526,135,32,18888,20492,3607,6797,3419,506,1075
+count 1 without the readers whose quantum side is not a plain kernel SVM,V3 additionally without the experiments on the earlier embedding files,86273,3632,82555,39817,46289,135,32,18884,20379,3607,6797,3419,506,1075
+count 1 without the readers whose quantum side is not a plain kernel SVM,V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,86465,3643,82747,39864,46434,135,32,18888,20458,3607,6863,3419,506,1075
+count 2 without the readers whose quantum side is not a plain kernel SVM,V1 all stored contrasts,31753,1752,29179,15494,16145,82,32,8157,6995,710,2092,658,441,1004
+count 2 without the readers whose quantum side is not a plain kernel SVM,V2 without the mis-scaled kernel arms and the mixed-weight contrasts,30806,1694,28495,15198,15494,82,32,7939,6620,624,2006,572,386,821
+count 2 without the readers whose quantum side is not a plain kernel SVM,V3 additionally without the experiments on the earlier embedding files,30563,1680,28258,15142,15307,82,32,7938,6519,624,2006,572,386,821
+count 2 without the readers whose quantum side is not a plain kernel SVM,V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,30689,1688,28384,15173,15402,82,32,7939,6586,624,2072,572,386,821
+count 1 without the arms that have no two-qubit gate (new rows),V1 all stored contrasts,89264,3817,85238,40940,48157,135,32,19832,21711,3890,7052,3701,570,1284
+count 1 without the arms that have no two-qubit gate (new rows),V2 without the mis-scaled kernel arms and the mixed-weight contrasts,86623,3659,82866,39896,46560,135,32,18887,20493,3606,6797,3418,515,1095
+count 1 without the arms that have no two-qubit gate (new rows),V3 additionally without the experiments on the earlier embedding files,86314,3645,82563,39824,46323,135,32,18883,20380,3606,6797,3418,515,1095
+count 1 without the arms that have no two-qubit gate (new rows),V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,86506,3656,82755,39871,46468,135,32,18887,20459,3606,6863,3418,515,1095
+count 2 without the arms that have no two-qubit gate (new rows),V1 all stored contrasts,31800,1766,29187,15501,16185,82,32,8156,6996,709,2092,657,450,1030
+count 2 without the arms that have no two-qubit gate (new rows),V2 without the mis-scaled kernel arms and the mixed-weight contrasts,30847,1707,28503,15205,15528,82,32,7938,6621,623,2006,571,395,841
+count 2 without the arms that have no two-qubit gate (new rows),V3 additionally without the experiments on the earlier embedding files,30604,1693,28266,15149,15341,82,32,7937,6520,623,2006,571,395,841
+count 2 without the arms that have no two-qubit gate (new rows),V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,30730,1701,28392,15180,15436,82,32,7938,6587,623,2072,571,395,841
+count 1 without the flagged readers and the arms without a two-qubit gate,V1 all stored contrasts,89193,3799,85206,40920,48106,135,32,19832,21710,3890,7052,3701,561,1258
+count 1 without the flagged readers and the arms without a two-qubit gate,V2 without the mis-scaled kernel arms and the mixed-weight contrasts,86558,3642,82834,39876,46515,135,32,18887,20492,3606,6797,3418,506,1075
+count 1 without the flagged readers and the arms without a two-qubit gate,V3 additionally without the experiments on the earlier embedding files,86249,3628,82531,39804,46278,135,32,18883,20379,3606,6797,3418,506,1075
+count 1 without the flagged readers and the arms without a two-qubit gate,V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,86441,3639,82723,39851,46423,135,32,18887,20458,3606,6863,3418,506,1075
+count 2 without the flagged readers and the arms without a two-qubit gate,V1 all stored contrasts,31729,1748,29155,15481,16134,82,32,8156,6995,709,2092,657,441,1004
+count 2 without the flagged readers and the arms without a two-qubit gate,V2 without the mis-scaled kernel arms and the mixed-weight contrasts,30782,1690,28471,15185,15483,82,32,7938,6620,623,2006,571,386,821
+count 2 without the flagged readers and the arms without a two-qubit gate,V3 additionally without the experiments on the earlier embedding files,30539,1676,28234,15129,15296,82,32,7937,6519,623,2006,571,386,821
+count 2 without the flagged readers and the arms without a two-qubit gate,V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,30665,1684,28360,15160,15391,82,32,7938,6586,623,2072,571,386,821
+count 1 without the rows whose selection picked a classical member in some fits,V1 all stored contrasts,88360,3722,84491,40523,47670,135,32,19761,21662,3875,7033,3686,557,1281
+count 1 without the rows whose selection picked a classical member in some fits,V2 without the mis-scaled kernel arms and the mixed-weight contrasts,85719,3564,82119,39479,46073,135,32,18816,20444,3591,6778,3403,502,1092
+count 1 without the rows whose selection picked a classical member in some fits,V3 additionally without the experiments on the earlier embedding files,85410,3550,81816,39407,45836,135,32,18812,20331,3591,6778,3403,502,1092
+count 1 without the rows whose selection picked a classical member in some fits,V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,85602,3561,82008,39454,45981,135,32,18816,20410,3591,6844,3403,502,1092
+count 2 without the rows whose selection picked a classical member in some fits,V1 all stored contrasts,31037,1682,28494,15147,15776,82,32,8089,6950,694,2074,642,440,1029
+count 2 without the rows whose selection picked a classical member in some fits,V2 without the mis-scaled kernel arms and the mixed-weight contrasts,30084,1623,27810,14851,15119,82,32,7871,6575,608,1988,556,385,840
+count 2 without the rows whose selection picked a classical member in some fits,V3 additionally without the experiments on the earlier embedding files,29841,1609,27573,14795,14932,82,32,7870,6474,608,1988,556,385,840
+count 2 without the rows whose selection picked a classical member in some fits,V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,29967,1617,27699,14826,15027,82,32,7871,6541,608,2054,556,385,840
+count 1 without the rows of weighting arms with no quantum member with a stored weight in some fits,V1 all stored contrasts,89064,3808,85060,40822,48075,135,32,19796,21692,3875,7044,3699,566,1284
+count 1 without the rows of weighting arms with no quantum member with a stored weight in some fits,V2 without the mis-scaled kernel arms and the mixed-weight contrasts,86423,3650,82688,39778,46478,135,32,18851,20474,3591,6789,3416,511,1095
+count 1 without the rows of weighting arms with no quantum member with a stored weight in some fits,V3 additionally without the experiments on the earlier embedding files,86114,3636,82385,39706,46241,135,32,18847,20361,3591,6789,3416,511,1095
+count 1 without the rows of weighting arms with no quantum member with a stored weight in some fits,V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,86306,3647,82577,39753,46386,135,32,18851,20440,3591,6855,3416,511,1095
+count 2 without the rows of weighting arms with no quantum member with a stored weight in some fits,V1 all stored contrasts,31619,1757,29024,15399,16106,82,32,8126,6977,696,2084,655,447,1030
+count 2 without the rows of weighting arms with no quantum member with a stored weight in some fits,V2 without the mis-scaled kernel arms and the mixed-weight contrasts,30666,1698,28340,15103,15449,82,32,7908,6602,610,1998,569,392,841
+count 2 without the rows of weighting arms with no quantum member with a stored weight in some fits,V3 additionally without the experiments on the earlier embedding files,30423,1684,28103,15047,15262,82,32,7907,6501,610,1998,569,392,841
+count 2 without the rows of weighting arms with no quantum member with a stored weight in some fits,V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,30549,1692,28229,15078,15357,82,32,7908,6568,610,2064,569,392,841
+count 1 without the rows of selecting or weighting arms whose pick or weight is not stored,V1 all stored contrasts,89256,3817,85230,40943,48146,135,32,19833,21710,3891,7052,3702,570,1284
+count 1 without the rows of selecting or weighting arms whose pick or weight is not stored,V2 without the mis-scaled kernel arms and the mixed-weight contrasts,86615,3659,82858,39899,46549,135,32,18888,20492,3607,6797,3419,515,1095
+count 1 without the rows of selecting or weighting arms whose pick or weight is not stored,V3 additionally without the experiments on the earlier embedding files,86306,3645,82555,39827,46312,135,32,18884,20379,3607,6797,3419,515,1095
+count 1 without the rows of selecting or weighting arms whose pick or weight is not stored,V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,86498,3656,82747,39874,46457,135,32,18888,20458,3607,6863,3419,515,1095
+count 2 without the rows of selecting or weighting arms whose pick or weight is not stored,V1 all stored contrasts,31792,1766,29179,15504,16174,82,32,8157,6995,710,2092,658,450,1030
+count 2 without the rows of selecting or weighting arms whose pick or weight is not stored,V2 without the mis-scaled kernel arms and the mixed-weight contrasts,30839,1707,28495,15208,15517,82,32,7939,6620,624,2006,572,395,841
+count 2 without the rows of selecting or weighting arms whose pick or weight is not stored,V3 additionally without the experiments on the earlier embedding files,30596,1693,28258,15152,15330,82,32,7938,6519,624,2006,572,395,841
+count 2 without the rows of selecting or weighting arms whose pick or weight is not stored,V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,30722,1701,28384,15183,15425,82,32,7939,6586,624,2072,572,395,841
+count 1 without every flagged selection row,V1 all stored contrasts,88104,3705,84257,40382,47555,135,32,19724,21642,3859,7025,3683,553,1281
+count 1 without every flagged selection row,V2 without the mis-scaled kernel arms and the mixed-weight contrasts,85463,3547,81885,39338,45958,135,32,18779,20424,3575,6770,3400,498,1092
+count 1 without every flagged selection row,V3 additionally without the experiments on the earlier embedding files,85154,3533,81582,39266,45721,135,32,18775,20311,3575,6770,3400,498,1092
+count 1 without every flagged selection row,V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,85346,3544,81774,39313,45866,135,32,18779,20390,3575,6836,3400,498,1092
+count 2 without every flagged selection row,V1 all stored contrasts,30800,1665,28275,15022,15664,82,32,8058,6930,680,2066,639,437,1029
+count 2 without every flagged selection row,V2 without the mis-scaled kernel arms and the mixed-weight contrasts,29847,1606,27591,14726,15007,82,32,7840,6555,594,1980,553,382,840
+count 2 without every flagged selection row,V3 additionally without the experiments on the earlier embedding files,29604,1592,27354,14670,14820,82,32,7839,6454,594,1980,553,382,840
+count 2 without every flagged selection row,V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,29730,1600,27480,14701,14915,82,32,7840,6521,594,2046,553,382,840
+"pairings stored as means only, every pairing",V1 all stored contrasts,69735,5649,0,27768,41510,457,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V2 without the mis-scaled kernel arms and the mixed-weight contrasts,46800,4432,0,20041,26309,450,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V3 additionally without the experiments on the earlier embedding files,42407,4237,0,17450,24509,448,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,44947,4431,0,18885,25612,450,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V1 all stored contrasts,39166,4081,0,16269,22462,435,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V2 without the mis-scaled kernel arms and the mixed-weight contrasts,28547,3402,0,12190,15929,428,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V3 additionally without the experiments on the earlier embedding files,24400,3215,0,9707,14267,426,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,26738,3389,0,11052,15258,428,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing, without every flagged selection row",V1 all stored contrasts,67428,5273,0,26536,40453,439,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing, without every flagged selection row",V2 without the mis-scaled kernel arms and the mixed-weight contrasts,44675,4078,0,18984,25259,432,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing, without every flagged selection row",V3 additionally without the experiments on the earlier embedding files,40282,3883,0,16393,23459,430,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing, without every flagged selection row",V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,42822,4077,0,17828,24562,432,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing, without the flagged readers and the arms without a two-qubit gate",V1 all stored contrasts,67346,5320,0,27267,39625,454,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing, without the flagged readers and the arms without a two-qubit gate",V2 without the mis-scaled kernel arms and the mixed-weight contrasts,44937,4155,0,19605,24885,447,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing, without the flagged readers and the arms without a two-qubit gate",V3 additionally without the experiments on the earlier embedding files,40544,3960,0,17014,23085,445,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing, without the flagged readers and the arms without a two-qubit gate",V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,43084,4154,0,18449,24188,447,0,0,0,0,0,0,0,0

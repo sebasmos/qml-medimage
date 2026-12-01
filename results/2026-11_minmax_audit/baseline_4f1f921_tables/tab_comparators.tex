@@ -1,0 +1,26 @@
+% data: data/cmp_arm_means.csv <- results/2026-11_favourable_regime_comparators/arm_means.csv (commit cfdc2cf2ed, md5 d2ecb5dc0f96b53c888cea4d13f74a88)
+% data: data/cmp_contrasts.csv <- results/2026-11_favourable_regime_comparators/contrasts.csv (commit f71c2b0db6, md5 4799ba4eceaac3c7bc8f93aec090baa4)
+% data: data/cmp_decision.json <- results/2026-11_favourable_regime_comparators/decision.json (commit f71c2b0db6, md5 116462a92a6fa4c1c5efe181be75abfa)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{Labels engineered from the kernel geometry (not a clinical task), post hoc control of the lead of the two-repetition feature map: kernel ridge classifiers solved in closed form and a retuned multilayer perceptron and gradient boosting, beside the original quantum kernel SVM and tuned RBF SVM.}
+\label{tab:comparators}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{llrrrrrrrrr}
+\toprule
+ & & \multicolumn{2}{c}{\textbf{Quantum kernel}} & \multicolumn{5}{c}{\textbf{Classical models}} & \multicolumn{2}{c}{\textbf{Lead over the best classical model}} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-9}\cmidrule(lr){10-11}
+Seeds & \textbf{Encoder} & SVM & \shortstack{Kernel\\ridge} & \shortstack{RBF\\SVM} & \shortstack{RBF kernel\\ridge} & Perceptron & Boosting & \shortstack{Best\\classical} & \shortstack{Quantum SVM\\(adjusted $p$)} & \shortstack{Quantum kernel ridge\\(adjusted $p$; unadjusted $p$)} \\
+\midrule
+0 to 9 & MedSigLIP v2 & \pcn{0.9720}{97.20} & \pcn{0.9466}{94.66} & \pcn{0.9289}{92.89} & \pcn{0.9171}{91.71} & \pcn{0.9442}{94.42} & \pcn{0.9064}{90.64} & \pcn{0.9448}{94.48} & \scell{+0.0272 (0.023)} & \tcell{+0.0018 (1.000; 0.229)} \\
+ & RAD-DINO & \pcn{0.9747}{97.47} & \pcn{0.9542}{95.42} & \pcn{0.9530}{95.30} & \pcn{0.9350}{93.50} & \pcn{0.9567}{95.67} & \pcn{0.9173}{91.73} & \pcn{0.9589}{95.89} & \scell{+0.0158 (0.023)} & \tcell{$-$0.0047 (1.000; 0.256)} \\
+\midrule
+10 to 19 & MedSigLIP v2 & \pcn{0.9726}{97.26} & \pcn{0.9543}{95.43} & \pcn{0.9402}{94.02} & \pcn{0.9283}{92.83} & \pcn{0.9525}{95.25} & \pcn{0.9093}{90.93} & \pcn{0.9534}{95.34} & \scell{+0.0192 (0.023)} & \tcell{+0.0009 (1.000; 0.773)} \\
+ & RAD-DINO & \pcn{0.9752}{97.52} & \pcn{0.9539}{95.39} & \pcn{0.9536}{95.36} & \pcn{0.9351}{93.51} & \pcn{0.9620}{96.20} & \pcn{0.9146}{91.46} & \pcn{0.9635}{96.35} & \scell{+0.0117 (0.023)} & \tcell{$-$0.0096 (0.117; 0.010)} \\
+\midrule
+0 to 19 & MedSigLIP v2 & \pcn{0.9723}{97.23} & \pcn{0.9504}{95.04} & \pcn{0.9346}{93.46} & \pcn{0.9227}{92.27} & \pcn{0.9483}{94.83} & \pcn{0.9079}{90.79} & \pcn{0.9491}{94.91} & \scell{+0.0232 ($<$0.001)} & \tcell{+0.0013 (1.000; 0.416)} \\
+ & RAD-DINO & \pcn{0.9750}{97.50} & \pcn{0.9540}{95.40} & \pcn{0.9533}{95.33} & \pcn{0.9351}{93.51} & \pcn{0.9593}{95.93} & \pcn{0.9160}{91.60} & \pcn{0.9612}{96.12} & \scell{+0.0138 ($<$0.001)} & \tcell{$-$0.0072 (0.106; 0.009)} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Test accuracy, mean over 4, 6, 8, 11 and 16 qubits and the seeds of the row (200 units in all). Kernel ridge: a classifier solved in closed form, without an iterative solver, on the quantum kernel (13 ridge values) and on the RBF kernel (156 grid points: the same ridge values and twelve bandwidths). Perceptron and boosting: retuned on 96 and 72 grid points on the reduced features and on the full embedding; the feature set with the higher cross-validated accuracy is shown. Quantum SVM and RBF SVM: the original models of the second rerun with $C$ up to $10^{8}$. Best classical: the candidate with the highest cross-validated accuracy among the ten saved candidates and the five new ones. Lead: quantum model minus best classical model, paired over seeds, exact sign-flip test. Adjusted $p$: twelve times $p$, the largest value that the Holm correction over the twelve feature maps of the original run can give. Green: ahead after the adjustment; no shading: no difference detected after the adjustment, with the unadjusted $p$ printed beside the adjusted one. Proportions in percent; differences in percentage points.}
+\end{table}

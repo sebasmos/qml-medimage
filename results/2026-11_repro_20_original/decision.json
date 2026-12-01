@@ -1,0 +1,40 @@
+{
+  "experiment": "2026-11_repro_20_original",
+  "status": "COMPLETED",
+  "total_ledger_rows": 121,
+  "reproduced_equal_20subset_rows": 100,
+  "not_equal_20subset_rows": 0,
+  "not_applicable_non_20subset_rows": 21,
+  "arm1_band_c_10candidates_refit": {
+    "full_embedding_5candidates_max_abs_diff_f1": 0.0,
+    "pca_5candidates_max_abs_change_mean_f1": 0.000379,
+    "wpool_train_only_f1_s0_9_refit10_base": -0.038853,
+    "wpool_train_only_f1_s10_19_refit10_base": -0.030788,
+    "wpool_train_only_f1_s0_9_refit10_wide": -0.03836,
+    "wpool_train_only_f1_s10_19_refit10_wide": -0.039867,
+    "wpool_stored_s0_9": -0.038907,
+    "wpool_stored_s10_19": -0.030785
+  },
+  "forensic_audit_1_30oct_copies": {
+    "script": "scripts/patch_insurance_labels.py",
+    "commit": "6d147bbff53828cd286efe03ac55e0a1da9404c5",
+    "commit_date": "2026-04-02 08:16:12 -0400",
+    "execution_mtime_range": "2026-10-30T17:21:39 to 2026-10-30T17:22:47 -0400",
+    "vit_b32_files_patched": 114,
+    "vit_b32_files_with_dropped_rows": 46,
+    "vit_b32_total_rows_dropped": 56,
+    "medsiglip_v1_files_patched": 57,
+    "medsiglip_v1_files_with_dropped_rows": 23,
+    "medsiglip_v1_total_rows_dropped": 28,
+    "direct_replay_match_rate": "171/171 (100.0%)"
+  },
+  "forensic_audit_2_chexpert_echo_paths": {
+    "total_paths_inventoried": 20,
+    "all_exist_on_disk": false
+  },
+  "type5_regeneration_check": {
+    "patient_coverage_in_orig_meta_49212_pct": 100.0,
+    "dicom_overlap_with_orig_meta_49212_pct": 57.13,
+    "upstream_drive_csvs_present_on_orcd": false
+  }
+}

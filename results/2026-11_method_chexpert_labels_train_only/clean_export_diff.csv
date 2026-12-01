@@ -1,0 +1,442 @@
+stage,model,q,label,seed,classifier,prod_node_prod,prod_node_clean,test_f1_prod,test_f1_clean,abs_diff_f1
+core,medsiglip-448-v2,16,Atelectasis,0,qsvm_bal,node2004,node1317,0.4912280701754385,0.4912280701754385,0.0
+core,medsiglip-448-v2,16,Atelectasis,0,svm_linear_bal,node2004,node1317,0.4375,0.4375,0.0
+core,medsiglip-448-v2,16,Atelectasis,0,svm_rbf_bal,node2004,node1317,0.4695652173913043,0.4695652173913043,0.0
+core,medsiglip-448-v2,16,Atelectasis,0,qsvm_bal_b0.25,node2004,node1317,0.4461538461538462,0.4461538461538462,0.0
+core,medsiglip-448-v2,16,Atelectasis,0,svm_rbf_cv,node2004,node1317,0.4695652173913043,0.4695652173913043,0.0
+core,medsiglip-448-v2,16,Cardiomegaly,0,qsvm_bal,node2004,node1317,0.5043478260869565,0.5043478260869565,0.0
+core,medsiglip-448-v2,16,Cardiomegaly,0,svm_linear_bal,node2004,node1317,0.496,0.496,0.0
+core,medsiglip-448-v2,16,Cardiomegaly,0,svm_rbf_bal,node2004,node1317,0.4915254237288136,0.4915254237288136,0.0
+core,medsiglip-448-v2,16,Cardiomegaly,0,qsvm_bal_b0.25,node2004,node1317,0.484375,0.484375,0.0
+core,medsiglip-448-v2,16,Cardiomegaly,0,svm_rbf_cv,node2004,node1317,0.4915254237288136,0.4915254237288136,0.0
+core,medsiglip-448-v2,16,Lung Opacity,0,qsvm_bal,node2004,node1317,0.464,0.464,0.0
+core,medsiglip-448-v2,16,Lung Opacity,0,svm_linear_bal,node2004,node1317,0.4592592592592592,0.4592592592592592,0.0
+core,medsiglip-448-v2,16,Lung Opacity,0,svm_rbf_bal,node2004,node1317,0.4461538461538462,0.4461538461538462,0.0
+core,medsiglip-448-v2,16,Lung Opacity,0,qsvm_bal_b0.25,node2004,node1317,0.4817518248175182,0.4817518248175182,0.0
+core,medsiglip-448-v2,16,Lung Opacity,0,svm_rbf_cv,node2004,node1317,0.4626865671641791,0.4626865671641791,0.0
+core,medsiglip-448-v2,16,No Finding,0,qsvm_bal,node2004,node1317,0.746268656716418,0.746268656716418,0.0
+core,medsiglip-448-v2,16,No Finding,0,svm_linear_bal,node2004,node1317,0.751219512195122,0.751219512195122,0.0
+core,medsiglip-448-v2,16,No Finding,0,svm_rbf_bal,node2004,node1317,0.746268656716418,0.746268656716418,0.0
+core,medsiglip-448-v2,16,No Finding,0,qsvm_bal_b0.25,node2004,node1317,0.7389162561576355,0.7389162561576355,0.0
+core,medsiglip-448-v2,16,No Finding,0,svm_rbf_cv,node2004,node1317,0.7389162561576355,0.7389162561576355,0.0
+core,medsiglip-448-v2,16,Pleural Effusion,0,qsvm_bal,node2004,node1317,0.7216494845360825,0.7216494845360825,0.0
+core,medsiglip-448-v2,16,Pleural Effusion,0,svm_linear_bal,node2004,node1317,0.6355140186915887,0.6355140186915887,0.0
+core,medsiglip-448-v2,16,Pleural Effusion,0,svm_rbf_bal,node2004,node1317,0.6862745098039216,0.6862745098039216,0.0
+core,medsiglip-448-v2,16,Pleural Effusion,0,qsvm_bal_b0.25,node2004,node1317,0.6355140186915887,0.6355140186915887,0.0
+core,medsiglip-448-v2,16,Pleural Effusion,0,svm_rbf_cv,node2004,node1317,0.6808510638297872,0.6808510638297872,0.0
+core,medsiglip-448-v2,16,Support Devices,0,qsvm_bal,node2004,node1317,0.7727272727272727,0.7727272727272727,0.0
+core,medsiglip-448-v2,16,Support Devices,0,svm_linear_bal,node2004,node1317,0.74,0.74,0.0
+core,medsiglip-448-v2,16,Support Devices,0,svm_rbf_bal,node2004,node1317,0.7391304347826086,0.7391304347826086,0.0
+core,medsiglip-448-v2,16,Support Devices,0,qsvm_bal_b0.25,node2004,node1317,0.7346938775510204,0.7346938775510204,0.0
+core,medsiglip-448-v2,16,Support Devices,0,svm_rbf_cv,node2004,node1317,0.7346938775510204,0.7346938775510204,0.0
+core,medsiglip-448-v2,4,Atelectasis,0,qsvm_bal,node1345,node3112,0.417910447761194,0.417910447761194,0.0
+core,medsiglip-448-v2,4,Atelectasis,0,svm_linear_bal,node1345,node3112,0.417910447761194,0.417910447761194,0.0
+core,medsiglip-448-v2,4,Atelectasis,0,svm_rbf_bal,node1345,node3112,0.4274809160305343,0.4274809160305343,0.0
+core,medsiglip-448-v2,4,Atelectasis,0,qsvm_bal_b0.25,node1345,node3112,0.4148148148148148,0.4148148148148148,0.0
+core,medsiglip-448-v2,4,Atelectasis,0,svm_rbf_cv,node1345,node3112,0.4117647058823529,0.4117647058823529,0.0
+core,medsiglip-448-v2,4,Cardiomegaly,0,qsvm_bal,node1414,node3112,0.4460431654676259,0.4460431654676259,0.0
+core,medsiglip-448-v2,4,Cardiomegaly,0,svm_linear_bal,node1414,node3112,0.4328358208955223,0.4328358208955223,0.0
+core,medsiglip-448-v2,4,Cardiomegaly,0,svm_rbf_bal,node1414,node3112,0.4615384615384615,0.4615384615384615,0.0
+core,medsiglip-448-v2,4,Cardiomegaly,0,qsvm_bal_b0.25,node1414,node3112,0.437956204379562,0.437956204379562,0.0
+core,medsiglip-448-v2,4,Cardiomegaly,0,svm_rbf_cv,node1414,node3112,0.4615384615384615,0.4615384615384615,0.0
+core,medsiglip-448-v2,4,Lung Opacity,0,qsvm_bal,node1345,node3112,0.4503311258278146,0.4503311258278146,0.0
+core,medsiglip-448-v2,4,Lung Opacity,0,svm_linear_bal,node1345,node3112,0.4429530201342282,0.4429530201342282,0.0
+core,medsiglip-448-v2,4,Lung Opacity,0,svm_rbf_bal,node1345,node3112,0.4533333333333333,0.4533333333333333,0.0
+core,medsiglip-448-v2,4,Lung Opacity,0,qsvm_bal_b0.25,node1345,node3112,0.4370860927152318,0.4370860927152318,0.0
+core,medsiglip-448-v2,4,Lung Opacity,0,svm_rbf_cv,node1345,node3112,0.44,0.44,0.0
+core,medsiglip-448-v2,4,No Finding,0,qsvm_bal,node1414,node3112,0.7236180904522613,0.7236180904522613,0.0
+core,medsiglip-448-v2,4,No Finding,0,svm_linear_bal,node1414,node3112,0.7236180904522613,0.7236180904522613,0.0
+core,medsiglip-448-v2,4,No Finding,0,svm_rbf_bal,node1414,node3112,0.7373737373737373,0.7373737373737373,0.0
+core,medsiglip-448-v2,4,No Finding,0,qsvm_bal_b0.25,node1414,node3112,0.7272727272727273,0.7272727272727273,0.0
+core,medsiglip-448-v2,4,No Finding,0,svm_rbf_cv,node1414,node3112,0.7254901960784313,0.729064039408867,0.0035738433304356443
+core,medsiglip-448-v2,4,Pleural Effusion,0,qsvm_bal,node1345,node3112,0.5076923076923077,0.5076923076923077,0.0
+core,medsiglip-448-v2,4,Pleural Effusion,0,svm_linear_bal,node1345,node3112,0.5384615384615384,0.5384615384615384,0.0
+core,medsiglip-448-v2,4,Pleural Effusion,0,svm_rbf_bal,node1345,node3112,0.5112781954887218,0.5112781954887218,0.0
+core,medsiglip-448-v2,4,Pleural Effusion,0,qsvm_bal_b0.25,node1345,node3112,0.5384615384615384,0.5384615384615384,0.0
+core,medsiglip-448-v2,4,Pleural Effusion,0,svm_rbf_cv,node1345,node3112,0.5354330708661418,0.5354330708661418,0.0
+core,medsiglip-448-v2,4,Support Devices,0,qsvm_bal,node1414,node3112,0.6666666666666666,0.6666666666666666,0.0
+core,medsiglip-448-v2,4,Support Devices,0,svm_linear_bal,node1414,node3112,0.6122448979591837,0.6122448979591837,0.0
+core,medsiglip-448-v2,4,Support Devices,0,svm_rbf_bal,node1414,node3112,0.6736842105263158,0.6736842105263158,0.0
+core,medsiglip-448-v2,4,Support Devices,0,qsvm_bal_b0.25,node1414,node3112,0.6391752577319587,0.6458333333333334,0.006658075601374658
+core,medsiglip-448-v2,4,Support Devices,0,svm_rbf_cv,node1414,node3112,0.6382978723404256,0.6382978723404256,0.0
+core,medsiglip-448-v2,8,Atelectasis,0,qsvm_bal,node1908,node1315,0.4696969696969697,0.4696969696969697,0.0
+core,medsiglip-448-v2,8,Atelectasis,0,svm_linear_bal,node1908,node1315,0.4427480916030534,0.4427480916030534,0.0
+core,medsiglip-448-v2,8,Atelectasis,0,svm_rbf_bal,node1908,node1315,0.46875,0.46875,0.0
+core,medsiglip-448-v2,8,Atelectasis,0,qsvm_bal_b0.25,node1908,node1315,0.4444444444444444,0.4444444444444444,0.0
+core,medsiglip-448-v2,8,Atelectasis,0,svm_rbf_cv,node1908,node1315,0.46875,0.46875,0.0
+core,medsiglip-448-v2,8,Cardiomegaly,0,qsvm_bal,node2002,node1315,0.4724409448818897,0.4724409448818897,0.0
+core,medsiglip-448-v2,8,Cardiomegaly,0,svm_linear_bal,node2002,node1315,0.4516129032258064,0.4516129032258064,0.0
+core,medsiglip-448-v2,8,Cardiomegaly,0,svm_rbf_bal,node2002,node1315,0.4878048780487805,0.4878048780487805,0.0
+core,medsiglip-448-v2,8,Cardiomegaly,0,qsvm_bal_b0.25,node2002,node1315,0.4603174603174603,0.4603174603174603,0.0
+core,medsiglip-448-v2,8,Cardiomegaly,0,svm_rbf_cv,node2002,node1315,0.48,0.48,0.0
+core,medsiglip-448-v2,8,Lung Opacity,0,qsvm_bal,node1908,node1315,0.4459459459459459,0.4459459459459459,0.0
+core,medsiglip-448-v2,8,Lung Opacity,0,svm_linear_bal,node1908,node1315,0.4812030075187969,0.4812030075187969,0.0
+core,medsiglip-448-v2,8,Lung Opacity,0,svm_rbf_bal,node1908,node1315,0.4489795918367347,0.4489795918367347,0.0
+core,medsiglip-448-v2,8,Lung Opacity,0,qsvm_bal_b0.25,node1908,node1315,0.4411764705882353,0.4411764705882353,0.0
+core,medsiglip-448-v2,8,Lung Opacity,0,svm_rbf_cv,node1908,node1315,0.4661654135338345,0.4661654135338345,0.0
+core,medsiglip-448-v2,8,No Finding,0,qsvm_bal,node2002,node1315,0.73,0.73,0.0
+core,medsiglip-448-v2,8,No Finding,0,svm_linear_bal,node2002,node1315,0.7414634146341463,0.7414634146341463,0.0
+core,medsiglip-448-v2,8,No Finding,0,svm_rbf_bal,node2002,node1315,0.72,0.72,0.0
+core,medsiglip-448-v2,8,No Finding,0,qsvm_bal_b0.25,node2002,node1315,0.7414634146341463,0.7414634146341463,0.0
+core,medsiglip-448-v2,8,No Finding,0,svm_rbf_cv,node2002,node1315,0.729064039408867,0.729064039408867,0.0
+core,medsiglip-448-v2,8,Pleural Effusion,0,qsvm_bal,node1908,node1315,0.6296296296296297,0.6296296296296297,0.0
+core,medsiglip-448-v2,8,Pleural Effusion,0,svm_linear_bal,node1908,node1315,0.6306306306306306,0.6306306306306306,0.0
+core,medsiglip-448-v2,8,Pleural Effusion,0,svm_rbf_bal,node1908,node1315,0.6542056074766355,0.6542056074766355,0.0
+core,medsiglip-448-v2,8,Pleural Effusion,0,qsvm_bal_b0.25,node1908,node1315,0.6422018348623854,0.6422018348623854,0.0
+core,medsiglip-448-v2,8,Pleural Effusion,0,svm_rbf_cv,node1908,node1315,0.6363636363636364,0.6363636363636364,0.0
+core,medsiglip-448-v2,8,Support Devices,0,qsvm_bal,node2002,node1315,0.6938775510204082,0.6938775510204082,0.0
+core,medsiglip-448-v2,8,Support Devices,0,svm_linear_bal,node2002,node1315,0.7058823529411765,0.7058823529411765,0.0
+core,medsiglip-448-v2,8,Support Devices,0,svm_rbf_bal,node2002,node1315,0.6862745098039216,0.6862745098039216,0.0
+core,medsiglip-448-v2,8,Support Devices,0,qsvm_bal_b0.25,node2002,node1315,0.6732673267326733,0.6732673267326733,0.0
+core,medsiglip-448-v2,8,Support Devices,0,svm_rbf_cv,node2002,node1315,0.6732673267326733,0.6732673267326733,0.0
+core,rad-dino,16,Atelectasis,0,qsvm_bal,node2109,node1340,0.3934426229508196,0.3934426229508196,0.0
+core,rad-dino,16,Atelectasis,0,svm_linear_bal,node2109,node1340,0.3823529411764705,0.3823529411764705,0.0
+core,rad-dino,16,Atelectasis,0,svm_rbf_bal,node2109,node1340,0.4031007751937984,0.4031007751937984,0.0
+core,rad-dino,16,Atelectasis,0,qsvm_bal_b0.25,node2109,node1340,0.4113475177304964,0.4113475177304964,0.0
+core,rad-dino,16,Atelectasis,0,svm_rbf_cv,node2109,node1340,0.4,0.4,0.0
+core,rad-dino,16,Cardiomegaly,0,qsvm_bal,node2109,node1340,0.453125,0.453125,0.0
+core,rad-dino,16,Cardiomegaly,0,svm_linear_bal,node2109,node1340,0.4615384615384615,0.4615384615384615,0.0
+core,rad-dino,16,Cardiomegaly,0,svm_rbf_bal,node2109,node1340,0.4661654135338345,0.4661654135338345,0.0
+core,rad-dino,16,Cardiomegaly,0,qsvm_bal_b0.25,node2109,node1340,0.4520547945205479,0.4520547945205479,0.0
+core,rad-dino,16,Cardiomegaly,0,svm_rbf_cv,node2109,node1340,0.4475524475524475,0.4475524475524475,0.0
+core,rad-dino,16,Lung Opacity,0,qsvm_bal,node2109,node1340,0.3714285714285714,0.3714285714285714,0.0
+core,rad-dino,16,Lung Opacity,0,svm_linear_bal,node2109,node1340,0.423841059602649,0.423841059602649,0.0
+core,rad-dino,16,Lung Opacity,0,svm_rbf_bal,node2109,node1340,0.3866666666666666,0.3866666666666666,0.0
+core,rad-dino,16,Lung Opacity,0,qsvm_bal_b0.25,node2109,node1340,0.4025974025974026,0.4025974025974026,0.0
+core,rad-dino,16,Lung Opacity,0,svm_rbf_cv,node2109,node1340,0.3866666666666666,0.3866666666666666,0.0
+core,rad-dino,16,No Finding,0,qsvm_bal,node2013,node1340,0.6834170854271356,0.6834170854271356,0.0
+core,rad-dino,16,No Finding,0,svm_linear_bal,node2013,node1340,0.700507614213198,0.700507614213198,0.0
+core,rad-dino,16,No Finding,0,svm_rbf_bal,node2013,node1340,0.6733668341708543,0.6733668341708543,0.0
+core,rad-dino,16,No Finding,0,qsvm_bal_b0.25,node2013,node1340,0.6802030456852792,0.6802030456852792,0.0
+core,rad-dino,16,No Finding,0,svm_rbf_cv,node2013,node1340,0.6934673366834171,0.6934673366834171,0.0
+core,rad-dino,16,Pleural Effusion,0,qsvm_bal,node1926,node1340,0.5045045045045045,0.5045045045045045,0.0
+core,rad-dino,16,Pleural Effusion,0,svm_linear_bal,node1926,node1340,0.4881889763779528,0.4881889763779528,0.0
+core,rad-dino,16,Pleural Effusion,0,svm_rbf_bal,node1926,node1340,0.4958677685950413,0.4958677685950413,0.0
+core,rad-dino,16,Pleural Effusion,0,qsvm_bal_b0.25,node1926,node1340,0.4732824427480916,0.4732824427480916,0.0
+core,rad-dino,16,Pleural Effusion,0,svm_rbf_cv,node1926,node1340,0.5185185185185185,0.5185185185185185,0.0
+core,rad-dino,16,Support Devices,0,qsvm_bal,node1316,node1340,0.5378151260504201,0.5378151260504201,0.0
+core,rad-dino,16,Support Devices,0,svm_linear_bal,node1316,node1340,0.4806201550387597,0.4806201550387597,0.0
+core,rad-dino,16,Support Devices,0,svm_rbf_bal,node1316,node1340,0.5333333333333333,0.5333333333333333,0.0
+core,rad-dino,16,Support Devices,0,qsvm_bal_b0.25,node1316,node1340,0.4848484848484848,0.4848484848484848,0.0
+core,rad-dino,16,Support Devices,0,svm_rbf_cv,node1316,node1340,0.5818181818181818,0.5818181818181818,0.0
+core,rad-dino,4,Atelectasis,0,qsvm_bal,node2004,node1326,0.3396226415094339,0.3396226415094339,0.0
+core,rad-dino,4,Atelectasis,0,svm_linear_bal,node2004,node1326,0.3170731707317073,0.3170731707317073,0.0
+core,rad-dino,4,Atelectasis,0,svm_rbf_bal,node2004,node1326,0.3178807947019867,0.3178807947019867,0.0
+core,rad-dino,4,Atelectasis,0,qsvm_bal_b0.25,node2004,node1326,0.3272727272727272,0.3272727272727272,0.0
+core,rad-dino,4,Atelectasis,0,svm_rbf_cv,node2004,node1326,0.3272727272727272,0.3272727272727272,0.0
+core,rad-dino,4,Cardiomegaly,0,qsvm_bal,node2004,node1326,0.3891891891891892,0.3891891891891892,0.0
+core,rad-dino,4,Cardiomegaly,0,svm_linear_bal,node2004,node1326,0.375,0.375,0.0
+core,rad-dino,4,Cardiomegaly,0,svm_rbf_bal,node2004,node1326,0.3976608187134502,0.3976608187134502,0.0
+core,rad-dino,4,Cardiomegaly,0,qsvm_bal_b0.25,node2004,node1326,0.3687150837988827,0.3687150837988827,0.0
+core,rad-dino,4,Cardiomegaly,0,svm_rbf_cv,node2004,node1326,0.3707865168539326,0.3707865168539326,0.0
+core,rad-dino,4,Lung Opacity,0,qsvm_bal,node2004,node1326,0.369047619047619,0.369047619047619,0.0
+core,rad-dino,4,Lung Opacity,0,svm_linear_bal,node2004,node1326,0.3793103448275862,0.3793103448275862,0.0
+core,rad-dino,4,Lung Opacity,0,svm_rbf_bal,node2004,node1326,0.3850931677018633,0.3850931677018633,0.0
+core,rad-dino,4,Lung Opacity,0,qsvm_bal_b0.25,node2004,node1326,0.3771428571428571,0.3771428571428571,0.0
+core,rad-dino,4,Lung Opacity,0,svm_rbf_cv,node2004,node1326,0.3670886075949367,0.3670886075949367,0.0
+core,rad-dino,4,No Finding,0,qsvm_bal,node2004,node1326,0.6354166666666666,0.6354166666666666,0.0
+core,rad-dino,4,No Finding,0,svm_linear_bal,node2004,node1326,0.6470588235294118,0.6470588235294118,0.0
+core,rad-dino,4,No Finding,0,svm_rbf_bal,node2004,node1326,0.6464646464646465,0.6464646464646465,0.0
+core,rad-dino,4,No Finding,0,qsvm_bal_b0.25,node2004,node1326,0.6395939086294417,0.6395939086294417,0.0
+core,rad-dino,4,No Finding,0,svm_rbf_cv,node2004,node1326,0.6428571428571429,0.6428571428571429,0.0
+core,rad-dino,4,Pleural Effusion,0,qsvm_bal,node2004,node1326,0.4680851063829787,0.4680851063829787,0.0
+core,rad-dino,4,Pleural Effusion,0,svm_linear_bal,node2004,node1326,0.4817518248175182,0.4817518248175182,0.0
+core,rad-dino,4,Pleural Effusion,0,svm_rbf_bal,node2004,node1326,0.4680851063829787,0.4680851063829787,0.0
+core,rad-dino,4,Pleural Effusion,0,qsvm_bal_b0.25,node2004,node1326,0.4680851063829787,0.4680851063829787,0.0
+core,rad-dino,4,Pleural Effusion,0,svm_rbf_cv,node2004,node1326,0.4962406015037593,0.4962406015037593,0.0
+core,rad-dino,4,Support Devices,0,qsvm_bal,node2004,node1326,0.4492753623188406,0.4492753623188406,0.0
+core,rad-dino,4,Support Devices,0,svm_linear_bal,node2004,node1326,0.4615384615384615,0.4615384615384615,0.0
+core,rad-dino,4,Support Devices,0,svm_rbf_bal,node2004,node1326,0.4477611940298507,0.4477611940298507,0.0
+core,rad-dino,4,Support Devices,0,qsvm_bal_b0.25,node2004,node1326,0.4511278195488721,0.4511278195488721,0.0
+core,rad-dino,4,Support Devices,0,svm_rbf_cv,node2004,node1326,0.4409448818897638,0.4409448818897638,0.0
+core,rad-dino,8,Atelectasis,0,qsvm_bal,node2013,node1333,0.380281690140845,0.380281690140845,0.0
+core,rad-dino,8,Atelectasis,0,svm_linear_bal,node2013,node1333,0.3333333333333333,0.3333333333333333,0.0
+core,rad-dino,8,Atelectasis,0,svm_rbf_bal,node2013,node1333,0.3428571428571428,0.3428571428571428,0.0
+core,rad-dino,8,Atelectasis,0,qsvm_bal_b0.25,node2013,node1333,0.3466666666666667,0.3466666666666667,0.0
+core,rad-dino,8,Atelectasis,0,svm_rbf_cv,node2013,node1333,0.3333333333333333,0.3333333333333333,0.0
+core,rad-dino,8,Cardiomegaly,0,qsvm_bal,node2014,node1333,0.4266666666666667,0.4266666666666667,0.0
+core,rad-dino,8,Cardiomegaly,0,svm_linear_bal,node2014,node1333,0.4050632911392405,0.4050632911392405,0.0
+core,rad-dino,8,Cardiomegaly,0,svm_rbf_bal,node2014,node1333,0.4133333333333333,0.4133333333333333,0.0
+core,rad-dino,8,Cardiomegaly,0,qsvm_bal_b0.25,node2014,node1333,0.4050632911392405,0.4050632911392405,0.0
+core,rad-dino,8,Cardiomegaly,0,svm_rbf_cv,node2014,node1333,0.4074074074074074,0.4074074074074074,0.0
+core,rad-dino,8,Lung Opacity,0,qsvm_bal,node2013,node1333,0.4025157232704403,0.4025157232704403,0.0
+core,rad-dino,8,Lung Opacity,0,svm_linear_bal,node2013,node1333,0.3821656050955414,0.3821656050955414,0.0
+core,rad-dino,8,Lung Opacity,0,svm_rbf_bal,node2013,node1333,0.3821656050955414,0.3821656050955414,0.0
+core,rad-dino,8,Lung Opacity,0,qsvm_bal_b0.25,node2013,node1333,0.3855421686746988,0.3855421686746988,0.0
+core,rad-dino,8,Lung Opacity,0,svm_rbf_cv,node2013,node1333,0.3855421686746988,0.3855421686746988,0.0
+core,rad-dino,8,No Finding,0,qsvm_bal,node2014,node1333,0.6534653465346535,0.6534653465346535,0.0
+core,rad-dino,8,No Finding,0,svm_linear_bal,node2014,node1333,0.6567164179104478,0.6567164179104478,0.0
+core,rad-dino,8,No Finding,0,svm_rbf_bal,node2014,node1333,0.6237623762376238,0.6237623762376238,0.0
+core,rad-dino,8,No Finding,0,qsvm_bal_b0.25,node2014,node1333,0.66,0.66,0.0
+core,rad-dino,8,No Finding,0,svm_rbf_cv,node2014,node1333,0.6336633663366337,0.6336633663366337,0.0
+core,rad-dino,8,Pleural Effusion,0,qsvm_bal,node2013,node1333,0.4881889763779528,0.4881889763779528,0.0
+core,rad-dino,8,Pleural Effusion,0,svm_linear_bal,node2013,node1333,0.4776119402985074,0.4776119402985074,0.0
+core,rad-dino,8,Pleural Effusion,0,svm_rbf_bal,node2013,node1333,0.5039370078740157,0.5039370078740157,0.0
+core,rad-dino,8,Pleural Effusion,0,qsvm_bal_b0.25,node2013,node1333,0.4925373134328358,0.4925373134328358,0.0
+core,rad-dino,8,Pleural Effusion,0,svm_rbf_cv,node2013,node1333,0.5076923076923077,0.5076923076923077,0.0
+core,rad-dino,8,Support Devices,0,qsvm_bal,node2014,node1333,0.4732824427480916,0.4732824427480916,0.0
+core,rad-dino,8,Support Devices,0,svm_linear_bal,node2014,node1333,0.4812030075187969,0.4812030075187969,0.0
+core,rad-dino,8,Support Devices,0,svm_rbf_bal,node2014,node1333,0.4881889763779528,0.4881889763779528,0.0
+core,rad-dino,8,Support Devices,0,qsvm_bal_b0.25,node2014,node1333,0.4740740740740741,0.4740740740740741,0.0
+core,rad-dino,8,Support Devices,0,svm_rbf_cv,node2014,node1333,0.484375,0.484375,0.0
+core,xraysiglip,16,Atelectasis,0,qsvm_bal,node2408,node1393,0.4181818181818181,0.4181818181818181,0.0
+core,xraysiglip,16,Atelectasis,0,svm_linear_bal,node2408,node1393,0.484375,0.484375,0.0
+core,xraysiglip,16,Atelectasis,0,svm_rbf_bal,node2408,node1393,0.4247787610619469,0.4247787610619469,0.0
+core,xraysiglip,16,Atelectasis,0,qsvm_bal_b0.25,node2408,node1393,0.4724409448818897,0.4724409448818897,0.0
+core,xraysiglip,16,Atelectasis,0,svm_rbf_cv,node2408,node1393,0.4724409448818897,0.4724409448818897,0.0
+core,xraysiglip,16,Cardiomegaly,0,qsvm_bal,node2420,node1393,0.5161290322580645,0.5161290322580645,0.0
+core,xraysiglip,16,Cardiomegaly,0,svm_linear_bal,node2420,node1393,0.5384615384615384,0.5384615384615384,0.0
+core,xraysiglip,16,Cardiomegaly,0,svm_rbf_bal,node2420,node1393,0.5238095238095238,0.5238095238095238,0.0
+core,xraysiglip,16,Cardiomegaly,0,qsvm_bal_b0.25,node2420,node1393,0.5441176470588235,0.5441176470588235,0.0
+core,xraysiglip,16,Cardiomegaly,0,svm_rbf_cv,node2420,node1393,0.5238095238095238,0.5238095238095238,0.0
+core,xraysiglip,16,Lung Opacity,0,qsvm_bal,node2408,node1393,0.4833333333333333,0.4833333333333333,0.0
+core,xraysiglip,16,Lung Opacity,0,svm_linear_bal,node2408,node1393,0.5112781954887218,0.5112781954887218,0.0
+core,xraysiglip,16,Lung Opacity,0,svm_rbf_bal,node2408,node1393,0.5,0.5,0.0
+core,xraysiglip,16,Lung Opacity,0,qsvm_bal_b0.25,node2408,node1393,0.5,0.5,0.0
+core,xraysiglip,16,Lung Opacity,0,svm_rbf_cv,node2408,node1393,0.5,0.5,0.0
+core,xraysiglip,16,No Finding,0,qsvm_bal,node2420,node1393,0.729064039408867,0.729064039408867,0.0
+core,xraysiglip,16,No Finding,0,svm_linear_bal,node2420,node1393,0.7605633802816901,0.7605633802816901,0.0
+core,xraysiglip,16,No Finding,0,svm_rbf_bal,node2420,node1393,0.7389162561576355,0.7389162561576355,0.0
+core,xraysiglip,16,No Finding,0,qsvm_bal_b0.25,node2420,node1393,0.7547169811320755,0.7547169811320755,0.0
+core,xraysiglip,16,No Finding,0,svm_rbf_cv,node2420,node1393,0.7464114832535885,0.7464114832535885,0.0
+core,xraysiglip,16,Pleural Effusion,0,qsvm_bal,node2408,node1393,0.723404255319149,0.723404255319149,0.0
+core,xraysiglip,16,Pleural Effusion,0,svm_linear_bal,node2408,node1393,0.6862745098039216,0.6862745098039216,0.0
+core,xraysiglip,16,Pleural Effusion,0,svm_rbf_bal,node2408,node1393,0.7083333333333334,0.7083333333333334,0.0
+core,xraysiglip,16,Pleural Effusion,0,qsvm_bal_b0.25,node2408,node1393,0.6862745098039216,0.6862745098039216,0.0
+core,xraysiglip,16,Pleural Effusion,0,svm_rbf_cv,node2408,node1393,0.6862745098039216,0.6862745098039216,0.0
+core,xraysiglip,16,Support Devices,0,qsvm_bal,node2420,node1393,0.7608695652173914,0.7608695652173914,0.0
+core,xraysiglip,16,Support Devices,0,svm_linear_bal,node2420,node1393,0.7551020408163265,0.7551020408163265,0.0
+core,xraysiglip,16,Support Devices,0,svm_rbf_bal,node2420,node1393,0.7692307692307693,0.7692307692307693,0.0
+core,xraysiglip,16,Support Devices,0,qsvm_bal_b0.25,node2420,node1393,0.7551020408163265,0.7551020408163265,0.0
+core,xraysiglip,16,Support Devices,0,svm_rbf_cv,node2420,node1393,0.7708333333333334,0.7708333333333334,0.0
+core,xraysiglip,4,Atelectasis,0,qsvm_bal,node2109,node1340,0.4189189189189189,0.4189189189189189,0.0
+core,xraysiglip,4,Atelectasis,0,svm_linear_bal,node2109,node1340,0.4057971014492754,0.4057971014492754,0.0
+core,xraysiglip,4,Atelectasis,0,svm_rbf_bal,node2109,node1340,0.4027777777777778,0.4027777777777778,0.0
+core,xraysiglip,4,Atelectasis,0,qsvm_bal_b0.25,node2109,node1340,0.4084507042253521,0.4084507042253521,0.0
+core,xraysiglip,4,Atelectasis,0,svm_rbf_cv,node2109,node1340,0.4027777777777778,0.4027777777777778,0.0
+core,xraysiglip,4,Cardiomegaly,0,qsvm_bal,node2302,node1340,0.4805194805194805,0.4805194805194805,0.0
+core,xraysiglip,4,Cardiomegaly,0,svm_linear_bal,node2302,node1340,0.4836601307189542,0.4836601307189542,0.0
+core,xraysiglip,4,Cardiomegaly,0,svm_rbf_bal,node2302,node1340,0.5135135135135135,0.5135135135135135,0.0
+core,xraysiglip,4,Cardiomegaly,0,qsvm_bal_b0.25,node2302,node1340,0.4779874213836478,0.4779874213836478,0.0
+core,xraysiglip,4,Cardiomegaly,0,svm_rbf_cv,node2302,node1340,0.4871794871794871,0.4871794871794871,0.0
+core,xraysiglip,4,Lung Opacity,0,qsvm_bal,node2109,node1340,0.4666666666666667,0.4666666666666667,0.0
+core,xraysiglip,4,Lung Opacity,0,svm_linear_bal,node2109,node1340,0.4539007092198581,0.4539007092198581,0.0
+core,xraysiglip,4,Lung Opacity,0,svm_rbf_bal,node2109,node1340,0.4774193548387097,0.4774193548387097,0.0
+core,xraysiglip,4,Lung Opacity,0,qsvm_bal_b0.25,node2109,node1340,0.4444444444444444,0.4444444444444444,0.0
+core,xraysiglip,4,Lung Opacity,0,svm_rbf_cv,node2109,node1340,0.4539007092198581,0.4539007092198581,0.0
+core,xraysiglip,4,No Finding,0,qsvm_bal,node2302,node1340,0.7619047619047619,0.7619047619047619,0.0
+core,xraysiglip,4,No Finding,0,svm_linear_bal,node2302,node1340,0.7559808612440191,0.7559808612440191,0.0
+core,xraysiglip,4,No Finding,0,svm_rbf_bal,node2302,node1340,0.7632850241545893,0.7632850241545893,0.0
+core,xraysiglip,4,No Finding,0,qsvm_bal_b0.25,node2302,node1340,0.7619047619047619,0.7619047619047619,0.0
+core,xraysiglip,4,No Finding,0,svm_rbf_cv,node2302,node1340,0.7714285714285715,0.7714285714285715,0.0
+core,xraysiglip,4,Pleural Effusion,0,qsvm_bal,node2109,node1340,0.5833333333333334,0.5833333333333334,0.0
+core,xraysiglip,4,Pleural Effusion,0,svm_linear_bal,node2109,node1340,0.5932203389830508,0.5932203389830508,0.0
+core,xraysiglip,4,Pleural Effusion,0,svm_rbf_bal,node2109,node1340,0.5882352941176471,0.5882352941176471,0.0
+core,xraysiglip,4,Pleural Effusion,0,qsvm_bal_b0.25,node2109,node1340,0.5882352941176471,0.5882352941176471,0.0
+core,xraysiglip,4,Pleural Effusion,0,svm_rbf_cv,node2109,node1340,0.5833333333333334,0.5833333333333334,0.0
+core,xraysiglip,4,Support Devices,0,qsvm_bal,node2302,node1340,0.6363636363636364,0.6363636363636364,0.0
+core,xraysiglip,4,Support Devices,0,svm_linear_bal,node2302,node1340,0.5470085470085471,0.5470085470085471,0.0
+core,xraysiglip,4,Support Devices,0,svm_rbf_bal,node2302,node1340,0.6486486486486487,0.6486486486486487,0.0
+core,xraysiglip,4,Support Devices,0,qsvm_bal_b0.25,node2302,node1340,0.5666666666666667,0.5666666666666667,0.0
+core,xraysiglip,4,Support Devices,0,svm_rbf_cv,node2302,node1340,0.6486486486486487,0.6486486486486487,0.0
+core,xraysiglip,8,Atelectasis,0,qsvm_bal,node2302,node1340,0.4715447154471545,0.4715447154471545,0.0
+core,xraysiglip,8,Atelectasis,0,svm_linear_bal,node2302,node1340,0.4628099173553719,0.4628099173553719,0.0
+core,xraysiglip,8,Atelectasis,0,svm_rbf_bal,node2302,node1340,0.4552845528455284,0.4552845528455284,0.0
+core,xraysiglip,8,Atelectasis,0,qsvm_bal_b0.25,node2302,node1340,0.48,0.48,0.0
+core,xraysiglip,8,Atelectasis,0,svm_rbf_cv,node2302,node1340,0.4444444444444444,0.4444444444444444,0.0
+core,xraysiglip,8,Cardiomegaly,0,qsvm_bal,node2319,node1340,0.4857142857142857,0.4857142857142857,0.0
+core,xraysiglip,8,Cardiomegaly,0,svm_linear_bal,node2319,node1340,0.5354330708661418,0.5354330708661418,0.0
+core,xraysiglip,8,Cardiomegaly,0,svm_rbf_bal,node2319,node1340,0.4962406015037593,0.4962406015037593,0.0
+core,xraysiglip,8,Cardiomegaly,0,qsvm_bal_b0.25,node2319,node1340,0.5271317829457365,0.5271317829457365,0.0
+core,xraysiglip,8,Cardiomegaly,0,svm_rbf_cv,node2319,node1340,0.5230769230769231,0.5230769230769231,0.0
+core,xraysiglip,8,Lung Opacity,0,qsvm_bal,node2302,node1340,0.5179856115107914,0.5179856115107914,0.0
+core,xraysiglip,8,Lung Opacity,0,svm_linear_bal,node2302,node1340,0.5303030303030303,0.5303030303030303,0.0
+core,xraysiglip,8,Lung Opacity,0,svm_rbf_bal,node2302,node1340,0.5185185185185185,0.5185185185185185,0.0
+core,xraysiglip,8,Lung Opacity,0,qsvm_bal_b0.25,node2302,node1340,0.5185185185185185,0.5185185185185185,0.0
+core,xraysiglip,8,Lung Opacity,0,svm_rbf_cv,node2302,node1340,0.5109489051094891,0.5109489051094891,0.0
+core,xraysiglip,8,No Finding,0,qsvm_bal,node2319,node1340,0.75,0.75,0.0
+core,xraysiglip,8,No Finding,0,svm_linear_bal,node2319,node1340,0.7582938388625592,0.7582938388625592,0.0
+core,xraysiglip,8,No Finding,0,svm_rbf_bal,node2319,node1340,0.7549019607843137,0.7549019607843137,0.0
+core,xraysiglip,8,No Finding,0,qsvm_bal_b0.25,node2319,node1340,0.7547169811320755,0.7547169811320755,0.0
+core,xraysiglip,8,No Finding,0,svm_rbf_cv,node2319,node1340,0.7547169811320755,0.7547169811320755,0.0
+core,xraysiglip,8,Pleural Effusion,0,qsvm_bal,node2302,node1340,0.6538461538461539,0.6538461538461539,0.0
+core,xraysiglip,8,Pleural Effusion,0,svm_linear_bal,node2302,node1340,0.6732673267326733,0.6732673267326733,0.0
+core,xraysiglip,8,Pleural Effusion,0,svm_rbf_bal,node2302,node1340,0.6666666666666666,0.6666666666666666,0.0
+core,xraysiglip,8,Pleural Effusion,0,qsvm_bal_b0.25,node2302,node1340,0.6601941747572816,0.6601941747572816,0.0
+core,xraysiglip,8,Pleural Effusion,0,svm_rbf_cv,node2302,node1340,0.6601941747572816,0.6601941747572816,0.0
+core,xraysiglip,8,Support Devices,0,qsvm_bal,node2319,node1340,0.7524752475247525,0.7524752475247525,0.0
+core,xraysiglip,8,Support Devices,0,svm_linear_bal,node2319,node1340,0.7169811320754716,0.7169811320754716,0.0
+core,xraysiglip,8,Support Devices,0,svm_rbf_bal,node2319,node1340,0.7450980392156863,0.7450980392156863,0.0
+core,xraysiglip,8,Support Devices,0,qsvm_bal_b0.25,node2319,node1340,0.7307692307692307,0.7307692307692307,0.0
+core,xraysiglip,8,Support Devices,0,svm_rbf_cv,node2319,node1340,0.7450980392156863,0.7450980392156863,0.0
+null,medsiglip-448-v2,16,Atelectasis,0,qsvm_bal,node2630,node1317,0.2644628099173554,0.2644628099173554,0.0
+null,medsiglip-448-v2,16,Atelectasis,0,svm_linear_bal,node2630,node1317,0.2837837837837837,0.2837837837837837,0.0
+null,medsiglip-448-v2,16,Atelectasis,0,svm_rbf_bal,node2630,node1317,0.2797202797202797,0.2797202797202797,0.0
+null,medsiglip-448-v2,16,Cardiomegaly,0,qsvm_bal,node2630,node1317,0.2459016393442623,0.2459016393442623,0.0
+null,medsiglip-448-v2,16,Cardiomegaly,0,svm_linear_bal,node2630,node1317,0.3144654088050314,0.3144654088050314,0.0
+null,medsiglip-448-v2,16,Cardiomegaly,0,svm_rbf_bal,node2630,node1317,0.2727272727272727,0.2727272727272727,0.0
+null,medsiglip-448-v2,16,Lung Opacity,0,qsvm_bal,node2630,node1317,0.1967213114754098,0.1967213114754098,0.0
+null,medsiglip-448-v2,16,Lung Opacity,0,svm_linear_bal,node2630,node1317,0.3006535947712418,0.3006535947712418,0.0
+null,medsiglip-448-v2,16,Lung Opacity,0,svm_rbf_bal,node2630,node1317,0.2377622377622377,0.2377622377622377,0.0
+null,medsiglip-448-v2,16,No Finding,0,qsvm_bal,node2630,node1317,0.4607843137254901,0.4607843137254901,0.0
+null,medsiglip-448-v2,16,No Finding,0,svm_linear_bal,node2630,node1317,0.4953271028037383,0.4953271028037383,0.0
+null,medsiglip-448-v2,16,No Finding,0,svm_rbf_bal,node2630,node1317,0.4356435643564356,0.4356435643564356,0.0
+null,medsiglip-448-v2,16,Pleural Effusion,0,qsvm_bal,node2630,node1317,0.1801801801801801,0.1801801801801801,0.0
+null,medsiglip-448-v2,16,Pleural Effusion,0,svm_linear_bal,node2630,node1317,0.2769230769230769,0.2769230769230769,0.0
+null,medsiglip-448-v2,16,Pleural Effusion,0,svm_rbf_bal,node2630,node1317,0.2051282051282051,0.2051282051282051,0.0
+null,medsiglip-448-v2,16,Support Devices,0,qsvm_bal,node2630,node1317,0.2204724409448819,0.2204724409448819,0.0
+null,medsiglip-448-v2,16,Support Devices,0,svm_linear_bal,node2630,node1317,0.1829268292682926,0.1829268292682926,0.0
+null,medsiglip-448-v2,16,Support Devices,0,svm_rbf_bal,node2630,node1317,0.208955223880597,0.208955223880597,0.0
+null,medsiglip-448-v2,4,Atelectasis,0,qsvm_bal,node2518,node3112,0.2535211267605634,0.2535211267605634,0.0
+null,medsiglip-448-v2,4,Atelectasis,0,svm_linear_bal,node2518,node3112,0.2564102564102564,0.2564102564102564,0.0
+null,medsiglip-448-v2,4,Atelectasis,0,svm_rbf_bal,node2518,node3112,0.2686567164179104,0.2686567164179104,0.0
+null,medsiglip-448-v2,4,Cardiomegaly,0,qsvm_bal,node2518,node3112,0.3137254901960784,0.3137254901960784,0.0
+null,medsiglip-448-v2,4,Cardiomegaly,0,svm_linear_bal,node2518,node3112,0.327485380116959,0.327485380116959,0.0
+null,medsiglip-448-v2,4,Cardiomegaly,0,svm_rbf_bal,node2518,node3112,0.275,0.275,0.0
+null,medsiglip-448-v2,4,Lung Opacity,0,qsvm_bal,node2518,node3112,0.2513661202185792,0.2513661202185792,0.0
+null,medsiglip-448-v2,4,Lung Opacity,0,svm_linear_bal,node2518,node3112,0.1864406779661017,0.1864406779661017,0.0
+null,medsiglip-448-v2,4,Lung Opacity,0,svm_rbf_bal,node2518,node3112,0.2638888888888889,0.2638888888888889,0.0
+null,medsiglip-448-v2,4,No Finding,0,qsvm_bal,node2518,node3112,0.4686192468619247,0.4686192468619247,0.0
+null,medsiglip-448-v2,4,No Finding,0,svm_linear_bal,node2518,node3112,0.525096525096525,0.525096525096525,0.0
+null,medsiglip-448-v2,4,No Finding,0,svm_rbf_bal,node2518,node3112,0.4932735426008968,0.4932735426008968,0.0
+null,medsiglip-448-v2,4,Pleural Effusion,0,qsvm_bal,node2518,node3112,0.2556390977443609,0.2556390977443609,0.0
+null,medsiglip-448-v2,4,Pleural Effusion,0,svm_linear_bal,node2518,node3112,0.2537313432835821,0.2537313432835821,0.0
+null,medsiglip-448-v2,4,Pleural Effusion,0,svm_rbf_bal,node2518,node3112,0.2764227642276423,0.2764227642276423,0.0
+null,medsiglip-448-v2,4,Support Devices,0,qsvm_bal,node2518,node3112,0.2439024390243902,0.2439024390243902,0.0
+null,medsiglip-448-v2,4,Support Devices,0,svm_linear_bal,node2518,node3112,0.2111801242236025,0.2111801242236025,0.0
+null,medsiglip-448-v2,4,Support Devices,0,svm_rbf_bal,node2518,node3112,0.2222222222222222,0.2222222222222222,0.0
+null,medsiglip-448-v2,8,Atelectasis,0,qsvm_bal,node2519,node1315,0.25,0.25,0.0
+null,medsiglip-448-v2,8,Atelectasis,0,svm_linear_bal,node2519,node1315,0.2191780821917808,0.2191780821917808,0.0
+null,medsiglip-448-v2,8,Atelectasis,0,svm_rbf_bal,node2519,node1315,0.2290076335877862,0.2290076335877862,0.0
+null,medsiglip-448-v2,8,Cardiomegaly,0,qsvm_bal,node2519,node1315,0.304,0.304,0.0
+null,medsiglip-448-v2,8,Cardiomegaly,0,svm_linear_bal,node2519,node1315,0.2692307692307692,0.2692307692307692,0.0
+null,medsiglip-448-v2,8,Cardiomegaly,0,svm_rbf_bal,node2519,node1315,0.3134328358208955,0.3134328358208955,0.0
+null,medsiglip-448-v2,8,Lung Opacity,0,qsvm_bal,node2519,node1315,0.2345679012345679,0.2345679012345679,0.0
+null,medsiglip-448-v2,8,Lung Opacity,0,svm_linear_bal,node2519,node1315,0.2331288343558282,0.2331288343558282,0.0
+null,medsiglip-448-v2,8,Lung Opacity,0,svm_rbf_bal,node2519,node1315,0.2375,0.2375,0.0
+null,medsiglip-448-v2,8,No Finding,0,qsvm_bal,node2519,node1315,0.4727272727272727,0.4727272727272727,0.0
+null,medsiglip-448-v2,8,No Finding,0,svm_linear_bal,node2519,node1315,0.4867256637168141,0.4867256637168141,0.0
+null,medsiglip-448-v2,8,No Finding,0,svm_rbf_bal,node2519,node1315,0.4864864864864865,0.4864864864864865,0.0
+null,medsiglip-448-v2,8,Pleural Effusion,0,qsvm_bal,node2519,node1315,0.1911764705882352,0.1911764705882352,0.0
+null,medsiglip-448-v2,8,Pleural Effusion,0,svm_linear_bal,node2519,node1315,0.1521739130434782,0.1521739130434782,0.0
+null,medsiglip-448-v2,8,Pleural Effusion,0,svm_rbf_bal,node2519,node1315,0.1666666666666666,0.1666666666666666,0.0
+null,medsiglip-448-v2,8,Support Devices,0,qsvm_bal,node2519,node1315,0.2266666666666666,0.2266666666666666,0.0
+null,medsiglip-448-v2,8,Support Devices,0,svm_linear_bal,node2519,node1315,0.2317073170731707,0.2317073170731707,0.0
+null,medsiglip-448-v2,8,Support Devices,0,svm_rbf_bal,node2519,node1315,0.2571428571428571,0.2571428571428571,0.0
+null,rad-dino,16,Atelectasis,0,qsvm_bal,node3627,node1340,0.2439024390243902,0.2439024390243902,0.0
+null,rad-dino,16,Atelectasis,0,svm_linear_bal,node3627,node1340,0.2205882352941176,0.2205882352941176,0.0
+null,rad-dino,16,Atelectasis,0,svm_rbf_bal,node3627,node1340,0.2666666666666666,0.2666666666666666,0.0
+null,rad-dino,16,Cardiomegaly,0,qsvm_bal,node3627,node1340,0.2237762237762237,0.2237762237762237,0.0
+null,rad-dino,16,Cardiomegaly,0,svm_linear_bal,node3627,node1340,0.294478527607362,0.294478527607362,0.0
+null,rad-dino,16,Cardiomegaly,0,svm_rbf_bal,node3627,node1340,0.1971830985915492,0.1971830985915492,0.0
+null,rad-dino,16,Lung Opacity,0,qsvm_bal,node3627,node1340,0.1889763779527559,0.1889763779527559,0.0
+null,rad-dino,16,Lung Opacity,0,svm_linear_bal,node3627,node1340,0.2339181286549707,0.2339181286549707,0.0
+null,rad-dino,16,Lung Opacity,0,svm_rbf_bal,node3627,node1340,0.1626016260162601,0.1626016260162601,0.0
+null,rad-dino,16,No Finding,0,qsvm_bal,node3627,node1340,0.4456521739130434,0.4456521739130434,0.0
+null,rad-dino,16,No Finding,0,svm_linear_bal,node3627,node1340,0.4630541871921182,0.4630541871921182,0.0
+null,rad-dino,16,No Finding,0,svm_rbf_bal,node3627,node1340,0.4277456647398844,0.4277456647398844,0.0
+null,rad-dino,16,Pleural Effusion,0,qsvm_bal,node3627,node1340,0.2545454545454545,0.2545454545454545,0.0
+null,rad-dino,16,Pleural Effusion,0,svm_linear_bal,node3627,node1340,0.2028985507246377,0.2028985507246377,0.0
+null,rad-dino,16,Pleural Effusion,0,svm_rbf_bal,node3627,node1340,0.2727272727272727,0.2727272727272727,0.0
+null,rad-dino,16,Support Devices,0,qsvm_bal,node3627,node1340,0.2556390977443609,0.2556390977443609,0.0
+null,rad-dino,16,Support Devices,0,svm_linear_bal,node3627,node1340,0.2658227848101265,0.2658227848101265,0.0
+null,rad-dino,16,Support Devices,0,svm_rbf_bal,node3627,node1340,0.2773722627737226,0.2773722627737226,0.0
+null,rad-dino,4,Atelectasis,0,qsvm_bal,node3605,node1326,0.2666666666666666,0.2666666666666666,0.0
+null,rad-dino,4,Atelectasis,0,svm_linear_bal,node3605,node1326,0.2368421052631578,0.2368421052631578,0.0
+null,rad-dino,4,Atelectasis,0,svm_rbf_bal,node3605,node1326,0.273972602739726,0.273972602739726,0.0
+null,rad-dino,4,Cardiomegaly,0,qsvm_bal,node3605,node1326,0.2222222222222222,0.2222222222222222,0.0
+null,rad-dino,4,Cardiomegaly,0,svm_linear_bal,node3605,node1326,0.2962962962962963,0.2962962962962963,0.0
+null,rad-dino,4,Cardiomegaly,0,svm_rbf_bal,node3605,node1326,0.2696629213483146,0.2696629213483146,0.0
+null,rad-dino,4,Lung Opacity,0,qsvm_bal,node3605,node1326,0.2236024844720497,0.225,0.0013975155279503104
+null,rad-dino,4,Lung Opacity,0,svm_linear_bal,node3605,node1326,0.2916666666666667,0.2896551724137931,0.002011494252873558
+null,rad-dino,4,Lung Opacity,0,svm_rbf_bal,node3605,node1326,0.2013422818791946,0.2013422818791946,0.0
+null,rad-dino,4,No Finding,0,qsvm_bal,node3605,node1326,0.3448275862068966,0.3448275862068966,0.0
+null,rad-dino,4,No Finding,0,svm_linear_bal,node3605,node1326,0.3687150837988827,0.3687150837988827,0.0
+null,rad-dino,4,No Finding,0,svm_rbf_bal,node3605,node1326,0.4387755102040816,0.4387755102040816,0.0
+null,rad-dino,4,Pleural Effusion,0,qsvm_bal,node3605,node1326,0.32,0.32,0.0
+null,rad-dino,4,Pleural Effusion,0,svm_linear_bal,node3605,node1326,0.2836879432624113,0.2836879432624113,0.0
+null,rad-dino,4,Pleural Effusion,0,svm_rbf_bal,node3605,node1326,0.2564102564102564,0.2564102564102564,0.0
+null,rad-dino,4,Support Devices,0,qsvm_bal,node3605,node1326,0.2995169082125604,0.2995169082125604,0.0
+null,rad-dino,4,Support Devices,0,svm_linear_bal,node3605,node1326,0.2988505747126437,0.2988505747126437,0.0
+null,rad-dino,4,Support Devices,0,svm_rbf_bal,node3605,node1326,0.273972602739726,0.273972602739726,0.0
+null,rad-dino,8,Atelectasis,0,qsvm_bal,node3621,node1333,0.2516556291390728,0.2516556291390728,0.0
+null,rad-dino,8,Atelectasis,0,svm_linear_bal,node3621,node1333,0.2547770700636942,0.2547770700636942,0.0
+null,rad-dino,8,Atelectasis,0,svm_rbf_bal,node3621,node1333,0.2297297297297297,0.2297297297297297,0.0
+null,rad-dino,8,Cardiomegaly,0,qsvm_bal,node3621,node1333,0.2857142857142857,0.2857142857142857,0.0
+null,rad-dino,8,Cardiomegaly,0,svm_linear_bal,node3621,node1333,0.3174603174603174,0.3157894736842105,0.0016708437761068784
+null,rad-dino,8,Cardiomegaly,0,svm_rbf_bal,node3621,node1333,0.282051282051282,0.282051282051282,0.0
+null,rad-dino,8,Lung Opacity,0,qsvm_bal,node3621,node1333,0.2738095238095238,0.2738095238095238,0.0
+null,rad-dino,8,Lung Opacity,0,svm_linear_bal,node3621,node1333,0.2741935483870967,0.2741935483870967,0.0
+null,rad-dino,8,Lung Opacity,0,svm_rbf_bal,node3621,node1333,0.3013698630136986,0.3013698630136986,0.0
+null,rad-dino,8,No Finding,0,qsvm_bal,node3621,node1333,0.3351955307262569,0.3351955307262569,0.0
+null,rad-dino,8,No Finding,0,svm_linear_bal,node3621,node1333,0.4338624338624338,0.4338624338624338,0.0
+null,rad-dino,8,No Finding,0,svm_rbf_bal,node3621,node1333,0.3455497382198952,0.3455497382198952,0.0
+null,rad-dino,8,Pleural Effusion,0,qsvm_bal,node3621,node1333,0.146788990825688,0.146788990825688,0.0
+null,rad-dino,8,Pleural Effusion,0,svm_linear_bal,node3621,node1333,0.2479338842975206,0.2479338842975206,0.0
+null,rad-dino,8,Pleural Effusion,0,svm_rbf_bal,node3621,node1333,0.1538461538461538,0.1538461538461538,0.0
+null,rad-dino,8,Support Devices,0,qsvm_bal,node3621,node1333,0.2567567567567567,0.2567567567567567,0.0
+null,rad-dino,8,Support Devices,0,svm_linear_bal,node3621,node1333,0.25,0.25,0.0
+null,rad-dino,8,Support Devices,0,svm_rbf_bal,node3621,node1333,0.261437908496732,0.261437908496732,0.0
+null,xraysiglip,16,Atelectasis,0,qsvm_bal,node4005,node1393,0.2362204724409448,0.2362204724409448,0.0
+null,xraysiglip,16,Atelectasis,0,svm_linear_bal,node4005,node1393,0.2413793103448276,0.2413793103448276,0.0
+null,xraysiglip,16,Atelectasis,0,svm_rbf_bal,node4005,node1393,0.2439024390243902,0.2439024390243902,0.0
+null,xraysiglip,16,Cardiomegaly,0,qsvm_bal,node4005,node1393,0.2479338842975206,0.2479338842975206,0.0
+null,xraysiglip,16,Cardiomegaly,0,svm_linear_bal,node4005,node1393,0.2705882352941176,0.2705882352941176,0.0
+null,xraysiglip,16,Cardiomegaly,0,svm_rbf_bal,node4005,node1393,0.2601626016260163,0.2601626016260163,0.0
+null,xraysiglip,16,Lung Opacity,0,qsvm_bal,node4005,node1393,0.188034188034188,0.188034188034188,0.0
+null,xraysiglip,16,Lung Opacity,0,svm_linear_bal,node4005,node1393,0.2517482517482518,0.2517482517482518,0.0
+null,xraysiglip,16,Lung Opacity,0,svm_rbf_bal,node4005,node1393,0.2063492063492063,0.2063492063492063,0.0
+null,xraysiglip,16,No Finding,0,qsvm_bal,node4005,node1393,0.42,0.42,0.0
+null,xraysiglip,16,No Finding,0,svm_linear_bal,node4005,node1393,0.326797385620915,0.3157894736842105,0.011007911936704473
+null,xraysiglip,16,No Finding,0,svm_rbf_bal,node4005,node1393,0.4356435643564356,0.4356435643564356,0.0
+null,xraysiglip,16,Pleural Effusion,0,qsvm_bal,node4005,node1393,0.175438596491228,0.175438596491228,0.0
+null,xraysiglip,16,Pleural Effusion,0,svm_linear_bal,node4005,node1393,0.2028985507246377,0.2028985507246377,0.0
+null,xraysiglip,16,Pleural Effusion,0,svm_rbf_bal,node4005,node1393,0.2016806722689075,0.2016806722689075,0.0
+null,xraysiglip,16,Support Devices,0,qsvm_bal,node4005,node1393,0.1785714285714285,0.1785714285714285,0.0
+null,xraysiglip,16,Support Devices,0,svm_linear_bal,node4005,node1393,0.2342342342342342,0.2342342342342342,0.0
+null,xraysiglip,16,Support Devices,0,svm_rbf_bal,node4005,node1393,0.1834862385321101,0.1834862385321101,0.0
+null,xraysiglip,4,Atelectasis,0,qsvm_bal,node3628,node1340,0.2556390977443609,0.2556390977443609,0.0
+null,xraysiglip,4,Atelectasis,0,svm_linear_bal,node3628,node1340,0.2535211267605634,0.2535211267605634,0.0
+null,xraysiglip,4,Atelectasis,0,svm_rbf_bal,node3628,node1340,0.2535211267605634,0.2535211267605634,0.0
+null,xraysiglip,4,Cardiomegaly,0,qsvm_bal,node3628,node1340,0.3093922651933701,0.3093922651933701,0.0
+null,xraysiglip,4,Cardiomegaly,0,svm_linear_bal,node3628,node1340,0.3045685279187817,0.3045685279187817,0.0
+null,xraysiglip,4,Cardiomegaly,0,svm_rbf_bal,node3628,node1340,0.2807017543859649,0.2807017543859649,0.0
+null,xraysiglip,4,Lung Opacity,0,qsvm_bal,node3628,node1340,0.2451612903225806,0.2451612903225806,0.0
+null,xraysiglip,4,Lung Opacity,0,svm_linear_bal,node3628,node1340,0.2237762237762237,0.2237762237762237,0.0
+null,xraysiglip,4,Lung Opacity,0,svm_rbf_bal,node3628,node1340,0.2302158273381295,0.2302158273381295,0.0
+null,xraysiglip,4,No Finding,0,qsvm_bal,node3628,node1340,0.4862745098039215,0.4862745098039215,0.0
+null,xraysiglip,4,No Finding,0,svm_linear_bal,node3628,node1340,0.3910614525139664,0.3910614525139664,0.0
+null,xraysiglip,4,No Finding,0,svm_rbf_bal,node3628,node1340,0.4526748971193415,0.4526748971193415,0.0
+null,xraysiglip,4,Pleural Effusion,0,qsvm_bal,node3628,node1340,0.1864406779661017,0.1864406779661017,0.0
+null,xraysiglip,4,Pleural Effusion,0,svm_linear_bal,node3628,node1340,0.2191780821917808,0.2191780821917808,0.0
+null,xraysiglip,4,Pleural Effusion,0,svm_rbf_bal,node3628,node1340,0.2054794520547945,0.2054794520547945,0.0
+null,xraysiglip,4,Support Devices,0,qsvm_bal,node3628,node1340,0.2142857142857142,0.2142857142857142,0.0
+null,xraysiglip,4,Support Devices,0,svm_linear_bal,node3628,node1340,0.2545454545454545,0.2545454545454545,0.0
+null,xraysiglip,4,Support Devices,0,svm_rbf_bal,node3628,node1340,0.1886792452830188,0.1886792452830188,0.0
+null,xraysiglip,8,Atelectasis,0,qsvm_bal,node4003,node1340,0.2595419847328244,0.2595419847328244,0.0
+null,xraysiglip,8,Atelectasis,0,svm_linear_bal,node4003,node1340,0.304635761589404,0.304635761589404,0.0
+null,xraysiglip,8,Atelectasis,0,svm_rbf_bal,node4003,node1340,0.2480620155038759,0.2480620155038759,0.0
+null,xraysiglip,8,Cardiomegaly,0,qsvm_bal,node4003,node1340,0.2328767123287671,0.2328767123287671,0.0
+null,xraysiglip,8,Cardiomegaly,0,svm_linear_bal,node4003,node1340,0.327683615819209,0.327683615819209,0.0
+null,xraysiglip,8,Cardiomegaly,0,svm_rbf_bal,node4003,node1340,0.2589928057553957,0.2589928057553957,0.0
+null,xraysiglip,8,Lung Opacity,0,qsvm_bal,node4003,node1340,0.2352941176470588,0.2352941176470588,0.0
+null,xraysiglip,8,Lung Opacity,0,svm_linear_bal,node4003,node1340,0.2424242424242424,0.2424242424242424,0.0
+null,xraysiglip,8,Lung Opacity,0,svm_rbf_bal,node4003,node1340,0.2442748091603053,0.2442748091603053,0.0
+null,xraysiglip,8,No Finding,0,qsvm_bal,node4003,node1340,0.411214953271028,0.411214953271028,0.0
+null,xraysiglip,8,No Finding,0,svm_linear_bal,node4003,node1340,0.3908045977011494,0.3908045977011494,0.0
+null,xraysiglip,8,No Finding,0,svm_rbf_bal,node4003,node1340,0.4434782608695652,0.4434782608695652,0.0
+null,xraysiglip,8,Pleural Effusion,0,qsvm_bal,node4003,node1340,0.2131147540983606,0.2131147540983606,0.0
+null,xraysiglip,8,Pleural Effusion,0,svm_linear_bal,node4003,node1340,0.25,0.25,0.0
+null,xraysiglip,8,Pleural Effusion,0,svm_rbf_bal,node4003,node1340,0.1940298507462686,0.1940298507462686,0.0
+null,xraysiglip,8,Support Devices,0,qsvm_bal,node4003,node1340,0.2608695652173913,0.2608695652173913,0.0
+null,xraysiglip,8,Support Devices,0,svm_linear_bal,node4003,node1340,0.2244897959183673,0.2244897959183673,0.0
+null,xraysiglip,8,Support Devices,0,svm_rbf_bal,node4003,node1340,0.247787610619469,0.247787610619469,0.0
+s1,medsiglip-448-v2,8,Atelectasis,0,s1_trained,node1339,node1306,0.4769230769230769,0.4769230769230769,0.0
+s1,rad-dino,8,Atelectasis,0,s1_trained,node1339,node1306,0.3150684931506849,0.3150684931506849,0.0
+s1,xraysiglip,8,Atelectasis,0,s1_trained,node1339,node1306,0.4724409448818897,0.4724409448818897,0.0
+s1,medsiglip-448-v2,8,No Finding,0,s1_trained,node1337,node1460,0.7184466019417476,0.7184466019417476,0.0
+s1,rad-dino,8,No Finding,0,s1_trained,node1337,node1460,0.6564102564102564,0.6564102564102564,0.0
+s1,xraysiglip,8,No Finding,0,s1_trained,node1337,node1460,0.7766990291262136,0.7766990291262136,0.0
+s1,medsiglip-448-v2,8,Pleural Effusion,0,s1_trained,node1912,node1702,0.6260869565217392,0.6260869565217392,0.0
+s1,rad-dino,8,Pleural Effusion,0,s1_trained,node1912,node1702,0.4748201438848921,0.4748201438848921,0.0
+s1,xraysiglip,8,Pleural Effusion,0,s1_trained,node1912,node1702,0.6601941747572816,0.6601941747572816,0.0

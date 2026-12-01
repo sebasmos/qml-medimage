@@ -1,0 +1,919 @@
+group,files_in_group,same_cell_in_group,source_file,protocol,data_or_label,encoder,cell,quantum_arm,comparator,metric,n_seeds
+0,1,1,2026-11_method_uci_datasets/comparison.csv,,banknote,none (tabular),q4 (primary_q),qsvm_b1,linear_bal,auc,10
+0,1,1,2026-11_method_uci_datasets/comparison.csv,,banknote,none (tabular),q4 (primary_q),qsvm_b0.25,linear_bal,auc,10
+1,1,1,2026-11_method_uci_datasets/comparison.csv,,banknote,none (tabular),q4 (primary_q),qsvm_b0.25,rbf_bal,bal_acc,10
+1,1,1,2026-11_method_uci_datasets/comparison.csv,,banknote,none (tabular),q4 (primary_q),qsvm_b0.25,rbf_cv,bal_acc,10
+2,1,1,2026-11_method_uci_datasets/comparison.csv,,banknote,none (tabular),q4 (primary_q),qsvm_b0.25,rbf_bal,f1_min,10
+2,1,1,2026-11_method_uci_datasets/comparison.csv,,banknote,none (tabular),q4 (primary_q),qsvm_b0.25,rbf_cv,f1_min,10
+3,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,fmnist_10c,none (pixels),N1000 q784,qsvm_b1_cvC,rbf_cv,acc,10
+3,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,fmnist_10c,none (pixels),N1000 q784,qsvm_b1,rbf_cv,acc,10
+4,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,fmnist_10c,none (pixels),N1000 q784,qsvm_b1,logreg,acc,10
+4,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,fmnist_10c,none (pixels),N1000 q784,qsvm_b1_cvC,logreg,acc,10
+5,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,fmnist_10c,none (pixels),N1000 q784,qsvm_b1,linear,acc,10
+5,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,fmnist_10c,none (pixels),N1000 q784,qsvm_b1_cvC,linear,acc,10
+6,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,fmnist_10c,none (pixels),N1000 q784,qsvm_b1_cvC,rbf,acc,10
+6,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,fmnist_10c,none (pixels),N1000 q784,qsvm_b1,rbf,acc,10
+7,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,fmnist_10c,none (pixels),N2000 q256,qsvm_b1,logreg,acc,10
+7,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,fmnist_10c,none (pixels),N2000 q256,qsvm_b1,rbf_cv,acc,10
+8,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,fmnist_10c,none (pixels),N2000 q128,qsvm_b1_cvC,linear,acc,10
+8,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,fmnist_10c,none (pixels),N2000 q128,qsvm_b1_cvC,linear,acc,10
+9,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,fmnist_10c,none (pixels),N1000 q16,qsvm_b1,rbf_cv,acc,10
+9,1,1,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,fmnist_10c,none (pixels),N1000 q16,qsvm_b1,rbf_cv,acc,10
+10,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,fmnist_10c,none (pixels),N2000 q8,qsvm_bw,rbf_cv,acc,10
+10,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band A,fmnist_10c,none (pixels),N1000 q16,qsvm_b1,rbf_cv,acc,10
+11,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,fmnist_10c,none (pixels),N1000 q8,qsvm_b1,rbf_cv,acc,10
+11,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,fmnist_10c,none (pixels),N2000 q784,qsvm_bw,rbf,acc,10
+12,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,fmnist_10c,none (pixels),N1000 q32,qsvm_b1,rbf_cv,acc,10
+12,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,fmnist_10c,none (pixels),N2000 q32,qsvm_b1,rbf_cv,acc,10
+12,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,fmnist_10c,none (pixels),N2000 q32,qsvm_b1,rbf_cv,acc,10
+13,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,fmnist_10c,none (pixels),N200 q8,qsvm_b1,rbf_cv,acc,10
+13,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,fmnist_10c,none (pixels),N200 q8,qsvm_bw,linear,acc,10
+14,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band A,fmnist_10c,none (pixels),N1000 q8,qsvm_b1,linear,acc,10
+14,1,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,fmnist_10c,none (pixels),N200 q8,qsvm_bw,linear,acc,10
+15,1,1,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,fmnist_10c,none (pixels),N200 q16,qsvm_b1_cvC,linear,acc,10
+15,1,1,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,fmnist_10c,none (pixels),N200 q16,qsvm_b1_cvC,rbf_cv,acc,10
+16,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,fmnist_10c,none (pixels),N1000 q8,qsvm_b1,linear,acc,10
+16,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,fmnist_10c,none (pixels),N1000 q32,qsvm_b1,linear,acc,10
+17,1,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,fmnist_10c,none (pixels),N2000 q16,qsvm_b1,linear,acc,10
+17,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,fmnist_10c,none (pixels),N2000 q8,qsvm_bw,rbf,acc,10
+18,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,fmnist_10c,none (pixels),N2000 q32,qsvm_b1,rbf,acc,10
+18,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,fmnist_10c,none (pixels),N2000 q32,qsvm_b1,rbf,acc,10
+19,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,fmnist_10c,none (pixels),N2000 q32,qsvm_b1,linear,acc,10
+19,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,fmnist_10c,none (pixels),N1000 q32,qsvm_bw,logreg,acc,10
+20,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,fmnist_10c,none (pixels),N1000 q32,qsvm_b1,logreg,acc,10
+20,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,fmnist_10c,none (pixels),N2000 q8,qsvm_b1_cvC,rbf,acc,10
+21,1,1,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,fmnist_10c,none (pixels),N1000 q8,qsvm_b1,logreg,acc,10
+21,1,1,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,fmnist_10c,none (pixels),N1000 q8,qsvm_b1,logreg,acc,10
+22,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,fmnist_10c,none (pixels),N2000 q16,qsvm_b1_cvC,rbf,acc,10
+22,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,fmnist_10c,none (pixels),N2000 q32,qsvm_b1_cvC,linear,acc,10
+23,1,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,fmnist_10c,none (pixels),N2000 q16,qsvm_b1,logreg,acc,10
+23,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,fmnist_10c,none (pixels),N1000 q8,qsvm_b1_cvC,rbf,acc,10
+24,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,fmnist_10c,none (pixels),N2000 q8,qsvm_b1_cvC,rbf,acc,10
+24,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,fmnist_10c,none (pixels),N2000 q8,qsvm_b1_cvC,linear,acc,10
+25,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,fmnist_10c,none (pixels),N200 q8,qsvm_b1_cvC,logreg,acc,10
+25,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,fmnist_10c,none (pixels),N200 q8,qsvm_bw,logreg,acc,10
+26,1,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,fmnist_10c,none (pixels),N1000 q16,qsvm_b1_cvC,logreg,acc,10
+26,1,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,fmnist_10c,none (pixels),N2000 q8,qsvm_b1_cvC,logreg,acc,10
+27,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,fmnist_coat_v_pullover,none (pixels),N1000 q784,qsvm_b1,rbf_cv,acc,10
+27,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,fmnist_coat_v_pullover,none (pixels),N1000 q784,qsvm_b1_cvC,rbf_cv,acc,10
+28,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,fmnist_coat_v_pullover,none (pixels),N1000 q784,qsvm_b1_cvC,rbf,acc,10
+28,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,fmnist_coat_v_pullover,none (pixels),N1000 q784,qsvm_b1,rbf,acc,10
+29,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,fmnist_coat_v_pullover,none (pixels),N1000 q784,qsvm_b1,logreg,acc,10
+29,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,fmnist_coat_v_pullover,none (pixels),N1000 q784,qsvm_b1_cvC,logreg,acc,10
+30,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,fmnist_coat_v_pullover,none (pixels),N1000 q784,qsvm_b1,linear,acc,10
+30,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,fmnist_coat_v_pullover,none (pixels),N1000 q784,qsvm_b1_cvC,linear,acc,10
+31,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,fmnist_coat_v_pullover,none (pixels),N2000 q256,qsvm_b1,rbf,acc,10
+31,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,fmnist_coat_v_pullover,none (pixels),N2000 q256,qsvm_b1_cvC,rbf_cv,acc,10
+32,1,1,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,fmnist_coat_v_pullover,none (pixels),N2000 q8,qsvm_b1,rbf_cv,acc,10
+32,1,1,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,fmnist_coat_v_pullover,none (pixels),N2000 q8,qsvm_b1,rbf_cv,acc,10
+33,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,fmnist_coat_v_pullover,none (pixels),N200 q8,qsvm_b1_cvC,rbf_cv,acc,10
+33,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,fmnist_coat_v_pullover,none (pixels),N200 q8,qsvm_bw,rbf_cv,acc,10
+33,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,fmnist_coat_v_pullover,none (pixels),N200 q8,qsvm_bw,rbf_cv,acc,10
+34,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band A,fmnist_coat_v_pullover,none (pixels),N1000 q16,qsvm_b1,rbf,acc,10
+34,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,fmnist_coat_v_pullover,none (pixels),N1000 q8,qsvm_b1,logreg,acc,10
+35,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,fmnist_coat_v_pullover,none (pixels),N1000 q128,qsvm_b1_cvC,logreg,acc,10
+35,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,fmnist_coat_v_pullover,none (pixels),N2000 q16,qsvm_b1_cvC,rbf_cv,acc,10
+36,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,fmnist_coat_v_pullover,none (pixels),N200 q8,qsvm_bw,rbf,acc,10
+36,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band A,fmnist_coat_v_pullover,none (pixels),N200 q16,qsvm_b1,rbf_cv,acc,10
+36,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,fmnist_coat_v_pullover,none (pixels),N200 q8,qsvm_bw,logreg,acc,10
+37,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,fmnist_coat_v_pullover,none (pixels),N2000 q32,qsvm_bw,logreg,acc,10
+37,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,fmnist_coat_v_pullover,none (pixels),N1000 q128,qsvm_bw,logreg,acc,10
+38,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,fmnist_coat_v_pullover,none (pixels),N2000 q64,qsvm_bw,logreg,acc,10
+38,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,fmnist_coat_v_pullover,none (pixels),N1000 q64,qsvm_b1,rbf,acc,10
+39,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,fmnist_coat_v_pullover,none (pixels),N200 q8,qsvm_b1,rbf,acc,10
+39,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band A,fmnist_coat_v_pullover,none (pixels),N200 q16,qsvm_b1_cvC,linear,acc,10
+40,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,fmnist_coat_v_pullover,none (pixels),N2000 q32,qsvm_b1,rbf,acc,10
+40,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,fmnist_coat_v_pullover,none (pixels),N1000 q32,qsvm_b1,linear,acc,10
+41,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,fmnist_coat_v_pullover,none (pixels),N1000 q16,qsvm_b1_cvC,linear,acc,10
+41,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,fmnist_coat_v_pullover,none (pixels),N1000 q32,qsvm_b1,linear,acc,10
+42,1,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,fmnist_coat_v_pullover,none (pixels),N2000 q8,qsvm_bw,linear,acc,10
+42,1,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,fmnist_coat_v_pullover,none (pixels),N1000 q16,qsvm_b1_cvC,linear,acc,10
+43,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,fmnist_coat_v_pullover,none (pixels),N2000 q64,qsvm_b1,rbf,acc,10
+43,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,fmnist_coat_v_pullover,none (pixels),N1000 q16,qsvm_b1_cvC,logreg,acc,10
+44,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,fmnist_coat_v_pullover,none (pixels),N1000 q32,qsvm_b1,logreg,acc,10
+44,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,fmnist_coat_v_pullover,none (pixels),N2000 q32,qsvm_b1,logreg,acc,10
+45,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,fmnist_coat_v_pullover,none (pixels),N2000 q32,qsvm_b1_cvC,rbf,acc,10
+45,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,fmnist_coat_v_pullover,none (pixels),N2000 q32,qsvm_b1_cvC,rbf,acc,10
+46,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,fmnist_coat_v_pullover,none (pixels),N2000 q64,qsvm_b1_cvC,logreg,acc,10
+46,2,0,2026-11_method_mnist_fmnist/comparison.csv,their/band A,fmnist_coat_v_pullover,none (pixels),N2000 q16,qsvm_b1_cvC,rbf,acc,10
+47,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,fmnist_coat_v_pullover,none (pixels),N2000 q32,qsvm_b1_cvC,linear,acc,10
+47,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,fmnist_coat_v_pullover,none (pixels),N1000 q8,qsvm_bw,logreg,acc,10
+48,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,fmnist_coat_v_pullover,none (pixels),N2000 q8,qsvm_b1_cvC,linear,acc,10
+48,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,fmnist_coat_v_pullover,none (pixels),N2000 q8,qsvm_b1_cvC,rbf,acc,10
+49,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,fmnist_coat_v_pullover,none (pixels),N1000 q8,qsvm_b1_cvC,linear,acc,10
+49,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,fmnist_coat_v_pullover,none (pixels),N1000 q8,qsvm_b1_cvC,linear,acc,10
+50,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,fmnist_coat_v_pullover,none (pixels),N2000 q784,qsvm_bw,logreg,acc,10
+50,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,fmnist_coat_v_pullover,none (pixels),N2000 q8,qsvm_b1_cvC,rbf,acc,10
+51,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,fmnist_shirt_v_tshirt,none (pixels),N1000 q784,qsvm_b1,rbf_cv,acc,10
+51,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,fmnist_shirt_v_tshirt,none (pixels),N1000 q784,qsvm_b1,rbf_cv,acc,10
+52,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,fmnist_shirt_v_tshirt,none (pixels),N1000 q256,qsvm_b1,rbf,acc,10
+52,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,fmnist_shirt_v_tshirt,none (pixels),N1000 q256,qsvm_b1,rbf_cv,acc,10
+53,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,fmnist_shirt_v_tshirt,none (pixels),N1000 q256,qsvm_b1_cvC,rbf,acc,10
+53,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,fmnist_shirt_v_tshirt,none (pixels),N1000 q256,qsvm_b1_cvC,rbf_cv,acc,10
+54,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,fmnist_shirt_v_tshirt,none (pixels),N200 q8,qsvm_b1_cvC,linear,acc,10
+54,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,fmnist_shirt_v_tshirt,none (pixels),N200 q8,qsvm_b1_cvC,rbf_cv,acc,10
+55,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,fmnist_shirt_v_tshirt,none (pixels),N200 q8,qsvm_bw,linear,acc,10
+55,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,fmnist_shirt_v_tshirt,none (pixels),N200 q8,qsvm_bw,rbf_cv,acc,10
+56,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,fmnist_shirt_v_tshirt,none (pixels),N200 q16,qsvm_b1_cvC,linear,acc,10
+56,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,fmnist_shirt_v_tshirt,none (pixels),N200 q16,qsvm_b1,linear,acc,10
+57,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,fmnist_shirt_v_tshirt,none (pixels),N1000 q128,qsvm_b1,rbf,acc,10
+57,2,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,fmnist_shirt_v_tshirt,none (pixels),N2000 q8,qsvm_bw,rbf_cv,acc,10
+57,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,fmnist_shirt_v_tshirt,none (pixels),N1000 q128,qsvm_b1_cvC,rbf_cv,acc,10
+58,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,fmnist_shirt_v_tshirt,none (pixels),N1000 q128,qsvm_b1,rbf_cv,acc,10
+58,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,fmnist_shirt_v_tshirt,none (pixels),N1000 q128,qsvm_b1_cvC,logreg,acc,10
+59,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,fmnist_shirt_v_tshirt,none (pixels),N1000 q128,qsvm_b1,rbf,acc,10
+59,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,fmnist_shirt_v_tshirt,none (pixels),N2000 q8,qsvm_bw,rbf_cv,acc,10
+60,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,fmnist_shirt_v_tshirt,none (pixels),N2000 q8,qsvm_bw,rbf_cv,acc,10
+60,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,fmnist_shirt_v_tshirt,none (pixels),N1000 q128,qsvm_b1_cvC,linear,acc,10
+61,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,fmnist_shirt_v_tshirt,none (pixels),N1000 q64,qsvm_b1_cvC,rbf_cv,acc,10
+61,2,0,2026-11_method_mnist_fmnist/comparison.csv,their/band A,fmnist_shirt_v_tshirt,none (pixels),N1000 q16,qsvm_b1,rbf,acc,10
+62,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band A,fmnist_shirt_v_tshirt,none (pixels),N1000 q8,qsvm_b1_cvC,rbf_cv,acc,10
+62,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band A,fmnist_shirt_v_tshirt,none (pixels),N1000 q16,qsvm_b1,linear,acc,10
+63,1,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,fmnist_shirt_v_tshirt,none (pixels),N1000 q8,qsvm_b1,rbf,acc,10
+63,1,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,fmnist_shirt_v_tshirt,none (pixels),N2000 q8,qsvm_b1_cvC,rbf_cv,acc,10
+64,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,fmnist_shirt_v_tshirt,none (pixels),N1000 q8,qsvm_b1,linear,acc,10
+64,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,fmnist_shirt_v_tshirt,none (pixels),N1000 q8,qsvm_b1,linear,acc,10
+65,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,fmnist_shirt_v_tshirt,none (pixels),N2000 q16,qsvm_b1,logreg,acc,10
+65,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,fmnist_shirt_v_tshirt,none (pixels),N1000 q64,qsvm_b1,rbf,acc,10
+66,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,fmnist_shirt_v_tshirt,none (pixels),N2000 q32,qsvm_b1,logreg,acc,10
+66,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,fmnist_shirt_v_tshirt,none (pixels),N2000 q32,qsvm_b1_cvC,logreg,acc,10
+67,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,fmnist_shirt_v_tshirt,none (pixels),N2000 q8,qsvm_bw,linear,acc,10
+67,1,1,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,fmnist_shirt_v_tshirt,none (pixels),N2000 q8,qsvm_bw,linear,acc,10
+68,1,1,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,fmnist_shirt_v_tshirt,none (pixels),N2000 q16,qsvm_b1_cvC,logreg,acc,10
+68,1,1,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,fmnist_shirt_v_tshirt,none (pixels),N2000 q16,qsvm_b1_cvC,rbf,acc,10
+69,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band A,fmnist_shirt_v_tshirt,none (pixels),N2000 q8,qsvm_b1_cvC,rbf,acc,10
+69,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,fmnist_shirt_v_tshirt,none (pixels),N2000 q16,qsvm_b1_cvC,linear,acc,10
+70,1,1,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,fmnist_shirt_v_tshirt,none (pixels),N2000 q8,qsvm_b1_cvC,logreg,acc,10
+70,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,fmnist_shirt_v_tshirt,none (pixels),N2000 q8,qsvm_b1_cvC,rbf,acc,10
+71,1,1,2026-11_method_best_classical/comparison.csv,pooled/oracle,insurance,medsiglip-448-v2,q4,qsvm_bal,"best classical (pooled set, oracle selection)",F1,10
+71,1,1,2026-11_method_best_classical/comparison.csv,full/oracle,insurance,medsiglip-448-v2,q4,qsvm_bal,"best classical (full set, oracle selection)",F1,10
+72,1,1,2026-11_method_best_classical/comparison.csv,pooled/oracle,insurance,medsiglip-448-v2,q4,qsvm_bal_b0.25,"best classical (pooled set, oracle selection)",F1,10
+72,1,1,2026-11_method_best_classical/comparison.csv,full/oracle,insurance,medsiglip-448-v2,q4,qsvm_bal_b0.25,"best classical (full set, oracle selection)",F1,10
+73,1,1,2026-11_method_best_classical/comparison.csv,full/cv,insurance,medsiglip-448-v2,q4,qsvm_bal,"best classical (full set, CV selection)",F1,10
+73,1,1,2026-11_method_best_classical/comparison.csv,pooled/cv,insurance,medsiglip-448-v2,q4,qsvm_bal,"best classical (pooled set, CV selection)",F1,10
+74,1,1,2026-11_method_best_classical/comparison.csv,pooled/cv,insurance,medsiglip-448-v2,q4,qsvm_bal_b0.25,"best classical (pooled set, CV selection)",F1,10
+74,1,1,2026-11_method_best_classical/comparison.csv,full/cv,insurance,medsiglip-448-v2,q4,qsvm_bal_b0.25,"best classical (full set, CV selection)",F1,10
+75,1,1,2026-11_method_best_classical/comparison.csv,pooled/cv,insurance,medsiglip-448-v2,q8,qsvm_bal,"best classical (pooled set, CV selection)",F1,10
+75,1,1,2026-11_method_best_classical/comparison.csv,full/cv,insurance,medsiglip-448-v2,q8,qsvm_bal,"best classical (full set, CV selection)",F1,10
+76,1,1,2026-11_method_best_classical/comparison.csv,pooled/cv,insurance,medsiglip-448-v2,q8,qsvm_bal_b0.25,"best classical (pooled set, CV selection)",F1,10
+76,1,1,2026-11_method_best_classical/comparison.csv,full/cv,insurance,medsiglip-448-v2,q8,qsvm_bal_b0.25,"best classical (full set, CV selection)",F1,10
+77,1,1,2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,,insurance,medsiglip-448-v2,ntrain=283,HB_cka_select,C7_cka_select,auc,20
+77,1,1,2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,,insurance,medsiglip-448-v2,ntrain=283,HB_cka_select,C7t_cka_select,auc,20
+78,2,0,2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,,insurance,medsiglip-448-v2,ntrain=200,pqk_cv,rbf_cv,auc,20
+78,2,0,2026-11_method_hybrid_kernels_pqk/c2c_contrasts.csv,,insurance,medsiglip-448-v2,sample=draw 0 ntrain=200,pqk_cv,rbf_cv,auc,20
+79,2,1,2026-11_method_hybrid_kernels_pqk/l56c_cells.csv,arm pls,insurance,medsiglip-448-v2,"small(4,8,12)",pqk_cv,rbf_cv,auc,20
+79,2,1,2026-11_method_hybrid_kernels_pqk/l56b_cells.csv,arm fair,insurance,medsiglip-448-v2,"small(4,8,12)",pqk_cv,rbf_cv,auc,20
+80,2,1,2026-11_method_hybrid_kernels_pqk/l56b_cells.csv,arm fair,insurance,medsiglip-448-v2,"small(4,8,12)",fid_cv,rbf_cv,auc,20
+80,2,1,2026-11_method_hybrid_kernels_pqk/l56c_cells.csv,arm pls,insurance,medsiglip-448-v2,"small(4,8,12)",fid_cv,rbf_cv,auc,20
+81,2,0,2026-11_method_hybrid_kernels_pqk/c2c_contrasts.csv,,insurance,medsiglip-448-v2,sample=draw 0 ntrain=100,pqk_cv,rbf_cv,auc,20
+81,2,0,2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,,insurance,medsiglip-448-v2,ntrain=100,pqk_cv,rbf_cv,auc,20
+82,2,0,2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,,insurance,medsiglip-448-v2,ntrain=200,fid_cv,rbf_cv,auc,20
+82,2,0,2026-11_method_hybrid_kernels_pqk/c2c_contrasts.csv,,insurance,medsiglip-448-v2,sample=draw 0 ntrain=200,fid_cv,rbf_cv,auc,20
+83,2,1,2026-11_method_hybrid_kernels_pqk/l56b_cells.csv,arm fair,insurance,medsiglip-448-v2,q128,HB_alignf,C7t_alignf,auc,20
+83,2,1,2026-11_method_hybrid_kernels_pqk/l56c_cells.csv,arm pls,insurance,medsiglip-448-v2,q128,HB_alignf,C7t_alignf,auc,20
+84,2,1,2026-11_method_hybrid_kernels_pqk/l56c_cells.csv,arm pls,insurance,medsiglip-448-v2,q64,HB_alignf,C7t_alignf,auc,20
+84,2,1,2026-11_method_hybrid_kernels_pqk/l56b_cells.csv,arm fair,insurance,medsiglip-448-v2,q64,HB_alignf,C7t_alignf,auc,20
+85,2,1,2026-11_method_hybrid_kernels_pqk/l56b_cells.csv,arm fair,insurance,medsiglip-448-v2,q128,fid_cv,rbf_cv,auc,20
+85,2,1,2026-11_method_hybrid_kernels_pqk/l56c_cells.csv,arm pls,insurance,medsiglip-448-v2,q128,fid_cv,rbf_cv,auc,20
+86,2,0,2026-11_method_hybrid_kernels_pqk/c2c_contrasts.csv,,insurance,medsiglip-448-v2,sample=draw 0 ntrain=100,fid_cv,rbf_cv,auc,20
+86,2,0,2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,,insurance,medsiglip-448-v2,ntrain=100,fid_cv,rbf_cv,auc,20
+87,2,1,2026-11_method_hybrid_kernels_pqk/l56c_cells.csv,arm pls,insurance,medsiglip-448-v2,"small(4,8,12)",HB_alignf,C7t_alignf,auc,20
+87,2,1,2026-11_method_hybrid_kernels_pqk/l56b_cells.csv,arm fair,insurance,medsiglip-448-v2,"small(4,8,12)",HB_alignf,C7t_alignf,auc,20
+88,2,1,2026-11_method_hybrid_kernels_pqk/l56b_cells.csv,arm fair,insurance,medsiglip-448-v2,q64,fid_cv,rbf_cv,auc,20
+88,2,1,2026-11_method_hybrid_kernels_pqk/l56c_cells.csv,arm pls,insurance,medsiglip-448-v2,q64,fid_cv,rbf_cv,auc,20
+89,2,1,2026-11_method_hybrid_kernels_pqk/l56c_cells.csv,arm pls,insurance,medsiglip-448-v2,q64,pqk_cv,rbf_cv,auc,20
+89,2,1,2026-11_method_hybrid_kernels_pqk/l56b_cells.csv,arm fair,insurance,medsiglip-448-v2,q64,pqk_cv,rbf_cv,auc,20
+90,2,1,2026-11_method_hybrid_kernels_pqk/l56b_cells.csv,arm fair,insurance,medsiglip-448-v2,q128,pqk_cv,rbf_cv,auc,20
+90,2,1,2026-11_method_hybrid_kernels_pqk/l56c_cells.csv,arm pls,insurance,medsiglip-448-v2,q128,pqk_cv,rbf_cv,auc,20
+91,1,1,2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,,insurance,medsiglip-448-v2,ntrain=283,HB_cka_select,C7_cka_select,f1,20
+91,1,1,2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,,insurance,medsiglip-448-v2,ntrain=283,HB_cka_select,C7t_cka_select,f1,20
+92,2,1,2026-11_extract/summary.csv,,insurance,medsiglip-v2,q16,qsvm,lin,F1,10
+92,2,1,2026-11_rerun_v2/comparison.csv,,insurance,medsiglip-v2,q16,qsvm_bal,svm_linear_bal,F1,10
+93,2,1,2026-11_extract/summary.csv,,insurance,medsiglip-v2,q8,qsvm,rbf,F1,10
+93,2,1,2026-11_rerun_v2/comparison.csv,,insurance,medsiglip-v2,q8,qsvm_bal,svm_rbf_bal,F1,10
+94,2,1,2026-11_rerun_v2/comparison.csv,,insurance,medsiglip-v2,q16,qsvm_bal,svm_rbf_bal,F1,10
+94,2,1,2026-11_extract/summary.csv,,insurance,medsiglip-v2,q16,qsvm,rbf,F1,10
+95,2,1,2026-11_extract/summary.csv,,insurance,medsiglip-v2,q8,qsvm,lin,F1,10
+95,2,1,2026-11_rerun_v2/comparison.csv,,insurance,medsiglip-v2,q8,qsvm_bal,svm_linear_bal,F1,10
+96,2,1,2026-11_rerun_v2/comparison.csv,,insurance,medsiglip-v2,q4,qsvm_bal,svm_rbf_bal,F1,10
+96,2,1,2026-11_extract/summary.csv,,insurance,medsiglip-v2,q4,qsvm,rbf,F1,10
+97,1,1,2026-11_method_best_classical/comparison.csv,full/cv,insurance,rad-dino,q4,qsvm_bal_b0.25,"best classical (full set, CV selection)",F1,10
+97,1,1,2026-11_method_best_classical/comparison.csv,pooled/cv,insurance,rad-dino,q4,qsvm_bal_b0.25,"best classical (pooled set, CV selection)",F1,10
+98,1,1,2026-11_method_best_classical/comparison.csv,full/cv,insurance,rad-dino,q4,qsvm_bal,"best classical (full set, CV selection)",F1,10
+98,1,1,2026-11_method_best_classical/comparison.csv,pooled/cv,insurance,rad-dino,q4,qsvm_bal,"best classical (pooled set, CV selection)",F1,10
+99,1,1,2026-11_method_best_classical/comparison.csv,pooled/cv,insurance,rad-dino,q8,qsvm_bal_b0.25,"best classical (pooled set, CV selection)",F1,10
+99,1,1,2026-11_method_best_classical/comparison.csv,full/cv,insurance,rad-dino,q8,qsvm_bal_b0.25,"best classical (full set, CV selection)",F1,10
+100,1,1,2026-11_method_best_classical/comparison.csv,full/cv,insurance,rad-dino,q8,qsvm_bal,"best classical (full set, CV selection)",F1,10
+100,1,1,2026-11_method_best_classical/comparison.csv,pooled/cv,insurance,rad-dino,q8,qsvm_bal,"best classical (pooled set, CV selection)",F1,10
+101,1,1,2026-11_method_best_classical/comparison.csv,full/cv,insurance,rad-dino,q16,qsvm_bal_b0.25,"best classical (full set, CV selection)",F1,10
+101,1,1,2026-11_method_best_classical/comparison.csv,pooled/cv,insurance,rad-dino,q16,qsvm_bal_b0.25,"best classical (pooled set, CV selection)",F1,10
+102,2,1,2026-11_rerun_v2/comparison.csv,,insurance,rad-dino,q4,qsvm_bal,svm_rbf_bal,F1,10
+102,2,1,2026-11_extract/summary.csv,,insurance,rad-dino,q4,qsvm,rbf,F1,10
+103,1,1,2026-11_method_best_classical/comparison.csv,full/cv,insurance,rad-dino,q16,qsvm_bal,"best classical (full set, CV selection)",F1,10
+103,1,1,2026-11_method_best_classical/comparison.csv,pooled/cv,insurance,rad-dino,q16,qsvm_bal,"best classical (pooled set, CV selection)",F1,10
+104,2,1,2026-11_rerun_v2/comparison.csv,,insurance,rad-dino,q16,qsvm_bal,svm_rbf_bal,F1,10
+104,2,1,2026-11_extract/summary.csv,,insurance,rad-dino,q16,qsvm,rbf,F1,10
+105,2,1,2026-11_extract/summary.csv,,insurance,rad-dino,q8,qsvm,rbf,F1,10
+105,2,1,2026-11_rerun_v2/comparison.csv,,insurance,rad-dino,q8,qsvm_bal,svm_rbf_bal,F1,10
+106,2,1,2026-11_rerun_v2/comparison.csv,,insurance,rad-dino,q16,qsvm_bal,svm_linear_bal,F1,10
+106,2,1,2026-11_extract/summary.csv,,insurance,rad-dino,q16,qsvm,lin,F1,10
+107,2,1,2026-11_extract/summary.csv,,insurance,rad-dino,q4,qsvm,lin,F1,10
+107,2,1,2026-11_rerun_v2/comparison.csv,,insurance,rad-dino,q4,qsvm_bal,svm_linear_bal,F1,10
+108,2,1,2026-11_extract/summary.csv,,insurance,rad-dino,q8,qsvm,lin,F1,10
+108,2,1,2026-11_rerun_v2/comparison.csv,,insurance,rad-dino,q8,qsvm_bal,svm_linear_bal,F1,10
+109,2,0,2026-11_method_hybrid_kernels_pqk/c2c_contrasts.csv,,insurance,rad-dino,sample=draw 0 ntrain=200,pqk_cv,rbf_cv,auc,20
+109,2,0,2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,,insurance,rad-dino,ntrain=200,pqk_cv,rbf_cv,auc,20
+110,2,0,2026-11_method_hybrid_kernels_pqk/c2c_contrasts.csv,,insurance,rad-dino,sample=draw 0 ntrain=100,pqk_cv,rbf_cv,auc,20
+110,2,0,2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,,insurance,rad-dino,ntrain=100,pqk_cv,rbf_cv,auc,20
+111,2,0,2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,,insurance,rad-dino,ntrain=200,fid_cv,rbf_cv,auc,20
+111,2,0,2026-11_method_hybrid_kernels_pqk/c2c_contrasts.csv,,insurance,rad-dino,sample=draw 0 ntrain=200,fid_cv,rbf_cv,auc,20
+112,2,0,2026-11_method_hybrid_kernels_pqk/c2c_contrasts.csv,,insurance,rad-dino,sample=draw 0 ntrain=100,fid_cv,rbf_cv,auc,20
+112,2,0,2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,,insurance,rad-dino,ntrain=100,fid_cv,rbf_cv,auc,20
+113,2,1,2026-11_method_hybrid_kernels_pqk/l56b_cells.csv,arm fair,insurance,rad-dino,q64,HB_alignf,C7t_alignf,auc,20
+113,2,1,2026-11_method_hybrid_kernels_pqk/l56c_cells.csv,arm pls,insurance,rad-dino,q64,HB_alignf,C7t_alignf,auc,20
+114,2,1,2026-11_method_hybrid_kernels_pqk/l56c_cells.csv,arm pls,insurance,rad-dino,q64,fid_cv,rbf_cv,auc,20
+114,2,1,2026-11_method_hybrid_kernels_pqk/l56b_cells.csv,arm fair,insurance,rad-dino,q64,fid_cv,rbf_cv,auc,20
+115,2,1,2026-11_method_hybrid_kernels_pqk/l56b_cells.csv,arm fair,insurance,rad-dino,"small(4,8,12)",fid_cv,rbf_cv,auc,20
+115,2,1,2026-11_method_hybrid_kernels_pqk/l56c_cells.csv,arm pls,insurance,rad-dino,"small(4,8,12)",fid_cv,rbf_cv,auc,20
+116,2,1,2026-11_method_hybrid_kernels_pqk/l56c_cells.csv,arm pls,insurance,rad-dino,"small(4,8,12)",HB_alignf,C7t_alignf,auc,20
+116,2,1,2026-11_method_hybrid_kernels_pqk/l56b_cells.csv,arm fair,insurance,rad-dino,"small(4,8,12)",HB_alignf,C7t_alignf,auc,20
+117,2,1,2026-11_method_hybrid_kernels_pqk/l56b_cells.csv,arm fair,insurance,rad-dino,q128,fid_cv,rbf_cv,auc,20
+117,2,1,2026-11_method_hybrid_kernels_pqk/l56c_cells.csv,arm pls,insurance,rad-dino,q128,fid_cv,rbf_cv,auc,20
+118,2,1,2026-11_method_hybrid_kernels_pqk/l56c_cells.csv,arm pls,insurance,rad-dino,q128,HB_alignf,C7t_alignf,auc,20
+118,2,1,2026-11_method_hybrid_kernels_pqk/l56b_cells.csv,arm fair,insurance,rad-dino,q128,HB_alignf,C7t_alignf,auc,20
+119,2,1,2026-11_method_hybrid_kernels_pqk/l56b_cells.csv,arm fair,insurance,rad-dino,"small(4,8,12)",pqk_cv,rbf_cv,auc,20
+119,2,1,2026-11_method_hybrid_kernels_pqk/l56c_cells.csv,arm pls,insurance,rad-dino,"small(4,8,12)",pqk_cv,rbf_cv,auc,20
+120,2,1,2026-11_method_hybrid_kernels_pqk/l56c_cells.csv,arm pls,insurance,rad-dino,q64,pqk_cv,rbf_cv,auc,20
+120,2,1,2026-11_method_hybrid_kernels_pqk/l56b_cells.csv,arm fair,insurance,rad-dino,q64,pqk_cv,rbf_cv,auc,20
+121,2,1,2026-11_method_hybrid_kernels_pqk/l56b_cells.csv,arm fair,insurance,rad-dino,q128,pqk_cv,rbf_cv,auc,20
+121,2,1,2026-11_method_hybrid_kernels_pqk/l56c_cells.csv,arm pls,insurance,rad-dino,q128,pqk_cv,rbf_cv,auc,20
+122,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N2000 q784,qsvm_b1,linear,acc,10
+122,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N2000 q784,qsvm_b1,linear,acc,10
+122,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N2000 q784,qsvm_b1_cvC,linear,acc,10
+123,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N1000 q784,qsvm_b1,linear,acc,10
+123,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N1000 q784,qsvm_b1_cvC,linear,acc,10
+123,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N1000 q784,qsvm_b1,linear,acc,10
+124,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N2000 q784,qsvm_b1_cvC,logreg,acc,10
+124,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N2000 q784,qsvm_b1,logreg,acc,10
+125,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N2000 q784,qsvm_b1_cvC,rbf_cv,acc,10
+125,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N2000 q784,qsvm_b1_cvC,rbf,acc,10
+125,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N2000 q784,qsvm_b1,rbf_cv,acc,10
+125,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N2000 q784,qsvm_b1,rbf,acc,10
+125,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N2000 q784,qsvm_b1,rbf,acc,10
+126,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N1000 q784,qsvm_b1,logreg,acc,10
+126,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N1000 q784,qsvm_b1,logreg,acc,10
+126,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N1000 q784,qsvm_b1_cvC,logreg,acc,10
+127,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N1000 q784,qsvm_b1,rbf,acc,10
+127,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N1000 q784,qsvm_b1_cvC,rbf,acc,10
+127,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N1000 q784,qsvm_b1,rbf,acc,10
+128,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N1000 q784,qsvm_b1_cvC,rbf_cv,acc,10
+128,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N1000 q784,qsvm_b1,rbf_cv,acc,10
+129,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N1000 q256,qsvm_b1_cvC,logreg,acc,10
+129,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N1000 q256,qsvm_b1_cvC,logreg,acc,10
+130,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N1000 q256,qsvm_b1_cvC,linear,acc,10
+130,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N1000 q256,qsvm_b1_cvC,linear,acc,10
+131,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N1000 q256,qsvm_b1_cvC,rbf_cv,acc,10
+131,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N1000 q256,qsvm_b1_cvC,rbf_cv,acc,10
+132,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N2000 q256,qsvm_b1_cvC,rbf_cv,acc,10
+132,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N2000 q256,qsvm_b1_cvC,rbf_cv,acc,10
+133,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N2000 q256,qsvm_b1_cvC,linear,acc,10
+133,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N2000 q256,qsvm_b1_cvC,linear,acc,10
+134,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N1000 q128,qsvm_b1_cvC,logreg,acc,10
+134,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N1000 q128,qsvm_b1_cvC,logreg,acc,10
+135,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N1000 q128,qsvm_b1_cvC,rbf,acc,10
+135,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N1000 q128,qsvm_b1_cvC,rbf,acc,10
+136,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N2000 q128,qsvm_b1,logreg,acc,10
+136,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N2000 q128,qsvm_b1,linear,acc,10
+137,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N2000 q128,qsvm_b1_cvC,logreg,acc,10
+137,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N2000 q128,qsvm_b1_cvC,linear,acc,10
+138,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N2000 q128,qsvm_b1,rbf_cv,acc,10
+138,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_0v1,none (pixels),N200 q8,qsvm_bw,linear,acc,10
+139,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_0v1,none (pixels),N200 q8,qsvm_bw,logreg,acc,10
+139,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N2000 q128,qsvm_b1_cvC,rbf_cv,acc,10
+140,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N2000 q128,qsvm_b1_cvC,rbf,acc,10
+140,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_0v1,none (pixels),N200 q16,qsvm_b1_cvC,logreg,acc,10
+140,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N2000 q128,qsvm_b1_cvC,rbf,acc,10
+141,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N200 q16,qsvm_b1_cvC,linear,acc,10
+141,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N200 q16,qsvm_b1,linear,acc,10
+141,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N200 q16,qsvm_b1_cvC,logreg,acc,10
+141,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N200 q16,qsvm_b1,logreg,acc,10
+142,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N1000 q784,qsvm_bw,rbf,acc,10
+142,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N2000 q784,qsvm_bw,linear,acc,10
+143,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N1000 q64,qsvm_b1,linear,acc,10
+143,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N1000 q64,qsvm_b1,linear,acc,10
+144,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N200 q16,qsvm_b1_cvC,linear,acc,10
+144,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N200 q16,qsvm_b1,linear,acc,10
+144,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N200 q16,qsvm_b1,logreg,acc,10
+144,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N200 q16,qsvm_b1_cvC,logreg,acc,10
+145,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N1000 q64,qsvm_b1,logreg,acc,10
+145,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N1000 q64,qsvm_b1_cvC,linear,acc,10
+146,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N2000 q784,qsvm_bw,logreg,acc,10
+146,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N2000 q784,qsvm_bw,logreg,acc,10
+147,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N1000 q128,qsvm_bw,rbf_cv,acc,10
+147,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N2000 q64,qsvm_bw,linear,acc,10
+148,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N2000 q784,qsvm_bw,rbf_cv,acc,10
+148,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N2000 q784,qsvm_bw,rbf,acc,10
+149,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N1000 q16,qsvm_b1,linear,acc,10
+149,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N1000 q16,qsvm_b1,logreg,acc,10
+149,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N1000 q8,qsvm_bw,linear,acc,10
+149,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N1000 q16,qsvm_b1,linear,acc,10
+150,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N200 q8,qsvm_bw,logreg,acc,10
+150,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N200 q8,qsvm_b1,logreg,acc,10
+150,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N200 q8,qsvm_b1,logreg,acc,10
+150,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N200 q8,qsvm_bw,logreg,acc,10
+151,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_0v1,none (pixels),N200 q8,qsvm_b1_cvC,rbf,acc,10
+151,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N1000 q64,qsvm_b1_cvC,rbf_cv,acc,10
+152,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N1000 q16,qsvm_b1_cvC,rbf_cv,acc,10
+152,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N1000 q16,qsvm_b1,rbf,acc,10
+152,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N1000 q16,qsvm_b1,rbf_cv,acc,10
+152,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N1000 q16,qsvm_b1,rbf,acc,10
+153,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N1000 q8,qsvm_b1,linear,acc,10
+153,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N1000 q16,qsvm_b1_cvC,logreg,acc,10
+154,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N1000 q64,qsvm_b1_cvC,rbf,acc,10
+154,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N1000 q64,qsvm_b1_cvC,rbf,acc,10
+155,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N1000 q8,qsvm_bw,linear,acc,10
+155,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N1000 q8,qsvm_b1_cvC,linear,acc,10
+155,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N1000 q8,qsvm_b1_cvC,rbf,acc,10
+156,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N1000 q16,qsvm_b1_cvC,linear,acc,10
+156,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N1000 q16,qsvm_b1_cvC,logreg,acc,10
+157,1,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_0v1,none (pixels),N2000 q8,qsvm_b1_cvC,rbf_cv,acc,10
+157,1,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_0v1,none (pixels),N200 q8,qsvm_b1_cvC,rbf,acc,10
+158,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N1000 q32,qsvm_b1_cvC,logreg,acc,10
+158,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N1000 q32,qsvm_b1,logreg,acc,10
+159,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N2000 q64,qsvm_b1,linear,acc,10
+159,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N2000 q64,qsvm_b1_cvC,linear,acc,10
+160,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N1000 q32,qsvm_b1_cvC,logreg,acc,10
+160,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N1000 q32,qsvm_b1,logreg,acc,10
+161,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N1000 q32,qsvm_b1_cvC,linear,acc,10
+161,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N1000 q32,qsvm_b1,linear,acc,10
+162,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N1000 q8,qsvm_bw,rbf_cv,acc,10
+162,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N1000 q8,qsvm_b1_cvC,rbf_cv,acc,10
+162,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N1000 q16,qsvm_b1_cvC,rbf_cv,acc,10
+162,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N1000 q8,qsvm_b1,rbf,acc,10
+163,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N1000 q8,qsvm_b1_cvC,rbf,acc,10
+163,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N1000 q8,qsvm_b1_cvC,logreg,acc,10
+163,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N1000 q8,qsvm_bw,logreg,acc,10
+163,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N1000 q8,qsvm_b1,linear,acc,10
+164,1,1,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_0v1,none (pixels),N1000 q8,qsvm_b1,rbf_cv,acc,10
+164,1,1,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_0v1,none (pixels),N1000 q8,qsvm_bw,rbf,acc,10
+165,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N1000 q32,qsvm_bw,logreg,acc,10
+165,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_0v1,none (pixels),N200 q8,qsvm_b1_cvC,rbf_cv,acc,10
+166,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N1000 q32,qsvm_b1,linear,acc,10
+166,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N1000 q32,qsvm_b1_cvC,linear,acc,10
+167,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N1000 q32,qsvm_b1,rbf,acc,10
+167,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N1000 q32,qsvm_b1_cvC,rbf,acc,10
+167,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N1000 q32,qsvm_b1,rbf,acc,10
+167,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N1000 q32,qsvm_b1_cvC,rbf,acc,10
+168,1,1,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_0v1,none (pixels),N200 q8,qsvm_b1,rbf,acc,10
+168,1,1,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_0v1,none (pixels),N200 q8,qsvm_b1,rbf,acc,10
+169,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N2000 q64,qsvm_b1_cvC,logreg,acc,10
+169,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N2000 q64,qsvm_b1,logreg,acc,10
+170,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N1000 q8,qsvm_b1,rbf,acc,10
+170,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N1000 q8,qsvm_b1,logreg,acc,10
+170,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N1000 q8,qsvm_b1,rbf_cv,acc,10
+170,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N1000 q8,qsvm_b1,logreg,acc,10
+171,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N1000 q32,qsvm_b1_cvC,rbf_cv,acc,10
+171,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N1000 q32,qsvm_b1,rbf_cv,acc,10
+172,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_0v1,none (pixels),N200 q8,qsvm_b1,linear,acc,10
+172,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N2000 q256,qsvm_bw,linear,acc,10
+173,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N2000 q16,qsvm_b1_cvC,linear,acc,10
+173,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N2000 q16,qsvm_b1,logreg,acc,10
+174,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N1000 q32,qsvm_bw,rbf,acc,10
+174,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N1000 q64,qsvm_bw,rbf_cv,acc,10
+174,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N1000 q64,qsvm_bw,rbf,acc,10
+174,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_0v1,none (pixels),N1000 q16,qsvm_b1,rbf,acc,10
+174,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_0v1,none (pixels),N2000 q16,qsvm_b1_cvC,linear,acc,10
+174,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N1000 q32,qsvm_bw,rbf,acc,10
+174,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N1000 q64,qsvm_bw,rbf,acc,10
+175,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N2000 q32,qsvm_b1,rbf,acc,10
+175,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N2000 q32,qsvm_bw,linear,acc,10
+175,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_0v1,none (pixels),N2000 q16,qsvm_b1_cvC,rbf,acc,10
+175,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_0v1,none (pixels),N2000 q16,qsvm_b1,rbf,acc,10
+175,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N2000 q32,qsvm_bw,rbf,acc,10
+175,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N2000 q32,qsvm_b1_cvC,rbf,acc,10
+175,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_0v1,none (pixels),N2000 q16,qsvm_b1,rbf,acc,10
+175,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_0v1,none (pixels),N2000 q16,qsvm_b1_cvC,rbf_cv,acc,10
+175,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N2000 q32,qsvm_b1,linear,acc,10
+175,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N2000 q32,qsvm_bw,rbf,acc,10
+175,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_0v1,none (pixels),N1000 q8,qsvm_b1_cvC,rbf,acc,10
+175,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_0v1,none (pixels),N1000 q8,qsvm_b1_cvC,rbf_cv,acc,10
+175,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_0v1,none (pixels),N1000 q8,qsvm_bw,linear,acc,10
+175,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_0v1,none (pixels),N1000 q16,qsvm_b1_cvC,rbf,acc,10
+176,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N2000 q32,qsvm_bw,linear,acc,10
+176,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N2000 q32,qsvm_b1_cvC,linear,acc,10
+177,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_0v1,none (pixels),N2000 q16,qsvm_b1,rbf_cv,acc,10
+177,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N2000 q32,qsvm_b1_cvC,linear,acc,10
+178,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N1000 q32,qsvm_b1_cvC,rbf_cv,acc,10
+178,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N1000 q32,qsvm_b1,rbf_cv,acc,10
+178,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N1000 q32,qsvm_bw,rbf_cv,acc,10
+179,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N2000 q8,qsvm_b1_cvC,logreg,acc,10
+179,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N2000 q16,qsvm_b1_cvC,rbf,acc,10
+179,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N2000 q8,qsvm_b1,rbf,acc,10
+179,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N2000 q8,qsvm_b1,rbf_cv,acc,10
+179,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N2000 q16,qsvm_b1,linear,acc,10
+180,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_0v1,none (pixels),N2000 q16,qsvm_b1,rbf_cv,acc,10
+180,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N1000 q128,qsvm_bw,rbf,acc,10
+181,2,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N2000 q16,qsvm_b1,logreg,acc,10
+181,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N2000 q32,qsvm_b1_cvC,rbf_cv,acc,10
+182,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N2000 q16,qsvm_b1_cvC,rbf,acc,10
+182,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N2000 q8,qsvm_b1,rbf_cv,acc,10
+183,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N2000 q32,qsvm_bw,rbf_cv,acc,10
+183,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N2000 q32,qsvm_b1,rbf_cv,acc,10
+184,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N2000 q32,qsvm_b1_cvC,rbf_cv,acc,10
+184,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N2000 q32,qsvm_b1,rbf_cv,acc,10
+185,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N2000 q16,qsvm_b1_cvC,rbf_cv,acc,10
+185,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N2000 q8,qsvm_b1,linear,acc,10
+186,2,0,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N2000 q8,qsvm_bw,rbf,acc,10
+186,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N1000 q32,qsvm_bw,rbf_cv,acc,10
+187,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N2000 q16,qsvm_b1,rbf,acc,10
+187,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N2000 q16,qsvm_b1,rbf_cv,acc,10
+188,1,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_0v1,none (pixels),N1000 q16,qsvm_b1_cvC,logreg,acc,10
+188,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N2000 q8,qsvm_bw,rbf_cv,acc,10
+189,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N2000 q32,qsvm_b1,logreg,acc,10
+189,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_0v1,none (pixels),N2000 q32,qsvm_bw,logreg,acc,10
+190,1,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_0v1,none (pixels),N200 q8,qsvm_b1,logreg,acc,10
+190,1,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_0v1,none (pixels),N2000 q8,qsvm_b1_cvC,linear,acc,10
+191,2,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N2000 q16,qsvm_b1,rbf_cv,acc,10
+191,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N2000 q32,qsvm_b1,logreg,acc,10
+192,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N2000 q64,qsvm_b1,rbf_cv,acc,10
+192,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N2000 q64,qsvm_b1_cvC,rbf_cv,acc,10
+193,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N2000 q8,qsvm_bw,linear,acc,10
+193,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N2000 q8,qsvm_bw,linear,acc,10
+194,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N2000 q64,qsvm_b1,rbf,acc,10
+194,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_0v1,none (pixels),N2000 q64,qsvm_b1_cvC,rbf,acc,10
+195,1,1,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_0v1,none (pixels),N2000 q16,qsvm_b1,logreg,acc,10
+195,1,1,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_0v1,none (pixels),N2000 q16,qsvm_b1,logreg,acc,10
+196,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N200 q8,qsvm_b1_cvC,rbf,acc,10
+196,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N200 q8,qsvm_b1_cvC,rbf_cv,acc,10
+196,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N200 q8,qsvm_b1_cvC,linear,acc,10
+196,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N200 q8,qsvm_b1_cvC,rbf,acc,10
+196,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N200 q8,qsvm_b1_cvC,rbf_cv,acc,10
+196,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N200 q8,qsvm_b1_cvC,linear,acc,10
+197,1,1,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_0v1,none (pixels),N2000 q8,qsvm_bw,logreg,acc,10
+197,1,1,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_0v1,none (pixels),N2000 q8,qsvm_b1_cvC,logreg,acc,10
+198,1,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_0v1,none (pixels),N1000 q8,qsvm_b1_cvC,logreg,acc,10
+198,1,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_0v1,none (pixels),N2000 q8,qsvm_b1,logreg,acc,10
+199,1,1,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_0v1,none (pixels),N2000 q8,qsvm_b1,logreg,acc,10
+199,1,1,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_0v1,none (pixels),N2000 q8,qsvm_bw,logreg,acc,10
+200,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N200 q16,qsvm_b1,logreg,macro_f1,10
+200,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N200 q16,qsvm_b1_cvC,logreg,macro_f1,10
+201,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N200 q16,qsvm_b1,linear,macro_f1,10
+201,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N200 q16,qsvm_b1_cvC,linear,macro_f1,10
+202,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N200 q16,qsvm_b1_cvC,logreg,macro_f1,10
+202,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N200 q16,qsvm_b1,logreg,macro_f1,10
+202,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N200 q16,qsvm_b1_cvC,linear,macro_f1,10
+202,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N200 q16,qsvm_b1,linear,macro_f1,10
+203,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N1000 q16,qsvm_b1,linear,macro_f1,10
+203,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N1000 q16,qsvm_b1,linear,macro_f1,10
+204,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N200 q8,qsvm_bw,logreg,macro_f1,10
+204,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N200 q8,qsvm_bw,logreg,macro_f1,10
+205,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N200 q8,qsvm_b1,logreg,macro_f1,10
+205,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N200 q8,qsvm_b1,logreg,macro_f1,10
+206,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N1000 q16,qsvm_b1_cvC,rbf_cv,macro_f1,10
+206,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N1000 q16,qsvm_b1,rbf,macro_f1,10
+206,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N1000 q16,qsvm_b1,rbf,macro_f1,10
+207,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N1000 q8,qsvm_b1_cvC,linear,macro_f1,10
+207,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N1000 q8,qsvm_bw,linear,macro_f1,10
+208,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N1000 q8,qsvm_b1_cvC,rbf_cv,macro_f1,10
+208,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N1000 q8,qsvm_bw,rbf_cv,macro_f1,10
+209,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N1000 q8,qsvm_bw,rbf,macro_f1,10
+209,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N1000 q8,qsvm_b1_cvC,rbf,macro_f1,10
+210,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N1000 q8,qsvm_b1,linear,macro_f1,10
+210,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N1000 q8,qsvm_b1_cvC,logreg,macro_f1,10
+210,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N1000 q8,qsvm_bw,logreg,macro_f1,10
+211,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N1000 q8,qsvm_bw,logreg,macro_f1,10
+211,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N1000 q8,qsvm_b1_cvC,logreg,macro_f1,10
+212,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N200 q8,qsvm_bw,rbf_cv,macro_f1,10
+212,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N200 q8,qsvm_bw,linear,macro_f1,10
+212,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N200 q8,qsvm_bw,linear,macro_f1,10
+212,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N200 q8,qsvm_bw,rbf,macro_f1,10
+212,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N200 q8,qsvm_bw,rbf_cv,macro_f1,10
+212,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N200 q8,qsvm_bw,rbf,macro_f1,10
+213,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N1000 q8,qsvm_bw,rbf_cv,macro_f1,10
+213,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N1000 q8,qsvm_b1_cvC,rbf_cv,macro_f1,10
+214,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N2000 q8,qsvm_bw,linear,macro_f1,10
+214,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N2000 q8,qsvm_bw,linear,macro_f1,10
+215,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N200 q8,qsvm_b1_cvC,rbf,macro_f1,10
+215,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N200 q8,qsvm_b1_cvC,linear,macro_f1,10
+215,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N200 q8,qsvm_b1_cvC,rbf_cv,macro_f1,10
+215,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_0v1,none (pixels),N200 q8,qsvm_b1_cvC,linear,macro_f1,10
+215,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N200 q8,qsvm_b1_cvC,rbf_cv,macro_f1,10
+215,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_0v1,none (pixels),N200 q8,qsvm_b1_cvC,rbf,macro_f1,10
+216,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_10c,none (pixels),N2000 q784,qsvm_b1,rbf_cv,acc,10
+216,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_10c,none (pixels),N2000 q784,qsvm_b1_cvC,rbf_cv,acc,10
+217,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_10c,none (pixels),N2000 q784,qsvm_b1,rbf,acc,10
+217,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_10c,none (pixels),N2000 q784,qsvm_b1_cvC,rbf,acc,10
+218,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_10c,none (pixels),N2000 q784,qsvm_b1,linear,acc,10
+218,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_10c,none (pixels),N2000 q784,qsvm_b1_cvC,linear,acc,10
+219,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_10c,none (pixels),N1000 q784,qsvm_b1,linear,acc,10
+219,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_10c,none (pixels),N2000 q784,qsvm_b1,logreg,acc,10
+220,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_10c,none (pixels),N2000 q784,qsvm_b1_cvC,logreg,acc,10
+220,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_10c,none (pixels),N2000 q784,qsvm_b1,logreg,acc,10
+221,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_10c,none (pixels),N1000 q256,qsvm_b1,rbf,acc,10
+221,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_10c,none (pixels),N1000 q256,qsvm_b1_cvC,logreg,acc,10
+222,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_10c,none (pixels),N2000 q256,qsvm_b1_cvC,linear,acc,10
+222,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_10c,none (pixels),N2000 q256,qsvm_b1_cvC,linear,acc,10
+223,2,0,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_10c,none (pixels),N2000 q16,qsvm_b1,rbf_cv,acc,10
+223,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_10c,none (pixels),N1000 q784,qsvm_bw,rbf,acc,10
+224,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_10c,none (pixels),N1000 q256,qsvm_bw,logreg,acc,10
+224,2,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_10c,none (pixels),N2000 q8,qsvm_bw,rbf_cv,acc,10
+225,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_10c,none (pixels),N2000 q8,qsvm_b1,rbf_cv,acc,10
+225,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_10c,none (pixels),N2000 q784,qsvm_bw,rbf,acc,10
+226,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_10c,none (pixels),N1000 q256,qsvm_bw,logreg,acc,10
+226,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_10c,none (pixels),N2000 q64,qsvm_bw,rbf_cv,acc,10
+227,1,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_10c,none (pixels),N2000 q16,qsvm_b1,rbf_cv,acc,10
+227,1,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_10c,none (pixels),N1000 q16,qsvm_b1,rbf_cv,acc,10
+228,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_10c,none (pixels),N1000 q64,qsvm_bw,rbf,acc,10
+228,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_10c,none (pixels),N1000 q8,qsvm_bw,rbf,acc,10
+229,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_10c,none (pixels),N2000 q64,qsvm_b1,rbf,acc,10
+229,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_10c,none (pixels),N2000 q128,qsvm_bw,logreg,acc,10
+230,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_10c,none (pixels),N2000 q32,qsvm_b1,rbf,acc,10
+230,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_10c,none (pixels),N2000 q32,qsvm_b1,rbf,acc,10
+231,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_10c,none (pixels),N2000 q32,qsvm_bw,linear,acc,10
+231,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_10c,none (pixels),N2000 q128,qsvm_b1_cvC,logreg,acc,10
+232,1,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_10c,none (pixels),N1000 q8,qsvm_b1_cvC,rbf,acc,10
+232,1,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_10c,none (pixels),N200 q16,qsvm_b1,rbf,acc,10
+233,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_10c,none (pixels),N2000 q64,qsvm_b1_cvC,linear,acc,10
+233,2,0,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_10c,none (pixels),N2000 q16,qsvm_b1,rbf,acc,10
+234,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_10c,none (pixels),N200 q8,qsvm_bw,linear,acc,10
+234,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_10c,none (pixels),N2000 q32,qsvm_b1,linear,acc,10
+235,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_10c,none (pixels),N1000 q64,qsvm_b1_cvC,logreg,acc,10
+235,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_10c,none (pixels),N1000 q64,qsvm_b1_cvC,logreg,acc,10
+236,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_10c,none (pixels),N2000 q64,qsvm_bw,logreg,acc,10
+236,2,0,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_10c,none (pixels),N2000 q16,qsvm_b1,linear,acc,10
+237,1,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_10c,none (pixels),N200 q16,qsvm_b1_cvC,rbf,acc,10
+237,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_10c,none (pixels),N1000 q16,qsvm_b1_cvC,rbf,acc,10
+238,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_10c,none (pixels),N2000 q784,qsvm_bw,logreg,acc,10
+238,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_10c,none (pixels),N2000 q16,qsvm_b1,linear,acc,10
+239,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_10c,none (pixels),N2000 q784,qsvm_bw,logreg,acc,10
+239,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_10c,none (pixels),N1000 q32,qsvm_bw,logreg,acc,10
+240,2,0,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_10c,none (pixels),N1000 q16,qsvm_b1_cvC,rbf,acc,10
+240,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_10c,none (pixels),N1000 q32,qsvm_bw,logreg,acc,10
+241,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_10c,none (pixels),N2000 q8,qsvm_b1_cvC,linear,acc,10
+241,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_10c,none (pixels),N1000 q16,qsvm_b1,logreg,acc,10
+242,1,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_10c,none (pixels),N1000 q16,qsvm_b1_cvC,logreg,acc,10
+242,1,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_10c,none (pixels),N1000 q8,qsvm_bw,logreg,acc,10
+243,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_3v5,none (pixels),N1000 q784,qsvm_b1_cvC,linear,acc,10
+243,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_3v5,none (pixels),N1000 q256,qsvm_b1_cvC,rbf_cv,acc,10
+244,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_3v5,none (pixels),N2000 q784,qsvm_b1,rbf_cv,acc,10
+244,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_3v5,none (pixels),N2000 q784,qsvm_b1_cvC,rbf_cv,acc,10
+245,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_3v5,none (pixels),N2000 q784,qsvm_b1_cvC,rbf,acc,10
+245,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_3v5,none (pixels),N2000 q784,qsvm_b1,rbf,acc,10
+246,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_3v5,none (pixels),N1000 q784,qsvm_b1,rbf_cv,acc,10
+246,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_3v5,none (pixels),N1000 q784,qsvm_b1_cvC,rbf_cv,acc,10
+247,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_3v5,none (pixels),N1000 q784,qsvm_b1_cvC,rbf,acc,10
+247,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_3v5,none (pixels),N1000 q784,qsvm_b1,rbf,acc,10
+248,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_3v5,none (pixels),N2000 q784,qsvm_b1_cvC,logreg,acc,10
+248,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_3v5,none (pixels),N2000 q784,qsvm_b1,logreg,acc,10
+249,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_3v5,none (pixels),N1000 q784,qsvm_b1,logreg,acc,10
+249,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_3v5,none (pixels),N1000 q784,qsvm_b1_cvC,logreg,acc,10
+250,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_3v5,none (pixels),N1000 q256,qsvm_b1_cvC,logreg,acc,10
+250,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_3v5,none (pixels),N1000 q256,qsvm_b1,logreg,acc,10
+251,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_3v5,none (pixels),N2000 q784,qsvm_b1,linear,acc,10
+251,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_3v5,none (pixels),N2000 q784,qsvm_b1_cvC,linear,acc,10
+251,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_3v5,none (pixels),N2000 q784,qsvm_b1,linear,acc,10
+252,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_3v5,none (pixels),N1000 q784,qsvm_b1_cvC,linear,acc,10
+252,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_3v5,none (pixels),N1000 q784,qsvm_b1,linear,acc,10
+252,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_3v5,none (pixels),N1000 q784,qsvm_b1,linear,acc,10
+252,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_3v5,none (pixels),N1000 q256,qsvm_b1,rbf_cv,acc,10
+253,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_3v5,none (pixels),N1000 q256,qsvm_b1,rbf_cv,acc,10
+253,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_3v5,none (pixels),N1000 q256,qsvm_b1_cvC,rbf_cv,acc,10
+254,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_3v5,none (pixels),N1000 q256,qsvm_b1_cvC,rbf,acc,10
+254,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_3v5,none (pixels),N1000 q256,qsvm_b1,rbf,acc,10
+255,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_3v5,none (pixels),N1000 q256,qsvm_b1_cvC,linear,acc,10
+255,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_3v5,none (pixels),N1000 q256,qsvm_b1,linear,acc,10
+256,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_3v5,none (pixels),N200 q16,qsvm_b1_cvC,rbf_cv,acc,10
+256,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_3v5,none (pixels),N200 q16,qsvm_b1,rbf_cv,acc,10
+257,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_3v5,none (pixels),N1000 q16,qsvm_b1_cvC,rbf_cv,acc,10
+257,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_3v5,none (pixels),N2000 q64,qsvm_b1,rbf_cv,acc,10
+258,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_3v5,none (pixels),N1000 q16,qsvm_b1_cvC,rbf_cv,acc,10
+258,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_3v5,none (pixels),N1000 q8,qsvm_b1,rbf,acc,10
+258,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_3v5,none (pixels),N1000 q128,qsvm_bw,rbf,acc,10
+258,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_3v5,none (pixels),N1000 q64,qsvm_bw,rbf,acc,10
+259,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_3v5,none (pixels),N200 q8,qsvm_b1_cvC,rbf,acc,10
+259,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_3v5,none (pixels),N200 q8,qsvm_bw,rbf,acc,10
+260,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_3v5,none (pixels),N2000 q32,qsvm_b1_cvC,rbf,acc,10
+260,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_3v5,none (pixels),N1000 q64,qsvm_b1_cvC,rbf,acc,10
+261,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_3v5,none (pixels),N1000 q64,qsvm_bw,linear,acc,10
+261,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_3v5,none (pixels),N2000 q128,qsvm_b1_cvC,linear,acc,10
+262,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_3v5,none (pixels),N2000 q64,qsvm_bw,linear,acc,10
+262,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_3v5,none (pixels),N2000 q64,qsvm_b1,rbf,acc,10
+263,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_3v5,none (pixels),N200 q16,qsvm_b1_cvC,linear,acc,10
+263,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_3v5,none (pixels),N200 q16,qsvm_b1,rbf,acc,10
+264,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_3v5,none (pixels),N1000 q64,qsvm_b1,logreg,acc,10
+264,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_3v5,none (pixels),N1000 q32,qsvm_bw,logreg,acc,10
+265,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_3v5,none (pixels),N1000 q32,qsvm_b1,linear,acc,10
+265,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_3v5,none (pixels),N1000 q64,qsvm_b1_cvC,logreg,acc,10
+265,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_3v5,none (pixels),N1000 q32,qsvm_b1,logreg,acc,10
+266,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_3v5,none (pixels),N2000 q32,qsvm_bw,linear,acc,10
+266,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_3v5,none (pixels),N200 q8,qsvm_b1_cvC,logreg,acc,10
+267,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_3v5,none (pixels),N1000 q32,qsvm_b1_cvC,linear,acc,10
+267,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_3v5,none (pixels),N200 q8,qsvm_b1,linear,acc,10
+268,1,1,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_3v5,none (pixels),N1000 q16,qsvm_b1,linear,acc,10
+268,1,1,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_3v5,none (pixels),N1000 q16,qsvm_b1,linear,acc,10
+269,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_3v5,none (pixels),N2000 q32,qsvm_bw,logreg,acc,10
+269,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_3v5,none (pixels),N1000 q32,qsvm_b1_cvC,logreg,acc,10
+270,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_3v5,none (pixels),N200 q8,qsvm_b1_cvC,logreg,acc,10
+270,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_3v5,none (pixels),N2000 q64,qsvm_b1,linear,acc,10
+271,2,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_3v5,none (pixels),N2000 q16,qsvm_b1,logreg,acc,10
+271,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_3v5,none (pixels),N2000 q32,qsvm_b1_cvC,linear,acc,10
+272,1,1,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_3v5,none (pixels),N2000 q16,qsvm_b1,linear,acc,10
+272,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_3v5,none (pixels),N2000 q16,qsvm_b1,logreg,acc,10
+273,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_3v5,none (pixels),N2000 q16,qsvm_b1,linear,acc,10
+273,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_3v5,none (pixels),N2000 q32,qsvm_b1_cvC,linear,acc,10
+274,2,0,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_3v5,none (pixels),N2000 q16,qsvm_b1,linear,acc,10
+274,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_3v5,none (pixels),N2000 q32,qsvm_b1,logreg,acc,10
+275,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_3v5,none (pixels),N200 q16,qsvm_b1_cvC,rbf,acc,10
+275,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_3v5,none (pixels),N200 q16,qsvm_b1,rbf,acc,10
+276,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_3v5,none (pixels),N2000 q64,qsvm_b1,logreg,acc,10
+276,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_3v5,none (pixels),N2000 q16,qsvm_b1_cvC,linear,acc,10
+277,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_3v5,none (pixels),N1000 q784,qsvm_bw,logreg,acc,10
+277,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_3v5,none (pixels),N2000 q16,qsvm_b1,logreg,acc,10
+278,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_3v5,none (pixels),N2000 q16,qsvm_b1_cvC,linear,acc,10
+278,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_3v5,none (pixels),N1000 q784,qsvm_bw,logreg,acc,10
+279,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_3v5,none (pixels),N2000 q16,qsvm_b1_cvC,logreg,acc,10
+279,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_3v5,none (pixels),N2000 q64,qsvm_b1,logreg,acc,10
+280,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_3v5,none (pixels),N2000 q16,qsvm_b1_cvC,logreg,acc,10
+280,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_3v5,none (pixels),N2000 q64,qsvm_b1_cvC,linear,acc,10
+281,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_3v5,none (pixels),N2000 q784,qsvm_bw,logreg,acc,10
+281,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_3v5,none (pixels),N2000 q784,qsvm_bw,logreg,acc,10
+282,1,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_3v5,none (pixels),N2000 q8,qsvm_b1_cvC,logreg,acc,10
+282,1,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_3v5,none (pixels),N2000 q8,qsvm_b1,linear,acc,10
+282,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_3v5,none (pixels),N2000 q16,qsvm_b1_cvC,logreg,acc,10
+283,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_3v5,none (pixels),N1000 q16,qsvm_b1,logreg,acc,10
+283,1,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_3v5,none (pixels),N2000 q8,qsvm_b1,logreg,acc,10
+283,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_3v5,none (pixels),N2000 q16,qsvm_b1_cvC,linear,acc,10
+284,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_3v5,none (pixels),N1000 q784,qsvm_bw,linear,acc,10
+284,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_3v5,none (pixels),N1000 q784,qsvm_bw,linear,acc,10
+285,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_3v5,none (pixels),N1000 q8,qsvm_b1,logreg,acc,10
+285,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_3v5,none (pixels),N1000 q8,qsvm_b1,linear,acc,10
+286,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_3v5,none (pixels),N1000 q8,qsvm_b1_cvC,linear,acc,10
+286,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_3v5,none (pixels),N1000 q8,qsvm_b1_cvC,logreg,acc,10
+287,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_4v9,none (pixels),N2000 q784,qsvm_b1,rbf_cv,acc,10
+287,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_4v9,none (pixels),N2000 q784,qsvm_b1_cvC,rbf_cv,acc,10
+288,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_4v9,none (pixels),N2000 q784,qsvm_b1_cvC,rbf,acc,10
+288,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_4v9,none (pixels),N2000 q784,qsvm_b1,rbf,acc,10
+289,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_4v9,none (pixels),N1000 q784,qsvm_b1,rbf_cv,acc,10
+289,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_4v9,none (pixels),N1000 q784,qsvm_b1_cvC,rbf_cv,acc,10
+289,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_4v9,none (pixels),N1000 q784,qsvm_b1,rbf_cv,acc,10
+290,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_4v9,none (pixels),N1000 q784,qsvm_b1_cvC,rbf,acc,10
+290,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_4v9,none (pixels),N1000 q784,qsvm_b1,rbf,acc,10
+291,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_4v9,none (pixels),N2000 q784,qsvm_b1,logreg,acc,10
+291,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_4v9,none (pixels),N2000 q784,qsvm_b1_cvC,logreg,acc,10
+292,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_4v9,none (pixels),N2000 q784,qsvm_b1_cvC,linear,acc,10
+292,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_4v9,none (pixels),N2000 q784,qsvm_b1,linear,acc,10
+293,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_4v9,none (pixels),N1000 q784,qsvm_b1,logreg,acc,10
+293,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_4v9,none (pixels),N1000 q784,qsvm_b1_cvC,logreg,acc,10
+294,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_4v9,none (pixels),N1000 q784,qsvm_b1,linear,acc,10
+294,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_4v9,none (pixels),N1000 q784,qsvm_b1,linear,acc,10
+294,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_4v9,none (pixels),N1000 q784,qsvm_b1_cvC,linear,acc,10
+295,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_4v9,none (pixels),N2000 q256,qsvm_b1_cvC,rbf_cv,acc,10
+295,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_4v9,none (pixels),N2000 q256,qsvm_b1_cvC,rbf_cv,acc,10
+296,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_4v9,none (pixels),N2000 q256,qsvm_b1_cvC,rbf,acc,10
+296,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_4v9,none (pixels),N2000 q256,qsvm_b1_cvC,rbf,acc,10
+297,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_4v9,none (pixels),N2000 q8,qsvm_bw,rbf_cv,acc,10
+297,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_4v9,none (pixels),N2000 q8,qsvm_bw,rbf_cv,acc,10
+298,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_4v9,none (pixels),N200 q8,qsvm_b1,rbf_cv,acc,10
+298,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_4v9,none (pixels),N200 q8,qsvm_bw,rbf,acc,10
+298,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_4v9,none (pixels),N200 q8,qsvm_b1_cvC,rbf_cv,acc,10
+299,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_4v9,none (pixels),N2000 q256,qsvm_bw,rbf_cv,acc,10
+299,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_4v9,none (pixels),N2000 q128,qsvm_bw,rbf_cv,acc,10
+300,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_4v9,none (pixels),N200 q8,qsvm_b1_cvC,rbf_cv,acc,10
+300,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_4v9,none (pixels),N200 q8,qsvm_b1,rbf,acc,10
+300,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_4v9,none (pixels),N200 q8,qsvm_b1,rbf,acc,10
+301,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_4v9,none (pixels),N1000 q128,qsvm_bw,rbf_cv,acc,10
+301,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_4v9,none (pixels),N2000 q128,qsvm_b1,rbf_cv,acc,10
+302,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_4v9,none (pixels),N2000 q128,qsvm_bw,rbf_cv,acc,10
+302,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_4v9,none (pixels),N2000 q256,qsvm_bw,rbf_cv,acc,10
+303,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_4v9,none (pixels),N1000 q128,qsvm_bw,rbf_cv,acc,10
+303,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_4v9,none (pixels),N2000 q64,qsvm_bw,rbf_cv,acc,10
+304,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_4v9,none (pixels),N2000 q32,qsvm_bw,rbf_cv,acc,10
+304,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_4v9,none (pixels),N2000 q128,qsvm_b1_cvC,rbf_cv,acc,10
+305,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_4v9,none (pixels),N1000 q128,qsvm_bw,logreg,acc,10
+305,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_4v9,none (pixels),N2000 q128,qsvm_b1,rbf,acc,10
+306,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_4v9,none (pixels),N200 q8,qsvm_bw,logreg,acc,10
+306,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_4v9,none (pixels),N200 q8,qsvm_b1,linear,acc,10
+307,1,1,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_4v9,none (pixels),N2000 q16,qsvm_b1_cvC,rbf,acc,10
+307,1,1,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_4v9,none (pixels),N2000 q16,qsvm_b1_cvC,rbf,acc,10
+308,2,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_4v9,none (pixels),N2000 q16,qsvm_b1,rbf,acc,10
+308,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_4v9,none (pixels),N2000 q32,qsvm_bw,linear,acc,10
+309,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_4v9,none (pixels),N2000 q16,qsvm_b1,linear,acc,10
+309,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_4v9,none (pixels),N1000 q16,qsvm_b1,linear,acc,10
+309,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_4v9,none (pixels),N1000 q32,qsvm_bw,logreg,acc,10
+310,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_4v9,none (pixels),N2000 q64,qsvm_b1_cvC,rbf,acc,10
+310,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_4v9,none (pixels),N1000 q32,qsvm_bw,logreg,acc,10
+311,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_4v9,none (pixels),N2000 q32,qsvm_bw,logreg,acc,10
+311,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_4v9,none (pixels),N2000 q32,qsvm_bw,logreg,acc,10
+312,1,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_4v9,none (pixels),N2000 q16,qsvm_b1,logreg,acc,10
+312,1,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_4v9,none (pixels),N1000 q16,qsvm_b1,linear,acc,10
+313,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_4v9,none (pixels),N2000 q64,qsvm_b1,linear,acc,10
+313,2,0,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_4v9,none (pixels),N2000 q16,qsvm_b1,linear,acc,10
+314,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_4v9,none (pixels),N2000 q32,qsvm_b1,linear,acc,10
+314,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_4v9,none (pixels),N1000 q32,qsvm_b1,logreg,acc,10
+315,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_4v9,none (pixels),N2000 q16,qsvm_b1,linear,acc,10
+315,1,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_4v9,none (pixels),N1000 q16,qsvm_b1_cvC,linear,acc,10
+316,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_4v9,none (pixels),N2000 q64,qsvm_b1,logreg,acc,10
+316,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_4v9,none (pixels),N1000 q16,qsvm_b1_cvC,logreg,acc,10
+317,2,0,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_4v9,none (pixels),N1000 q16,qsvm_b1,logreg,acc,10
+317,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_4v9,none (pixels),N1000 q32,qsvm_b1_cvC,logreg,acc,10
+318,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_4v9,none (pixels),N2000 q16,qsvm_b1_cvC,rbf,acc,10
+318,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_4v9,none (pixels),N2000 q16,qsvm_b1_cvC,rbf,acc,10
+319,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_4v9,none (pixels),N2000 q16,qsvm_b1,logreg,acc,10
+319,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_4v9,none (pixels),N2000 q16,qsvm_b1_cvC,linear,acc,10
+320,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_4v9,none (pixels),N1000 q16,qsvm_b1_cvC,logreg,acc,10
+320,1,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_4v9,none (pixels),N1000 q8,qsvm_b1,linear,acc,10
+321,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_4v9,none (pixels),N2000 q8,qsvm_bw,linear,acc,10
+321,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_4v9,none (pixels),N2000 q8,qsvm_bw,linear,acc,10
+322,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_4v9,none (pixels),N1000 q8,qsvm_b1,logreg,acc,10
+322,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_4v9,none (pixels),N1000 q8,qsvm_b1_cvC,rbf,acc,10
+323,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_4v9,none (pixels),N1000 q8,qsvm_bw,linear,acc,10
+323,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_4v9,none (pixels),N2000 q8,qsvm_bw,logreg,acc,10
+323,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_4v9,none (pixels),N2000 q8,qsvm_bw,logreg,acc,10
+323,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_4v9,none (pixels),N2000 q8,qsvm_b1_cvC,rbf,acc,10
+324,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_4v9,none (pixels),N1000 q8,qsvm_b1_cvC,rbf,acc,10
+324,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_4v9,none (pixels),N1000 q8,qsvm_b1,logreg,acc,10
+325,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_4v9,none (pixels),N1000 q8,qsvm_bw,logreg,acc,10
+325,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_4v9,none (pixels),N1000 q8,qsvm_bw,logreg,acc,10
+326,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_4v9,none (pixels),N2000 q8,qsvm_b1_cvC,linear,acc,10
+326,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_4v9,none (pixels),N2000 q8,qsvm_b1_cvC,linear,acc,10
+327,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_4v9,none (pixels),N2000 q8,qsvm_b1_cvC,logreg,acc,10
+327,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_4v9,none (pixels),N2000 q8,qsvm_b1_cvC,logreg,acc,10
+328,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_7v9,none (pixels),N2000 q784,qsvm_b1,rbf_cv,acc,10
+328,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_7v9,none (pixels),N2000 q784,qsvm_b1_cvC,rbf_cv,acc,10
+328,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_7v9,none (pixels),N2000 q784,qsvm_b1,rbf_cv,acc,10
+329,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,mnist_7v9,none (pixels),N2000 q784,qsvm_b1_cvC,rbf_cv,acc,10
+329,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,mnist_7v9,none (pixels),N2000 q784,qsvm_b1,rbf_cv,acc,10
+329,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,mnist_7v9,none (pixels),N2000 q784,qsvm_b1,rbf_cv,acc,10
+330,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_7v9,none (pixels),N2000 q784,qsvm_b1,rbf,acc,10
+330,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_7v9,none (pixels),N2000 q784,qsvm_b1_cvC,rbf,acc,10
+331,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_7v9,none (pixels),N1000 q784,qsvm_b1_cvC,rbf_cv,acc,10
+331,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_7v9,none (pixels),N1000 q784,qsvm_b1,rbf_cv,acc,10
+332,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,mnist_7v9,none (pixels),N2000 q784,qsvm_b1,rbf,acc,10
+332,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,mnist_7v9,none (pixels),N2000 q784,qsvm_b1_cvC,rbf,acc,10
+333,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_7v9,none (pixels),N1000 q784,qsvm_b1,rbf,acc,10
+333,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_7v9,none (pixels),N1000 q784,qsvm_b1_cvC,rbf,acc,10
+334,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,mnist_7v9,none (pixels),N1000 q784,qsvm_b1_cvC,rbf_cv,acc,10
+334,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,mnist_7v9,none (pixels),N1000 q784,qsvm_b1,rbf_cv,acc,10
+334,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,mnist_7v9,none (pixels),N1000 q784,qsvm_b1,rbf_cv,acc,10
+335,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,mnist_7v9,none (pixels),N1000 q784,qsvm_b1,rbf,acc,10
+335,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,mnist_7v9,none (pixels),N1000 q784,qsvm_b1,rbf,acc,10
+335,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,mnist_7v9,none (pixels),N1000 q784,qsvm_b1_cvC,rbf,acc,10
+336,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,mnist_7v9,none (pixels),N2000 q784,qsvm_b1_cvC,logreg,acc,10
+336,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_7v9,none (pixels),N2000 q784,qsvm_b1,logreg,acc,10
+336,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_7v9,none (pixels),N2000 q784,qsvm_b1_cvC,logreg,acc,10
+337,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_7v9,none (pixels),N1000 q784,qsvm_b1_cvC,logreg,acc,10
+337,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_7v9,none (pixels),N1000 q784,qsvm_b1,logreg,acc,10
+338,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,mnist_7v9,none (pixels),N2000 q784,qsvm_b1_cvC,logreg,acc,10
+338,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,mnist_7v9,none (pixels),N2000 q784,qsvm_b1,logreg,acc,10
+338,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,mnist_7v9,none (pixels),N2000 q784,qsvm_b1,logreg,acc,10
+339,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_7v9,none (pixels),N2000 q784,qsvm_b1,linear,acc,10
+339,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_7v9,none (pixels),N2000 q784,qsvm_b1_cvC,linear,acc,10
+340,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_7v9,none (pixels),N1000 q784,qsvm_b1,linear,acc,10
+340,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_7v9,none (pixels),N1000 q784,qsvm_b1,linear,acc,10
+340,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_7v9,none (pixels),N1000 q784,qsvm_b1_cvC,linear,acc,10
+341,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,mnist_7v9,none (pixels),N2000 q784,qsvm_b1_cvC,linear,acc,10
+341,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,mnist_7v9,none (pixels),N2000 q784,qsvm_b1,linear,acc,10
+342,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,mnist_7v9,none (pixels),N1000 q784,qsvm_b1_cvC,logreg,acc,10
+342,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,mnist_7v9,none (pixels),N1000 q784,qsvm_b1,logreg,acc,10
+342,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,mnist_7v9,none (pixels),N1000 q784,qsvm_b1,logreg,acc,10
+343,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,mnist_7v9,none (pixels),N1000 q784,qsvm_b1,linear,acc,10
+343,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,mnist_7v9,none (pixels),N1000 q784,qsvm_b1_cvC,linear,acc,10
+343,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,mnist_7v9,none (pixels),N1000 q784,qsvm_b1,linear,acc,10
+344,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_7v9,none (pixels),N1000 q128,qsvm_b1_cvC,rbf,acc,10
+344,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_7v9,none (pixels),N1000 q128,qsvm_b1_cvC,rbf,acc,10
+345,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,mnist_7v9,none (pixels),N2000 q256,qsvm_bw,rbf_cv,acc,10
+345,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,mnist_7v9,none (pixels),N2000 q128,qsvm_bw,rbf_cv,acc,10
+346,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_7v9,none (pixels),N1000 q64,qsvm_b1,rbf_cv,acc,10
+346,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_7v9,none (pixels),N1000 q8,qsvm_b1,rbf,acc,10
+347,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_7v9,none (pixels),N200 q8,qsvm_bw,rbf_cv,acc,10
+347,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_7v9,none (pixels),N200 q16,qsvm_b1,rbf_cv,acc,10
+347,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_7v9,none (pixels),N200 q8,qsvm_b1,rbf_cv,acc,10
+347,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_7v9,none (pixels),N200 q8,qsvm_b1_cvC,rbf_cv,acc,10
+348,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_7v9,none (pixels),N200 q16,qsvm_b1,rbf_cv,acc,10
+348,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,mnist_7v9,none (pixels),N2000 q128,qsvm_b1_cvC,rbf_cv,acc,10
+349,2,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_7v9,none (pixels),N1000 q8,qsvm_bw,rbf,acc,10
+349,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,mnist_7v9,none (pixels),N1000 q64,qsvm_b1_cvC,rbf_cv,acc,10
+350,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_7v9,none (pixels),N1000 q256,qsvm_bw,rbf,acc,10
+350,2,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_7v9,none (pixels),N2000 q8,qsvm_b1_cvC,rbf_cv,acc,10
+351,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_7v9,none (pixels),N200 q16,qsvm_b1_cvC,rbf,acc,10
+351,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_7v9,none (pixels),N200 q16,qsvm_b1_cvC,rbf_cv,acc,10
+352,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_7v9,none (pixels),N1000 q64,qsvm_bw,logreg,acc,10
+352,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,mnist_7v9,none (pixels),N2000 q64,qsvm_bw,linear,acc,10
+352,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,mnist_7v9,none (pixels),N2000 q64,qsvm_bw,linear,acc,10
+353,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_7v9,none (pixels),N2000 q784,qsvm_bw,rbf,acc,10
+353,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_7v9,none (pixels),N1000 q784,qsvm_bw,rbf,acc,10
+354,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_7v9,none (pixels),N1000 q32,qsvm_b1_cvC,rbf,acc,10
+354,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_7v9,none (pixels),N1000 q32,qsvm_b1_cvC,rbf,acc,10
+354,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_7v9,none (pixels),N2000 q64,qsvm_bw,linear,acc,10
+355,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_7v9,none (pixels),N2000 q32,qsvm_b1,rbf,acc,10
+355,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,mnist_7v9,none (pixels),N2000 q64,qsvm_bw,logreg,acc,10
+356,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_7v9,none (pixels),N2000 q128,qsvm_b1_cvC,logreg,acc,10
+356,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_7v9,none (pixels),N1000 q784,qsvm_bw,rbf,acc,10
+357,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_7v9,none (pixels),N1000 q64,qsvm_b1,linear,acc,10
+357,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_7v9,none (pixels),N2000 q16,qsvm_b1_cvC,rbf,acc,10
+358,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,mnist_7v9,none (pixels),N2000 q64,qsvm_bw,logreg,acc,10
+358,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_7v9,none (pixels),N2000 q64,qsvm_b1,rbf,acc,10
+359,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,mnist_7v9,none (pixels),N2000 q128,qsvm_b1_cvC,linear,acc,10
+359,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_7v9,none (pixels),N2000 q64,qsvm_bw,logreg,acc,10
+360,2,0,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_7v9,none (pixels),N2000 q16,qsvm_b1_cvC,rbf,acc,10
+360,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,mnist_7v9,none (pixels),N1000 q64,qsvm_bw,linear,acc,10
+361,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,mnist_7v9,none (pixels),N1000 q64,qsvm_b1,logreg,acc,10
+361,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_7v9,none (pixels),N2000 q32,qsvm_b1_cvC,rbf,acc,10
+362,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_7v9,none (pixels),N2000 q32,qsvm_b1_cvC,rbf,acc,10
+362,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_7v9,none (pixels),N1000 q64,qsvm_b1,logreg,acc,10
+363,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,mnist_7v9,none (pixels),N2000 q32,qsvm_b1_cvC,rbf,acc,10
+363,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,mnist_7v9,none (pixels),N2000 q128,qsvm_b1_cvC,logreg,acc,10
+364,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,mnist_7v9,none (pixels),N1000 q32,qsvm_bw,linear,acc,10
+364,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,mnist_7v9,none (pixels),N2000 q128,qsvm_b1_cvC,logreg,acc,10
+365,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_7v9,none (pixels),N2000 q32,qsvm_bw,linear,acc,10
+365,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,mnist_7v9,none (pixels),N2000 q64,qsvm_b1,linear,acc,10
+366,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,mnist_7v9,none (pixels),N1000 q32,qsvm_bw,logreg,acc,10
+366,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,mnist_7v9,none (pixels),N1000 q64,qsvm_b1_cvC,rbf,acc,10
+367,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,mnist_7v9,none (pixels),N2000 q32,qsvm_b1_cvC,rbf,acc,10
+367,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_7v9,none (pixels),N1000 q32,qsvm_b1,linear,acc,10
+368,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,mnist_7v9,none (pixels),N1000 q64,qsvm_b1,linear,acc,10
+368,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,mnist_7v9,none (pixels),N1000 q32,qsvm_b1,linear,acc,10
+369,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,mnist_7v9,none (pixels),N2000 q32,qsvm_bw,linear,acc,10
+369,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_7v9,none (pixels),N1000 q8,qsvm_b1,logreg,acc,10
+370,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,mnist_7v9,none (pixels),N1000 q32,qsvm_b1,linear,acc,10
+370,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,mnist_7v9,none (pixels),N1000 q64,qsvm_b1_cvC,logreg,acc,10
+371,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,mnist_7v9,none (pixels),N1000 q32,qsvm_b1,logreg,acc,10
+371,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,mnist_7v9,none (pixels),N1000 q32,qsvm_b1_cvC,linear,acc,10
+372,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,mnist_7v9,none (pixels),N2000 q32,qsvm_bw,logreg,acc,10
+372,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_7v9,none (pixels),N2000 q64,qsvm_b1,linear,acc,10
+372,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_7v9,none (pixels),N1000 q32,qsvm_b1_cvC,linear,acc,10
+372,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_7v9,none (pixels),N2000 q64,qsvm_b1,linear,acc,10
+372,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_7v9,none (pixels),N1000 q8,qsvm_b1,logreg,acc,10
+373,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_7v9,none (pixels),N1000 q16,qsvm_b1_cvC,linear,acc,10
+373,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_7v9,none (pixels),N1000 q16,qsvm_b1_cvC,linear,acc,10
+374,2,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_7v9,none (pixels),N1000 q16,qsvm_b1,linear,acc,10
+374,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,mnist_7v9,none (pixels),N1000 q32,qsvm_b1_cvC,logreg,acc,10
+375,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_7v9,none (pixels),N1000 q32,qsvm_b1_cvC,linear,acc,10
+375,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_7v9,none (pixels),N2000 q32,qsvm_bw,logreg,acc,10
+376,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,mnist_7v9,none (pixels),N2000 q32,qsvm_b1,linear,acc,10
+376,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,mnist_7v9,none (pixels),N2000 q32,qsvm_b1,linear,acc,10
+377,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,mnist_7v9,none (pixels),N1000 q64,qsvm_b1_cvC,logreg,acc,10
+377,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_7v9,none (pixels),N2000 q8,qsvm_b1,linear,acc,10
+378,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_7v9,none (pixels),N1000 q16,qsvm_b1,logreg,acc,10
+378,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_7v9,none (pixels),N2000 q64,qsvm_b1_cvC,linear,acc,10
+379,1,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_7v9,none (pixels),N1000 q8,qsvm_bw,linear,acc,10
+379,1,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_7v9,none (pixels),N2000 q16,qsvm_b1,linear,acc,10
+380,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,mnist_7v9,none (pixels),N2000 q32,qsvm_bw,logreg,acc,10
+380,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,mnist_7v9,none (pixels),N1000 q32,qsvm_b1_cvC,linear,acc,10
+381,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_7v9,none (pixels),N1000 q8,qsvm_b1,linear,acc,10
+381,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_7v9,none (pixels),N1000 q8,qsvm_b1,linear,acc,10
+382,1,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_7v9,none (pixels),N1000 q8,qsvm_bw,linear,acc,10
+382,1,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_7v9,none (pixels),N1000 q16,qsvm_b1_cvC,linear,acc,10
+383,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_7v9,none (pixels),N1000 q16,qsvm_b1,logreg,acc,10
+383,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_7v9,none (pixels),N1000 q8,qsvm_b1_cvC,linear,acc,10
+384,2,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_7v9,none (pixels),N1000 q8,qsvm_bw,linear,acc,10
+384,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,mnist_7v9,none (pixels),N1000 q32,qsvm_b1_cvC,logreg,acc,10
+385,1,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_7v9,none (pixels),N1000 q16,qsvm_b1,logreg,acc,10
+385,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_7v9,none (pixels),N2000 q8,qsvm_b1,linear,acc,10
+385,1,0,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_7v9,none (pixels),N1000 q16,qsvm_b1,logreg,acc,10
+386,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,mnist_7v9,none (pixels),N2000 q64,qsvm_b1_cvC,rbf,acc,10
+386,2,0,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_7v9,none (pixels),N2000 q8,qsvm_b1_cvC,linear,acc,10
+386,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_7v9,none (pixels),N1000 q32,qsvm_b1,logreg,acc,10
+387,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_7v9,none (pixels),N2000 q32,qsvm_b1,linear,acc,10
+387,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_7v9,none (pixels),N1000 q8,qsvm_bw,logreg,acc,10
+387,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_7v9,none (pixels),N2000 q64,qsvm_b1_cvC,logreg,acc,10
+387,2,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_7v9,none (pixels),N1000 q8,qsvm_b1_cvC,linear,acc,10
+388,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,mnist_7v9,none (pixels),N1000 q64,qsvm_b1_cvC,linear,acc,10
+388,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_7v9,none (pixels),N2000 q8,qsvm_bw,linear,acc,10
+388,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_7v9,none (pixels),N2000 q8,qsvm_bw,linear,acc,10
+389,1,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_7v9,none (pixels),N1000 q8,qsvm_b1_cvC,linear,acc,10
+389,1,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_7v9,none (pixels),N1000 q16,qsvm_b1_cvC,logreg,acc,10
+390,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_7v9,none (pixels),N1000 q784,qsvm_bw,logreg,acc,10
+390,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_7v9,none (pixels),N2000 q16,qsvm_b1_cvC,linear,acc,10
+390,2,0,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_7v9,none (pixels),N2000 q8,qsvm_bw,linear,acc,10
+391,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_7v9,none (pixels),N2000 q16,qsvm_b1,logreg,acc,10
+391,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_7v9,none (pixels),N2000 q8,qsvm_bw,logreg,acc,10
+391,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_7v9,none (pixels),N1000 q784,qsvm_bw,logreg,acc,10
+392,2,0,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_7v9,none (pixels),N2000 q8,qsvm_b1,logreg,acc,10
+392,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_7v9,none (pixels),N1000 q32,qsvm_b1_cvC,logreg,acc,10
+393,1,1,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_7v9,none (pixels),N2000 q8,qsvm_bw,logreg,acc,10
+393,1,1,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_7v9,none (pixels),N2000 q8,qsvm_b1_cvC,linear,acc,10
+394,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,mnist_7v9,none (pixels),N2000 q64,qsvm_b1_cvC,linear,acc,10
+394,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_7v9,none (pixels),N2000 q16,qsvm_b1_cvC,linear,acc,10
+394,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,mnist_7v9,none (pixels),N1000 q8,qsvm_b1_cvC,logreg,acc,10
+395,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,mnist_7v9,none (pixels),N2000 q64,qsvm_b1_cvC,linear,acc,10
+395,2,0,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,mnist_7v9,none (pixels),N2000 q8,qsvm_b1_cvC,logreg,acc,10
+396,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_7v9,none (pixels),N2000 q32,qsvm_b1_cvC,linear,acc,10
+396,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,mnist_7v9,none (pixels),N2000 q32,qsvm_b1,logreg,acc,10
+397,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_7v9,none (pixels),N2000 q8,qsvm_b1_cvC,logreg,acc,10
+397,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_7v9,none (pixels),N2000 q8,qsvm_bw,linear,acc,10
+398,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_7v9,none (pixels),N2000 q32,qsvm_b1_cvC,logreg,acc,10
+398,1,1,2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,mnist_7v9,none (pixels),N2000 q32,qsvm_b1_cvC,linear,acc,10
+399,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,mnist_7v9,none (pixels),N1000 q784,qsvm_bw,logreg,acc,10
+399,2,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_7v9,none (pixels),N2000 q8,qsvm_bw,logreg,acc,10
+400,2,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_7v9,none (pixels),N2000 q8,qsvm_b1_cvC,logreg,acc,10
+400,2,0,2026-11_method_mnist_fmnist/comparison.csv,their/band B,mnist_7v9,none (pixels),N2000 q16,qsvm_b1,linear,acc,10
+400,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,mnist_7v9,none (pixels),N2000 q32,qsvm_b1_cvC,linear,acc,10
+401,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,mnist_7v9,none (pixels),N2000 q784,qsvm_bw,logreg,acc,10
+401,1,0,2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,mnist_7v9,none (pixels),N2000 q32,qsvm_b1_cvC,logreg,acc,10
+402,2,0,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_7v9,none (pixels),N2000 q16,qsvm_b1_cvC,logreg,acc,10
+402,2,0,2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,mnist_7v9,none (pixels),N1000 q784,qsvm_bw,linear,acc,10
+403,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_7v9,none (pixels),N200 q8,qsvm_bw,logreg,acc,10
+403,1,1,2026-11_method_mnist_fmnist/comparison.csv,their/band A,mnist_7v9,none (pixels),N200 q8,qsvm_b1_cvC,logreg,acc,10
+404,1,1,2026-11_method_uci_datasets/comparison.csv,,statlog_heart,none (tabular),q8 (primary_q),qsvm_b1,rbf_cv,auc,10
+404,1,1,2026-11_method_uci_datasets/comparison.csv,,statlog_heart,none (tabular),q8 (primary_q),qsvm_b1,linear_bal,auc,10

@@ -1,0 +1,9 @@
+2026-11-20 07:19:49 production array 0-19 (QSEC_fsl): 29767364, submitted at commit 75722de2 after the relay push of 75722de2
+2026-11-20 07:50:19 array tasks 29767364_16 and 29767364_17 sat on node1702 for 26 minutes without a log file (the batch script never started), cancelled by job id; indices 16 and 17 submitted again as 29769133 with node1702 excluded
+2026-11-20 08:10:42 aggregation and recount (QSEC_fsl_agg): 29770089
+2026-11-20 08:13:22 aggregation job 29770089 stopped at the reproduction-gate table (duplicate column name q when the scale table is read; no reading had been looked at); one line of fsl_aggregate.py fixed; aggregation and recount submitted again: 29770156
+2026-11-20 08:16:52 README wording extended (cells that leave the margin at 4,096 shots, parity at 4,096 shots; no statistic or table changed); aggregation and recount run again: 29770333
+2026-11-20 15:24:20 follow-up table added after the results were seen (R2 count with one replicate per seed), no simulation (QSEC_fsl_followup): 29808216
+2026-11-20 15:40:54 follow-up tables added after the results were seen, both steps (single replicate, then the AUC cell against the scale tables), after job 29808216: 29809738
+2026-11-20 16:17:56 follow-up job 29808216 sat on node3105 (RUNNING 6:52 node3105) without a log file (the node on which an aggregation job of the echo run stalled earlier); cancelled by job id; job 29809738, which runs both follow-up steps, was waiting behind it
+2026-11-20 17:23:31 follow-up job 29809738 finished (node2505): both follow-up steps ran; four tables followup_*.csv and two README sections added after the results were seen

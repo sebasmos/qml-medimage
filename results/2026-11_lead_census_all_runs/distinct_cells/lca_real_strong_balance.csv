@@ -1,0 +1,266 @@
+version,label_class,kernel_kind,line,contrasts,contrasts_with_p,families,cells,ahead_on_mean,behind_on_mean,ahead_after_holm,cells_ahead_after_holm,behind_after_holm,cells_behind_after_holm,ahead_after_holm_of_a_mis_scaled_arm,ahead_after_holm_of_a_mixed_weight_contrast,ahead_after_holm_means_pooled_cells,smallest_lead,largest_lead,largest_lead_metric,largest_lead_in_f1_or_auc,means_only_pairings,means_only_ahead_on_mean,means_only_behind_on_mean
+V1 without the mis-scaled arms,real,all,all,10063,8325,901,10063,2587,7444,75,75,1368,1368,0,0,60,0.0024454872502746,0.0799437078116908,auc,0.0799437078116908,15840,5215,10566
+V1 without the mis-scaled arms,real,all,"all, without the readers whose quantum side is not a plain kernel SVM and the arms without a two-qubit gate",10033,8325,896,10033,2586,7415,75,75,1368,1368,0,0,60,0.0024454872502746,0.0799437078116908,auc,0.0799437078116908,13846,4936,8854
+V1 without the mis-scaled arms,real,all,"all, comparator class: tuned or matched classical",7455,5925,666,7455,2373,5050,72,72,832,832,0,0,57,0.0024454872502746,0.0799437078116908,auc,0.0799437078116908,15286,5075,10153
+V1 without the mis-scaled arms,real,all,"all, comparator class: best tuned classical set",2608,2400,235,2608,214,2394,3,3,536,536,0,0,3,0.0032859340851133,0.0093566549833622,f1,0.0093566549833622,554,140,413
+V1 without the mis-scaled arms,real,pure quantum,all,8532,6952,692,8532,1906,6594,23,23,1283,1283,0,0,14,0.0062034226,0.0799437078116908,auc,0.0799437078116908,12584,3554,9004
+V1 without the mis-scaled arms,real,pure quantum,"all, without the readers whose quantum side is not a plain kernel SVM and the arms without a two-qubit gate",8502,6952,687,8502,1905,6565,23,23,1283,1283,0,0,14,0.0062034226,0.0799437078116908,auc,0.0799437078116908,10590,3275,7292
+V1 without the mis-scaled arms,real,pure quantum,"all, comparator class: tuned or matched classical",6220,4818,506,6220,1772,4416,22,22,765,765,0,0,13,0.0062034226,0.0799437078116908,auc,0.0799437078116908,12206,3488,8692
+V1 without the mis-scaled arms,real,pure quantum,"all, comparator class: best tuned classical set",2312,2134,186,2312,134,2178,1,1,518,518,0,0,1,0.0093566549833622,0.0093566549833622,f1,0.0093566549833622,378,66,312
+V1 without the mis-scaled arms,real,pure quantum,candidate leads on new data (run 17),8,8,6,8,6,2,2,2,0,0,0,0,0,0.0323023069015827,0.0440050993063247,f1,0.0440050993063247,0,0,0
+V1 without the mis-scaled arms,real,pure quantum,covariant kernel on echo clip sets (P2 gate),18,0,6,18,3,15,0,0,0,0,0,0,0,,,,,114,9,105
+V1 without the mis-scaled arms,real,pure quantum,density-matrix classifier (P5 gate),30,0,5,30,1,29,0,0,0,0,0,0,0,,,,,504,62,439
+V1 without the mis-scaled arms,real,pure quantum,encoding range,54,54,9,54,0,54,0,0,32,32,0,0,0,,,,,0,0,0
+V1 without the mis-scaled arms,real,pure quantum,finite-shot sweep,468,468,66,468,26,442,1,1,310,310,0,0,0,0.0062034226,0.0062034226,auc,0.0062034226,0,0,0
+V1 without the mis-scaled arms,real,pure quantum,geometry-guided kernel selection,30,30,3,30,5,25,0,0,0,0,0,0,0,,,,,40,12,28
+V1 without the mis-scaled arms,real,pure quantum,"hybrid study, per q grid",1282,1172,222,1282,165,1117,1,1,718,718,0,0,1,0.0093566549833622,0.0093566549833622,f1,0.0093566549833622,4056,1105,2928
+V1 without the mis-scaled arms,real,pure quantum,"hybrid study, subgroup AUC S18",0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,120,80,40
+V1 without the mis-scaled arms,real,pure quantum,"insurance bands, AUC",156,156,11,156,43,113,0,0,24,24,0,0,0,,,,,69,4,65
+V1 without the mis-scaled arms,real,pure quantum,"insurance bands, accuracy",0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,99,82,17
+V1 without the mis-scaled arms,real,pure quantum,"insurance bands, earlier files",66,66,2,66,0,66,0,0,0,0,0,0,0,,,,,0,0,0
+V1 without the mis-scaled arms,real,pure quantum,"insurance bands, tuned quantum SVM",660,660,20,660,152,508,0,0,0,0,0,0,0,,,,,0,0,0
+V1 without the mis-scaled arms,real,pure quantum,issues 55 to 57,336,336,42,336,125,211,6,6,39,39,0,0,0,0.0088107812668558,0.0799437078116908,auc,0.0799437078116908,504,325,179
+V1 without the mis-scaled arms,real,pure quantum,"larger cohorts, S5 pool",522,18,15,522,263,259,0,0,0,0,0,0,0,,,,,138,43,95
+V1 without the mis-scaled arms,real,pure quantum,"larger cohorts, S5 pool, richer input",64,0,2,64,24,40,0,0,0,0,0,0,0,,,,,32,31,1
+V1 without the mis-scaled arms,real,pure quantum,learned bottleneck with connected two-body kernel (P4 gate),220,0,5,220,6,214,0,0,0,0,0,0,0,,,,,1232,28,1204
+V1 without the mis-scaled arms,real,pure quantum,local-observable kernels under a device noise model (P6),72,0,12,72,8,64,0,0,0,0,0,0,0,,,,,648,357,291
+V1 without the mis-scaled arms,real,pure quantum,noise model,208,208,44,208,87,121,0,0,2,2,0,0,0,,,,,0,0,0
+V1 without the mis-scaled arms,real,pure quantum,re-uploading circuits on matched finding labels (P3 gate),284,0,24,284,19,265,0,0,0,0,0,0,0,,,,,1540,252,1288
+V1 without the mis-scaled arms,real,pure quantum,scale v3,792,792,24,792,134,658,0,0,0,0,0,0,0,,,,,3036,938,2098
+V1 without the mis-scaled arms,real,pure quantum,stored:2026-11_method_best_classical/comparison.csv,186,126,24,186,49,137,0,0,38,38,0,0,0,,,,,72,14,58
+V1 without the mis-scaled arms,real,pure quantum,stored:2026-11_method_chexpert_insurance/comparison.csv,68,68,4,68,41,27,0,0,0,0,0,0,0,,,,,80,61,19
+V1 without the mis-scaled arms,real,pure quantum,stored:2026-11_method_chexpert_labels/comparison.csv,108,108,2,108,34,74,0,0,0,0,0,0,0,,,,,0,0,0
+V1 without the mis-scaled arms,real,pure quantum,stored:2026-11_method_comorbidity_labels/comparison.csv,54,54,2,54,20,34,0,0,0,0,0,0,0,,,,,0,0,0
+V1 without the mis-scaled arms,real,pure quantum,stored:2026-11_method_hybrid_kernels_pqk/b02_contrasts.csv,24,24,2,24,11,13,0,0,0,0,0,0,0,,,,,0,0,0
+V1 without the mis-scaled arms,real,pure quantum,stored:2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,106,106,29,106,27,79,10,10,39,39,0,0,10,0.0096415515222451,0.0326278566124333,auc,0.0326278566124333,0,0,0
+V1 without the mis-scaled arms,real,pure quantum,stored:2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,60,60,6,60,25,35,2,2,17,17,0,0,2,0.0483823706719879,0.0574764223222999,f1,0.0574764223222999,0,0,0
+V1 without the mis-scaled arms,real,pure quantum,stored:2026-11_method_hybrid_kernels_pqk/c2c_contrasts.csv,24,24,2,24,12,12,1,1,0,0,0,0,1,0.0089352897327421,0.0089352897327421,auc,0.0089352897327421,0,0,0
+V1 without the mis-scaled arms,real,pure quantum,stored:2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv,72,72,6,72,15,57,0,0,15,15,0,0,0,,,,,0,0,0
+V1 without the mis-scaled arms,real,pure quantum,stored:2026-11_method_hybrid_kernels_pqk/l56b_cells.csv,36,0,6,36,15,21,0,0,0,0,0,0,0,,,,,0,0,0
+V1 without the mis-scaled arms,real,pure quantum,stored:2026-11_method_hybrid_kernels_pqk/l56c_cells.csv,36,0,6,36,15,21,0,0,0,0,0,0,0,,,,,0,0,0
+V1 without the mis-scaled arms,real,pure quantum,stored:2026-11_method_larger_n/S9/B_echo.csv,64,0,2,64,33,31,0,0,0,0,0,0,0,,,,,0,0,0
+V1 without the mis-scaled arms,real,pure quantum,stored:2026-11_method_larger_n/S9/C_fairness.csv,2,0,1,2,1,1,0,0,0,0,0,0,0,,,,,4,4,0
+V1 without the mis-scaled arms,real,pure quantum,stored:2026-11_method_larger_n/comparison.csv,128,96,4,128,26,70,0,0,8,8,0,0,0,,,,,0,0,0
+V1 without the mis-scaled arms,real,pure quantum,stored:2026-11_rerun_v2/comparison.csv,177,177,12,177,52,125,0,0,13,13,0,0,0,,,,,166,95,71
+V1 without the mis-scaled arms,real,pure quantum,stored:2026-11_tier3_labels/tier3_comparison.csv,45,45,3,45,20,25,0,0,0,0,0,0,0,,,,,90,39,51
+V1 without the mis-scaled arms,real,pure quantum,subgroup behaviour,36,36,6,36,18,18,0,0,2,2,0,0,0,,,,,0,0,0
+V1 without the mis-scaled arms,real,pure quantum,trained circuit T07,32,0,6,32,10,22,0,0,0,0,0,0,0,,,,,0,0,0
+V1 without the mis-scaled arms,real,pure quantum,trained kernel,24,8,3,24,12,12,0,0,0,0,0,0,0,,,,,0,0,0
+V1 without the mis-scaled arms,real,pure quantum,two-repetition bands,300,300,20,300,126,174,0,0,26,26,0,0,0,,,,,16,6,10
+V1 without the mis-scaled arms,real,pure quantum,two-repetition finding labels,1680,1680,28,1680,277,1403,0,0,0,0,0,0,0,,,,,24,7,17
+V1 without the mis-scaled arms,real,hybrid,all,1531,1373,209,1531,681,850,52,52,85,85,0,0,46,0.0024454872502746,0.0340910754140589,auc,0.0340910754140589,3256,1661,1562
+V1 without the mis-scaled arms,real,hybrid,"all, without the readers whose quantum side is not a plain kernel SVM and the arms without a two-qubit gate",1531,1373,209,1531,681,850,52,52,85,85,0,0,46,0.0024454872502746,0.0340910754140589,auc,0.0340910754140589,3256,1661,1562
+V1 without the mis-scaled arms,real,hybrid,"all, comparator class: tuned or matched classical",1235,1107,160,1235,601,634,50,50,67,67,0,0,44,0.0024454872502746,0.0340910754140589,auc,0.0340910754140589,3080,1587,1461
+V1 without the mis-scaled arms,real,hybrid,"all, comparator class: best tuned classical set",296,266,49,296,80,216,2,2,18,18,0,0,2,0.0032859340851133,0.0037438363433076,auc,0.0037438363433076,176,74,101
+V1 without the mis-scaled arms,real,hybrid,candidate leads on new data (run 17),20,20,14,20,14,6,6,6,0,0,0,0,0,0.0057731349161362,0.0219712576106157,f1,0.0219712576106157,0,0,0
+V1 without the mis-scaled arms,real,hybrid,"hybrid study, per q grid",320,204,67,320,103,217,0,0,22,22,0,0,0,,,,,3136,1593,1510
+V1 without the mis-scaled arms,real,hybrid,"hybrid study, subgroup AUC S18",0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,120,68,52
+V1 without the mis-scaled arms,real,hybrid,issues 55 to 57,96,96,12,96,49,47,0,0,0,0,0,0,0,,,,,0,0,0
+V1 without the mis-scaled arms,real,hybrid,stored:2026-11_method_hybrid_kernels_pqk/b02_contrasts.csv,48,48,4,48,29,19,4,4,0,0,0,0,4,0.0040214033937189,0.0087822451966861,auc,0.0087822451966861,0,0,0
+V1 without the mis-scaled arms,real,hybrid,stored:2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,460,454,82,460,251,209,26,26,17,17,0,0,26,0.0024454872502746,0.0340910754140589,auc,0.0340910754140589,0,0,0
+V1 without the mis-scaled arms,real,hybrid,stored:2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,240,240,24,240,96,144,3,3,15,15,0,0,3,0.0188833103115081,0.028848394074531,auc,0.028848394074531,0,0,0
+V1 without the mis-scaled arms,real,hybrid,stored:2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv,311,311,26,311,113,198,13,13,31,31,0,0,13,0.0025183609807376,0.0104925984774466,f1,0.0104925984774466,0,0,0
+V1 without the mis-scaled arms,real,hybrid,stored:2026-11_method_hybrid_kernels_pqk/l56b_cells.csv,18,0,3,18,13,5,0,0,0,0,0,0,0,,,,,0,0,0
+V1 without the mis-scaled arms,real,hybrid,stored:2026-11_method_hybrid_kernels_pqk/l56c_cells.csv,18,0,3,18,13,5,0,0,0,0,0,0,0,,,,,0,0,0
+V1 without the mis-scaled arms,public,all,all,2030,1747,92,2030,453,1549,9,9,160,160,0,0,0,0.0026133966244725,0.0142115555555555,auc,0.0142115555555555,1851,614,1132
+V1 without the mis-scaled arms,public,all,"all, without the readers whose quantum side is not a plain kernel SVM and the arms without a two-qubit gate",2030,1747,92,2030,453,1549,9,9,160,160,0,0,0,0.0026133966244725,0.0142115555555555,auc,0.0142115555555555,1725,534,1086
+V1 without the mis-scaled arms,public,all,"all, comparator class: tuned or matched classical",1987,1704,81,1987,450,1509,9,9,127,127,0,0,0,0.0026133966244725,0.0142115555555555,auc,0.0142115555555555,1851,614,1132
+V1 without the mis-scaled arms,public,all,"all, comparator class: best tuned classical set",43,43,11,43,3,40,0,0,33,33,0,0,0,,,,,0,0,0
+V1 without the mis-scaled arms,public,pure quantum,all,1954,1671,72,1954,420,1506,0,0,137,137,0,0,0,,,,,1581,501,975
+V1 without the mis-scaled arms,public,pure quantum,"all, without the readers whose quantum side is not a plain kernel SVM and the arms without a two-qubit gate",1954,1671,72,1954,420,1506,0,0,137,137,0,0,0,,,,,1509,453,951
+V1 without the mis-scaled arms,public,pure quantum,"all, comparator class: tuned or matched classical",1911,1628,61,1911,417,1466,0,0,104,104,0,0,0,,,,,1581,501,975
+V1 without the mis-scaled arms,public,pure quantum,"all, comparator class: best tuned classical set",43,43,11,43,3,40,0,0,33,33,0,0,0,,,,,0,0,0
+V1 without the mis-scaled arms,public,pure quantum,"MNIST 7 vs 9, authors' literal protocol",0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,388,108,175
+V1 without the mis-scaled arms,public,pure quantum,encoding range,27,27,9,27,0,27,0,0,23,23,0,0,0,,,,,0,0,0
+V1 without the mis-scaled arms,public,pure quantum,"hybrid study, public data B01",48,48,6,48,6,42,0,0,32,32,0,0,0,,,,,0,0,0
+V1 without the mis-scaled arms,public,pure quantum,"larger cohorts, S5 pool",207,0,2,207,119,88,0,0,0,0,0,0,0,,,,,5,2,3
+V1 without the mis-scaled arms,public,pure quantum,local-observable kernels under a device noise model (P6),72,0,12,72,2,70,0,0,0,0,0,0,0,,,,,648,366,282
+V1 without the mis-scaled arms,public,pure quantum,q2sar replication,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,540,25,515
+V1 without the mis-scaled arms,public,pure quantum,stored:2026-11_method_larger_n/S9/A_covertype.csv,4,0,1,4,2,2,0,0,0,0,0,0,0,,,,,0,0,0
+V1 without the mis-scaled arms,public,pure quantum,stored:2026-11_method_mnist_fmnist/big_comparison.csv,540,540,12,540,55,482,0,0,27,27,0,0,0,,,,,0,0,0
+V1 without the mis-scaled arms,public,pure quantum,stored:2026-11_method_mnist_fmnist/comparison.csv,960,960,24,960,205,734,0,0,41,41,0,0,0,,,,,0,0,0
+V1 without the mis-scaled arms,public,pure quantum,stored:2026-11_method_uci_datasets/comparison.csv,96,96,6,96,31,61,0,0,14,14,0,0,0,,,,,0,0,0
+V1 without the mis-scaled arms,public,hybrid,all,76,76,20,76,33,43,9,9,23,23,0,0,0,0.0026133966244725,0.0142115555555555,auc,0.0142115555555555,270,113,157
+V1 without the mis-scaled arms,public,hybrid,"all, without the readers whose quantum side is not a plain kernel SVM and the arms without a two-qubit gate",76,76,20,76,33,43,9,9,23,23,0,0,0,0.0026133966244725,0.0142115555555555,auc,0.0142115555555555,216,81,135
+V1 without the mis-scaled arms,public,hybrid,"all, comparator class: tuned or matched classical",76,76,20,76,33,43,9,9,23,23,0,0,0,0.0026133966244725,0.0142115555555555,auc,0.0142115555555555,270,113,157
+V1 without the mis-scaled arms,public,hybrid,"all, comparator class: best tuned classical set",0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,0,0,0
+V1 without the mis-scaled arms,public,hybrid,candidate leads on new data (run 17),4,4,4,4,3,1,1,1,0,0,0,0,0,0.0026133966244725,0.0026133966244725,auc,0.0026133966244725,0,0,0
+V1 without the mis-scaled arms,public,hybrid,"hybrid study, public data B01",64,64,8,64,25,39,5,5,21,21,0,0,0,0.0026840189873417,0.0064177777777777,auc,0.0064177777777777,0,0,0
+V1 without the mis-scaled arms,public,hybrid,q2sar replication,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,270,113,157
+V1 without the mis-scaled arms,public,hybrid,stored:2026-11_method_hybrid_kernels_pqk/b01b_cells.csv,8,8,8,8,5,3,3,3,2,2,0,0,0,0.0032853333333333,0.0142115555555555,auc,0.0142115555555555,0,0,0
+V2,real,all,all,9980,8248,897,9980,2587,7361,75,75,1357,1357,0,0,60,0.0024454872502746,0.0799437078116908,auc,0.0799437078116908,13250,4664,8527
+V2,real,all,"all, without the readers whose quantum side is not a plain kernel SVM and the arms without a two-qubit gate",9956,8248,893,9956,2586,7338,75,75,1357,1357,0,0,60,0.0024454872502746,0.0799437078116908,auc,0.0799437078116908,11782,4450,7276
+V2,real,all,"all, comparator class: tuned or matched classical",7372,5848,662,7372,2373,4967,72,72,821,821,0,0,57,0.0024454872502746,0.0799437078116908,auc,0.0799437078116908,12696,4524,8114
+V2,real,all,"all, comparator class: best tuned classical set",2608,2400,235,2608,214,2394,3,3,536,536,0,0,3,0.0032859340851133,0.0093566549833622,f1,0.0093566549833622,554,140,413
+V2,real,pure quantum,all,8449,6875,688,8449,1906,6511,23,23,1272,1272,0,0,14,0.0062034226,0.0799437078116908,auc,0.0799437078116908,9994,3003,6965
+V2,real,pure quantum,"all, without the readers whose quantum side is not a plain kernel SVM and the arms without a two-qubit gate",8425,6875,684,8425,1905,6488,23,23,1272,1272,0,0,14,0.0062034226,0.0799437078116908,auc,0.0799437078116908,8526,2789,5714
+V2,real,pure quantum,"all, comparator class: tuned or matched classical",6137,4741,502,6137,1772,4333,22,22,754,754,0,0,13,0.0062034226,0.0799437078116908,auc,0.0799437078116908,9616,2937,6653
+V2,real,pure quantum,"all, comparator class: best tuned classical set",2312,2134,186,2312,134,2178,1,1,518,518,0,0,1,0.0093566549833622,0.0093566549833622,f1,0.0093566549833622,378,66,312
+V2,real,pure quantum,candidate leads on new data (run 17),8,8,6,8,6,2,2,2,0,0,0,0,0,0.0323023069015827,0.0440050993063247,f1,0.0440050993063247,0,0,0
+V2,real,pure quantum,covariant kernel on echo clip sets (P2 gate),18,0,6,18,3,15,0,0,0,0,0,0,0,,,,,102,9,93
+V2,real,pure quantum,density-matrix classifier (P5 gate),24,0,4,24,1,23,0,0,0,0,0,0,0,,,,,360,58,299
+V2,real,pure quantum,encoding range,54,54,9,54,0,54,0,0,32,32,0,0,0,,,,,0,0,0
+V2,real,pure quantum,finite-shot sweep,468,468,66,468,26,442,1,1,310,310,0,0,0,0.0062034226,0.0062034226,auc,0.0062034226,0,0,0
+V2,real,pure quantum,geometry-guided kernel selection,30,30,3,30,5,25,0,0,0,0,0,0,0,,,,,40,12,28
+V2,real,pure quantum,"hybrid study, per q grid",1282,1172,222,1282,165,1117,1,1,718,718,0,0,1,0.0093566549833622,0.0093566549833622,f1,0.0093566549833622,4056,1105,2928
+V2,real,pure quantum,"hybrid study, subgroup AUC S18",0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,120,80,40
+V2,real,pure quantum,"insurance bands, AUC",156,156,11,156,43,113,0,0,24,24,0,0,0,,,,,36,4,32
+V2,real,pure quantum,"insurance bands, accuracy",0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,66,49,17
+V2,real,pure quantum,"insurance bands, earlier files",33,33,1,33,0,33,0,0,0,0,0,0,0,,,,,0,0,0
+V2,real,pure quantum,"insurance bands, tuned quantum SVM",660,660,20,660,152,508,0,0,0,0,0,0,0,,,,,0,0,0
+V2,real,pure quantum,issues 55 to 57,336,336,42,336,125,211,6,6,39,39,0,0,0,0.0088107812668558,0.0799437078116908,auc,0.0799437078116908,504,325,179
+V2,real,pure quantum,"larger cohorts, S5 pool",522,18,15,522,263,259,0,0,0,0,0,0,0,,,,,138,43,95
+V2,real,pure quantum,"larger cohorts, S5 pool, richer input",64,0,2,64,24,40,0,0,0,0,0,0,0,,,,,32,31,1
+V2,real,pure quantum,learned bottleneck with connected two-body kernel (P4 gate),220,0,5,220,6,214,0,0,0,0,0,0,0,,,,,880,10,870
+V2,real,pure quantum,local-observable kernels under a device noise model (P6),72,0,12,72,8,64,0,0,0,0,0,0,0,,,,,648,357,291
+V2,real,pure quantum,noise model,208,208,44,208,87,121,0,0,2,2,0,0,0,,,,,0,0,0
+V2,real,pure quantum,re-uploading circuits on matched finding labels (P3 gate),284,0,24,284,19,265,0,0,0,0,0,0,0,,,,,964,128,836
+V2,real,pure quantum,scale v3,792,792,24,792,134,658,0,0,0,0,0,0,0,,,,,1716,636,1080
+V2,real,pure quantum,stored:2026-11_method_best_classical/comparison.csv,186,126,24,186,49,137,0,0,38,38,0,0,0,,,,,72,14,58
+V2,real,pure quantum,stored:2026-11_method_chexpert_insurance/comparison.csv,68,68,4,68,41,27,0,0,0,0,0,0,0,,,,,32,26,6
+V2,real,pure quantum,stored:2026-11_method_chexpert_labels/comparison.csv,108,108,2,108,34,74,0,0,0,0,0,0,0,,,,,0,0,0
+V2,real,pure quantum,stored:2026-11_method_comorbidity_labels/comparison.csv,54,54,2,54,20,34,0,0,0,0,0,0,0,,,,,0,0,0
+V2,real,pure quantum,stored:2026-11_method_hybrid_kernels_pqk/b02_contrasts.csv,24,24,2,24,11,13,0,0,0,0,0,0,0,,,,,0,0,0
+V2,real,pure quantum,stored:2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,106,106,29,106,27,79,10,10,39,39,0,0,10,0.0096415515222451,0.0326278566124333,auc,0.0326278566124333,0,0,0
+V2,real,pure quantum,stored:2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,60,60,6,60,25,35,2,2,17,17,0,0,2,0.0483823706719879,0.0574764223222999,f1,0.0574764223222999,0,0,0
+V2,real,pure quantum,stored:2026-11_method_hybrid_kernels_pqk/c2c_contrasts.csv,24,24,2,24,12,12,1,1,0,0,0,0,1,0.0089352897327421,0.0089352897327421,auc,0.0089352897327421,0,0,0
+V2,real,pure quantum,stored:2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv,72,72,6,72,15,57,0,0,15,15,0,0,0,,,,,0,0,0
+V2,real,pure quantum,stored:2026-11_method_hybrid_kernels_pqk/l56b_cells.csv,36,0,6,36,15,21,0,0,0,0,0,0,0,,,,,0,0,0
+V2,real,pure quantum,stored:2026-11_method_hybrid_kernels_pqk/l56c_cells.csv,36,0,6,36,15,21,0,0,0,0,0,0,0,,,,,0,0,0
+V2,real,pure quantum,stored:2026-11_method_larger_n/S9/B_echo.csv,64,0,2,64,33,31,0,0,0,0,0,0,0,,,,,0,0,0
+V2,real,pure quantum,stored:2026-11_method_larger_n/S9/C_fairness.csv,2,0,1,2,1,1,0,0,0,0,0,0,0,,,,,2,2,0
+V2,real,pure quantum,stored:2026-11_method_larger_n/comparison.csv,128,96,4,128,26,70,0,0,8,8,0,0,0,,,,,0,0,0
+V2,real,pure quantum,stored:2026-11_rerun_v2/comparison.csv,133,133,10,133,52,81,0,0,2,2,0,0,0,,,,,100,62,38
+V2,real,pure quantum,stored:2026-11_tier3_labels/tier3_comparison.csv,45,45,3,45,20,25,0,0,0,0,0,0,0,,,,,90,39,51
+V2,real,pure quantum,subgroup behaviour,36,36,6,36,18,18,0,0,2,2,0,0,0,,,,,0,0,0
+V2,real,pure quantum,trained circuit T07,32,0,6,32,10,22,0,0,0,0,0,0,0,,,,,0,0,0
+V2,real,pure quantum,trained kernel,24,8,3,24,12,12,0,0,0,0,0,0,0,,,,,0,0,0
+V2,real,pure quantum,two-repetition bands,300,300,20,300,126,174,0,0,26,26,0,0,0,,,,,12,6,6
+V2,real,pure quantum,two-repetition finding labels,1680,1680,28,1680,277,1403,0,0,0,0,0,0,0,,,,,24,7,17
+V2,real,hybrid,all,1531,1373,209,1531,681,850,52,52,85,85,0,0,46,0.0024454872502746,0.0340910754140589,auc,0.0340910754140589,3256,1661,1562
+V2,real,hybrid,"all, without the readers whose quantum side is not a plain kernel SVM and the arms without a two-qubit gate",1531,1373,209,1531,681,850,52,52,85,85,0,0,46,0.0024454872502746,0.0340910754140589,auc,0.0340910754140589,3256,1661,1562
+V2,real,hybrid,"all, comparator class: tuned or matched classical",1235,1107,160,1235,601,634,50,50,67,67,0,0,44,0.0024454872502746,0.0340910754140589,auc,0.0340910754140589,3080,1587,1461
+V2,real,hybrid,"all, comparator class: best tuned classical set",296,266,49,296,80,216,2,2,18,18,0,0,2,0.0032859340851133,0.0037438363433076,auc,0.0037438363433076,176,74,101
+V2,real,hybrid,candidate leads on new data (run 17),20,20,14,20,14,6,6,6,0,0,0,0,0,0.0057731349161362,0.0219712576106157,f1,0.0219712576106157,0,0,0
+V2,real,hybrid,"hybrid study, per q grid",320,204,67,320,103,217,0,0,22,22,0,0,0,,,,,3136,1593,1510
+V2,real,hybrid,"hybrid study, subgroup AUC S18",0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,120,68,52
+V2,real,hybrid,issues 55 to 57,96,96,12,96,49,47,0,0,0,0,0,0,0,,,,,0,0,0
+V2,real,hybrid,stored:2026-11_method_hybrid_kernels_pqk/b02_contrasts.csv,48,48,4,48,29,19,4,4,0,0,0,0,4,0.0040214033937189,0.0087822451966861,auc,0.0087822451966861,0,0,0
+V2,real,hybrid,stored:2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,460,454,82,460,251,209,26,26,17,17,0,0,26,0.0024454872502746,0.0340910754140589,auc,0.0340910754140589,0,0,0
+V2,real,hybrid,stored:2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,240,240,24,240,96,144,3,3,15,15,0,0,3,0.0188833103115081,0.028848394074531,auc,0.028848394074531,0,0,0
+V2,real,hybrid,stored:2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv,311,311,26,311,113,198,13,13,31,31,0,0,13,0.0025183609807376,0.0104925984774466,f1,0.0104925984774466,0,0,0
+V2,real,hybrid,stored:2026-11_method_hybrid_kernels_pqk/l56b_cells.csv,18,0,3,18,13,5,0,0,0,0,0,0,0,,,,,0,0,0
+V2,real,hybrid,stored:2026-11_method_hybrid_kernels_pqk/l56c_cells.csv,18,0,3,18,13,5,0,0,0,0,0,0,0,,,,,0,0,0
+V2,public,all,all,2030,1747,92,2030,453,1549,9,9,160,160,0,0,0,0.0026133966244725,0.0142115555555555,auc,0.0142115555555555,1851,614,1132
+V2,public,all,"all, without the readers whose quantum side is not a plain kernel SVM and the arms without a two-qubit gate",2030,1747,92,2030,453,1549,9,9,160,160,0,0,0,0.0026133966244725,0.0142115555555555,auc,0.0142115555555555,1725,534,1086
+V2,public,all,"all, comparator class: tuned or matched classical",1987,1704,81,1987,450,1509,9,9,127,127,0,0,0,0.0026133966244725,0.0142115555555555,auc,0.0142115555555555,1851,614,1132
+V2,public,all,"all, comparator class: best tuned classical set",43,43,11,43,3,40,0,0,33,33,0,0,0,,,,,0,0,0
+V2,public,pure quantum,all,1954,1671,72,1954,420,1506,0,0,137,137,0,0,0,,,,,1581,501,975
+V2,public,pure quantum,"all, without the readers whose quantum side is not a plain kernel SVM and the arms without a two-qubit gate",1954,1671,72,1954,420,1506,0,0,137,137,0,0,0,,,,,1509,453,951
+V2,public,pure quantum,"all, comparator class: tuned or matched classical",1911,1628,61,1911,417,1466,0,0,104,104,0,0,0,,,,,1581,501,975
+V2,public,pure quantum,"all, comparator class: best tuned classical set",43,43,11,43,3,40,0,0,33,33,0,0,0,,,,,0,0,0
+V2,public,pure quantum,"MNIST 7 vs 9, authors' literal protocol",0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,388,108,175
+V2,public,pure quantum,encoding range,27,27,9,27,0,27,0,0,23,23,0,0,0,,,,,0,0,0
+V2,public,pure quantum,"hybrid study, public data B01",48,48,6,48,6,42,0,0,32,32,0,0,0,,,,,0,0,0
+V2,public,pure quantum,"larger cohorts, S5 pool",207,0,2,207,119,88,0,0,0,0,0,0,0,,,,,5,2,3
+V2,public,pure quantum,local-observable kernels under a device noise model (P6),72,0,12,72,2,70,0,0,0,0,0,0,0,,,,,648,366,282
+V2,public,pure quantum,q2sar replication,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,540,25,515
+V2,public,pure quantum,stored:2026-11_method_larger_n/S9/A_covertype.csv,4,0,1,4,2,2,0,0,0,0,0,0,0,,,,,0,0,0
+V2,public,pure quantum,stored:2026-11_method_mnist_fmnist/big_comparison.csv,540,540,12,540,55,482,0,0,27,27,0,0,0,,,,,0,0,0
+V2,public,pure quantum,stored:2026-11_method_mnist_fmnist/comparison.csv,960,960,24,960,205,734,0,0,41,41,0,0,0,,,,,0,0,0
+V2,public,pure quantum,stored:2026-11_method_uci_datasets/comparison.csv,96,96,6,96,31,61,0,0,14,14,0,0,0,,,,,0,0,0
+V2,public,hybrid,all,76,76,20,76,33,43,9,9,23,23,0,0,0,0.0026133966244725,0.0142115555555555,auc,0.0142115555555555,270,113,157
+V2,public,hybrid,"all, without the readers whose quantum side is not a plain kernel SVM and the arms without a two-qubit gate",76,76,20,76,33,43,9,9,23,23,0,0,0,0.0026133966244725,0.0142115555555555,auc,0.0142115555555555,216,81,135
+V2,public,hybrid,"all, comparator class: tuned or matched classical",76,76,20,76,33,43,9,9,23,23,0,0,0,0.0026133966244725,0.0142115555555555,auc,0.0142115555555555,270,113,157
+V2,public,hybrid,"all, comparator class: best tuned classical set",0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,0,0,0
+V2,public,hybrid,candidate leads on new data (run 17),4,4,4,4,3,1,1,1,0,0,0,0,0,0.0026133966244725,0.0026133966244725,auc,0.0026133966244725,0,0,0
+V2,public,hybrid,"hybrid study, public data B01",64,64,8,64,25,39,5,5,21,21,0,0,0,0.0026840189873417,0.0064177777777777,auc,0.0064177777777777,0,0,0
+V2,public,hybrid,q2sar replication,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,270,113,157
+V2,public,hybrid,stored:2026-11_method_hybrid_kernels_pqk/b01b_cells.csv,8,8,8,8,5,3,3,3,2,2,0,0,0,0.0032853333333333,0.0142115555555555,auc,0.0142115555555555,0,0,0
+V3,real,all,all,9891,8159,892,9891,2565,7294,75,75,1357,1357,0,0,60,0.0024454872502746,0.0799437078116908,auc,0.0799437078116908,13160,4625,8476
+V3,real,all,"all, without the readers whose quantum side is not a plain kernel SVM and the arms without a two-qubit gate",9867,8159,888,9867,2564,7271,75,75,1357,1357,0,0,60,0.0024454872502746,0.0799437078116908,auc,0.0799437078116908,11692,4411,7225
+V3,real,all,"all, comparator class: tuned or matched classical",7283,5759,657,7283,2351,4900,72,72,821,821,0,0,57,0.0024454872502746,0.0799437078116908,auc,0.0799437078116908,12606,4485,8063
+V3,real,all,"all, comparator class: best tuned classical set",2608,2400,235,2608,214,2394,3,3,536,536,0,0,3,0.0032859340851133,0.0093566549833622,f1,0.0093566549833622,554,140,413
+V3,real,pure quantum,all,8360,6786,683,8360,1884,6444,23,23,1272,1272,0,0,14,0.0062034226,0.0799437078116908,auc,0.0799437078116908,9904,2964,6914
+V3,real,pure quantum,"all, without the readers whose quantum side is not a plain kernel SVM and the arms without a two-qubit gate",8336,6786,679,8336,1883,6421,23,23,1272,1272,0,0,14,0.0062034226,0.0799437078116908,auc,0.0799437078116908,8436,2750,5663
+V3,real,pure quantum,"all, comparator class: tuned or matched classical",6048,4652,497,6048,1750,4266,22,22,754,754,0,0,13,0.0062034226,0.0799437078116908,auc,0.0799437078116908,9526,2898,6602
+V3,real,pure quantum,"all, comparator class: best tuned classical set",2312,2134,186,2312,134,2178,1,1,518,518,0,0,1,0.0093566549833622,0.0093566549833622,f1,0.0093566549833622,378,66,312
+V3,real,pure quantum,candidate leads on new data (run 17),8,8,6,8,6,2,2,2,0,0,0,0,0,0.0323023069015827,0.0440050993063247,f1,0.0440050993063247,0,0,0
+V3,real,pure quantum,covariant kernel on echo clip sets (P2 gate),18,0,6,18,3,15,0,0,0,0,0,0,0,,,,,102,9,93
+V3,real,pure quantum,density-matrix classifier (P5 gate),24,0,4,24,1,23,0,0,0,0,0,0,0,,,,,360,58,299
+V3,real,pure quantum,encoding range,54,54,9,54,0,54,0,0,32,32,0,0,0,,,,,0,0,0
+V3,real,pure quantum,finite-shot sweep,468,468,66,468,26,442,1,1,310,310,0,0,0,0.0062034226,0.0062034226,auc,0.0062034226,0,0,0
+V3,real,pure quantum,geometry-guided kernel selection,30,30,3,30,5,25,0,0,0,0,0,0,0,,,,,40,12,28
+V3,real,pure quantum,"hybrid study, per q grid",1282,1172,222,1282,165,1117,1,1,718,718,0,0,1,0.0093566549833622,0.0093566549833622,f1,0.0093566549833622,4056,1105,2928
+V3,real,pure quantum,"hybrid study, subgroup AUC S18",0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,120,80,40
+V3,real,pure quantum,"insurance bands, AUC",156,156,11,156,43,113,0,0,24,24,0,0,0,,,,,36,4,32
+V3,real,pure quantum,"insurance bands, accuracy",0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,66,49,17
+V3,real,pure quantum,"insurance bands, tuned quantum SVM",660,660,20,660,152,508,0,0,0,0,0,0,0,,,,,0,0,0
+V3,real,pure quantum,issues 55 to 57,336,336,42,336,125,211,6,6,39,39,0,0,0,0.0088107812668558,0.0799437078116908,auc,0.0799437078116908,504,325,179
+V3,real,pure quantum,"larger cohorts, S5 pool",522,18,15,522,263,259,0,0,0,0,0,0,0,,,,,138,43,95
+V3,real,pure quantum,"larger cohorts, S5 pool, richer input",64,0,2,64,24,40,0,0,0,0,0,0,0,,,,,32,31,1
+V3,real,pure quantum,learned bottleneck with connected two-body kernel (P4 gate),220,0,5,220,6,214,0,0,0,0,0,0,0,,,,,880,10,870
+V3,real,pure quantum,local-observable kernels under a device noise model (P6),72,0,12,72,8,64,0,0,0,0,0,0,0,,,,,648,357,291
+V3,real,pure quantum,noise model,208,208,44,208,87,121,0,0,2,2,0,0,0,,,,,0,0,0
+V3,real,pure quantum,re-uploading circuits on matched finding labels (P3 gate),284,0,24,284,19,265,0,0,0,0,0,0,0,,,,,964,128,836
+V3,real,pure quantum,scale v3,792,792,24,792,134,658,0,0,0,0,0,0,0,,,,,1716,636,1080
+V3,real,pure quantum,stored:2026-11_method_best_classical/comparison.csv,186,126,24,186,49,137,0,0,38,38,0,0,0,,,,,72,14,58
+V3,real,pure quantum,stored:2026-11_method_chexpert_insurance/comparison.csv,68,68,4,68,41,27,0,0,0,0,0,0,0,,,,,32,26,6
+V3,real,pure quantum,stored:2026-11_method_chexpert_labels/comparison.csv,108,108,2,108,34,74,0,0,0,0,0,0,0,,,,,0,0,0
+V3,real,pure quantum,stored:2026-11_method_comorbidity_labels/comparison.csv,54,54,2,54,20,34,0,0,0,0,0,0,0,,,,,0,0,0
+V3,real,pure quantum,stored:2026-11_method_hybrid_kernels_pqk/b02_contrasts.csv,24,24,2,24,11,13,0,0,0,0,0,0,0,,,,,0,0,0
+V3,real,pure quantum,stored:2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,106,106,29,106,27,79,10,10,39,39,0,0,10,0.0096415515222451,0.0326278566124333,auc,0.0326278566124333,0,0,0
+V3,real,pure quantum,stored:2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,60,60,6,60,25,35,2,2,17,17,0,0,2,0.0483823706719879,0.0574764223222999,f1,0.0574764223222999,0,0,0
+V3,real,pure quantum,stored:2026-11_method_hybrid_kernels_pqk/c2c_contrasts.csv,24,24,2,24,12,12,1,1,0,0,0,0,1,0.0089352897327421,0.0089352897327421,auc,0.0089352897327421,0,0,0
+V3,real,pure quantum,stored:2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv,72,72,6,72,15,57,0,0,15,15,0,0,0,,,,,0,0,0
+V3,real,pure quantum,stored:2026-11_method_hybrid_kernels_pqk/l56b_cells.csv,36,0,6,36,15,21,0,0,0,0,0,0,0,,,,,0,0,0
+V3,real,pure quantum,stored:2026-11_method_hybrid_kernels_pqk/l56c_cells.csv,36,0,6,36,15,21,0,0,0,0,0,0,0,,,,,0,0,0
+V3,real,pure quantum,stored:2026-11_method_larger_n/S9/B_echo.csv,64,0,2,64,33,31,0,0,0,0,0,0,0,,,,,0,0,0
+V3,real,pure quantum,stored:2026-11_method_larger_n/S9/C_fairness.csv,2,0,1,2,1,1,0,0,0,0,0,0,0,,,,,2,2,0
+V3,real,pure quantum,stored:2026-11_method_larger_n/comparison.csv,128,96,4,128,26,70,0,0,8,8,0,0,0,,,,,0,0,0
+V3,real,pure quantum,stored:2026-11_rerun_v2/comparison.csv,122,122,9,122,50,72,0,0,2,2,0,0,0,,,,,100,62,38
+V3,real,pure quantum,subgroup behaviour,36,36,6,36,18,18,0,0,2,2,0,0,0,,,,,0,0,0
+V3,real,pure quantum,trained circuit T07,32,0,6,32,10,22,0,0,0,0,0,0,0,,,,,0,0,0
+V3,real,pure quantum,trained kernel,24,8,3,24,12,12,0,0,0,0,0,0,0,,,,,0,0,0
+V3,real,pure quantum,two-repetition bands,300,300,20,300,126,174,0,0,26,26,0,0,0,,,,,12,6,6
+V3,real,pure quantum,two-repetition finding labels,1680,1680,28,1680,277,1403,0,0,0,0,0,0,0,,,,,24,7,17
+V3,real,hybrid,all,1531,1373,209,1531,681,850,52,52,85,85,0,0,46,0.0024454872502746,0.0340910754140589,auc,0.0340910754140589,3256,1661,1562
+V3,real,hybrid,"all, without the readers whose quantum side is not a plain kernel SVM and the arms without a two-qubit gate",1531,1373,209,1531,681,850,52,52,85,85,0,0,46,0.0024454872502746,0.0340910754140589,auc,0.0340910754140589,3256,1661,1562
+V3,real,hybrid,"all, comparator class: tuned or matched classical",1235,1107,160,1235,601,634,50,50,67,67,0,0,44,0.0024454872502746,0.0340910754140589,auc,0.0340910754140589,3080,1587,1461
+V3,real,hybrid,"all, comparator class: best tuned classical set",296,266,49,296,80,216,2,2,18,18,0,0,2,0.0032859340851133,0.0037438363433076,auc,0.0037438363433076,176,74,101
+V3,real,hybrid,candidate leads on new data (run 17),20,20,14,20,14,6,6,6,0,0,0,0,0,0.0057731349161362,0.0219712576106157,f1,0.0219712576106157,0,0,0
+V3,real,hybrid,"hybrid study, per q grid",320,204,67,320,103,217,0,0,22,22,0,0,0,,,,,3136,1593,1510
+V3,real,hybrid,"hybrid study, subgroup AUC S18",0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,120,68,52
+V3,real,hybrid,issues 55 to 57,96,96,12,96,49,47,0,0,0,0,0,0,0,,,,,0,0,0
+V3,real,hybrid,stored:2026-11_method_hybrid_kernels_pqk/b02_contrasts.csv,48,48,4,48,29,19,4,4,0,0,0,0,4,0.0040214033937189,0.0087822451966861,auc,0.0087822451966861,0,0,0
+V3,real,hybrid,stored:2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,460,454,82,460,251,209,26,26,17,17,0,0,26,0.0024454872502746,0.0340910754140589,auc,0.0340910754140589,0,0,0
+V3,real,hybrid,stored:2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,240,240,24,240,96,144,3,3,15,15,0,0,3,0.0188833103115081,0.028848394074531,auc,0.028848394074531,0,0,0
+V3,real,hybrid,stored:2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv,311,311,26,311,113,198,13,13,31,31,0,0,13,0.0025183609807376,0.0104925984774466,f1,0.0104925984774466,0,0,0
+V3,real,hybrid,stored:2026-11_method_hybrid_kernels_pqk/l56b_cells.csv,18,0,3,18,13,5,0,0,0,0,0,0,0,,,,,0,0,0
+V3,real,hybrid,stored:2026-11_method_hybrid_kernels_pqk/l56c_cells.csv,18,0,3,18,13,5,0,0,0,0,0,0,0,,,,,0,0,0
+V3,public,all,all,2030,1747,92,2030,453,1549,9,9,160,160,0,0,0,0.0026133966244725,0.0142115555555555,auc,0.0142115555555555,1851,614,1132
+V3,public,all,"all, without the readers whose quantum side is not a plain kernel SVM and the arms without a two-qubit gate",2030,1747,92,2030,453,1549,9,9,160,160,0,0,0,0.0026133966244725,0.0142115555555555,auc,0.0142115555555555,1725,534,1086
+V3,public,all,"all, comparator class: tuned or matched classical",1987,1704,81,1987,450,1509,9,9,127,127,0,0,0,0.0026133966244725,0.0142115555555555,auc,0.0142115555555555,1851,614,1132
+V3,public,all,"all, comparator class: best tuned classical set",43,43,11,43,3,40,0,0,33,33,0,0,0,,,,,0,0,0
+V3,public,pure quantum,all,1954,1671,72,1954,420,1506,0,0,137,137,0,0,0,,,,,1581,501,975
+V3,public,pure quantum,"all, without the readers whose quantum side is not a plain kernel SVM and the arms without a two-qubit gate",1954,1671,72,1954,420,1506,0,0,137,137,0,0,0,,,,,1509,453,951
+V3,public,pure quantum,"all, comparator class: tuned or matched classical",1911,1628,61,1911,417,1466,0,0,104,104,0,0,0,,,,,1581,501,975
+V3,public,pure quantum,"all, comparator class: best tuned classical set",43,43,11,43,3,40,0,0,33,33,0,0,0,,,,,0,0,0
+V3,public,pure quantum,"MNIST 7 vs 9, authors' literal protocol",0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,388,108,175
+V3,public,pure quantum,encoding range,27,27,9,27,0,27,0,0,23,23,0,0,0,,,,,0,0,0
+V3,public,pure quantum,"hybrid study, public data B01",48,48,6,48,6,42,0,0,32,32,0,0,0,,,,,0,0,0
+V3,public,pure quantum,"larger cohorts, S5 pool",207,0,2,207,119,88,0,0,0,0,0,0,0,,,,,5,2,3
+V3,public,pure quantum,local-observable kernels under a device noise model (P6),72,0,12,72,2,70,0,0,0,0,0,0,0,,,,,648,366,282
+V3,public,pure quantum,q2sar replication,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,540,25,515
+V3,public,pure quantum,stored:2026-11_method_larger_n/S9/A_covertype.csv,4,0,1,4,2,2,0,0,0,0,0,0,0,,,,,0,0,0
+V3,public,pure quantum,stored:2026-11_method_mnist_fmnist/big_comparison.csv,540,540,12,540,55,482,0,0,27,27,0,0,0,,,,,0,0,0
+V3,public,pure quantum,stored:2026-11_method_mnist_fmnist/comparison.csv,960,960,24,960,205,734,0,0,41,41,0,0,0,,,,,0,0,0
+V3,public,pure quantum,stored:2026-11_method_uci_datasets/comparison.csv,96,96,6,96,31,61,0,0,14,14,0,0,0,,,,,0,0,0
+V3,public,hybrid,all,76,76,20,76,33,43,9,9,23,23,0,0,0,0.0026133966244725,0.0142115555555555,auc,0.0142115555555555,270,113,157
+V3,public,hybrid,"all, without the readers whose quantum side is not a plain kernel SVM and the arms without a two-qubit gate",76,76,20,76,33,43,9,9,23,23,0,0,0,0.0026133966244725,0.0142115555555555,auc,0.0142115555555555,216,81,135
+V3,public,hybrid,"all, comparator class: tuned or matched classical",76,76,20,76,33,43,9,9,23,23,0,0,0,0.0026133966244725,0.0142115555555555,auc,0.0142115555555555,270,113,157
+V3,public,hybrid,"all, comparator class: best tuned classical set",0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,0,0,0
+V3,public,hybrid,candidate leads on new data (run 17),4,4,4,4,3,1,1,1,0,0,0,0,0,0.0026133966244725,0.0026133966244725,auc,0.0026133966244725,0,0,0
+V3,public,hybrid,"hybrid study, public data B01",64,64,8,64,25,39,5,5,21,21,0,0,0,0.0026840189873417,0.0064177777777777,auc,0.0064177777777777,0,0,0
+V3,public,hybrid,q2sar replication,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,270,113,157
+V3,public,hybrid,stored:2026-11_method_hybrid_kernels_pqk/b01b_cells.csv,8,8,8,8,5,3,3,3,2,2,0,0,0,0.0032853333333333,0.0142115555555555,auc,0.0142115555555555,0,0,0

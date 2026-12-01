@@ -1,0 +1,49 @@
+{
+ "encoder": "biomedclip",
+ "seed": 4,
+ "model_id": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+ "revision": "9f341de24bfb00180f1b847274256e9b65a3a32e",
+ "library": "open_clip_torch 3.3.0",
+ "torch": "2.6.0+cu124",
+ "preprocessing": "open_clip eval transform of the checkpoint: resize 224 bicubic, centre crop 224, /255, CLIP mean/std",
+ "preprocessing_params": {
+  "transform": "Compose(     Resize(size=224, interpolation=bicubic, max_size=None, antialias=True)     CenterCrop(size=(224, 224))     MaybeConvertMode()     MaybeToTensor()     Normalize(mean=[0.48145466, 0.4578275, 0.40821073], std=[0.26862954, 0.26130258, 0.27577711]) )"
+ },
+ "pooling": {
+  "image": "model.encode_image(x) (projected image embedding, 512-d, not L2-normalised)"
+ },
+ "dtype": "float32 weights and activations, stored as float64 (list<double>)",
+ "batch": 32,
+ "image_mode": "PIL .convert('RGB')",
+ "rows_reference": "medsiglip-448-embeddings-v2/20-seeds/seed_4/data_type9_n2371.parquet",
+ "n_rows_reference": 2371,
+ "n_images_found": 2371,
+ "n_images_missing": 0,
+ "n_rows_written": 2371,
+ "n_cols": 49,
+ "out_files": [
+  "data_type9_n2371.parquet"
+ ],
+ "stats": {
+  "image": {
+   "dim": 512,
+   "norm_mean": 82.45005926161538,
+   "norm_std": 2.687563039377915,
+   "vmin": -30.36583709716797,
+   "vmax": 30.882728576660156
+  }
+ },
+ "date": "2026-10-31 11:13",
+ "script": "/orcd/pool/005/sebasmos/code/quantum/_baselines_branch_worktree/scripts/extraction/extract_embeddings.py",
+ "script_sha256": "10d2f1e925bf55392216804afca2825f89f0b66f782ebb8f2f400fe578a1639f",
+ "git_commit": "c982a43dcd2053b68e88a07e3345aa5774b730be",
+ "git_dirty": false,
+ "env": "/home/sebasmos/orcd/pool/envs/qml-embed",
+ "device": "cuda",
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "host": "node2301",
+ "slurm_job": "27454297",
+ "t_extract_s": 482.2,
+ "t_total_s": 564.4,
+ "data_use": "PhysioNet DUA (MIMIC-CXR-JPG 2.0.0): embeddings stay on ORCD / the gated HF repo"
+}

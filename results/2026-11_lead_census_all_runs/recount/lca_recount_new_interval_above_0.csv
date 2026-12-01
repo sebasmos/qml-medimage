@@ -1,0 +1,531 @@
+source_file,protocol,data_or_label,encoder,cell,quantum_arm,comparator,metric,n_seeds,delta,p,family_size_with_p,p_holm,holm_stored_in_source,reading_class
+2026-11_scale_v3_widegrid/paired_tests_wide.csv,reading C/stage 1,insurance,rad-dino,q256,qsvm_sel,svm_rbf_cv_widebw,f1,20,0.013320035968922372,,0,,0.08222560520843955,repeat reading
+2026-11_scale_v3_widegrid/paired_tests_wide.csv,reading C/stage 1,insurance,vit-patch32-cls,q48,qsvm_sel,svm_rbf_cv_widebw,f1,20,0.006563127523682941,,0,,0.5225375048827969,repeat reading
+2026-11_scale_v3_widegrid/paired_tests_wide.csv,reading C/stage 1,insurance,medsiglip-448,q128,qsvm_sel,svm_rbf_cv_widebw,auc,20,0.0029832705920486424,,0,,0.9314712554746057,repeat reading
+2026-11_scale_v3_widegrid/paired_tests_wide.csv,reading C/stage 1,insurance,medsiglip-448,q256,qsvm_sel,svm_rbf_cv_widebw,auc,20,0.0024289904501692606,,0,,0.6528656081854942,repeat reading
+2026-11_scale_v3_widegrid/paired_tests_wide.csv,reading C/stage 1,insurance,rad-dino,q128,qsvm_sel,svm_rbf_cv_widebw,auc,20,0.0023994535531499774,,0,,0.37518027696436357,repeat reading
+2026-11_scale_v3_widegrid/paired_tests_wide.csv,reading C/stage 1,insurance,rad-dino,q256,qsvm_sel,svm_rbf_cv_widebw,auc,20,0.0037930199164374232,,0,,0.4349269594598336,repeat reading
+2026-11_scale_v3_widegrid/paired_tests_wide.csv,reading C/stage 1,insurance,rad-dino,q512,qsvm_sel,svm_rbf_cv_widebw,auc,20,0.007263095493928539,,0,,0.004511366873507173,repeat reading
+2026-11_scale_v3_widegrid/paired_tests_wide.csv,reading C/stage 1,insurance,vit-patch32-cls,q64,qsvm_sel,svm_rbf_cv_widebw,auc,20,0.0035359666599208304,,0,,0.8734687473019146,repeat reading
+2026-11_scale_v3_widegrid/paired_tests_wide.csv,reading C/stage 1,insurance,rad-dino,q96,qsvm_cv_rule,svm_rbf_cv,auc,20,0.005275862629263978,,0,,0.17761917710846475,repeat reading
+2026-11_scale_v3_widegrid/paired_tests_wide.csv,reading C/stage 1,insurance,rad-dino,q128,qsvm_cv_rule,svm_rbf_cv,auc,20,0.003931774508253644,,0,,0.5923102590194841,repeat reading
+2026-11_scale_v3_widegrid/paired_tests_wide.csv,reading C/stage 2,insurance,medsiglip-448,q28,qsvm_sel,svm_rbf_cv_widebw,f1,20,0.005578200791990678,,0,,1.0,repeat reading
+2026-11_scale_v3_widegrid/paired_tests_wide.csv,reading C/stage 2,insurance,vit-patch32-cls,q48,qsvm_sel,svm_rbf_cv_widebw,f1,20,0.0062468707249848515,,0,,0.4449856051140857,repeat reading
+2026-11_scale_v3_widegrid/paired_tests_wide.csv,reading C/stage 2,insurance,medsiglip-448,q48,qsvm_sel,svm_rbf_cv_widebw,auc,20,0.0026502342877536334,,0,,0.11688585295045938,repeat reading
+2026-11_scale_v3_widegrid/paired_tests_wide.csv,reading C/stage 2,insurance,medsiglip-448,qfull,qsvm_sel,svm_rbf_cv_widebw,auc,20,0.004865196990409953,,0,,0.1908866683790479,repeat reading
+2026-11_scale_v3_widegrid/paired_tests_wide.csv,reading C/stage 2,insurance,rad-dino,q512,qsvm_sel,svm_rbf_cv_widebw,auc,20,0.005598904277407129,,0,,0.5749380463986007,repeat reading
+2026-11_scale_v3_widegrid/paired_tests_wide.csv,reading C/stage 2,insurance,vit-patch32-cls,q64,qsvm_sel,svm_rbf_cv_widebw,auc,20,0.0034290190809426633,,0,,0.8363850389782668,repeat reading
+2026-11_scale_v3_widegrid/paired_tests_wide.csv,reading C/stage 2,insurance,rad-dino,q96,qsvm_cv_rule,svm_rbf_cv,auc,20,0.005853063504162498,,0,,0.07762663563964181,repeat reading
+2026-11_scale_v3_widegrid/paired_tests_wide.csv,reading C/stage 2,insurance,rad-dino,q128,qsvm_cv_rule,svm_rbf_cv,auc,20,0.003920475925326894,,0,,0.571656321742584,repeat reading
+2026-11_scale_v3_widegrid/paired_tests_wide.csv,reading C/stage 3,insurance,medsiglip-448,q28,qsvm_sel,svm_rbf_cv_widebw,f1,20,0.005466037173759375,,0,,0.8730513676631677,repeat reading
+2026-11_scale_v3_widegrid/paired_tests_wide.csv,reading C/stage 3,insurance,medsiglip-448,q48,qsvm_sel,svm_rbf_cv_widebw,f1,20,0.005174695584279715,,0,,0.2012501513073064,repeat reading
+2026-11_scale_v3_widegrid/paired_tests_wide.csv,reading C/stage 3,insurance,vit-patch32-cls,q48,qsvm_sel,svm_rbf_cv_widebw,f1,20,0.005509321433324268,,0,,0.9692170697471323,repeat reading
+2026-11_scale_v3_widegrid/paired_tests_wide.csv,reading C/stage 3,insurance,medsiglip-448,q256,qsvm_sel,svm_rbf_cv_widebw,auc,20,0.0031413242760184755,,0,,0.7916798576944235,repeat reading
+2026-11_scale_v3_widegrid/paired_tests_wide.csv,reading C/stage 3,insurance,medsiglip-448,qfull,qsvm_sel,svm_rbf_cv_widebw,auc,20,0.002318914500599595,,0,,0.8328935258478571,repeat reading
+2026-11_scale_v3_widegrid/paired_tests_wide.csv,reading C/stage 9,insurance,medsiglip-448,q24,qsvm_sel,svm_rbf_cv_widebw,f1,20,0.008040032541252698,,0,,0.47158397420534137,repeat reading
+2026-11_scale_v3_widegrid/paired_tests_wide.csv,reading C/stage 9,insurance,medsiglip-448,q48,qsvm_sel,svm_rbf_cv_widebw,f1,20,0.005870992214655929,,0,,0.47158397420534137,repeat reading
+2026-11_scale_v3_widegrid/paired_tests_wide.csv,reading C/stage 9,insurance,vit-patch32-cls,q48,qsvm_sel,svm_rbf_cv_widebw,f1,20,0.005519322991184789,,0,,0.8409990429623577,repeat reading
+2026-11_scale_v3_widegrid/paired_tests_wide.csv,reading C/stage 9,insurance,medsiglip-448,q20,qsvm_sel,svm_rbf_cv_widebw,auc,20,0.002876498143796441,,0,,0.652902421823311,repeat reading
+2026-11_scale_v3_widegrid/paired_tests_wide.csv,reading C/stage 9,insurance,medsiglip-448,q256,qsvm_sel,svm_rbf_cv_widebw,auc,20,0.004121250958463251,,0,,0.5102009136421088,repeat reading
+2026-11_scale_v3_widegrid/paired_tests_wide.csv,reading C/stage 9,insurance,medsiglip-448,qfull,qsvm_sel,svm_rbf_cv_widebw,auc,20,0.002548258610121962,,0,,0.652902421823311,repeat reading
+2026-11_scale_v3_widegrid/paired_tests_wide.csv,reading C/stage 9,insurance,rad-dino,q96,qsvm_cv_rule,svm_rbf_cv,auc,20,0.005679994259301824,,0,,0.06927764346964844,repeat reading
+2026-11_scale_v3_widegrid/paired_tests_wide.csv,reading C/stage 9,insurance,rad-dino,q128,qsvm_cv_rule,svm_rbf_cv,auc,20,0.005146213239653375,,0,,0.23857076126985374,repeat reading
+2026-11_echo_new_splits/tasks_by_split.csv,split 2027,gender,vjepa2-vitl,d=128 N=full,quantum (tuned),logreg_tuned,auc,1,0.008360711453494929,,0,,,repeat reading
+2026-11_echo_new_splits/tasks_by_split.csv,split 2027,gender,vjepa2.1-vitl-mimic-pt-100,d=128 N=full,quantum (tuned),logreg_tuned,auc,1,0.017292398323326186,,0,,,repeat reading
+2026-11_echo_new_splits/tasks_by_split.csv,split 2028,ins,vjepa2-vitl,d=full N=full,quantum (tuned),logreg_tuned,auc,1,0.009024369451108849,,0,,,repeat reading
+2026-11_echo_new_splits/tasks_by_split.csv,split 2028,gender,vjepa2-vitl,d=128 N=full,quantum (tuned),rbf_tuned,auc,1,0.0028896766569985743,,0,,,repeat reading
+2026-11_echo_new_splits/tasks_by_split.csv,split 2028,gender,vjepa2.1-vitl-mimic-pt-100,d=128 N=full,quantum (tuned),logreg_tuned,auc,1,0.016113438607798902,,0,,,repeat reading
+2026-11_echo_new_splits/tasks_by_split.csv,split 2029,ins,vjepa2.1-vitl-mimic-pt-100,d=128 N=full,quantum (tuned),rbf_tuned,auc,1,0.0013743218806510082,,0,,,repeat reading
+2026-11_echo_new_splits/tasks_by_split.csv,split 2029,ins,vjepa2.1-vitl-mimic-pt-100,d=full N=full,quantum (tuned),rbf_tuned,auc,1,0.005524412296564196,,0,,,repeat reading
+2026-11_echo_new_splits/tasks_by_split.csv,split 2029,gender,vjepa2-vitl,d=128 N=full,quantum (tuned),rbf_tuned,auc,1,0.0033683114044450457,,0,,,repeat reading
+2026-11_echo_new_splits/tasks_by_split.csv,split 2029,gender,vjepa2-vitl,d=128 N=full,quantum (tuned),logreg_tuned,auc,1,0.011622595435489824,,0,,,repeat reading
+2026-11_echo_new_splits/tasks_by_split.csv,split 2029,gender,vjepa2.1-vitl-mimic-pt-100,d=128 N=full,quantum (tuned),logreg_tuned,auc,1,0.030735307929406375,,0,,,repeat reading
+2026-11_echo_new_splits/tasks_by_split.csv,split 2030,gender,vjepa2-vitl,d=128 N=full,quantum (tuned),logreg_tuned,auc,1,0.014940472387280912,,0,,,repeat reading
+2026-11_echo_new_splits/tasks_by_split.csv,split 2030,gender,vjepa2.1-vitl-mimic-pt-100,d=128 N=full,quantum (tuned),logreg_tuned,auc,1,0.019080782910570138,,0,,,repeat reading
+2026-11_echo_new_splits/tasks_by_split.csv,split 2031,ins,vjepa2-vitl,d=full N=full,quantum (tuned),rbf_tuned,auc,1,0.006243466224179928,,0,,,repeat reading
+2026-11_echo_new_splits/tasks_by_split.csv,split 2031,ins,vjepa2-vitl,d=full N=full,quantum (tuned),logreg_tuned,auc,1,0.0065127808618647975,,0,,,repeat reading
+2026-11_echo_new_splits/tasks_by_split.csv,split 2031,gender,vjepa2-vitl,d=128 N=full,quantum (tuned),logreg_tuned,auc,1,0.01578549989746647,,0,,,repeat reading
+2026-11_echo_new_splits/tasks_by_split.csv,split 2031,gender,vjepa2.1-vitl-mimic-pt-100,d=128 N=full,quantum (tuned),logreg_tuned,auc,1,0.021215115303592436,,0,,,repeat reading
+2026-11_echo_new_splits/tasks_by_split.csv,split 2032,gender,vjepa2-vitl,d=128 N=full,quantum (tuned),logreg_tuned,auc,1,0.008159393632429679,,0,,,repeat reading
+2026-11_echo_new_splits/tasks_by_split.csv,split 2032,gender,vjepa2.1-vitl-mimic-pt-100,d=128 N=full,quantum (tuned),logreg_tuned,auc,1,0.03501452829685714,,0,,,repeat reading
+2026-11_echo_new_splits/tasks_by_split.csv,split 2033,gender,vjepa2-vitl,d=128 N=full,quantum (tuned),logreg_tuned,auc,1,0.013727384256711828,,0,,,repeat reading
+2026-11_echo_new_splits/tasks_by_split.csv,split 2033,gender,vjepa2.1-vitl-mimic-pt-100,d=128 N=full,quantum (tuned),logreg_tuned,auc,1,0.021451075814452047,,0,,,repeat reading
+2026-11_echo_new_splits/tasks_by_split.csv,split 2034,ins,vjepa2-vitl,d=128 N=full,quantum (tuned),rbf_tuned,auc,1,0.007682281875830199,,0,,,repeat reading
+2026-11_echo_new_splits/tasks_by_split.csv,split 2034,gender,vjepa2-vitl,d=128 N=full,quantum (tuned),rbf_tuned,auc,1,0.0017721486555156707,,0,,,repeat reading
+2026-11_echo_new_splits/tasks_by_split.csv,split 2034,gender,vjepa2-vitl,d=full N=full,quantum (tuned),rbf_tuned,auc,1,0.0006298600643097618,,0,,,repeat reading
+2026-11_echo_new_splits/tasks_by_split.csv,split 2035,gender,vjepa2.1-vitl-mimic-pt-100,d=128 N=full,quantum (tuned),logreg_tuned,auc,1,0.02014794980598611,,0,,,repeat reading
+2026-11_echo_new_splits/tasks_by_split.csv,split 2036,ins,vjepa2-vitl,d=128 N=full,quantum (tuned),rbf_tuned,auc,1,0.013292910447761153,,0,,,repeat reading
+2026-11_echo_new_splits/tasks_by_split.csv,split 2036,gender,vjepa2-vitl,d=full N=full,quantum (tuned),rbf_tuned,auc,1,0.004914814806988965,,0,,,repeat reading
+2026-11_echo_new_splits/tasks_by_split.csv,split 2036,gender,vjepa2.1-vitl-mimic-pt-100,d=128 N=full,quantum (tuned),logreg_tuned,auc,1,0.013045600437811555,,0,,,repeat reading
+2026-11_method_hybrid_kernels_pqk/k09_cells.csv,K09 rerun with the enlarged classical bar,insurance,rad-dino,q256,pqk_cv,bar2_cvsel,auc,19,0.012266127646402353,,0,,,first reading
+2026-11_method_hybrid_kernels_pqk/k09_cells.csv,K09 rerun with the enlarged classical bar,insurance,rad-dino,q256,fid_cv,bar2_cvsel,auc,19,0.01167434336869073,,0,,,first reading
+2026-11_method_hybrid_kernels_pqk/k09_cells.csv,K09 rerun with the enlarged classical bar,insurance,rad-dino,q256,HB_alignf,bar2_cvsel,auc,19,0.01338034072318112,,0,,,first reading
+2026-11_method_hybrid_kernels_pqk/k09_cells.csv,K09 rerun with the enlarged classical bar,insurance,medsiglip-448-v2,q64,krr_fid_cv,bar2_cvsel,auc,20,0.0049873287177614025,,0,,,first reading
+2026-11_method_hybrid_kernels_pqk/l55_cells.csv,L55 learned-weight run,insurance,rad-dino,regime=q 4-12,HB_mkl,C7t_mkl,auc,20,0.0036711528809954576,,0,,,first reading
+2026-11_method_hybrid_kernels_pqk/l56_cells.csv,"L56 first run, projection not nested in the inner folds/arm fair",insurance,medsiglip-448-v2,"small(4,8,12)",pqk_cv,rbf_cv,auc,20,0.0023862153973887067,,0,,,repeat reading
+2026-11_method_hybrid_kernels_pqk/l56_cells.csv,"L56 first run, projection not nested in the inner folds/arm fair",insurance,medsiglip-448-v2,q64,pqk_cv,rbf_cv,auc,20,0.004577026030114601,,0,,,repeat reading
+2026-11_method_hybrid_kernels_pqk/l56_cells.csv,"L56 first run, projection not nested in the inner folds/arm fair",insurance,medsiglip-448-v2,q128,pqk_cv,rbf_cv,auc,20,0.008371075128905715,,0,,,repeat reading
+2026-11_method_hybrid_kernels_pqk/l56_cells.csv,"L56 first run, projection not nested in the inner folds/arm fair",insurance,rad-dino,"small(4,8,12)",pqk_cv,rbf_cv,auc,20,0.003665102032311475,,0,,,repeat reading
+2026-11_method_hybrid_kernels_pqk/l56_cells.csv,"L56 first run, projection not nested in the inner folds/arm fair",insurance,rad-dino,q64,pqk_cv,rbf_cv,auc,20,0.008243924667939651,,0,,,repeat reading
+2026-11_method_hybrid_kernels_pqk/l56_cells.csv,"L56 first run, projection not nested in the inner folds/arm fair",insurance,rad-dino,q128,pqk_cv,rbf_cv,auc,20,0.008491798511188909,,0,,,repeat reading
+2026-11_method_hybrid_kernels_pqk/l56_cells.csv,"L56 first run, projection not nested in the inner folds/arm fair",insurance,medsiglip-448-v2,q128,fid_cv,rbf_cv,auc,20,0.006917383590893939,,0,,,repeat reading
+2026-11_method_hybrid_kernels_pqk/l56_cells.csv,"L56 first run, projection not nested in the inner folds/arm fair",insurance,rad-dino,"small(4,8,12)",fid_cv,rbf_cv,auc,20,0.001357519253111378,,0,,,repeat reading
+2026-11_method_hybrid_kernels_pqk/l56_cells.csv,"L56 first run, projection not nested in the inner folds/arm fair",insurance,rad-dino,q64,fid_cv,rbf_cv,auc,20,0.0040254877191450485,,0,,,repeat reading
+2026-11_method_hybrid_kernels_pqk/l56_cells.csv,"L56 first run, projection not nested in the inner folds/arm fair",insurance,rad-dino,q128,fid_cv,rbf_cv,auc,20,0.005170616238587944,,0,,,repeat reading
+2026-11_method_hybrid_kernels_pqk/l56_cells.csv,"L56 first run, projection not nested in the inner folds/arm fair",insurance,medsiglip-448-v2,"small(4,8,12)",HB_alignf,C7t_alignf,auc,20,0.0071890005191341515,,0,,,repeat reading
+2026-11_method_hybrid_kernels_pqk/l56_cells.csv,"L56 first run, projection not nested in the inner folds/arm fair",insurance,medsiglip-448-v2,q64,HB_alignf,C7t_alignf,auc,20,0.009844294138268872,,0,,,repeat reading
+2026-11_method_hybrid_kernels_pqk/l56_cells.csv,"L56 first run, projection not nested in the inner folds/arm fair",insurance,medsiglip-448-v2,q128,HB_alignf,C7t_alignf,auc,20,0.00933089601371186,,0,,,repeat reading
+2026-11_method_hybrid_kernels_pqk/l56_cells.csv,"L56 first run, projection not nested in the inner folds/arm fair",insurance,rad-dino,"small(4,8,12)",HB_alignf,C7t_alignf,auc,20,0.004419794946895868,,0,,,repeat reading
+2026-11_method_hybrid_kernels_pqk/l56_cells.csv,"L56 first run, projection not nested in the inner folds/arm fair",insurance,rad-dino,q64,HB_alignf,C7t_alignf,auc,20,0.01373986479519258,,0,,,repeat reading
+2026-11_method_hybrid_kernels_pqk/l56_cells.csv,"L56 first run, projection not nested in the inner folds/arm fair",insurance,rad-dino,q128,HB_alignf,C7t_alignf,auc,20,0.016095550772219275,,0,,,repeat reading
+2026-11_method_hybrid_kernels_pqk/l56_cells.csv,"L56 first run, projection not nested in the inner folds/arm lda",insurance,medsiglip-448-v2,"small(4,8,12)",HB_alignf,C7t_alignf,auc,20,0.0035035601856399532,,0,,,first reading
+2026-11_method_hybrid_kernels_pqk/l57_cells.csv,L57 run,insurance,medsiglip-448-v2,q4,fid_ard,rbf_ard_tuned,auc,20,0.0032888311095802592,,0,,,first reading
+2026-11_method_hybrid_kernels_pqk/w27_contrasts.csv,W27 wide angle-scale grid,insurance,medsiglip-448-v2,q256,fid_cv,rbf_cv,auc,20,0.002852448612612091,,0,,,first reading
+2026-11_method_hybrid_kernels_pqk/x03_cells.csv,X03 temporal split,insurance,medsiglip-448-v2,q8,HB_cka_select,C7t_cka_select,auc,20,0.004910821770734414,,0,,,repeat reading
+2026-11_method_hybrid_kernels_pqk/x03_cells.csv,X03 temporal split,insurance,medsiglip-448-v2,q12,HB_cka_select,C7t_cka_select,auc,20,0.003561520411467012,,0,,,first reading
+2026-11_method_hybrid_kernels_pqk/c13_intervals.csv,"C13 scores-store rerun, patient-clustered interval",insurance,medsiglip-448-v2,regime=q 4-12,HB_cka_select,C7t_cka_select,auc,20,0.0033680047055611555,,0,,,repeat reading
+2026-11_method_hybrid_kernels_pqk/c13_intervals.csv,"C13 scores-store rerun, patient-clustered interval",insurance,medsiglip-448-v2,regime=q 64-256,HB_alignf,C7t_alignf,auc,20,0.0021546551216550984,,0,,,repeat reading
+2026-11_method_hybrid_kernels_pqk/c13_intervals.csv,"C13 scores-store rerun, patient-clustered interval",insurance,medsiglip-448-v2,regime=q 64-256,HB_alignf,rbf_cv,auc,20,0.002458747460901611,,0,,,repeat reading
+2026-11_method_hybrid_kernels_pqk/c13_intervals.csv,"C13 scores-store rerun, patient-clustered interval",insurance,rad-dino,regime=q 4-12,HB_alignf,C7t_alignf,auc,20,0.003356117178331547,,0,,,repeat reading
+2026-11_method_hybrid_kernels_pqk/c13_intervals.csv,"C13 scores-store rerun, patient-clustered interval",insurance,rad-dino,regime=q 64-256,HB_cv_select,C7t_cv_select,auc,20,0.002034515872838544,,0,,,repeat reading
+2026-11_method_hybrid_kernels_pqk/c13_intervals.csv,"C13 scores-store rerun, patient-clustered interval",insurance,rad-dino,regime=q 64-256,HB_alignf,rbf_cv,auc,20,0.0025943651372515495,,0,,,repeat reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",insurance,medsiglip,q8 N=1000,quantum (tuned),rbf_tuned,auc,5,0.002737204757303058,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",insurance,medsiglip,q8 N=2000,quantum (tuned),rbf_tuned,auc,5,0.0007206149158503373,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",insurance,medsiglip,q12 N=1000,quantum (tuned),rbf_tuned,auc,5,0.0007159540567336364,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",insurance,medsiglip,q16 N=8000,quantum (tuned),rbf_tuned,auc,5,0.0008891485084162376,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",insurance,rad-dino,q16 N=full,quantum (tuned),rbf_tuned,auc,1,0.0014350068165064345,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",pe,medsiglip,q16 N=4000,quantum (tuned),rbf_tuned,auc,5,0.0005156171421200062,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",sd,medsiglip,q12 N=8000,quantum (tuned),rbf_tuned,auc,5,0.0003675288443351521,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",sd,medsiglip,q16 N=1000,quantum (tuned),rbf_tuned,auc,5,0.0006948647626253246,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",sd,medsiglip,q16 N=2000,quantum (tuned),rbf_tuned,auc,5,0.0014792572977744278,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",sd,rad-dino,q8 N=1000,quantum (tuned),rbf_tuned,auc,5,0.0018991157556270456,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",sd,rad-dino,q12 N=1000,quantum (tuned),rbf_tuned,auc,5,0.0013282579912994087,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",sd,rad-dino,q16 N=1000,quantum (tuned),rbf_tuned,auc,5,0.001901558855053298,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",insurance,medsiglip,q8 N=2000,quantum (tuned),logreg_tuned,auc,5,0.0037068427173884144,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",insurance,medsiglip,q8 N=4000,quantum (tuned),logreg_tuned,auc,5,0.004514579845958577,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",insurance,medsiglip,q8 N=8000,quantum (tuned),logreg_tuned,auc,5,0.005562760964895164,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",insurance,medsiglip,q8 N=16000,quantum (tuned),logreg_tuned,auc,5,0.006554115455370435,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",insurance,medsiglip,q8 N=30000,quantum (tuned),logreg_tuned,auc,5,0.007112291748269062,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",insurance,medsiglip,q8 N=full,quantum (tuned),logreg_tuned,auc,1,0.0070900118173266025,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",insurance,medsiglip,q12 N=2000,quantum (tuned),logreg_tuned,auc,5,0.002158361907771589,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",insurance,medsiglip,q12 N=4000,quantum (tuned),logreg_tuned,auc,5,0.0027960801150463733,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",insurance,medsiglip,q12 N=8000,quantum (tuned),logreg_tuned,auc,5,0.0051780352148393495,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",insurance,medsiglip,q12 N=16000,quantum (tuned),logreg_tuned,auc,5,0.005224874288050563,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",insurance,medsiglip,q12 N=30000,quantum (tuned),logreg_tuned,auc,5,0.007106529697163233,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",insurance,medsiglip,q12 N=full,quantum (tuned),logreg_tuned,auc,1,0.006415979883527156,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",insurance,medsiglip,q16 N=4000,quantum (tuned),logreg_tuned,auc,5,0.0022554204575094385,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",insurance,medsiglip,q16 N=8000,quantum (tuned),logreg_tuned,auc,5,0.004774845292128948,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",insurance,medsiglip,q16 N=16000,quantum (tuned),logreg_tuned,auc,5,0.006457492260605058,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",insurance,medsiglip,q16 N=30000,quantum (tuned),logreg_tuned,auc,5,0.007590106635078664,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",insurance,medsiglip,q16 N=full,quantum (tuned),logreg_tuned,auc,1,0.007540092031480206,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",insurance,rad-dino,q8 N=2000,quantum (tuned),logreg_tuned,auc,5,0.0027482422863101654,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",insurance,rad-dino,q8 N=4000,quantum (tuned),logreg_tuned,auc,5,0.005138802049087787,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",insurance,rad-dino,q8 N=8000,quantum (tuned),logreg_tuned,auc,5,0.006091691647292263,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",insurance,rad-dino,q8 N=16000,quantum (tuned),logreg_tuned,auc,5,0.0063392549719138765,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",insurance,rad-dino,q8 N=30000,quantum (tuned),logreg_tuned,auc,5,0.006590582836591174,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",insurance,rad-dino,q8 N=full,quantum (tuned),logreg_tuned,auc,1,0.006009819303357755,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",insurance,rad-dino,q12 N=2000,quantum (tuned),logreg_tuned,auc,5,0.0037106072574442316,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",insurance,rad-dino,q12 N=4000,quantum (tuned),logreg_tuned,auc,5,0.004713357804550955,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",insurance,rad-dino,q12 N=8000,quantum (tuned),logreg_tuned,auc,5,0.006426735712258047,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",insurance,rad-dino,q12 N=16000,quantum (tuned),logreg_tuned,auc,5,0.010015648450347548,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",insurance,rad-dino,q12 N=30000,quantum (tuned),logreg_tuned,auc,5,0.01154610044228226,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",insurance,rad-dino,q12 N=full,quantum (tuned),logreg_tuned,auc,1,0.011520004753051927,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",insurance,rad-dino,q16 N=2000,quantum (tuned),logreg_tuned,auc,5,0.003280220453514415,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",insurance,rad-dino,q16 N=4000,quantum (tuned),logreg_tuned,auc,5,0.006732815866998543,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",insurance,rad-dino,q16 N=8000,quantum (tuned),logreg_tuned,auc,5,0.010761027381394905,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",insurance,rad-dino,q16 N=16000,quantum (tuned),logreg_tuned,auc,5,0.015108968709373527,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",insurance,rad-dino,q16 N=30000,quantum (tuned),logreg_tuned,auc,5,0.015979627436019172,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",insurance,rad-dino,q16 N=full,quantum (tuned),logreg_tuned,auc,1,0.014963406493882836,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",pe,rad-dino,q8 N=1000,quantum (tuned),logreg_tuned,auc,5,0.025801936088152178,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",pe,rad-dino,q8 N=2000,quantum (tuned),logreg_tuned,auc,5,0.03055699925031734,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",pe,rad-dino,q8 N=4000,quantum (tuned),logreg_tuned,auc,5,0.031185442696015864,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",pe,rad-dino,q8 N=8000,quantum (tuned),logreg_tuned,auc,5,0.03360293554037912,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",pe,rad-dino,q8 N=16000,quantum (tuned),logreg_tuned,auc,5,0.03446820205162526,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",pe,rad-dino,q8 N=30000,quantum (tuned),logreg_tuned,auc,5,0.03563834262179537,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",pe,rad-dino,q8 N=full,quantum (tuned),logreg_tuned,auc,1,0.03452045549296767,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",pe,rad-dino,q12 N=1000,quantum (tuned),logreg_tuned,auc,5,0.01870995694466,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",pe,rad-dino,q12 N=2000,quantum (tuned),logreg_tuned,auc,5,0.02447433411916027,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",pe,rad-dino,q12 N=4000,quantum (tuned),logreg_tuned,auc,5,0.02714229761840221,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",pe,rad-dino,q12 N=8000,quantum (tuned),logreg_tuned,auc,5,0.029256879413265824,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",pe,rad-dino,q12 N=16000,quantum (tuned),logreg_tuned,auc,5,0.03150845122295487,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",pe,rad-dino,q12 N=30000,quantum (tuned),logreg_tuned,auc,5,0.03346603900219296,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",pe,rad-dino,q12 N=full,quantum (tuned),logreg_tuned,auc,1,0.03390374336549551,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",pe,rad-dino,q16 N=1000,quantum (tuned),logreg_tuned,auc,5,0.016744891034281673,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",pe,rad-dino,q16 N=2000,quantum (tuned),logreg_tuned,auc,5,0.02040581013398941,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",pe,rad-dino,q16 N=4000,quantum (tuned),logreg_tuned,auc,5,0.020769995120519424,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",pe,rad-dino,q16 N=8000,quantum (tuned),logreg_tuned,auc,5,0.026118541465302413,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",pe,rad-dino,q16 N=16000,quantum (tuned),logreg_tuned,auc,5,0.028885122818956298,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",pe,rad-dino,q16 N=30000,quantum (tuned),logreg_tuned,auc,5,0.03154392560755144,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",pe,rad-dino,q16 N=full,quantum (tuned),logreg_tuned,auc,1,0.03500092541872857,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",sd,rad-dino,q8 N=1000,quantum (tuned),logreg_tuned,auc,5,0.03077856062038966,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",sd,rad-dino,q8 N=2000,quantum (tuned),logreg_tuned,auc,5,0.03467026038711307,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",sd,rad-dino,q8 N=4000,quantum (tuned),logreg_tuned,auc,5,0.033913963495366,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",sd,rad-dino,q8 N=8000,quantum (tuned),logreg_tuned,auc,5,0.035394954605636464,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",sd,rad-dino,q8 N=16000,quantum (tuned),logreg_tuned,auc,5,0.037213605699514526,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",sd,rad-dino,q8 N=30000,quantum (tuned),logreg_tuned,auc,5,0.03764536441586279,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",sd,rad-dino,q8 N=full,quantum (tuned),logreg_tuned,auc,1,0.0383540996784566,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",sd,rad-dino,q12 N=1000,quantum (tuned),logreg_tuned,auc,5,0.02264012357354519,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",sd,rad-dino,q12 N=2000,quantum (tuned),logreg_tuned,auc,5,0.03230939883992183,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",sd,rad-dino,q12 N=4000,quantum (tuned),logreg_tuned,auc,5,0.03644146806632622,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",sd,rad-dino,q12 N=8000,quantum (tuned),logreg_tuned,auc,5,0.037578888468570715,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",sd,rad-dino,q12 N=16000,quantum (tuned),logreg_tuned,auc,5,0.040258298657083434,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",sd,rad-dino,q12 N=30000,quantum (tuned),logreg_tuned,auc,5,0.04175623384401992,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",sd,rad-dino,q12 N=full,quantum (tuned),logreg_tuned,auc,1,0.04235940356850132,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",sd,rad-dino,q16 N=1000,quantum (tuned),logreg_tuned,auc,5,0.02380055639619192,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",sd,rad-dino,q16 N=2000,quantum (tuned),logreg_tuned,auc,5,0.028405325956749293,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",sd,rad-dino,q16 N=4000,quantum (tuned),logreg_tuned,auc,5,0.034336777315427794,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",sd,rad-dino,q16 N=8000,quantum (tuned),logreg_tuned,auc,5,0.037106858016518515,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",sd,rad-dino,q16 N=16000,quantum (tuned),logreg_tuned,auc,5,0.04168026133282896,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",sd,rad-dino,q16 N=30000,quantum (tuned),logreg_tuned,auc,5,0.0430364573482126,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 large arm, random rows",sd,rad-dino,q16 N=full,quantum (tuned),logreg_tuned,auc,1,0.04490259126158502,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",adult,none (tabular),q8 N=8000,quantum (tuned),rbf_tuned,auc,5,0.0005621382308926171,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",adult,none (tabular),q16 N=1000,quantum (tuned),rbf_tuned,auc,5,0.001570636371848,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",fashion-mnist parity,none (pixels),q16 N=1000,quantum (tuned),rbf_tuned,auc,5,0.0008229222222222443,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",fashion-mnist parity,none (pixels),q16 N=2000,quantum (tuned),rbf_tuned,auc,5,0.0001553777777777876,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",higgs,none (tabular),q12 N=1000,quantum (tuned),rbf_tuned,auc,5,0.011483844343605698,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",higgs,none (tabular),q12 N=4000,quantum (tuned),rbf_tuned,auc,5,0.0034114616165699997,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",higgs,none (tabular),q16 N=2000,quantum (tuned),rbf_tuned,auc,5,0.00766133612551625,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",higgs,none (tabular),q16 N=4000,quantum (tuned),rbf_tuned,auc,5,0.0019480402940263986,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",covertype,none (tabular),q12 N=1000,quantum (tuned),rbf_tuned,auc,5,0.0018168610145461671,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",covertype,none (tabular),q16 N=2000,quantum (tuned),rbf_tuned,auc,5,0.001064514364517799,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",adult,none (tabular),q12 N=8000,quantum (tuned),logreg_tuned,auc,5,0.002847798808160751,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",adult,none (tabular),q12 N=16000,quantum (tuned),logreg_tuned,auc,5,0.003780464285103946,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",adult,none (tabular),q12 N=30000,quantum (tuned),logreg_tuned,auc,5,0.0035395391815321144,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",adult,none (tabular),q12 N=full,quantum (tuned),logreg_tuned,auc,1,0.004016842480451421,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",adult,none (tabular),q16 N=8000,quantum (tuned),logreg_tuned,auc,5,0.003142981648800491,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",adult,none (tabular),q16 N=16000,quantum (tuned),logreg_tuned,auc,5,0.0037243755782812916,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",adult,none (tabular),q16 N=30000,quantum (tuned),logreg_tuned,auc,5,0.00401723919056487,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",adult,none (tabular),q16 N=full,quantum (tuned),logreg_tuned,auc,1,0.004563692113891182,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",covertype,none (tabular),q8 N=1000,quantum (tuned),logreg_tuned,auc,5,0.09570634310387074,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",covertype,none (tabular),q8 N=2000,quantum (tuned),logreg_tuned,auc,5,0.10430497489361301,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",covertype,none (tabular),q8 N=4000,quantum (tuned),logreg_tuned,auc,5,0.11515017359451148,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",covertype,none (tabular),q8 N=8000,quantum (tuned),logreg_tuned,auc,5,0.12636199536518,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",covertype,none (tabular),q8 N=16000,quantum (tuned),logreg_tuned,auc,5,0.1369785215982525,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",covertype,none (tabular),q8 N=30000,quantum (tuned),logreg_tuned,auc,5,0.14579221757593838,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",covertype,none (tabular),q8 N=full,quantum (tuned),logreg_tuned,auc,1,0.17365376978259206,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",covertype,none (tabular),q12 N=1000,quantum (tuned),logreg_tuned,auc,5,0.08196529354971979,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",covertype,none (tabular),q12 N=2000,quantum (tuned),logreg_tuned,auc,5,0.10206507870788935,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",covertype,none (tabular),q12 N=4000,quantum (tuned),logreg_tuned,auc,5,0.11534853873312252,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",covertype,none (tabular),q12 N=8000,quantum (tuned),logreg_tuned,auc,5,0.12614911028087755,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",covertype,none (tabular),q12 N=16000,quantum (tuned),logreg_tuned,auc,5,0.1376630936778867,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",covertype,none (tabular),q12 N=30000,quantum (tuned),logreg_tuned,auc,5,0.14429074845984072,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",covertype,none (tabular),q12 N=full,quantum (tuned),logreg_tuned,auc,1,0.179754037011853,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",covertype,none (tabular),q16 N=1000,quantum (tuned),logreg_tuned,auc,5,0.06785499710712872,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",covertype,none (tabular),q16 N=2000,quantum (tuned),logreg_tuned,auc,5,0.08459358160587482,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",covertype,none (tabular),q16 N=4000,quantum (tuned),logreg_tuned,auc,5,0.09985199883840434,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",covertype,none (tabular),q16 N=8000,quantum (tuned),logreg_tuned,auc,5,0.11111491836588575,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",covertype,none (tabular),q16 N=16000,quantum (tuned),logreg_tuned,auc,5,0.12390494483087706,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",covertype,none (tabular),q16 N=30000,quantum (tuned),logreg_tuned,auc,5,0.1334250928676159,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",covertype,none (tabular),q16 N=full,quantum (tuned),logreg_tuned,auc,1,0.16749613431461186,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",fashion-mnist parity,none (pixels),q8 N=1000,quantum (tuned),logreg_tuned,auc,5,0.005804711111111116,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",fashion-mnist parity,none (pixels),q8 N=2000,quantum (tuned),logreg_tuned,auc,5,0.008670177777777743,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",fashion-mnist parity,none (pixels),q8 N=4000,quantum (tuned),logreg_tuned,auc,5,0.009430733333333307,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",fashion-mnist parity,none (pixels),q8 N=8000,quantum (tuned),logreg_tuned,auc,5,0.010341266666666682,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",fashion-mnist parity,none (pixels),q8 N=16000,quantum (tuned),logreg_tuned,auc,5,0.011069933333333327,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",fashion-mnist parity,none (pixels),q8 N=30000,quantum (tuned),logreg_tuned,auc,5,0.01146624444444444,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",fashion-mnist parity,none (pixels),q8 N=full,quantum (tuned),logreg_tuned,auc,1,0.011158999999999919,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",fashion-mnist parity,none (pixels),q12 N=1000,quantum (tuned),logreg_tuned,auc,5,0.006140533333333353,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",fashion-mnist parity,none (pixels),q12 N=2000,quantum (tuned),logreg_tuned,auc,5,0.008180711111111095,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",fashion-mnist parity,none (pixels),q12 N=4000,quantum (tuned),logreg_tuned,auc,5,0.009428533333333333,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",fashion-mnist parity,none (pixels),q12 N=8000,quantum (tuned),logreg_tuned,auc,5,0.009924333333333358,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",fashion-mnist parity,none (pixels),q12 N=16000,quantum (tuned),logreg_tuned,auc,5,0.01061306666666666,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",fashion-mnist parity,none (pixels),q12 N=30000,quantum (tuned),logreg_tuned,auc,5,0.010946088888888882,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",fashion-mnist parity,none (pixels),q12 N=full,quantum (tuned),logreg_tuned,auc,1,0.010989888888888855,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",fashion-mnist parity,none (pixels),q16 N=1000,quantum (tuned),logreg_tuned,auc,5,0.006542555555555563,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",fashion-mnist parity,none (pixels),q16 N=2000,quantum (tuned),logreg_tuned,auc,5,0.008174577777777792,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",fashion-mnist parity,none (pixels),q16 N=4000,quantum (tuned),logreg_tuned,auc,5,0.009226911111111114,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",fashion-mnist parity,none (pixels),q16 N=8000,quantum (tuned),logreg_tuned,auc,5,0.010386600000000001,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",fashion-mnist parity,none (pixels),q16 N=16000,quantum (tuned),logreg_tuned,auc,5,0.010609200000000008,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",fashion-mnist parity,none (pixels),q16 N=30000,quantum (tuned),logreg_tuned,auc,5,0.01102153333333331,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",fashion-mnist parity,none (pixels),q16 N=full,quantum (tuned),logreg_tuned,auc,1,0.011110333333333333,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",higgs,none (tabular),q8 N=1000,quantum (tuned),logreg_tuned,auc,5,0.033807128248568505,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",higgs,none (tabular),q8 N=2000,quantum (tuned),logreg_tuned,auc,5,0.038969277850402606,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",higgs,none (tabular),q8 N=4000,quantum (tuned),logreg_tuned,auc,5,0.050285377190491906,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",higgs,none (tabular),q8 N=8000,quantum (tuned),logreg_tuned,auc,5,0.06065297261915072,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",higgs,none (tabular),q8 N=16000,quantum (tuned),logreg_tuned,auc,5,0.07341305234038727,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",higgs,none (tabular),q8 N=30000,quantum (tuned),logreg_tuned,auc,5,0.07652661274257841,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",higgs,none (tabular),q8 N=full,quantum (tuned),logreg_tuned,auc,1,0.06497198286120498,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",higgs,none (tabular),q12 N=1000,quantum (tuned),logreg_tuned,auc,5,0.027955917665383724,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",higgs,none (tabular),q12 N=2000,quantum (tuned),logreg_tuned,auc,5,0.024881930280369845,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",higgs,none (tabular),q12 N=4000,quantum (tuned),logreg_tuned,auc,5,0.045946056515396294,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",higgs,none (tabular),q12 N=8000,quantum (tuned),logreg_tuned,auc,5,0.0563297709814744,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",higgs,none (tabular),q12 N=16000,quantum (tuned),logreg_tuned,auc,5,0.06233126985130246,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",higgs,none (tabular),q12 N=30000,quantum (tuned),logreg_tuned,auc,5,0.07518101868526397,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",higgs,none (tabular),q12 N=full,quantum (tuned),logreg_tuned,auc,1,0.07553374246259426,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",higgs,none (tabular),q16 N=1000,quantum (tuned),logreg_tuned,auc,5,0.029455322565236686,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",higgs,none (tabular),q16 N=2000,quantum (tuned),logreg_tuned,auc,5,0.033821775838588454,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",higgs,none (tabular),q16 N=4000,quantum (tuned),logreg_tuned,auc,5,0.05005248719757156,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",higgs,none (tabular),q16 N=8000,quantum (tuned),logreg_tuned,auc,5,0.0614595710351822,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",higgs,none (tabular),q16 N=16000,quantum (tuned),logreg_tuned,auc,5,0.0727533311283917,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",higgs,none (tabular),q16 N=30000,quantum (tuned),logreg_tuned,auc,5,0.08360797564620785,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",higgs,none (tabular),q16 N=full,quantum (tuned),logreg_tuned,auc,1,0.08553088986115887,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",mnist parity,none (pixels),q8 N=1000,quantum (tuned),logreg_tuned,auc,5,0.04790219505418174,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",mnist parity,none (pixels),q8 N=2000,quantum (tuned),logreg_tuned,auc,5,0.0508229619338705,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",mnist parity,none (pixels),q8 N=4000,quantum (tuned),logreg_tuned,auc,5,0.053650414003889944,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",mnist parity,none (pixels),q8 N=8000,quantum (tuned),logreg_tuned,auc,5,0.05785004723534313,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",mnist parity,none (pixels),q8 N=16000,quantum (tuned),logreg_tuned,auc,5,0.05960044456793554,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",mnist parity,none (pixels),q8 N=30000,quantum (tuned),logreg_tuned,auc,5,0.061451203111975584,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",mnist parity,none (pixels),q8 N=full,quantum (tuned),logreg_tuned,auc,1,0.06272208946929703,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",mnist parity,none (pixels),q12 N=1000,quantum (tuned),logreg_tuned,auc,5,0.06048978049458185,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",mnist parity,none (pixels),q12 N=2000,quantum (tuned),logreg_tuned,auc,5,0.0664613281467074,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",mnist parity,none (pixels),q12 N=4000,quantum (tuned),logreg_tuned,auc,5,0.07004632397888302,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",mnist parity,none (pixels),q12 N=8000,quantum (tuned),logreg_tuned,auc,5,0.07304884690191722,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",mnist parity,none (pixels),q12 N=16000,quantum (tuned),logreg_tuned,auc,5,0.07648304529035843,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",mnist parity,none (pixels),q12 N=30000,quantum (tuned),logreg_tuned,auc,5,0.07860070019449847,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",mnist parity,none (pixels),q12 N=full,quantum (tuned),logreg_tuned,auc,1,0.07872331203111982,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",mnist parity,none (pixels),q16 N=1000,quantum (tuned),logreg_tuned,auc,5,0.0629287691025285,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",mnist parity,none (pixels),q16 N=2000,quantum (tuned),logreg_tuned,auc,5,0.06742121700472355,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",mnist parity,none (pixels),q16 N=4000,quantum (tuned),logreg_tuned,auc,5,0.06946351764378993,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",mnist parity,none (pixels),q16 N=8000,quantum (tuned),logreg_tuned,auc,5,0.07175224228952486,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",mnist parity,none (pixels),q16 N=16000,quantum (tuned),logreg_tuned,auc,5,0.07460665740483466,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",mnist parity,none (pixels),q16 N=30000,quantum (tuned),logreg_tuned,auc,5,0.07713407057515975,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, random rows",mnist parity,none (pixels),q16 N=full,quantum (tuned),logreg_tuned,auc,1,0.07728157821617121,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_large.csv,"S5 public arm, one draw, S5 grids",covertype,none (tabular),q16,quantum (tuned),rbf_tuned,auc,1,0.004445816143244463,,0,,,repeat reading
+2026-11_method_larger_n/S5/gaps_arms.csv,S5 sampling arm/training rows by GradMatch replication,insurance,rad-dino,q8 N=8000,quantum (tuned),rbf_tuned,auc,5,0.0007542396851922595,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_arms.csv,S5 sampling arm/training rows by GradMatch replication,insurance,medsiglip,q8 N=2000,quantum (tuned),rbf_tuned,auc,5,0.00098351810097137,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_arms.csv,S5 sampling arm/training rows by GradMatch replication,insurance,medsiglip,q12 N=2000,quantum (tuned),rbf_tuned,auc,5,0.001903730467126974,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_arms.csv,S5 sampling arm/training rows by GradMatch replication,insurance,medsiglip,q16 N=2000,quantum (tuned),rbf_tuned,auc,5,0.0015470210900033533,,0,,,first reading
+2026-11_method_larger_n/S5/gaps_arms.csv,S5 sampling arm/training rows by Uncertainty replication,insurance,medsiglip,q8 N=2000,quantum (tuned),rbf_tuned,auc,5,0.0031177306123306046,,0,,,first reading
+2026-11_method_larger_n/S7/A_richer_input.csv,"S7 Part 1, S5-style grids",insurance,rad-dino,d=full N=2000,quantum (tuned),logreg_full_tuned,auc,3,0.0020389551361152205,,0,,,first reading
+2026-11_method_larger_n/S7/A_richer_input.csv,"S7 Part 1, S5-style grids",insurance,medsiglip,d=128 N=2000,quantum (tuned),logreg_full_tuned,auc,3,0.0025466985431870093,,0,,,first reading
+2026-11_method_larger_n/S7/A_richer_input.csv,"S7 Part 1, S5-style grids",insurance,medsiglip,d=256 N=2000,quantum (tuned),logreg_full_tuned,auc,3,0.0029349327421383706,,0,,,first reading
+2026-11_method_larger_n/S7/A_richer_input.csv,"S7 Part 1, S5-style grids",insurance,medsiglip,d=256 N=8000,quantum (tuned),logreg_full_tuned,auc,3,0.002457066637096624,,0,,,first reading
+2026-11_method_larger_n/S7/A_richer_input.csv,"S7 Part 1, S5-style grids",insurance,medsiglip,d=256 N=16000,quantum (tuned),logreg_full_tuned,auc,3,0.0026357329032367835,,0,,,first reading
+2026-11_method_larger_n/S7/A_richer_input.csv,"S7 Part 1, S5-style grids",insurance,medsiglip,d=256 N=full,quantum (tuned),logreg_full_tuned,auc,1,0.0034855287366933885,,0,,,first reading
+2026-11_method_larger_n/S7/A_richer_input.csv,"S7 Part 1, S5-style grids",insurance,medsiglip,d=full N=2000,quantum (tuned),logreg_full_tuned,auc,3,0.0029459019801694186,,0,,,first reading
+2026-11_method_larger_n/S7/A_richer_input.csv,"S7 Part 1, S5-style grids",insurance,medsiglip,d=full N=8000,quantum (tuned),logreg_full_tuned,auc,3,0.0026826829492840507,,0,,,first reading
+2026-11_method_larger_n/S7/A_richer_input.csv,"S7 Part 1, S5-style grids",insurance,medsiglip,d=full N=16000,quantum (tuned),logreg_full_tuned,auc,3,0.0034354629148628892,,0,,,first reading
+2026-11_method_larger_n/S7/A_richer_input.csv,"S7 Part 1, S5-style grids",insurance,medsiglip,d=full N=full,quantum (tuned),logreg_full_tuned,auc,1,0.004211803267185399,,0,,,first reading
+2026-11_method_larger_n/S7/A_richer_input_wide.csv,"S7 Part 2, wider bandwidth grid",insurance,medsiglip,d=full N=16000,quantum (tuned),logreg_full_tuned,auc,3,0.0028557578917585516,,0,,,repeat reading
+2026-11_method_larger_n/S7/A_richer_input_wide.csv,"S7 Part 2, wider bandwidth grid",insurance,medsiglip,d=full N=full,quantum (tuned),logreg_full_tuned,auc,1,0.004211803267185399,,0,,,repeat reading
+2026-11_method_larger_n/S7/C_echo.csv,"S7 Part 1, S5-style grids, row-level inner folds",ins,vjepa2-vitl,d=128 N=1000,quantum (tuned),rbf_tuned,auc,3,0.01908066692669456,,0,,,repeat reading
+2026-11_method_larger_n/S7/C_echo.csv,"S7 Part 1, S5-style grids, row-level inner folds",gender,vjepa2-vitl,d=128 N=full,quantum (tuned),logreg_tuned,auc,1,0.010544906758090389,,0,,,repeat reading
+2026-11_method_larger_n/S7/C_echo.csv,"S7 Part 1, S5-style grids, row-level inner folds",gender,vjepa2.1-vitl-mimic-pt-100,d=128 N=2000,quantum (tuned),logreg_tuned,auc,3,0.010000609793280065,,0,,,repeat reading
+2026-11_method_larger_n/S7/C_echo.csv,"S7 Part 1, S5-style grids, row-level inner folds",gender,vjepa2.1-vitl-mimic-pt-100,d=128 N=4000,quantum (tuned),logreg_tuned,auc,3,0.0243781802413426,,0,,,repeat reading
+2026-11_method_larger_n/S7/C_echo.csv,"S7 Part 1, S5-style grids, row-level inner folds",gender,vjepa2.1-vitl-mimic-pt-100,d=128 N=full,quantum (tuned),logreg_tuned,auc,1,0.02652374918976541,,0,,,repeat reading
+2026-11_round8_followups/F4/B_echo_F4.csv,"F4, C grid extended until interior",gender,vjepa2-vitl,d=128 N=2000,quantum (tuned),rbf_tuned,auc,3,0.0032085666169045326,,0,,,repeat reading
+2026-11_round8_followups/F4/B_echo_F4.csv,"F4, C grid extended until interior",gender,vjepa2-vitl,d=full N=2000,quantum (tuned),rbf_tuned,auc,3,0.0018768082064624474,,0,,,repeat reading
+2026-11_round8_followups/F4/B_echo_F4.csv,"F4, C grid extended until interior",gender,vjepa2-vitl,d=full N=4000,quantum (tuned),rbf_tuned,auc,3,0.0028088132444088845,,0,,,repeat reading
+2026-11_round8_followups/F4/B_echo_F4.csv,"F4, C grid extended until interior",gender,vjepa2-vitl,d=128 N=full,quantum (tuned),logreg_tuned,auc,1,0.009438244879430346,,0,,,repeat reading
+2026-11_round8_followups/F4/B_echo_F4.csv,"F4, C grid extended until interior",gender,vjepa2.1-vitl-mimic-pt-100,d=128 N=2000,quantum (tuned),logreg_tuned,auc,3,0.006236453743415564,,0,,,repeat reading
+2026-11_round8_followups/F4/B_echo_F4.csv,"F4, C grid extended until interior",gender,vjepa2.1-vitl-mimic-pt-100,d=128 N=4000,quantum (tuned),logreg_tuned,auc,3,0.02434580849931382,,0,,,repeat reading
+2026-11_round8_followups/F4/B_echo_F4.csv,"F4, C grid extended until interior",gender,vjepa2.1-vitl-mimic-pt-100,d=128 N=full,quantum (tuned),logreg_tuned,auc,1,0.027508452412410067,,0,,,repeat reading
+2026-11_round8_followups/F4/B_echo_F4.csv,"F4, C grid extended until interior",gender,vjepa2.1-vitl-mimic-pt-100,d=full N=full,quantum (tuned),logreg_tuned,auc,1,0.007394308144353934,,0,,,repeat reading
+2026-11_round8_followups/F4b_partition_bandwidth/B_echo_p2g0.csv,"F4b: other inner partition, F4 grid",gender,vjepa2.1-vitl-mimic-pt-100,d=128 N=2000,quantum (tuned),rbf_tuned,auc,3,0.0027282603049418133,,0,,,repeat reading
+2026-11_round8_followups/F4b_partition_bandwidth/B_echo_p2g0.csv,"F4b: other inner partition, F4 grid",gender,vjepa2-vitl,d=128 N=4000,quantum (tuned),logreg_tuned,auc,3,0.008341369806499799,,0,,,repeat reading
+2026-11_round8_followups/F4b_partition_bandwidth/B_echo_p2g0.csv,"F4b: other inner partition, F4 grid",gender,vjepa2-vitl,d=128 N=full,quantum (tuned),logreg_tuned,auc,1,0.010757205159302785,,0,,,repeat reading
+2026-11_round8_followups/F4b_partition_bandwidth/B_echo_p2g0.csv,"F4b: other inner partition, F4 grid",gender,vjepa2.1-vitl-mimic-pt-100,d=128 N=2000,quantum (tuned),logreg_tuned,auc,3,0.012089716400954909,,0,,,repeat reading
+2026-11_round8_followups/F4b_partition_bandwidth/B_echo_p2g0.csv,"F4b: other inner partition, F4 grid",gender,vjepa2.1-vitl-mimic-pt-100,d=128 N=4000,quantum (tuned),logreg_tuned,auc,3,0.02413426292931135,,0,,,repeat reading
+2026-11_round8_followups/F4b_partition_bandwidth/B_echo_p2g0.csv,"F4b: other inner partition, F4 grid",gender,vjepa2.1-vitl-mimic-pt-100,d=128 N=full,quantum (tuned),logreg_tuned,auc,1,0.02652374918976541,,0,,,repeat reading
+2026-11_round8_followups/F4b_partition_bandwidth/B_echo_p2g0.csv,"F4b: other inner partition, F4 grid",gender,vjepa2.1-vitl-mimic-pt-100,d=full N=4000,quantum (tuned),logreg_tuned,auc,3,0.005417373386964981,,0,,,repeat reading
+2026-11_round8_followups/F4b_partition_bandwidth/B_echo_p2g0.csv,"F4b: other inner partition, F4 grid",gender,vjepa2.1-vitl-mimic-pt-100,d=full N=full,quantum (tuned),logreg_tuned,auc,1,0.003871058081680645,,0,,,repeat reading
+2026-11_round8_followups/F4b_partition_bandwidth/B_echo_p2g1.csv,"F4b: other inner partition, two more low bandwidth points",gender,vjepa2.1-vitl-mimic-pt-100,d=128 N=2000,quantum (tuned),logreg_tuned,auc,3,0.006083629007791062,,0,,,repeat reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,medsiglip-v2,q2,qsvm_paper_unbal,svm_linear_unbal,F1,10,0.1145081294324423,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,medsiglip-v2,q3,qsvm_paper_unbal,svm_linear_unbal,F1,10,0.1904891958162986,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,medsiglip-v2,q4,qsvm_paper_unbal,svm_linear_unbal,F1,10,0.21190586644274895,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,medsiglip-v2,q5,qsvm_paper_unbal,svm_linear_unbal,F1,10,0.26877091393532376,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,medsiglip-v2,q5,qsvm_paper_unbal,svm_rbf_unbal,F1,10,0.0857566232301529,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,medsiglip-v2,q6,qsvm_paper_unbal,svm_linear_unbal,F1,10,0.2862451051571301,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,medsiglip-v2,q6,qsvm_paper_unbal,svm_rbf_unbal,F1,10,0.10856196615473739,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,medsiglip-v2,q8,qsvm_paper_unbal,svm_linear_unbal,F1,10,0.32288598755544895,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,medsiglip-v2,q8,qsvm_paper_unbal,svm_rbf_unbal,F1,10,0.11155127239970848,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,medsiglip-v2,q9,qsvm_paper_unbal,svm_linear_unbal,F1,10,0.33252816448801553,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,medsiglip-v2,q9,qsvm_paper_unbal,svm_rbf_unbal,F1,10,0.10114938984948334,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,medsiglip-v2,q10,qsvm_paper_unbal,svm_linear_unbal,F1,10,0.3030518939547976,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,medsiglip-v2,q10,qsvm_paper_unbal,svm_rbf_unbal,F1,10,0.09617961050978845,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,medsiglip-v2,q11,qsvm_paper_unbal,svm_linear_unbal,F1,10,0.2926658919648395,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,medsiglip-v2,q11,qsvm_paper_unbal,svm_rbf_unbal,F1,10,0.07042395166421393,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,medsiglip-v2,q12,qsvm_paper_unbal,svm_linear_unbal,F1,10,0.32351379200691693,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,medsiglip-v2,q12,qsvm_paper_unbal,svm_rbf_unbal,F1,10,0.09238541456181448,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,medsiglip-v2,q16,qsvm_paper_unbal,svm_linear_unbal,F1,10,0.3267084862588435,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,medsiglip-v2,q16,qsvm_paper_unbal,svm_rbf_unbal,F1,10,0.1079434359989542,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,rad-dino,q2,qsvm_paper_unbal,svm_linear_unbal,f1,10,0.144627280103662,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,rad-dino,q3,qsvm_paper_unbal,svm_linear_unbal,f1,10,0.2543398391530607,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,rad-dino,q4,qsvm_paper_unbal,svm_linear_unbal,f1,10,0.33239919396643236,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,rad-dino,q4,qsvm_paper_unbal,svm_rbf_unbal,f1,10,0.06876771373472167,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,rad-dino,q5,qsvm_paper_unbal,svm_linear_unbal,f1,10,0.362587970049992,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,rad-dino,q5,qsvm_paper_unbal,svm_rbf_unbal,f1,10,0.10162227190576889,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,rad-dino,q6,qsvm_paper_unbal,svm_linear_unbal,f1,10,0.37113972616469776,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,rad-dino,q6,qsvm_paper_unbal,svm_rbf_unbal,f1,10,0.0861146909676101,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,rad-dino,q8,qsvm_paper_unbal,svm_linear_unbal,f1,10,0.4000062101812817,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,rad-dino,q8,qsvm_paper_unbal,svm_rbf_unbal,f1,10,0.10019405632887153,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,rad-dino,q9,qsvm_paper_unbal,svm_linear_unbal,f1,10,0.40903389898086495,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,rad-dino,q9,qsvm_paper_unbal,svm_rbf_unbal,f1,10,0.10397056626516606,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,rad-dino,q10,qsvm_paper_unbal,svm_linear_unbal,f1,10,0.4056343452380765,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,rad-dino,q10,qsvm_paper_unbal,svm_rbf_unbal,f1,10,0.0886760111095218,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,rad-dino,q11,qsvm_paper_unbal,svm_linear_unbal,f1,10,0.42675518081816677,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,rad-dino,q11,qsvm_paper_unbal,svm_rbf_unbal,f1,10,0.10387593233288292,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,rad-dino,q12,qsvm_paper_unbal,svm_linear_unbal,f1,10,0.39983975978070674,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,rad-dino,q12,qsvm_paper_unbal,svm_rbf_unbal,f1,10,0.1013779013037838,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,rad-dino,q16,qsvm_paper_unbal,svm_linear_unbal,f1,10,0.371314251708678,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,rad-dino,q16,qsvm_paper_unbal,svm_rbf_unbal,f1,10,0.10162179878268511,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,vit-patch32-cls,q4,qsvm_paper_unbal,svm_linear_unbal,f1,10,0.047632415546629156,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,vit-patch32-cls,q5,qsvm_paper_unbal,svm_linear_unbal,f1,10,0.21223390760687813,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,vit-patch32-cls,q6,qsvm_paper_unbal,svm_linear_unbal,f1,10,0.2721900056716862,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,vit-patch32-cls,q6,qsvm_paper_unbal,svm_rbf_unbal,f1,10,0.0536404398613781,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,vit-patch32-cls,q8,qsvm_paper_unbal,svm_linear_unbal,f1,10,0.3698706358000682,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,vit-patch32-cls,q8,qsvm_paper_unbal,svm_rbf_unbal,f1,10,0.11906797191081724,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,vit-patch32-cls,q9,qsvm_paper_unbal,svm_linear_unbal,f1,10,0.38425948784655517,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,vit-patch32-cls,q9,qsvm_paper_unbal,svm_rbf_unbal,f1,10,0.11238819781374061,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,vit-patch32-cls,q10,qsvm_paper_unbal,svm_linear_unbal,f1,10,0.390587287531553,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,vit-patch32-cls,q10,qsvm_paper_unbal,svm_rbf_unbal,f1,10,0.10309611443548901,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,vit-patch32-cls,q11,qsvm_paper_unbal,svm_linear_unbal,f1,10,0.4028391168957793,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,vit-patch32-cls,q11,qsvm_paper_unbal,svm_rbf_unbal,f1,10,0.10031758970103306,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,vit-patch32-cls,q12,qsvm_paper_unbal,svm_linear_unbal,f1,10,0.40503928512093806,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,vit-patch32-cls,q12,qsvm_paper_unbal,svm_rbf_unbal,f1,10,0.09803674591528425,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,vit-patch32-cls,q16,qsvm_paper_unbal,svm_linear_unbal,f1,10,0.399169735635622,,0,,,first reading
+2026-11_baselines/comparison.csv,"v1 folder 2026-11_baselines: stored April quantum run, earlier files, PCA not seeded",insurance,vit-patch32-cls,q16,qsvm_paper_unbal,svm_rbf_unbal,f1,10,0.10404609585063876,,0,,,first reading
+2026-11_method_equivalence/equivalence_by_cell.csv,"one tuned classifier at a time (equivalence R6 re-tabulation), seeds 0 to 9",insurance,medsiglip-448-v2,q16,qsvm_bal,rf_tuned,F1,10,0.0441507,,0,,,first reading
+2026-11_method_equivalence/equivalence_by_cell.csv,"one tuned classifier at a time (equivalence R6 re-tabulation), seeds 0 to 9",insurance,medsiglip-448-v2,q16,qsvm_bal_b0.25,rf_tuned,F1,10,0.0610118,,0,,,first reading
+2026-11_method_equivalence/equivalence_by_cell.csv,"one tuned classifier at a time (equivalence R6 re-tabulation), seeds 0 to 9",insurance,medsiglip-448-v2,q16,qsvm_bal_b0.25,hgb_tuned,F1,10,0.020724,,0,,,first reading
+2026-11_method_equivalence/equivalence_by_cell.csv,"one tuned classifier at a time (equivalence R6 re-tabulation), seeds 0 to 9",insurance,medsiglip-448-v2,q4,qsvm_bal,svm_rbf_tuned,F1,10,0.00692955,,0,,,first reading
+2026-11_method_equivalence/equivalence_by_cell.csv,"one tuned classifier at a time (equivalence R6 re-tabulation), seeds 0 to 9",insurance,medsiglip-448-v2,q4,qsvm_bal_b0.25,rf_tuned,F1,10,0.024892,,0,,,first reading
+2026-11_method_equivalence/equivalence_by_cell.csv,"one tuned classifier at a time (equivalence R6 re-tabulation), seeds 0 to 9",insurance,medsiglip-448-v2,q8,qsvm_bal,rf_tuned,F1,10,0.0220091,,0,,,first reading
+2026-11_method_equivalence/equivalence_by_cell.csv,"one tuned classifier at a time (equivalence R6 re-tabulation), seeds 0 to 9",insurance,medsiglip-448-v2,q8,qsvm_bal_b0.25,rf_tuned,F1,10,0.022891,,0,,,first reading
+2026-11_method_equivalence/equivalence_by_cell.csv,"one tuned classifier at a time (equivalence R6 re-tabulation), seeds 0 to 9",insurance,rad-dino,q16,qsvm_bal,rf_tuned,F1,10,0.0474944,,0,,,first reading
+2026-11_method_equivalence/equivalence_by_cell.csv,"one tuned classifier at a time (equivalence R6 re-tabulation), seeds 0 to 9",insurance,rad-dino,q16,qsvm_bal,hgb_tuned,F1,10,0.034899,,0,,,first reading
+2026-11_method_equivalence/equivalence_by_cell.csv,"one tuned classifier at a time (equivalence R6 re-tabulation), seeds 0 to 9",insurance,rad-dino,q16,qsvm_bal_b0.25,rf_tuned,F1,10,0.0417408,,0,,,first reading
+2026-11_method_equivalence/equivalence_by_cell.csv,"one tuned classifier at a time (equivalence R6 re-tabulation), seeds 0 to 9",insurance,rad-dino,q16,qsvm_bal_b0.25,hgb_tuned,F1,10,0.0291454,,0,,,first reading
+2026-11_method_equivalence/equivalence_by_cell.csv,"one tuned classifier at a time (equivalence R6 re-tabulation), seeds 0 to 9",insurance,rad-dino,q4,qsvm_bal,rf_tuned,F1,10,0.02174,,0,,,first reading
+2026-11_method_equivalence/equivalence_by_cell.csv,"one tuned classifier at a time (equivalence R6 re-tabulation), seeds 0 to 9",insurance,rad-dino,q4,qsvm_bal_b0.25,rf_tuned,F1,10,0.01442,,0,,,first reading
+2026-11_method_equivalence/equivalence_by_cell.csv,"one tuned classifier at a time (equivalence R6 re-tabulation), seeds 0 to 9",insurance,rad-dino,q8,qsvm_bal,logreg_tuned,F1,10,0.013787,,0,,,first reading
+2026-11_method_equivalence/equivalence_by_cell.csv,"one tuned classifier at a time (equivalence R6 re-tabulation), seeds 0 to 9",insurance,rad-dino,q8,qsvm_bal,svm_rbf_tuned,F1,10,0.00870997,,0,,,first reading
+2026-11_method_equivalence/equivalence_by_cell.csv,"one tuned classifier at a time (equivalence R6 re-tabulation), seeds 0 to 9",insurance,rad-dino,q8,qsvm_bal,rf_tuned,F1,10,0.0328891,,0,,,first reading
+2026-11_method_equivalence/equivalence_by_cell.csv,"one tuned classifier at a time (equivalence R6 re-tabulation), seeds 0 to 9",insurance,rad-dino,q8,qsvm_bal,hgb_tuned,F1,10,0.0314649,,0,,,first reading
+2026-11_method_equivalence/equivalence_by_cell.csv,"one tuned classifier at a time (equivalence R6 re-tabulation), seeds 0 to 9",insurance,rad-dino,q8,qsvm_bal_b0.25,rf_tuned,F1,10,0.0232001,,0,,,first reading
+2026-11_method_equivalence/equivalence_by_cell.csv,"one tuned classifier at a time (equivalence R6 re-tabulation), seeds 0 to 9",insurance,rad-dino,q8,qsvm_bal_b0.25,hgb_tuned,F1,10,0.021776,,0,,,first reading
+2026-11_method_interpretability/contrasts.csv,"S8 refit with the S5 tuned hyperparameters (not retuned), draws 0 to 4, complex64",insurance,rad-dino,q8 N=2000,quantum (tuned),logreg_tuned,auc,5,0.0027511361164210602,,0,,,repeat reading
+2026-11_method_interpretability/contrasts.csv,"S8 refit with the S5 tuned hyperparameters (not retuned), draws 0 to 4, complex64",insurance,rad-dino,q8 N=8000,quantum (tuned),logreg_tuned,auc,5,0.0060948671776794635,,0,,,repeat reading
+2026-11_method_interpretability/contrasts.csv,"S8 refit with the S5 tuned hyperparameters (not retuned), draws 0 to 4, complex64",insurance,rad-dino,q12 N=2000,quantum (tuned),logreg_tuned,auc,5,0.00371339865109106,,0,,,repeat reading
+2026-11_method_interpretability/contrasts.csv,"S8 refit with the S5 tuned hyperparameters (not retuned), draws 0 to 4, complex64",insurance,rad-dino,q12 N=8000,quantum (tuned),logreg_tuned,auc,5,0.00642991124264527,,0,,,repeat reading
+2026-11_method_interpretability/contrasts.csv,"S8 refit with the S5 tuned hyperparameters (not retuned), draws 0 to 4, complex64",insurance,rad-dino,q16 N=2000,quantum (tuned),logreg_tuned,auc,5,0.0032783765971605263,,0,,,repeat reading
+2026-11_method_interpretability/contrasts.csv,"S8 refit with the S5 tuned hyperparameters (not retuned), draws 0 to 4, complex64",insurance,rad-dino,q16 N=8000,quantum (tuned),logreg_tuned,auc,5,0.010736621893822296,,0,,,repeat reading
+2026-11_method_interpretability/contrasts.csv,"S8 refit with the S5 tuned hyperparameters (not retuned), draws 0 to 4, complex64",insurance,medsiglip,q8 N=2000,quantum (tuned),rbf_tuned,auc,5,0.0007206149158503373,,0,,,repeat reading
+2026-11_method_interpretability/contrasts.csv,"S8 refit with the S5 tuned hyperparameters (not retuned), draws 0 to 4, complex64",insurance,medsiglip,q8 N=2000,quantum (tuned),logreg_tuned,auc,5,0.0037068427173884144,,0,,,repeat reading
+2026-11_method_interpretability/contrasts.csv,"S8 refit with the S5 tuned hyperparameters (not retuned), draws 0 to 4, complex64",insurance,medsiglip,q8 N=8000,quantum (tuned),logreg_tuned,auc,5,0.00555907325218743,,0,,,repeat reading
+2026-11_method_interpretability/contrasts.csv,"S8 refit with the S5 tuned hyperparameters (not retuned), draws 0 to 4, complex64",insurance,medsiglip,q12 N=2000,quantum (tuned),logreg_tuned,auc,5,0.0021582594713075,,0,,,repeat reading
+2026-11_method_interpretability/contrasts.csv,"S8 refit with the S5 tuned hyperparameters (not retuned), draws 0 to 4, complex64",insurance,medsiglip,q12 N=8000,quantum (tuned),logreg_tuned,auc,5,0.00517124879909252,,0,,,repeat reading
+2026-11_method_interpretability/contrasts.csv,"S8 refit with the S5 tuned hyperparameters (not retuned), draws 0 to 4, complex64",insurance,medsiglip,q16 N=2000,quantum (tuned),logreg_tuned,auc,5,0.0016661803068715119,,0,,,repeat reading
+2026-11_method_interpretability/contrasts.csv,"S8 refit with the S5 tuned hyperparameters (not retuned), draws 0 to 4, complex64",insurance,medsiglip,q16 N=8000,quantum (tuned),rbf_tuned,auc,5,0.0008713501727783069,,0,,,repeat reading
+2026-11_method_interpretability/contrasts.csv,"S8 refit with the S5 tuned hyperparameters (not retuned), draws 0 to 4, complex64",insurance,medsiglip,q16 N=8000,quantum (tuned),logreg_tuned,auc,5,0.0047570469564910175,,0,,,repeat reading
+2026-11_method_q2sar_replication/q2sar_summary.csv,200 random stratified splits/angle=2pi leak=0,"DYRK1A active (pIC50 >= 6), public ChEMBL",none (RDKit descriptors),q4 n354_p35,k_HRZ_ring_r2,gb_default_unbal,auc,200,0.026247826086956517,,0,,,first reading
+2026-11_method_q2sar_replication/q2sar_summary.csv,200 random stratified splits/angle=2pi leak=0,"DYRK1A active (pIC50 >= 6), public ChEMBL",none (RDKit descriptors),q4 n354_p35,k_RY_chain_r2,gb_default_unbal,auc,200,0.017704347826086955,,0,,,first reading
+2026-11_method_q2sar_replication/q2sar_summary.csv,200 random stratified splits/angle=2pi leak=0,"DYRK1A active (pIC50 >= 6), public ChEMBL",none (RDKit descriptors),q4 n354_p35,k_RX_ring_r1,gb_default_unbal,auc,200,0.011747826086956523,,0,,,first reading
+2026-11_method_q2sar_replication/q2sar_summary.csv,200 random stratified splits/angle=2pi leak=0,"DYRK1A active (pIC50 >= 6), public ChEMBL",none (RDKit descriptors),q4 n354_p35,k_RY_ring_r1,gb_default_unbal,auc,200,0.011743478260869567,,0,,,first reading
+2026-11_method_q2sar_replication/q2sar_summary.csv,200 random stratified splits/angle=2pi leak=0,"DYRK1A active (pIC50 >= 6), public ChEMBL",none (RDKit descriptors),q4 n354_p35,k_HRZ_chain_r1,gb_default_unbal,auc,200,0.01173913043478261,,0,,,first reading
+2026-11_method_q2sar_replication/q2sar_summary.csv,200 random stratified splits/angle=2pi leak=0,"DYRK1A active (pIC50 >= 6), public ChEMBL",none (RDKit descriptors),q4 n354_p35,k_RY_chain_r1,gb_default_unbal,auc,200,0.011739130434782611,,0,,,first reading
+2026-11_method_q2sar_replication/q2sar_summary.csv,200 random stratified splits/angle=2pi leak=0,"DYRK1A active (pIC50 >= 6), public ChEMBL",none (RDKit descriptors),q4 n354_p35,k_RX_chain_r1,gb_default_unbal,auc,200,0.011730434782608698,,0,,,first reading
+2026-11_method_q2sar_replication/q2sar_summary.csv,1000 random stratified splits/angle=pi leak=0,"DYRK1A active (pIC50 >= 6), public ChEMBL",none (RDKit descriptors),q4 n354_p35,k_HRZ_ring_r2,gb_default_unbal,auc,1000,0.010006086956521734,,0,,,first reading
+2026-11_method_q2sar_replication/q2sar_summary.csv,1000 random stratified splits/angle=pi leak=0,"DYRK1A active (pIC50 >= 6), public ChEMBL",none (RDKit descriptors),q4 n354_p35,k_RX_chain_r2,gb_default_unbal,auc,1000,0.00954869565217391,,0,,,first reading
+2026-11_method_q2sar_replication/q2sar_summary.csv,1000 random stratified splits/angle=pi leak=0,"DYRK1A active (pIC50 >= 6), public ChEMBL",none (RDKit descriptors),q4 n354_p35,k_RY_chain_r2,gb_default_unbal,auc,1000,0.004825217391304343,,0,,,first reading
+2026-11_method_q2sar_replication/q2sar_summary.csv,200 random stratified splits/angle=pi leak=1,"DYRK1A active (pIC50 >= 6), public ChEMBL",none (RDKit descriptors),q4 n354_p35,k_HRZ_ring_r2,gb_default_unbal,auc,200,0.010502173913043486,,0,,,first reading
+2026-11_method_q2sar_replication/q2sar_summary.csv,200 random stratified splits/angle=pi leak=1,"DYRK1A active (pIC50 >= 6), public ChEMBL",none (RDKit descriptors),q4 n354_p35,k_RX_chain_r2,gb_default_unbal,auc,200,0.009528260869565213,,0,,,first reading
+2026-11_method_q2sar_replication/q2sar_summary.csv,200 random stratified splits/angle=2pi leak=0,"DYRK1A active (pIC50 >= 6), public ChEMBL",none (RDKit descriptors),q4 n354_p35,Q8_avg,gb_default_unbal,auc,200,0.033213043478260866,,0,,,first reading
+2026-11_method_q2sar_replication/q2sar_summary.csv,200 random stratified splits/angle=2pi leak=0,"DYRK1A active (pIC50 >= 6), public ChEMBL",none (RDKit descriptors),q4 n354_p35,Q8_ckaw,gb_default_unbal,auc,200,0.03320434782608696,,0,,,first reading
+2026-11_method_q2sar_replication/q2sar_summary.csv,200 random stratified splits/angle=2pi leak=0,"DYRK1A active (pIC50 >= 6), public ChEMBL",none (RDKit descriptors),q4 n354_p35,Q8_cka,gb_default_unbal,auc,200,0.023730434782608695,,0,,,first reading
+2026-11_method_q2sar_replication/q2sar_summary.csv,200 random stratified splits/angle=2pi leak=0,"DYRK1A active (pIC50 >= 6), public ChEMBL",none (RDKit descriptors),q4 n354_p35,Q8_cvsel,gb_default_unbal,auc,200,0.02221304347826087,,0,,,first reading
+2026-11_method_q2sar_replication/q2sar_summary.csv,1000 random stratified splits/angle=pi leak=0,"DYRK1A active (pIC50 >= 6), public ChEMBL",none (RDKit descriptors),q4 n354_p35,Q8_cvsel,gb_default_unbal,auc,1000,0.00798869565217391,,0,,,first reading
+2026-11_method_q2sar_replication/q2sar_summary.csv,1000 random stratified splits/angle=pi leak=0,"DYRK1A active (pIC50 >= 6), public ChEMBL",none (RDKit descriptors),q4 n354_p35,Q8_ckaw,gb_default_unbal,auc,1000,0.0067591304347826035,,0,,,first reading
+2026-11_method_q2sar_replication/q2sar_summary.csv,1000 random stratified splits/angle=pi leak=0,"DYRK1A active (pIC50 >= 6), public ChEMBL",none (RDKit descriptors),q4 n354_p35,Q8_avg,gb_default_unbal,auc,1000,0.0066130434782608665,,0,,,first reading
+2026-11_method_q2sar_replication/q2sar_summary.csv,1000 random stratified splits/angle=pi leak=0,"DYRK1A active (pIC50 >= 6), public ChEMBL",none (RDKit descriptors),q4 n354_p35,Q8_cka,gb_default_unbal,auc,1000,0.006447826086956518,,0,,,first reading
+2026-11_method_q2sar_replication/q2sar_summary.csv,200 random stratified splits/angle=pi leak=0,"DYRK1A active (pIC50 >= 6), public ChEMBL",none (RDKit descriptors),q4 full,H_ckaw,gb_default_unbal,auc,200,0.029486587087665245,,0,,,first reading
+2026-11_method_q2sar_replication/q2sar_summary.csv,200 random stratified splits/angle=pi leak=0,"DYRK1A active (pIC50 >= 6), public ChEMBL",none (RDKit descriptors),q4 full,H_avg,gb_default_unbal,auc,200,0.02737260942112694,,0,,,first reading
+2026-11_method_q2sar_replication/q2sar_summary.csv,400 random stratified splits/angle=pi leak=0,"DYRK1A active (pIC50 >= 6), public ChEMBL",none (RDKit descriptors),q4 n354_nat,H_ckaw,gb_default_unbal,auc,400,0.02940433979012713,,0,,,first reading
+2026-11_method_q2sar_replication/q2sar_summary.csv,400 random stratified splits/angle=pi leak=0,"DYRK1A active (pIC50 >= 6), public ChEMBL",none (RDKit descriptors),q4 n354_nat,H_avg,gb_default_unbal,auc,400,0.025233191584746864,,0,,,first reading
+2026-11_method_q2sar_replication/q2sar_summary.csv,200 random stratified splits/angle=2pi leak=0,"DYRK1A active (pIC50 >= 6), public ChEMBL",none (RDKit descriptors),q4 n354_p35,H_ckaw,gb_default_unbal,auc,200,0.0470695652173913,,0,,,first reading
+2026-11_method_q2sar_replication/q2sar_summary.csv,200 random stratified splits/angle=2pi leak=0,"DYRK1A active (pIC50 >= 6), public ChEMBL",none (RDKit descriptors),q4 n354_p35,H_avg,gb_default_unbal,auc,200,0.04567826086956521,,0,,,first reading
+2026-11_method_q2sar_replication/q2sar_summary.csv,1000 random stratified splits/angle=pi leak=0,"DYRK1A active (pIC50 >= 6), public ChEMBL",none (RDKit descriptors),q4 n354_p35,H_ckaw,gb_default_unbal,auc,1000,0.048702608695652176,,0,,,first reading
+2026-11_method_q2sar_replication/q2sar_summary.csv,1000 random stratified splits/angle=pi leak=0,"DYRK1A active (pIC50 >= 6), public ChEMBL",none (RDKit descriptors),q4 n354_p35,H_avg,gb_default_unbal,auc,1000,0.046380869565217385,,0,,,first reading
+2026-11_method_q2sar_replication/q2sar_summary.csv,200 random stratified splits/angle=raw leak=0,"DYRK1A active (pIC50 >= 6), public ChEMBL",none (RDKit descriptors),q4 n354_p35,H_ckaw,gb_default_unbal,auc,200,0.025934782608695642,,0,,,first reading
+2026-11_method_q2sar_replication/q2sar_summary.csv,200 random stratified splits/angle=pi leak=1,"DYRK1A active (pIC50 >= 6), public ChEMBL",none (RDKit descriptors),q4 n354_p35,H_ckaw,gb_default_unbal,auc,200,0.04847608695652173,,0,,,first reading
+2026-11_method_q2sar_replication/q2sar_summary.csv,200 random stratified splits/angle=pi leak=1,"DYRK1A active (pIC50 >= 6), public ChEMBL",none (RDKit descriptors),q4 n354_p35,H_avg,gb_default_unbal,auc,200,0.04624565217391305,,0,,,first reading
+2026-11_method_q2sar_replication/q2sar_summary.csv,400 random stratified splits/angle=pi leak=0,"DYRK1A active (pIC50 >= 6), public ChEMBL",none (RDKit descriptors),q4 n354_nat,H_cka,gb_default_unbal,auc,400,0.03702758604469076,,0,,,first reading
+2026-11_method_q2sar_replication/q2sar_summary.csv,400 random stratified splits/angle=pi leak=0,"DYRK1A active (pIC50 >= 6), public ChEMBL",none (RDKit descriptors),q4 n354_nat,H_cvsel,gb_default_unbal,auc,400,0.03513114757238255,,0,,,first reading
+2026-11_method_q2sar_replication/q2sar_summary.csv,200 random stratified splits/angle=2pi leak=0,"DYRK1A active (pIC50 >= 6), public ChEMBL",none (RDKit descriptors),q4 n354_p35,H_cka,gb_default_unbal,auc,200,0.04678260869565217,,0,,,first reading
+2026-11_method_q2sar_replication/q2sar_summary.csv,200 random stratified splits/angle=2pi leak=0,"DYRK1A active (pIC50 >= 6), public ChEMBL",none (RDKit descriptors),q4 n354_p35,H_cvsel,gb_default_unbal,auc,200,0.04603478260869564,,0,,,first reading
+2026-11_method_q2sar_replication/q2sar_summary.csv,1000 random stratified splits/angle=pi leak=0,"DYRK1A active (pIC50 >= 6), public ChEMBL",none (RDKit descriptors),q4 n354_p35,H_cvsel,gb_default_unbal,auc,1000,0.049187826086956515,,0,,,first reading
+2026-11_method_q2sar_replication/q2sar_summary.csv,1000 random stratified splits/angle=pi leak=0,"DYRK1A active (pIC50 >= 6), public ChEMBL",none (RDKit descriptors),q4 n354_p35,H_cka,gb_default_unbal,auc,1000,0.04857739130434783,,0,,,first reading
+2026-11_method_q2sar_replication/q2sar_summary.csv,200 random stratified splits/angle=raw leak=0,"DYRK1A active (pIC50 >= 6), public ChEMBL",none (RDKit descriptors),q4 n354_p35,H_cka,gb_default_unbal,auc,200,0.049521739130434776,,0,,,first reading
+2026-11_method_q2sar_replication/q2sar_summary.csv,200 random stratified splits/angle=pi leak=1,"DYRK1A active (pIC50 >= 6), public ChEMBL",none (RDKit descriptors),q4 n354_p35,H_cka,gb_default_unbal,auc,200,0.0498804347826087,,0,,,first reading
+2026-11_method_q2sar_replication/q2sar_summary.csv,200 random stratified splits/angle=pi leak=1,"DYRK1A active (pIC50 >= 6), public ChEMBL",none (RDKit descriptors),q4 n354_p35,H_cvsel,gb_default_unbal,auc,200,0.047671739130434786,,0,,,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/trainfit/all_6000,insurance,rad-dino,q4,qsvm_unbal,svm_linear_unbal,f1,20,0.13383158292652034,,0,,0.0079960019990005,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/trainfit/all_6000,insurance,rad-dino,q4,qsvm_bal,svm_linear_bal,f1,20,0.0046680066699213655,,0,,0.09795102448775612,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/trainfit/absent_from_seed_files,insurance,rad-dino,q4,qsvm_unbal,svm_linear_unbal,f1,20,0.16156643464059883,,0,,0.0079960019990005,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/trainfit/all_6000,insurance,rad-dino,q8,qsvm_unbal,svm_linear_unbal,f1,20,0.2674060576242934,,0,,0.0079960019990005,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/trainfit/absent_from_seed_files,insurance,rad-dino,q8,qsvm_unbal,svm_linear_unbal,f1,20,0.29576866782616384,,0,,0.0079960019990005,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/trainfit/all_6000,insurance,rad-dino,q12,qsvm_unbal,svm_linear_unbal,f1,20,0.24712725028257027,,0,,0.0079960019990005,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/trainfit/all_6000,insurance,rad-dino,q12,qsvm_unbal,svm_rbf_unbal,f1,20,0.013604661049049106,,0,,0.0079960019990005,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/trainfit/absent_from_seed_files,insurance,rad-dino,q12,qsvm_unbal,svm_linear_unbal,f1,20,0.26762709491944003,,0,,0.0079960019990005,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/trainfit/absent_from_seed_files,insurance,rad-dino,q12,qsvm_unbal,svm_rbf_unbal,f1,20,0.013908824225509566,,0,,0.0079960019990005,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/trainfit/all_6000,insurance,rad-dino,q16,qsvm_unbal,svm_linear_unbal,f1,20,0.2426626398362793,,0,,0.0079960019990005,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/trainfit/all_6000,insurance,rad-dino,q16,qsvm_unbal,svm_rbf_unbal,f1,20,0.02588112099323528,,0,,0.0079960019990005,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/trainfit/absent_from_seed_files,insurance,rad-dino,q16,qsvm_unbal,svm_linear_unbal,f1,20,0.26086263794400855,,0,,0.0079960019990005,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/trainfit/absent_from_seed_files,insurance,rad-dino,q16,qsvm_unbal,svm_rbf_unbal,f1,20,0.023014340585418576,,0,,0.0079960019990005,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/trainfit/all_6000,insurance,medsiglip-v2,q4,qsvm_unbal,svm_linear_unbal,f1,20,0.25531703319349525,,0,,0.0079960019990005,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/trainfit/absent_from_seed_files,insurance,medsiglip-v2,q4,qsvm_unbal,svm_linear_unbal,f1,20,0.3057134796052766,,0,,0.0079960019990005,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/trainfit/all_6000,insurance,medsiglip-v2,q8,qsvm_unbal,svm_linear_unbal,f1,20,0.2526906145108507,,0,,0.0079960019990005,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/trainfit/all_6000,insurance,medsiglip-v2,q8,qsvm_bal,svm_rbf_bal,f1,20,0.002913488252183144,,0,,0.06996501749125437,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/trainfit/absent_from_seed_files,insurance,medsiglip-v2,q8,qsvm_unbal,svm_linear_unbal,f1,20,0.2812107208097433,,0,,0.0079960019990005,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/trainfit/absent_from_seed_files,insurance,medsiglip-v2,q8,qsvm_bal,svm_rbf_bal,f1,20,0.0025648060209078395,,0,,0.6226886556721639,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/trainfit/all_6000,insurance,medsiglip-v2,q12,qsvm_unbal,svm_linear_unbal,f1,20,0.040954000102273666,,0,,0.16391804097951024,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/trainfit/all_6000,insurance,medsiglip-v2,q12,qsvm_unbal,svm_rbf_unbal,f1,20,0.004191374944150841,,0,,0.0559720139930035,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/trainfit/absent_from_seed_files,insurance,medsiglip-v2,q12,qsvm_unbal,svm_linear_unbal,f1,20,0.041534411481615005,,0,,0.1839080459770115,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/trainfit/all_6000,insurance,medsiglip-v2,q16,qsvm_unbal,svm_rbf_unbal,f1,20,0.006543738232531532,,0,,0.041979010494752625,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/trainfit/absent_from_seed_files,insurance,medsiglip-v2,q16,qsvm_unbal,svm_rbf_unbal,f1,20,0.00636680838304757,,0,,0.2008995502248876,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/paper/all_6000,insurance,rad-dino,q4,qsvm_unbal,svm_linear_unbal,f1,20,0.1297349391987688,,0,,0.0079960019990005,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/paper/all_6000,insurance,rad-dino,q4,qsvm_bal,svm_rbf_bal,f1,20,0.0023829246254349957,,0,,0.4147926036981509,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/paper/all_6000,insurance,rad-dino,q4,qsvm_bal,svm_linear_bal,f1,20,0.004683648439426269,,0,,0.08395802098950525,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/paper/absent_from_seed_files,insurance,rad-dino,q4,qsvm_unbal,svm_linear_unbal,f1,20,0.1559537168738852,,0,,0.0079960019990005,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/paper/all_6000,insurance,rad-dino,q8,qsvm_unbal,svm_linear_unbal,f1,20,0.26415025483378834,,0,,0.0079960019990005,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/paper/absent_from_seed_files,insurance,rad-dino,q8,qsvm_unbal,svm_linear_unbal,f1,20,0.2925048312619527,,0,,0.0079960019990005,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/paper/all_6000,insurance,rad-dino,q12,qsvm_unbal,svm_linear_unbal,f1,20,0.24603575935341246,,0,,0.0079960019990005,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/paper/all_6000,insurance,rad-dino,q12,qsvm_unbal,svm_rbf_unbal,f1,20,0.009464613737296198,,0,,0.015992003998001,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/paper/absent_from_seed_files,insurance,rad-dino,q12,qsvm_unbal,svm_linear_unbal,f1,20,0.2653584285998569,,0,,0.0079960019990005,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/paper/absent_from_seed_files,insurance,rad-dino,q12,qsvm_unbal,svm_rbf_unbal,f1,20,0.008350286893554961,,0,,0.12993503248375812,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/paper/all_6000,insurance,rad-dino,q16,qsvm_unbal,svm_linear_unbal,f1,20,0.24002286000836878,,0,,0.0079960019990005,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/paper/all_6000,insurance,rad-dino,q16,qsvm_unbal,svm_rbf_unbal,f1,20,0.02215623878051492,,0,,0.0079960019990005,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/paper/absent_from_seed_files,insurance,rad-dino,q16,qsvm_unbal,svm_linear_unbal,f1,20,0.2585247876940831,,0,,0.0079960019990005,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/paper/absent_from_seed_files,insurance,rad-dino,q16,qsvm_unbal,svm_rbf_unbal,f1,20,0.020105932585791936,,0,,0.0079960019990005,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/paper/all_6000,insurance,medsiglip-v2,q4,qsvm_unbal,svm_linear_unbal,f1,20,0.25173476042908915,,0,,0.0079960019990005,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/paper/all_6000,insurance,medsiglip-v2,q4,qsvm_bal,svm_rbf_bal,f1,20,0.00278254993883168,,0,,0.4147926036981509,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/paper/absent_from_seed_files,insurance,medsiglip-v2,q4,qsvm_unbal,svm_linear_unbal,f1,20,0.3011939714459068,,0,,0.0079960019990005,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/paper/all_6000,insurance,medsiglip-v2,q8,qsvm_unbal,svm_linear_unbal,f1,20,0.24880975878949713,,0,,0.0079960019990005,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/paper/all_6000,insurance,medsiglip-v2,q8,qsvm_bal,svm_rbf_bal,f1,20,0.003812586214209918,,0,,0.031984007996002,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/paper/absent_from_seed_files,insurance,medsiglip-v2,q8,qsvm_unbal,svm_linear_unbal,f1,20,0.27837011338465756,,0,,0.0079960019990005,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/paper/absent_from_seed_files,insurance,medsiglip-v2,q8,qsvm_bal,svm_rbf_bal,f1,20,0.003034732894692388,,0,,0.4877561219390305,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/paper/all_6000,insurance,medsiglip-v2,q12,qsvm_unbal,svm_linear_unbal,f1,20,0.04021708009708279,,0,,0.1839080459770115,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/paper/all_6000,insurance,medsiglip-v2,q12,qsvm_bal,svm_rbf_bal,f1,20,0.0026627575616019637,,0,,0.03498250874562719,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/paper/absent_from_seed_files,insurance,medsiglip-v2,q12,qsvm_unbal,svm_linear_unbal,f1,20,0.041418483272351196,,0,,0.19790104947526238,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/paper/absent_from_seed_files,insurance,medsiglip-v2,q12,qsvm_bal,svm_rbf_bal,f1,20,0.0029134394108856487,,0,,0.4877561219390305,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/paper/all_6000,insurance,medsiglip-v2,q16,qsvm_unbal,svm_rbf_unbal,f1,20,0.006859578902826613,,0,,0.0079960019990005,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/paper/absent_from_seed_files,insurance,medsiglip-v2,q16,qsvm_unbal,svm_rbf_unbal,f1,20,0.006313979917556609,,0,,0.12293853073463268,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/trainfit/all_6000,insurance,rad-dino,q4,qsvm_unbal,svm_linear_unbal,auc,20,0.04420726597205355,,0,,,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/trainfit/all_6000,insurance,rad-dino,q4,qsvm_bal,svm_rbf_bal,auc,20,0.004536456433323649,,0,,,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/trainfit/absent_from_seed_files,insurance,rad-dino,q4,qsvm_unbal,svm_linear_unbal,auc,20,0.05090421622587695,,0,,,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/trainfit/absent_from_seed_files,insurance,rad-dino,q4,qsvm_bal,svm_rbf_bal,auc,20,0.00369852133918378,,0,,,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/trainfit/all_6000,insurance,rad-dino,q8,qsvm_bal,svm_rbf_bal,auc,20,0.001998368955400315,,0,,,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/trainfit/absent_from_seed_files,insurance,rad-dino,q8,qsvm_bal,svm_rbf_bal,auc,20,0.0017071711766915743,,0,,,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/trainfit/all_6000,insurance,medsiglip-v2,q4,qsvm_unbal,svm_linear_unbal,auc,20,0.07247670498772109,,0,,,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/trainfit/all_6000,insurance,medsiglip-v2,q4,qsvm_bal,svm_rbf_bal,auc,20,0.0022874254502626814,,0,,,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/trainfit/absent_from_seed_files,insurance,medsiglip-v2,q4,qsvm_unbal,svm_linear_unbal,auc,20,0.07542519705143216,,0,,,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/trainfit/all_6000,insurance,medsiglip-v2,q8,qsvm_bal,svm_rbf_bal,auc,20,0.002272658593734289,,0,,,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/trainfit/absent_from_seed_files,insurance,medsiglip-v2,q8,qsvm_bal,svm_rbf_bal,auc,20,0.0024868282834914547,,0,,,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/paper/all_6000,insurance,rad-dino,q4,qsvm_unbal,svm_linear_unbal,auc,20,0.02942005019642833,,0,,,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/paper/all_6000,insurance,rad-dino,q4,qsvm_bal,svm_rbf_bal,auc,20,0.004656371119114539,,0,,,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/paper/absent_from_seed_files,insurance,rad-dino,q4,qsvm_unbal,svm_linear_unbal,auc,20,0.03549431094916602,,0,,,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/paper/absent_from_seed_files,insurance,rad-dino,q4,qsvm_bal,svm_rbf_bal,auc,20,0.003987875090729365,,0,,,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/paper/all_6000,insurance,rad-dino,q8,qsvm_bal,svm_rbf_bal,auc,20,0.002479247332714524,,0,,,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/paper/absent_from_seed_files,insurance,rad-dino,q8,qsvm_unbal,svm_linear_unbal,auc,20,0.012405281270174744,,0,,,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/paper/absent_from_seed_files,insurance,rad-dino,q8,qsvm_bal,svm_rbf_bal,auc,20,0.0020363957004307597,,0,,,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/paper/all_6000,insurance,medsiglip-v2,q4,qsvm_unbal,svm_linear_unbal,auc,20,0.06825049659277113,,0,,,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/paper/all_6000,insurance,medsiglip-v2,q4,qsvm_bal,svm_rbf_bal,auc,20,0.00298159575267688,,0,,,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/paper/absent_from_seed_files,insurance,medsiglip-v2,q4,qsvm_unbal,svm_linear_unbal,auc,20,0.06876018995721586,,0,,,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/paper/all_6000,insurance,medsiglip-v2,q8,qsvm_bal,svm_rbf_bal,auc,20,0.003561370133803793,,0,,,first reading
+2026-11_bands_pool/comparison.csv,20 pool draws/paper/absent_from_seed_files,insurance,medsiglip-v2,q8,qsvm_bal,svm_rbf_bal,auc,20,0.0037488556244916426,,0,,,first reading
+2026-11_pos_p2_covariant/gate_summary.csv,"one split, seed 20261115/u4",hf_sub,vjepa2-vitl,q12 N=933,quantum_covariant,classical_group_averaged_rbf (tuned),auc,1,0.0307155,,0,,,first reading
+2026-11_pos_p3_residual/gate_families.csv,"one split, seed 20261115/mo",Lung Opacity,medsiglip,q12 N=2000,bsp_r2,rbf_p12 (tuned),auc,1,0.0025600000000000067,,0,,,first reading
+2026-11_pos_p3_residual/gate_families.csv,"one split, seed 20261115/mo",Pleural Effusion,medsiglip,q12 N=2000,bsp_r3,rbf_p12 (tuned),auc,1,0.00168299999999999,,0,,,first reading
+2026-11_pos_p3_residual/gate_families.csv,"one split, seed 20261115/m",Lung Opacity,rad-dino,q12 N=2000,bsp_r2,rbf_p12 (tuned),auc,1,0.0033840000000000536,,0,,,first reading
+2026-11_pos_p4_bottleneck/gate_contrasts.csv,"5 training draws, one validation set",Lung Lesion,medsiglip,q10 N=320,q_conn,dkl_rbf (tuned),auc,5,0.01759280000000001,,0,,,first reading
+2026-11_pos_p4_bottleneck/gate_contrasts.csv,"5 training draws, one validation set",Lung Opacity,medsiglip,q10 N=320,q_conn,dkl_rbf (tuned),auc,5,0.028124000000000038,,0,,,first reading
+2026-11_pos_p4_bottleneck/gate_contrasts.csv,"5 training draws, one validation set",Pneumothorax,medsiglip,q10 N=320,q_conn,dkl_rbf (tuned),auc,5,0.009874399999999995,,0,,,first reading

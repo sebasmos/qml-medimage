@@ -1,0 +1,174 @@
+source_file,reading_kind,repeat_readings,cells,same_sign_as_first,first_ahead_after_holm,ahead_after_holm,first_behind_after_holm,behind_after_holm,opposite_settled_status
+2026-11_scale_v3_seeds10to19/paired_tests_s10to19.csv,other seeds or splits,924,924,765,0,0,0,0,0
+2026-11_scale_v3_seeds10to19/paired_tests_s0to19.csv,pooled seeds (overlaps a reading already counted),924,924,842,0,6,0,248,0
+2026-11_scale_v3_widegrid/paired_tests_wide.csv,stored grids computed again,264,132,227,0,0,0,0,0
+2026-11_scale_v3_widegrid/paired_tests_wide.csv,"wider or other tuning grid, or refit, of the same units",802,132,552,0,0,0,0,0
+2026-11_scale_v3_widegrid/paired_tests_wide.csv,sensitivity added after the results were seen,396,132,271,0,0,0,0,0
+2026-11_scale_v3_cpu_check/paired_tests_haswell_A.csv,other hardware,792,792,790,0,0,0,0,0
+2026-11_scale_v3_cpu_check/paired_tests_haswell_B.csv,other hardware,792,792,671,0,0,0,0,0
+2026-11_scale_v3_cpu_check/paired_tests_haswell_C.csv,other hardware,924,924,840,0,6,0,249,0
+2026-11_scale_v3_cpu_check/paired_tests_cooperlake_A.csv,other hardware,924,924,915,0,0,0,0,0
+2026-11_scale_v3_cpu_check/paired_tests_cooperlake_B.csv,other hardware,924,924,767,0,0,0,0,0
+2026-11_scale_v3_cpu_check/paired_tests_cooperlake_C.csv,other hardware,924,924,842,0,7,0,249,0
+2026-11_scale_v3_cpu_check/paired_tests_skylakex_A.csv,other hardware,924,924,919,0,0,0,0,0
+2026-11_scale_v3_cpu_check/paired_tests_skylakex_B.csv,other hardware,924,924,765,0,0,0,0,0
+2026-11_scale_v3_cpu_check/paired_tests_skylakex_C.csv,other hardware,924,924,843,0,8,0,248,0
+2026-11_two_repetition_finding_labels/cells.csv,other candidate set of the best classical model,150,120,94,0,0,0,0,0
+2026-11_two_repetition_finding_labels/cells.csv,"wider or other tuning grid, or refit, of the same units",208,208,174,0,0,0,0,0
+2026-11_two_repetition_finding_labels/holdout_cells.csv,other seeds or splits,960,960,733,0,0,0,0,0
+2026-11_two_repetition_finding_labels/holdout_cells.csv,other candidate set of the best classical model,160,120,82,0,0,0,1,0
+2026-11_two_repetition_finding_labels/holdout_cells.csv,"wider or other tuning grid, or refit, of the same units",208,208,147,0,0,0,0,0
+2026-11_two_repetition_finding_labels/pooled20_cells.csv,pooled seeds (overlaps a reading already counted),960,960,847,0,11,0,313,0
+2026-11_two_repetition_finding_labels/pooled20_cells.csv,other candidate set of the best classical model,164,120,99,0,0,0,11,0
+2026-11_two_repetition_finding_labels/pooled20_cells.csv,"wider or other tuning grid, or refit, of the same units",220,220,178,0,0,0,68,0
+2026-11_bands_two_repetition_widegrid/stored_families_cells.csv,other candidate set of the best classical model,504,120,326,0,0,64,313,0
+2026-11_bands_two_repetition_widegrid/stored_families_cells.csv,first seed set of the run,240,240,237,0,0,23,20,0
+2026-11_bands_two_repetition_widegrid/stored_families_cells.csv,other seeds or splits,480,480,322,0,0,42,0,0
+2026-11_bands_two_repetition_widegrid/stored_families_cells.csv,pooled seeds (overlaps a reading already counted),480,480,401,0,2,42,95,0
+2026-11_bands_two_repetition_widegrid/cells.csv,"wider or other tuning grid, or refit, of the same units",816,240,527,0,0,45,133,0
+2026-11_favourable_regime_svm_converged/contrasts.csv,first seed set of the run,12,12,12,12,12,0,0,0
+2026-11_favourable_regime_svm_converged/contrasts.csv,other seeds or splits,12,12,12,12,12,0,0,0
+2026-11_favourable_regime_svm_converged/contrasts.csv,pooled seeds (overlaps a reading already counted),6,6,6,6,6,0,0,0
+2026-11_favourable_regime_svm_converged/contrasts.csv,reference or restated rows of an earlier run,30,6,30,30,30,0,0,0
+2026-11_favourable_regime_svm_converged/combined_contrasts.csv,larger candidate set of the best classical model,4,2,4,4,4,0,0,0
+2026-11_echo_new_splits/tasks_by_split.csv,other seeds or splits,160,16,100,0,0,0,0,0
+2026-11_tier3_labels_v2/labels_comparison.csv,other seeds or splits,30,30,24,0,0,0,0,0
+2026-11_method_hybrid_kernels_pqk/confirmatory_tests.csv,pooled seeds (overlaps a reading already counted),12,12,10,1,1,0,3,0
+2026-11_method_hybrid_kernels_pqk/samerule_stage1.csv,pooled seeds (overlaps a reading already counted),28,28,20,0,0,0,1,0
+2026-11_method_hybrid_kernels_pqk/xgb_contrasts.csv,"wider or other tuning grid, or refit, of the same units",20,20,20,13,13,3,4,0
+2026-11_method_hybrid_kernels_pqk/c12_contrasts.csv,stored grids computed again,82,82,82,2,2,0,0,0
+2026-11_method_hybrid_kernels_pqk/h2_contrasts.csv,reference or restated rows of an earlier run,22,22,22,0,0,5,7,0
+2026-11_method_hybrid_kernels_pqk/e1_contrasts.csv,"wider or other tuning grid, or refit, of the same units",4,4,4,0,0,0,0,0
+2026-11_method_hybrid_kernels_pqk/e1_contrasts.csv,stored grids computed again,3,3,3,0,0,0,0,0
+2026-11_method_hybrid_kernels_pqk/l56_cells.csv,first seed set of the run,18,18,15,0,0,0,0,0
+2026-11_method_hybrid_kernels_pqk/l57b_cells.csv,"wider or other tuning grid, or refit, of the same units",12,12,3,0,0,0,0,0
+2026-11_method_hybrid_kernels_pqk/o08_cells.csv,first seed set of the run,2,2,1,0,0,0,0,0
+2026-11_method_hybrid_kernels_pqk/o08b_cells.csv,first seed set of the run,4,4,2,0,0,0,0,0
+2026-11_method_hybrid_kernels_pqk/w27_contrasts.csv,"wider or other tuning grid, or refit, of the same units",12,12,8,0,0,0,0,0
+2026-11_method_hybrid_kernels_pqk/x03_cells.csv,other seeds or splits,28,28,19,0,0,0,0,0
+2026-11_method_hybrid_kernels_pqk/m22b_cells.csv,first seed set of the run,48,48,37,0,0,0,0,0
+2026-11_method_hybrid_kernels_pqk/m22b_cells.csv,sensitivity added after the results were seen,12,12,11,0,0,0,0,0
+2026-11_method_hybrid_kernels_pqk/d20_cells.csv,"wider or other tuning grid, or refit, of the same units",144,72,107,0,0,0,0,0
+2026-11_method_hybrid_kernels_pqk/c13_intervals.csv,stored grids computed again,24,24,24,0,0,0,0,0
+2026-11_method_hybrid_kernels_pqk/d20b_noise.csv,stored grids computed again,4,4,4,0,0,0,0,0
+2026-11_method_larger_n/S5/gaps_large.csv,first seed set of the run,3,3,3,0,0,0,0,0
+2026-11_method_larger_n/S6c_shuffled_tuning/gaps_s6c.csv,sensitivity added after the results were seen,48,48,33,0,0,0,0,0
+2026-11_method_larger_n/S7/A_richer_input_wide.csv,sensitivity added after the results were seen,8,8,8,0,0,0,0,0
+2026-11_method_larger_n/S7/C_echo.csv,first seed set of the run,64,64,42,0,0,0,0,0
+2026-11_method_larger_n/S7/B_covertype.csv,first seed set of the run,4,4,2,0,0,0,0,0
+2026-11_method_larger_n/S7/B_covertype_wide.csv,sensitivity added after the results were seen,2,2,1,0,0,0,0,0
+2026-11_method_larger_n/S7/B_covertype_wide2.csv,sensitivity added after the results were seen,1,1,1,0,0,0,0,0
+2026-11_round8_followups/F4/B_echo_F4.csv,"wider or other tuning grid, or refit, of the same units",64,64,49,0,0,0,0,0
+2026-11_round8_followups/F4b_partition_bandwidth/B_echo_p1g1.csv,sensitivity added after the results were seen,10,10,5,0,0,0,0,0
+2026-11_round8_followups/F4b_partition_bandwidth/B_echo_p2g0.csv,sensitivity added after the results were seen,64,64,41,0,0,0,0,0
+2026-11_round8_followups/F4b_partition_bandwidth/B_echo_p2g1.csv,sensitivity added after the results were seen,9,9,5,0,0,0,0,0
+2026-11_balanced_qsvm/comparison_scaling.csv,"wider or other tuning grid, or refit, of the same units",132,132,124,0,0,0,0,0
+2026-11_method_encoding_range/comparison.csv,"wider or other tuning grid, or refit, of the same units",12,12,12,0,0,0,0,0
+2026-11_method_interpretability/contrasts.csv,"wider or other tuning grid, or refit, of the same units",24,24,24,0,0,0,0,0
+2026-11_method_reopen_dead_ends/comparison.csv,"wider or other tuning grid, or refit, of the same units",24,24,24,0,0,0,0,0
+2026-11_method_encoding_range/comparison.csv,first seed set of the run,120,120,119,1,0,71,71,0
+2026-11_finite_shot/contrasts.csv,"wider or other tuning grid, or refit, of the same units",8,8,8,0,0,0,0,0
+2026-11_bands_holm/refit_rerun_v2/comparison.csv,"wider or other tuning grid, or refit, of the same units",726,726,726,43,43,43,43,0
+2026-11_bands_holm/refit_best_classical/comparison.csv,"wider or other tuning grid, or refit, of the same units",72,72,72,0,0,38,38,0
+2026-11_bands_holdout/rerun_v2_holdout/comparison.csv,other seeds or splits,726,726,589,43,44,43,57,0
+2026-11_bands_holdout/cells.csv,other seeds or splits,72,72,69,0,0,38,43,0
+2026-11_bands_holdout/pooled20_cells.csv,pooled seeds (overlaps a reading already counted),303,303,265,0,24,38,53,0
+2026-11_bands_auc/cells.csv,first seed set of the run,8,8,8,0,0,1,0,0
+2026-11_bands_auc/cells.csv,other seeds or splits,300,300,206,0,0,23,22,0
+2026-11_bands_auc/cells.csv,pooled seeds (overlaps a reading already counted),333,333,283,0,7,23,44,0
+2026-11_bands_holm/clean_export_2026-11-14/clean_tables/2026-11_bands_holm/refit_rerun_v2/comparison.csv,"wider or other tuning grid, or refit, of the same units",726,726,724,43,43,43,43,0
+2026-11_bands_holm/clean_export_2026-11-14/clean_tables/2026-11_bands_holm/refit_best_classical/comparison.csv,"wider or other tuning grid, or refit, of the same units",72,72,72,0,0,38,38,0
+2026-11_bands_holm/clean_export_2026-11-14/clean_tables/2026-11_bands_holdout/rerun_v2_holdout/comparison.csv,"wider or other tuning grid, or refit, of the same units",726,726,588,43,44,43,57,0
+2026-11_bands_holm/clean_export_2026-11-14/clean_tables/2026-11_bands_holdout/cells.csv,"wider or other tuning grid, or refit, of the same units",72,72,69,0,0,38,42,0
+2026-11_bands_holm/clean_export_2026-11-14/clean_tables/2026-11_bands_holdout/pooled20_cells.csv,pooled seeds (overlaps a reading already counted),303,303,266,0,24,38,54,0
+2026-11_bands_holm/clean_export_2026-11-14/clean_tables/2026-11_bands_auc/cells.csv,"wider or other tuning grid, or refit, of the same units",600,300,507,0,0,46,44,0
+2026-11_bands_holm/clean_export_2026-11-14/clean_tables/2026-11_bands_auc/cells.csv,pooled seeds (overlaps a reading already counted),333,333,281,0,7,23,45,0
+2026-11_bands_tuned_quantum/cells.csv,other candidate set of the best classical model,172,132,117,0,0,0,1,0
+2026-11_bands_tuned_quantum/cells.csv,sensitivity selection of the same fits,126,126,105,0,0,0,0,0
+2026-11_bands_tuned_quantum/cells.csv,"wider or other tuning grid, or refit, of the same units",156,156,153,0,0,17,0,0
+2026-11_bands_tuned_quantum/holdout_cells.csv,other seeds or splits,792,792,580,0,0,17,0,0
+2026-11_bands_tuned_quantum/holdout_cells.csv,other candidate set of the best classical model,184,132,113,0,0,0,10,0
+2026-11_bands_tuned_quantum/holdout_cells.csv,sensitivity selection of the same fits,128,128,60,0,0,0,0,0
+2026-11_bands_tuned_quantum/pooled20_cells.csv,pooled seeds (overlaps a reading already counted),792,792,691,0,0,17,307,0
+2026-11_bands_tuned_quantum/pooled20_cells.csv,other candidate set of the best classical model,188,132,127,0,0,0,34,0
+2026-11_bands_tuned_quantum/pooled20_cells.csv,sensitivity selection of the same fits,128,128,93,0,0,0,0,0
+2026-11_bands_tuned_quantum_widegrid/cells.csv,"wider or other tuning grid, or refit, of the same units",1168,528,837,0,0,0,0,0
+2026-11_bands_tuned_quantum_widegrid/cells.csv,stored grids computed again,264,132,189,0,0,0,0,0
+2026-11_bands_tuned_quantum_widegrid/cells.csv,pooled seeds (overlaps a reading already counted),788,528,607,0,0,0,102,0
+2026-11_bands_tuned_quantum_widegrid/bands_cells.csv,"wider or other tuning grid, or refit, of the same units",792,660,725,0,0,1,0,0
+2026-11_bands_tuned_quantum_widegrid/bands_cells.csv,other seeds or splits,924,924,621,0,0,1,0,0
+2026-11_bands_tuned_quantum_widegrid/bands_cells.csv,pooled seeds (overlaps a reading already counted),1056,1056,883,0,64,1,41,0
+2026-11_bands_two_repetition/cells.csv,other candidate set of the best classical model,76,60,50,0,0,11,41,0
+2026-11_bands_two_repetition/cells.csv,sensitivity selection of the same fits,60,60,38,0,0,0,9,0
+2026-11_bands_two_repetition/cells.csv,"wider or other tuning grid, or refit, of the same units",55,55,55,0,0,6,15,0
+2026-11_bands_two_repetition/cells.csv,reference or restated rows of an earlier run,30,30,30,0,0,0,0,0
+2026-11_bands_two_repetition/holdout_cells.csv,other seeds or splits,296,296,206,0,0,29,12,0
+2026-11_bands_two_repetition/holdout_cells.csv,other candidate set of the best classical model,88,60,60,0,0,12,42,0
+2026-11_bands_two_repetition/holdout_cells.csv,sensitivity selection of the same fits,60,60,22,0,0,0,10,0
+2026-11_bands_two_repetition/holdout_cells.csv,reference or restated rows of an earlier run,30,30,12,0,0,0,0,0
+2026-11_bands_two_repetition/pooled20_cells.csv,pooled seeds (overlaps a reading already counted),299,299,256,0,1,31,74,0
+2026-11_bands_two_repetition/pooled20_cells.csv,other candidate set of the best classical model,88,60,57,0,0,12,74,0
+2026-11_bands_two_repetition/pooled20_cells.csv,sensitivity selection of the same fits,60,60,33,0,0,0,25,0
+2026-11_bands_two_repetition/pooled20_cells.csv,reference or restated rows of an earlier run,30,30,24,0,0,0,0,0
+2026-11_favourable_regime/cells.csv,first seed set of the run,912,896,817,0,8,0,4,0
+2026-11_favourable_regime/cells.csv,other seeds or splits,9520,8640,8738,0,0,0,4,0
+2026-11_favourable_regime/cells.csv,pooled seeds (overlaps a reading already counted),2400,2160,2280,0,1221,0,166,0
+2026-11_favourable_regime_widegrid/cells.csv,"wider or other tuning grid, or refit, of the same units",886,150,813,0,69,0,0,0
+2026-11_favourable_regime_widegrid/cells.csv,pooled seeds (overlaps a reading already counted),642,150,609,0,468,0,5,0
+2026-11_favourable_regime_widegrid/cells.csv,stored grids computed again,281,145,272,0,0,0,0,0
+2026-11_favourable_regime_widegrid/map_level.csv,"wider or other tuning grid, or refit, of the same units",573,90,544,381,388,0,8,0
+2026-11_favourable_regime_widegrid/map_level.csv,stored grids computed again,180,90,168,124,140,0,3,0
+2026-11_favourable_regime_widegrid2/map_level.csv,"wider or other tuning grid, or refit, of the same units",42,24,42,42,42,0,0,0
+2026-11_favourable_regime_widegrid2/map_level.csv,pooled seeds (overlaps a reading already counted),34,6,34,34,34,0,0,0
+2026-11_favourable_regime_widegrid2/map_level.csv,stored grids computed again,216,24,216,216,216,0,0,0
+2026-11_favourable_regime_comparators/by_q.csv,sensitivity added after the results were seen,10,10,10,0,9,0,0,0
+2026-11_favourable_regime_comparators/contrasts.csv,other seeds or splits,20,18,20,15,13,0,2,0
+2026-11_favourable_regime_comparators/contrasts.csv,pooled seeds (overlaps a reading already counted),18,18,18,14,14,0,0,0
+2026-11_favourable_regime_comparators/contrasts.csv,larger candidate set of the best classical model,4,2,4,4,4,0,0,0
+2026-11_favourable_regime_comparators/contrasts.csv,first seed set of the run,2,2,2,1,0,0,0,0
+2026-11_favourable_regime_comparators/descriptive_contrasts.csv,sensitivity added after the results were seen,10,4,10,8,9,0,0,0
+2026-11_favourable_regime_comparators_mlp/contrasts.csv,"wider or other tuning grid, or refit, of the same units",24,4,24,24,24,0,0,0
+2026-11_favourable_regime_comparators_mlp/contrasts.csv,pooled seeds (overlaps a reading already counted),16,4,16,16,16,0,0,0
+2026-11_favourable_regime_comparators_mlp/contrasts.csv,stored grids computed again,7,4,7,7,7,0,0,0
+2026-11_favourable_regime_fresh_patients/by_q.csv,other seeds or splits,10,10,10,0,0,0,0,0
+2026-11_favourable_regime_comparators_mlp_stage4_subset/lead.csv,larger candidate set of the best classical model,2,2,2,2,0,0,0,0
+2026-11_favourable_regime_svm_converged/by_q.csv,"wider or other tuning grid, or refit, of the same units",20,20,20,0,19,0,0,0
+2026-11_favourable_regime_svm_converged/by_q.csv,larger candidate set of the best classical model,10,10,10,0,9,0,0,0
+2026-11_favourable_regime_svm_converged/combined_by_q.csv,larger candidate set of the best classical model,10,10,10,0,9,0,0,0
+2026-11_favourable_regime_svm_converged/combined_history.csv,sensitivity added after the results were seen,6,2,6,6,0,0,0,0
+2026-11_trained_circuit_t07c/t07c_cells.csv,first seed set of the run,12,12,7,0,0,0,0,0
+2026-11_trained_circuit_t07d/t07d_A_cells.csv,"wider or other tuning grid, or refit, of the same units",32,32,25,0,0,0,0,0
+2026-11_trained_circuit_t07d/t07d_B_cells.csv,"wider or other tuning grid, or refit, of the same units",16,16,10,0,0,0,0,0
+2026-11_issues_55_56_57_exact/i55_contrasts.csv,first seed set of the run,48,48,48,0,0,1,1,0
+2026-11_issues_55_56_57_exact/i55_contrasts.csv,stored grids computed again,16,16,16,0,0,0,0,0
+2026-11_issues_55_56_57_exact/i55_contrasts.csv,sensitivity added after the results were seen,32,32,32,0,0,0,0,0
+2026-11_issues_55_56_57_exact/i56_contrasts.csv,stored grids computed again,31,22,31,0,0,4,4,0
+2026-11_issues_55_56_57_exact/i57_contrasts.csv,stored grids computed again,10,10,10,0,0,1,1,0
+2026-11_pos_p6_noise_model/sensitivity_widegrid/contrasts.csv,"wider or other tuning grid, or refit, of the same units",144,144,143,0,0,0,0,0
+2026-11_bands_two_repetition_edges/cells.csv,"wider or other tuning grid, or refit, of the same units",1200,120,655,0,0,0,147,0
+2026-11_bands_two_repetition_edges/cells.csv,pooled seeds (overlaps a reading already counted),660,120,364,0,0,0,173,0
+2026-11_two_repetition_finding_labels_widegrid/train_only_cells.csv,other candidate set of the best classical model,224,180,141,0,0,0,2,0
+2026-11_two_repetition_finding_labels_widegrid/train_only_cells.csv,sensitivity selection of the same fits,356,356,323,0,0,0,0,0
+2026-11_two_repetition_finding_labels_widegrid/train_only_holdout_cells.csv,other seeds or splits,720,720,600,0,0,0,0,0
+2026-11_two_repetition_finding_labels_widegrid/train_only_holdout_cells.csv,other candidate set of the best classical model,236,180,113,0,0,0,0,0
+2026-11_two_repetition_finding_labels_widegrid/train_only_holdout_cells.csv,sensitivity selection of the same fits,346,346,250,0,0,0,0,0
+2026-11_two_repetition_finding_labels_widegrid/train_only_pooled20_cells.csv,pooled seeds (overlaps a reading already counted),720,720,661,0,0,0,357,0
+2026-11_two_repetition_finding_labels_widegrid/train_only_pooled20_cells.csv,other candidate set of the best classical model,248,180,145,0,0,0,29,0
+2026-11_two_repetition_finding_labels_widegrid/train_only_pooled20_cells.csv,sensitivity selection of the same fits,358,358,300,0,0,0,126,0
+2026-11_two_repetition_finding_labels_widegrid/transductive_cells.csv,"wider or other tuning grid, or refit, of the same units",480,480,448,0,0,0,0,0
+2026-11_two_repetition_finding_labels_widegrid/transductive_cells.csv,other candidate set of the best classical model,224,180,136,0,0,0,1,0
+2026-11_two_repetition_finding_labels_widegrid/transductive_cells.csv,stored grids computed again,238,238,236,0,0,0,0,0
+2026-11_two_repetition_finding_labels_widegrid/transductive_cells.csv,sensitivity selection of the same fits,120,120,98,0,0,0,0,0
+2026-11_two_repetition_finding_labels_widegrid/transductive_holdout_cells.csv,"wider or other tuning grid, or refit, of the same units",480,480,380,0,0,0,0,0
+2026-11_two_repetition_finding_labels_widegrid/transductive_holdout_cells.csv,other seeds or splits,240,240,200,0,0,0,0,0
+2026-11_two_repetition_finding_labels_widegrid/transductive_holdout_cells.csv,other candidate set of the best classical model,236,180,124,0,0,0,0,0
+2026-11_two_repetition_finding_labels_widegrid/transductive_holdout_cells.csv,stored grids computed again,230,230,169,0,0,0,0,0
+2026-11_two_repetition_finding_labels_widegrid/transductive_holdout_cells.csv,sensitivity selection of the same fits,120,120,87,0,0,0,0,0
+2026-11_two_repetition_finding_labels_widegrid/transductive_pooled20_cells.csv,pooled seeds (overlaps a reading already counted),720,720,640,0,0,0,355,0
+2026-11_two_repetition_finding_labels_widegrid/transductive_pooled20_cells.csv,other candidate set of the best classical model,248,180,144,0,0,0,28,0
+2026-11_two_repetition_finding_labels_widegrid/transductive_pooled20_cells.csv,stored grids computed again,240,240,207,0,0,0,72,0
+2026-11_two_repetition_finding_labels_widegrid/transductive_pooled20_cells.csv,sensitivity selection of the same fits,120,120,97,0,0,0,54,0
+2026-11_favourable_regime_large_q/series.csv,other seeds or splits,16,16,16,16,16,0,0,0
+2026-11_favourable_regime_large_q/series.csv,pooled seeds (overlaps a reading already counted),16,16,16,16,16,0,0,0
+2026-11_favourable_regime_large_q/stage4_screen.csv,larger candidate set of the best classical model,10,10,10,8,0,0,0,0
+2026-11_candidate_leads_new_data/qrp_cells.csv,other seeds or splits,18,18,15,6,9,0,0,0

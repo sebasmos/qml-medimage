@@ -1,0 +1,29 @@
+{
+ "written": "2026-11-21 05:28:26",
+ "note": "checksums of the tables of seeds 0 to 9 and of the grids fixed by the edge rule; holdout, pooled20 and compare refuse to run if a file differs",
+ "files": {
+  "train_only_all_results.csv": "d434685a4f996f000fb3a7c03fc4d860",
+  "train_only_cells.csv": "8345348dde028927ba8c740fbe1aab90",
+  "train_only_label_encoder_level.csv": "7e507f21b8a43200ef9311163d7f1727",
+  "train_only_label_level.csv": "b2dc727cde8606b74fda633bd2b059f7",
+  "train_only_label_level_shared.csv": "1a316ad41ec4cd7b992ff7fa1815b54a",
+  "train_only_overall_level.csv": "27348bcb25ba5737014a92b367ec9fe5",
+  "train_only_q_level.csv": "46f374e23b73f148a4c2d7492084d926",
+  "train_only_counts.csv": "9ac274feeb4c27d7e0f4d8831beb4be4",
+  "train_only_tuning_summary.csv": "1b0b13f6a137982c0c45b3cf1ae9bbf9",
+  "train_only_fold_check.csv": "ffa09820ddcd52c1bee5c5331448bd6c",
+  "transductive_all_results.csv": "8930cac5f29479e1c6d0d9b236372ec8",
+  "transductive_cells.csv": "e166cb51fe69f8c2c480fcd919b5025a",
+  "transductive_label_encoder_level.csv": "e5f052395781552eb2e351db7af9e418",
+  "transductive_label_level.csv": "b39f06ded6bddd13406985f4b2ddb87e",
+  "transductive_label_level_shared.csv": "37aa039612e8c5eed060f5608abad1cd",
+  "transductive_overall_level.csv": "6e00d5a075fc4cef8cbced405dba1471",
+  "transductive_q_level.csv": "fba42377e528ba77f749a6160641240f",
+  "transductive_counts.csv": "4936f43ff429c5d139848ce1a3e9ef56",
+  "transductive_tuning_summary.csv": "c5eee92ca6db79fdbc5f1d2b5c4c8f24",
+  "transductive_fold_check.csv": "ffa09820ddcd52c1bee5c5331448bd6c",
+  "repro_check.csv": "ba1c4e7c6deee0430d0f72dc943408ce",
+  "grids.json": "1082ce290f4b3ffad916acec7da72ede",
+  "edge_stages.csv": "1771252baa97706f267eb4456083c0df"
+ }
+}

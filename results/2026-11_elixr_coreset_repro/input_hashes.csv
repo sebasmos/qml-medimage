@@ -1,0 +1,9 @@
+input_key,basename,bytes,md5,source_note
+elixr_c_saved_model_pb,saved_model.pb,9172513,f10ac26ad10645b585d6a792a8966a4a,google/cxr-foundation@e5af8ea44a17bad5504f7e485388d6b05786860f
+elixr_c_variables_index,variables.index,28823,1c155ba7c1504f96b7fd1f8f7011ae0b,google/cxr-foundation@e5af8ea44a17bad5504f7e485388d6b05786860f
+ref_clip_biomed_s0_type9,data_type9_n2371.parquet,1284986766,a97200c6afaf48d2e73b694704c02add,MITCriticalData/qml-mimic-cxr-embeddings@106e53ce3d31093ad26930f8ec352c355d69d33f
+ref_clip_biomed_s0_type11,data_type11_n2371.parquet,1284976638,931b607a62fae02daaa0460f00d60407,MITCriticalData/qml-mimic-cxr-embeddings@106e53ce3d31093ad26930f8ec352c355d69d33f
+coreset_orig_meta_csv,orig_meta.csv,3309647,ffc2e10fe84ee8688d8ee87b568adda8,work/s5_scale/orig_meta.csv (bit-identical to coreset-selection-inputs/sibjid_gender_insurance_has_pathology.csv)
+pool_rad_dino_npz,pool_rad-dino.npz,139478010,0f1720beedcf58d149b3850c66f9974b,"canonical 42,837-patient pool index and insurance labels"
+labels_npz,labels.npz,1714700,50ef89779690329f65dca00125b5390e,canonical study-level CheXpert has_pathology labels
+mimic_cxr_metadata_csv_gz,mimic-cxr-2.0.0-metadata.csv.gz,16546905,b96e3a1cef177f80b8d89fe9966e9247,MIMIC-CXR-JPG 2.0.0 metadata

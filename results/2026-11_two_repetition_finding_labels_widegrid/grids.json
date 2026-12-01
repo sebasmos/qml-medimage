@@ -1,0 +1,72 @@
+{
+ "quantum": {
+  "C": [
+   0.01,
+   0.1,
+   1.0,
+   10.0,
+   100.0,
+   1000.0,
+   10000.0
+  ],
+  "bw": [
+   "0.0078125",
+   "0.015625",
+   "0.03125",
+   "0.0625",
+   "0.125",
+   "0.25",
+   "0.5",
+   "1.0",
+   "2.0"
+  ],
+  "steps": 0,
+  "further_values_used": {
+   "C high": 0,
+   "C low": 0,
+   "bw low": 0,
+   "bw high": 0
+  },
+  "pending_rounds": [],
+  "open_after_third_value": []
+ },
+ "rbf": {
+  "C": [
+   0.01,
+   0.1,
+   1.0,
+   10.0,
+   100.0,
+   1000.0,
+   10000.0
+  ],
+  "bw": [
+   "scale",
+   "1e-05",
+   "0.0001",
+   "0.001",
+   "0.01",
+   "0.1",
+   "1",
+   "10"
+  ],
+  "steps": 1,
+  "further_values_used": {
+   "C high": 0,
+   "C low": 0,
+   "bw low": 0,
+   "bw high": 1
+  },
+  "pending_rounds": [],
+  "open_after_third_value": []
+ },
+ "labels": [
+  "Atelectasis",
+  "Cardiomegaly",
+  "Lung Opacity",
+  "No Finding",
+  "Pleural Effusion",
+  "Support Devices"
+ ],
+ "written": "2026-11-21 05:18:01"
+}

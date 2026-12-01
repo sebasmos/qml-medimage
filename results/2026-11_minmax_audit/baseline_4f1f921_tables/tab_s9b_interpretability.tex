@@ -1,0 +1,27 @@
+% data: data/s9b_disagree.csv <- results/2026-11_method_interpretability/S9b/disagree_cells.csv (commit 140ae55a3f, md5 e1da175022d9b18c68a37acd3ab92db3)
+% data: data/s9b_null.csv <- results/2026-11_method_interpretability/S9b/null_cells.csv (commit 140ae55a3f, md5 4d3c75e37419fa07cce6243e9f4c72d6)
+% data: data/s9b_partial_readings.csv <- results/2026-11_method_interpretability/S9b/partial_readings_cells.csv (commit 140ae55a3f, md5 41ee2354a885e789ed2c0f294f9d485f)
+% data: data/s9b_rotation.csv <- results/2026-11_method_interpretability/S9b/rotation_cells.csv (commit 140ae55a3f, md5 e23b34bf4d1078d6ddb1dbd52f5bf826)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{Checks of the interpretability outcomes: random rotation of the reduced features, a label-permutation null, partial correlations with age, and a stricter test of the disagreement set; number of cells in which each check holds, per encoder.}
+\label{tab:s9b_interpretability}
+\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{lcc}
+\toprule
+\textbf{Analysis} & \textbf{RAD-DINO} & \textbf{MedSigLIP} \\
+\midrule
+Rotation: the concentration of importance on the first components is an effect of the PCA order & \tcell{0 of 6} & \tcell{0 of 6} \\
+Permutation null: the correlation of the decision function with age exceeds the null & \wcell{6 of 6} & \wcell{6 of 6} \\
+Permutation null: the age correlation of the most important component exceeds the null & \tcell{0 of 6} & \lcell{2 of 6} \\
+Permutation null: the agreement of quantum and RBF importances exceeds the null & \lcell{1 of 6} & \tcell{0 of 6} \\
+Permutation null: the largest importance exceeds the null & \wcell{6 of 6} & \lcell{1 of 6} \\
+The age link of the most important component survives control for view and portable & \wcell{6 of 6} & \wcell{6 of 6} \\
+The age link of the decision function survives the same control & \wcell{6 of 6} & \wcell{6 of 6} \\
+The most important component is carried by the view (partial correlation given age) & \wcell{6 of 6} & \wcell{6 of 6} \\
+Age has the largest partial $R^2$ of the decision score, at least \pcn{0.10}{10} & \wcell{6 of 6} & \wcell{6 of 6} \\
+Stricter test: the rows on which the quantum and RBF models disagree differ in age & \tcell{0 of 6} & \lcell{1 of 6} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Green: holds in every cell; no shading: in none; red: in some. Proportions in percent; differences in percentage points.}
+\end{table}

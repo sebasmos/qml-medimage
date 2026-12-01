@@ -1,0 +1,31 @@
+% data: data/cmp_contrasts.csv <- results/2026-11_minmax_audit/paper_data_to/cmp_contrasts.csv (commit c4dcda9585, md5 5509c954472c4579588a6bb1ca5ccf8f)
+% data: data/cmp_decision.json <- results/2026-11_favourable_regime_comparators/decision.json (commit f71c2b0db6, md5 116462a92a6fa4c1c5efe181be75abfa)
+% data: data/fv_map_level.csv <- results/2026-11_minmax_audit/paper_data_to/fv_map_level.csv (commit c4dcda9585, md5 2d2e24beb40ee35496020c05d9d386df)
+% data: data/mlp_contrasts.csv <- results/2026-11_minmax_audit/paper_data_to/mlp_contrasts.csv (commit c4dcda9585, md5 1d7264e4eb8738a1603ab7ec1ab599e7)
+% data: data/mlp_decision.json <- results/2026-11_minmax_audit/paper_data_to/mlp_decision.json (commit c4dcda9585, md5 603bf4b6828884c861caafd78ac19647)
+% data: data/wg2_decision.json <- results/2026-11_favourable_regime_widegrid2/decision.json (commit 95731fabbe, md5 ac6981726c30ff60f1d1d096d59a32dc)
+% data: data/wg2_map_level.csv <- results/2026-11_minmax_audit/paper_data_to/wg2_map_level.csv (commit c4dcda9585, md5 0e6a115f09133feeebfe1d54d58561de)
+% data: data/wg2_stage_table.csv <- results/2026-11_minmax_audit/paper_data_to/wg2_stage_table.csv (commit c4dcda9585, md5 f45b1f1f5a316dd79cd9824af272c67c)
+% data: data/wg_decision.json <- results/2026-11_favourable_regime_widegrid/decision.json (commit 4928f39d3f, md5 b95f8899a79b0695b868c8086daa0637)
+% data: data/wg_map_level.csv <- results/2026-11_minmax_audit/paper_data_to/wg_map_level.csv (commit c4dcda9585, md5 146d23c2115a388f54555c8214313c8e)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{Engineered labels (not a clinical task): lead of the two-repetition map over the best classical model at each stage. \rev{Wider SVM grids leave it unchanged; the two comparator controls of the last two rows narrow it.}}
+\label{tab:lead_stages}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{>{\raggedright\arraybackslash}p{0.155\linewidth}>{\raggedright\arraybackslash}p{0.285\linewidth}rrrrrrcc}
+\toprule
+ & & \multicolumn{3}{c}{\textbf{MedSigLIP, seeds}} & \multicolumn{3}{c}{\textbf{RAD-DINO, seeds}} & & \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+\textbf{Stage} & \textbf{What the stage added} & 0 to 9 & 10 to 19 & 0 to 19 & 0 to 9 & 10 to 19 & 0 to 19 & \shortstack{Seeds ahead\\of 20} & \shortstack{Share of the\\original lead} \\
+\midrule
+Original analysis & grids of the pre-specified run ($C$ from $10^{-2}$ to $10^{2}$, four RBF bandwidths); ten classical candidates & \scell{\rev{+\pcn{0.039}{3.9}}} & \scell{\rev{+\pcn{0.028}{2.8}}} & \scell{\rev{+\pcn{0.033}{3.3}}} & \scell{+\pcn{0.021}{2.1}} & \scell{+\pcn{0.019}{1.9}} & \scell{+\pcn{0.020}{2.0}} & 20 / 20 & \pcn{1.00}{100} / \pcn{1.00}{100} \\
+Widened SVM grids & $C$ from $10^{-6}$ to $10^{6}$ for the quantum, RBF and linear SVMs; twelve RBF bandwidths & \scell{+\pcn{0.037}{3.7}} & \scell{\rev{+\pcn{0.028}{2.8}}} & \scell{\rev{+\pcn{0.032}{3.2}}} & \scell{\rev{+\pcn{0.021}{2.1}}} & \scell{\rev{+\pcn{0.018}{1.8}}} & \scell{+\pcn{0.019}{1.9}} & \rev{20 / 19} & \rev{\pcn{0.97}{97} / \pcn{0.95}{95}} \\
+$C$ up to $10^{8}$ & $C$ up to $10^{8}$ for the quantum and the RBF SVM; iteration cap raised tenfold & \scell{\rev{+\pcn{0.036}{3.6}}} & \scell{+\pcn{0.028}{2.8}} & \scell{+\pcn{0.032}{3.2}} & \scell{\rev{+\pcn{0.021}{2.1}}} & \scell{\rev{+\pcn{0.017}{1.7}}} & \scell{+\pcn{0.019}{1.9}} & \rev{20 / 19} & \rev{\pcn{0.97}{97} / \pcn{0.95}{95}} \\
+\midrule
+First comparator control & kernel ridge classifiers in closed form; perceptron and gradient boosting retuned (96 and 72 grid points) & \scell{\rev{+\pcn{0.026}{2.6}}} & \scell{\rev{+\pcn{0.021}{2.1}}} & \scell{\rev{+\pcn{0.024}{2.4}}} & \scell{+\pcn{0.016}{1.6}} & \scell{\rev{+\pcn{0.013}{1.3}}} & \scell{+\pcn{0.014}{1.4}} & \rev{20 / 19} & \rev{\pcn{0.71}{71} / \pcn{0.72}{72}} \\
+Perceptron widened, last stage & \rev{perceptron grid widened in four stages (2,268 grid points in place of 96)} & \scell{+\pcn{0.024}{2.4}} & \scell{\rev{+\pcn{0.018}{1.8}}} & \scell{\rev{+\pcn{0.021}{2.1}}} & \scell{+\pcn{0.014}{1.4}} & \scell{\rev{+\pcn{0.011}{1.1}}} & \scell{\rev{+\pcn{0.012}{1.2}}} & \rev{20 / 19} & \rev{\pcn{0.63}{63} / \pcn{0.62}{62}} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Difference in test accuracy, tuned quantum kernel SVM minus the best classical model of the stage, mean over 4 to 16 qubits. \rev{Each stage keeps what the stages above it added; the stages below the line are follow-up comparator controls (Supplementary Section~\ref{sec:widegrid}).} Seeds ahead: of 20, MedSigLIP / RAD-DINO. The pre-specified floor of the share of the original lead is \pct{0.5}{50}. Green: ahead after adjustment over the twelve feature maps. Proportions in percent; differences in percentage points.}
+\end{table}

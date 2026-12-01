@@ -1,0 +1,22 @@
+% data: data/s9r_compare_reading.csv <- results/2026-11_method_larger_n/S9_rerun/compare_reading.csv (commit efbe897ed7, md5 ae9ae0f006ee711ae4fc3e4dc0b7bb4a)
+% data: data/s9r_compare_summary.json <- results/2026-11_method_larger_n/S9_rerun/compare_summary.json (commit efbe897ed7, md5 369e7a0ef1f4243d81661c97027c73c7)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{Recomputation of the second round from empty caches, with the same code, seeds, inputs and software environment on another GPU model: the difference in test AUC of each outcome as saved and as recomputed, and whether the result by the fixed rule is the same. This is a recomputation check, not an independent replication.}
+\label{tab:s9_rerun}
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{>{\raggedright\arraybackslash}p{0.44\linewidth}>{\raggedright\arraybackslash}p{0.2\linewidth}rrc}
+\toprule
+\textbf{Analysis} & \textbf{Label, encoder} & Original & Recomputed & Result \\
+\midrule
+Covertype, 20 draws, grids frozen by a pilot rule: quantum kernel minus tuned RBF & -- & +\pcn{0.00113}{0.113} & +\pcn{0.00113}{0.113} & \tcell{same} \\
+Echocardiography, second-round grids ($C$ up to 1000): quantum kernel minus tuned RBF & Sex, V-JEPA 2 ViT-L & $-$\pcn{0.00002}{0.002} & $-$\pcn{0.00002}{0.002} & \tcell{same} \\
+Echocardiography, second-round grids ($C$ up to 1000): quantum kernel minus tuned RBF & Sex, V-JEPA 2.1 ViT-L (MIMIC) & +\pcn{0.00010}{0.010} & +\pcn{0.00010}{0.010} & \tcell{same} \\
+Echocardiography, second-round grids ($C$ up to 1000): quantum kernel minus tuned RBF & Insurance, V-JEPA 2 ViT-L & $-$\pcn{0.00002}{0.002} & $-$\pcn{0.00002}{0.002} & \tcell{same} \\
+Echocardiography, second-round grids ($C$ up to 1000): quantum kernel minus tuned RBF & Insurance, V-JEPA 2.1 ViT-L (MIMIC) & +\pcn{0.00013}{0.013} & +\pcn{0.00013}{0.013} & \tcell{same} \\
+Insurance, full embedding, same tuning effort: quantum kernel exceeds the best classical model & RAD-DINO & $-$\pcn{0.00009}{0.009} & $-$\pcn{0.00009}{0.009} & \tcell{same} \\
+Insurance, full embedding, same tuning effort: quantum kernel exceeds the best classical model & MedSigLIP & \pcn{0.00000}{0.000} & \pcn{0.00000}{0.000} & \tcell{same} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Same result in 7 of 7 outcomes. Of 169 tasks, 0 differ in test AUC by more than the tolerance of 0.001 set in the protocol (largest absolute difference 0); 23,497 inner cross-validation values have a largest difference of 0; the selected hyperparameters are the same in 418 of 418 method rows; the largest difference of a single decision value is $1.2\times10^{-10}$. No shading: unchanged; red: changed. Proportions in percent; differences in percentage points. A dash marks a cell that was not run or does not apply.}
+\end{table}

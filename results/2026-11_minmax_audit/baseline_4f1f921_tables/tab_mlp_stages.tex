@@ -1,0 +1,25 @@
+% data: data/mlp_best_picks.csv <- results/2026-11_favourable_regime_comparators_mlp/best_classical_picks.csv (commit 8dbe0ecd96, md5 bc2a8ff4bd8fe2863f98f7c37539b477)
+% data: data/mlp_contrasts.csv <- results/2026-11_favourable_regime_comparators_mlp/contrasts.csv (commit 8dbe0ecd96, md5 b38d529c842cfb87a6bc595b81cae882)
+% data: data/mlp_decision.json <- results/2026-11_favourable_regime_comparators_mlp/decision.json (commit 8dbe0ecd96, md5 ce5d76e93cc766e2f1ac428137256987)
+% data: data/mlp_edge_shares.csv <- results/2026-11_favourable_regime_comparators_mlp/edge_shares.csv (commit 8dbe0ecd96, md5 6b2017c4e8be25c4111ff4a63518df04)
+% data: data/mlp_stage_means.csv <- results/2026-11_favourable_regime_comparators_mlp/stage_means.csv (commit 8dbe0ecd96, md5 5a6dbc9bb3a26ac54ea1e44cf1ba3924)
+\begin{sidewaystable}[!htbp]
+\centering\footnotesize
+\caption{Labels engineered from the kernel geometry (not a clinical task), post hoc control of the lead of the two-repetition feature map: the multilayer perceptron on a grid widened in three stages by a pre-specified rule, with the same rule read at every stage.}
+\label{tab:mlp_stages}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{lrrrrrccrrrrc}
+\toprule
+ & & \multicolumn{4}{c}{\textbf{Lead of the quantum SVM over the best classical model}} & \multicolumn{2}{c}{\textbf{Perceptron accuracy}} & \multicolumn{3}{c}{\textbf{Selections at the upper end}} & & \\
+\cmidrule(lr){3-6}\cmidrule(lr){7-8}\cmidrule(lr){9-11}
+\textbf{Grid of the perceptron} & \shortstack{Grid\\points} & MedSigLIP & RAD-DINO & \shortstack{Share of the\\original lead} & \shortstack{Cells\\ahead} & Test & \shortstack{Cross-\\validation} & \shortstack{Largest\\networks} & \shortstack{Largest\\learning rate} & \shortstack{Longest\\patience} & \shortstack{Best classical\\model in} & \shortstack{Result by\\the rule} \\
+\midrule
+First control, stored fits & 96 & \scell{+\pcn{0.0232}{2.32}} & \scell{+\pcn{0.0138}{1.38}} & \pcn{0.72}{72} / \pcn{0.69}{69} & 4 of 4 & \pcn{0.9483}{94.83} / \pcn{0.9593}{95.93} & \pcn{0.9476}{94.76} / \pcn{0.9549}{95.49} & 57.0\% & 75.0\% & 97.5\% & 114 & \wcell{survives} \\
+Stage 0, same grid fitted again & 96 & \scell{+\pcn{0.0233}{2.33}} & \scell{+\pcn{0.0134}{1.34}} & \pcn{0.72}{72} / \pcn{0.67}{67} & 4 of 4 & \pcn{0.9486}{94.86} / \pcn{0.9598}{95.98} & \pcn{0.9474}{94.74} / \pcn{0.9549}{95.49} & 58.5\% & 75.0\% & 99.5\% & 114 & \wcell{survives} \\
+Stage 1 & 300 & \scell{+\pcn{0.0222}{2.22}} & \scell{+\pcn{0.0144}{1.44}} & \pcn{0.69}{69} / \pcn{0.72}{72} & 3 of 4 & \pcn{0.9490}{94.90} / \pcn{0.9587}{95.87} & \pcn{0.9527}{95.27} / \pcn{0.9595}{95.95} & 67.0\% & 32.0\% & 48.5\% & 137 & \tcell{lost} \\
+Stage 2 & 720 & \scell{+\pcn{0.0203}{2.03}} & \scell{+\pcn{0.0136}{1.36}} & \pcn{0.63}{63} / \pcn{0.68}{68} & 4 of 4 & \pcn{0.9507}{95.07} / \pcn{0.9589}{95.89} & \pcn{0.9542}{95.42} / \pcn{0.9608}{96.08} & 38.0\% & 13.0\% & 36.0\% & 147 & \wcell{survives} \\
+Stage 3 & 1,680 & \scell{+\pcn{0.0201}{2.01}} & \scell{+\pcn{0.0131}{1.31}} & \pcn{0.62}{62} / \pcn{0.66}{66} & 4 of 4 & \pcn{0.9510}{95.10} / \pcn{0.9596}{95.96} & \pcn{0.9550}{95.50} / \pcn{0.9617}{96.17} & 29.5\% & 0.0\% & 31.5\% & 158 & \wcell{survives} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{200 units (two encoders, five qubit counts, seeds 0 to 19); perceptron on the reduced features, which is the selected perceptron in every unit. Grid points: size of the grid of the stage; a unit selects among all points fitted for it up to that stage (1,764 at stage 3). Lead: difference in test accuracy over the 20 seeds, quantum kernel SVM minus the best classical model with the perceptron of the row. Share of the original lead: MedSigLIP / RAD-DINO, against +\pcn{0.0324}{3.24} and +\pts{0.0199}{1.99} in the original run (floor set in the protocol: \pct{0.5}{50}). Cells ahead: encoder and seed-set cells in which the quantum kernel SVM is ahead after the adjustment (twelve times the exact sign-flip $p$). Perceptron accuracy: MedSigLIP / RAD-DINO, 20 seeds. Selections at the upper end: share of the 200 units that select the largest networks, the largest learning rate and the longest patience of the grid of the row; the rule widens an end that is selected in more than 10 percent of the units. Best classical model in: units of 200 in which the perceptron of the row has the highest cross-validated accuracy of the fifteen classical candidates. Result by the rule: survives if all four cells are ahead and both shares of the original lead are at least the floor; the outcome of the run is the row of stage 3. Proportions in percent; differences in percentage points.}
+\end{sidewaystable}

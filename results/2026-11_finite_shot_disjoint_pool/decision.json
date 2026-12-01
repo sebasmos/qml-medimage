@@ -1,0 +1,24 @@
+{
+  "experiment": "2026-11_finite_shot_disjoint_pool",
+  "status": "post_hoc",
+  "n_units": 216,
+  "T1_4096_shots": {
+    "cells": 12,
+    "within_boot90": 12,
+    "within_t90": 12,
+    "cells_outside_boot90": []
+  },
+  "T2_S_tol_psd_same_boot90_vs_10seed": 10,
+  "T3_parity_psd": {
+    "ahead_total": 0,
+    "behind_by_level": {
+      "exact": 3,
+      "psd_64": 12,
+      "psd_256": 12,
+      "psd_1024": 12,
+      "psd_4096": 3,
+      "psd_16384": 3
+    }
+  },
+  "auc_drop_mean_1024_psd": -0.021930333103191927
+}

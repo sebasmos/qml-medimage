@@ -1,0 +1,28 @@
+% data: data/mlp_contrasts.csv <- results/2026-11_minmax_audit/paper_data_to/mlp_contrasts.csv (commit c4dcda9585, md5 1d7264e4eb8738a1603ab7ec1ab599e7)
+% data: data/wg_decision.json <- results/2026-11_favourable_regime_widegrid/decision.json (commit 4928f39d3f, md5 b95f8899a79b0695b868c8086daa0637)
+% data: data/wg_edge_shares.csv <- results/2026-11_favourable_regime_widegrid/edge_shares.csv (commit 4928f39d3f, md5 739edcad40feb7024f94f0bcaba6d8f1)
+% data: data/wg_map_level.csv <- results/2026-11_minmax_audit/paper_data_to/wg_map_level.csv (commit c4dcda9585, md5 146d23c2115a388f54555c8214313c8e)
+\begin{sidewaystable}[!htbp]
+\centering\footnotesize
+\caption{Engineered labels (not a clinical task): lead of the tuned quantum kernel SVM with the original and widened SVM grids. Wider grids leave the lead of the two-repetition map unchanged and remove that of the projected kernel over the tuned RBF SVM.}
+\label{tab:widegrid}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{lllrrrrrrr}
+\toprule
+ & & & \multicolumn{3}{c}{\textbf{Lead over the tuned RBF SVM}} & \multicolumn{3}{c}{\textbf{Lead over the best classical model}} & \textbf{Tuned linear} \\
+\cmidrule(lr){4-6}\cmidrule(lr){7-9}\cmidrule(lr){10-10}
+\textbf{Feature map} & \textbf{Encoder} & Seeds & Original & Widened & Holm $p$ & Original & Widened & Holm $p$ & Widened \\
+\midrule
+Two repetitions & MedSigLIP v2 & 0 to 9 & \scell{\rev{+\pcn{0.041}{4.1}}} & \scell{\rev{+\pcn{0.039}{3.9}}} & 0.023 & \scell{\rev{+\pcn{0.039}{3.9}}} & \scell{+\pcn{0.037}{3.7}} & 0.023 & +\pcn{0.255}{25.5} \\
+ & MedSigLIP v2 & 10 to 19 & \scell{\rev{+\pcn{0.033}{3.3}}} & \scell{\rev{+\pcn{0.032}{3.2}}} & 0.023 & \scell{\rev{+\pcn{0.028}{2.8}}} & \scell{\rev{+\pcn{0.028}{2.8}}} & 0.023 & \rev{+\pcn{0.258}{25.8}} \\
+ & RAD-DINO & 0 to 9 & \scell{+\pcn{0.023}{2.3}} & \scell{\rev{+\pcn{0.026}{2.6}}} & \rev{0.047} & \scell{+\pcn{0.021}{2.1}} & \scell{\rev{+\pcn{0.021}{2.1}}} & \rev{0.047} & +\pcn{0.248}{24.8} \\
+ & RAD-DINO & 10 to 19 & \scell{\rev{+\pcn{0.022}{2.2}}} & \scell{\rev{+\pcn{0.021}{2.1}}} & 0.023 & \scell{+\pcn{0.019}{1.9}} & \scell{\rev{+\pcn{0.018}{1.8}}} & 0.023 & \rev{+\pcn{0.260}{26.0}} \\
+\midrule
+Projected kernel & MedSigLIP v2 & 0 to 9 & \scell{+\pcn{0.005}{0.5}} & \tcell{+\pcn{0.003}{0.3}} & 0.297 & \tcell{$-$\pcn{0.003}{0.3}} & \tcell{$-$\pcn{0.002}{0.2}} & 0.734 & +\pcn{0.074}{7.4} \\
+ & MedSigLIP v2 & 10 to 19 & \scell{+\pcn{0.007}{0.7}} & \tcell{+\pcn{0.001}{0.1}} & 0.594 & \tcell{+\pcn{0.002}{0.2}} & \tcell{+\pcn{0.001}{0.1}} & 1.000 & +\pcn{0.092}{9.2} \\
+ & RAD-DINO & 0 to 9 & \scell{+\pcn{0.005}{0.5}} & \tcell{+\pcn{0.001}{0.1}} & 1.000 & \tcell{+\pcn{0.001}{0.1}} & \tcell{\pcn{0.000}{0.0}} & 1.000 & +\pcn{0.156}{15.6} \\
+ & RAD-DINO & 10 to 19 & \scell{+\pcn{0.007}{0.7}} & \tcell{+\pcn{0.001}{0.1}} & 0.930 & \tcell{\pcn{0.000}{0.0}} & \tcell{+\pcn{0.001}{0.1}} & 1.000 & +\pcn{0.172}{17.2} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Difference in test accuracy, quantum kernel SVM minus comparator, mean over 4 to 16 qubits and the seeds of the column. Original: the pre-specified grids. \rev{Widened: a follow-up rerun with $C$ from $10^{-6}$ to $10^{6}$ and twelve RBF bandwidths.} Holm $p$: adjusted over the twelve feature maps. Green: ahead after correction; no shading: no difference detected. \rev{Before the two follow-up comparator controls, which then narrow the lead of the two-repetition map over the best classical model to +\pcn{0.021}{2.1} and +\pts{0.012}{1.2} over the 20 seeds (Table~\ref{tab:lead_stages}).} Proportions in percent; differences in percentage points.}
+\end{sidewaystable}

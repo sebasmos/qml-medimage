@@ -1,0 +1,1 @@
+{"q": 128, "n_train": 800, "n_val": 200, "max_abs_diff_train": 0.0, "max_abs_diff_val": 0.0, "offdiag_share_below_1e3": 0.18548498122653317, "offdiag_mean": 0.06681458066395493}

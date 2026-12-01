@@ -1,0 +1,4 @@
+table,n_rows,prod_node,clean_node,node_disjoint,max_abs_diff,string_or_verdict_changes,pass
+scale_inconclusive_11_side_by_side.csv,11,node1603,node1608,True,0.0,0,True
+scale_all_33_side_by_side.csv,33,node1603,node1608,True,0.0,0,True
+scale_secondary_contrasts_side_by_side.csv,198,node1603,node1608,True,0.0,0,True

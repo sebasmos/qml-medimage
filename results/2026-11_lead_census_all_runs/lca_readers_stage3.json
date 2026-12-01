@@ -1,0 +1,1247 @@
+{
+ "about": "Readers of stage 3a of the census of stored contrasts (RUNBOOK.md, amendment 8): the two folders released on 21 Nov 2026, 2026-11_bands_two_repetition_edges and 2026-11_two_repetition_finding_labels_widegrid. Same layout as lca_readers_stage2b.json; the readers are paired readers.",
+ "readers": [
+  {
+   "id": "G8-01",
+   "file": "2026-11_bands_two_repetition_edges/cells.csv",
+   "rows_in_file": 6300,
+   "rows_qualify": 2160,
+   "where": [
+    [
+     "family",
+     "in",
+     [
+      "W-rbf",
+      "Wq-rep",
+      "W-pool"
+     ]
+    ]
+   ],
+   "order": [],
+   "experiment": "Two-repetition band cells (insurance) on an extended quantum grid with uncapped fits",
+   "line": "two-repetition bands",
+   "label": "insurance",
+   "label_kind": "real",
+   "encoder": "{model}",
+   "cell": "q{q}",
+   "variant": "{prep}",
+   "protocol": "edges run, {seeds_set}/{prep}/grid {grid}",
+   "metric": "{metric}",
+   "arm": "{first}",
+   "comparator": {
+    "t": "{second}",
+    "map": {
+     "rbf_wide": "svm_rbf_cv (wide grid)",
+     "rbf_rep": "svm_rbf_cv (stored grid)",
+     "best:pool": "best:pool"
+    },
+    "default": null
+   },
+   "models": {
+    "r2_k0j0": {
+     "side": "q",
+     "role": "r2 tuned",
+     "kind": "pure quantum",
+     "weighted": 1,
+     "mis_scaled": 0,
+     "tuned": 1,
+     "evidence": "2026-11_bands_two_repetition_edges/run.py:52, 109-125 through edge_fits.py:48 (SVC precomputed, class_weight balanced, no iteration cap); inner-CV F1 pick on Grid(0, 0), bandwidths down to 1/16"
+    },
+    "r2_k1j0": {
+     "side": "q",
+     "role": "r2 tuned",
+     "kind": "pure quantum",
+     "weighted": 1,
+     "mis_scaled": 0,
+     "tuned": 1,
+     "evidence": "2026-11_bands_two_repetition_edges/run.py:52, 109-125 through edge_fits.py:48 (SVC precomputed, class_weight balanced, no iteration cap); inner-CV F1 pick on Grid(1, 0), bandwidths down to 1/32"
+    },
+    "r2_k2j0": {
+     "side": "q",
+     "role": "r2 tuned",
+     "kind": "pure quantum",
+     "weighted": 1,
+     "mis_scaled": 0,
+     "tuned": 1,
+     "evidence": "2026-11_bands_two_repetition_edges/run.py:52, 109-125 through edge_fits.py:48 (SVC precomputed, class_weight balanced, no iteration cap); inner-CV F1 pick on Grid(2, 0), bandwidths down to 1/64"
+    },
+    "r2_k3j0": {
+     "side": "q",
+     "role": "r2 tuned",
+     "kind": "pure quantum",
+     "weighted": 1,
+     "mis_scaled": 0,
+     "tuned": 1,
+     "evidence": "2026-11_bands_two_repetition_edges/run.py:52, 109-125 through edge_fits.py:48 (SVC precomputed, class_weight balanced, no iteration cap); inner-CV F1 pick on Grid(3, 0), bandwidths down to 1/128"
+    },
+    "svm_rbf_cv (wide grid)": {
+     "side": "c",
+     "role": "tuned RBF SVM",
+     "class": "tuned or matched classical",
+     "weighted": 1,
+     "tuned": 1,
+     "evidence": "2026-11_bands_two_repetition_edges/run.py:14 and analyze.py:9-11: stored fits of the wide-grid run (SVC rbf balanced, 49 points, 2026-11_bands_tuned_quantum_widegrid/run.py:100), not refitted"
+    },
+    "svm_rbf_cv (stored grid)": {
+     "side": "c",
+     "role": "tuned RBF SVM",
+     "class": "tuned or matched classical",
+     "weighted": 1,
+     "tuned": 1,
+     "evidence": "2026-11_bands_two_repetition_edges/run.py:14 and analyze.py:9-11: stored fits of the wide-grid run, pick on the 20 stored points, not refitted"
+    },
+    "best:pool": {
+     "side": "c",
+     "role": "best classical model",
+     "class": "best tuned classical set",
+     "weighted": 1,
+     "tuned": 1,
+     "evidence": "2026-11_bands_two_repetition_edges/run.py:14 and analyze.py:9-11: stored best of ten tuned class-balanced candidates (2026-11_bands_tuned_quantum), best by inner-CV F1, not refitted"
+    }
+   },
+   "n": "n_seeds",
+   "delta": "delta_mean",
+   "delta_sign": 1,
+   "p": "p_signflip_two_sided",
+   "p_kind": "two",
+   "lo": "two_lo90",
+   "hi": "two_hi90",
+   "holm_stored": "p_holm_family",
+   "reading_kind": {
+    "t": "{seeds_set}",
+    "map": {
+     "s0_9": "wider or other tuning grid, or refit, of the same units",
+     "s10_19": "wider or other tuning grid, or refit, of the same units",
+     "pooled20": "pooled seeds (overlaps a reading already counted)"
+    },
+    "default": null
+   },
+   "same_fits_as": [],
+   "same_fits_within": true,
+   "run_status": "post hoc",
+   "runbook_before_run": "yes",
+   "earlier_files": 0,
+   "mixed_files": 0,
+   "full_size_mimic": 1,
+   "note": "Families W-rbf, Wq-rep and W-pool on the four grids k0j0 to k3j0 (bandwidths down to 1/16, 1/32, 1/64, 1/128; C up to 10,000): the quantum arm is fitted again at every grid point with no iteration cap; the tuned RBF SVM is the stored fit of the wide-grid run (2026-11_bands_two_repetition_widegrid), and the best classical model is a stored fit of 2026-11_bands_tuned_quantum (its all_results.csv and holdout_all_results.csv, read by load_reported of 2026-11_bands_tuned_quantum_widegrid/analyze.py:96-100, called at analyze.py:311 of this folder), not of the wide-grid run. A grid that does not move the pick repeats the row of the grid before (same fits). Left out: DW-q, DE-q (quantum against quantum), DW-rbf (classical against classical), and R-rbf, U-rbfw, U025-rbfw, which are copies of stage 1 rows (duplicate check). Stored Holm is over the 15 cells of the family and grid; interval is the two-level patient-cluster 90 percent bootstrap."
+  },
+  {
+   "id": "G8-02",
+   "file": "2026-11_two_repetition_finding_labels_widegrid/train_only_cells.csv",
+   "rows_in_file": 1800,
+   "rows_qualify": 1440,
+   "where": [
+    [
+     "contrast",
+     "in",
+     [
+      "T-rbf",
+      "T-best",
+      "C1-rbf",
+      "C1-best",
+      "T-best-pca",
+      "T-best-full",
+      "G1-rbf",
+      "G1-best"
+     ]
+    ]
+   ],
+   "order": [],
+   "experiment": "Two-repetition map, six finding labels, wide grids, train_only scaling, seeds 0 to 9",
+   "line": "two-repetition finding labels",
+   "label": "{label}",
+   "label_kind": "real",
+   "encoder": "{model}",
+   "cell": "q{q}",
+   "variant": "train_only",
+   "protocol": "wide-grid run, seeds 0 to 9/train_only",
+   "metric": "{metric}",
+   "arm": "{first}",
+   "comparator": {
+    "t": "{second}",
+    "map": {
+     "svm_rbf_cv": "svm_rbf_cv (wide grid)",
+     "rbf_g1": "svm_rbf_cv (first-run grid)",
+     "best:pool": "best:pool",
+     "best:pca": "best:pca",
+     "best:full": "best:full"
+    },
+    "default": null
+   },
+   "models": {
+    "r2_tuned": {
+     "side": "q",
+     "role": "r2 tuned",
+     "kind": "pure quantum",
+     "weighted": 1,
+     "mis_scaled": 0,
+     "tuned": 1,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:217 through 2026-11_bands_two_repetition_edges/edge_fits.py:48 (SVC precomputed, class_weight balanced, no iteration cap); inner-CV F1 pick on the final 63-point grid (grids.json)"
+    },
+    "r2_g1": {
+     "side": "q",
+     "role": "r2 tuned",
+     "kind": "pure quantum",
+     "weighted": 1,
+     "mis_scaled": 0,
+     "tuned": 1,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:217 through 2026-11_bands_two_repetition_edges/edge_fits.py:48; inner-CV F1 pick on the 30 points of the first-run grid, a subset of the same fits (RUNBOOK.md:75-76)"
+    },
+    "r2_C1": {
+     "side": "q",
+     "role": "r2_C1",
+     "kind": "pure quantum",
+     "weighted": 1,
+     "mis_scaled": 0,
+     "tuned": 0,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:217 through 2026-11_bands_two_repetition_edges/edge_fits.py:48; the grid point C = 1, beta = 1 of the same fits (RUNBOOK.md:93)"
+    },
+    "svm_rbf_cv (wide grid)": {
+     "side": "c",
+     "role": "svm_rbf_cv",
+     "class": "tuned or matched classical",
+     "weighted": 1,
+     "tuned": 1,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:217 through 2026-11_bands_two_repetition_edges/edge_fits.py:49 (SVC rbf, class_weight balanced, no iteration cap); inner-CV F1 pick on the final 56-point grid (grids.json)"
+    },
+    "svm_rbf_cv (first-run grid)": {
+     "side": "c",
+     "role": "svm_rbf_cv",
+     "class": "tuned or matched classical",
+     "weighted": 1,
+     "tuned": 1,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:217 through 2026-11_bands_two_repetition_edges/edge_fits.py:49; inner-CV F1 pick on the stored 20-point grid, a subset of the same fits (RUNBOOK.md:75-76)"
+    },
+    "best:pool": {
+     "side": "c",
+     "role": "best classical model",
+     "class": "best tuned classical set",
+     "weighted": 1,
+     "tuned": 1,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:244, 286 and RUNBOOK.md:77-82: ten tuned class-balanced candidates (four PCA candidates fitted here, rbf_g1, five on the full embedding), best by inner-CV F1"
+    },
+    "best:pca": {
+     "side": "c",
+     "role": "best classical model",
+     "class": "best tuned classical set",
+     "weighted": 1,
+     "tuned": 1,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:244 and RUNBOOK.md:77-82: four PCA candidates fitted here plus rbf_g1, best by inner-CV F1"
+    },
+    "best:full": {
+     "side": "c",
+     "role": "best classical model",
+     "class": "best tuned classical set",
+     "weighted": 1,
+     "tuned": 1,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:286 and RUNBOOK.md:79-81: five candidates on the full embedding (stored first-run fits for MedSigLIP v2 and RAD-DINO, fitted here for ViT-B/32), best by inner-CV F1"
+    }
+   },
+   "n": "n_seeds",
+   "delta": "delta_mean",
+   "delta_sign": 1,
+   "p": "p_signflip_two_sided",
+   "p_kind": "two",
+   "lo": "two_lo90",
+   "hi": "two_hi90",
+   "holm_stored": "p_holm_family",
+   "reading_kind": {
+    "t": "{contrast}|{model}",
+    "map": {
+     "T-rbf|medsiglip-v2": "first seed set of the run",
+     "T-rbf|rad-dino": "first seed set of the run",
+     "T-rbf|vit-b32-timm": "first seed set of the run",
+     "T-best|medsiglip-v2": "first seed set of the run",
+     "T-best|rad-dino": "first seed set of the run",
+     "T-best|vit-b32-timm": "first seed set of the run",
+     "C1-rbf|medsiglip-v2": "first seed set of the run",
+     "C1-rbf|rad-dino": "first seed set of the run",
+     "C1-rbf|vit-b32-timm": "first seed set of the run",
+     "C1-best|medsiglip-v2": "first seed set of the run",
+     "C1-best|rad-dino": "first seed set of the run",
+     "C1-best|vit-b32-timm": "first seed set of the run",
+     "T-best-pca|medsiglip-v2": "other candidate set of the best classical model",
+     "T-best-pca|rad-dino": "other candidate set of the best classical model",
+     "T-best-pca|vit-b32-timm": "other candidate set of the best classical model",
+     "T-best-full|medsiglip-v2": "other candidate set of the best classical model",
+     "T-best-full|rad-dino": "other candidate set of the best classical model",
+     "T-best-full|vit-b32-timm": "other candidate set of the best classical model",
+     "G1-rbf|medsiglip-v2": "sensitivity selection of the same fits",
+     "G1-rbf|rad-dino": "sensitivity selection of the same fits",
+     "G1-rbf|vit-b32-timm": "sensitivity selection of the same fits",
+     "G1-best|medsiglip-v2": "sensitivity selection of the same fits",
+     "G1-best|rad-dino": "sensitivity selection of the same fits",
+     "G1-best|vit-b32-timm": "sensitivity selection of the same fits"
+    },
+    "default": null
+   },
+   "same_fits_as": [],
+   "same_fits_within": true,
+   "run_status": "post hoc",
+   "runbook_before_run": "yes",
+   "earlier_files": 0,
+   "mixed_files": 0,
+   "full_size_mimic": 1,
+   "note": "Primary arm of the folder (scaling fitted on the training rows): its cells did not exist in the first run. Contrasts T (final grids), C1 (C = 1), T-best-pca and T-best-full (other candidate sets) and G1 (picks on the first-run grids, a subset of the same fits); the two SVM arms (quantum and RBF, every grid point) are fitted in this run with no iteration cap (run.py:217 of this folder through 2026-11_bands_two_repetition_edges/edge_fits.py:48-49). The four other PCA candidates (logistic regression, random forest, gradient boosting, multilayer perceptron; run.py:244) and the five full-embedding candidates of vit-b32-timm (run.py:286) are fitted in this run by the unchanged script 2026-11_method_best_classical/run.py with its own iteration limits (logistic regression max_iter 5000, line 80; multilayer perceptron max_iter 500 with early stopping, lines 62-63). The full-embedding candidates of the two shared encoders are stored first-run fits. Left out: DG-q (quantum against quantum) and DG-rbf (classical against classical), 360 rows. Stored Holm is over the 15 cells of one label; interval is the two-level patient-cluster 90 percent bootstrap."
+  },
+  {
+   "id": "G8-03",
+   "file": "2026-11_two_repetition_finding_labels_widegrid/train_only_holdout_cells.csv",
+   "rows_in_file": 1800,
+   "rows_qualify": 1440,
+   "where": [
+    [
+     "contrast",
+     "in",
+     [
+      "T-rbf",
+      "T-best",
+      "C1-rbf",
+      "C1-best",
+      "T-best-pca",
+      "T-best-full",
+      "G1-rbf",
+      "G1-best"
+     ]
+    ]
+   ],
+   "order": [],
+   "experiment": "Two-repetition map, six finding labels, wide grids, train_only scaling, seeds 10 to 19",
+   "line": "two-repetition finding labels",
+   "label": "{label}",
+   "label_kind": "real",
+   "encoder": "{model}",
+   "cell": "q{q}",
+   "variant": "train_only",
+   "protocol": "wide-grid run, seeds 10 to 19/train_only",
+   "metric": "{metric}",
+   "arm": "{first}",
+   "comparator": {
+    "t": "{second}",
+    "map": {
+     "svm_rbf_cv": "svm_rbf_cv (wide grid)",
+     "rbf_g1": "svm_rbf_cv (first-run grid)",
+     "best:pool": "best:pool",
+     "best:pca": "best:pca",
+     "best:full": "best:full"
+    },
+    "default": null
+   },
+   "models": {
+    "r2_tuned": {
+     "side": "q",
+     "role": "r2 tuned",
+     "kind": "pure quantum",
+     "weighted": 1,
+     "mis_scaled": 0,
+     "tuned": 1,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:217 through 2026-11_bands_two_repetition_edges/edge_fits.py:48 (SVC precomputed, class_weight balanced, no iteration cap); inner-CV F1 pick on the final 63-point grid (grids.json)"
+    },
+    "r2_g1": {
+     "side": "q",
+     "role": "r2 tuned",
+     "kind": "pure quantum",
+     "weighted": 1,
+     "mis_scaled": 0,
+     "tuned": 1,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:217 through 2026-11_bands_two_repetition_edges/edge_fits.py:48; inner-CV F1 pick on the 30 points of the first-run grid, a subset of the same fits (RUNBOOK.md:75-76)"
+    },
+    "r2_C1": {
+     "side": "q",
+     "role": "r2_C1",
+     "kind": "pure quantum",
+     "weighted": 1,
+     "mis_scaled": 0,
+     "tuned": 0,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:217 through 2026-11_bands_two_repetition_edges/edge_fits.py:48; the grid point C = 1, beta = 1 of the same fits (RUNBOOK.md:93)"
+    },
+    "svm_rbf_cv (wide grid)": {
+     "side": "c",
+     "role": "svm_rbf_cv",
+     "class": "tuned or matched classical",
+     "weighted": 1,
+     "tuned": 1,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:217 through 2026-11_bands_two_repetition_edges/edge_fits.py:49 (SVC rbf, class_weight balanced, no iteration cap); inner-CV F1 pick on the final 56-point grid (grids.json)"
+    },
+    "svm_rbf_cv (first-run grid)": {
+     "side": "c",
+     "role": "svm_rbf_cv",
+     "class": "tuned or matched classical",
+     "weighted": 1,
+     "tuned": 1,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:217 through 2026-11_bands_two_repetition_edges/edge_fits.py:49; inner-CV F1 pick on the stored 20-point grid, a subset of the same fits (RUNBOOK.md:75-76)"
+    },
+    "best:pool": {
+     "side": "c",
+     "role": "best classical model",
+     "class": "best tuned classical set",
+     "weighted": 1,
+     "tuned": 1,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:244, 286 and RUNBOOK.md:77-82: ten tuned class-balanced candidates (four PCA candidates fitted here, rbf_g1, five on the full embedding), best by inner-CV F1"
+    },
+    "best:pca": {
+     "side": "c",
+     "role": "best classical model",
+     "class": "best tuned classical set",
+     "weighted": 1,
+     "tuned": 1,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:244 and RUNBOOK.md:77-82: four PCA candidates fitted here plus rbf_g1, best by inner-CV F1"
+    },
+    "best:full": {
+     "side": "c",
+     "role": "best classical model",
+     "class": "best tuned classical set",
+     "weighted": 1,
+     "tuned": 1,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:286 and RUNBOOK.md:79-81: five candidates on the full embedding (stored first-run fits for MedSigLIP v2 and RAD-DINO, fitted here for ViT-B/32), best by inner-CV F1"
+    }
+   },
+   "n": "n_seeds",
+   "delta": "delta_mean",
+   "delta_sign": 1,
+   "p": "p_signflip_two_sided",
+   "p_kind": "two",
+   "lo": "two_lo90",
+   "hi": "two_hi90",
+   "holm_stored": "p_holm_family",
+   "reading_kind": {
+    "t": "{contrast}|{model}",
+    "map": {
+     "T-rbf|medsiglip-v2": "other seeds or splits",
+     "T-rbf|rad-dino": "other seeds or splits",
+     "T-rbf|vit-b32-timm": "other seeds or splits",
+     "T-best|medsiglip-v2": "other seeds or splits",
+     "T-best|rad-dino": "other seeds or splits",
+     "T-best|vit-b32-timm": "other seeds or splits",
+     "C1-rbf|medsiglip-v2": "other seeds or splits",
+     "C1-rbf|rad-dino": "other seeds or splits",
+     "C1-rbf|vit-b32-timm": "other seeds or splits",
+     "C1-best|medsiglip-v2": "other seeds or splits",
+     "C1-best|rad-dino": "other seeds or splits",
+     "C1-best|vit-b32-timm": "other seeds or splits",
+     "T-best-pca|medsiglip-v2": "other candidate set of the best classical model",
+     "T-best-pca|rad-dino": "other candidate set of the best classical model",
+     "T-best-pca|vit-b32-timm": "other candidate set of the best classical model",
+     "T-best-full|medsiglip-v2": "other candidate set of the best classical model",
+     "T-best-full|rad-dino": "other candidate set of the best classical model",
+     "T-best-full|vit-b32-timm": "other candidate set of the best classical model",
+     "G1-rbf|medsiglip-v2": "sensitivity selection of the same fits",
+     "G1-rbf|rad-dino": "sensitivity selection of the same fits",
+     "G1-rbf|vit-b32-timm": "sensitivity selection of the same fits",
+     "G1-best|medsiglip-v2": "sensitivity selection of the same fits",
+     "G1-best|rad-dino": "sensitivity selection of the same fits",
+     "G1-best|vit-b32-timm": "sensitivity selection of the same fits"
+    },
+    "default": null
+   },
+   "same_fits_as": [],
+   "same_fits_within": true,
+   "run_status": "post hoc",
+   "runbook_before_run": "yes",
+   "earlier_files": 0,
+   "mixed_files": 0,
+   "full_size_mimic": 1,
+   "note": "Primary arm of the folder (scaling fitted on the training rows): its cells did not exist in the first run. Contrasts T (final grids), C1 (C = 1), T-best-pca and T-best-full (other candidate sets) and G1 (picks on the first-run grids, a subset of the same fits); the two SVM arms (quantum and RBF, every grid point) are fitted in this run with no iteration cap (run.py:217 of this folder through 2026-11_bands_two_repetition_edges/edge_fits.py:48-49). The four other PCA candidates (logistic regression, random forest, gradient boosting, multilayer perceptron; run.py:244) and the five full-embedding candidates of vit-b32-timm (run.py:286) are fitted in this run by the unchanged script 2026-11_method_best_classical/run.py with its own iteration limits (logistic regression max_iter 5000, line 80; multilayer perceptron max_iter 500 with early stopping, lines 62-63). The full-embedding candidates of the two shared encoders are stored first-run fits. Left out: DG-q (quantum against quantum) and DG-rbf (classical against classical), 360 rows. Stored Holm is over the 15 cells of one label; interval is the two-level patient-cluster 90 percent bootstrap."
+  },
+  {
+   "id": "G8-04",
+   "file": "2026-11_two_repetition_finding_labels_widegrid/train_only_pooled20_cells.csv",
+   "rows_in_file": 1800,
+   "rows_qualify": 1440,
+   "where": [
+    [
+     "contrast",
+     "in",
+     [
+      "T-rbf",
+      "T-best",
+      "C1-rbf",
+      "C1-best",
+      "T-best-pca",
+      "T-best-full",
+      "G1-rbf",
+      "G1-best"
+     ]
+    ]
+   ],
+   "order": [],
+   "experiment": "Two-repetition map, six finding labels, wide grids, train_only scaling, 20 seeds pooled",
+   "line": "two-repetition finding labels",
+   "label": "{label}",
+   "label_kind": "real",
+   "encoder": "{model}",
+   "cell": "q{q}",
+   "variant": "train_only",
+   "protocol": "wide-grid run, 20 seeds pooled/train_only",
+   "metric": "{metric}",
+   "arm": "{first}",
+   "comparator": {
+    "t": "{second}",
+    "map": {
+     "svm_rbf_cv": "svm_rbf_cv (wide grid)",
+     "rbf_g1": "svm_rbf_cv (first-run grid)",
+     "best:pool": "best:pool",
+     "best:pca": "best:pca",
+     "best:full": "best:full"
+    },
+    "default": null
+   },
+   "models": {
+    "r2_tuned": {
+     "side": "q",
+     "role": "r2 tuned",
+     "kind": "pure quantum",
+     "weighted": 1,
+     "mis_scaled": 0,
+     "tuned": 1,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:217 through 2026-11_bands_two_repetition_edges/edge_fits.py:48 (SVC precomputed, class_weight balanced, no iteration cap); inner-CV F1 pick on the final 63-point grid (grids.json)"
+    },
+    "r2_g1": {
+     "side": "q",
+     "role": "r2 tuned",
+     "kind": "pure quantum",
+     "weighted": 1,
+     "mis_scaled": 0,
+     "tuned": 1,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:217 through 2026-11_bands_two_repetition_edges/edge_fits.py:48; inner-CV F1 pick on the 30 points of the first-run grid, a subset of the same fits (RUNBOOK.md:75-76)"
+    },
+    "r2_C1": {
+     "side": "q",
+     "role": "r2_C1",
+     "kind": "pure quantum",
+     "weighted": 1,
+     "mis_scaled": 0,
+     "tuned": 0,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:217 through 2026-11_bands_two_repetition_edges/edge_fits.py:48; the grid point C = 1, beta = 1 of the same fits (RUNBOOK.md:93)"
+    },
+    "svm_rbf_cv (wide grid)": {
+     "side": "c",
+     "role": "svm_rbf_cv",
+     "class": "tuned or matched classical",
+     "weighted": 1,
+     "tuned": 1,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:217 through 2026-11_bands_two_repetition_edges/edge_fits.py:49 (SVC rbf, class_weight balanced, no iteration cap); inner-CV F1 pick on the final 56-point grid (grids.json)"
+    },
+    "svm_rbf_cv (first-run grid)": {
+     "side": "c",
+     "role": "svm_rbf_cv",
+     "class": "tuned or matched classical",
+     "weighted": 1,
+     "tuned": 1,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:217 through 2026-11_bands_two_repetition_edges/edge_fits.py:49; inner-CV F1 pick on the stored 20-point grid, a subset of the same fits (RUNBOOK.md:75-76)"
+    },
+    "best:pool": {
+     "side": "c",
+     "role": "best classical model",
+     "class": "best tuned classical set",
+     "weighted": 1,
+     "tuned": 1,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:244, 286 and RUNBOOK.md:77-82: ten tuned class-balanced candidates (four PCA candidates fitted here, rbf_g1, five on the full embedding), best by inner-CV F1"
+    },
+    "best:pca": {
+     "side": "c",
+     "role": "best classical model",
+     "class": "best tuned classical set",
+     "weighted": 1,
+     "tuned": 1,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:244 and RUNBOOK.md:77-82: four PCA candidates fitted here plus rbf_g1, best by inner-CV F1"
+    },
+    "best:full": {
+     "side": "c",
+     "role": "best classical model",
+     "class": "best tuned classical set",
+     "weighted": 1,
+     "tuned": 1,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:286 and RUNBOOK.md:79-81: five candidates on the full embedding (stored first-run fits for MedSigLIP v2 and RAD-DINO, fitted here for ViT-B/32), best by inner-CV F1"
+    }
+   },
+   "n": "n_seeds",
+   "delta": "delta_mean",
+   "delta_sign": 1,
+   "p": "p_signflip_two_sided",
+   "p_kind": "two",
+   "lo": "two_lo90",
+   "hi": "two_hi90",
+   "holm_stored": "p_holm_family",
+   "reading_kind": {
+    "t": "{contrast}|{model}",
+    "map": {
+     "T-rbf|medsiglip-v2": "pooled seeds (overlaps a reading already counted)",
+     "T-rbf|rad-dino": "pooled seeds (overlaps a reading already counted)",
+     "T-rbf|vit-b32-timm": "pooled seeds (overlaps a reading already counted)",
+     "T-best|medsiglip-v2": "pooled seeds (overlaps a reading already counted)",
+     "T-best|rad-dino": "pooled seeds (overlaps a reading already counted)",
+     "T-best|vit-b32-timm": "pooled seeds (overlaps a reading already counted)",
+     "C1-rbf|medsiglip-v2": "pooled seeds (overlaps a reading already counted)",
+     "C1-rbf|rad-dino": "pooled seeds (overlaps a reading already counted)",
+     "C1-rbf|vit-b32-timm": "pooled seeds (overlaps a reading already counted)",
+     "C1-best|medsiglip-v2": "pooled seeds (overlaps a reading already counted)",
+     "C1-best|rad-dino": "pooled seeds (overlaps a reading already counted)",
+     "C1-best|vit-b32-timm": "pooled seeds (overlaps a reading already counted)",
+     "T-best-pca|medsiglip-v2": "other candidate set of the best classical model",
+     "T-best-pca|rad-dino": "other candidate set of the best classical model",
+     "T-best-pca|vit-b32-timm": "other candidate set of the best classical model",
+     "T-best-full|medsiglip-v2": "other candidate set of the best classical model",
+     "T-best-full|rad-dino": "other candidate set of the best classical model",
+     "T-best-full|vit-b32-timm": "other candidate set of the best classical model",
+     "G1-rbf|medsiglip-v2": "sensitivity selection of the same fits",
+     "G1-rbf|rad-dino": "sensitivity selection of the same fits",
+     "G1-rbf|vit-b32-timm": "sensitivity selection of the same fits",
+     "G1-best|medsiglip-v2": "sensitivity selection of the same fits",
+     "G1-best|rad-dino": "sensitivity selection of the same fits",
+     "G1-best|vit-b32-timm": "sensitivity selection of the same fits"
+    },
+    "default": null
+   },
+   "same_fits_as": [],
+   "same_fits_within": true,
+   "run_status": "post hoc",
+   "runbook_before_run": "yes",
+   "earlier_files": 0,
+   "mixed_files": 0,
+   "full_size_mimic": 1,
+   "note": "Primary arm of the folder (scaling fitted on the training rows): its cells did not exist in the first run. Contrasts T (final grids), C1 (C = 1), T-best-pca and T-best-full (other candidate sets) and G1 (picks on the first-run grids, a subset of the same fits); the two SVM arms (quantum and RBF, every grid point) are fitted in this run with no iteration cap (run.py:217 of this folder through 2026-11_bands_two_repetition_edges/edge_fits.py:48-49). The four other PCA candidates (logistic regression, random forest, gradient boosting, multilayer perceptron; run.py:244) and the five full-embedding candidates of vit-b32-timm (run.py:286) are fitted in this run by the unchanged script 2026-11_method_best_classical/run.py with its own iteration limits (logistic regression max_iter 5000, line 80; multilayer perceptron max_iter 500 with early stopping, lines 62-63). The full-embedding candidates of the two shared encoders are stored first-run fits. Left out: DG-q (quantum against quantum) and DG-rbf (classical against classical), 360 rows. Stored Holm is over the 15 cells of one label; interval is the two-level patient-cluster 90 percent bootstrap."
+  },
+  {
+   "id": "G8-05",
+   "file": "2026-11_two_repetition_finding_labels_widegrid/transductive_cells.csv",
+   "rows_in_file": 1800,
+   "rows_qualify": 1440,
+   "where": [
+    [
+     "contrast",
+     "in",
+     [
+      "T-rbf",
+      "T-best",
+      "C1-rbf",
+      "C1-best",
+      "T-best-pca",
+      "T-best-full",
+      "G1-rbf",
+      "G1-best"
+     ]
+    ]
+   ],
+   "order": [],
+   "experiment": "Two-repetition map, six finding labels, wide grids, transductive scaling, seeds 0 to 9",
+   "line": "two-repetition finding labels",
+   "label": "{label}",
+   "label_kind": "real",
+   "encoder": "{model}",
+   "cell": "q{q}",
+   "variant": "",
+   "protocol": "wide-grid run, seeds 0 to 9/transductive",
+   "metric": "{metric}",
+   "arm": "{first}",
+   "comparator": {
+    "t": "{second}",
+    "map": {
+     "svm_rbf_cv": "svm_rbf_cv (wide grid)",
+     "rbf_g1": "svm_rbf_cv (first-run grid)",
+     "best:pool": "best:pool",
+     "best:pca": "best:pca",
+     "best:full": "best:full"
+    },
+    "default": null
+   },
+   "models": {
+    "r2_tuned": {
+     "side": "q",
+     "role": "r2 tuned",
+     "kind": "pure quantum",
+     "weighted": 1,
+     "mis_scaled": 0,
+     "tuned": 1,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:217 through 2026-11_bands_two_repetition_edges/edge_fits.py:48 (SVC precomputed, class_weight balanced, no iteration cap); inner-CV F1 pick on the final 63-point grid (grids.json)"
+    },
+    "r2_g1": {
+     "side": "q",
+     "role": "r2 tuned",
+     "kind": "pure quantum",
+     "weighted": 1,
+     "mis_scaled": 0,
+     "tuned": 1,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:217 through 2026-11_bands_two_repetition_edges/edge_fits.py:48; inner-CV F1 pick on the 30 points of the first-run grid, a subset of the same fits (RUNBOOK.md:75-76)"
+    },
+    "r2_C1": {
+     "side": "q",
+     "role": "r2_C1",
+     "kind": "pure quantum",
+     "weighted": 1,
+     "mis_scaled": 0,
+     "tuned": 0,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:217 through 2026-11_bands_two_repetition_edges/edge_fits.py:48; the grid point C = 1, beta = 1 of the same fits (RUNBOOK.md:93)"
+    },
+    "svm_rbf_cv (wide grid)": {
+     "side": "c",
+     "role": "svm_rbf_cv",
+     "class": "tuned or matched classical",
+     "weighted": 1,
+     "tuned": 1,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:217 through 2026-11_bands_two_repetition_edges/edge_fits.py:49 (SVC rbf, class_weight balanced, no iteration cap); inner-CV F1 pick on the final 56-point grid (grids.json)"
+    },
+    "svm_rbf_cv (first-run grid)": {
+     "side": "c",
+     "role": "svm_rbf_cv",
+     "class": "tuned or matched classical",
+     "weighted": 1,
+     "tuned": 1,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:217 through 2026-11_bands_two_repetition_edges/edge_fits.py:49; inner-CV F1 pick on the stored 20-point grid, a subset of the same fits (RUNBOOK.md:75-76)"
+    },
+    "best:pool": {
+     "side": "c",
+     "role": "best classical model",
+     "class": "best tuned classical set",
+     "weighted": 1,
+     "tuned": 1,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:244, 286 and RUNBOOK.md:77-82: ten tuned class-balanced candidates (four PCA candidates fitted here, rbf_g1, five on the full embedding), best by inner-CV F1"
+    },
+    "best:pca": {
+     "side": "c",
+     "role": "best classical model",
+     "class": "best tuned classical set",
+     "weighted": 1,
+     "tuned": 1,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:244 and RUNBOOK.md:77-82: four PCA candidates fitted here plus rbf_g1, best by inner-CV F1"
+    },
+    "best:full": {
+     "side": "c",
+     "role": "best classical model",
+     "class": "best tuned classical set",
+     "weighted": 1,
+     "tuned": 1,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:286 and RUNBOOK.md:79-81: five candidates on the full embedding (stored first-run fits for MedSigLIP v2 and RAD-DINO, fitted here for ViT-B/32), best by inner-CV F1"
+    }
+   },
+   "n": "n_seeds",
+   "delta": "delta_mean",
+   "delta_sign": 1,
+   "p": "p_signflip_two_sided",
+   "p_kind": "two",
+   "lo": "two_lo90",
+   "hi": "two_hi90",
+   "holm_stored": "p_holm_family",
+   "reading_kind": {
+    "t": "{contrast}|{model}",
+    "map": {
+     "T-rbf|medsiglip-v2": "wider or other tuning grid, or refit, of the same units",
+     "T-rbf|rad-dino": "wider or other tuning grid, or refit, of the same units",
+     "T-rbf|vit-b32-timm": "first seed set of the run",
+     "T-best|medsiglip-v2": "wider or other tuning grid, or refit, of the same units",
+     "T-best|rad-dino": "wider or other tuning grid, or refit, of the same units",
+     "T-best|vit-b32-timm": "first seed set of the run",
+     "C1-rbf|medsiglip-v2": "wider or other tuning grid, or refit, of the same units",
+     "C1-rbf|rad-dino": "wider or other tuning grid, or refit, of the same units",
+     "C1-rbf|vit-b32-timm": "first seed set of the run",
+     "C1-best|medsiglip-v2": "wider or other tuning grid, or refit, of the same units",
+     "C1-best|rad-dino": "wider or other tuning grid, or refit, of the same units",
+     "C1-best|vit-b32-timm": "first seed set of the run",
+     "T-best-pca|medsiglip-v2": "other candidate set of the best classical model",
+     "T-best-pca|rad-dino": "other candidate set of the best classical model",
+     "T-best-pca|vit-b32-timm": "other candidate set of the best classical model",
+     "T-best-full|medsiglip-v2": "other candidate set of the best classical model",
+     "T-best-full|rad-dino": "other candidate set of the best classical model",
+     "T-best-full|vit-b32-timm": "other candidate set of the best classical model",
+     "G1-rbf|medsiglip-v2": "stored grids computed again",
+     "G1-rbf|rad-dino": "stored grids computed again",
+     "G1-rbf|vit-b32-timm": "sensitivity selection of the same fits",
+     "G1-best|medsiglip-v2": "stored grids computed again",
+     "G1-best|rad-dino": "stored grids computed again",
+     "G1-best|vit-b32-timm": "sensitivity selection of the same fits"
+    },
+    "default": null
+   },
+   "same_fits_as": [],
+   "same_fits_within": true,
+   "run_status": "post hoc",
+   "runbook_before_run": "yes",
+   "earlier_files": 0,
+   "mixed_files": 0,
+   "full_size_mimic": 1,
+   "note": "Band-table path (final scaling on training plus test rows), written with the empty variant of the first run: the cells of MedSigLIP v2 and RAD-DINO are later readings of first-run cells, the ViT-B/32 cells are new. Contrasts T (final grids), C1 (C = 1), T-best-pca and T-best-full (other candidate sets) and G1 (picks on the first-run grids, a subset of the same fits); the two SVM arms (quantum and RBF, every grid point) are fitted in this run with no iteration cap (run.py:217 of this folder through 2026-11_bands_two_repetition_edges/edge_fits.py:48-49). The four other PCA candidates (logistic regression, random forest, gradient boosting, multilayer perceptron; run.py:244) and the five full-embedding candidates of vit-b32-timm (run.py:286) are fitted in this run by the unchanged script 2026-11_method_best_classical/run.py with its own iteration limits (logistic regression max_iter 5000, line 80; multilayer perceptron max_iter 500 with early stopping, lines 62-63). The full-embedding candidates of the two shared encoders are stored first-run fits. Left out: DG-q (quantum against quantum) and DG-rbf (classical against classical), 360 rows. Stored Holm is over the 15 cells of one label; interval is the two-level patient-cluster 90 percent bootstrap."
+  },
+  {
+   "id": "G8-06",
+   "file": "2026-11_two_repetition_finding_labels_widegrid/transductive_holdout_cells.csv",
+   "rows_in_file": 1800,
+   "rows_qualify": 1440,
+   "where": [
+    [
+     "contrast",
+     "in",
+     [
+      "T-rbf",
+      "T-best",
+      "C1-rbf",
+      "C1-best",
+      "T-best-pca",
+      "T-best-full",
+      "G1-rbf",
+      "G1-best"
+     ]
+    ]
+   ],
+   "order": [],
+   "experiment": "Two-repetition map, six finding labels, wide grids, transductive scaling, seeds 10 to 19",
+   "line": "two-repetition finding labels",
+   "label": "{label}",
+   "label_kind": "real",
+   "encoder": "{model}",
+   "cell": "q{q}",
+   "variant": "",
+   "protocol": "wide-grid run, seeds 10 to 19/transductive",
+   "metric": "{metric}",
+   "arm": "{first}",
+   "comparator": {
+    "t": "{second}",
+    "map": {
+     "svm_rbf_cv": "svm_rbf_cv (wide grid)",
+     "rbf_g1": "svm_rbf_cv (first-run grid)",
+     "best:pool": "best:pool",
+     "best:pca": "best:pca",
+     "best:full": "best:full"
+    },
+    "default": null
+   },
+   "models": {
+    "r2_tuned": {
+     "side": "q",
+     "role": "r2 tuned",
+     "kind": "pure quantum",
+     "weighted": 1,
+     "mis_scaled": 0,
+     "tuned": 1,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:217 through 2026-11_bands_two_repetition_edges/edge_fits.py:48 (SVC precomputed, class_weight balanced, no iteration cap); inner-CV F1 pick on the final 63-point grid (grids.json)"
+    },
+    "r2_g1": {
+     "side": "q",
+     "role": "r2 tuned",
+     "kind": "pure quantum",
+     "weighted": 1,
+     "mis_scaled": 0,
+     "tuned": 1,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:217 through 2026-11_bands_two_repetition_edges/edge_fits.py:48; inner-CV F1 pick on the 30 points of the first-run grid, a subset of the same fits (RUNBOOK.md:75-76)"
+    },
+    "r2_C1": {
+     "side": "q",
+     "role": "r2_C1",
+     "kind": "pure quantum",
+     "weighted": 1,
+     "mis_scaled": 0,
+     "tuned": 0,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:217 through 2026-11_bands_two_repetition_edges/edge_fits.py:48; the grid point C = 1, beta = 1 of the same fits (RUNBOOK.md:93)"
+    },
+    "svm_rbf_cv (wide grid)": {
+     "side": "c",
+     "role": "svm_rbf_cv",
+     "class": "tuned or matched classical",
+     "weighted": 1,
+     "tuned": 1,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:217 through 2026-11_bands_two_repetition_edges/edge_fits.py:49 (SVC rbf, class_weight balanced, no iteration cap); inner-CV F1 pick on the final 56-point grid (grids.json)"
+    },
+    "svm_rbf_cv (first-run grid)": {
+     "side": "c",
+     "role": "svm_rbf_cv",
+     "class": "tuned or matched classical",
+     "weighted": 1,
+     "tuned": 1,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:217 through 2026-11_bands_two_repetition_edges/edge_fits.py:49; inner-CV F1 pick on the stored 20-point grid, a subset of the same fits (RUNBOOK.md:75-76)"
+    },
+    "best:pool": {
+     "side": "c",
+     "role": "best classical model",
+     "class": "best tuned classical set",
+     "weighted": 1,
+     "tuned": 1,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:244, 286 and RUNBOOK.md:77-82: ten tuned class-balanced candidates (four PCA candidates fitted here, rbf_g1, five on the full embedding), best by inner-CV F1"
+    },
+    "best:pca": {
+     "side": "c",
+     "role": "best classical model",
+     "class": "best tuned classical set",
+     "weighted": 1,
+     "tuned": 1,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:244 and RUNBOOK.md:77-82: four PCA candidates fitted here plus rbf_g1, best by inner-CV F1"
+    },
+    "best:full": {
+     "side": "c",
+     "role": "best classical model",
+     "class": "best tuned classical set",
+     "weighted": 1,
+     "tuned": 1,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:286 and RUNBOOK.md:79-81: five candidates on the full embedding (stored first-run fits for MedSigLIP v2 and RAD-DINO, fitted here for ViT-B/32), best by inner-CV F1"
+    }
+   },
+   "n": "n_seeds",
+   "delta": "delta_mean",
+   "delta_sign": 1,
+   "p": "p_signflip_two_sided",
+   "p_kind": "two",
+   "lo": "two_lo90",
+   "hi": "two_hi90",
+   "holm_stored": "p_holm_family",
+   "reading_kind": {
+    "t": "{contrast}|{model}",
+    "map": {
+     "T-rbf|medsiglip-v2": "wider or other tuning grid, or refit, of the same units",
+     "T-rbf|rad-dino": "wider or other tuning grid, or refit, of the same units",
+     "T-rbf|vit-b32-timm": "other seeds or splits",
+     "T-best|medsiglip-v2": "wider or other tuning grid, or refit, of the same units",
+     "T-best|rad-dino": "wider or other tuning grid, or refit, of the same units",
+     "T-best|vit-b32-timm": "other seeds or splits",
+     "C1-rbf|medsiglip-v2": "wider or other tuning grid, or refit, of the same units",
+     "C1-rbf|rad-dino": "wider or other tuning grid, or refit, of the same units",
+     "C1-rbf|vit-b32-timm": "other seeds or splits",
+     "C1-best|medsiglip-v2": "wider or other tuning grid, or refit, of the same units",
+     "C1-best|rad-dino": "wider or other tuning grid, or refit, of the same units",
+     "C1-best|vit-b32-timm": "other seeds or splits",
+     "T-best-pca|medsiglip-v2": "other candidate set of the best classical model",
+     "T-best-pca|rad-dino": "other candidate set of the best classical model",
+     "T-best-pca|vit-b32-timm": "other candidate set of the best classical model",
+     "T-best-full|medsiglip-v2": "other candidate set of the best classical model",
+     "T-best-full|rad-dino": "other candidate set of the best classical model",
+     "T-best-full|vit-b32-timm": "other candidate set of the best classical model",
+     "G1-rbf|medsiglip-v2": "stored grids computed again",
+     "G1-rbf|rad-dino": "stored grids computed again",
+     "G1-rbf|vit-b32-timm": "sensitivity selection of the same fits",
+     "G1-best|medsiglip-v2": "stored grids computed again",
+     "G1-best|rad-dino": "stored grids computed again",
+     "G1-best|vit-b32-timm": "sensitivity selection of the same fits"
+    },
+    "default": null
+   },
+   "same_fits_as": [],
+   "same_fits_within": true,
+   "run_status": "post hoc",
+   "runbook_before_run": "yes",
+   "earlier_files": 0,
+   "mixed_files": 0,
+   "full_size_mimic": 1,
+   "note": "Band-table path (final scaling on training plus test rows), written with the empty variant of the first run: the cells of MedSigLIP v2 and RAD-DINO are later readings of first-run cells, the ViT-B/32 cells are new. Contrasts T (final grids), C1 (C = 1), T-best-pca and T-best-full (other candidate sets) and G1 (picks on the first-run grids, a subset of the same fits); the two SVM arms (quantum and RBF, every grid point) are fitted in this run with no iteration cap (run.py:217 of this folder through 2026-11_bands_two_repetition_edges/edge_fits.py:48-49). The four other PCA candidates (logistic regression, random forest, gradient boosting, multilayer perceptron; run.py:244) and the five full-embedding candidates of vit-b32-timm (run.py:286) are fitted in this run by the unchanged script 2026-11_method_best_classical/run.py with its own iteration limits (logistic regression max_iter 5000, line 80; multilayer perceptron max_iter 500 with early stopping, lines 62-63). The full-embedding candidates of the two shared encoders are stored first-run fits. Left out: DG-q (quantum against quantum) and DG-rbf (classical against classical), 360 rows. Stored Holm is over the 15 cells of one label; interval is the two-level patient-cluster 90 percent bootstrap."
+  },
+  {
+   "id": "G8-07",
+   "file": "2026-11_two_repetition_finding_labels_widegrid/transductive_pooled20_cells.csv",
+   "rows_in_file": 1800,
+   "rows_qualify": 1440,
+   "where": [
+    [
+     "contrast",
+     "in",
+     [
+      "T-rbf",
+      "T-best",
+      "C1-rbf",
+      "C1-best",
+      "T-best-pca",
+      "T-best-full",
+      "G1-rbf",
+      "G1-best"
+     ]
+    ]
+   ],
+   "order": [],
+   "experiment": "Two-repetition map, six finding labels, wide grids, transductive scaling, 20 seeds pooled",
+   "line": "two-repetition finding labels",
+   "label": "{label}",
+   "label_kind": "real",
+   "encoder": "{model}",
+   "cell": "q{q}",
+   "variant": "",
+   "protocol": "wide-grid run, 20 seeds pooled/transductive",
+   "metric": "{metric}",
+   "arm": "{first}",
+   "comparator": {
+    "t": "{second}",
+    "map": {
+     "svm_rbf_cv": "svm_rbf_cv (wide grid)",
+     "rbf_g1": "svm_rbf_cv (first-run grid)",
+     "best:pool": "best:pool",
+     "best:pca": "best:pca",
+     "best:full": "best:full"
+    },
+    "default": null
+   },
+   "models": {
+    "r2_tuned": {
+     "side": "q",
+     "role": "r2 tuned",
+     "kind": "pure quantum",
+     "weighted": 1,
+     "mis_scaled": 0,
+     "tuned": 1,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:217 through 2026-11_bands_two_repetition_edges/edge_fits.py:48 (SVC precomputed, class_weight balanced, no iteration cap); inner-CV F1 pick on the final 63-point grid (grids.json)"
+    },
+    "r2_g1": {
+     "side": "q",
+     "role": "r2 tuned",
+     "kind": "pure quantum",
+     "weighted": 1,
+     "mis_scaled": 0,
+     "tuned": 1,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:217 through 2026-11_bands_two_repetition_edges/edge_fits.py:48; inner-CV F1 pick on the 30 points of the first-run grid, a subset of the same fits (RUNBOOK.md:75-76)"
+    },
+    "r2_C1": {
+     "side": "q",
+     "role": "r2_C1",
+     "kind": "pure quantum",
+     "weighted": 1,
+     "mis_scaled": 0,
+     "tuned": 0,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:217 through 2026-11_bands_two_repetition_edges/edge_fits.py:48; the grid point C = 1, beta = 1 of the same fits (RUNBOOK.md:93)"
+    },
+    "svm_rbf_cv (wide grid)": {
+     "side": "c",
+     "role": "svm_rbf_cv",
+     "class": "tuned or matched classical",
+     "weighted": 1,
+     "tuned": 1,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:217 through 2026-11_bands_two_repetition_edges/edge_fits.py:49 (SVC rbf, class_weight balanced, no iteration cap); inner-CV F1 pick on the final 56-point grid (grids.json)"
+    },
+    "svm_rbf_cv (first-run grid)": {
+     "side": "c",
+     "role": "svm_rbf_cv",
+     "class": "tuned or matched classical",
+     "weighted": 1,
+     "tuned": 1,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:217 through 2026-11_bands_two_repetition_edges/edge_fits.py:49; inner-CV F1 pick on the stored 20-point grid, a subset of the same fits (RUNBOOK.md:75-76)"
+    },
+    "best:pool": {
+     "side": "c",
+     "role": "best classical model",
+     "class": "best tuned classical set",
+     "weighted": 1,
+     "tuned": 1,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:244, 286 and RUNBOOK.md:77-82: ten tuned class-balanced candidates (four PCA candidates fitted here, rbf_g1, five on the full embedding), best by inner-CV F1"
+    },
+    "best:pca": {
+     "side": "c",
+     "role": "best classical model",
+     "class": "best tuned classical set",
+     "weighted": 1,
+     "tuned": 1,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:244 and RUNBOOK.md:77-82: four PCA candidates fitted here plus rbf_g1, best by inner-CV F1"
+    },
+    "best:full": {
+     "side": "c",
+     "role": "best classical model",
+     "class": "best tuned classical set",
+     "weighted": 1,
+     "tuned": 1,
+     "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:286 and RUNBOOK.md:79-81: five candidates on the full embedding (stored first-run fits for MedSigLIP v2 and RAD-DINO, fitted here for ViT-B/32), best by inner-CV F1"
+    }
+   },
+   "n": "n_seeds",
+   "delta": "delta_mean",
+   "delta_sign": 1,
+   "p": "p_signflip_two_sided",
+   "p_kind": "two",
+   "lo": "two_lo90",
+   "hi": "two_hi90",
+   "holm_stored": "p_holm_family",
+   "reading_kind": {
+    "t": "{contrast}|{model}",
+    "map": {
+     "T-rbf|medsiglip-v2": "pooled seeds (overlaps a reading already counted)",
+     "T-rbf|rad-dino": "pooled seeds (overlaps a reading already counted)",
+     "T-rbf|vit-b32-timm": "pooled seeds (overlaps a reading already counted)",
+     "T-best|medsiglip-v2": "pooled seeds (overlaps a reading already counted)",
+     "T-best|rad-dino": "pooled seeds (overlaps a reading already counted)",
+     "T-best|vit-b32-timm": "pooled seeds (overlaps a reading already counted)",
+     "C1-rbf|medsiglip-v2": "pooled seeds (overlaps a reading already counted)",
+     "C1-rbf|rad-dino": "pooled seeds (overlaps a reading already counted)",
+     "C1-rbf|vit-b32-timm": "pooled seeds (overlaps a reading already counted)",
+     "C1-best|medsiglip-v2": "pooled seeds (overlaps a reading already counted)",
+     "C1-best|rad-dino": "pooled seeds (overlaps a reading already counted)",
+     "C1-best|vit-b32-timm": "pooled seeds (overlaps a reading already counted)",
+     "T-best-pca|medsiglip-v2": "other candidate set of the best classical model",
+     "T-best-pca|rad-dino": "other candidate set of the best classical model",
+     "T-best-pca|vit-b32-timm": "other candidate set of the best classical model",
+     "T-best-full|medsiglip-v2": "other candidate set of the best classical model",
+     "T-best-full|rad-dino": "other candidate set of the best classical model",
+     "T-best-full|vit-b32-timm": "other candidate set of the best classical model",
+     "G1-rbf|medsiglip-v2": "stored grids computed again",
+     "G1-rbf|rad-dino": "stored grids computed again",
+     "G1-rbf|vit-b32-timm": "sensitivity selection of the same fits",
+     "G1-best|medsiglip-v2": "stored grids computed again",
+     "G1-best|rad-dino": "stored grids computed again",
+     "G1-best|vit-b32-timm": "sensitivity selection of the same fits"
+    },
+    "default": null
+   },
+   "same_fits_as": [],
+   "same_fits_within": true,
+   "run_status": "post hoc",
+   "runbook_before_run": "yes",
+   "earlier_files": 0,
+   "mixed_files": 0,
+   "full_size_mimic": 1,
+   "note": "Band-table path (final scaling on training plus test rows), written with the empty variant of the first run: the cells of MedSigLIP v2 and RAD-DINO are later readings of first-run cells, the ViT-B/32 cells are new. Contrasts T (final grids), C1 (C = 1), T-best-pca and T-best-full (other candidate sets) and G1 (picks on the first-run grids, a subset of the same fits); the two SVM arms (quantum and RBF, every grid point) are fitted in this run with no iteration cap (run.py:217 of this folder through 2026-11_bands_two_repetition_edges/edge_fits.py:48-49). The four other PCA candidates (logistic regression, random forest, gradient boosting, multilayer perceptron; run.py:244) and the five full-embedding candidates of vit-b32-timm (run.py:286) are fitted in this run by the unchanged script 2026-11_method_best_classical/run.py with its own iteration limits (logistic regression max_iter 5000, line 80; multilayer perceptron max_iter 500 with early stopping, lines 62-63). The full-embedding candidates of the two shared encoders are stored first-run fits. Left out: DG-q (quantum against quantum) and DG-rbf (classical against classical), 360 rows. Stored Holm is over the 15 cells of one label; interval is the two-level patient-cluster 90 percent bootstrap."
+  }
+ ],
+ "overrides": {},
+ "duplicate_checks": [
+  {
+   "id": "G8-D01",
+   "file": "2026-11_bands_two_repetition_edges/cells.csv",
+   "where": [
+    [
+     "family",
+     "in",
+     [
+      "R-rbf",
+      "U-rbfw",
+      "U025-rbfw"
+     ]
+    ]
+   ],
+   "rows": 2160,
+   "original_file": "2026-11_bands_two_repetition_widegrid/cells.csv",
+   "original_where": [
+    [
+     "family",
+     "in",
+     [
+      "R-rbf",
+      "U-rbfw",
+      "U025-rbfw"
+     ]
+    ]
+   ],
+   "keys": [
+    [
+     "seeds_set",
+     "seeds_set"
+    ],
+    [
+     "prep",
+     "prep"
+    ],
+    [
+     "metric",
+     "metric"
+    ],
+    [
+     "family",
+     "family"
+    ],
+    [
+     "model",
+     "model"
+    ],
+    [
+     "q",
+     "q"
+    ],
+    [
+     "first",
+     "first"
+    ],
+    [
+     "second",
+     "second"
+    ]
+   ],
+   "delta": "delta_mean",
+   "original_delta": "delta_mean",
+   "sign": 1,
+   "rows_with_counterpart": 2160,
+   "identical_expected": 2160,
+   "note": "Families R-rbf, U-rbfw and U025-rbfw of the edges table: both sides are stored fits of the wide-grid run, written once per grid (four copies of each stage 1 row); no reader."
+  }
+ ],
+ "covered": [
+  {
+   "file": "2026-11_bands_two_repetition_edges/cells.csv and the six *_cells.csv tables of 2026-11_two_repetition_finding_labels_widegrid",
+   "pairings": "first_mean and second_mean of every row",
+   "covered_by": [
+    "G8-01",
+    "G8-02",
+    "G8-03",
+    "G8-04",
+    "G8-05",
+    "G8-06",
+    "G8-07",
+    "G8-D01"
+   ],
+   "check": "each row also stores the paired difference: delta_mean equals first_mean minus second_mean to 1e-9 in 10800 of 10800 read rows. Means without a difference are stored at a pooled level only: the six tuning summary tables of 2026-11_two_repetition_finding_labels_widegrid hold the mean test F1 of six models per label, pooled over the 15 cells of the label; they are read by the means-only readers G9-M01 to G9-M06 (amendment 9, lca_readers_stage3b.json)"
+  }
+ ],
+ "not_read": [
+  {
+   "file": "2026-11_bands_two_repetition_edges/family_level.csv, counts.csv, reading.csv, repro_check.csv",
+   "reason": "pooled over the 15 cells of a family (family level) with stored differences or counts; the cells are read by G8-01 (rule L)"
+  },
+  {
+   "file": "2026-11_bands_two_repetition_edges/picks.csv",
+   "reason": "per-fit table: one row per unit and grid with the picked point of the quantum arm only"
+  },
+  {
+   "file": "2026-11_bands_two_repetition_edges/picks_without_stopped.csv",
+   "reason": "pooled over units, quantum arm only (mean test F1 with and without candidates stopped at the time limit); no classical side"
+  },
+  {
+   "file": "2026-11_bands_two_repetition_edges/edge_stages.csv, plateau.csv, stopped_summary.csv",
+   "reason": "inner-CV scores, shares of picks on a grid edge and fit times; no test means of two models"
+  },
+  {
+   "file": "2026-11_bands_two_repetition_edges/smoke_check.csv, control_same_node.csv, recount_check.csv, fold_check.csv, unit_nodes.csv, task_nodes.csv, node_families.csv, smoke_fit_times.csv",
+   "reason": "checks and node records"
+  },
+  {
+   "file": "2026-11_two_repetition_finding_labels_widegrid/{train_only,transductive}_[holdout_|pooled20_]label_level.csv, label_level_shared.csv, label_encoder_level.csv, q_level.csv, overall_level.csv, overall_level_shared.csv",
+   "reason": "pooled over cells (label, label and encoder, q or all labels; the _shared files over the two shared encoders only) with stored differences; the cells are read by G8-02 to G8-07 (rule L)"
+  },
+  {
+   "file": "2026-11_two_repetition_finding_labels_widegrid/answer.csv, replication.csv, family_repro_check.csv",
+   "reason": "pooled levels side by side for the two seed sets, with stored differences and words"
+  },
+  {
+   "file": "2026-11_two_repetition_finding_labels_widegrid/{train_only,transductive}_[holdout_|pooled20_]all_results.csv",
+   "reason": "per-fit tables: one row per label, encoder, q, seed and classifier (they also hold svm_rbf_bal and the single candidates, which no cell table pairs)"
+  },
+  {
+   "file": "2026-11_two_repetition_finding_labels_widegrid/{train_only,transductive}_[holdout_|pooled20_]tuning_summary.csv",
+   "reason": "pooled over the 15 cells of a label (and over all labels): shares of picks, counts of fits, inner-CV scores, and the mean test F1 of six models per label (items mean_test_f1 and mean_test_f1_all_cells). The model means are read, as means-only pooled readings, by G9-M01 to G9-M06 (amendment 9, lca_readers_stage3b.json); the other items hold no held-out mean of two models and stay unread"
+  },
+  {
+   "file": "2026-11_two_repetition_finding_labels_widegrid/edge_stages.csv, plateau.csv, edge_shares_by_label.csv, stopped_summary.csv, grids.json",
+   "reason": "inner-CV scores, edge shares, fit times and the final grids"
+  },
+  {
+   "file": "2026-11_two_repetition_finding_labels_widegrid/repro_check.csv, holdout_repro_check.csv, smoke_check.csv, control_same_node.csv, control_fit_times.csv, recount_check.csv, label_counts_vit.csv, label_counts_vit_summary.csv, join_check_vit.csv, unit_nodes.csv",
+   "reason": "reproduction checks against the first run, label counts of the ViT-B/32 join and node records"
+  },
+  {
+   "file": "2026-11_two_repetition_finding_labels_widegrid/{train_only,transductive}_[holdout_|pooled20_]counts.csv, {train_only,transductive}_[holdout_|pooled20_]fold_check.csv",
+   "reason": "verdict counts and fold signatures; no model means; the counts tables also store a mean difference pooled over cells (mean_delta), whose cells are read by G8-02 to G8-07 (rule L)"
+  },
+  {
+   "file": "2026-11_two_repetition_finding_labels_widegrid/answer_counts.csv",
+   "reason": "counts of labels by verdict word for each contrast, preprocessing arm and metric; no model means and no differences"
+  },
+  {
+   "file": "2026-11_two_repetition_finding_labels_widegrid/node_families.csv, task_nodes.csv, smoke_fit_times.csv",
+   "reason": "node records (units per CPU family; host, CPU, time limit and exit code of each array task) and fit times of the smoke test per arm and C; no test scores"
+  }
+ ],
+ "file_md5": {
+  "2026-11_bands_two_repetition_edges/cells.csv": "570108ad06d19b2e4697405ad4f4ea7f",
+  "2026-11_two_repetition_finding_labels_widegrid/train_only_cells.csv": "8345348dde028927ba8c740fbe1aab90",
+  "2026-11_two_repetition_finding_labels_widegrid/train_only_holdout_cells.csv": "d04dedf28ad540eb6c5c9ccfe129d7e8",
+  "2026-11_two_repetition_finding_labels_widegrid/train_only_pooled20_cells.csv": "771d273c2f6315119404f3b19a521134",
+  "2026-11_two_repetition_finding_labels_widegrid/transductive_cells.csv": "e166cb51fe69f8c2c480fcd919b5025a",
+  "2026-11_two_repetition_finding_labels_widegrid/transductive_holdout_cells.csv": "7d624a51d0f8abfe28684fd3b1a5b9f2",
+  "2026-11_two_repetition_finding_labels_widegrid/transductive_pooled20_cells.csv": "adffcdc3814570f9f62d1e66d079027e"
+ },
+ "first_commit_unix": {
+  "2026-11_bands_two_repetition_edges/cells.csv": 1795245391,
+  "2026-11_two_repetition_finding_labels_widegrid/train_only_cells.csv": 1795256942,
+  "2026-11_two_repetition_finding_labels_widegrid/train_only_holdout_cells.csv": 1795260804,
+  "2026-11_two_repetition_finding_labels_widegrid/train_only_pooled20_cells.csv": 1795260804,
+  "2026-11_two_repetition_finding_labels_widegrid/transductive_cells.csv": 1795256942,
+  "2026-11_two_repetition_finding_labels_widegrid/transductive_holdout_cells.csv": 1795260804,
+  "2026-11_two_repetition_finding_labels_widegrid/transductive_pooled20_cells.csv": 1795260804
+ }
+}

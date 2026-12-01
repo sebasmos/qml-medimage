@@ -1,0 +1,23 @@
+{
+  "shuffle_seed": 20261125,
+  "pool_rows": 42837,
+  "pool_unique_patients": 42837,
+  "pool_pos_count": 13626,
+  "pool_pos_rate": 0.31809,
+  "n_subsets": 18,
+  "subset_size": 2370,
+  "assigned_patients": 42660,
+  "unused_patients": 177,
+  "pairwise_pairs_checked": 153,
+  "max_pairwise_patient_overlap": 0,
+  "total_pairwise_patient_overlap": 0,
+  "subset_pos_rate_min": 0.304641,
+  "subset_pos_rate_mean": 0.318097,
+  "subset_pos_rate_max": 0.32827,
+  "encoders": [
+    "medsiglip-v2",
+    "rad-dino"
+  ],
+  "medsiglip_dim": 1152,
+  "raddino_dim": 768
+}

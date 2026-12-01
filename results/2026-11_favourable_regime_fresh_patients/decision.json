@@ -1,0 +1,126 @@
+{
+ "post_hoc": true,
+ "complete": true,
+ "units": 70,
+ "units_expected": 70,
+ "draws": 7,
+ "draws_with_all_units": 7,
+ "degenerate_units": 0,
+ "candidates": [
+  "pca:logreg",
+  "pca:svm_rbf",
+  "pca:rf",
+  "pca:hgb",
+  "pca:mlp",
+  "full:logreg",
+  "full:svm_rbf",
+  "full:rf",
+  "full:hgb",
+  "full:mlp",
+  "pca:krr_rbf",
+  "pca:mlp_stage_grids",
+  "pca:hgb_retuned",
+  "full:mlp_stage_grids",
+  "full:hgb_retuned",
+  "pca:svm_rbf_no_cap",
+  "pca:svm_linear_no_cap"
+ ],
+ "test": "exact two-sided paired sign-flip test over the 7 draws, per encoder; adjusted p = 2 x p (two encoders); ahead = mean D above 0 and adjusted p below 0.05",
+ "smallest_attainable_adjusted_p": 0.03125,
+ "smallest_attainable_p_times_12_as_in_the_stored_tables": 0.1875,
+ "outcome": "LEAD PRESENT ON FRESH PATIENTS AT A SIZE INSIDE THE STORED RANGE",
+ "per_encoder": {
+  "medsiglip-448-v2": {
+   "n_draws": 7,
+   "lead_mean": 0.021579264617239306,
+   "lead_sd_over_draws": 0.00715820669269455,
+   "lead_min": 0.012658227848101288,
+   "lead_max": 0.02953586497890297,
+   "draws_ahead": 7,
+   "draws_tied": 0,
+   "draws_behind": 0,
+   "p_two_sided": 0.015625,
+   "smallest_attainable_p": 0.015625,
+   "p_adjusted_two_encoders": 0.03125,
+   "smallest_attainable_adjusted_p": 0.03125,
+   "reading": "ahead",
+   "p_times_12_as_in_the_stored_tables": 0.1875,
+   "smallest_attainable_p_times_12": 0.1875,
+   "quantum_svm_test_acc_mean": 0.9693791440626883,
+   "best_classical_test_acc_mean": 0.9477998794454491,
+   "stored_lead_20_seeds_after_all_controls": 0.020145906463851376,
+   "ratio_to_the_stored_lead": 1.071148853786245,
+   "stored_range_low": 0.01549379245369035,
+   "stored_range_high": 0.02486513592778883,
+   "position_in_the_stored_range": "inside"
+  },
+  "rad-dino": {
+   "n_draws": 7,
+   "lead_mean": 0.0212176009644364,
+   "lead_sd_over_draws": 0.007151097066680091,
+   "lead_min": 0.012658227848101222,
+   "lead_max": 0.032911392405063265,
+   "draws_ahead": 7,
+   "draws_tied": 0,
+   "draws_behind": 0,
+   "p_two_sided": 0.015625,
+   "smallest_attainable_p": 0.015625,
+   "p_adjusted_two_encoders": 0.03125,
+   "smallest_attainable_adjusted_p": 0.03125,
+   "reading": "ahead",
+   "p_times_12_as_in_the_stored_tables": 0.1875,
+   "smallest_attainable_p_times_12": 0.1875,
+   "quantum_svm_test_acc_mean": 0.9716696805304401,
+   "best_classical_test_acc_mean": 0.9504520795660037,
+   "stored_lead_20_seeds_after_all_controls": 0.013212424210190482,
+   "ratio_to_the_stored_lead": 1.6058825108015895,
+   "stored_range_low": 0.009376358138191973,
+   "stored_range_high": 0.017066573464828955,
+   "position_in_the_stored_range": "above"
+  }
+ },
+ "lead_by_qubit_count": {
+  "medsiglip-448-v2": {
+   "4": 0.005424954792043428,
+   "6": 0.019891500904159126,
+   "8": 0.019891500904159126,
+   "11": 0.027124773960217,
+   "16": 0.03556359252561785
+  },
+  "rad-dino": {
+   "4": 0.001205545509342947,
+   "6": 0.012055455093429772,
+   "8": 0.02471368294153104,
+   "11": 0.027124773960216984,
+   "16": 0.040988547317661266
+  }
+ },
+ "stored_lead_by_qubit_count": {
+  "medsiglip-448-v2": {
+   "4": 0.007146402864943458,
+   "6": 0.010726695741587772,
+   "8": 0.018079636918058355,
+   "11": 0.025660390738573912,
+   "16": 0.03911640605609332
+  },
+  "rad-dino": {
+   "4": 0.0025210084033613356,
+   "6": 0.008202141616140112,
+   "8": 0.015354749494734605,
+   "11": 0.019166400737510185,
+   "16": 0.020817820799205754
+  }
+ },
+ "best_classical_pick_counts": {
+  "pca:mlp_stage_grids": 57,
+  "pca:svm_rbf": 13
+ },
+ "pool_counts": {
+  "training_pool_rows_outside_all_stored_subsets": 13437,
+  "test_rows_outside_all_stored_subsets": 2224,
+  "disjoint_training_draws_that_fit": 7,
+  "disjoint_test_draws_that_fit": 9,
+  "draws_used": 7
+ },
+ "code_versions": 1
+}

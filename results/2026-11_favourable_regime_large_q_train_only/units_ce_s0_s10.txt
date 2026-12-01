@@ -1,0 +1,16 @@
+medsiglip-448:20:0
+rad-dino:20:0
+medsiglip-448:20:10
+rad-dino:20:10
+medsiglip-448:24:0
+rad-dino:24:0
+medsiglip-448:24:10
+rad-dino:24:10
+medsiglip-448:28:0
+rad-dino:28:0
+medsiglip-448:28:10
+rad-dino:28:10
+medsiglip-448:32:0
+rad-dino:32:0
+medsiglip-448:32:10
+rad-dino:32:10

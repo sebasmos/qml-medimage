@@ -1,0 +1,8 @@
+item,q_cv,n_draws,gap,lo90_testrows,lo90_two_level,supported,label,encoder,d_cv,lo90,hi90,level_with_logreg,diff_to_logreg,best_classical,diff,matches
+a_covertype_advantage_at_cv_q,20.0,20.0,0.0011257238292988136,-0.00030432036236367895,-0.001821837213676406,False,,,,,,,,,,
+b_echo_quantum_vs_rbf,,,-2.0326442669249545e-05,,,False,gender,vjepa2-vitl,full,-0.00017858663915535923,0.00012225646501106687,True,-0.0029134567825951363,,,
+b_echo_quantum_vs_rbf,,,9.711522608646384e-05,,,False,gender,vjepa2.1-vitl-mimic-pt-100,full,-9.262142472704623e-06,0.00020830852231662467,True,0.008302222583581154,,,
+b_echo_quantum_vs_rbf,,,-1.6812147785483234e-05,,,False,ins,vjepa2-vitl,full,-0.0001859843497448277,0.00015700130923811386,True,-0.0026798563570092915,,,
+b_echo_quantum_vs_rbf,,,0.0001277723231698502,,,False,ins,vjepa2.1-vitl-mimic-pt-100,full,-3.267879954792496e-05,0.0003053977454662737,True,-0.0033590671275436357,,,
+c_quantum_vs_best_classical,,,,,,False,,rad-dino,,-0.000175287360589943,-3.7691884293755716e-06,,,rbf_svm,-8.924776934993162e-05,True
+c_quantum_vs_best_classical,,,,,,False,,medsiglip,,-2.3893991301410234e-05,3.1652374050838956e-05,,,rbf_svm,4.353549724389616e-06,True

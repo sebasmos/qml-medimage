@@ -1,0 +1,161 @@
+arm_tag,task_idx,task_id,label,encoder,d,N,draw,N_train,host,cpu_model,avx512f,fold_exact_match,diff_rows_train,diff_rows_val,diff_rows_total,share_rows_in_another_fold,fold_sizes,fold_sizes_S9R
+amd_epyc_zen4,0,echo_ins_vjepa2-vitl_full_full_0,ins,vjepa2-vitl,full,full,0,5528,node1911,AMD EPYC 9654 96-Core Processor,True,True,0,0,0,0.0,1843;1843;1842,1843;1843;1842
+amd_epyc_zen4,1,echo_ins_vjepa2-vitl_128_full_0,ins,vjepa2-vitl,128,full,0,5528,node1631,AMD EPYC 9474F 48-Core Processor,True,True,0,0,0,0.0,1843;1843;1842,1843;1843;1842
+amd_epyc_zen4,2,echo_ins_vjepa2.1-vitl-mimic-pt-100_full_full_0,ins,vjepa2.1-vitl-mimic-pt-100,full,full,0,5528,node1629,AMD EPYC 9474F 48-Core Processor,True,True,0,0,0,0.0,1843;1843;1842,1843;1843;1842
+amd_epyc_zen4,3,echo_ins_vjepa2.1-vitl-mimic-pt-100_128_full_0,ins,vjepa2.1-vitl-mimic-pt-100,128,full,0,5528,node2511,AMD EPYC 9474F 48-Core Processor,True,True,0,0,0,0.0,1843;1843;1842,1843;1843;1842
+amd_epyc_zen4,4,echo_gender_vjepa2-vitl_full_full_0,gender,vjepa2-vitl,full,full,0,5490,node1620,AMD EPYC 9654 96-Core Processor,True,True,0,0,0,0.0,1830;1830;1830,1830;1830;1830
+amd_epyc_zen4,5,echo_gender_vjepa2-vitl_128_full_0,gender,vjepa2-vitl,128,full,0,5490,node1631,AMD EPYC 9474F 48-Core Processor,True,True,0,0,0,0.0,1830;1830;1830,1830;1830;1830
+amd_epyc_zen4,6,echo_gender_vjepa2.1-vitl-mimic-pt-100_full_full_0,gender,vjepa2.1-vitl-mimic-pt-100,full,full,0,5490,node1631,AMD EPYC 9474F 48-Core Processor,True,True,0,0,0,0.0,1830;1830;1830,1830;1830;1830
+amd_epyc_zen4,7,echo_gender_vjepa2.1-vitl-mimic-pt-100_128_full_0,gender,vjepa2.1-vitl-mimic-pt-100,128,full,0,5490,node1631,AMD EPYC 9474F 48-Core Processor,True,True,0,0,0,0.0,1830;1830;1830,1830;1830;1830
+amd_epyc_zen4,8,echo_ins_vjepa2-vitl_full_4000_0,ins,vjepa2-vitl,full,4000,0,4000,node1911,AMD EPYC 9654 96-Core Processor,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+amd_epyc_zen4,9,echo_ins_vjepa2-vitl_full_4000_1,ins,vjepa2-vitl,full,4000,1,4000,node1631,AMD EPYC 9474F 48-Core Processor,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+amd_epyc_zen4,10,echo_ins_vjepa2-vitl_full_4000_2,ins,vjepa2-vitl,full,4000,2,4000,node1631,AMD EPYC 9474F 48-Core Processor,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+amd_epyc_zen4,11,echo_ins_vjepa2-vitl_128_4000_0,ins,vjepa2-vitl,128,4000,0,4000,node1629,AMD EPYC 9474F 48-Core Processor,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+amd_epyc_zen4,12,echo_ins_vjepa2-vitl_128_4000_1,ins,vjepa2-vitl,128,4000,1,4000,node1631,AMD EPYC 9474F 48-Core Processor,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+amd_epyc_zen4,13,echo_ins_vjepa2-vitl_128_4000_2,ins,vjepa2-vitl,128,4000,2,4000,node1631,AMD EPYC 9474F 48-Core Processor,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+amd_epyc_zen4,14,echo_ins_vjepa2.1-vitl-mimic-pt-100_full_4000_0,ins,vjepa2.1-vitl-mimic-pt-100,full,4000,0,4000,node1631,AMD EPYC 9474F 48-Core Processor,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+amd_epyc_zen4,15,echo_ins_vjepa2.1-vitl-mimic-pt-100_full_4000_1,ins,vjepa2.1-vitl-mimic-pt-100,full,4000,1,4000,node1631,AMD EPYC 9474F 48-Core Processor,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+amd_epyc_zen4,16,echo_ins_vjepa2.1-vitl-mimic-pt-100_full_4000_2,ins,vjepa2.1-vitl-mimic-pt-100,full,4000,2,4000,node1911,AMD EPYC 9654 96-Core Processor,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+amd_epyc_zen4,17,echo_ins_vjepa2.1-vitl-mimic-pt-100_128_4000_0,ins,vjepa2.1-vitl-mimic-pt-100,128,4000,0,4000,node1631,AMD EPYC 9474F 48-Core Processor,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+amd_epyc_zen4,18,echo_ins_vjepa2.1-vitl-mimic-pt-100_128_4000_1,ins,vjepa2.1-vitl-mimic-pt-100,128,4000,1,4000,node1631,AMD EPYC 9474F 48-Core Processor,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+amd_epyc_zen4,19,echo_ins_vjepa2.1-vitl-mimic-pt-100_128_4000_2,ins,vjepa2.1-vitl-mimic-pt-100,128,4000,2,4000,node1629,AMD EPYC 9474F 48-Core Processor,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+amd_epyc_zen4,20,echo_gender_vjepa2-vitl_full_4000_0,gender,vjepa2-vitl,full,4000,0,4000,node1629,AMD EPYC 9474F 48-Core Processor,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+amd_epyc_zen4,21,echo_gender_vjepa2-vitl_full_4000_1,gender,vjepa2-vitl,full,4000,1,4000,node1631,AMD EPYC 9474F 48-Core Processor,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+amd_epyc_zen4,22,echo_gender_vjepa2-vitl_full_4000_2,gender,vjepa2-vitl,full,4000,2,4000,node1911,AMD EPYC 9654 96-Core Processor,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+amd_epyc_zen4,23,echo_gender_vjepa2-vitl_128_4000_0,gender,vjepa2-vitl,128,4000,0,4000,node1631,AMD EPYC 9474F 48-Core Processor,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+amd_epyc_zen4,24,echo_gender_vjepa2-vitl_128_4000_1,gender,vjepa2-vitl,128,4000,1,4000,node1631,AMD EPYC 9474F 48-Core Processor,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+amd_epyc_zen4,25,echo_gender_vjepa2-vitl_128_4000_2,gender,vjepa2-vitl,128,4000,2,4000,node1631,AMD EPYC 9474F 48-Core Processor,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+amd_epyc_zen4,26,echo_gender_vjepa2.1-vitl-mimic-pt-100_full_4000_0,gender,vjepa2.1-vitl-mimic-pt-100,full,4000,0,4000,node1911,AMD EPYC 9654 96-Core Processor,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+amd_epyc_zen4,27,echo_gender_vjepa2.1-vitl-mimic-pt-100_full_4000_1,gender,vjepa2.1-vitl-mimic-pt-100,full,4000,1,4000,node2511,AMD EPYC 9474F 48-Core Processor,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+amd_epyc_zen4,28,echo_gender_vjepa2.1-vitl-mimic-pt-100_full_4000_2,gender,vjepa2.1-vitl-mimic-pt-100,full,4000,2,4000,node1620,AMD EPYC 9654 96-Core Processor,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+amd_epyc_zen4,29,echo_gender_vjepa2.1-vitl-mimic-pt-100_128_4000_0,gender,vjepa2.1-vitl-mimic-pt-100,128,4000,0,4000,node1631,AMD EPYC 9474F 48-Core Processor,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+amd_epyc_zen4,30,echo_gender_vjepa2.1-vitl-mimic-pt-100_128_4000_1,gender,vjepa2.1-vitl-mimic-pt-100,128,4000,1,4000,node1911,AMD EPYC 9654 96-Core Processor,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+amd_epyc_zen4,31,echo_gender_vjepa2.1-vitl-mimic-pt-100_128_4000_2,gender,vjepa2.1-vitl-mimic-pt-100,128,4000,2,4000,node1631,AMD EPYC 9474F 48-Core Processor,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+amd_epyc_zen4,32,echo_ins_vjepa2-vitl_full_2000_0,ins,vjepa2-vitl,full,2000,0,2000,node1911,AMD EPYC 9654 96-Core Processor,True,True,0,0,0,0.0,667;667;666,667;667;666
+amd_epyc_zen4,33,echo_ins_vjepa2-vitl_full_2000_1,ins,vjepa2-vitl,full,2000,1,2000,node1911,AMD EPYC 9654 96-Core Processor,True,True,0,0,0,0.0,667;667;666,667;667;666
+amd_epyc_zen4,34,echo_ins_vjepa2-vitl_full_2000_2,ins,vjepa2-vitl,full,2000,2,2000,node1911,AMD EPYC 9654 96-Core Processor,True,True,0,0,0,0.0,667;667;666,667;667;666
+amd_epyc_zen4,35,echo_ins_vjepa2-vitl_128_2000_0,ins,vjepa2-vitl,128,2000,0,2000,node1620,AMD EPYC 9654 96-Core Processor,True,True,0,0,0,0.0,667;667;666,667;667;666
+amd_epyc_zen4,36,echo_ins_vjepa2-vitl_128_2000_1,ins,vjepa2-vitl,128,2000,1,2000,node1620,AMD EPYC 9654 96-Core Processor,True,True,0,0,0,0.0,667;667;666,667;667;666
+amd_epyc_zen4,37,echo_ins_vjepa2-vitl_128_2000_2,ins,vjepa2-vitl,128,2000,2,2000,node1631,AMD EPYC 9474F 48-Core Processor,True,True,0,0,0,0.0,667;667;666,667;667;666
+amd_epyc_zen4,38,echo_ins_vjepa2.1-vitl-mimic-pt-100_full_2000_0,ins,vjepa2.1-vitl-mimic-pt-100,full,2000,0,2000,node1620,AMD EPYC 9654 96-Core Processor,True,True,0,0,0,0.0,667;667;666,667;667;666
+amd_epyc_zen4,39,echo_ins_vjepa2.1-vitl-mimic-pt-100_full_2000_1,ins,vjepa2.1-vitl-mimic-pt-100,full,2000,1,2000,node1631,AMD EPYC 9474F 48-Core Processor,True,True,0,0,0,0.0,667;667;666,667;667;666
+amd_epyc_zen4,40,echo_ins_vjepa2.1-vitl-mimic-pt-100_full_2000_2,ins,vjepa2.1-vitl-mimic-pt-100,full,2000,2,2000,node1911,AMD EPYC 9654 96-Core Processor,True,True,0,0,0,0.0,667;667;666,667;667;666
+amd_epyc_zen4,41,echo_ins_vjepa2.1-vitl-mimic-pt-100_128_2000_0,ins,vjepa2.1-vitl-mimic-pt-100,128,2000,0,2000,node1911,AMD EPYC 9654 96-Core Processor,True,True,0,0,0,0.0,667;667;666,667;667;666
+amd_epyc_zen4,42,echo_ins_vjepa2.1-vitl-mimic-pt-100_128_2000_1,ins,vjepa2.1-vitl-mimic-pt-100,128,2000,1,2000,node1911,AMD EPYC 9654 96-Core Processor,True,True,0,0,0,0.0,667;667;666,667;667;666
+amd_epyc_zen4,43,echo_ins_vjepa2.1-vitl-mimic-pt-100_128_2000_2,ins,vjepa2.1-vitl-mimic-pt-100,128,2000,2,2000,node1911,AMD EPYC 9654 96-Core Processor,True,True,0,0,0,0.0,667;667;666,667;667;666
+amd_epyc_zen4,44,echo_gender_vjepa2-vitl_full_2000_0,gender,vjepa2-vitl,full,2000,0,2000,node1911,AMD EPYC 9654 96-Core Processor,True,True,0,0,0,0.0,667;667;666,667;667;666
+amd_epyc_zen4,45,echo_gender_vjepa2-vitl_full_2000_1,gender,vjepa2-vitl,full,2000,1,2000,node1631,AMD EPYC 9474F 48-Core Processor,True,True,0,0,0,0.0,667;667;666,667;667;666
+amd_epyc_zen4,46,echo_gender_vjepa2-vitl_full_2000_2,gender,vjepa2-vitl,full,2000,2,2000,node1911,AMD EPYC 9654 96-Core Processor,True,True,0,0,0,0.0,667;667;666,667;667;666
+amd_epyc_zen4,47,echo_gender_vjepa2-vitl_128_2000_0,gender,vjepa2-vitl,128,2000,0,2000,node1631,AMD EPYC 9474F 48-Core Processor,True,True,0,0,0,0.0,667;667;666,667;667;666
+amd_epyc_zen4,48,echo_gender_vjepa2-vitl_128_2000_1,gender,vjepa2-vitl,128,2000,1,2000,node1629,AMD EPYC 9474F 48-Core Processor,True,True,0,0,0,0.0,667;667;666,667;667;666
+amd_epyc_zen4,49,echo_gender_vjepa2-vitl_128_2000_2,gender,vjepa2-vitl,128,2000,2,2000,node1620,AMD EPYC 9654 96-Core Processor,True,True,0,0,0,0.0,667;667;666,667;667;666
+amd_epyc_zen4,50,echo_gender_vjepa2.1-vitl-mimic-pt-100_full_2000_0,gender,vjepa2.1-vitl-mimic-pt-100,full,2000,0,2000,node1911,AMD EPYC 9654 96-Core Processor,True,True,0,0,0,0.0,667;667;666,667;667;666
+amd_epyc_zen4,51,echo_gender_vjepa2.1-vitl-mimic-pt-100_full_2000_1,gender,vjepa2.1-vitl-mimic-pt-100,full,2000,1,2000,node1911,AMD EPYC 9654 96-Core Processor,True,True,0,0,0,0.0,667;667;666,667;667;666
+amd_epyc_zen4,52,echo_gender_vjepa2.1-vitl-mimic-pt-100_full_2000_2,gender,vjepa2.1-vitl-mimic-pt-100,full,2000,2,2000,node1911,AMD EPYC 9654 96-Core Processor,True,True,0,0,0,0.0,667;667;666,667;667;666
+amd_epyc_zen4,53,echo_gender_vjepa2.1-vitl-mimic-pt-100_128_2000_0,gender,vjepa2.1-vitl-mimic-pt-100,128,2000,0,2000,node1631,AMD EPYC 9474F 48-Core Processor,True,True,0,0,0,0.0,667;667;666,667;667;666
+amd_epyc_zen4,54,echo_gender_vjepa2.1-vitl-mimic-pt-100_128_2000_1,gender,vjepa2.1-vitl-mimic-pt-100,128,2000,1,2000,node1911,AMD EPYC 9654 96-Core Processor,True,True,0,0,0,0.0,667;667;666,667;667;666
+amd_epyc_zen4,55,echo_gender_vjepa2.1-vitl-mimic-pt-100_128_2000_2,gender,vjepa2.1-vitl-mimic-pt-100,128,2000,2,2000,node1631,AMD EPYC 9474F 48-Core Processor,True,True,0,0,0,0.0,667;667;666,667;667;666
+amd_epyc_zen4,56,echo_ins_vjepa2-vitl_full_1000_0,ins,vjepa2-vitl,full,1000,0,1000,node1911,AMD EPYC 9654 96-Core Processor,True,True,0,0,0,0.0,334;333;333,334;333;333
+amd_epyc_zen4,57,echo_ins_vjepa2-vitl_full_1000_1,ins,vjepa2-vitl,full,1000,1,1000,node1911,AMD EPYC 9654 96-Core Processor,True,True,0,0,0,0.0,334;333;333,334;333;333
+amd_epyc_zen4,58,echo_ins_vjepa2-vitl_full_1000_2,ins,vjepa2-vitl,full,1000,2,1000,node1911,AMD EPYC 9654 96-Core Processor,True,True,0,0,0,0.0,334;333;333,334;333;333
+amd_epyc_zen4,59,echo_ins_vjepa2-vitl_128_1000_0,ins,vjepa2-vitl,128,1000,0,1000,node1911,AMD EPYC 9654 96-Core Processor,True,True,0,0,0,0.0,334;333;333,334;333;333
+amd_epyc_zen4,60,echo_ins_vjepa2-vitl_128_1000_1,ins,vjepa2-vitl,128,1000,1,1000,node1911,AMD EPYC 9654 96-Core Processor,True,True,0,0,0,0.0,334;333;333,334;333;333
+amd_epyc_zen4,61,echo_ins_vjepa2-vitl_128_1000_2,ins,vjepa2-vitl,128,1000,2,1000,node1631,AMD EPYC 9474F 48-Core Processor,True,True,0,0,0,0.0,334;333;333,334;333;333
+amd_epyc_zen4,62,echo_ins_vjepa2.1-vitl-mimic-pt-100_full_1000_0,ins,vjepa2.1-vitl-mimic-pt-100,full,1000,0,1000,node1911,AMD EPYC 9654 96-Core Processor,True,True,0,0,0,0.0,334;333;333,334;333;333
+amd_epyc_zen4,63,echo_ins_vjepa2.1-vitl-mimic-pt-100_full_1000_1,ins,vjepa2.1-vitl-mimic-pt-100,full,1000,1,1000,node1631,AMD EPYC 9474F 48-Core Processor,True,True,0,0,0,0.0,334;333;333,334;333;333
+amd_epyc_zen4,64,echo_ins_vjepa2.1-vitl-mimic-pt-100_full_1000_2,ins,vjepa2.1-vitl-mimic-pt-100,full,1000,2,1000,node1911,AMD EPYC 9654 96-Core Processor,True,True,0,0,0,0.0,334;333;333,334;333;333
+amd_epyc_zen4,65,echo_ins_vjepa2.1-vitl-mimic-pt-100_128_1000_0,ins,vjepa2.1-vitl-mimic-pt-100,128,1000,0,1000,node1629,AMD EPYC 9474F 48-Core Processor,True,True,0,0,0,0.0,334;333;333,334;333;333
+amd_epyc_zen4,66,echo_ins_vjepa2.1-vitl-mimic-pt-100_128_1000_1,ins,vjepa2.1-vitl-mimic-pt-100,128,1000,1,1000,node2511,AMD EPYC 9474F 48-Core Processor,True,True,0,0,0,0.0,334;333;333,334;333;333
+amd_epyc_zen4,67,echo_ins_vjepa2.1-vitl-mimic-pt-100_128_1000_2,ins,vjepa2.1-vitl-mimic-pt-100,128,1000,2,1000,node1629,AMD EPYC 9474F 48-Core Processor,True,True,0,0,0,0.0,334;333;333,334;333;333
+amd_epyc_zen4,68,echo_gender_vjepa2-vitl_full_1000_0,gender,vjepa2-vitl,full,1000,0,1000,node2511,AMD EPYC 9474F 48-Core Processor,True,True,0,0,0,0.0,334;333;333,334;333;333
+amd_epyc_zen4,69,echo_gender_vjepa2-vitl_full_1000_1,gender,vjepa2-vitl,full,1000,1,1000,node1631,AMD EPYC 9474F 48-Core Processor,True,True,0,0,0,0.0,334;333;333,334;333;333
+amd_epyc_zen4,70,echo_gender_vjepa2-vitl_full_1000_2,gender,vjepa2-vitl,full,1000,2,1000,node1629,AMD EPYC 9474F 48-Core Processor,True,True,0,0,0,0.0,334;333;333,334;333;333
+amd_epyc_zen4,71,echo_gender_vjepa2-vitl_128_1000_0,gender,vjepa2-vitl,128,1000,0,1000,node1631,AMD EPYC 9474F 48-Core Processor,True,True,0,0,0,0.0,334;333;333,334;333;333
+amd_epyc_zen4,72,echo_gender_vjepa2-vitl_128_1000_1,gender,vjepa2-vitl,128,1000,1,1000,node1629,AMD EPYC 9474F 48-Core Processor,True,True,0,0,0,0.0,334;333;333,334;333;333
+amd_epyc_zen4,73,echo_gender_vjepa2-vitl_128_1000_2,gender,vjepa2-vitl,128,1000,2,1000,node1620,AMD EPYC 9654 96-Core Processor,True,True,0,0,0,0.0,334;333;333,334;333;333
+amd_epyc_zen4,74,echo_gender_vjepa2.1-vitl-mimic-pt-100_full_1000_0,gender,vjepa2.1-vitl-mimic-pt-100,full,1000,0,1000,node1911,AMD EPYC 9654 96-Core Processor,True,True,0,0,0,0.0,334;333;333,334;333;333
+amd_epyc_zen4,75,echo_gender_vjepa2.1-vitl-mimic-pt-100_full_1000_1,gender,vjepa2.1-vitl-mimic-pt-100,full,1000,1,1000,node2511,AMD EPYC 9474F 48-Core Processor,True,True,0,0,0,0.0,334;333;333,334;333;333
+amd_epyc_zen4,76,echo_gender_vjepa2.1-vitl-mimic-pt-100_full_1000_2,gender,vjepa2.1-vitl-mimic-pt-100,full,1000,2,1000,node1911,AMD EPYC 9654 96-Core Processor,True,True,0,0,0,0.0,334;333;333,334;333;333
+amd_epyc_zen4,77,echo_gender_vjepa2.1-vitl-mimic-pt-100_128_1000_0,gender,vjepa2.1-vitl-mimic-pt-100,128,1000,0,1000,node1631,AMD EPYC 9474F 48-Core Processor,True,True,0,0,0,0.0,334;333;333,334;333;333
+amd_epyc_zen4,78,echo_gender_vjepa2.1-vitl-mimic-pt-100_128_1000_1,gender,vjepa2.1-vitl-mimic-pt-100,128,1000,1,1000,node1911,AMD EPYC 9654 96-Core Processor,True,True,0,0,0,0.0,334;333;333,334;333;333
+amd_epyc_zen4,79,echo_gender_vjepa2.1-vitl-mimic-pt-100_128_1000_2,gender,vjepa2.1-vitl-mimic-pt-100,128,1000,2,1000,node1631,AMD EPYC 9474F 48-Core Processor,True,True,0,0,0,0.0,334;333;333,334;333;333
+intel_xeon_gen4_5,0,echo_ins_vjepa2-vitl_full_full_0,ins,vjepa2-vitl,full,full,0,5528,node2703,Intel(R) Xeon(R) Platinum 8462Y+,True,True,0,0,0,0.0,1843;1843;1842,1843;1843;1842
+intel_xeon_gen4_5,1,echo_ins_vjepa2-vitl_128_full_0,ins,vjepa2-vitl,128,full,0,5528,node2703,Intel(R) Xeon(R) Platinum 8462Y+,True,True,0,0,0,0.0,1843;1843;1842,1843;1843;1842
+intel_xeon_gen4_5,2,echo_ins_vjepa2.1-vitl-mimic-pt-100_full_full_0,ins,vjepa2.1-vitl-mimic-pt-100,full,full,0,5528,node2703,Intel(R) Xeon(R) Platinum 8462Y+,True,True,0,0,0,0.0,1843;1843;1842,1843;1843;1842
+intel_xeon_gen4_5,3,echo_ins_vjepa2.1-vitl-mimic-pt-100_128_full_0,ins,vjepa2.1-vitl-mimic-pt-100,128,full,0,5528,node2902,INTEL(R) XEON(R) PLATINUM 8568Y+,True,True,0,0,0,0.0,1843;1843;1842,1843;1843;1842
+intel_xeon_gen4_5,4,echo_gender_vjepa2-vitl_full_full_0,gender,vjepa2-vitl,full,full,0,5490,node3004,INTEL(R) XEON(R) PLATINUM 8562Y+,True,True,0,0,0,0.0,1830;1830;1830,1830;1830;1830
+intel_xeon_gen4_5,5,echo_gender_vjepa2-vitl_128_full_0,gender,vjepa2-vitl,128,full,0,5490,node3005,INTEL(R) XEON(R) PLATINUM 8562Y+,True,True,0,0,0,0.0,1830;1830;1830,1830;1830;1830
+intel_xeon_gen4_5,6,echo_gender_vjepa2.1-vitl-mimic-pt-100_full_full_0,gender,vjepa2.1-vitl-mimic-pt-100,full,full,0,5490,node3005,INTEL(R) XEON(R) PLATINUM 8562Y+,True,True,0,0,0,0.0,1830;1830;1830,1830;1830;1830
+intel_xeon_gen4_5,7,echo_gender_vjepa2.1-vitl-mimic-pt-100_128_full_0,gender,vjepa2.1-vitl-mimic-pt-100,128,full,0,5490,node3201,INTEL(R) XEON(R) PLATINUM 8580,True,True,0,0,0,0.0,1830;1830;1830,1830;1830;1830
+intel_xeon_gen4_5,8,echo_ins_vjepa2-vitl_full_4000_0,ins,vjepa2-vitl,full,4000,0,4000,node3005,INTEL(R) XEON(R) PLATINUM 8562Y+,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+intel_xeon_gen4_5,9,echo_ins_vjepa2-vitl_full_4000_1,ins,vjepa2-vitl,full,4000,1,4000,node2703,Intel(R) Xeon(R) Platinum 8462Y+,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+intel_xeon_gen4_5,10,echo_ins_vjepa2-vitl_full_4000_2,ins,vjepa2-vitl,full,4000,2,4000,node2703,Intel(R) Xeon(R) Platinum 8462Y+,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+intel_xeon_gen4_5,11,echo_ins_vjepa2-vitl_128_4000_0,ins,vjepa2-vitl,128,4000,0,4000,node2902,INTEL(R) XEON(R) PLATINUM 8568Y+,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+intel_xeon_gen4_5,12,echo_ins_vjepa2-vitl_128_4000_1,ins,vjepa2-vitl,128,4000,1,4000,node3201,INTEL(R) XEON(R) PLATINUM 8580,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+intel_xeon_gen4_5,13,echo_ins_vjepa2-vitl_128_4000_2,ins,vjepa2-vitl,128,4000,2,4000,node3005,INTEL(R) XEON(R) PLATINUM 8562Y+,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+intel_xeon_gen4_5,14,echo_ins_vjepa2.1-vitl-mimic-pt-100_full_4000_0,ins,vjepa2.1-vitl-mimic-pt-100,full,4000,0,4000,node3201,INTEL(R) XEON(R) PLATINUM 8580,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+intel_xeon_gen4_5,15,echo_ins_vjepa2.1-vitl-mimic-pt-100_full_4000_1,ins,vjepa2.1-vitl-mimic-pt-100,full,4000,1,4000,node3201,INTEL(R) XEON(R) PLATINUM 8580,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+intel_xeon_gen4_5,16,echo_ins_vjepa2.1-vitl-mimic-pt-100_full_4000_2,ins,vjepa2.1-vitl-mimic-pt-100,full,4000,2,4000,node2703,Intel(R) Xeon(R) Platinum 8462Y+,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+intel_xeon_gen4_5,17,echo_ins_vjepa2.1-vitl-mimic-pt-100_128_4000_0,ins,vjepa2.1-vitl-mimic-pt-100,128,4000,0,4000,node2703,Intel(R) Xeon(R) Platinum 8462Y+,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+intel_xeon_gen4_5,18,echo_ins_vjepa2.1-vitl-mimic-pt-100_128_4000_1,ins,vjepa2.1-vitl-mimic-pt-100,128,4000,1,4000,node2703,Intel(R) Xeon(R) Platinum 8462Y+,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+intel_xeon_gen4_5,19,echo_ins_vjepa2.1-vitl-mimic-pt-100_128_4000_2,ins,vjepa2.1-vitl-mimic-pt-100,128,4000,2,4000,node2902,INTEL(R) XEON(R) PLATINUM 8568Y+,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+intel_xeon_gen4_5,20,echo_gender_vjepa2-vitl_full_4000_0,gender,vjepa2-vitl,full,4000,0,4000,node3004,INTEL(R) XEON(R) PLATINUM 8562Y+,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+intel_xeon_gen4_5,21,echo_gender_vjepa2-vitl_full_4000_1,gender,vjepa2-vitl,full,4000,1,4000,node3005,INTEL(R) XEON(R) PLATINUM 8562Y+,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+intel_xeon_gen4_5,22,echo_gender_vjepa2-vitl_full_4000_2,gender,vjepa2-vitl,full,4000,2,4000,node3005,INTEL(R) XEON(R) PLATINUM 8562Y+,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+intel_xeon_gen4_5,23,echo_gender_vjepa2-vitl_128_4000_0,gender,vjepa2-vitl,128,4000,0,4000,node3201,INTEL(R) XEON(R) PLATINUM 8580,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+intel_xeon_gen4_5,24,echo_gender_vjepa2-vitl_128_4000_1,gender,vjepa2-vitl,128,4000,1,4000,node2902,INTEL(R) XEON(R) PLATINUM 8568Y+,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+intel_xeon_gen4_5,25,echo_gender_vjepa2-vitl_128_4000_2,gender,vjepa2-vitl,128,4000,2,4000,node2703,Intel(R) Xeon(R) Platinum 8462Y+,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+intel_xeon_gen4_5,26,echo_gender_vjepa2.1-vitl-mimic-pt-100_full_4000_0,gender,vjepa2.1-vitl-mimic-pt-100,full,4000,0,4000,node2703,Intel(R) Xeon(R) Platinum 8462Y+,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+intel_xeon_gen4_5,27,echo_gender_vjepa2.1-vitl-mimic-pt-100_full_4000_1,gender,vjepa2.1-vitl-mimic-pt-100,full,4000,1,4000,node2902,INTEL(R) XEON(R) PLATINUM 8568Y+,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+intel_xeon_gen4_5,28,echo_gender_vjepa2.1-vitl-mimic-pt-100_full_4000_2,gender,vjepa2.1-vitl-mimic-pt-100,full,4000,2,4000,node2703,Intel(R) Xeon(R) Platinum 8462Y+,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+intel_xeon_gen4_5,29,echo_gender_vjepa2.1-vitl-mimic-pt-100_128_4000_0,gender,vjepa2.1-vitl-mimic-pt-100,128,4000,0,4000,node3005,INTEL(R) XEON(R) PLATINUM 8562Y+,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+intel_xeon_gen4_5,30,echo_gender_vjepa2.1-vitl-mimic-pt-100_128_4000_1,gender,vjepa2.1-vitl-mimic-pt-100,128,4000,1,4000,node3005,INTEL(R) XEON(R) PLATINUM 8562Y+,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+intel_xeon_gen4_5,31,echo_gender_vjepa2.1-vitl-mimic-pt-100_128_4000_2,gender,vjepa2.1-vitl-mimic-pt-100,128,4000,2,4000,node3201,INTEL(R) XEON(R) PLATINUM 8580,True,True,0,0,0,0.0,1334;1333;1333,1334;1333;1333
+intel_xeon_gen4_5,32,echo_ins_vjepa2-vitl_full_2000_0,ins,vjepa2-vitl,full,2000,0,2000,node3005,INTEL(R) XEON(R) PLATINUM 8562Y+,True,True,0,0,0,0.0,667;667;666,667;667;666
+intel_xeon_gen4_5,33,echo_ins_vjepa2-vitl_full_2000_1,ins,vjepa2-vitl,full,2000,1,2000,node2703,Intel(R) Xeon(R) Platinum 8462Y+,True,True,0,0,0,0.0,667;667;666,667;667;666
+intel_xeon_gen4_5,34,echo_ins_vjepa2-vitl_full_2000_2,ins,vjepa2-vitl,full,2000,2,2000,node2902,INTEL(R) XEON(R) PLATINUM 8568Y+,True,True,0,0,0,0.0,667;667;666,667;667;666
+intel_xeon_gen4_5,35,echo_ins_vjepa2-vitl_128_2000_0,ins,vjepa2-vitl,128,2000,0,2000,node2902,INTEL(R) XEON(R) PLATINUM 8568Y+,True,True,0,0,0,0.0,667;667;666,667;667;666
+intel_xeon_gen4_5,36,echo_ins_vjepa2-vitl_128_2000_1,ins,vjepa2-vitl,128,2000,1,2000,node3005,INTEL(R) XEON(R) PLATINUM 8562Y+,True,True,0,0,0,0.0,667;667;666,667;667;666
+intel_xeon_gen4_5,37,echo_ins_vjepa2-vitl_128_2000_2,ins,vjepa2-vitl,128,2000,2,2000,node3005,INTEL(R) XEON(R) PLATINUM 8562Y+,True,True,0,0,0,0.0,667;667;666,667;667;666
+intel_xeon_gen4_5,38,echo_ins_vjepa2.1-vitl-mimic-pt-100_full_2000_0,ins,vjepa2.1-vitl-mimic-pt-100,full,2000,0,2000,node3005,INTEL(R) XEON(R) PLATINUM 8562Y+,True,True,0,0,0,0.0,667;667;666,667;667;666
+intel_xeon_gen4_5,39,echo_ins_vjepa2.1-vitl-mimic-pt-100_full_2000_1,ins,vjepa2.1-vitl-mimic-pt-100,full,2000,1,2000,node3201,INTEL(R) XEON(R) PLATINUM 8580,True,True,0,0,0,0.0,667;667;666,667;667;666
+intel_xeon_gen4_5,40,echo_ins_vjepa2.1-vitl-mimic-pt-100_full_2000_2,ins,vjepa2.1-vitl-mimic-pt-100,full,2000,2,2000,node3201,INTEL(R) XEON(R) PLATINUM 8580,True,True,0,0,0,0.0,667;667;666,667;667;666
+intel_xeon_gen4_5,41,echo_ins_vjepa2.1-vitl-mimic-pt-100_128_2000_0,ins,vjepa2.1-vitl-mimic-pt-100,128,2000,0,2000,node2703,Intel(R) Xeon(R) Platinum 8462Y+,True,True,0,0,0,0.0,667;667;666,667;667;666
+intel_xeon_gen4_5,42,echo_ins_vjepa2.1-vitl-mimic-pt-100_128_2000_1,ins,vjepa2.1-vitl-mimic-pt-100,128,2000,1,2000,node2902,INTEL(R) XEON(R) PLATINUM 8568Y+,True,True,0,0,0,0.0,667;667;666,667;667;666
+intel_xeon_gen4_5,43,echo_ins_vjepa2.1-vitl-mimic-pt-100_128_2000_2,ins,vjepa2.1-vitl-mimic-pt-100,128,2000,2,2000,node2902,INTEL(R) XEON(R) PLATINUM 8568Y+,True,True,0,0,0,0.0,667;667;666,667;667;666
+intel_xeon_gen4_5,44,echo_gender_vjepa2-vitl_full_2000_0,gender,vjepa2-vitl,full,2000,0,2000,node2902,INTEL(R) XEON(R) PLATINUM 8568Y+,True,True,0,0,0,0.0,667;667;666,667;667;666
+intel_xeon_gen4_5,45,echo_gender_vjepa2-vitl_full_2000_1,gender,vjepa2-vitl,full,2000,1,2000,node3005,INTEL(R) XEON(R) PLATINUM 8562Y+,True,True,0,0,0,0.0,667;667;666,667;667;666
+intel_xeon_gen4_5,46,echo_gender_vjepa2-vitl_full_2000_2,gender,vjepa2-vitl,full,2000,2,2000,node3201,INTEL(R) XEON(R) PLATINUM 8580,True,True,0,0,0,0.0,667;667;666,667;667;666
+intel_xeon_gen4_5,47,echo_gender_vjepa2-vitl_128_2000_0,gender,vjepa2-vitl,128,2000,0,2000,node3201,INTEL(R) XEON(R) PLATINUM 8580,True,True,0,0,0,0.0,667;667;666,667;667;666
+intel_xeon_gen4_5,48,echo_gender_vjepa2-vitl_128_2000_1,gender,vjepa2-vitl,128,2000,1,2000,node3005,INTEL(R) XEON(R) PLATINUM 8562Y+,True,True,0,0,0,0.0,667;667;666,667;667;666
+intel_xeon_gen4_5,49,echo_gender_vjepa2-vitl_128_2000_2,gender,vjepa2-vitl,128,2000,2,2000,node2703,Intel(R) Xeon(R) Platinum 8462Y+,True,True,0,0,0,0.0,667;667;666,667;667;666
+intel_xeon_gen4_5,50,echo_gender_vjepa2.1-vitl-mimic-pt-100_full_2000_0,gender,vjepa2.1-vitl-mimic-pt-100,full,2000,0,2000,node3005,INTEL(R) XEON(R) PLATINUM 8562Y+,True,True,0,0,0,0.0,667;667;666,667;667;666
+intel_xeon_gen4_5,51,echo_gender_vjepa2.1-vitl-mimic-pt-100_full_2000_1,gender,vjepa2.1-vitl-mimic-pt-100,full,2000,1,2000,node2902,INTEL(R) XEON(R) PLATINUM 8568Y+,True,True,0,0,0,0.0,667;667;666,667;667;666
+intel_xeon_gen4_5,52,echo_gender_vjepa2.1-vitl-mimic-pt-100_full_2000_2,gender,vjepa2.1-vitl-mimic-pt-100,full,2000,2,2000,node3201,INTEL(R) XEON(R) PLATINUM 8580,True,True,0,0,0,0.0,667;667;666,667;667;666
+intel_xeon_gen4_5,53,echo_gender_vjepa2.1-vitl-mimic-pt-100_128_2000_0,gender,vjepa2.1-vitl-mimic-pt-100,128,2000,0,2000,node3005,INTEL(R) XEON(R) PLATINUM 8562Y+,True,True,0,0,0,0.0,667;667;666,667;667;666
+intel_xeon_gen4_5,54,echo_gender_vjepa2.1-vitl-mimic-pt-100_128_2000_1,gender,vjepa2.1-vitl-mimic-pt-100,128,2000,1,2000,node2902,INTEL(R) XEON(R) PLATINUM 8568Y+,True,True,0,0,0,0.0,667;667;666,667;667;666
+intel_xeon_gen4_5,55,echo_gender_vjepa2.1-vitl-mimic-pt-100_128_2000_2,gender,vjepa2.1-vitl-mimic-pt-100,128,2000,2,2000,node3201,INTEL(R) XEON(R) PLATINUM 8580,True,True,0,0,0,0.0,667;667;666,667;667;666
+intel_xeon_gen4_5,56,echo_ins_vjepa2-vitl_full_1000_0,ins,vjepa2-vitl,full,1000,0,1000,node2902,INTEL(R) XEON(R) PLATINUM 8568Y+,True,True,0,0,0,0.0,334;333;333,334;333;333
+intel_xeon_gen4_5,57,echo_ins_vjepa2-vitl_full_1000_1,ins,vjepa2-vitl,full,1000,1,1000,node2703,Intel(R) Xeon(R) Platinum 8462Y+,True,True,0,0,0,0.0,334;333;333,334;333;333
+intel_xeon_gen4_5,58,echo_ins_vjepa2-vitl_full_1000_2,ins,vjepa2-vitl,full,1000,2,1000,node2703,Intel(R) Xeon(R) Platinum 8462Y+,True,True,0,0,0,0.0,334;333;333,334;333;333
+intel_xeon_gen4_5,59,echo_ins_vjepa2-vitl_128_1000_0,ins,vjepa2-vitl,128,1000,0,1000,node2902,INTEL(R) XEON(R) PLATINUM 8568Y+,True,True,0,0,0,0.0,334;333;333,334;333;333
+intel_xeon_gen4_5,60,echo_ins_vjepa2-vitl_128_1000_1,ins,vjepa2-vitl,128,1000,1,1000,node3004,INTEL(R) XEON(R) PLATINUM 8562Y+,True,True,0,0,0,0.0,334;333;333,334;333;333
+intel_xeon_gen4_5,61,echo_ins_vjepa2-vitl_128_1000_2,ins,vjepa2-vitl,128,1000,2,1000,node3005,INTEL(R) XEON(R) PLATINUM 8562Y+,True,True,0,0,0,0.0,334;333;333,334;333;333
+intel_xeon_gen4_5,62,echo_ins_vjepa2.1-vitl-mimic-pt-100_full_1000_0,ins,vjepa2.1-vitl-mimic-pt-100,full,1000,0,1000,node3005,INTEL(R) XEON(R) PLATINUM 8562Y+,True,True,0,0,0,0.0,334;333;333,334;333;333
+intel_xeon_gen4_5,63,echo_ins_vjepa2.1-vitl-mimic-pt-100_full_1000_1,ins,vjepa2.1-vitl-mimic-pt-100,full,1000,1,1000,node3201,INTEL(R) XEON(R) PLATINUM 8580,True,True,0,0,0,0.0,334;333;333,334;333;333
+intel_xeon_gen4_5,64,echo_ins_vjepa2.1-vitl-mimic-pt-100_full_1000_2,ins,vjepa2.1-vitl-mimic-pt-100,full,1000,2,1000,node3201,INTEL(R) XEON(R) PLATINUM 8580,True,True,0,0,0,0.0,334;333;333,334;333;333
+intel_xeon_gen4_5,65,echo_ins_vjepa2.1-vitl-mimic-pt-100_128_1000_0,ins,vjepa2.1-vitl-mimic-pt-100,128,1000,0,1000,node2703,Intel(R) Xeon(R) Platinum 8462Y+,True,True,0,0,0,0.0,334;333;333,334;333;333
+intel_xeon_gen4_5,66,echo_ins_vjepa2.1-vitl-mimic-pt-100_128_1000_1,ins,vjepa2.1-vitl-mimic-pt-100,128,1000,1,1000,node2703,Intel(R) Xeon(R) Platinum 8462Y+,True,True,0,0,0,0.0,334;333;333,334;333;333
+intel_xeon_gen4_5,67,echo_ins_vjepa2.1-vitl-mimic-pt-100_128_1000_2,ins,vjepa2.1-vitl-mimic-pt-100,128,1000,2,1000,node2902,INTEL(R) XEON(R) PLATINUM 8568Y+,True,True,0,0,0,0.0,334;333;333,334;333;333
+intel_xeon_gen4_5,68,echo_gender_vjepa2-vitl_full_1000_0,gender,vjepa2-vitl,full,1000,0,1000,node3004,INTEL(R) XEON(R) PLATINUM 8562Y+,True,True,0,0,0,0.0,334;333;333,334;333;333
+intel_xeon_gen4_5,69,echo_gender_vjepa2-vitl_full_1000_1,gender,vjepa2-vitl,full,1000,1,1000,node3005,INTEL(R) XEON(R) PLATINUM 8562Y+,True,True,0,0,0,0.0,334;333;333,334;333;333
+intel_xeon_gen4_5,70,echo_gender_vjepa2-vitl_full_1000_2,gender,vjepa2-vitl,full,1000,2,1000,node2902,INTEL(R) XEON(R) PLATINUM 8568Y+,True,True,0,0,0,0.0,334;333;333,334;333;333
+intel_xeon_gen4_5,71,echo_gender_vjepa2-vitl_128_1000_0,gender,vjepa2-vitl,128,1000,0,1000,node3201,INTEL(R) XEON(R) PLATINUM 8580,True,True,0,0,0,0.0,334;333;333,334;333;333
+intel_xeon_gen4_5,72,echo_gender_vjepa2-vitl_128_1000_1,gender,vjepa2-vitl,128,1000,1,1000,node3005,INTEL(R) XEON(R) PLATINUM 8562Y+,True,True,0,0,0,0.0,334;333;333,334;333;333
+intel_xeon_gen4_5,73,echo_gender_vjepa2-vitl_128_1000_2,gender,vjepa2-vitl,128,1000,2,1000,node2703,Intel(R) Xeon(R) Platinum 8462Y+,True,True,0,0,0,0.0,334;333;333,334;333;333
+intel_xeon_gen4_5,74,echo_gender_vjepa2.1-vitl-mimic-pt-100_full_1000_0,gender,vjepa2.1-vitl-mimic-pt-100,full,1000,0,1000,node2703,Intel(R) Xeon(R) Platinum 8462Y+,True,True,0,0,0,0.0,334;333;333,334;333;333
+intel_xeon_gen4_5,75,echo_gender_vjepa2.1-vitl-mimic-pt-100_full_1000_1,gender,vjepa2.1-vitl-mimic-pt-100,full,1000,1,1000,node2902,INTEL(R) XEON(R) PLATINUM 8568Y+,True,True,0,0,0,0.0,334;333;333,334;333;333
+intel_xeon_gen4_5,76,echo_gender_vjepa2.1-vitl-mimic-pt-100_full_1000_2,gender,vjepa2.1-vitl-mimic-pt-100,full,1000,2,1000,node3004,INTEL(R) XEON(R) PLATINUM 8562Y+,True,True,0,0,0,0.0,334;333;333,334;333;333
+intel_xeon_gen4_5,77,echo_gender_vjepa2.1-vitl-mimic-pt-100_128_1000_0,gender,vjepa2.1-vitl-mimic-pt-100,128,1000,0,1000,node3005,INTEL(R) XEON(R) PLATINUM 8562Y+,True,True,0,0,0,0.0,334;333;333,334;333;333
+intel_xeon_gen4_5,78,echo_gender_vjepa2.1-vitl-mimic-pt-100_128_1000_1,gender,vjepa2.1-vitl-mimic-pt-100,128,1000,1,1000,node3005,INTEL(R) XEON(R) PLATINUM 8562Y+,True,True,0,0,0,0.0,334;333;333,334;333;333
+intel_xeon_gen4_5,79,echo_gender_vjepa2.1-vitl-mimic-pt-100_128_1000_2,gender,vjepa2.1-vitl-mimic-pt-100,128,1000,2,1000,node3201,INTEL(R) XEON(R) PLATINUM 8580,True,True,0,0,0,0.0,334;333;333,334;333;333

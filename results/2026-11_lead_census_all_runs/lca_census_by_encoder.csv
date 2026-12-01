@@ -1,0 +1,51 @@
+scope,encoder,contrasts,families,contrasts_with_p,ahead_on_mean,behind_on_mean,equal_on_mean,no_mean_stored,ahead_raw_p_lt_0_05,behind_raw_p_lt_0_05,ahead_after_holm,behind_after_holm,ahead_after_holm_and_stored_holm,interval_above_0_no_p,interval_below_0_no_p
+count 1: stored rows and every new row,ALL,20,20,20,10,10,0,0,1,0,0,0,0,0,0
+count 1: stored rows and every new row,biomedclip,6,2,6,0,6,0,0,0,2,0,0,0,0,0
+count 1: stored rows and every new row,dinov2-base-cls,6,2,6,3,3,0,0,0,0,0,0,0,0,0
+count 1: stored rows and every new row,dinov2-base-mean,6,2,6,4,2,0,0,0,0,0,0,0,0,0
+count 1: stored rows and every new row,medgemma-4b-it-lm,6,2,6,3,3,0,0,1,0,0,0,0,0,0
+count 1: stored rows and every new row,medgemma-4b-it-vision,6,2,6,2,4,0,0,0,2,0,0,0,0,0
+count 1: stored rows and every new row,medsiglip,935,96,329,306,613,0,16,40,67,0,4,0,53,271
+count 1: stored rows and every new row,medsiglip-448,4485,475,4247,673,3812,0,0,51,1877,8,435,8,14,98
+count 1: stored rows and every new row,medsiglip-448-v2,15864,1558,15449,10482,5381,1,0,7748,2353,1633,975,1563,39,34
+count 1: stored rows and every new row,medsiglip-v2,12960,1323,12769,4593,8350,17,0,955,3961,269,1548,269,53,77
+count 1: stored rows and every new row,none (RDKit descriptors),93,93,0,46,47,0,0,0,0,0,0,0,40,36
+count 1: stored rows and every new row,none (descriptors),88,18,88,52,36,0,0,24,24,21,17,20,0,0
+count 1: stored rows and every new row,none (pixels),6320,192,6092,3275,2982,63,0,2061,1517,281,165,280,44,150
+count 1: stored rows and every new row,none (tabular),743,78,606,260,474,9,0,49,275,8,215,8,59,34
+count 1: stored rows and every new row,rad-dino,33025,3363,31577,16969,16034,6,16,8205,6936,1604,2351,1487,191,430
+count 1: stored rows and every new row,vit-b32-timm,9572,1002,9572,3308,6225,39,0,591,3120,50,1004,50,0,0
+count 1: stored rows and every new row,vit-patch32-cls,4298,398,4081,571,3727,0,0,93,1545,17,338,17,22,101
+count 1: stored rows and every new row,vit16-in21k-cls,22,2,22,8,14,0,0,2,2,0,0,0,0,0
+count 1: stored rows and every new row,vit16-in21k-mean,22,2,22,4,18,0,0,0,2,0,0,0,0,0
+count 1: stored rows and every new row,vit32-in21k-cls,22,2,22,12,10,0,0,1,2,0,0,0,0,0
+count 1: stored rows and every new row,vit32-in21k-mean,22,2,22,12,10,0,0,1,2,0,0,0,0,0
+count 1: stored rows and every new row,vit32-timm-cls,6,2,6,1,5,0,0,0,1,0,0,0,0,0
+count 1: stored rows and every new row,vjepa2-vitl,232,37,0,99,133,0,0,0,0,0,0,0,26,37
+count 1: stored rows and every new row,vjepa2.1-vitl-mimic-pt-100,221,32,0,117,104,0,0,0,0,0,0,0,29,16
+count 1: stored rows and every new row,xraysiglip,308,40,308,143,165,0,0,10,23,0,0,0,0,0
+count 2: stored rows and first readings of new cells,ALL,20,20,20,10,10,0,0,1,0,0,0,0,0,0
+count 2: stored rows and first readings of new cells,biomedclip,6,2,6,0,6,0,0,0,2,0,0,0,0,0
+count 2: stored rows and first readings of new cells,dinov2-base-cls,6,2,6,3,3,0,0,0,0,0,0,0,0,0
+count 2: stored rows and first readings of new cells,dinov2-base-mean,6,2,6,4,2,0,0,0,0,0,0,0,0,0
+count 2: stored rows and first readings of new cells,medgemma-4b-it-lm,6,2,6,3,3,0,0,1,0,0,0,0,0,0
+count 2: stored rows and first readings of new cells,medgemma-4b-it-vision,6,2,6,2,4,0,0,0,2,0,0,0,0,0
+count 2: stored rows and first readings of new cells,medsiglip,895,88,329,288,591,0,16,40,67,0,4,0,43,269
+count 2: stored rows and first readings of new cells,medsiglip-448,665,119,595,106,559,0,0,8,243,0,2,0,0,44
+count 2: stored rows and first readings of new cells,medsiglip-448-v2,7267,932,7051,4232,3034,1,0,2794,1211,153,670,137,28,24
+count 2: stored rows and first readings of new cells,medsiglip-v2,2407,304,2216,757,1648,2,0,198,841,57,278,57,53,77
+count 2: stored rows and first readings of new cells,none (RDKit descriptors),93,93,0,46,47,0,0,0,0,0,0,0,40,36
+count 2: stored rows and first readings of new cells,none (descriptors),88,18,88,52,36,0,0,24,24,21,17,20,0,0
+count 2: stored rows and first readings of new cells,none (pixels),6248,180,6092,3273,2912,63,0,2061,1517,281,165,280,44,94
+count 2: stored rows and first readings of new cells,none (tabular),673,64,546,243,421,9,0,44,234,8,177,8,58,29
+count 2: stored rows and first readings of new cells,rad-dino,11022,1429,9987,5813,5192,1,16,2865,2070,179,754,145,162,386
+count 2: stored rows and first readings of new cells,vit-b32-timm,1422,134,1422,390,1026,6,0,90,555,0,23,0,0,0
+count 2: stored rows and first readings of new cells,vit-patch32-cls,510,48,433,76,434,0,0,17,198,11,2,11,16,55
+count 2: stored rows and first readings of new cells,vit16-in21k-cls,22,2,22,8,14,0,0,2,2,0,0,0,0,0
+count 2: stored rows and first readings of new cells,vit16-in21k-mean,22,2,22,4,18,0,0,0,2,0,0,0,0,0
+count 2: stored rows and first readings of new cells,vit32-in21k-cls,22,2,22,12,10,0,0,1,2,0,0,0,0,0
+count 2: stored rows and first readings of new cells,vit32-in21k-mean,22,2,22,12,10,0,0,1,2,0,0,0,0,0
+count 2: stored rows and first readings of new cells,vit32-timm-cls,6,2,6,1,5,0,0,0,1,0,0,0,0,0
+count 2: stored rows and first readings of new cells,vjepa2-vitl,50,8,0,16,34,0,0,0,0,0,0,0,2,15
+count 2: stored rows and first readings of new cells,vjepa2.1-vitl-mimic-pt-100,32,2,0,20,12,0,0,0,0,0,0,0,4,1
+count 2: stored rows and first readings of new cells,xraysiglip,308,40,308,143,165,0,0,10,23,0,0,0,0,0

@@ -1,0 +1,6 @@
+draw,gap_tune12000,gap_tune4000,q_hyper_12000,q_hyper_4000,r_hyper_12000,r_hyper_4000
+0,0.0012908965499454084,0.012111591452754977,bw=4.0;beta=4;C=100,bw=8.0;beta=8;C=3,gamma_factor=40.0;C=30,gamma_factor=40.0;C=3
+1,-0.0064166819722756285,0.00025960239808120456,bw=8.0;beta=8;C=3,bw=8.0;beta=8;C=1,gamma_factor=40.0;C=30,gamma_factor=40.0;C=3
+2,0.007104656121880493,-0.0015188130022222301,bw=4.0;beta=4;C=100,bw=8.0;beta=8;C=1,gamma_factor=40.0;C=10,gamma_factor=40.0;C=3
+3,-0.0010975566911600732,-0.005571501059978168,bw=4.0;beta=4;C=100,bw=8.0;beta=8;C=1,gamma_factor=40.0;C=30,gamma_factor=160.0;C=1
+4,-0.00018978213855458392,-0.0001060645343764488,bw=4.0;beta=4;C=100,bw=8.0;beta=8;C=3,gamma_factor=40.0;C=30,gamma_factor=40.0;C=10

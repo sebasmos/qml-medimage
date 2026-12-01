@@ -1,0 +1,1 @@
+{"N": 16000, "draw": 0, "shortcut_used_per_class": [true, true], "n_rerun": 16000, "n_production": 16000, "overlap_share_vs_production": 1.0, "pass": true, "rule": "pass if overlap_share_vs_production >= 0.98; flags recorded; no scipy NNLS comparison at this size"}

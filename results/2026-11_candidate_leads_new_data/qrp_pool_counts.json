@@ -1,0 +1,2057 @@
+{
+ "rule": "results/2026-11_favourable_regime_fresh_patients/fp_draws.py",
+ "draw_training_rows": 1896,
+ "draw_test_rows": 237,
+ "seed_train": 20261120,
+ "seed_test": 20261121,
+ "pool_rows": 42837,
+ "pool_patients": 42837,
+ "training_pool_rows": 36837,
+ "test_rows": 6000,
+ "patients_in_both_training_pool_and_test": 0,
+ "study_of_pool_rows_equals_labels_npz": true,
+ "insurance_of_pool_rows_equals_labels_npz": true,
+ "pool_against_seed_files": {
+  "medsiglip-448-v2": {
+   "rows_of_the_20_seed_files": 47418,
+   "of_them_in_the_pool": 47414,
+   "insurance_label_differs": 0,
+   "study_differs": 0,
+   "patient_differs": 0
+  },
+  "rad-dino": {
+   "rows_of_the_20_seed_files": 47414,
+   "of_them_in_the_pool": 47414,
+   "insurance_label_differs": 0,
+   "study_differs": 0,
+   "patient_differs": 0
+  }
+ },
+ "stored_patients_union_of_both_encoders": 27178,
+ "training_pool_patients_outside_all_stored_subsets": 13437,
+ "test_patients_outside_all_stored_subsets": 2224,
+ "disjoint_training_draws_that_fit": 7,
+ "disjoint_test_draws_that_fit": 9,
+ "disjoint_draws_that_fit_if_the_partition_of_the_pool_is_ignored": 7,
+ "draws_used": 7,
+ "training_rows_left_over": 165,
+ "test_rows_left_over": 565,
+ "same_rows_as_the_draws_of_fp_draws": true,
+ "draw_sets": {
+  "B7": {
+   "draws": 7,
+   "training_rows": 1896,
+   "test_rows": 237,
+   "rule": "fp_draws.py: blocks of the training pool and of the test part"
+  },
+  "A20": {
+   "draws": 20,
+   "training_rows": 546,
+   "test_rows": 237,
+   "seed": 20261122,
+   "new_patients": 15661,
+   "new_patients_left_over": 1,
+   "rule": "seeded random order of all new patients; the first 20 x 237 are the test sets, the following 20 blocks are the training blocks"
+  },
+  "C20": {
+   "draws": 20,
+   "training_rows": 1896,
+   "test_rows": 237,
+   "seed": 20261123,
+   "new_patients_outside_all_test_sets": 10921,
+   "expected_patients_shared_by_two_training_sets": 329.16546103836646,
+   "rule": "the test sets of A20; per draw 1,896 training patients drawn without replacement from the new patients outside all 20 test sets"
+  }
+ },
+ "checks_by_draw_set": {
+  "B7": {
+   "draws": 7,
+   "rows_in_the_draws": 14931,
+   "distinct_patients_in_the_draws": 14931,
+   "patients_of_the_draws_in_a_stored_subset": 0,
+   "distinct_test_patients": 1659,
+   "test_patients": 1659,
+   "largest_number_of_patients_shared_by_two_test_sets": 0,
+   "training_patients_that_are_in_any_test_set_of_the_set": 0,
+   "patients_shared_by_training_and_test_rows_of_a_draw": 0,
+   "patients_shared_by_two_training_sets_mean": 0.0,
+   "patients_shared_by_two_training_sets_min": 0,
+   "patients_shared_by_two_training_sets_max": 0,
+   "duplicate_patients_inside_a_training_set": 0
+  },
+  "A20": {
+   "draws": 20,
+   "rows_in_the_draws": 15660,
+   "distinct_patients_in_the_draws": 15660,
+   "patients_of_the_draws_in_a_stored_subset": 0,
+   "distinct_test_patients": 4740,
+   "test_patients": 4740,
+   "largest_number_of_patients_shared_by_two_test_sets": 0,
+   "training_patients_that_are_in_any_test_set_of_the_set": 0,
+   "patients_shared_by_training_and_test_rows_of_a_draw": 0,
+   "patients_shared_by_two_training_sets_mean": 0.0,
+   "patients_shared_by_two_training_sets_min": 0,
+   "patients_shared_by_two_training_sets_max": 0,
+   "duplicate_patients_inside_a_training_set": 0
+  },
+  "C20": {
+   "draws": 20,
+   "rows_in_the_draws": 42660,
+   "distinct_patients_in_the_draws": 15410,
+   "patients_of_the_draws_in_a_stored_subset": 0,
+   "distinct_test_patients": 4740,
+   "test_patients": 4740,
+   "largest_number_of_patients_shared_by_two_test_sets": 0,
+   "training_patients_that_are_in_any_test_set_of_the_set": 0,
+   "patients_shared_by_training_and_test_rows_of_a_draw": 0,
+   "patients_shared_by_two_training_sets_mean": 329.2526315789474,
+   "patients_shared_by_two_training_sets_min": 289,
+   "patients_shared_by_two_training_sets_max": 370,
+   "duplicate_patients_inside_a_training_set": 0
+  }
+ },
+ "patients_shared_between_draw_sets": {
+  "A20_patients_that_are_in_B7": 14930,
+  "A20_patients": 15660,
+  "C20_patients_that_are_in_B7": 14691,
+  "C20_distinct_patients": 15410
+ },
+ "checks": {
+  "patients_in_the_draws": 14931,
+  "distinct_patients_in_the_draws": 14931,
+  "patients_of_the_draws_in_a_stored_subset": 0,
+  "largest_number_of_patients_shared_by_two_draws": 0,
+  "patients_shared_by_training_and_test_rows_of_a_draw": 0,
+  "distinct_patients_in_all_three_draw_sets": 15661,
+  "of_them_in_a_stored_subset": 0
+ },
+ "draw_patients_in_seed_files_by_folder_and_type": {
+  "biomedclip-embeddings|data_type9": {
+   "files": 20,
+   "files_not_read": 0,
+   "patients_of_the_draws_in_them": 0
+  },
+  "dinov2-base-embeddings|data_type9": {
+   "files": 40,
+   "files_not_read": 0,
+   "patients_of_the_draws_in_them": 0
+  },
+  "medgemma-4b-it-embeddings|data_type9": {
+   "files": 20,
+   "files_not_read": 0,
+   "patients_of_the_draws_in_them": 0
+  },
+  "medsiglip-448-embeddings-v2|data_type11": {
+   "files": 20,
+   "files_not_read": 0,
+   "patients_of_the_draws_in_them": 7252
+  },
+  "medsiglip-448-embeddings-v2|data_type5": {
+   "files": 20,
+   "files_not_read": 0,
+   "patients_of_the_draws_in_them": 12410
+  },
+  "medsiglip-448-embeddings-v2|data_type9": {
+   "files": 20,
+   "files_not_read": 0,
+   "patients_of_the_draws_in_them": 0
+  },
+  "medsiglip-448-embeddings|data_type11": {
+   "files": 20,
+   "files_not_read": 0,
+   "patients_of_the_draws_in_them": 7252
+  },
+  "medsiglip-448-embeddings|data_type5": {
+   "files": 20,
+   "files_not_read": 0,
+   "patients_of_the_draws_in_them": 12410
+  },
+  "medsiglip-448-embeddings|data_type9": {
+   "files": 20,
+   "files_not_read": 0,
+   "patients_of_the_draws_in_them": 0
+  },
+  "rad-dino-embeddings|data_type11": {
+   "files": 20,
+   "files_not_read": 0,
+   "patients_of_the_draws_in_them": 7252
+  },
+  "rad-dino-embeddings|data_type5": {
+   "files": 20,
+   "files_not_read": 0,
+   "patients_of_the_draws_in_them": 12410
+  },
+  "rad-dino-embeddings|data_type9": {
+   "files": 20,
+   "files_not_read": 0,
+   "patients_of_the_draws_in_them": 0
+  },
+  "vit-base-patch16-224-in21k-embeddings|data_type9": {
+   "files": 20,
+   "files_not_read": 0,
+   "patients_of_the_draws_in_them": 0
+  },
+  "vit-base-patch32-224-embeddings|data_type11": {
+   "files": 40,
+   "files_not_read": 0,
+   "patients_of_the_draws_in_them": 7252
+  },
+  "vit-base-patch32-224-embeddings|data_type5": {
+   "files": 40,
+   "files_not_read": 0,
+   "patients_of_the_draws_in_them": 12410
+  },
+  "vit-base-patch32-224-embeddings|data_type9": {
+   "files": 40,
+   "files_not_read": 0,
+   "patients_of_the_draws_in_them": 0
+  },
+  "vit-base-patch32-224-in21k-embeddings|data_type9": {
+   "files": 40,
+   "files_not_read": 0,
+   "patients_of_the_draws_in_them": 0
+  },
+  "xraysiglip-embeddings|data_type9": {
+   "files": 20,
+   "files_not_read": 0,
+   "patients_of_the_draws_in_them": 0
+  }
+ },
+ "patients_of_the_draws_in_any_type9_seed_file_of_any_encoder": 0,
+ "class_shares_of_all_new_patients": [
+  {
+   "label": "insurance",
+   "new_patients_with_a_known_label": 15661,
+   "share_of_class_1": 0.34046357193027266
+  },
+  {
+   "label": "Lung Opacity",
+   "new_patients_with_a_known_label": 15459,
+   "share_of_class_1": 0.1624943398667443
+  },
+  {
+   "label": "Support Devices",
+   "new_patients_with_a_known_label": 15644,
+   "share_of_class_1": 0.1238174379953976
+  },
+  {
+   "label": "Cardiomegaly",
+   "new_patients_with_a_known_label": 15414,
+   "share_of_class_1": 0.13195796029583495
+  },
+  {
+   "label": "No Finding",
+   "new_patients_with_a_known_label": 15660,
+   "share_of_class_1": 0.4904214559386973
+  }
+ ],
+ "per_draw_and_label": [
+  {
+   "draw_set": "B7",
+   "draw": 0,
+   "label": "insurance",
+   "training_rows": 1896,
+   "training_positives": 656,
+   "test_rows": 237,
+   "test_positives": 76,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "B7",
+   "draw": 0,
+   "label": "Lung Opacity",
+   "training_rows": 1866,
+   "training_positives": 278,
+   "test_rows": 236,
+   "test_positives": 51,
+   "rows_dropped_uncertain": 31,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "B7",
+   "draw": 0,
+   "label": "Support Devices",
+   "training_rows": 1894,
+   "training_positives": 212,
+   "test_rows": 237,
+   "test_positives": 34,
+   "rows_dropped_uncertain": 2,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "B7",
+   "draw": 0,
+   "label": "Cardiomegaly",
+   "training_rows": 1869,
+   "training_positives": 255,
+   "test_rows": 233,
+   "test_positives": 28,
+   "rows_dropped_uncertain": 31,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "B7",
+   "draw": 0,
+   "label": "No Finding",
+   "training_rows": 1896,
+   "training_positives": 925,
+   "test_rows": 237,
+   "test_positives": 113,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "B7",
+   "draw": 1,
+   "label": "insurance",
+   "training_rows": 1896,
+   "training_positives": 675,
+   "test_rows": 237,
+   "test_positives": 68,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "B7",
+   "draw": 1,
+   "label": "Lung Opacity",
+   "training_rows": 1879,
+   "training_positives": 324,
+   "test_rows": 234,
+   "test_positives": 31,
+   "rows_dropped_uncertain": 20,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "B7",
+   "draw": 1,
+   "label": "Support Devices",
+   "training_rows": 1894,
+   "training_positives": 247,
+   "test_rows": 237,
+   "test_positives": 23,
+   "rows_dropped_uncertain": 2,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "B7",
+   "draw": 1,
+   "label": "Cardiomegaly",
+   "training_rows": 1867,
+   "training_positives": 227,
+   "test_rows": 236,
+   "test_positives": 32,
+   "rows_dropped_uncertain": 30,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "B7",
+   "draw": 1,
+   "label": "No Finding",
+   "training_rows": 1896,
+   "training_positives": 914,
+   "test_rows": 237,
+   "test_positives": 130,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "B7",
+   "draw": 2,
+   "label": "insurance",
+   "training_rows": 1896,
+   "training_positives": 628,
+   "test_rows": 237,
+   "test_positives": 87,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "B7",
+   "draw": 2,
+   "label": "Lung Opacity",
+   "training_rows": 1875,
+   "training_positives": 312,
+   "test_rows": 232,
+   "test_positives": 27,
+   "rows_dropped_uncertain": 26,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "B7",
+   "draw": 2,
+   "label": "Support Devices",
+   "training_rows": 1896,
+   "training_positives": 229,
+   "test_rows": 237,
+   "test_positives": 24,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "B7",
+   "draw": 2,
+   "label": "Cardiomegaly",
+   "training_rows": 1864,
+   "training_positives": 255,
+   "test_rows": 235,
+   "test_positives": 30,
+   "rows_dropped_uncertain": 34,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "B7",
+   "draw": 2,
+   "label": "No Finding",
+   "training_rows": 1896,
+   "training_positives": 911,
+   "test_rows": 237,
+   "test_positives": 116,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "B7",
+   "draw": 3,
+   "label": "insurance",
+   "training_rows": 1896,
+   "training_positives": 627,
+   "test_rows": 237,
+   "test_positives": 79,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "B7",
+   "draw": 3,
+   "label": "Lung Opacity",
+   "training_rows": 1863,
+   "training_positives": 318,
+   "test_rows": 233,
+   "test_positives": 48,
+   "rows_dropped_uncertain": 37,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "B7",
+   "draw": 3,
+   "label": "Support Devices",
+   "training_rows": 1893,
+   "training_positives": 225,
+   "test_rows": 236,
+   "test_positives": 32,
+   "rows_dropped_uncertain": 4,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "B7",
+   "draw": 3,
+   "label": "Cardiomegaly",
+   "training_rows": 1865,
+   "training_positives": 250,
+   "test_rows": 231,
+   "test_positives": 22,
+   "rows_dropped_uncertain": 37,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "B7",
+   "draw": 3,
+   "label": "No Finding",
+   "training_rows": 1896,
+   "training_positives": 915,
+   "test_rows": 237,
+   "test_positives": 107,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "B7",
+   "draw": 4,
+   "label": "insurance",
+   "training_rows": 1896,
+   "training_positives": 633,
+   "test_rows": 237,
+   "test_positives": 81,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "B7",
+   "draw": 4,
+   "label": "Lung Opacity",
+   "training_rows": 1871,
+   "training_positives": 313,
+   "test_rows": 236,
+   "test_positives": 40,
+   "rows_dropped_uncertain": 26,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "B7",
+   "draw": 4,
+   "label": "Support Devices",
+   "training_rows": 1894,
+   "training_positives": 253,
+   "test_rows": 236,
+   "test_positives": 35,
+   "rows_dropped_uncertain": 3,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "B7",
+   "draw": 4,
+   "label": "Cardiomegaly",
+   "training_rows": 1865,
+   "training_positives": 258,
+   "test_rows": 234,
+   "test_positives": 29,
+   "rows_dropped_uncertain": 34,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "B7",
+   "draw": 4,
+   "label": "No Finding",
+   "training_rows": 1896,
+   "training_positives": 943,
+   "test_rows": 237,
+   "test_positives": 123,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "B7",
+   "draw": 5,
+   "label": "insurance",
+   "training_rows": 1896,
+   "training_positives": 648,
+   "test_rows": 237,
+   "test_positives": 78,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "B7",
+   "draw": 5,
+   "label": "Lung Opacity",
+   "training_rows": 1870,
+   "training_positives": 301,
+   "test_rows": 233,
+   "test_positives": 39,
+   "rows_dropped_uncertain": 30,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "B7",
+   "draw": 5,
+   "label": "Support Devices",
+   "training_rows": 1895,
+   "training_positives": 238,
+   "test_rows": 237,
+   "test_positives": 29,
+   "rows_dropped_uncertain": 1,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "B7",
+   "draw": 5,
+   "label": "Cardiomegaly",
+   "training_rows": 1867,
+   "training_positives": 243,
+   "test_rows": 234,
+   "test_positives": 31,
+   "rows_dropped_uncertain": 32,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "B7",
+   "draw": 5,
+   "label": "No Finding",
+   "training_rows": 1896,
+   "training_positives": 951,
+   "test_rows": 237,
+   "test_positives": 111,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "B7",
+   "draw": 6,
+   "label": "insurance",
+   "training_rows": 1896,
+   "training_positives": 667,
+   "test_rows": 237,
+   "test_positives": 72,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "B7",
+   "draw": 6,
+   "label": "Lung Opacity",
+   "training_rows": 1874,
+   "training_positives": 287,
+   "test_rows": 234,
+   "test_positives": 38,
+   "rows_dropped_uncertain": 24,
+   "rows_dropped_no_match": 1
+  },
+  {
+   "draw_set": "B7",
+   "draw": 6,
+   "label": "Support Devices",
+   "training_rows": 1891,
+   "training_positives": 235,
+   "test_rows": 237,
+   "test_positives": 24,
+   "rows_dropped_uncertain": 4,
+   "rows_dropped_no_match": 1
+  },
+  {
+   "draw_set": "B7",
+   "draw": 6,
+   "label": "Cardiomegaly",
+   "training_rows": 1859,
+   "training_positives": 237,
+   "test_rows": 232,
+   "test_positives": 25,
+   "rows_dropped_uncertain": 41,
+   "rows_dropped_no_match": 1
+  },
+  {
+   "draw_set": "B7",
+   "draw": 6,
+   "label": "No Finding",
+   "training_rows": 1895,
+   "training_positives": 939,
+   "test_rows": 237,
+   "test_positives": 119,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 1
+  },
+  {
+   "draw_set": "A20",
+   "draw": 0,
+   "label": "insurance",
+   "training_rows": 546,
+   "training_positives": 188,
+   "test_rows": 237,
+   "test_positives": 80,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "A20",
+   "draw": 1,
+   "label": "insurance",
+   "training_rows": 546,
+   "training_positives": 187,
+   "test_rows": 237,
+   "test_positives": 86,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "A20",
+   "draw": 2,
+   "label": "insurance",
+   "training_rows": 546,
+   "training_positives": 187,
+   "test_rows": 237,
+   "test_positives": 85,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "A20",
+   "draw": 3,
+   "label": "insurance",
+   "training_rows": 546,
+   "training_positives": 189,
+   "test_rows": 237,
+   "test_positives": 59,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "A20",
+   "draw": 4,
+   "label": "insurance",
+   "training_rows": 546,
+   "training_positives": 185,
+   "test_rows": 237,
+   "test_positives": 79,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "A20",
+   "draw": 5,
+   "label": "insurance",
+   "training_rows": 546,
+   "training_positives": 182,
+   "test_rows": 237,
+   "test_positives": 83,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "A20",
+   "draw": 6,
+   "label": "insurance",
+   "training_rows": 546,
+   "training_positives": 184,
+   "test_rows": 237,
+   "test_positives": 78,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "A20",
+   "draw": 7,
+   "label": "insurance",
+   "training_rows": 546,
+   "training_positives": 197,
+   "test_rows": 237,
+   "test_positives": 74,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "A20",
+   "draw": 8,
+   "label": "insurance",
+   "training_rows": 546,
+   "training_positives": 162,
+   "test_rows": 237,
+   "test_positives": 71,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "A20",
+   "draw": 9,
+   "label": "insurance",
+   "training_rows": 546,
+   "training_positives": 178,
+   "test_rows": 237,
+   "test_positives": 80,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "A20",
+   "draw": 10,
+   "label": "insurance",
+   "training_rows": 546,
+   "training_positives": 203,
+   "test_rows": 237,
+   "test_positives": 89,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "A20",
+   "draw": 11,
+   "label": "insurance",
+   "training_rows": 546,
+   "training_positives": 201,
+   "test_rows": 237,
+   "test_positives": 72,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "A20",
+   "draw": 12,
+   "label": "insurance",
+   "training_rows": 546,
+   "training_positives": 196,
+   "test_rows": 237,
+   "test_positives": 91,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "A20",
+   "draw": 13,
+   "label": "insurance",
+   "training_rows": 546,
+   "training_positives": 197,
+   "test_rows": 237,
+   "test_positives": 78,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "A20",
+   "draw": 14,
+   "label": "insurance",
+   "training_rows": 546,
+   "training_positives": 182,
+   "test_rows": 237,
+   "test_positives": 73,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "A20",
+   "draw": 15,
+   "label": "insurance",
+   "training_rows": 546,
+   "training_positives": 190,
+   "test_rows": 237,
+   "test_positives": 79,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "A20",
+   "draw": 16,
+   "label": "insurance",
+   "training_rows": 546,
+   "training_positives": 182,
+   "test_rows": 237,
+   "test_positives": 67,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "A20",
+   "draw": 17,
+   "label": "insurance",
+   "training_rows": 546,
+   "training_positives": 197,
+   "test_rows": 237,
+   "test_positives": 88,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "A20",
+   "draw": 18,
+   "label": "insurance",
+   "training_rows": 546,
+   "training_positives": 182,
+   "test_rows": 237,
+   "test_positives": 82,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "A20",
+   "draw": 19,
+   "label": "insurance",
+   "training_rows": 546,
+   "training_positives": 187,
+   "test_rows": 237,
+   "test_positives": 81,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 0,
+   "label": "insurance",
+   "training_rows": 1896,
+   "training_positives": 646,
+   "test_rows": 237,
+   "test_positives": 80,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 0,
+   "label": "Lung Opacity",
+   "training_rows": 1865,
+   "training_positives": 286,
+   "test_rows": 236,
+   "test_positives": 37,
+   "rows_dropped_uncertain": 32,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 0,
+   "label": "Support Devices",
+   "training_rows": 1894,
+   "training_positives": 221,
+   "test_rows": 237,
+   "test_positives": 33,
+   "rows_dropped_uncertain": 2,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 0,
+   "label": "Cardiomegaly",
+   "training_rows": 1862,
+   "training_positives": 233,
+   "test_rows": 235,
+   "test_positives": 36,
+   "rows_dropped_uncertain": 36,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 0,
+   "label": "No Finding",
+   "training_rows": 1896,
+   "training_positives": 936,
+   "test_rows": 237,
+   "test_positives": 110,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 1,
+   "label": "insurance",
+   "training_rows": 1896,
+   "training_positives": 636,
+   "test_rows": 237,
+   "test_positives": 86,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 1,
+   "label": "Lung Opacity",
+   "training_rows": 1864,
+   "training_positives": 311,
+   "test_rows": 232,
+   "test_positives": 40,
+   "rows_dropped_uncertain": 36,
+   "rows_dropped_no_match": 1
+  },
+  {
+   "draw_set": "C20",
+   "draw": 1,
+   "label": "Support Devices",
+   "training_rows": 1894,
+   "training_positives": 254,
+   "test_rows": 237,
+   "test_positives": 26,
+   "rows_dropped_uncertain": 1,
+   "rows_dropped_no_match": 1
+  },
+  {
+   "draw_set": "C20",
+   "draw": 1,
+   "label": "Cardiomegaly",
+   "training_rows": 1864,
+   "training_positives": 262,
+   "test_rows": 235,
+   "test_positives": 33,
+   "rows_dropped_uncertain": 33,
+   "rows_dropped_no_match": 1
+  },
+  {
+   "draw_set": "C20",
+   "draw": 1,
+   "label": "No Finding",
+   "training_rows": 1895,
+   "training_positives": 932,
+   "test_rows": 237,
+   "test_positives": 106,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 1
+  },
+  {
+   "draw_set": "C20",
+   "draw": 2,
+   "label": "insurance",
+   "training_rows": 1896,
+   "training_positives": 661,
+   "test_rows": 237,
+   "test_positives": 85,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 2,
+   "label": "Lung Opacity",
+   "training_rows": 1873,
+   "training_positives": 301,
+   "test_rows": 233,
+   "test_positives": 41,
+   "rows_dropped_uncertain": 27,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 2,
+   "label": "Support Devices",
+   "training_rows": 1894,
+   "training_positives": 222,
+   "test_rows": 236,
+   "test_positives": 31,
+   "rows_dropped_uncertain": 3,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 2,
+   "label": "Cardiomegaly",
+   "training_rows": 1871,
+   "training_positives": 233,
+   "test_rows": 233,
+   "test_positives": 39,
+   "rows_dropped_uncertain": 29,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 2,
+   "label": "No Finding",
+   "training_rows": 1896,
+   "training_positives": 936,
+   "test_rows": 237,
+   "test_positives": 100,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 3,
+   "label": "insurance",
+   "training_rows": 1896,
+   "training_positives": 668,
+   "test_rows": 237,
+   "test_positives": 59,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 3,
+   "label": "Lung Opacity",
+   "training_rows": 1864,
+   "training_positives": 330,
+   "test_rows": 234,
+   "test_positives": 38,
+   "rows_dropped_uncertain": 34,
+   "rows_dropped_no_match": 1
+  },
+  {
+   "draw_set": "C20",
+   "draw": 3,
+   "label": "Support Devices",
+   "training_rows": 1895,
+   "training_positives": 231,
+   "test_rows": 237,
+   "test_positives": 28,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 1
+  },
+  {
+   "draw_set": "C20",
+   "draw": 3,
+   "label": "Cardiomegaly",
+   "training_rows": 1863,
+   "training_positives": 267,
+   "test_rows": 230,
+   "test_positives": 30,
+   "rows_dropped_uncertain": 39,
+   "rows_dropped_no_match": 1
+  },
+  {
+   "draw_set": "C20",
+   "draw": 3,
+   "label": "No Finding",
+   "training_rows": 1895,
+   "training_positives": 890,
+   "test_rows": 237,
+   "test_positives": 118,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 1
+  },
+  {
+   "draw_set": "C20",
+   "draw": 4,
+   "label": "insurance",
+   "training_rows": 1896,
+   "training_positives": 670,
+   "test_rows": 237,
+   "test_positives": 79,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 4,
+   "label": "Lung Opacity",
+   "training_rows": 1872,
+   "training_positives": 308,
+   "test_rows": 235,
+   "test_positives": 35,
+   "rows_dropped_uncertain": 26,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 4,
+   "label": "Support Devices",
+   "training_rows": 1895,
+   "training_positives": 245,
+   "test_rows": 237,
+   "test_positives": 27,
+   "rows_dropped_uncertain": 1,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 4,
+   "label": "Cardiomegaly",
+   "training_rows": 1860,
+   "training_positives": 258,
+   "test_rows": 233,
+   "test_positives": 31,
+   "rows_dropped_uncertain": 40,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 4,
+   "label": "No Finding",
+   "training_rows": 1896,
+   "training_positives": 931,
+   "test_rows": 237,
+   "test_positives": 132,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 5,
+   "label": "insurance",
+   "training_rows": 1896,
+   "training_positives": 634,
+   "test_rows": 237,
+   "test_positives": 83,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 5,
+   "label": "Lung Opacity",
+   "training_rows": 1870,
+   "training_positives": 311,
+   "test_rows": 236,
+   "test_positives": 33,
+   "rows_dropped_uncertain": 27,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 5,
+   "label": "Support Devices",
+   "training_rows": 1893,
+   "training_positives": 230,
+   "test_rows": 237,
+   "test_positives": 35,
+   "rows_dropped_uncertain": 3,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 5,
+   "label": "Cardiomegaly",
+   "training_rows": 1866,
+   "training_positives": 239,
+   "test_rows": 233,
+   "test_positives": 28,
+   "rows_dropped_uncertain": 34,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 5,
+   "label": "No Finding",
+   "training_rows": 1896,
+   "training_positives": 941,
+   "test_rows": 237,
+   "test_positives": 123,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 6,
+   "label": "insurance",
+   "training_rows": 1896,
+   "training_positives": 633,
+   "test_rows": 237,
+   "test_positives": 78,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 6,
+   "label": "Lung Opacity",
+   "training_rows": 1867,
+   "training_positives": 309,
+   "test_rows": 235,
+   "test_positives": 33,
+   "rows_dropped_uncertain": 31,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 6,
+   "label": "Support Devices",
+   "training_rows": 1893,
+   "training_positives": 242,
+   "test_rows": 237,
+   "test_positives": 29,
+   "rows_dropped_uncertain": 3,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 6,
+   "label": "Cardiomegaly",
+   "training_rows": 1868,
+   "training_positives": 234,
+   "test_rows": 233,
+   "test_positives": 28,
+   "rows_dropped_uncertain": 32,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 6,
+   "label": "No Finding",
+   "training_rows": 1896,
+   "training_positives": 935,
+   "test_rows": 237,
+   "test_positives": 120,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 7,
+   "label": "insurance",
+   "training_rows": 1896,
+   "training_positives": 680,
+   "test_rows": 237,
+   "test_positives": 74,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 7,
+   "label": "Lung Opacity",
+   "training_rows": 1874,
+   "training_positives": 294,
+   "test_rows": 233,
+   "test_positives": 36,
+   "rows_dropped_uncertain": 26,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 7,
+   "label": "Support Devices",
+   "training_rows": 1896,
+   "training_positives": 251,
+   "test_rows": 236,
+   "test_positives": 21,
+   "rows_dropped_uncertain": 1,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 7,
+   "label": "Cardiomegaly",
+   "training_rows": 1866,
+   "training_positives": 253,
+   "test_rows": 233,
+   "test_positives": 24,
+   "rows_dropped_uncertain": 34,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 7,
+   "label": "No Finding",
+   "training_rows": 1896,
+   "training_positives": 958,
+   "test_rows": 237,
+   "test_positives": 127,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 8,
+   "label": "insurance",
+   "training_rows": 1896,
+   "training_positives": 659,
+   "test_rows": 237,
+   "test_positives": 71,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 8,
+   "label": "Lung Opacity",
+   "training_rows": 1874,
+   "training_positives": 283,
+   "test_rows": 233,
+   "test_positives": 36,
+   "rows_dropped_uncertain": 26,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 8,
+   "label": "Support Devices",
+   "training_rows": 1894,
+   "training_positives": 216,
+   "test_rows": 237,
+   "test_positives": 20,
+   "rows_dropped_uncertain": 2,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 8,
+   "label": "Cardiomegaly",
+   "training_rows": 1866,
+   "training_positives": 222,
+   "test_rows": 231,
+   "test_positives": 27,
+   "rows_dropped_uncertain": 36,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 8,
+   "label": "No Finding",
+   "training_rows": 1896,
+   "training_positives": 942,
+   "test_rows": 237,
+   "test_positives": 119,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 9,
+   "label": "insurance",
+   "training_rows": 1896,
+   "training_positives": 676,
+   "test_rows": 237,
+   "test_positives": 80,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 9,
+   "label": "Lung Opacity",
+   "training_rows": 1866,
+   "training_positives": 307,
+   "test_rows": 234,
+   "test_positives": 41,
+   "rows_dropped_uncertain": 33,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 9,
+   "label": "Support Devices",
+   "training_rows": 1895,
+   "training_positives": 259,
+   "test_rows": 237,
+   "test_positives": 35,
+   "rows_dropped_uncertain": 1,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 9,
+   "label": "Cardiomegaly",
+   "training_rows": 1861,
+   "training_positives": 235,
+   "test_rows": 232,
+   "test_positives": 27,
+   "rows_dropped_uncertain": 40,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 9,
+   "label": "No Finding",
+   "training_rows": 1896,
+   "training_positives": 947,
+   "test_rows": 237,
+   "test_positives": 109,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 10,
+   "label": "insurance",
+   "training_rows": 1896,
+   "training_positives": 643,
+   "test_rows": 237,
+   "test_positives": 89,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 10,
+   "label": "Lung Opacity",
+   "training_rows": 1870,
+   "training_positives": 295,
+   "test_rows": 236,
+   "test_positives": 44,
+   "rows_dropped_uncertain": 27,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 10,
+   "label": "Support Devices",
+   "training_rows": 1896,
+   "training_positives": 228,
+   "test_rows": 237,
+   "test_positives": 35,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 10,
+   "label": "Cardiomegaly",
+   "training_rows": 1857,
+   "training_positives": 265,
+   "test_rows": 234,
+   "test_positives": 32,
+   "rows_dropped_uncertain": 42,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 10,
+   "label": "No Finding",
+   "training_rows": 1896,
+   "training_positives": 906,
+   "test_rows": 237,
+   "test_positives": 116,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 11,
+   "label": "insurance",
+   "training_rows": 1896,
+   "training_positives": 699,
+   "test_rows": 237,
+   "test_positives": 72,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 11,
+   "label": "Lung Opacity",
+   "training_rows": 1873,
+   "training_positives": 301,
+   "test_rows": 232,
+   "test_positives": 32,
+   "rows_dropped_uncertain": 28,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 11,
+   "label": "Support Devices",
+   "training_rows": 1891,
+   "training_positives": 240,
+   "test_rows": 237,
+   "test_positives": 30,
+   "rows_dropped_uncertain": 5,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 11,
+   "label": "Cardiomegaly",
+   "training_rows": 1873,
+   "training_positives": 233,
+   "test_rows": 232,
+   "test_positives": 28,
+   "rows_dropped_uncertain": 28,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 11,
+   "label": "No Finding",
+   "training_rows": 1896,
+   "training_positives": 944,
+   "test_rows": 237,
+   "test_positives": 126,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 12,
+   "label": "insurance",
+   "training_rows": 1896,
+   "training_positives": 664,
+   "test_rows": 237,
+   "test_positives": 91,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 12,
+   "label": "Lung Opacity",
+   "training_rows": 1869,
+   "training_positives": 277,
+   "test_rows": 234,
+   "test_positives": 32,
+   "rows_dropped_uncertain": 30,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 12,
+   "label": "Support Devices",
+   "training_rows": 1893,
+   "training_positives": 222,
+   "test_rows": 235,
+   "test_positives": 30,
+   "rows_dropped_uncertain": 5,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 12,
+   "label": "Cardiomegaly",
+   "training_rows": 1869,
+   "training_positives": 249,
+   "test_rows": 233,
+   "test_positives": 29,
+   "rows_dropped_uncertain": 31,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 12,
+   "label": "No Finding",
+   "training_rows": 1896,
+   "training_positives": 957,
+   "test_rows": 237,
+   "test_positives": 112,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 13,
+   "label": "insurance",
+   "training_rows": 1896,
+   "training_positives": 639,
+   "test_rows": 237,
+   "test_positives": 78,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 13,
+   "label": "Lung Opacity",
+   "training_rows": 1879,
+   "training_positives": 310,
+   "test_rows": 234,
+   "test_positives": 38,
+   "rows_dropped_uncertain": 20,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 13,
+   "label": "Support Devices",
+   "training_rows": 1894,
+   "training_positives": 240,
+   "test_rows": 237,
+   "test_positives": 29,
+   "rows_dropped_uncertain": 2,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 13,
+   "label": "Cardiomegaly",
+   "training_rows": 1868,
+   "training_positives": 266,
+   "test_rows": 230,
+   "test_positives": 27,
+   "rows_dropped_uncertain": 35,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 13,
+   "label": "No Finding",
+   "training_rows": 1896,
+   "training_positives": 920,
+   "test_rows": 237,
+   "test_positives": 118,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 14,
+   "label": "insurance",
+   "training_rows": 1896,
+   "training_positives": 653,
+   "test_rows": 237,
+   "test_positives": 73,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 14,
+   "label": "Lung Opacity",
+   "training_rows": 1877,
+   "training_positives": 326,
+   "test_rows": 235,
+   "test_positives": 49,
+   "rows_dropped_uncertain": 21,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 14,
+   "label": "Support Devices",
+   "training_rows": 1894,
+   "training_positives": 222,
+   "test_rows": 237,
+   "test_positives": 28,
+   "rows_dropped_uncertain": 2,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 14,
+   "label": "Cardiomegaly",
+   "training_rows": 1871,
+   "training_positives": 226,
+   "test_rows": 233,
+   "test_positives": 35,
+   "rows_dropped_uncertain": 29,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 14,
+   "label": "No Finding",
+   "training_rows": 1896,
+   "training_positives": 944,
+   "test_rows": 237,
+   "test_positives": 107,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 15,
+   "label": "insurance",
+   "training_rows": 1896,
+   "training_positives": 649,
+   "test_rows": 237,
+   "test_positives": 79,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 15,
+   "label": "Lung Opacity",
+   "training_rows": 1867,
+   "training_positives": 315,
+   "test_rows": 233,
+   "test_positives": 28,
+   "rows_dropped_uncertain": 33,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 15,
+   "label": "Support Devices",
+   "training_rows": 1895,
+   "training_positives": 224,
+   "test_rows": 237,
+   "test_positives": 26,
+   "rows_dropped_uncertain": 1,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 15,
+   "label": "Cardiomegaly",
+   "training_rows": 1864,
+   "training_positives": 252,
+   "test_rows": 234,
+   "test_positives": 33,
+   "rows_dropped_uncertain": 35,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 15,
+   "label": "No Finding",
+   "training_rows": 1896,
+   "training_positives": 901,
+   "test_rows": 237,
+   "test_positives": 118,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 16,
+   "label": "insurance",
+   "training_rows": 1896,
+   "training_positives": 697,
+   "test_rows": 237,
+   "test_positives": 67,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 16,
+   "label": "Lung Opacity",
+   "training_rows": 1866,
+   "training_positives": 318,
+   "test_rows": 237,
+   "test_positives": 39,
+   "rows_dropped_uncertain": 30,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 16,
+   "label": "Support Devices",
+   "training_rows": 1895,
+   "training_positives": 239,
+   "test_rows": 237,
+   "test_positives": 31,
+   "rows_dropped_uncertain": 1,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 16,
+   "label": "Cardiomegaly",
+   "training_rows": 1861,
+   "training_positives": 255,
+   "test_rows": 234,
+   "test_positives": 33,
+   "rows_dropped_uncertain": 38,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 16,
+   "label": "No Finding",
+   "training_rows": 1896,
+   "training_positives": 908,
+   "test_rows": 237,
+   "test_positives": 117,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 17,
+   "label": "insurance",
+   "training_rows": 1896,
+   "training_positives": 674,
+   "test_rows": 237,
+   "test_positives": 88,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 17,
+   "label": "Lung Opacity",
+   "training_rows": 1878,
+   "training_positives": 321,
+   "test_rows": 235,
+   "test_positives": 30,
+   "rows_dropped_uncertain": 20,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 17,
+   "label": "Support Devices",
+   "training_rows": 1893,
+   "training_positives": 247,
+   "test_rows": 237,
+   "test_positives": 31,
+   "rows_dropped_uncertain": 3,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 17,
+   "label": "Cardiomegaly",
+   "training_rows": 1864,
+   "training_positives": 270,
+   "test_rows": 229,
+   "test_positives": 26,
+   "rows_dropped_uncertain": 40,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 17,
+   "label": "No Finding",
+   "training_rows": 1896,
+   "training_positives": 948,
+   "test_rows": 237,
+   "test_positives": 132,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 18,
+   "label": "insurance",
+   "training_rows": 1896,
+   "training_positives": 650,
+   "test_rows": 237,
+   "test_positives": 82,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 18,
+   "label": "Lung Opacity",
+   "training_rows": 1874,
+   "training_positives": 318,
+   "test_rows": 233,
+   "test_positives": 45,
+   "rows_dropped_uncertain": 26,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 18,
+   "label": "Support Devices",
+   "training_rows": 1893,
+   "training_positives": 239,
+   "test_rows": 237,
+   "test_positives": 31,
+   "rows_dropped_uncertain": 3,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 18,
+   "label": "Cardiomegaly",
+   "training_rows": 1877,
+   "training_positives": 250,
+   "test_rows": 233,
+   "test_positives": 23,
+   "rows_dropped_uncertain": 23,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 18,
+   "label": "No Finding",
+   "training_rows": 1896,
+   "training_positives": 909,
+   "test_rows": 237,
+   "test_positives": 116,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 19,
+   "label": "insurance",
+   "training_rows": 1896,
+   "training_positives": 631,
+   "test_rows": 237,
+   "test_positives": 81,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 19,
+   "label": "Lung Opacity",
+   "training_rows": 1865,
+   "training_positives": 330,
+   "test_rows": 232,
+   "test_positives": 23,
+   "rows_dropped_uncertain": 36,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 19,
+   "label": "Support Devices",
+   "training_rows": 1894,
+   "training_positives": 244,
+   "test_rows": 235,
+   "test_positives": 32,
+   "rows_dropped_uncertain": 4,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 19,
+   "label": "Cardiomegaly",
+   "training_rows": 1865,
+   "training_positives": 246,
+   "test_rows": 235,
+   "test_positives": 26,
+   "rows_dropped_uncertain": 33,
+   "rows_dropped_no_match": 0
+  },
+  {
+   "draw_set": "C20",
+   "draw": 19,
+   "label": "No Finding",
+   "training_rows": 1896,
+   "training_positives": 890,
+   "test_rows": 237,
+   "test_positives": 122,
+   "rows_dropped_uncertain": 0,
+   "rows_dropped_no_match": 0
+  }
+ ],
+ "stored_seed_files_sizes_and_class_shares": [
+  {
+   "encoder": "medsiglip-448-v2",
+   "label": "insurance",
+   "training_rows_min": 1895,
+   "training_rows_max": 1897,
+   "test_rows_min": 237,
+   "test_rows_max": 238,
+   "training_share_of_class_1_mean": 0.3036415895366928,
+   "test_share_of_class_1_mean": 0.303049421661409
+  },
+  {
+   "encoder": "medsiglip-448-v2",
+   "label": "Lung Opacity",
+   "training_rows_min": 1858,
+   "training_rows_max": 1877,
+   "test_rows_min": 233,
+   "test_rows_max": 235,
+   "training_share_of_class_1_mean": 0.1992605096053372,
+   "test_share_of_class_1_mean": 0.1993582887700535
+  },
+  {
+   "encoder": "medsiglip-448-v2",
+   "label": "Support Devices",
+   "training_rows_min": 1892,
+   "training_rows_max": 1897,
+   "test_rows_min": 237,
+   "test_rows_max": 238,
+   "training_share_of_class_1_mean": 0.19842652727176724,
+   "test_share_of_class_1_mean": 0.19848133305209872
+  },
+  {
+   "encoder": "medsiglip-448-v2",
+   "label": "Cardiomegaly",
+   "training_rows_min": 1848,
+   "training_rows_max": 1868,
+   "test_rows_min": 232,
+   "test_rows_max": 234,
+   "training_share_of_class_1_mean": 0.1682907133243607,
+   "test_share_of_class_1_mean": 0.16945876288659795
+  },
+  {
+   "encoder": "medsiglip-448-v2",
+   "label": "No Finding",
+   "training_rows_min": 1895,
+   "training_rows_max": 1897,
+   "test_rows_min": 237,
+   "test_rows_max": 238,
+   "training_share_of_class_1_mean": 0.41114890699575457,
+   "test_share_of_class_1_mean": 0.41123264619267985
+  },
+  {
+   "encoder": "rad-dino",
+   "label": "insurance",
+   "training_rows_min": 1895,
+   "training_rows_max": 1897,
+   "test_rows_min": 237,
+   "test_rows_max": 238,
+   "training_share_of_class_1_mean": 0.30364959654026685,
+   "test_share_of_class_1_mean": 0.30324074074074076
+  },
+  {
+   "encoder": "rad-dino",
+   "label": "Lung Opacity",
+   "training_rows_min": 1858,
+   "training_rows_max": 1877,
+   "test_rows_min": 233,
+   "test_rows_max": 235,
+   "training_share_of_class_1_mean": 0.19924439323705154,
+   "test_share_of_class_1_mean": 0.19961489088575096
+  },
+  {
+   "encoder": "rad-dino",
+   "label": "Support Devices",
+   "training_rows_min": 1891,
+   "training_rows_max": 1897,
+   "test_rows_min": 237,
+   "test_rows_max": 238,
+   "training_share_of_class_1_mean": 0.1984474837619475,
+   "test_share_of_class_1_mean": 0.19848133305209872
+  },
+  {
+   "encoder": "rad-dino",
+   "label": "Cardiomegaly",
+   "training_rows_min": 1848,
+   "training_rows_max": 1868,
+   "test_rows_min": 232,
+   "test_rows_max": 234,
+   "training_share_of_class_1_mean": 0.16827738444558107,
+   "test_share_of_class_1_mean": 0.16928034371643394
+  },
+  {
+   "encoder": "rad-dino",
+   "label": "No Finding",
+   "training_rows_min": 1895,
+   "training_rows_max": 1897,
+   "test_rows_min": 237,
+   "test_rows_max": 238,
+   "training_share_of_class_1_mean": 0.41111785026766173,
+   "test_share_of_class_1_mean": 0.4114057239057239
+  }
+ ]
+}

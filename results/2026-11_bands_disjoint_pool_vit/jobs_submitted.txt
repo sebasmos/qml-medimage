@@ -1,0 +1,45 @@
+2026-11-25T14:09:59-05:00 | 30496181 | vit_smoke.sbatch | mit_quicktest | commit=c33a7e7a | Step 2 500-row ViT equality check + subset k=0 smoke
+2026-11-25T14:23:19-05:00 | 30497928 | vit_smoke.sbatch | mit_quicktest | commit=fe8fc497 | Step 2 full ViT smoke + equality + pool_rebuild smoke
+2026-11-25T14:32:39-05:00 | 30498814 | vit_extract_cpu.sbatch --array=0-9 (16 CPUs, 24G, 45m) | mit_normal,mit_preemptable | commit=d95569b7 | Tier 1a full 42,837-row ViT-B/32 CLS extraction (10 shards)
+2026-11-25T14:44:01-05:00 | 30500388 | vit_extract.py --assemble --n-shards 10 | mit_quicktest | commit=e2adc3b4 | Assemble pool_vit-patch32-cls.npz + full-overlap equality check
+2026-11-25T14:45:05-05:00 | 30500505 | vit_bands_array.sbatch --array=0-29 | mit_normal | commit=e2adc3b4 | Tier 1b ViT-B/32 414-unit production array (mit_normal; mit_preemptable at 256 submit cap)
+2026-11-25T14:57:35-05:00 | 30500505 | CANCELLED while PENDING on mit_normal; splitting into 0-15 (mit_normal,mit_preemptable), 16-23 (mit_normal), and 24-27 (mit_quicktest)
+2026-11-25T14:57:55-05:00 | 30502247 | vit_bands_array.sbatch --array=0-23 | mit_normal | commit=68825f60 | Tier 1b ViT bands tasks 0-23
+2026-11-25T14:57:55-05:00 | 30502253 | vit_bands_unit.sbatch TASK_ID=24 | mit_quicktest | commit=68825f60 | Tier 1b ViT full-embedding task 24
+2026-11-25T14:57:56-05:00 | 30502256 | vit_bands_unit.sbatch TASK_ID=25 | mit_quicktest | commit=68825f60 | Tier 1b ViT full-embedding task 25
+2026-11-25T14:57:56-05:00 | 30502259 | vit_bands_unit.sbatch TASK_ID=26 | mit_quicktest | commit=68825f60 | Tier 1b ViT full-embedding task 26
+2026-11-25T14:57:56-05:00 | 30502262 | vit_bands_unit.sbatch TASK_ID=27 | mit_quicktest | commit=68825f60 | Tier 1b ViT full-embedding task 27
+2026-11-25T15:03:55-05:00 | 30502247 | CANCELLED while PENDING on mit_normal; splitting into mit_normal,mit_preemptable + mit_normal
+2026-11-25T15:04:07-05:00 | 30503040 | vit_bands_array.sbatch --array=0-23 | mit_normal | commit=26cfcc74 | Tier 1b ViT bands tasks 0-23 (mit_normal fallback)
+2026-11-25T15:04:07-05:00 | 30503041 | vit_bands_unit.sbatch TASK_ID=28 | mit_quicktest | commit=26cfcc74 | Tier 1b ViT full-embedding task 28
+2026-11-25T15:04:08-05:00 | 30503042 | vit_bands_unit.sbatch TASK_ID=29 | mit_quicktest | commit=26cfcc74 | Tier 1b ViT full-embedding task 29
+2026-11-25T15:10:48-05:00 | 30503040 | CANCELLED while PENDING; submitting 0-5 (mit_normal,mit_preemptable), 10-23 (mit_normal), and 6-9 (mit_quicktest)
+2026-11-25T15:10:48-05:00 | 30503787 | vit_bands_array.sbatch --array=0-5 | mit_normal,mit_preemptable | commit=b04b4bd1 | Tier 1b ViT bands tasks 0-5 (360 cell units)
+2026-11-25T15:10:48-05:00 | 30503788 | vit_bands_array.sbatch --array=10-23 | mit_normal | commit=b04b4bd1 | Tier 1b ViT bands tasks 10-23 (q=16)
+2026-11-25T15:10:49-05:00 | 30503789 | vit_bands_unit.sbatch TASK_ID=6 | mit_quicktest | commit=b04b4bd1 | Tier 1b ViT q=16 task 6
+2026-11-25T15:10:51-05:00 | 30503790 | vit_bands_unit.sbatch TASK_ID=7 | mit_quicktest | commit=b04b4bd1 | Tier 1b ViT q=16 task 7
+2026-11-25T15:10:51-05:00 | 30503792 | vit_bands_unit.sbatch TASK_ID=8 | mit_quicktest | commit=b04b4bd1 | Tier 1b ViT q=16 task 8
+2026-11-25T15:10:51-05:00 | 30503793 | vit_bands_unit.sbatch TASK_ID=9 | mit_quicktest | commit=b04b4bd1 | Tier 1b ViT q=16 task 9
+2026-11-25T15:19:07-05:00 | 30504708 | vit_bands_unit.sbatch TASK_ID=10 | mit_quicktest | commit=b04b4bd1 | Tier 1b ViT q=16 task 10
+2026-11-25T15:19:07-05:00 | 30504709 | vit_bands_unit.sbatch TASK_ID=11 | mit_quicktest | commit=b04b4bd1 | Tier 1b ViT q=16 task 11
+2026-11-25T15:19:07-05:00 | 30504710 | vit_bands_unit.sbatch TASK_ID=12 | mit_quicktest | commit=b04b4bd1 | Tier 1b ViT q=16 task 12
+2026-11-25T15:19:07-05:00 | 30504711 | vit_bands_unit.sbatch TASK_ID=13 | mit_quicktest | commit=b04b4bd1 | Tier 1b ViT q=16 task 13
+2026-11-25T15:26:06-05:00 | 30505337 | vit_bands_unit.sbatch TASK_ID=14 | mit_quicktest | commit=c76cfa08 | Tier 1b ViT q=16 task 14
+2026-11-25T15:26:06-05:00 | 30505338 | vit_bands_unit.sbatch TASK_ID=15 | mit_quicktest | commit=c76cfa08 | Tier 1b ViT q=16 task 15
+2026-11-25T15:26:06-05:00 | 30505339 | vit_bands_unit.sbatch TASK_ID=16 | mit_quicktest | commit=c76cfa08 | Tier 1b ViT q=16 task 16
+2026-11-25T15:26:06-05:00 | 30505340 | vit_bands_unit.sbatch TASK_ID=17 | mit_quicktest | commit=c76cfa08 | Tier 1b ViT q=16 task 17
+2026-11-25T15:33:14-05:00 | 30506108 | vit_bands_unit.sbatch TASK_ID=18 | mit_quicktest | commit=155c0fee | Tier 1b ViT q=16 task 18
+2026-11-25T15:33:16-05:00 | 30506121 | vit_bands_unit.sbatch TASK_ID=19 | mit_quicktest | commit=155c0fee | Tier 1b ViT q=16 task 19
+2026-11-25T15:33:16-05:00 | 30506124 | vit_bands_unit.sbatch TASK_ID=20 | mit_quicktest | commit=155c0fee | Tier 1b ViT q=16 task 20
+2026-11-25T15:33:17-05:00 | 30506126 | vit_bands_unit.sbatch TASK_ID=21 | mit_quicktest | commit=155c0fee | Tier 1b ViT q=16 task 21
+2026-11-25T15:41:10-05:00 | 30507041 | vit_bands_unit.sbatch TASK_ID=22 | mit_quicktest | commit=155c0fee | Tier 1b ViT q=16 task 22
+2026-11-25T15:41:10-05:00 | 30507042 | vit_bands_unit.sbatch TASK_ID=23 | mit_quicktest | commit=155c0fee | Tier 1b ViT q=16 task 23
+2026-11-25T15:49:07-05:00 | 30508053 | vit_bands_unit.sbatch TASK_ID=0 | mit_quicktest | commit=155c0fee | Tier 1b ViT small-q task 0
+2026-11-25T15:54:59-05:00 | 30508673 | vit_bands_unit.sbatch TASK_ID=1 | mit_quicktest | commit=155c0fee | Tier 1b ViT small-q task 1
+2026-11-25T16:05:44-05:00 | 30509735 | vit_bands_unit.sbatch TASK_ID=0 (resume last 11 units) | mit_quicktest | commit=1ccf7f83 | Tier 1b ViT task 0 completion
+2026-11-25T16:13:33-05:00 | 30510532 | vit_bands_unit.sbatch TASK_ID=2 | mit_quicktest | commit=1ccf7f83 | Tier 1b ViT small-q task 2
+2026-11-25T16:13:34-05:00 | 30510534 | vit_bands_unit.sbatch TASK_ID=4 | mit_quicktest | commit=1ccf7f83 | Tier 1b ViT small-q task 4
+2026-11-25T16:30:11-05:00 | 30512300 | vit_bands_unit.sbatch TASK_ID=4 (resume from 54/60) | mit_quicktest | commit=1ccf7f83 | Tier 1b ViT task 4 completion
+2026-11-25T16:30:11-05:00 | 30512301 | vit_bands_unit.sbatch TASK_ID=5 | mit_quicktest | commit=1ccf7f83 | Tier 1b ViT task 5
+2026-11-25T16:46:44-05:00 | 30514089 | vit_bands_unit.sbatch TASK_ID=5 (resume final units) | mit_quicktest | commit=e0815dcb | Tier 1b ViT task 5 final units
+2026-11-25T16:50:18-05:00 | 30514466 | vit_agg.sbatch | mit_quicktest | commit=e0815dcb | Tier 1b 3-encoder (33-cell) aggregation on parts/ only

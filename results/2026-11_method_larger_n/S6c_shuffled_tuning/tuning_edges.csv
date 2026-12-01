@@ -1,0 +1,7 @@
+arms,kernel,tasks,bandwidth_lower_edge,bandwidth_upper_edge,C_lower_edge,C_upper_edge,inner_cv_auc_mean,test_auc_mean
+"S6c: coreset rows, random tuning subset",quantum,240,113,0,7,15,0.7230662358029292,0.7346835846462594
+"S6c: coreset rows, random tuning subset",rbf,240,118,0,18,7,0.7232691220739934,0.7351314854179345
+"S6 and S6b: same coreset rows, first 4,000 tuning",quantum,240,92,0,6,3,0.7219980040442717,0.7348560663108792
+"S6 and S6b: same coreset rows, first 4,000 tuning",rbf,240,101,0,21,1,0.7223982890900468,0.7352235416536754
+S5: random rows (stored),quantum,60,27,0,0,0,0.729828740419915,0.7432682084976425
+S5: random rows (stored),rbf,60,30,0,0,1,0.7298704737920766,0.7433412947806871

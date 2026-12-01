@@ -1,0 +1,3 @@
+shard_id,shard_tag,n_rows,prod_job_id,prod_node,clean_job_id,clean_node,node_disjoint,max_abs_diff,verdict_or_string_changes,pass
+0,t07c_to,60,30957270,node1610,30959148,node1603,True,0.0,0,True
+2,hybrid_b_c13,96,30957632,node2507,30959148,node1603,True,0.0,0,True

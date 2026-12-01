@@ -1,0 +1,53 @@
+% data: data/l55_cells.csv <- results/2026-11_method_hybrid_kernels_pqk/l55_cells.csv (commit b6cd72f192, md5 2614ea7f727294627204089a1db4d1ba)
+% data: data/l56b_cells.csv <- results/2026-11_method_hybrid_kernels_pqk/l56b_cells.csv (commit c99b7dad06, md5 48876c12b663e875e7e87b6c34c55330)
+% data: data/l56c_cells.csv <- results/2026-11_method_hybrid_kernels_pqk/l56c_cells.csv (commit b55beecaf8, md5 999492563142d1a2f061f0aed8f611e1)
+% data: data/l57_cells.csv <- results/2026-11_method_hybrid_kernels_pqk/l57_cells.csv (commit b6cd72f192, md5 d145ec106f7c684ca7dcd562fddf7bc6)
+% data: data/l57b_cells.csv <- results/2026-11_method_hybrid_kernels_pqk/l57b_cells.csv (commit b5b66b5621, md5 a47f1e9a60e9654d3a6824fb5b66b461)
+\begin{table}[!htbp]
+\centering\scriptsize
+\caption{Learned and hybrid kernels, follow-up rounds: for every contrast, the number of cells (encoder and qubit range) in which the first model is ahead of, no difference from, or behind the second, and the range of the mean difference in test AUC over twenty seeds.}
+\label{tab:hybrid_followups}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{>{\raggedright\arraybackslash}p{0.17\linewidth}>{\raggedright\arraybackslash}p{0.38\linewidth}rcccrr}
+\toprule
+\textbf{Round} & \textbf{Contrast} & Cells & Ahead & Not sep. & Behind & Min.\ diff. & Max.\ diff. \\
+\midrule
+Learned multiple-kernel weights & hybrid set, learned weights minus matched classical set, learned weights & 4 & \tcell{0} & 4 & \tcell{0} & $-$\pcn{0.0013}{0.13} & +\pcn{0.0037}{0.37} \\
+ & hybrid set, learned weights minus tuned RBF kernel & 4 & \tcell{0} & 4 & \tcell{0} & $-$\pcn{0.0075}{0.75} & +\pcn{0.0027}{0.27} \\
+ & hybrid set without pre-tuned members, learned weights minus classical set without pre-tuned members, learned weights & 4 & \tcell{0} & 3 & \lcell{1} & $-$\pcn{0.0040}{0.40} & +\pcn{0.0020}{0.20} \\
+ & matched classical set, learned weights minus tuned RBF kernel & 4 & \tcell{0} & 4 & \tcell{0} & $-$\pcn{0.0062}{0.62} & +\pcn{0.0020}{0.20} \\
+ & hybrid set, learned weights minus hybrid set, alignment weights (saved first-round values) & 4 & \tcell{0} & 4 & \tcell{0} & +\pcn{0.0003}{0.03} & +\pcn{0.0017}{0.17} \\
+\midrule
+Supervised projection, refitted in every fold & hybrid set, alignment weights minus matched classical set, alignment weights & 6 & \wcell{6} & 0 & \tcell{0} & +\pcn{0.0069}{0.69} & +\pcn{0.0260}{2.60} \\
+ & tuned fidelity kernel minus tuned RBF kernel & 6 & \wcell{5} & 0 & \lcell{1} & $-$\pcn{0.0020}{0.20} & +\pcn{0.0256}{2.56} \\
+ & tuned projected kernel minus tuned RBF kernel & 6 & \wcell{5} & 0 & \lcell{1} & $-$\pcn{0.0034}{0.34} & +\pcn{0.0470}{4.70} \\
+\midrule
+Supervised projection fitted on permuted labels & hybrid set, alignment weights minus matched classical set, alignment weights & 6 & \tcell{0} & 6 & \tcell{0} & $-$\pcn{0.0001}{0.01} & +\pcn{0.0013}{0.13} \\
+ & tuned fidelity kernel minus tuned RBF kernel & 6 & \tcell{0} & 4 & \lcell{2} & $-$\pcn{0.0021}{0.21} & +\pcn{0.0008}{0.08} \\
+ & tuned projected kernel minus tuned RBF kernel & 6 & \tcell{0} & 5 & \lcell{1} & $-$\pcn{0.0028}{0.28} & +\pcn{0.0006}{0.06} \\
+\midrule
+Random orthogonal projection & hybrid set, alignment weights minus matched classical set, alignment weights & 6 & \wcell{1} & 5 & \tcell{0} & $-$\pcn{0.0007}{0.07} & +\pcn{0.0012}{0.12} \\
+ & tuned fidelity kernel minus tuned RBF kernel & 6 & \tcell{0} & 3 & \lcell{3} & $-$\pcn{0.0036}{0.36} & +\pcn{0.0004}{0.04} \\
+ & tuned projected kernel minus tuned RBF kernel & 6 & \tcell{0} & 4 & \lcell{2} & $-$\pcn{0.0066}{0.66} & $-$\pcn{0.0002}{0.02} \\
+\midrule
+PCA refitted in every fold & hybrid set, alignment weights minus matched classical set, alignment weights & 6 & \wcell{2} & 4 & \tcell{0} & \pcn{0.0000}{0.00} & +\pcn{0.0034}{0.34} \\
+ & tuned fidelity kernel minus tuned RBF kernel & 6 & \tcell{0} & 6 & \tcell{0} & $-$\pcn{0.0019}{0.19} & +\pcn{0.0008}{0.08} \\
+ & tuned projected kernel minus tuned RBF kernel & 6 & \tcell{0} & 4 & \lcell{2} & $-$\pcn{0.0028}{0.28} & +\pcn{0.0010}{0.10} \\
+\midrule
+Per-feature bandwidth, kernel-target alignment & fidelity kernel, per-feature bandwidth minus tuned fidelity kernel & 6 & \wcell{1} & 4 & \lcell{1} & $-$\pcn{0.0113}{1.13} & +\pcn{0.0033}{0.33} \\
+ & projected kernel, per-feature bandwidth minus tuned projected kernel & 6 & \tcell{0} & 6 & \tcell{0} & $-$\pcn{0.0065}{0.65} & +\pcn{0.0065}{0.65} \\
+ & RBF kernel, per-feature bandwidth minus tuned RBF kernel & 6 & \tcell{0} & 6 & \tcell{0} & $-$\pcn{0.0063}{0.63} & +\pcn{0.0006}{0.06} \\
+ & fidelity kernel, per-feature bandwidth minus RBF kernel, per-feature bandwidth & 6 & \tcell{0} & 6 & \tcell{0} & $-$\pcn{0.0058}{0.58} & +\pcn{0.0033}{0.33} \\
+ & projected kernel, per-feature bandwidth minus RBF kernel, per-feature bandwidth & 6 & \tcell{0} & 5 & \lcell{1} & $-$\pcn{0.0045}{0.45} & +\pcn{0.0009}{0.09} \\
+\midrule
+Per-feature bandwidth, cross-validated F$_1$ & fidelity kernel, per-feature bandwidth minus RBF kernel, per-feature bandwidth & 6 & \tcell{0} & 6 & \tcell{0} & $-$\pcn{0.0053}{0.53} & +\pcn{0.0020}{0.20} \\
+ & projected kernel, per-feature bandwidth minus RBF kernel, per-feature bandwidth & 6 & \tcell{0} & 6 & \tcell{0} & $-$\pcn{0.0083}{0.83} & +\pcn{0.0059}{0.59} \\
+ & fidelity kernel, per-feature bandwidth minus tuned fidelity kernel & 6 & \tcell{0} & 6 & \tcell{0} & $-$\pcn{0.0106}{1.06} & $-$\pcn{0.0068}{0.68} \\
+ & projected kernel, per-feature bandwidth minus tuned projected kernel & 6 & \tcell{0} & 6 & \tcell{0} & $-$\pcn{0.0142}{1.42} & $-$\pcn{0.0010}{0.10} \\
+ & RBF kernel, per-feature bandwidth minus tuned RBF kernel & 6 & \tcell{0} & 6 & \tcell{0} & $-$\pcn{0.0111}{1.11} & $-$\pcn{0.0037}{0.37} \\
+ & fidelity kernel, per-feature bandwidth by alignment minus RBF kernel, per-feature bandwidth by alignment & 6 & \tcell{0} & 6 & \tcell{0} & $-$\pcn{0.0058}{0.58} & +\pcn{0.0033}{0.33} \\
+ & projected kernel, per-feature bandwidth by alignment minus RBF kernel, per-feature bandwidth by alignment & 6 & \tcell{0} & 5 & \lcell{1} & $-$\pcn{0.0045}{0.45} & +\pcn{0.0009}{0.09} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{The hybrid set holds quantum and classical kernels and the matched classical set has the same size; the sets without pre-tuned members leave out the kernels whose bandwidth was tuned beforehand. In the first round and the per-feature rounds, ahead needs a mean of at least $+\pts{0.002}{0.2}$, an interval above zero and a Holm-adjusted $p<0.05$ over the cells of the contrast. In the four projection rounds, ahead and behind mean that the patient-clustered 90\% interval lies above or below zero, with no further correction; the first supervised-projection run, tuned on rows the projection had seen, is superseded and not shown. Not separated is not an equivalence claim. Contrasts between two classical models are controls, not quantum leads. Proportions in percent; differences in percentage points.}
+\end{table}

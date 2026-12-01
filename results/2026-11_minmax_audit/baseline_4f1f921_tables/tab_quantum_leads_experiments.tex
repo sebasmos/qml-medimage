@@ -1,0 +1,50 @@
+\begin{sidewaystable}[!htbp]
+\centering\scriptsize
+\caption{Where the quantum kernel is ahead, by experiment and kind of comparator: cells ahead on the mean, ahead with an uncorrected $p<0.05$, and ahead or behind after the Holm correction inside each family.}
+\label{tab:quantum_leads_experiments}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{llrrrrrr}
+\toprule
+\textbf{Experiment} & \textbf{Comparator} & Families & Cells & Ahead on the mean & Ahead, raw $p<0.05$ & Ahead after Holm & Behind after Holm \\
+\midrule
+MIMIC insurance, bands A and B & untuned, unweighted & 10 & 242 & 215 & 197 & \scell{43} & \tcell{0} \\
+ & untuned & 15 & 363 & 96 & 5 & \tcell{0} & \slcell{32} \\
+ & tuned or matched classical & 5 & 121 & 20 & 1 & \tcell{0} & \slcell{11} \\
+MIMIC insurance, band C & best tuned classical set & 12 & 72 & 7 & 2 & \tcell{0} & \slcell{38} \\
+Encoder screen, insurance & untuned & 2 & 142 & 57 & 5 & \tcell{0} & \tcell{0} \\
+MIMIC, CheXpert finding labels & untuned & 4 & 216 & 91 & 6 & \tcell{0} & \tcell{0} \\
+ & tuned or matched classical & 2 & 108 & 34 & 0 & \tcell{0} & \tcell{0} \\
+MIMIC, comorbidity labels & untuned & 4 & 108 & 53 & 4 & \tcell{0} & \tcell{0} \\
+ & tuned or matched classical & 2 & 54 & 20 & 1 & \tcell{0} & \tcell{0} \\
+MIMIC, demographic labels (original embedding files) & untuned & 2 & 60 & 30 & 0 & \tcell{0} & \tcell{0} \\
+MIMIC insurance, tuned quantum (original embedding files) & tuned or matched classical & 3 & 45 & 20 & 1 & \tcell{0} & \tcell{0} \\
+CheXpert insurance & untuned, unweighted & 4 & 68 & 31 & 7 & \tcell{0} & \tcell{0} \\
+ & untuned & 12 & 204 & 99 & 13 & \tcell{0} & \slcell{2} \\
+ & tuned or matched classical & 4 & 68 & 41 & 1 & \tcell{0} & \tcell{0} \\
+Ten public tabular datasets & untuned & 12 & 192 & 96 & 24 & \scell{7} & \slcell{23} \\
+ & tuned or matched classical & 6 & 96 & 31 & 1 & \tcell{0} & \slcell{14} \\
+MNIST and Fashion-MNIST & untuned & 72 & 2,880 & 2,189 & 1,483 & \scell{195} & \slcell{11} \\
+ & tuned or matched classical & 24 & 960 & 205 & 9 & \tcell{0} & \slcell{41} \\
+MNIST and Fashion-MNIST, larger N & untuned & 36 & 1,620 & 745 & 548 & \scell{69} & \slcell{41} \\
+ & tuned or matched classical & 12 & 540 & 55 & 4 & \tcell{0} & \slcell{27} \\
+Hybrid study, main table & tuned or matched classical & 75 & 450 & 237 & 47 & \scell{23} & \slcell{17} \\
+ & untuned & 4 & 24 & 0 & 0 & \tcell{0} & \slcell{20} \\
+Hybrid study, planted-signal controls & untuned & 4 & 72 & 37 & 29 & \scell{26} & \slcell{25} \\
+ & tuned or matched classical & 10 & 180 & 159 & 91 & \scell{79} & \tcell{0} \\
+Hybrid study, small training sets & tuned or matched classical & 16 & 160 & 85 & 23 & \scell{3} & \slcell{17} \\
+Hybrid study, small training sets, fresh draws & tuned or matched classical & 2 & 24 & 12 & 4 & \scell{1} & \tcell{0} \\
+ & untuned & 1 & 12 & 12 & 6 & \scell{3} & \tcell{0} \\
+Hybrid study, six finding labels at q 4 to 12 & tuned or matched classical & 18 & 216 & 72 & 14 & \scell{6} & \slcell{24} \\
+Hybrid study, six finding labels at q 64 to 256 & tuned or matched classical & 6 & 72 & 40 & 14 & \scell{4} & \tcell{0} \\
+Hybrid study, Fashion-MNIST 64 qubits & tuned or matched classical & 8 & 8 & 5 & 3 & \scell{3} & \tcell{0} \\
+Hybrid study, supervised (PLS) reduction & tuned or matched classical & 6 & 36 & 23 & 0 & \tcell{0} & \tcell{0} \\
+Hybrid study, random projection and PCA reduction & tuned or matched classical & 9 & 54 & 28 & 0 & \tcell{0} & \tcell{0} \\
+Echo cohort & tuned or matched classical & 2 & 64 & 33 & 0 & \tcell{0} & \tcell{0} \\
+Covertype & tuned or matched classical & 1 & 4 & 2 & 0 & \tcell{0} & \tcell{0} \\
+Insurance, full embedding, 36,837-row pool & best tuned classical set & 1 & 2 & 1 & 0 & \tcell{0} & \tcell{0} \\
+Larger cohorts (PE and echo labels, N up to 8,000) & untuned & 12 & 384 & 216 & 113 & \tcell{0} & \tcell{0} \\
+ & tuned or matched classical & 4 & 128 & 26 & 2 & \tcell{0} & \slcell{8} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Every saved contrast of a quantum kernel against a classical model was read from the aggregate result files; a family is one comparison of one experiment over its cells, and the Holm correction is applied inside each family to the original two-sided $p$ values. Untuned comparators run with default settings; an unweighted comparator has no class weights on an imbalanced label. Contrasts that store an interval and no $p$ value are counted as ahead on the mean only. Green: cells ahead after the correction; red: behind.}
+\end{sidewaystable}

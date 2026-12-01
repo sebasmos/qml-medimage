@@ -1,0 +1,22 @@
+quantity,n_units,cv_equal_1e12,cv_max_abs_diff,test_equal_1e12,test_max_abs_diff
+"class share, training rows",4,4,5.551115123125783e-17,0,
+"quantum SVM, stored cap",4,4,1.1102230246251565e-16,4,1.1102230246251565e-16
+"RBF SVM, stored cap",4,3,1.3886960145148564e-06,4,1.1102230246251565e-16
+"linear SVM, stored cap",4,4,0.0,4,0.0
+"quantum SVM, no cap (SVM folder)",4,4,0.0,4,0.0
+"RBF SVM, no cap (SVM folder)",4,2,0.000526315789473597,3,0.004201680672268893
+"linear SVM, no cap (SVM folder)",4,4,0.0,4,0.0
+"logistic regression, reduced features",4,4,0.0,4,0.0
+"logistic regression, full embedding",4,4,0.0,4,0.0
+"RBF SVM, full embedding",4,4,0.0,4,1.1102230246251565e-16
+"rf of the original run, pca features",4,2,0.000526315789473597,4,0.0
+"hgb of the original run, pca features",4,1,0.0015733925843633978,2,0.029535864978902926
+"mlp of the original run, pca features",4,2,0.002106651853909236,2,0.008438818565400963
+"rf of the original run, full features",4,4,0.0,4,0.0
+"hgb of the original run, full features",4,4,0.0,4,0.0
+"mlp of the original run, full features",4,4,0.0,4,1.1102230246251565e-16
+RBF kernel ridge,4,4,1.1102230246251565e-16,4,1.1102230246251565e-16
+"retuned gradient boosting, reduced features",4,2,0.003696708790445813,2,0.008403361344537785
+"retuned gradient boosting, full embedding",4,4,0.0,4,0.0
+"perceptron on the stage grids 0 to 1, reduced features",4,4,0.0,4,0.0
+"perceptron on the stage grids 0 to 1, full embedding",4,4,0.0,4,0.0

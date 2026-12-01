@@ -1,0 +1,3 @@
+check,mean_abs_auc_diff,max_abs_auc_diff,entries,valid
+untrained controls on the T07c grid against T07c,3.8665970275984785e-05,0.00024719841793008346,160,True
+trained (200 iterations) on the T07c grid against T07c,4.651828577982506e-05,0.0002545392838960714,160,True

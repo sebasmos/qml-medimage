@@ -1,0 +1,21 @@
+reference,prep,units,picks_differing,units_differing_f1,max_abs_diff_f1,max_abs_diff_cv_f1,mean_f1_this_run,mean_f1_stored,units_with_a_stopped_fit_on_this_grid,mean_delta_this_run,mean_delta_stored,abs_diff_mean_delta,verdict_this_run,verdict_stored
+"results/2026-11_bands_two_repetition_widegrid, pick on the 42-point grid (r2_wide)",train_only,300.0,8.0,19.0,0.019387896413239236,0.0033432601753291546,0.5357919314339258,0.5357593637080549,0.0,,,,,
+"results/2026-11_bands_two_repetition_widegrid, pick on the 42-point grid (r2_wide)",transductive,300.0,12.0,23.0,0.022471910112359494,0.0026796350843231176,0.5360239826141101,0.5358226298881702,0.0,,,,,
+"family W-rbf of the wide-grid run, s0_9, F1",train_only,,,,,,,,,0.00010120243869009453,0.0001115911782887,1.0388739598605473e-05,not separated,not separated
+"family W-pool of the wide-grid run, s0_9, F1",train_only,,,,,,,,,-0.029121807427058728,-0.02911141868746,1.0388739598729546e-05,behind,behind
+"family DW-q of the wide-grid run, s0_9, F1",train_only,,,,,,,,,-0.0015197393323630444,-0.0015093505927643,1.0388739598744508e-05,not separated,not separated
+"family W-rbf of the wide-grid run, s0_9, F1",transductive,,,,,,,,,0.0007023217143770509,0.0005628977198933,0.00013942399448375095,not separated,not separated
+"family W-pool of the wide-grid run, s0_9, F1",transductive,,,,,,,,,-0.02873537285445834,-0.028874796848942,0.00013942399448366172,behind,behind
+"family DW-q of the wide-grid run, s0_9, F1",transductive,,,,,,,,,-0.0005745224539276834,-0.0007139464484113,0.00013942399448361661,not separated,not separated
+"family W-rbf of the wide-grid run, s10_19, F1",train_only,,,,,,,,,0.00018042695055822086,0.0001049027592179,7.552419134032087e-05,not separated,not separated
+"family W-pool of the wide-grid run, s10_19, F1",train_only,,,,,,,,,-0.026990995409767272,-0.0270665196011075,7.552419134022881e-05,behind,behind
+"family DW-q of the wide-grid run, s10_19, F1",train_only,,,,,,,,,-0.0008324714170834351,-0.0009079956084237,7.552419134026491e-05,not separated,not separated
+"family W-rbf of the wide-grid run, s10_19, F1",transductive,,,,,,,,,0.0016325934492552787,0.0013693119918593,0.0002632814573959787,not separated,not separated
+"family W-pool of the wide-grid run, s10_19, F1",transductive,,,,,,,,,-0.026690503836017176,-0.026953785293413,0.00026328145739582323,behind,behind
+"family DW-q of the wide-grid run, s10_19, F1",transductive,,,,,,,,,-0.000532160845250819,-0.0007954423026467,0.0002632814573958809,not separated,not separated
+"family W-rbf of the wide-grid run, pooled20, F1",train_only,,,,,,,,,0.00014081469462415763,0.0001082469687533,3.256772587085763e-05,not separated,not separated
+"family W-pool of the wide-grid run, pooled20, F1",train_only,,,,,,,,,-0.028056401418413,-0.0280889691442838,3.25677258707982e-05,behind,behind
+"family DW-q of the wide-grid run, pooled20, F1",train_only,,,,,,,,,-0.0011761053747232396,-0.001208673100594,3.256772587076047e-05,not separated,not separated
+"family W-rbf of the wide-grid run, pooled20, F1",transductive,,,,,,,,,0.0011674575818161647,0.0009661048558763,0.00020135272593986466,not separated,not separated
+"family W-pool of the wide-grid run, pooled20, F1",transductive,,,,,,,,,-0.027712938345237758,-0.0279142910711775,0.00020135272593974074,behind,behind
+"family DW-q of the wide-grid run, pooled20, F1",transductive,,,,,,,,,-0.0005533416495892513,-0.000754694375529,0.00020135272593974876,not separated,not separated

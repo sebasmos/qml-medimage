@@ -1,0 +1,3 @@
+w0a=28733991 w1a=28733992 w0b=28733993 w1b=28733994 w0c=28733995 w1c=28733996 lr=28733997 agg=28733998
+28734064
+w0d=28796542 w1d=28796544 (added 12 Nov 04:50 EST under Amendment 1; QS9R_agg now waits for them) dry=28795436 (reporting chain exercised on the stored S9, output outside git)

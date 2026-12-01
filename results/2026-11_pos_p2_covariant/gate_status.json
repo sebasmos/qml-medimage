@@ -1,0 +1,12 @@
+{
+ "cells": 6,
+ "cells_passing": 0,
+ "g1_pass": 0,
+ "g2_pass": 4,
+ "g3_pass": 0,
+ "status": "SCREENED OUT",
+ "smoke": false,
+ "rows": 2716,
+ "device": "cpu",
+ "seconds": 330
+}

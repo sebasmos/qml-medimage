@@ -1,0 +1,13 @@
+2026-11-25T18:29:08-05:00 smoke mit_quicktest 30528472 elixr_smoke.sbatch commit=0ae432bc
+2026-11-25T18:32:12-05:00 smoke mit_quicktest 30528833 elixr_smoke.sbatch commit=0ae432bc (post-tf-text-fix)
+2026-11-25T18:44:29-05:00 verify mit_preemptable,mit_normal_gpu 30530206 elixr_verify.sbatch commit=60a20544
+2026-11-25T18:50:30-05:00 verify mit_preemptable(h200) 30530981 elixr_verify.sbatch commit=60a20544 (replaced 30530206)
+2026-11-25T18:51:19-05:00 verify mit_preemptable,mit_normal_gpu(h100,25m) 30531122 elixr_verify.sbatch commit=60a20544 (replaced 30530981)
+2026-11-25T18:54:42-05:00 verify mit_normal_gpu(b200,30m) 30531579 elixr_verify.sbatch commit=6a2c3b60 (replaced 30531122)
+2026-11-25T19:05:14-05:00 verify mit_normal_gpu(b200,40m) 30532953 elixr_verify.sbatch commit=e3338950 (post-scratch-symlink, replaced 30531579)
+2026-11-25T19:22:50-05:00 verify_cpu mit_preemptable,mit_normal 30534806_[0-31] elixr_verify_cpu.sbatch commit=3be5922e
+2026-11-25T19:39:01-05:00 verify_cpu_retry mit_preemptable,mit_normal 30537173_[26] elixr_verify_cpu.sbatch commit=81da2be5
+2026-11-25T20:13:45-05:00 verify_cpu_retry2 mit_preemptable,mit_normal 30541032_[17,18] elixr_verify_cpu.sbatch commit=81da2be5 (excl node3806)
+2026-11-25T20:44:39-05:00 verify_cpu_qt mit_quicktest 30545361_[17,18] elixr_verify_cpu.sbatch commit=81da2be5 (replaced slow 30541032 on node3910)
+2026-11-25T20:59:47-05:00 verify_merge mit_quicktest 30547055 elixr_verify_merge.sbatch commit=7671e82e
+2026-11-25T21:01:38-05:00 aggregate mit_quicktest 30547372 elixr_agg.sbatch commit=7671e82e

@@ -1,0 +1,20 @@
+{
+ "control_reproduces_F4": true,
+ "R1_equivalence_count": "count between 2 and 2 of 4 over the three new variants (F4: 2 of 4); the equivalent cells are not the same in every variant: equivalent in every variant: ['gender|vjepa2.1-vitl-mimic-pt-100']; equivalent in at least one: ['gender|vjepa2-vitl', 'gender|vjepa2.1-vitl-mimic-pt-100', 'ins|vjepa2.1-vitl-mimic-pt-100']",
+ "R2_bandwidth": "bandwidth interior on the extended grid (lowest point in at most 10 percent of tasks, both kernels, both partitions)",
+ "R3_direction_per_cell": {
+  "gender|vjepa2-vitl": "tie",
+  "gender|vjepa2.1-vitl-mimic-pt-100": "tie",
+  "ins|vjepa2-vitl": "tie",
+  "ins|vjepa2.1-vitl-mimic-pt-100": "tie"
+ },
+ "cells_equivalent": {
+  "F4_reported": 2,
+  "p1g0": 2,
+  "p2g0": 2,
+  "p1g1": 2,
+  "p2g1": 2
+ },
+ "all_four_met_in_every_new_variant": false,
+ "C_edge_at_most_0p10_every_new_variant": false
+}

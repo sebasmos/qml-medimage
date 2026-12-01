@@ -1,0 +1,23 @@
+round,prep,family,family_first_run,units
+r1,train_only,cooperlake (AVX-512 with BF16),cooperlake (AVX-512 with BF16),315
+r1,train_only,cooperlake (AVX-512 with BF16),haswell (AVX2),94
+r1,train_only,cooperlake (AVX-512 with BF16),not in the first run,273
+r1,train_only,cooperlake (AVX-512 with BF16),not surveyed,52
+r1,train_only,haswell (AVX2),cooperlake (AVX-512 with BF16),171
+r1,train_only,haswell (AVX2),haswell (AVX2),361
+r1,train_only,haswell (AVX2),not in the first run,288
+r1,train_only,haswell (AVX2),not surveyed,8
+r1,train_only,not surveyed,cooperlake (AVX-512 with BF16),120
+r1,train_only,not surveyed,haswell (AVX2),79
+r1,train_only,not surveyed,not in the first run,39
+r1,transductive,cooperlake (AVX-512 with BF16),cooperlake (AVX-512 with BF16),314
+r1,transductive,cooperlake (AVX-512 with BF16),haswell (AVX2),91
+r1,transductive,cooperlake (AVX-512 with BF16),not in the first run,273
+r1,transductive,cooperlake (AVX-512 with BF16),not surveyed,52
+r1,transductive,haswell (AVX2),cooperlake (AVX-512 with BF16),172
+r1,transductive,haswell (AVX2),haswell (AVX2),364
+r1,transductive,haswell (AVX2),not in the first run,288
+r1,transductive,haswell (AVX2),not surveyed,8
+r1,transductive,not surveyed,cooperlake (AVX-512 with BF16),120
+r1,transductive,not surveyed,haswell (AVX2),79
+r1,transductive,not surveyed,not in the first run,39

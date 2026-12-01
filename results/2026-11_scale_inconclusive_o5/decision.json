@@ -1,0 +1,74 @@
+{
+  "status": "COMPLETE",
+  "post_hoc": true,
+  "zero_new_model_fits": true,
+  "primary_contrast": "C2_primary_Qcv_rule_minus_RBFcv",
+  "primary_metric": "f1",
+  "primary_prep": "train_only",
+  "margin": 0.03,
+  "alpha": 0.05,
+  "holm_family_size_per_encoder": 11,
+  "max_abs_diff_vs_stored_paired_tests": 1.1102230246251565e-16,
+  "s10_counts_33": {
+    "NOT SHOWN": 17,
+    "PARITY": 12,
+    "QUANTUM LOWER": 4
+  },
+  "s20_counts_33": {
+    "PARITY": 13,
+    "NOT SHOWN": 11,
+    "QUANTUM LOWER": 7,
+    "PARITY (small difference, quantum lower)": 2
+  },
+  "g18_counts_33_stored_rule": {
+    "PARITY": 21,
+    "QUANTUM LOWER": 8,
+    "NOT SHOWN": 4
+  },
+  "g18_counts_33_signflip_rule": {
+    "PARITY": 21,
+    "QUANTUM LOWER": 8,
+    "NOT SHOWN": 4
+  },
+  "inconclusive_11_summary": {
+    "total_s20_inconclusive": 11,
+    "resolved_total": 8,
+    "resolved_parity": 6,
+    "resolved_quantum_lower": 2,
+    "resolved_quantum_higher": 0,
+    "still_inconclusive": 3,
+    "signflip_agrees_all_11": true,
+    "all_11_g18_mean_diff_negative": true,
+    "resolved_parity_cells": [
+      "medsiglip-448:q=20",
+      "rad-dino:q=256",
+      "vit-patch32-cls:q=28",
+      "vit-patch32-cls:q=48",
+      "vit-patch32-cls:q=64",
+      "vit-patch32-cls:q=128"
+    ],
+    "resolved_quantum_lower_cells": [
+      "rad-dino:q=512",
+      "vit-patch32-cls:q=32"
+    ],
+    "still_inconclusive_cells": [
+      "vit-patch32-cls:q=20",
+      "vit-patch32-cls:q=24",
+      "vit-patch32-cls:q=512"
+    ]
+  },
+  "all_33_status_counts": {
+    "SAME": 16,
+    "RESOLVED": 8,
+    "CHANGED": 6,
+    "STILL_INCONCLUSIVE": 3
+  },
+  "all_33_g18_not_shown_reconciliation": [
+    "medsiglip-448:q=128 (s20=PARITY (small difference, quantum lower))",
+    "vit-patch32-cls:q=20 (s20=NOT SHOWN)",
+    "vit-patch32-cls:q=24 (s20=NOT SHOWN)",
+    "vit-patch32-cls:q=512 (s20=NOT SHOWN)"
+  ],
+  "ledger_lists_11_cells_side_by_side": false,
+  "headline_verdict": "8 of 11 s20 inconclusive cells resolve on g18 (6 PARITY, 2 QUANTUM LOWER, 0 QUANTUM HIGHER); 3 remain STILL_INCONCLUSIVE (all ViT-B/32 CLS with negative point estimates); exact 2^18 sign-flip agrees 11/11."
+}

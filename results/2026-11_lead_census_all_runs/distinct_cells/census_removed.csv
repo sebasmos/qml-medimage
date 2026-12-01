@@ -1,0 +1,83 @@
+exclusion,source_file,quantum_arm,comparator,contrasts,families,contrasts_with_p,ahead_on_mean,behind_on_mean,equal_on_mean,no_mean_stored,ahead_raw_p_lt_0_05,behind_raw_p_lt_0_05,ahead_after_holm,behind_after_holm,ahead_after_holm_and_stored_holm,interval_above_0_no_p,interval_below_0_no_p
+mis-scaled kernel arm,all,all,all,495,32,264,149,346,0,0,76,107,76,50,76,55,151
+mixed-weight contrast,all,all,all,722,43,519,202,520,0,0,197,311,65,79,65,0,187
+both mis-scaled and mixed-weight,all,all,all,264,16,99,55,209,0,0,55,43,55,43,55,0,149
+removed in V2 (either),all,all,all,953,59,684,296,657,0,0,218,375,86,86,86,55,189
+experiments on the earlier embedding files,all,all,all,738,40,501,155,583,0,0,34,285,33,40,33,55,151
+"of these, rows on the mixed MedSigLIP files",all,all,all,304,31,221,60,244,0,0,11,118,11,36,11,19,52
+removed in V2 (either),2026-11_rerun_v2/comparison.csv,qsvm_unbal,svm_linear_bal,33,1,33,0,33,0,0,0,33,0,0,0,0,0
+removed in V2 (either),2026-11_rerun_v2/comparison.csv,qsvm_unbal,svm_rbf_bal,33,1,33,0,33,0,0,0,33,0,0,0,0,0
+removed in V2 (either),2026-11_rerun_v2/comparison.csv,qsvm_unbal,svm_rbf_cv,33,1,33,0,33,0,0,0,33,0,0,0,0,0
+removed in V2 (either),2026-11_rerun_v2/comparison.csv,qsvm_unbal,logreg_bal,33,1,33,0,33,0,0,0,33,0,0,0,0,0
+removed in V2 (either),2026-11_rerun_v2/comparison.csv,qsvm_bal,svm_linear_unbal,33,1,33,33,0,0,0,33,0,0,0,0,0,0
+removed in V2 (either),2026-11_rerun_v2/comparison.csv,qsvm_bal,svm_rbf_unbal,33,1,33,33,0,0,0,33,0,0,0,0,0,0
+removed in V2 (either),2026-11_rerun_v2/comparison.csv,qsvm_bal_b0.25,svm_linear_unbal,33,1,33,33,0,0,0,33,0,0,0,0,0,0
+removed in V2 (either),2026-11_rerun_v2/comparison.csv,qsvm_bal_b0.25,svm_rbf_unbal,33,1,33,33,0,0,0,33,0,0,0,0,0,0
+removed in V2 (either),2026-11_rerun_v2/comparison.csv,qsvm_paper_unbal,svm_linear_unbal,11,1,11,11,0,0,0,11,0,11,0,11,0,0
+removed in V2 (either),2026-11_rerun_v2/comparison.csv,qsvm_paper_unbal,svm_linear_bal,11,1,11,0,11,0,0,0,11,0,11,0,0,0
+removed in V2 (either),2026-11_rerun_v2/comparison.csv,qsvm_paper_unbal,svm_rbf_unbal,11,1,11,11,0,0,0,10,0,10,0,10,0,0
+removed in V2 (either),2026-11_rerun_v2/comparison.csv,qsvm_paper_unbal,svm_rbf_bal,11,1,11,0,11,0,0,0,10,0,10,0,0,0
+removed in V2 (either),2026-11_rerun_v2/comparison.csv,qsvm_paper_unbal,svm_rbf_cv,11,1,11,0,11,0,0,0,11,0,11,0,0,0
+removed in V2 (either),2026-11_rerun_v2/comparison.csv,qsvm_paper_unbal,logreg_bal,11,1,11,0,11,0,0,0,11,0,11,0,0,0
+removed in V2 (either),2026-11_rerun_v2/comparison.csv,qsvm_paper_bal,svm_linear_unbal,11,1,11,11,0,0,0,11,0,11,0,11,0,0
+removed in V2 (either),2026-11_rerun_v2/comparison.csv,qsvm_paper_bal,svm_linear_bal,11,1,11,0,11,0,0,0,4,0,0,0,0,0
+removed in V2 (either),2026-11_rerun_v2/comparison.csv,qsvm_paper_bal,svm_rbf_unbal,11,1,11,11,0,0,0,11,0,11,0,11,0,0
+removed in V2 (either),2026-11_rerun_v2/comparison.csv,qsvm_paper_bal,svm_rbf_bal,11,1,11,4,7,0,0,0,2,0,0,0,0,0
+removed in V2 (either),2026-11_rerun_v2/comparison.csv,qsvm_paper_bal,svm_rbf_cv,11,1,11,2,9,0,0,0,4,0,0,0,0,0
+removed in V2 (either),2026-11_rerun_v2/comparison.csv,qsvm_paper_bal,logreg_bal,11,1,11,0,11,0,0,0,2,0,0,0,0,0
+removed in V2 (either),2026-11_baselines/comparison.csv,qsvm_paper_unbal,svm_linear_bal,33,2,0,0,33,0,0,0,0,0,0,0,0,33
+removed in V2 (either),2026-11_baselines/comparison.csv,qsvm_paper_unbal,logreg_bal,33,2,0,0,33,0,0,0,0,0,0,0,0,33
+removed in V2 (either),2026-11_baselines/comparison.csv,qsvm_paper_unbal,svm_rbf_cv,33,2,0,0,33,0,0,0,0,0,0,0,0,33
+removed in V2 (either),2026-11_baselines/comparison.csv,qsvm_paper_unbal,svm_linear_unbal,33,2,0,33,0,0,0,0,0,0,0,0,31,0
+removed in V2 (either),2026-11_baselines/comparison.csv,qsvm_paper_unbal,svm_rbf_unbal,33,2,0,29,4,0,0,0,0,0,0,0,24,2
+removed in V2 (either),2026-11_baselines/comparison.csv,qsvm_paper_unbal,hgb_bal,33,1,0,0,33,0,0,0,0,0,0,0,0,25
+removed in V2 (either),2026-11_baselines/comparison.csv,qsvm_paper_unbal,svm_linear_full,33,1,0,0,33,0,0,0,0,0,0,0,0,25
+removed in V2 (either),2026-11_balanced_qsvm/comparison_balanced.csv,qsvm_paper_bal,svm_linear_bal,33,2,33,2,31,0,0,0,16,0,2,0,0,0
+removed in V2 (either),2026-11_balanced_qsvm/comparison_balanced.csv,qsvm_paper_bal,svm_rbf_cv,33,2,33,2,31,0,0,0,16,0,5,0,0,0
+removed in V2 (either),2026-11_balanced_qsvm/comparison_balanced.csv,qsvm_paper_bal,logreg_bal,33,2,33,0,33,0,0,0,20,0,0,0,0,0
+removed in V2 (either),2026-11_balanced_qsvm/comparison_balanced.csv,qsvm_paper_bal,svm_linear_unbal,33,2,33,33,0,0,0,33,0,33,0,33,0,0
+removed in V2 (either),2026-11_balanced_qsvm/comparison_scaling.csv,qsvm_unbal,svm_linear_bal,11,1,11,0,11,0,0,0,11,0,11,0,0,0
+removed in V2 (either),2026-11_balanced_qsvm/comparison_scaling.csv,qsvm_unbal,svm_rbf_cv,11,1,11,0,11,0,0,0,11,0,11,0,0,0
+removed in V2 (either),2026-11_balanced_qsvm/comparison_scaling.csv,qsvm_unbal,logreg_bal,11,1,11,0,11,0,0,0,11,0,11,0,0,0
+removed in V2 (either),2026-11_balanced_qsvm/comparison_scaling.csv,qsvm_consistent_unbal,svm_linear_bal,33,1,33,0,33,0,0,0,33,0,0,0,0,0
+removed in V2 (either),2026-11_balanced_qsvm/comparison_scaling.csv,qsvm_consistent_unbal,svm_rbf_cv,33,1,33,0,33,0,0,0,33,0,0,0,0,0
+removed in V2 (either),2026-11_balanced_qsvm/comparison_scaling.csv,qsvm_consistent_unbal,logreg_bal,33,1,33,0,33,0,0,0,33,0,0,0,0,0
+removed in V2 (either),2026-11_bands_pool/comparison.csv,qsvm_unbal,svm_linear_bal,32,4,0,0,32,0,0,0,0,0,0,0,0,32
+removed in V2 (either),2026-11_favourable_regime_comparators/by_q.csv,"quantum kernel ridge, tuned","best classical model (15 candidates of the comparators run, CV pick)",10,1,10,3,7,0,0,1,4,1,3,1,0,0
+removed in V2 (either),2026-11_favourable_regime_comparators/contrasts.csv,"quantum SVM, tuned","RBF kernel ridge, tuned",2,1,2,2,0,0,0,2,0,2,0,2,0,0
+removed in V2 (either),2026-11_favourable_regime_comparators/contrasts.csv,"quantum kernel ridge, tuned",tuned RBF SVM,2,1,2,2,0,0,0,1,0,1,0,1,0,0
+removed in V2 (either),2026-11_favourable_regime_comparators/contrasts.csv,"quantum kernel ridge, tuned",tuned linear SVM,2,1,2,2,0,0,0,2,0,2,0,2,0,0
+removed in V2 (either),2026-11_favourable_regime_comparators/contrasts.csv,"quantum kernel ridge, tuned","best classical model (10 candidates, CV pick)",2,1,2,1,1,0,0,1,0,1,0,1,0,0
+removed in V2 (either),2026-11_favourable_regime_comparators/contrasts.csv,"quantum kernel ridge, tuned","perceptron, retuned on 96 points",2,1,2,1,1,0,0,0,0,0,0,0,0,0
+removed in V2 (either),2026-11_favourable_regime_comparators/contrasts.csv,"quantum kernel ridge, tuned","gradient boosting, retuned on 72 points",2,1,2,2,0,0,0,2,0,2,0,2,0,0
+removed in V2 (either),2026-11_favourable_regime_comparators/descriptive_contrasts.csv,"quantum kernel ridge, tuned","best classical model (15 candidates of the comparators run, CV pick)",2,1,2,2,0,0,0,1,0,1,0,1,0,0
+removed in V2 (either),2026-11_pos_p5_density/gate_contrasts.csv,qdmc (circuit by inner folds),rbf_svm_12 (tuned),6,1,0,0,6,0,0,0,0,0,0,0,0,6
+experiments on the earlier embedding files,2026-11_tier3_labels/labels_comparison.csv,qsvm_bal,linear_bal,30,1,30,20,10,0,0,0,0,0,0,0,0,0
+experiments on the earlier embedding files,2026-11_tier3_labels/labels_comparison.csv,qsvm_bal,rbf_bal,30,1,30,10,20,0,0,0,0,0,0,0,0,0
+experiments on the earlier embedding files,2026-11_tier3_labels/tier3_comparison.csv,qsvm_tuned,rbf_tuned,15,1,15,5,10,0,0,1,0,0,0,0,0,0
+experiments on the earlier embedding files,2026-11_tier3_labels/tier3_comparison.csv,qsvm_tuned,linear_tuned,15,1,15,8,7,0,0,0,1,0,0,0,0,0
+experiments on the earlier embedding files,2026-11_tier3_labels/tier3_comparison.csv,qsvm_tuned,logreg_tuned,15,1,15,7,8,0,0,0,1,0,0,0,0,0
+experiments on the earlier embedding files,2026-11_baselines/comparison.csv,qsvm_paper_unbal,svm_linear_bal,33,2,0,0,33,0,0,0,0,0,0,0,0,33
+experiments on the earlier embedding files,2026-11_baselines/comparison.csv,qsvm_paper_unbal,logreg_bal,33,2,0,0,33,0,0,0,0,0,0,0,0,33
+experiments on the earlier embedding files,2026-11_baselines/comparison.csv,qsvm_paper_unbal,svm_rbf_cv,33,2,0,0,33,0,0,0,0,0,0,0,0,33
+experiments on the earlier embedding files,2026-11_baselines/comparison.csv,qsvm_paper_unbal,svm_linear_unbal,33,2,0,33,0,0,0,0,0,0,0,0,31,0
+experiments on the earlier embedding files,2026-11_baselines/comparison.csv,qsvm_paper_unbal,svm_rbf_unbal,33,2,0,29,4,0,0,0,0,0,0,0,24,2
+experiments on the earlier embedding files,2026-11_baselines/comparison.csv,qsvm_paper_unbal,hgb_bal,33,1,0,0,33,0,0,0,0,0,0,0,0,25
+experiments on the earlier embedding files,2026-11_baselines/comparison.csv,qsvm_paper_unbal,svm_linear_full,33,1,0,0,33,0,0,0,0,0,0,0,0,25
+experiments on the earlier embedding files,2026-11_balanced_qsvm/comparison_balanced.csv,qsvm_paper_bal,svm_linear_bal,33,2,33,2,31,0,0,0,16,0,2,0,0,0
+experiments on the earlier embedding files,2026-11_balanced_qsvm/comparison_balanced.csv,qsvm_paper_bal,svm_rbf_cv,33,2,33,2,31,0,0,0,16,0,5,0,0,0
+experiments on the earlier embedding files,2026-11_balanced_qsvm/comparison_balanced.csv,qsvm_paper_bal,logreg_bal,33,2,33,0,33,0,0,0,20,0,0,0,0,0
+experiments on the earlier embedding files,2026-11_balanced_qsvm/comparison_balanced.csv,qsvm_paper_bal,svm_linear_unbal,33,2,33,33,0,0,0,33,0,33,0,33,0,0
+experiments on the earlier embedding files,2026-11_balanced_qsvm/comparison_scaling.csv,qsvm_bal,svm_linear_bal,11,1,11,3,8,0,0,0,0,0,0,0,0,0
+experiments on the earlier embedding files,2026-11_balanced_qsvm/comparison_scaling.csv,qsvm_bal,svm_rbf_cv,11,1,11,2,9,0,0,0,1,0,0,0,0,0
+experiments on the earlier embedding files,2026-11_balanced_qsvm/comparison_scaling.csv,qsvm_bal,logreg_bal,11,1,11,0,11,0,0,0,0,0,0,0,0,0
+experiments on the earlier embedding files,2026-11_balanced_qsvm/comparison_scaling.csv,qsvm_unbal,svm_linear_bal,11,1,11,0,11,0,0,0,11,0,11,0,0,0
+experiments on the earlier embedding files,2026-11_balanced_qsvm/comparison_scaling.csv,qsvm_unbal,svm_rbf_cv,11,1,11,0,11,0,0,0,11,0,11,0,0,0
+experiments on the earlier embedding files,2026-11_balanced_qsvm/comparison_scaling.csv,qsvm_unbal,logreg_bal,11,1,11,0,11,0,0,0,11,0,11,0,0,0
+experiments on the earlier embedding files,2026-11_balanced_qsvm/comparison_scaling.csv,qsvm_consistent_bal,svm_linear_bal,33,1,33,0,33,0,0,0,33,0,0,0,0,0
+experiments on the earlier embedding files,2026-11_balanced_qsvm/comparison_scaling.csv,qsvm_consistent_bal,svm_rbf_cv,33,1,33,0,33,0,0,0,32,0,0,0,0,0
+experiments on the earlier embedding files,2026-11_balanced_qsvm/comparison_scaling.csv,qsvm_consistent_bal,logreg_bal,33,1,33,0,33,0,0,0,33,0,0,0,0,0
+experiments on the earlier embedding files,2026-11_balanced_qsvm/comparison_scaling.csv,qsvm_consistent_unbal,svm_linear_bal,33,1,33,0,33,0,0,0,33,0,0,0,0,0
+experiments on the earlier embedding files,2026-11_balanced_qsvm/comparison_scaling.csv,qsvm_consistent_unbal,svm_rbf_cv,33,1,33,0,33,0,0,0,33,0,0,0,0,0
+experiments on the earlier embedding files,2026-11_balanced_qsvm/comparison_scaling.csv,qsvm_consistent_unbal,logreg_bal,33,1,33,0,33,0,0,0,33,0,0,0,0,0
+experiments on the earlier embedding files,2026-11_noise/noise_comparison.csv,qsvm_bal_noisy,svm_rbf_bal,6,3,0,1,5,0,0,0,0,0,0,0,0,0

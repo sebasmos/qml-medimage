@@ -1,0 +1,26 @@
+% src: results/2026-11_method_equivalence/ (equivalence_summary.csv, set-level rows)
+% data: data/r6_equivalence_summary.csv <- results/2026-11_method_equivalence/equivalence_summary.csv (commit 03c7125a51, md5 25e659b03dfcddf7e0acd6f827d75820)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{How tight are the ties? Equivalence of the QSVM and classical models: mean paired difference (QSVM minus classical, F$_1$ or balanced accuracy or accuracy points), its 90\% interval (seed-cluster and cell-level bootstrap), and the bound, the smallest margin within which the whole interval lies.}
+\label{tab:equivalence}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{lrrcrc}
+\toprule
+\textbf{Comparison} & Cells & Mean diff. & 90\% interval & Bound & Tie at 0.02 \\
+\midrule
+Band B: QSVM against class-weighted RBF & 33 & +\pcn{0.001}{0.1} & [$-$\pcn{0.001}{0.1}, +\pcn{0.003}{0.3}] & \pcn{0.003}{0.3} & \wcell{yes} \\
+Band B: QSVM against class-weighted linear & 33 & $-$\pcn{0.004}{0.4} & [$-$\pcn{0.007}{0.7}, \pcn{0.000}{0.0}] & \pcn{0.007}{0.7} & \wcell{yes} \\
+Band B: QSVM against tuned RBF & 33 & $-$\pcn{0.006}{0.6} & [$-$\pcn{0.009}{0.9}, $-$\pcn{0.003}{0.3}] & \pcn{0.009}{0.9} & \wcell{yes} \\
+Best tuned classical model on the same reduced features & 6 & $-$\pcn{0.002}{0.2} & [$-$\pcn{0.009}{0.9}, +\pcn{0.005}{0.5}] & \pcn{0.009}{0.9} & \wcell{yes} \\
+Ten public datasets: QSVM against class-balanced RBF & 16 & $-$\pcn{0.001}{0.1} & [$-$\pcn{0.006}{0.6}, +\pcn{0.004}{0.4}] & \pcn{0.006}{0.6} & \wcell{yes} \\
+MNIST and Fashion-MNIST: QSVM (tuned $C$) against tuned RBF, unweighted & 48 & $-$\pcn{0.001}{0.1} & [$-$\pcn{0.002}{0.2}, \pcn{0.000}{0.0}] & \pcn{0.002}{0.2} & \wcell{yes} \\
+MNIST and Fashion-MNIST: QSVM (tuned $C$) against tuned RBF, class-weighted & 48 & $-$\pcn{0.001}{0.1} & [$-$\pcn{0.002}{0.2}, $-$\pcn{0.001}{0.1}] & \pcn{0.002}{0.2} & \wcell{yes} \\
+Ten public datasets: QSVM against class-balanced linear & 16 & +\pcn{0.018}{1.8} & [+\pcn{0.006}{0.6}, +\pcn{0.032}{3.2}] & \pcn{0.032}{3.2} & \lcell{no} \\
+Second chest set: QSVM against class-weighted linear & 16 & $-$\pcn{0.013}{1.3} & [$-$\pcn{0.028}{2.8}, +\pcn{0.002}{0.2}] & \pcn{0.028}{2.8} & \lcell{no} \\
+Band A: QSVM against unweighted linear & 33 & +\pcn{0.180}{18.0} & [+\pcn{0.144}{14.4}, +\pcn{0.215}{21.5}] & \pcn{0.215}{21.5} & \lcell{no} \\
+QSVM against random forest (reduced features) & 6 & +\pcn{0.032}{3.2} & [+\pcn{0.020}{2.0}, +\pcn{0.043}{4.3}] & \pcn{0.043}{4.3} & \lcell{no} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{A tie is called at the margin \pts{0.02}{2} when the bound is below it. The cells share seeds and images, so the intervals are descriptive; the small test sets (sonar, heart, ionosphere, the 615-image chest set) cannot show a tie at \pct{0.02}{2} whatever the means. The two "no" rows against linear models are the QSVM being ahead (ionosphere, sonar) or the sample being too small; Band A is the advantage over a collapsed linear SVM. Proportions in percent; differences in percentage points.}
+\end{table}

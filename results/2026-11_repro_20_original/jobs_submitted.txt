@@ -1,0 +1,22 @@
+# results/2026-11_repro_20_original Slurm job log
+2026-11-25 smoke_attempt1 30503098 mit_quicktest FAILED(signature_fix)
+2026-11-25 smoke_attempt2 30503797 mit_quicktest FAILED(qe6_col_fix)
+2026-11-25 smoke_pass 30504082 mit_quicktest COMPLETED 00:03:18 node1621
+2026-11-25 wave1a_48_57 30505197 mit_preemptable --array=48-57%10 commit=c76cfa08
+2026-11-25 wave1b_58_71 30505198 mit_normal --array=58-71%14 commit=c76cfa08
+2026-11-25 arm3_task72 30505200 mit_quicktest TASK_ID=72 commit=c76cfa08
+2026-11-25 wave2_0_47 30505648 mit_normal --array=0-47%24 commit=c76cfa08
+2026-11-25 qt_task_48 30508569 mit_quicktest TASK_ID=48 commit=c76cfa08
+2026-11-25 qt_task_49 30508571 mit_quicktest TASK_ID=49 commit=c76cfa08
+2026-11-25 qt_task_33 30510113 mit_quicktest TASK_ID=33 commit=c76cfa08
+2026-11-25 qt_task_34 30510114 mit_quicktest TASK_ID=34 commit=c76cfa08
+2026-11-25 retry_33_34 30512067 mit_preemptable --array=33-34 commit=c76cfa08
+2026-11-25 retry_58_silent_node3310 30512102 mit_normal TASK_ID=58 commit=c76cfa08
+2026-11-25 mig_preempt_35_44_58_71 30513492 mit_preemptable --array=35-44,58-71%24 commit=c76cfa08
+2026-11-25 mig_preempt_0_26_45_47 30514734 mit_preemptable --array=0-26,45-47%30 commit=c76cfa08
+2026-11-25 mig_preempt_27_32 30515468 mit_preemptable --array=27-32 commit=c76cfa08
+2026-11-25 retry_45_47_silent_nodes 30519846 mit_preemptable --array=45-47 commit=c76cfa08
+2026-11-25 agg 30525427 mit_quicktest commit=c76cfa08
+2026-11-25 agg_preempt 30527581 mit_preemptable --time=00:45:00 commit=c76cfa08
+2026-11-25 agg_fast 30530590 mit_quicktest cached_sign_matrix
+2026-11-25 agg_final 30530859 mit_quicktest exact_path_count_fix

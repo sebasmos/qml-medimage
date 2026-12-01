@@ -1,0 +1,950 @@
+item,recount,table,agree
+s0_9 | train_only | W-rbf | difference,0.00011159117828877503,0.0001115911782887,True
+s0_9 | train_only | W-rbf | sign-flip p,0.884765625,0.884765625,True
+s0_9 | train_only | W-rbf | adjusted p,0.884765625,0.884765625,True
+s0_9 | train_only | W-rbf | interval low,-0.0032141165987669873,-0.0032141165987669,True
+s0_9 | train_only | W-rbf | interval high,0.0033068219034787867,0.0033068219034787,True
+s0_9 | train_only | W-rbf | verdict,not separated,not separated,True
+s0_9 | train_only | W-rbf | word,level,level,True
+s0_9 | train_only | DW-q | difference,-0.0015093505927643639,-0.0015093505927643,True
+s0_9 | train_only | DW-q | sign-flip p,0.02734375,0.02734375,True
+s0_9 | train_only | DW-q | adjusted p,0.08203125,0.08203125,True
+s0_9 | train_only | DW-q | interval low,-0.003315341154852094,-0.003315341154852,True
+s0_9 | train_only | DW-q | interval high,0.00026446740917481887,0.0002644674091748,True
+s0_9 | train_only | DW-q | verdict,not separated,not separated,True
+s0_9 | train_only | DW-q | word,level,level,True
+s0_9 | train_only | DW-rbf | difference,-0.0009124997317608014,-0.0009124997317608,True
+s0_9 | train_only | DW-rbf | sign-flip p,0.064453125,0.064453125,True
+s0_9 | train_only | DW-rbf | adjusted p,0.12890625,0.12890625,True
+s0_9 | train_only | DW-rbf | interval low,-0.00271283548543586,-0.0027128354854358,True
+s0_9 | train_only | DW-rbf | interval high,0.0008652326444077106,0.0008652326444077,True
+s0_9 | train_only | DW-rbf | verdict,not separated,not separated,True
+s0_9 | train_only | DW-rbf | word,level,level,True
+s0_9 | train_only | R-rbf | difference,0.0007084420392923374,0.0007084420392923,True
+s0_9 | train_only | R-rbf | sign-flip p,0.509765625,0.509765625,True
+s0_9 | train_only | R-rbf | adjusted p,0.83984375,0.83984375,True
+s0_9 | train_only | R-rbf | interval low,-0.0029283058471399623,-0.0029283058471399,True
+s0_9 | train_only | R-rbf | interval high,0.004009562058756276,0.0040095620587562,True
+s0_9 | train_only | R-rbf | verdict,not separated,not separated,True
+s0_9 | train_only | R-rbf | word,level,level,True
+s0_9 | train_only | Wq-rep | difference,-0.0008009085534720264,-0.000800908553472,True
+s0_9 | train_only | Wq-rep | sign-flip p,0.419921875,0.419921875,True
+s0_9 | train_only | Wq-rep | adjusted p,0.83984375,0.83984375,True
+s0_9 | train_only | Wq-rep | interval low,-0.004180046336441643,-0.0041800463364416,True
+s0_9 | train_only | Wq-rep | interval high,0.002379257118141532,0.0023792571181415,True
+s0_9 | train_only | Wq-rep | verdict,not separated,not separated,True
+s0_9 | train_only | Wq-rep | word,level,level,True
+s0_9 | train_only | U-rbfw | difference,-0.0181348379938491,-0.0181348379938491,True
+s0_9 | train_only | U-rbfw | sign-flip p,0.00390625,0.00390625,True
+s0_9 | train_only | U-rbfw | adjusted p,0.015625,0.015625,True
+s0_9 | train_only | U-rbfw | interval low,-0.02800764673183253,-0.0280076467318325,True
+s0_9 | train_only | U-rbfw | interval high,-0.008974151936516846,-0.0089741519365168,True
+s0_9 | train_only | U-rbfw | verdict,behind,behind,True
+s0_9 | train_only | U-rbfw | word,behind,behind,True
+s0_9 | train_only | U025-rbfw | difference,-0.002105873396950296,-0.0021058733969502,True
+s0_9 | train_only | U025-rbfw | sign-flip p,0.126953125,0.126953125,True
+s0_9 | train_only | U025-rbfw | adjusted p,0.380859375,0.380859375,True
+s0_9 | train_only | U025-rbfw | interval low,-0.00692564932808532,-0.0069256493280853,True
+s0_9 | train_only | U025-rbfw | interval high,0.002249447886607654,0.0022494478866076,True
+s0_9 | train_only | U025-rbfw | verdict,not separated,not separated,True
+s0_9 | train_only | U025-rbfw | word,level,level,True
+s0_9 | train_only | W-pool | difference,-0.02911141868746005,-0.02911141868746,True
+s0_9 | train_only | W-pool | sign-flip p,0.001953125,0.001953125,True
+s0_9 | train_only | W-pool | adjusted p,0.009765625,0.009765625,True
+s0_9 | train_only | W-pool | interval low,-0.04407597813702719,-0.0440759781370271,True
+s0_9 | train_only | W-pool | interval high,-0.014252647468578633,-0.0142526474685786,True
+s0_9 | train_only | W-pool | verdict,behind,behind,True
+s0_9 | train_only | W-pool | word,behind,behind,True
+s0_9 | train_only | B1 | difference,-0.016002016935115757,-0.0160020169351157,True
+s0_9 | train_only | B1 | sign-flip p,0.005859375,0.005859375,True
+s0_9 | train_only | B1 | adjusted p,0.029296875,0.029296875,True
+s0_9 | train_only | B1 | interval low,-0.026676090111411584,-0.0266760901114115,True
+s0_9 | train_only | B1 | interval high,-0.005983690010199511,-0.0059836900101995,True
+s0_9 | train_only | B1 | verdict,behind,behind,True
+s0_9 | train_only | B1 | word,behind,behind,True
+s0_9 | train_only | B2 | difference,-0.012825041924455572,-0.0128250419244555,True
+s0_9 | train_only | B2 | sign-flip p,0.01171875,0.01171875,True
+s0_9 | train_only | B2 | adjusted p,0.046875,0.046875,True
+s0_9 | train_only | B2 | interval low,-0.021587197880683466,-0.0215871978806834,True
+s0_9 | train_only | B2 | interval high,-0.00447617881096985,-0.0044761788109698,True
+s0_9 | train_only | B2 | verdict,behind,behind,True
+s0_9 | train_only | B2 | word,behind,behind,True
+s0_9 | train_only | B3 | difference,-0.019047337725609903,-0.0190473377256099,True
+s0_9 | train_only | B3 | sign-flip p,0.00390625,0.00390625,True
+s0_9 | train_only | B3 | adjusted p,0.0234375,0.0234375,True
+s0_9 | train_only | B3 | interval low,-0.028984179749557443,-0.0289841797495574,True
+s0_9 | train_only | B3 | interval high,-0.009884732918016437,-0.0098847329180164,True
+s0_9 | train_only | B3 | verdict,behind,behind,True
+s0_9 | train_only | B3 | word,behind,behind,True
+s0_9 | train_only | B4 | difference,0.0037537628297864846,0.0037537628297864,True
+s0_9 | train_only | B4 | sign-flip p,0.095703125,0.095703125,True
+s0_9 | train_only | B4 | adjusted p,0.19140625,0.19140625,True
+s0_9 | train_only | B4 | interval low,-0.0008689134642354657,-0.0008689134642354,True
+s0_9 | train_only | B4 | interval high,0.008989815546596981,0.0089898155465969,True
+s0_9 | train_only | B4 | verdict,not separated,not separated,True
+s0_9 | train_only | B4 | word,level,level,True
+s0_9 | train_only | B5 | difference,0.00693073784044667,0.0069307378404466,True
+s0_9 | train_only | B5 | sign-flip p,0.03515625,0.03515625,True
+s0_9 | train_only | B5 | adjusted p,0.10546875,0.10546875,True
+s0_9 | train_only | B5 | interval low,-7.617689848944952e-05,-7.617689848944952e-05,True
+s0_9 | train_only | B5 | interval high,0.014583198541171969,0.0145831985411719,True
+s0_9 | train_only | B5 | verdict,not separated,not separated,True
+s0_9 | train_only | B5 | word,not settled,not settled,True
+s0_9 | train_only | B6 | difference,0.0007084420392923374,0.0007084420392923,True
+s0_9 | train_only | B6 | sign-flip p,0.509765625,0.509765625,True
+s0_9 | train_only | B6 | adjusted p,0.509765625,0.509765625,True
+s0_9 | train_only | B6 | interval low,-0.0029283058471399623,-0.0029283058471399,True
+s0_9 | train_only | B6 | interval high,0.004009562058756276,0.0040095620587562,True
+s0_9 | train_only | B6 | verdict,not separated,not separated,True
+s0_9 | train_only | B6 | word,level,level,True
+s0_9 | train_only | C1-pca | difference,-0.016790363583544327,-0.0167903635835443,True
+s0_9 | train_only | C1-pca | sign-flip p,0.00390625,0.00390625,True
+s0_9 | train_only | C1-pca | adjusted p,0.01171875,0.01171875,True
+s0_9 | train_only | C1-pca | interval low,-0.026310311021322,-0.026310311021322,True
+s0_9 | train_only | C1-pca | interval high,-0.007831087548932426,-0.0078310875489324,True
+s0_9 | train_only | C1-pca | verdict,behind,behind,True
+s0_9 | train_only | C1-pca | word,behind,behind,True
+s0_9 | train_only | C1-full | difference,-0.0488500277577304,-0.0488500277577304,True
+s0_9 | train_only | C1-full | sign-flip p,0.001953125,0.001953125,True
+s0_9 | train_only | C1-full | adjusted p,0.01171875,0.01171875,True
+s0_9 | train_only | C1-full | interval low,-0.06608824056266728,-0.0660882405626672,True
+s0_9 | train_only | C1-full | interval high,-0.03157064708216064,-0.0315706470821606,True
+s0_9 | train_only | C1-full | verdict,behind,behind,True
+s0_9 | train_only | C1-full | word,behind,behind,True
+s0_9 | train_only | C1-pooled | difference,-0.04735784785959793,-0.0473578478595979,True
+s0_9 | train_only | C1-pooled | sign-flip p,0.001953125,0.001953125,True
+s0_9 | train_only | C1-pooled | adjusted p,0.01171875,0.01171875,True
+s0_9 | train_only | C1-pooled | interval low,-0.06328136024988927,-0.0632813602498892,True
+s0_9 | train_only | C1-pooled | interval high,-0.03097966456984027,-0.0309796645698402,True
+s0_9 | train_only | C1-pooled | verdict,behind,behind,True
+s0_9 | train_only | C1-pooled | word,behind,behind,True
+s0_9 | train_only | Ct-pca | difference,0.002965416181357914,0.0029654161813579,True
+s0_9 | train_only | Ct-pca | sign-flip p,0.04296875,0.04296875,True
+s0_9 | train_only | Ct-pca | adjusted p,0.04296875,0.04296875,True
+s0_9 | train_only | Ct-pca | interval low,-0.0010899420422245244,-0.0010899420422245,True
+s0_9 | train_only | Ct-pca | interval high,0.006901921210248362,0.0069019212102483,True
+s0_9 | train_only | Ct-pca | verdict,not separated,not separated,True
+s0_9 | train_only | Ct-pca | word,level,level,True
+s0_9 | train_only | Ct-full | difference,-0.02909424799282816,-0.0290942479928281,True
+s0_9 | train_only | Ct-full | sign-flip p,0.001953125,0.001953125,True
+s0_9 | train_only | Ct-full | adjusted p,0.01171875,0.01171875,True
+s0_9 | train_only | Ct-full | interval low,-0.045022000407031644,-0.0450220004070316,True
+s0_9 | train_only | Ct-full | interval high,-0.012963639515941228,-0.0129636395159412,True
+s0_9 | train_only | Ct-full | verdict,behind,behind,True
+s0_9 | train_only | Ct-full | word,behind,behind,True
+s0_9 | train_only | Ct-pooled | difference,-0.027602068094695686,-0.0276020680946956,True
+s0_9 | train_only | Ct-pooled | sign-flip p,0.001953125,0.001953125,True
+s0_9 | train_only | Ct-pooled | adjusted p,0.01171875,0.01171875,True
+s0_9 | train_only | Ct-pooled | interval low,-0.042349487946494326,-0.0423494879464943,True
+s0_9 | train_only | Ct-pooled | interval high,-0.012789766358860555,-0.0127897663588605,True
+s0_9 | train_only | Ct-pooled | verdict,behind,behind,True
+s0_9 | train_only | Ct-pooled | word,behind,behind,True
+s0_9 | train_only | W-rbf | cells ahead,0,0,True
+s0_9 | train_only | W-rbf | cells level,1,1,True
+s0_9 | train_only | W-rbf | cells behind,0,0,True
+s0_9 | train_only | W-rbf | cells not settled,14,14,True
+s0_9 | train_only | DW-q | cells ahead,0,0,True
+s0_9 | train_only | DW-q | cells level,8,8,True
+s0_9 | train_only | DW-q | cells behind,0,0,True
+s0_9 | train_only | DW-q | cells not settled,7,7,True
+s0_9 | train_only | DW-rbf | cells ahead,0,0,True
+s0_9 | train_only | DW-rbf | cells level,10,10,True
+s0_9 | train_only | DW-rbf | cells behind,0,0,True
+s0_9 | train_only | DW-rbf | cells not settled,5,5,True
+s0_9 | train_only | R-rbf | cells ahead,0,0,True
+s0_9 | train_only | R-rbf | cells level,0,0,True
+s0_9 | train_only | R-rbf | cells behind,0,0,True
+s0_9 | train_only | R-rbf | cells not settled,15,15,True
+s0_9 | train_only | Wq-rep | cells ahead,0,0,True
+s0_9 | train_only | Wq-rep | cells level,0,0,True
+s0_9 | train_only | Wq-rep | cells behind,0,0,True
+s0_9 | train_only | Wq-rep | cells not settled,15,15,True
+s0_9 | train_only | U-rbfw | cells ahead,0,0,True
+s0_9 | train_only | U-rbfw | cells level,0,0,True
+s0_9 | train_only | U-rbfw | cells behind,2,2,True
+s0_9 | train_only | U-rbfw | cells not settled,13,13,True
+s0_9 | train_only | U025-rbfw | cells ahead,0,0,True
+s0_9 | train_only | U025-rbfw | cells level,0,0,True
+s0_9 | train_only | U025-rbfw | cells behind,0,0,True
+s0_9 | train_only | U025-rbfw | cells not settled,15,15,True
+s0_9 | train_only | W-pool | cells ahead,0,0,True
+s0_9 | train_only | W-pool | cells level,0,0,True
+s0_9 | train_only | W-pool | cells behind,2,2,True
+s0_9 | train_only | W-pool | cells not settled,13,13,True
+s0_9 | train_only | B1 | cells ahead,0,0,True
+s0_9 | train_only | B1 | cells level,0,0,True
+s0_9 | train_only | B1 | cells behind,2,2,True
+s0_9 | train_only | B1 | cells not settled,13,13,True
+s0_9 | train_only | B2 | cells ahead,0,0,True
+s0_9 | train_only | B2 | cells level,0,0,True
+s0_9 | train_only | B2 | cells behind,0,0,True
+s0_9 | train_only | B2 | cells not settled,15,15,True
+s0_9 | train_only | B3 | cells ahead,0,0,True
+s0_9 | train_only | B3 | cells level,0,0,True
+s0_9 | train_only | B3 | cells behind,2,2,True
+s0_9 | train_only | B3 | cells not settled,13,13,True
+s0_9 | train_only | B4 | cells ahead,0,0,True
+s0_9 | train_only | B4 | cells level,0,0,True
+s0_9 | train_only | B4 | cells behind,0,0,True
+s0_9 | train_only | B4 | cells not settled,15,15,True
+s0_9 | train_only | B5 | cells ahead,0,0,True
+s0_9 | train_only | B5 | cells level,0,0,True
+s0_9 | train_only | B5 | cells behind,0,0,True
+s0_9 | train_only | B5 | cells not settled,15,15,True
+s0_9 | train_only | B6 | cells ahead,0,0,True
+s0_9 | train_only | B6 | cells level,0,0,True
+s0_9 | train_only | B6 | cells behind,0,0,True
+s0_9 | train_only | B6 | cells not settled,15,15,True
+s0_9 | train_only | C1-pca | cells ahead,0,0,True
+s0_9 | train_only | C1-pca | cells level,0,0,True
+s0_9 | train_only | C1-pca | cells behind,2,2,True
+s0_9 | train_only | C1-pca | cells not settled,13,13,True
+s0_9 | train_only | C1-full | cells ahead,0,0,True
+s0_9 | train_only | C1-full | cells level,0,0,True
+s0_9 | train_only | C1-full | cells behind,8,8,True
+s0_9 | train_only | C1-full | cells not settled,7,7,True
+s0_9 | train_only | C1-pooled | cells ahead,0,0,True
+s0_9 | train_only | C1-pooled | cells level,0,0,True
+s0_9 | train_only | C1-pooled | cells behind,6,6,True
+s0_9 | train_only | C1-pooled | cells not settled,9,9,True
+s0_9 | train_only | Ct-pca | cells ahead,0,0,True
+s0_9 | train_only | Ct-pca | cells level,0,0,True
+s0_9 | train_only | Ct-pca | cells behind,0,0,True
+s0_9 | train_only | Ct-pca | cells not settled,15,15,True
+s0_9 | train_only | Ct-full | cells ahead,0,0,True
+s0_9 | train_only | Ct-full | cells level,0,0,True
+s0_9 | train_only | Ct-full | cells behind,1,1,True
+s0_9 | train_only | Ct-full | cells not settled,14,14,True
+s0_9 | train_only | Ct-pooled | cells ahead,0,0,True
+s0_9 | train_only | Ct-pooled | cells level,0,0,True
+s0_9 | train_only | Ct-pooled | cells behind,1,1,True
+s0_9 | train_only | Ct-pooled | cells not settled,14,14,True
+s0_9 | train_only | edge share | quantum wide grid | C low,0.0,0.0,True
+s0_9 | train_only | picks on edge | quantum wide grid | C low,0,0,True
+s0_9 | train_only | edge share | quantum wide grid | C high,0.07333333333333333,0.0733333333333333,True
+s0_9 | train_only | picks on edge | quantum wide grid | C high,11,11,True
+s0_9 | train_only | edge share | quantum wide grid | bandwidth low,0.43333333333333335,0.4333333333333333,True
+s0_9 | train_only | picks on edge | quantum wide grid | bandwidth low,65,65,True
+s0_9 | train_only | edge share | quantum wide grid | bandwidth high,0.0,0.0,True
+s0_9 | train_only | picks on edge | quantum wide grid | bandwidth high,0,0,True
+s0_9 | train_only | edge share | rbf wide grid | C low,0.013333333333333334,0.0133333333333333,True
+s0_9 | train_only | picks on edge | rbf wide grid | C low,2,2,True
+s0_9 | train_only | edge share | rbf wide grid | C high,0.25333333333333335,0.2533333333333333,True
+s0_9 | train_only | picks on edge | rbf wide grid | C high,38,38,True
+s0_9 | train_only | edge share | rbf wide grid | bandwidth low,0.06,0.06,True
+s0_9 | train_only | picks on edge | rbf wide grid | bandwidth low,9,9,True
+s0_9 | train_only | edge share | rbf wide grid | bandwidth high,0.08,0.08,True
+s0_9 | train_only | picks on edge | rbf wide grid | bandwidth high,12,12,True
+s0_9 | transductive | W-rbf | difference,0.0005628977198933346,0.0005628977198933,True
+s0_9 | transductive | W-rbf | sign-flip p,0.603515625,0.603515625,True
+s0_9 | transductive | W-rbf | adjusted p,1.0,1.0,True
+s0_9 | transductive | W-rbf | interval low,-0.00310162845666835,-0.0031016284566683,True
+s0_9 | transductive | W-rbf | interval high,0.004080539730693711,0.0040805397306937,True
+s0_9 | transductive | W-rbf | verdict,not separated,not separated,True
+s0_9 | transductive | W-rbf | word,level,level,True
+s0_9 | transductive | DW-q | difference,-0.0007139464484113995,-0.0007139464484113,True
+s0_9 | transductive | DW-q | sign-flip p,0.513671875,0.513671875,True
+s0_9 | transductive | DW-q | adjusted p,1.0,1.0,True
+s0_9 | transductive | DW-q | interval low,-0.0029943587820131104,-0.0029943587820131,True
+s0_9 | transductive | DW-q | interval high,0.0015205052477305222,0.0015205052477305,True
+s0_9 | transductive | DW-q | verdict,not separated,not separated,True
+s0_9 | transductive | DW-q | word,level,level,True
+s0_9 | transductive | DW-rbf | difference,-0.0010313069581885182,-0.0010313069581885,True
+s0_9 | transductive | DW-rbf | sign-flip p,0.0234375,0.0234375,True
+s0_9 | transductive | DW-rbf | adjusted p,0.0703125,0.0703125,True
+s0_9 | transductive | DW-rbf | interval low,-0.0028108420097386895,-0.0028108420097386,True
+s0_9 | transductive | DW-rbf | interval high,0.0008392063912147023,0.0008392063912147,True
+s0_9 | transductive | DW-rbf | verdict,not separated,not separated,True
+s0_9 | transductive | DW-rbf | word,level,level,True
+s0_9 | transductive | R-rbf | difference,0.00024553721011621587,0.0002455372101162,True
+s0_9 | transductive | R-rbf | sign-flip p,0.86328125,0.86328125,True
+s0_9 | transductive | R-rbf | adjusted p,1.0,1.0,True
+s0_9 | transductive | R-rbf | interval low,-0.0035083904232665,-0.0035083904232665,True
+s0_9 | transductive | R-rbf | interval high,0.003902697428112187,0.0039026974281121,True
+s0_9 | transductive | R-rbf | verdict,not separated,not separated,True
+s0_9 | transductive | R-rbf | word,level,level,True
+s0_9 | transductive | Wq-rep | difference,-0.0004684092382951837,-0.0004684092382951,True
+s0_9 | transductive | Wq-rep | sign-flip p,0.619140625,0.619140625,True
+s0_9 | transductive | Wq-rep | adjusted p,1.0,1.0,True
+s0_9 | transductive | Wq-rep | interval low,-0.003944070997210062,-0.00394407099721,True
+s0_9 | transductive | Wq-rep | interval high,0.0029223883864706876,0.0029223883864706,True
+s0_9 | transductive | Wq-rep | verdict,not separated,not separated,True
+s0_9 | transductive | Wq-rep | word,level,level,True
+s0_9 | transductive | U-rbfw | difference,-0.016764664724361788,-0.0167646647243617,True
+s0_9 | transductive | U-rbfw | sign-flip p,0.00390625,0.00390625,True
+s0_9 | transductive | U-rbfw | adjusted p,0.015625,0.015625,True
+s0_9 | transductive | U-rbfw | interval low,-0.02648883092282632,-0.0264888309228263,True
+s0_9 | transductive | U-rbfw | interval high,-0.0073236645179616125,-0.0073236645179616,True
+s0_9 | transductive | U-rbfw | verdict,behind,behind,True
+s0_9 | transductive | U-rbfw | word,behind,behind,True
+s0_9 | transductive | U025-rbfw | difference,-0.001342881696728176,-0.0013428816967281,True
+s0_9 | transductive | U025-rbfw | sign-flip p,0.35546875,0.35546875,True
+s0_9 | transductive | U025-rbfw | adjusted p,1.0,1.0,True
+s0_9 | transductive | U025-rbfw | interval low,-0.006171171391797218,-0.0061711713917972,True
+s0_9 | transductive | U025-rbfw | interval high,0.00311686142406474,0.0031168614240647,True
+s0_9 | transductive | U025-rbfw | verdict,not separated,not separated,True
+s0_9 | transductive | U025-rbfw | word,level,level,True
+s0_9 | transductive | W-pool | difference,-0.028874796848942057,-0.028874796848942,True
+s0_9 | transductive | W-pool | sign-flip p,0.001953125,0.001953125,True
+s0_9 | transductive | W-pool | adjusted p,0.009765625,0.009765625,True
+s0_9 | transductive | W-pool | interval low,-0.043947271365495554,-0.0439472713654955,True
+s0_9 | transductive | W-pool | interval high,-0.014019840026550837,-0.0140198400265508,True
+s0_9 | transductive | W-pool | verdict,behind,behind,True
+s0_9 | transductive | W-pool | word,behind,behind,True
+s0_9 | transductive | B1 | difference,-0.015671964252519578,-0.0156719642525195,True
+s0_9 | transductive | B1 | sign-flip p,0.00390625,0.00390625,True
+s0_9 | transductive | B1 | adjusted p,0.0234375,0.0234375,True
+s0_9 | transductive | B1 | interval low,-0.026280610180669434,-0.0262806101806694,True
+s0_9 | transductive | B1 | interval high,-0.0055791855705210865,-0.005579185570521,True
+s0_9 | transductive | B1 | verdict,behind,behind,True
+s0_9 | transductive | B1 | word,behind,behind,True
+s0_9 | transductive | B2 | difference,-0.011498483270788748,-0.0114984832707887,True
+s0_9 | transductive | B2 | sign-flip p,0.01171875,0.01171875,True
+s0_9 | transductive | B2 | adjusted p,0.046875,0.046875,True
+s0_9 | transductive | B2 | interval low,-0.019906676423142883,-0.0199066764231428,True
+s0_9 | transductive | B2 | interval high,-0.003274533048415595,-0.0032745330484155,True
+s0_9 | transductive | B2 | verdict,behind,behind,True
+s0_9 | transductive | B2 | word,behind,behind,True
+s0_9 | transductive | B3 | difference,-0.017795971682550305,-0.0177959716825503,True
+s0_9 | transductive | B3 | sign-flip p,0.00390625,0.00390625,True
+s0_9 | transductive | B3 | adjusted p,0.0234375,0.0234375,True
+s0_9 | transductive | B3 | interval low,-0.027390781281109507,-0.0273907812811095,True
+s0_9 | transductive | B3 | interval high,-0.008522959364725868,-0.0085229593647258,True
+s0_9 | transductive | B3 | verdict,behind,behind,True
+s0_9 | transductive | B3 | word,behind,behind,True
+s0_9 | transductive | B4 | difference,0.002369544640146939,0.0023695446401469,True
+s0_9 | transductive | B4 | sign-flip p,0.193359375,0.193359375,True
+s0_9 | transductive | B4 | adjusted p,0.38671875,0.38671875,True
+s0_9 | transductive | B4 | interval low,-0.0023271551261678748,-0.0023271551261678,True
+s0_9 | transductive | B4 | interval high,0.0074258765982642486,0.0074258765982642,True
+s0_9 | transductive | B4 | verdict,not separated,not separated,True
+s0_9 | transductive | B4 | word,level,level,True
+s0_9 | transductive | B5 | difference,0.006543025621877774,0.0065430256218777,True
+s0_9 | transductive | B5 | sign-flip p,0.0390625,0.0390625,True
+s0_9 | transductive | B5 | adjusted p,0.1171875,0.1171875,True
+s0_9 | transductive | B5 | interval low,-0.00022152461049404216,-0.000221524610494,True
+s0_9 | transductive | B5 | interval high,0.014058891393769351,0.0140588913937693,True
+s0_9 | transductive | B5 | verdict,not separated,not separated,True
+s0_9 | transductive | B5 | word,not settled,not settled,True
+s0_9 | transductive | B6 | difference,0.00024553721011621587,0.0002455372101162,True
+s0_9 | transductive | B6 | sign-flip p,0.86328125,0.86328125,True
+s0_9 | transductive | B6 | adjusted p,0.86328125,0.86328125,True
+s0_9 | transductive | B6 | interval low,-0.0035083904232665,-0.0035083904232665,True
+s0_9 | transductive | B6 | interval high,0.003902697428112187,0.0039026974281121,True
+s0_9 | transductive | B6 | verdict,not separated,not separated,True
+s0_9 | transductive | B6 | word,level,level,True
+s0_9 | transductive | C1-pca | difference,-0.016061377313544373,-0.0160613773135443,True
+s0_9 | transductive | C1-pca | sign-flip p,0.001953125,0.001953125,True
+s0_9 | transductive | C1-pca | adjusted p,0.01171875,0.01171875,True
+s0_9 | transductive | C1-pca | interval low,-0.025216411769638833,-0.0252164117696388,True
+s0_9 | transductive | C1-pca | interval high,-0.0073590560584077015,-0.0073590560584077,True
+s0_9 | transductive | C1-pca | verdict,behind,behind,True
+s0_9 | transductive | C1-pca | word,behind,behind,True
+s0_9 | transductive | C1-full | difference,-0.048247384229744214,-0.0482473842297442,True
+s0_9 | transductive | C1-full | sign-flip p,0.001953125,0.001953125,True
+s0_9 | transductive | C1-full | adjusted p,0.01171875,0.01171875,True
+s0_9 | transductive | C1-full | interval low,-0.0651893229340695,-0.0651893229340695,True
+s0_9 | transductive | C1-full | interval high,-0.031153972457517148,-0.0311539724575171,True
+s0_9 | transductive | C1-full | verdict,behind,behind,True
+s0_9 | transductive | C1-full | word,behind,behind,True
+s0_9 | transductive | C1-pooled | difference,-0.04620235929319718,-0.0462023592931971,True
+s0_9 | transductive | C1-pooled | sign-flip p,0.001953125,0.001953125,True
+s0_9 | transductive | C1-pooled | adjusted p,0.01171875,0.01171875,True
+s0_9 | transductive | C1-pooled | interval low,-0.06210270371790111,-0.0621027037179011,True
+s0_9 | transductive | C1-pooled | interval high,-0.03002360012783253,-0.0300236001278325,True
+s0_9 | transductive | C1-pooled | verdict,behind,behind,True
+s0_9 | transductive | C1-pooled | word,behind,behind,True
+s0_9 | transductive | Ct-pca | difference,0.00198013157912215,0.0019801315791221,True
+s0_9 | transductive | Ct-pca | sign-flip p,0.29296875,0.29296875,True
+s0_9 | transductive | Ct-pca | adjusted p,0.29296875,0.29296875,True
+s0_9 | transductive | Ct-pca | interval low,-0.002674861419701506,-0.0026748614197015,True
+s0_9 | transductive | Ct-pca | interval high,0.006536462278510404,0.0065364622785104,True
+s0_9 | transductive | Ct-pca | verdict,not separated,not separated,True
+s0_9 | transductive | Ct-pca | word,level,level,True
+s0_9 | transductive | Ct-full | difference,-0.030205875337077685,-0.0302058753370776,True
+s0_9 | transductive | Ct-full | sign-flip p,0.001953125,0.001953125,True
+s0_9 | transductive | Ct-full | adjusted p,0.01171875,0.01171875,True
+s0_9 | transductive | Ct-full | interval low,-0.046250568373069637,-0.0462505683730696,True
+s0_9 | transductive | Ct-full | interval high,-0.014084169185805285,-0.0140841691858052,True
+s0_9 | transductive | Ct-full | verdict,behind,behind,True
+s0_9 | transductive | Ct-full | word,behind,behind,True
+s0_9 | transductive | Ct-pooled | difference,-0.02816085040053065,-0.0281608504005306,True
+s0_9 | transductive | Ct-pooled | sign-flip p,0.001953125,0.001953125,True
+s0_9 | transductive | Ct-pooled | adjusted p,0.01171875,0.01171875,True
+s0_9 | transductive | Ct-pooled | interval low,-0.04302965331228928,-0.0430296533122892,True
+s0_9 | transductive | Ct-pooled | interval high,-0.013163523373742388,-0.0131635233737423,True
+s0_9 | transductive | Ct-pooled | verdict,behind,behind,True
+s0_9 | transductive | Ct-pooled | word,behind,behind,True
+s0_9 | transductive | W-rbf | cells ahead,0,0,True
+s0_9 | transductive | W-rbf | cells level,1,1,True
+s0_9 | transductive | W-rbf | cells behind,0,0,True
+s0_9 | transductive | W-rbf | cells not settled,14,14,True
+s0_9 | transductive | DW-q | cells ahead,0,0,True
+s0_9 | transductive | DW-q | cells level,7,7,True
+s0_9 | transductive | DW-q | cells behind,0,0,True
+s0_9 | transductive | DW-q | cells not settled,8,8,True
+s0_9 | transductive | DW-rbf | cells ahead,0,0,True
+s0_9 | transductive | DW-rbf | cells level,11,11,True
+s0_9 | transductive | DW-rbf | cells behind,0,0,True
+s0_9 | transductive | DW-rbf | cells not settled,4,4,True
+s0_9 | transductive | R-rbf | cells ahead,0,0,True
+s0_9 | transductive | R-rbf | cells level,0,0,True
+s0_9 | transductive | R-rbf | cells behind,0,0,True
+s0_9 | transductive | R-rbf | cells not settled,15,15,True
+s0_9 | transductive | Wq-rep | cells ahead,0,0,True
+s0_9 | transductive | Wq-rep | cells level,0,0,True
+s0_9 | transductive | Wq-rep | cells behind,0,0,True
+s0_9 | transductive | Wq-rep | cells not settled,15,15,True
+s0_9 | transductive | U-rbfw | cells ahead,0,0,True
+s0_9 | transductive | U-rbfw | cells level,0,0,True
+s0_9 | transductive | U-rbfw | cells behind,2,2,True
+s0_9 | transductive | U-rbfw | cells not settled,13,13,True
+s0_9 | transductive | U025-rbfw | cells ahead,0,0,True
+s0_9 | transductive | U025-rbfw | cells level,0,0,True
+s0_9 | transductive | U025-rbfw | cells behind,0,0,True
+s0_9 | transductive | U025-rbfw | cells not settled,15,15,True
+s0_9 | transductive | W-pool | cells ahead,0,0,True
+s0_9 | transductive | W-pool | cells level,0,0,True
+s0_9 | transductive | W-pool | cells behind,2,2,True
+s0_9 | transductive | W-pool | cells not settled,13,13,True
+s0_9 | transductive | B1 | cells ahead,0,0,True
+s0_9 | transductive | B1 | cells level,0,0,True
+s0_9 | transductive | B1 | cells behind,2,2,True
+s0_9 | transductive | B1 | cells not settled,13,13,True
+s0_9 | transductive | B2 | cells ahead,0,0,True
+s0_9 | transductive | B2 | cells level,0,0,True
+s0_9 | transductive | B2 | cells behind,0,0,True
+s0_9 | transductive | B2 | cells not settled,15,15,True
+s0_9 | transductive | B3 | cells ahead,0,0,True
+s0_9 | transductive | B3 | cells level,0,0,True
+s0_9 | transductive | B3 | cells behind,2,2,True
+s0_9 | transductive | B3 | cells not settled,13,13,True
+s0_9 | transductive | B4 | cells ahead,0,0,True
+s0_9 | transductive | B4 | cells level,0,0,True
+s0_9 | transductive | B4 | cells behind,0,0,True
+s0_9 | transductive | B4 | cells not settled,15,15,True
+s0_9 | transductive | B5 | cells ahead,0,0,True
+s0_9 | transductive | B5 | cells level,0,0,True
+s0_9 | transductive | B5 | cells behind,0,0,True
+s0_9 | transductive | B5 | cells not settled,15,15,True
+s0_9 | transductive | B6 | cells ahead,0,0,True
+s0_9 | transductive | B6 | cells level,0,0,True
+s0_9 | transductive | B6 | cells behind,0,0,True
+s0_9 | transductive | B6 | cells not settled,15,15,True
+s0_9 | transductive | C1-pca | cells ahead,0,0,True
+s0_9 | transductive | C1-pca | cells level,0,0,True
+s0_9 | transductive | C1-pca | cells behind,3,3,True
+s0_9 | transductive | C1-pca | cells not settled,12,12,True
+s0_9 | transductive | C1-full | cells ahead,0,0,True
+s0_9 | transductive | C1-full | cells level,0,0,True
+s0_9 | transductive | C1-full | cells behind,8,8,True
+s0_9 | transductive | C1-full | cells not settled,7,7,True
+s0_9 | transductive | C1-pooled | cells ahead,0,0,True
+s0_9 | transductive | C1-pooled | cells level,0,0,True
+s0_9 | transductive | C1-pooled | cells behind,5,5,True
+s0_9 | transductive | C1-pooled | cells not settled,10,10,True
+s0_9 | transductive | Ct-pca | cells ahead,0,0,True
+s0_9 | transductive | Ct-pca | cells level,0,0,True
+s0_9 | transductive | Ct-pca | cells behind,0,0,True
+s0_9 | transductive | Ct-pca | cells not settled,15,15,True
+s0_9 | transductive | Ct-full | cells ahead,0,0,True
+s0_9 | transductive | Ct-full | cells level,0,0,True
+s0_9 | transductive | Ct-full | cells behind,1,1,True
+s0_9 | transductive | Ct-full | cells not settled,14,14,True
+s0_9 | transductive | Ct-pooled | cells ahead,0,0,True
+s0_9 | transductive | Ct-pooled | cells level,0,0,True
+s0_9 | transductive | Ct-pooled | cells behind,1,1,True
+s0_9 | transductive | Ct-pooled | cells not settled,14,14,True
+s0_9 | transductive | edge share | quantum wide grid | C low,0.0,0.0,True
+s0_9 | transductive | picks on edge | quantum wide grid | C low,0,0,True
+s0_9 | transductive | edge share | quantum wide grid | C high,0.08,0.08,True
+s0_9 | transductive | picks on edge | quantum wide grid | C high,12,12,True
+s0_9 | transductive | edge share | quantum wide grid | bandwidth low,0.43333333333333335,0.4333333333333333,True
+s0_9 | transductive | picks on edge | quantum wide grid | bandwidth low,65,65,True
+s0_9 | transductive | edge share | quantum wide grid | bandwidth high,0.0,0.0,True
+s0_9 | transductive | picks on edge | quantum wide grid | bandwidth high,0,0,True
+s0_9 | transductive | edge share | rbf wide grid | C low,0.013333333333333334,0.0133333333333333,True
+s0_9 | transductive | picks on edge | rbf wide grid | C low,2,2,True
+s0_9 | transductive | edge share | rbf wide grid | C high,0.22666666666666666,0.2266666666666666,True
+s0_9 | transductive | picks on edge | rbf wide grid | C high,34,34,True
+s0_9 | transductive | edge share | rbf wide grid | bandwidth low,0.03333333333333333,0.0333333333333333,True
+s0_9 | transductive | picks on edge | rbf wide grid | bandwidth low,5,5,True
+s0_9 | transductive | edge share | rbf wide grid | bandwidth high,0.1,0.1,True
+s0_9 | transductive | picks on edge | rbf wide grid | bandwidth high,15,15,True
+s10_19 | train_only | W-rbf | difference,0.00010490275921793309,0.0001049027592179,True
+s10_19 | train_only | W-rbf | sign-flip p,0.958984375,0.958984375,True
+s10_19 | train_only | W-rbf | adjusted p,0.958984375,0.958984375,True
+s10_19 | train_only | W-rbf | interval low,-0.004569969182953332,-0.0045699691829533,True
+s10_19 | train_only | W-rbf | interval high,0.004698839856960758,0.0046988398569607,True
+s10_19 | train_only | W-rbf | verdict,not separated,not separated,True
+s10_19 | train_only | W-rbf | word,level,level,True
+s10_19 | train_only | DW-q | difference,-0.0009079956084237228,-0.0009079956084237,True
+s10_19 | train_only | DW-q | sign-flip p,0.2578125,0.2578125,True
+s10_19 | train_only | DW-q | adjusted p,0.515625,0.515625,True
+s10_19 | train_only | DW-q | interval low,-0.002918373738943288,-0.0029183737389432,True
+s10_19 | train_only | DW-q | interval high,0.001111601091148708,0.0011116010911487,True
+s10_19 | train_only | DW-q | verdict,not separated,not separated,True
+s10_19 | train_only | DW-q | word,level,level,True
+s10_19 | train_only | DW-rbf | difference,-0.0009902104651249729,-0.0009902104651249,True
+s10_19 | train_only | DW-rbf | sign-flip p,0.125,0.125,True
+s10_19 | train_only | DW-rbf | adjusted p,0.375,0.375,True
+s10_19 | train_only | DW-rbf | interval low,-0.003036055915662494,-0.0030360559156624,True
+s10_19 | train_only | DW-rbf | interval high,0.0011769307892368233,0.0011769307892368,True
+s10_19 | train_only | DW-rbf | verdict,not separated,not separated,True
+s10_19 | train_only | DW-rbf | word,level,level,True
+s10_19 | train_only | R-rbf | difference,2.2687902516683144e-05,2.2687902516683144e-05,True
+s10_19 | train_only | R-rbf | sign-flip p,0.986328125,0.986328125,True
+s10_19 | train_only | R-rbf | adjusted p,1.0,1.0,True
+s10_19 | train_only | R-rbf | interval low,-0.0050388371914752384,-0.0050388371914752,True
+s10_19 | train_only | R-rbf | interval high,0.00483503504493288,0.0048350350449328,True
+s10_19 | train_only | R-rbf | verdict,not separated,not separated,True
+s10_19 | train_only | R-rbf | word,level,level,True
+s10_19 | train_only | Wq-rep | difference,-0.0008853077059070399,-0.000885307705907,True
+s10_19 | train_only | Wq-rep | sign-flip p,0.703125,0.703125,True
+s10_19 | train_only | Wq-rep | adjusted p,1.0,1.0,True
+s10_19 | train_only | Wq-rep | interval low,-0.005621805738104132,-0.0056218057381041,True
+s10_19 | train_only | Wq-rep | interval high,0.003865909644582367,0.0038659096445823,True
+s10_19 | train_only | Wq-rep | verdict,not separated,not separated,True
+s10_19 | train_only | Wq-rep | word,level,level,True
+s10_19 | train_only | U-rbfw | difference,-0.013279717999867274,-0.0132797179998672,True
+s10_19 | train_only | U-rbfw | sign-flip p,0.001953125,0.001953125,True
+s10_19 | train_only | U-rbfw | adjusted p,0.009765625,0.009765625,True
+s10_19 | train_only | U-rbfw | interval low,-0.021427341351387238,-0.0214273413513872,True
+s10_19 | train_only | U-rbfw | interval high,-0.005382323635511584,-0.0053823236355115,True
+s10_19 | train_only | U-rbfw | verdict,behind,behind,True
+s10_19 | train_only | U-rbfw | word,behind,behind,True
+s10_19 | train_only | U025-rbfw | difference,0.002210702022528654,0.0022107020225286,True
+s10_19 | train_only | U025-rbfw | sign-flip p,0.4453125,0.4453125,True
+s10_19 | train_only | U025-rbfw | adjusted p,1.0,1.0,True
+s10_19 | train_only | U025-rbfw | interval low,-0.0036929200912691807,-0.0036929200912691,True
+s10_19 | train_only | U025-rbfw | interval high,0.008087504751035151,0.0080875047510351,True
+s10_19 | train_only | U025-rbfw | verdict,not separated,not separated,True
+s10_19 | train_only | U025-rbfw | word,level,level,True
+s10_19 | train_only | W-pool | difference,-0.027066519601107557,-0.0270665196011075,True
+s10_19 | train_only | W-pool | sign-flip p,0.00390625,0.00390625,True
+s10_19 | train_only | W-pool | adjusted p,0.015625,0.015625,True
+s10_19 | train_only | W-pool | interval low,-0.04116486596040619,-0.0411648659604061,True
+s10_19 | train_only | W-pool | interval high,-0.013205349817190227,-0.0132053498171902,True
+s10_19 | train_only | W-pool | verdict,behind,behind,True
+s10_19 | train_only | W-pool | word,behind,behind,True
+s10_19 | train_only | B1 | difference,-0.015839847572988192,-0.0158398475729881,True
+s10_19 | train_only | B1 | sign-flip p,0.001953125,0.001953125,True
+s10_19 | train_only | B1 | adjusted p,0.01171875,0.01171875,True
+s10_19 | train_only | B1 | interval low,-0.026717265747594948,-0.0267172657475949,True
+s10_19 | train_only | B1 | interval high,-0.005460854305802086,-0.005460854305802,True
+s10_19 | train_only | B1 | verdict,behind,behind,True
+s10_19 | train_only | B1 | word,behind,behind,True
+s10_19 | train_only | B2 | difference,-0.009748244826346961,-0.0097482448263469,True
+s10_19 | train_only | B2 | sign-flip p,0.001953125,0.001953125,True
+s10_19 | train_only | B2 | adjusted p,0.01171875,0.01171875,True
+s10_19 | train_only | B2 | interval low,-0.016558751094208443,-0.0165587510942084,True
+s10_19 | train_only | B2 | interval high,-0.0032738912214099252,-0.0032738912214099,True
+s10_19 | train_only | B2 | verdict,behind,behind,True
+s10_19 | train_only | B2 | word,behind,behind,True
+s10_19 | train_only | B3 | difference,-0.014269928464992249,-0.0142699284649922,True
+s10_19 | train_only | B3 | sign-flip p,0.001953125,0.001953125,True
+s10_19 | train_only | B3 | adjusted p,0.01171875,0.01171875,True
+s10_19 | train_only | B3 | interval low,-0.022201946199267825,-0.0222019461992678,True
+s10_19 | train_only | B3 | interval high,-0.0064897107892671465,-0.0064897107892671,True
+s10_19 | train_only | B3 | verdict,behind,behind,True
+s10_19 | train_only | B3 | word,behind,behind,True
+s10_19 | train_only | B4 | difference,-0.001547231205479261,-0.0015472312054792,True
+s10_19 | train_only | B4 | sign-flip p,0.646484375,0.646484375,True
+s10_19 | train_only | B4 | adjusted p,1.0,1.0,True
+s10_19 | train_only | B4 | interval low,-0.008746379412949761,-0.0087463794129497,True
+s10_19 | train_only | B4 | interval high,0.005371183678958449,0.0053711836789584,True
+s10_19 | train_only | B4 | verdict,not separated,not separated,True
+s10_19 | train_only | B4 | word,level,level,True
+s10_19 | train_only | B5 | difference,0.0045443715411619704,0.0045443715411619,True
+s10_19 | train_only | B5 | sign-flip p,0.068359375,0.068359375,True
+s10_19 | train_only | B5 | adjusted p,0.205078125,0.205078125,True
+s10_19 | train_only | B5 | interval low,-0.0020605554754427424,-0.0020605554754427,True
+s10_19 | train_only | B5 | interval high,0.010707268345238212,0.0107072683452382,True
+s10_19 | train_only | B5 | verdict,not separated,not separated,True
+s10_19 | train_only | B5 | word,not settled,not settled,True
+s10_19 | train_only | B6 | difference,2.2687902516683144e-05,2.2687902516683144e-05,True
+s10_19 | train_only | B6 | sign-flip p,0.986328125,0.986328125,True
+s10_19 | train_only | B6 | adjusted p,1.0,1.0,True
+s10_19 | train_only | B6 | interval low,-0.0050388371914752384,-0.0050388371914752,True
+s10_19 | train_only | B6 | interval high,0.00483503504493288,0.0048350350449328,True
+s10_19 | train_only | B6 | verdict,not separated,not separated,True
+s10_19 | train_only | B6 | word,level,level,True
+s10_19 | train_only | C1-pca | difference,-0.012848211298289938,-0.0128482112982899,True
+s10_19 | train_only | C1-pca | sign-flip p,0.00390625,0.00390625,True
+s10_19 | train_only | C1-pca | adjusted p,0.015625,0.015625,True
+s10_19 | train_only | C1-pca | interval low,-0.02148432917570291,-0.0214843291757029,True
+s10_19 | train_only | C1-pca | interval high,-0.0041891348783224,-0.0041891348783224,True
+s10_19 | train_only | C1-pca | verdict,behind,behind,True
+s10_19 | train_only | C1-pca | word,behind,behind,True
+s10_19 | train_only | C1-full | difference,-0.041306778106269856,-0.0413067781062698,True
+s10_19 | train_only | C1-full | sign-flip p,0.001953125,0.001953125,True
+s10_19 | train_only | C1-full | adjusted p,0.01171875,0.01171875,True
+s10_19 | train_only | C1-full | interval low,-0.05776006727939648,-0.0577600672793964,True
+s10_19 | train_only | C1-full | interval high,-0.025664084484074437,-0.0256640844840744,True
+s10_19 | train_only | C1-full | verdict,behind,behind,True
+s10_19 | train_only | C1-full | word,behind,behind,True
+s10_19 | train_only | C1-pooled | difference,-0.04045114036019277,-0.0404511403601927,True
+s10_19 | train_only | C1-pooled | sign-flip p,0.001953125,0.001953125,True
+s10_19 | train_only | C1-pooled | adjusted p,0.01171875,0.01171875,True
+s10_19 | train_only | C1-pooled | interval low,-0.056080704072490065,-0.05608070407249,True
+s10_19 | train_only | C1-pooled | interval high,-0.025356007373314293,-0.0253560073733142,True
+s10_19 | train_only | C1-pooled | verdict,behind,behind,True
+s10_19 | train_only | C1-pooled | word,behind,behind,True
+s10_19 | train_only | Ct-pca | difference,0.0014444050692189927,0.0014444050692189,True
+s10_19 | train_only | Ct-pca | sign-flip p,0.580078125,0.580078125,True
+s10_19 | train_only | Ct-pca | adjusted p,0.580078125,0.580078125,True
+s10_19 | train_only | Ct-pca | interval low,-0.004025845802462624,-0.0040258458024626,True
+s10_19 | train_only | Ct-pca | interval high,0.006617033871941647,0.0066170338719416,True
+s10_19 | train_only | Ct-pca | verdict,not separated,not separated,True
+s10_19 | train_only | Ct-pca | word,level,level,True
+s10_19 | train_only | Ct-full | difference,-0.02701416173876094,-0.0270141617387609,True
+s10_19 | train_only | Ct-full | sign-flip p,0.005859375,0.005859375,True
+s10_19 | train_only | Ct-full | adjusted p,0.017578125,0.017578125,True
+s10_19 | train_only | Ct-full | interval low,-0.04208354141551903,-0.042083541415519,True
+s10_19 | train_only | Ct-full | interval high,-0.012652608054828842,-0.0126526080548288,True
+s10_19 | train_only | Ct-full | verdict,behind,behind,True
+s10_19 | train_only | Ct-full | word,behind,behind,True
+s10_19 | train_only | Ct-pooled | difference,-0.026158523992683834,-0.0261585239926838,True
+s10_19 | train_only | Ct-pooled | sign-flip p,0.005859375,0.005859375,True
+s10_19 | train_only | Ct-pooled | adjusted p,0.017578125,0.017578125,True
+s10_19 | train_only | Ct-pooled | interval low,-0.04044673112454848,-0.0404467311245484,True
+s10_19 | train_only | Ct-pooled | interval high,-0.012610300614670788,-0.0126103006146707,True
+s10_19 | train_only | Ct-pooled | verdict,behind,behind,True
+s10_19 | train_only | Ct-pooled | word,behind,behind,True
+s10_19 | train_only | W-rbf | cells ahead,0,0,True
+s10_19 | train_only | W-rbf | cells level,0,0,True
+s10_19 | train_only | W-rbf | cells behind,0,0,True
+s10_19 | train_only | W-rbf | cells not settled,15,15,True
+s10_19 | train_only | DW-q | cells ahead,0,0,True
+s10_19 | train_only | DW-q | cells level,7,7,True
+s10_19 | train_only | DW-q | cells behind,0,0,True
+s10_19 | train_only | DW-q | cells not settled,8,8,True
+s10_19 | train_only | DW-rbf | cells ahead,0,0,True
+s10_19 | train_only | DW-rbf | cells level,6,6,True
+s10_19 | train_only | DW-rbf | cells behind,0,0,True
+s10_19 | train_only | DW-rbf | cells not settled,9,9,True
+s10_19 | train_only | R-rbf | cells ahead,0,0,True
+s10_19 | train_only | R-rbf | cells level,0,0,True
+s10_19 | train_only | R-rbf | cells behind,0,0,True
+s10_19 | train_only | R-rbf | cells not settled,15,15,True
+s10_19 | train_only | Wq-rep | cells ahead,0,0,True
+s10_19 | train_only | Wq-rep | cells level,0,0,True
+s10_19 | train_only | Wq-rep | cells behind,0,0,True
+s10_19 | train_only | Wq-rep | cells not settled,15,15,True
+s10_19 | train_only | U-rbfw | cells ahead,0,0,True
+s10_19 | train_only | U-rbfw | cells level,0,0,True
+s10_19 | train_only | U-rbfw | cells behind,0,0,True
+s10_19 | train_only | U-rbfw | cells not settled,15,15,True
+s10_19 | train_only | U025-rbfw | cells ahead,0,0,True
+s10_19 | train_only | U025-rbfw | cells level,0,0,True
+s10_19 | train_only | U025-rbfw | cells behind,0,0,True
+s10_19 | train_only | U025-rbfw | cells not settled,15,15,True
+s10_19 | train_only | W-pool | cells ahead,0,0,True
+s10_19 | train_only | W-pool | cells level,0,0,True
+s10_19 | train_only | W-pool | cells behind,0,0,True
+s10_19 | train_only | W-pool | cells not settled,15,15,True
+s10_19 | train_only | B1 | cells ahead,0,0,True
+s10_19 | train_only | B1 | cells level,0,0,True
+s10_19 | train_only | B1 | cells behind,0,0,True
+s10_19 | train_only | B1 | cells not settled,15,15,True
+s10_19 | train_only | B2 | cells ahead,0,0,True
+s10_19 | train_only | B2 | cells level,0,0,True
+s10_19 | train_only | B2 | cells behind,0,0,True
+s10_19 | train_only | B2 | cells not settled,15,15,True
+s10_19 | train_only | B3 | cells ahead,0,0,True
+s10_19 | train_only | B3 | cells level,0,0,True
+s10_19 | train_only | B3 | cells behind,0,0,True
+s10_19 | train_only | B3 | cells not settled,15,15,True
+s10_19 | train_only | B4 | cells ahead,0,0,True
+s10_19 | train_only | B4 | cells level,0,0,True
+s10_19 | train_only | B4 | cells behind,0,0,True
+s10_19 | train_only | B4 | cells not settled,15,15,True
+s10_19 | train_only | B5 | cells ahead,0,0,True
+s10_19 | train_only | B5 | cells level,0,0,True
+s10_19 | train_only | B5 | cells behind,0,0,True
+s10_19 | train_only | B5 | cells not settled,15,15,True
+s10_19 | train_only | B6 | cells ahead,0,0,True
+s10_19 | train_only | B6 | cells level,0,0,True
+s10_19 | train_only | B6 | cells behind,0,0,True
+s10_19 | train_only | B6 | cells not settled,15,15,True
+s10_19 | train_only | C1-pca | cells ahead,0,0,True
+s10_19 | train_only | C1-pca | cells level,0,0,True
+s10_19 | train_only | C1-pca | cells behind,0,0,True
+s10_19 | train_only | C1-pca | cells not settled,15,15,True
+s10_19 | train_only | C1-full | cells ahead,0,0,True
+s10_19 | train_only | C1-full | cells level,0,0,True
+s10_19 | train_only | C1-full | cells behind,7,7,True
+s10_19 | train_only | C1-full | cells not settled,8,8,True
+s10_19 | train_only | C1-pooled | cells ahead,0,0,True
+s10_19 | train_only | C1-pooled | cells level,0,0,True
+s10_19 | train_only | C1-pooled | cells behind,7,7,True
+s10_19 | train_only | C1-pooled | cells not settled,8,8,True
+s10_19 | train_only | Ct-pca | cells ahead,0,0,True
+s10_19 | train_only | Ct-pca | cells level,0,0,True
+s10_19 | train_only | Ct-pca | cells behind,0,0,True
+s10_19 | train_only | Ct-pca | cells not settled,15,15,True
+s10_19 | train_only | Ct-full | cells ahead,0,0,True
+s10_19 | train_only | Ct-full | cells level,0,0,True
+s10_19 | train_only | Ct-full | cells behind,0,0,True
+s10_19 | train_only | Ct-full | cells not settled,15,15,True
+s10_19 | train_only | Ct-pooled | cells ahead,0,0,True
+s10_19 | train_only | Ct-pooled | cells level,0,0,True
+s10_19 | train_only | Ct-pooled | cells behind,0,0,True
+s10_19 | train_only | Ct-pooled | cells not settled,15,15,True
+s10_19 | train_only | edge share | quantum wide grid | C low,0.0,0.0,True
+s10_19 | train_only | picks on edge | quantum wide grid | C low,0,0,True
+s10_19 | train_only | edge share | quantum wide grid | C high,0.15333333333333332,0.1533333333333333,True
+s10_19 | train_only | picks on edge | quantum wide grid | C high,23,23,True
+s10_19 | train_only | edge share | quantum wide grid | bandwidth low,0.37333333333333335,0.3733333333333333,True
+s10_19 | train_only | picks on edge | quantum wide grid | bandwidth low,56,56,True
+s10_19 | train_only | edge share | quantum wide grid | bandwidth high,0.0,0.0,True
+s10_19 | train_only | picks on edge | quantum wide grid | bandwidth high,0,0,True
+s10_19 | train_only | edge share | rbf wide grid | C low,0.0,0.0,True
+s10_19 | train_only | picks on edge | rbf wide grid | C low,0,0,True
+s10_19 | train_only | edge share | rbf wide grid | C high,0.3,0.3,True
+s10_19 | train_only | picks on edge | rbf wide grid | C high,45,45,True
+s10_19 | train_only | edge share | rbf wide grid | bandwidth low,0.06666666666666667,0.0666666666666666,True
+s10_19 | train_only | picks on edge | rbf wide grid | bandwidth low,10,10,True
+s10_19 | train_only | edge share | rbf wide grid | bandwidth high,0.04666666666666667,0.0466666666666666,True
+s10_19 | train_only | picks on edge | rbf wide grid | bandwidth high,7,7,True
+s10_19 | transductive | W-rbf | difference,0.0013693119918593939,0.0013693119918593,True
+s10_19 | transductive | W-rbf | sign-flip p,0.376953125,0.376953125,True
+s10_19 | transductive | W-rbf | adjusted p,0.75390625,0.75390625,True
+s10_19 | transductive | W-rbf | interval low,-0.002453097657646524,-0.0024530976576465,True
+s10_19 | transductive | W-rbf | interval high,0.005306018761277666,0.0053060187612776,True
+s10_19 | transductive | W-rbf | verdict,not separated,not separated,True
+s10_19 | transductive | W-rbf | word,level,level,True
+s10_19 | transductive | DW-q | difference,-0.0007954423026467035,-0.0007954423026467,True
+s10_19 | transductive | DW-q | sign-flip p,0.455078125,0.455078125,True
+s10_19 | transductive | DW-q | adjusted p,0.75390625,0.75390625,True
+s10_19 | transductive | DW-q | interval low,-0.002923639869332439,-0.0029236398693324,True
+s10_19 | transductive | DW-q | interval high,0.0012869363073154598,0.0012869363073154,True
+s10_19 | transductive | DW-q | verdict,not separated,not separated,True
+s10_19 | transductive | DW-q | word,level,level,True
+s10_19 | transductive | DW-rbf | difference,-0.0013454930302759544,-0.0013454930302759,True
+s10_19 | transductive | DW-rbf | sign-flip p,0.21484375,0.21484375,True
+s10_19 | transductive | DW-rbf | adjusted p,0.64453125,0.64453125,True
+s10_19 | transductive | DW-rbf | interval low,-0.003653456525211252,-0.0036534565252112,True
+s10_19 | transductive | DW-rbf | interval high,0.0009552711197324438,0.0009552711197324,True
+s10_19 | transductive | DW-rbf | verdict,not separated,not separated,True
+s10_19 | transductive | DW-rbf | word,level,level,True
+s10_19 | transductive | R-rbf | difference,0.0008192612642301432,0.0008192612642301,True
+s10_19 | transductive | R-rbf | sign-flip p,0.7578125,0.7578125,True
+s10_19 | transductive | R-rbf | adjusted p,1.0,1.0,True
+s10_19 | transductive | R-rbf | interval low,-0.004148341649850854,-0.0041483416498508,True
+s10_19 | transductive | R-rbf | interval high,0.005548067938416605,0.0055480679384166,True
+s10_19 | transductive | R-rbf | verdict,not separated,not separated,True
+s10_19 | transductive | R-rbf | word,level,level,True
+s10_19 | transductive | Wq-rep | difference,2.3818961583439506e-05,2.3818961583439503e-05,True
+s10_19 | transductive | Wq-rep | sign-flip p,0.994140625,0.994140625,True
+s10_19 | transductive | Wq-rep | adjusted p,1.0,1.0,True
+s10_19 | transductive | Wq-rep | interval low,-0.004393047967465017,-0.004393047967465,True
+s10_19 | transductive | Wq-rep | interval high,0.0043767043880468155,0.0043767043880468,True
+s10_19 | transductive | Wq-rep | verdict,not separated,not separated,True
+s10_19 | transductive | Wq-rep | word,level,level,True
+s10_19 | transductive | U-rbfw | difference,-0.012371964425367232,-0.0123719644253672,True
+s10_19 | transductive | U-rbfw | sign-flip p,0.00390625,0.00390625,True
+s10_19 | transductive | U-rbfw | adjusted p,0.01953125,0.01953125,True
+s10_19 | transductive | U-rbfw | interval low,-0.020243885786285637,-0.0202438857862856,True
+s10_19 | transductive | U-rbfw | interval high,-0.0042965932021475075,-0.0042965932021475,True
+s10_19 | transductive | U-rbfw | verdict,behind,behind,True
+s10_19 | transductive | U-rbfw | word,behind,behind,True
+s10_19 | transductive | U025-rbfw | difference,0.002614191452181059,0.002614191452181,True
+s10_19 | transductive | U025-rbfw | sign-flip p,0.35546875,0.35546875,True
+s10_19 | transductive | U025-rbfw | adjusted p,1.0,1.0,True
+s10_19 | transductive | U025-rbfw | interval low,-0.003592535209251942,-0.0035925352092519,True
+s10_19 | transductive | U025-rbfw | interval high,0.008467593771137942,0.0084675937711379,True
+s10_19 | transductive | U025-rbfw | verdict,not separated,not separated,True
+s10_19 | transductive | U025-rbfw | word,level,level,True
+s10_19 | transductive | W-pool | difference,-0.02695378529341306,-0.026953785293413,True
+s10_19 | transductive | W-pool | sign-flip p,0.005859375,0.005859375,True
+s10_19 | transductive | W-pool | adjusted p,0.0234375,0.0234375,True
+s10_19 | transductive | W-pool | interval low,-0.04140252805938742,-0.0414025280593874,True
+s10_19 | transductive | W-pool | interval high,-0.013041176604463375,-0.0130411766044633,True
+s10_19 | transductive | W-pool | verdict,behind,behind,True
+s10_19 | transductive | W-pool | word,behind,behind,True
+s10_19 | transductive | B1 | difference,-0.015803872757105094,-0.015803872757105,True
+s10_19 | transductive | B1 | sign-flip p,0.00390625,0.00390625,True
+s10_19 | transductive | B1 | adjusted p,0.0234375,0.0234375,True
+s10_19 | transductive | B1 | interval low,-0.026730622771813487,-0.0267306227718134,True
+s10_19 | transductive | B1 | interval high,-0.0052874380147512395,-0.0052874380147512,True
+s10_19 | transductive | B1 | verdict,behind,behind,True
+s10_19 | transductive | B1 | word,behind,behind,True
+s10_19 | transductive | B2 | difference,-0.0093379807088011,-0.0093379807088011,True
+s10_19 | transductive | B2 | sign-flip p,0.00390625,0.00390625,True
+s10_19 | transductive | B2 | adjusted p,0.0234375,0.0234375,True
+s10_19 | transductive | B2 | interval low,-0.015664801317917323,-0.0156648013179173,True
+s10_19 | transductive | B2 | interval high,-0.003177685559514982,-0.0031776855595149,True
+s10_19 | transductive | B2 | verdict,behind,behind,True
+s10_19 | transductive | B2 | word,behind,behind,True
+s10_19 | transductive | B3 | difference,-0.013717457455643187,-0.0137174574556431,True
+s10_19 | transductive | B3 | sign-flip p,0.00390625,0.00390625,True
+s10_19 | transductive | B3 | adjusted p,0.0234375,0.0234375,True
+s10_19 | transductive | B3 | interval low,-0.02163791006158857,-0.0216379100615885,True
+s10_19 | transductive | B3 | interval high,-0.0057557369668202645,-0.0057557369668202,True
+s10_19 | transductive | B3 | verdict,behind,behind,True
+s10_19 | transductive | B3 | word,behind,behind,True
+s10_19 | transductive | B4 | difference,-0.0012671540372317675,-0.0012671540372317,True
+s10_19 | transductive | B4 | sign-flip p,0.681640625,0.681640625,True
+s10_19 | transductive | B4 | adjusted p,1.0,1.0,True
+s10_19 | transductive | B4 | interval low,-0.00829360463372814,-0.0082936046337281,True
+s10_19 | transductive | B4 | interval high,0.005601850893769554,0.0056018508937695,True
+s10_19 | transductive | B4 | verdict,not separated,not separated,True
+s10_19 | transductive | B4 | word,level,level,True
+s10_19 | transductive | B5 | difference,0.0051987380110722296,0.0051987380110722,True
+s10_19 | transductive | B5 | sign-flip p,0.041015625,0.041015625,True
+s10_19 | transductive | B5 | adjusted p,0.123046875,0.123046875,True
+s10_19 | transductive | B5 | interval low,-0.0014310963262051868,-0.0014310963262051,True
+s10_19 | transductive | B5 | interval high,0.01119754693098529,0.0111975469309852,True
+s10_19 | transductive | B5 | verdict,not separated,not separated,True
+s10_19 | transductive | B5 | word,not settled,not settled,True
+s10_19 | transductive | B6 | difference,0.0008192612642301432,0.0008192612642301,True
+s10_19 | transductive | B6 | sign-flip p,0.7578125,0.7578125,True
+s10_19 | transductive | B6 | adjusted p,1.0,1.0,True
+s10_19 | transductive | B6 | interval low,-0.004148341649850854,-0.0041483416498508,True
+s10_19 | transductive | B6 | interval high,0.005548067938416605,0.0055480679384166,True
+s10_19 | transductive | B6 | verdict,not separated,not separated,True
+s10_19 | transductive | B6 | word,level,level,True
+s10_19 | transductive | C1-pca | difference,-0.013045754302597249,-0.0130457543025972,True
+s10_19 | transductive | C1-pca | sign-flip p,0.00390625,0.00390625,True
+s10_19 | transductive | C1-pca | adjusted p,0.015625,0.015625,True
+s10_19 | transductive | C1-pca | interval low,-0.021590096924916674,-0.0215900969249166,True
+s10_19 | transductive | C1-pca | interval high,-0.004250432781866681,-0.0042504327818666,True
+s10_19 | transductive | C1-pca | verdict,behind,behind,True
+s10_19 | transductive | C1-pca | word,behind,behind,True
+s10_19 | transductive | C1-full | difference,-0.04122067820428412,-0.0412206782042841,True
+s10_19 | transductive | C1-full | sign-flip p,0.001953125,0.001953125,True
+s10_19 | transductive | C1-full | adjusted p,0.01171875,0.01171875,True
+s10_19 | transductive | C1-full | interval low,-0.057797466645728546,-0.0577974666457285,True
+s10_19 | transductive | C1-full | interval high,-0.02532065023398188,-0.0253206502339818,True
+s10_19 | transductive | C1-full | verdict,behind,behind,True
+s10_19 | transductive | C1-full | word,behind,behind,True
+s10_19 | transductive | C1-pooled | difference,-0.04069506171063969,-0.0406950617106396,True
+s10_19 | transductive | C1-pooled | sign-flip p,0.001953125,0.001953125,True
+s10_19 | transductive | C1-pooled | adjusted p,0.01171875,0.01171875,True
+s10_19 | transductive | C1-pooled | interval low,-0.05665178636497138,-0.0566517863649713,True
+s10_19 | transductive | C1-pooled | interval high,-0.025402931037513916,-0.0254029310375139,True
+s10_19 | transductive | C1-pooled | verdict,behind,behind,True
+s10_19 | transductive | C1-pooled | word,behind,behind,True
+s10_19 | transductive | Ct-pca | difference,0.0014909644172760822,0.001490964417276,True
+s10_19 | transductive | Ct-pca | sign-flip p,0.5234375,0.5234375,True
+s10_19 | transductive | Ct-pca | adjusted p,0.5234375,0.5234375,True
+s10_19 | transductive | Ct-pca | interval low,-0.0035293634042568955,-0.0035293634042568,True
+s10_19 | transductive | Ct-pca | interval high,0.006374500840455417,0.0063745008404554,True
+s10_19 | transductive | Ct-pca | verdict,not separated,not separated,True
+s10_19 | transductive | Ct-pca | word,level,level,True
+s10_19 | transductive | Ct-full | difference,-0.026683959484410796,-0.0266839594844107,True
+s10_19 | transductive | Ct-full | sign-flip p,0.005859375,0.005859375,True
+s10_19 | transductive | Ct-full | adjusted p,0.017578125,0.017578125,True
+s10_19 | transductive | Ct-full | interval low,-0.041707109923569144,-0.0417071099235691,True
+s10_19 | transductive | Ct-full | interval high,-0.012686465381740602,-0.0126864653817406,True
+s10_19 | transductive | Ct-full | verdict,behind,behind,True
+s10_19 | transductive | Ct-full | word,behind,behind,True
+s10_19 | transductive | Ct-pooled | difference,-0.026158342990766352,-0.0261583429907663,True
+s10_19 | transductive | Ct-pooled | sign-flip p,0.005859375,0.005859375,True
+s10_19 | transductive | Ct-pooled | adjusted p,0.017578125,0.017578125,True
+s10_19 | transductive | Ct-pooled | interval low,-0.040501043348872945,-0.0405010433488729,True
+s10_19 | transductive | Ct-pooled | interval high,-0.012708214849963952,-0.0127082148499639,True
+s10_19 | transductive | Ct-pooled | verdict,behind,behind,True
+s10_19 | transductive | Ct-pooled | word,behind,behind,True
+s10_19 | transductive | W-rbf | cells ahead,0,0,True
+s10_19 | transductive | W-rbf | cells level,0,0,True
+s10_19 | transductive | W-rbf | cells behind,0,0,True
+s10_19 | transductive | W-rbf | cells not settled,15,15,True
+s10_19 | transductive | DW-q | cells ahead,0,0,True
+s10_19 | transductive | DW-q | cells level,8,8,True
+s10_19 | transductive | DW-q | cells behind,0,0,True
+s10_19 | transductive | DW-q | cells not settled,7,7,True
+s10_19 | transductive | DW-rbf | cells ahead,0,0,True
+s10_19 | transductive | DW-rbf | cells level,7,7,True
+s10_19 | transductive | DW-rbf | cells behind,0,0,True
+s10_19 | transductive | DW-rbf | cells not settled,8,8,True
+s10_19 | transductive | R-rbf | cells ahead,0,0,True
+s10_19 | transductive | R-rbf | cells level,0,0,True
+s10_19 | transductive | R-rbf | cells behind,0,0,True
+s10_19 | transductive | R-rbf | cells not settled,15,15,True
+s10_19 | transductive | Wq-rep | cells ahead,0,0,True
+s10_19 | transductive | Wq-rep | cells level,0,0,True
+s10_19 | transductive | Wq-rep | cells behind,0,0,True
+s10_19 | transductive | Wq-rep | cells not settled,15,15,True
+s10_19 | transductive | U-rbfw | cells ahead,0,0,True
+s10_19 | transductive | U-rbfw | cells level,0,0,True
+s10_19 | transductive | U-rbfw | cells behind,0,0,True
+s10_19 | transductive | U-rbfw | cells not settled,15,15,True
+s10_19 | transductive | U025-rbfw | cells ahead,0,0,True
+s10_19 | transductive | U025-rbfw | cells level,0,0,True
+s10_19 | transductive | U025-rbfw | cells behind,0,0,True
+s10_19 | transductive | U025-rbfw | cells not settled,15,15,True
+s10_19 | transductive | W-pool | cells ahead,0,0,True
+s10_19 | transductive | W-pool | cells level,0,0,True
+s10_19 | transductive | W-pool | cells behind,0,0,True
+s10_19 | transductive | W-pool | cells not settled,15,15,True
+s10_19 | transductive | B1 | cells ahead,0,0,True
+s10_19 | transductive | B1 | cells level,0,0,True
+s10_19 | transductive | B1 | cells behind,0,0,True
+s10_19 | transductive | B1 | cells not settled,15,15,True
+s10_19 | transductive | B2 | cells ahead,0,0,True
+s10_19 | transductive | B2 | cells level,0,0,True
+s10_19 | transductive | B2 | cells behind,0,0,True
+s10_19 | transductive | B2 | cells not settled,15,15,True
+s10_19 | transductive | B3 | cells ahead,0,0,True
+s10_19 | transductive | B3 | cells level,0,0,True
+s10_19 | transductive | B3 | cells behind,0,0,True
+s10_19 | transductive | B3 | cells not settled,15,15,True
+s10_19 | transductive | B4 | cells ahead,0,0,True
+s10_19 | transductive | B4 | cells level,0,0,True
+s10_19 | transductive | B4 | cells behind,0,0,True
+s10_19 | transductive | B4 | cells not settled,15,15,True
+s10_19 | transductive | B5 | cells ahead,0,0,True
+s10_19 | transductive | B5 | cells level,0,0,True
+s10_19 | transductive | B5 | cells behind,0,0,True
+s10_19 | transductive | B5 | cells not settled,15,15,True
+s10_19 | transductive | B6 | cells ahead,0,0,True
+s10_19 | transductive | B6 | cells level,0,0,True
+s10_19 | transductive | B6 | cells behind,0,0,True
+s10_19 | transductive | B6 | cells not settled,15,15,True
+s10_19 | transductive | C1-pca | cells ahead,0,0,True
+s10_19 | transductive | C1-pca | cells level,0,0,True
+s10_19 | transductive | C1-pca | cells behind,0,0,True
+s10_19 | transductive | C1-pca | cells not settled,15,15,True
+s10_19 | transductive | C1-full | cells ahead,0,0,True
+s10_19 | transductive | C1-full | cells level,0,0,True
+s10_19 | transductive | C1-full | cells behind,7,7,True
+s10_19 | transductive | C1-full | cells not settled,8,8,True
+s10_19 | transductive | C1-pooled | cells ahead,0,0,True
+s10_19 | transductive | C1-pooled | cells level,0,0,True
+s10_19 | transductive | C1-pooled | cells behind,7,7,True
+s10_19 | transductive | C1-pooled | cells not settled,8,8,True
+s10_19 | transductive | Ct-pca | cells ahead,0,0,True
+s10_19 | transductive | Ct-pca | cells level,0,0,True
+s10_19 | transductive | Ct-pca | cells behind,0,0,True
+s10_19 | transductive | Ct-pca | cells not settled,15,15,True
+s10_19 | transductive | Ct-full | cells ahead,0,0,True
+s10_19 | transductive | Ct-full | cells level,0,0,True
+s10_19 | transductive | Ct-full | cells behind,0,0,True
+s10_19 | transductive | Ct-full | cells not settled,15,15,True
+s10_19 | transductive | Ct-pooled | cells ahead,0,0,True
+s10_19 | transductive | Ct-pooled | cells level,0,0,True
+s10_19 | transductive | Ct-pooled | cells behind,0,0,True
+s10_19 | transductive | Ct-pooled | cells not settled,15,15,True
+s10_19 | transductive | edge share | quantum wide grid | C low,0.0,0.0,True
+s10_19 | transductive | picks on edge | quantum wide grid | C low,0,0,True
+s10_19 | transductive | edge share | quantum wide grid | C high,0.13333333333333333,0.1333333333333333,True
+s10_19 | transductive | picks on edge | quantum wide grid | C high,20,20,True
+s10_19 | transductive | edge share | quantum wide grid | bandwidth low,0.41333333333333333,0.4133333333333333,True
+s10_19 | transductive | picks on edge | quantum wide grid | bandwidth low,62,62,True
+s10_19 | transductive | edge share | quantum wide grid | bandwidth high,0.0,0.0,True
+s10_19 | transductive | picks on edge | quantum wide grid | bandwidth high,0,0,True
+s10_19 | transductive | edge share | rbf wide grid | C low,0.0,0.0,True
+s10_19 | transductive | picks on edge | rbf wide grid | C low,0,0,True
+s10_19 | transductive | edge share | rbf wide grid | C high,0.32,0.32,True
+s10_19 | transductive | picks on edge | rbf wide grid | C high,48,48,True
+s10_19 | transductive | edge share | rbf wide grid | bandwidth low,0.06666666666666667,0.0666666666666666,True
+s10_19 | transductive | picks on edge | rbf wide grid | bandwidth low,10,10,True
+s10_19 | transductive | edge share | rbf wide grid | bandwidth high,0.04666666666666667,0.0466666666666666,True
+s10_19 | transductive | picks on edge | rbf wide grid | bandwidth high,7,7,True
+rule L | train_only | W-rbf | word,level,level,True
+rule L | train_only | W-pool | word,behind,behind,True
+rule L | transductive | W-rbf | word,level,level,True
+rule L | transductive | W-pool | word,behind,behind,True
+rule P | the twelve stored families have the same verdict under both preprocessing arms in both seed sets,unchanged,unchanged,True

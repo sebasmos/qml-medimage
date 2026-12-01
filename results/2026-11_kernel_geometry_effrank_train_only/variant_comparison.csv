@@ -1,0 +1,9 @@
+check,value_to,value_t,diff_to_minus_t,verdict_to,verdict_t,same_or_changed
+T1C-Geo-g:screen_max_g_rbf_to_q,1.4976449695194247,1.4983216400016173,-0.000676670482192554,no separation,no separation,SAME
+T1C-Geo-g:literal_bound_1.50,1.4976449695194247,1.4983216400016173,-0.000676670482192554,<= 1.50,<= 1.50,SAME
+huang_complexity_ratio_rbf,0.9527572779940356,0.950711431395844,0.002045846598191625,no quantum advantage signal,no quantum advantage signal,SAME
+learning_curve_leads_both:medsiglip_q4,,,,never,never,SAME
+learning_curve_leads_both:medsiglip_q6,,,,never,never,SAME
+learning_curve_leads_both:medsiglip_q11,,,,never,never,SAME
+learning_curve_leads_both:medsiglip_q16,,,,never,never,SAME
+effrank_v2_monotonic_and_crosses_rbf_q16,255.72550571123907,249.56269579555573,6.16280991568334,holds,holds,SAME

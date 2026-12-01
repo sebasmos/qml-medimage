@@ -1,0 +1,68 @@
+{
+ "pool_rows": 42837,
+ "pool_patients": 42837,
+ "training_pool_rows": 36837,
+ "training_pool_patients": 36837,
+ "test_rows": 6000,
+ "test_patients": 6000,
+ "patients_in_both_training_pool_and_test": 0,
+ "stored_patients_medsiglip-448": 27178,
+ "stored_patients_rad-dino": 27176,
+ "stored_patients_union_of_both_encoders": 27178,
+ "stored_subset_sizes": {
+  "medsiglip-448": {
+   "training_rows_min": 1895,
+   "training_rows_max": 1897,
+   "test_rows_min": 237,
+   "test_rows_max": 238
+  },
+  "rad-dino": {
+   "training_rows_min": 1895,
+   "training_rows_max": 1897,
+   "test_rows_min": 237,
+   "test_rows_max": 238
+  }
+ },
+ "pool_embedding_equals_seed_file": {
+  "medsiglip-448": {
+   "rows_of_seed_0": 2371,
+   "of_them_in_the_pool": 2370,
+   "embedding_dimension": 1152,
+   "largest_abs_difference_pool_minus_seed_file": 0.0
+  },
+  "rad-dino": {
+   "rows_of_seed_0": 2370,
+   "of_them_in_the_pool": 2370,
+   "embedding_dimension": 768,
+   "largest_abs_difference_pool_minus_seed_file": 1.6689300537109375e-06
+  }
+ },
+ "training_pool_rows_in_a_stored_subset": 23400,
+ "training_pool_patients_outside_all_stored_subsets": 13437,
+ "training_pool_rows_outside_all_stored_subsets": 13437,
+ "test_patients_in_a_stored_subset": 3776,
+ "test_patients_outside_all_stored_subsets": 2224,
+ "test_rows_outside_all_stored_subsets": 2224,
+ "insurance_label_share_of_class_1_outside_training": 0.34189179132246783,
+ "insurance_label_share_of_class_1_outside_test": 0.3318345323741007,
+ "audit_figures": {
+  "training": 13437,
+  "test": 2224,
+  "draws": 7
+ },
+ "draw_training_rows": 1896,
+ "draw_test_rows": 237,
+ "disjoint_training_draws_that_fit": 7,
+ "disjoint_test_draws_that_fit": 9,
+ "disjoint_draws_that_fit_if_the_partition_of_the_pool_is_ignored": 7,
+ "draws_used": 7,
+ "training_rows_left_over": 165,
+ "test_rows_left_over": 565,
+ "checks": {
+  "patients_in_the_draws": 14931,
+  "distinct_patients_in_the_draws": 14931,
+  "patients_of_the_draws_in_a_stored_subset": 0,
+  "largest_number_of_patients_shared_by_two_draws": 0,
+  "patients_shared_by_training_and_test_rows_of_a_draw": 0
+ }
+}

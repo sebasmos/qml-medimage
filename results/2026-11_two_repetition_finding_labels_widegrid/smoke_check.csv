@@ -1,0 +1,4 @@
+label,unit,host,host_stored,quantum_points_shared,quantum_points_with_a_stopped_fit,quantum_points_differing_cv_f1,max_abs_diff_cv_f1,quantum_points_differing_test_f1,max_abs_diff_test_f1,max_abs_diff_test_auc,rbf_pick_equal,rbf_abs_diff_cv_f1,rbf_abs_diff_test_f1,fold_signature_equal,pca_candidates_compared,pca_candidates_differing_test_f1,pca_max_abs_diff_test_f1,pca_max_abs_diff_cv_f1
+No Finding,medsiglip-v2_q11_s2,node2630,node2804,30,0,1,0.000431446168033478,0,0.0,7.227000072285161e-05,True,0.0,0.0,True,4,0,0.0,0.00045632204432266565
+No Finding,medsiglip-v2_q6_s2,node2630,node2804,30,0,0,0.0,0,0.0,0.0002890800028907403,True,0.0,0.0,True,4,0,0.0,0.0
+Support Devices,rad-dino_q16_s4,node2630,node2516,30,0,3,0.0005865102639296405,0,0.0,0.00011381743683136492,True,0.0,0.0,True,4,3,0.020401589176419987,0.00394157525395733

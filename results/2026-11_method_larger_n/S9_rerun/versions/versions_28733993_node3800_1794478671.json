@@ -1,0 +1,46 @@
+{
+ "python": "3.11.14",
+ "numpy": "2.2.6",
+ "scipy": "1.14.1",
+ "sklearn": "1.6.1",
+ "libsvm": "bundled with scikit-learn 1.6.1",
+ "joblib": "1.4.2",
+ "pandas": "3.0.1",
+ "torch": "2.6.0+cu124",
+ "triton": "3.2.0",
+ "torch_cuda": "12.4",
+ "gpu": "NVIDIA RTX A6000",
+ "host": "node3800",
+ "job": "28733993",
+ "env": "/home/sebasmos/orcd/pool/envs/qml-embed",
+ "threads": {
+  "OMP_NUM_THREADS": "4",
+  "OPENBLAS_NUM_THREADS": "4",
+  "MKL_NUM_THREADS": "4",
+  "S9_THREADS": "6"
+ },
+ "time": "2026-11-12 05:17:51 EST",
+ "cupy": "13.6.0 (installed, not used by S9)",
+ "blas": [
+  {
+   "api": "openblas",
+   "version": "0.3.29",
+   "threads": 4
+  },
+  {
+   "api": "openmp",
+   "version": null,
+   "threads": 4
+  },
+  {
+   "api": "openblas",
+   "version": "0.3.27.dev",
+   "threads": 4
+  },
+  {
+   "api": "openmp",
+   "version": null,
+   "threads": 4
+  }
+ ]
+}

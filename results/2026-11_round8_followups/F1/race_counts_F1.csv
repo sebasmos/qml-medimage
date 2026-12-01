@@ -1,0 +1,9 @@
+race,test_rows,test_patients,retained
+MISSING,200,200,False
+asian,218,218,True
+black,973,973,True
+hispanic,379,379,True
+other,277,277,True
+white,3953,3953,True
+TOTAL,6000,6000,True
+RETAINED,5800,5800,True

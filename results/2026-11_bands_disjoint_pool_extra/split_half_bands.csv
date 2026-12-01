@@ -1,0 +1,49 @@
+encoder_set,prep,metric,band,families,R1_all,R2_all,replicates,verdicts_half_a,verdicts_half_b
+2enc,train_only,auc,BandA,A,True,False,False,ahead,not separated
+2enc,train_only,auc,BandB,B1 B2 B3,True,True,True,not separated | not separated | not separated,not separated | not separated | not separated
+2enc,train_only,auc,BandB_all6,B1 B2 B3 B4 B5 B6,True,True,True,not separated | not separated | not separated | not separated | not separated | not separated,not separated | not separated | not separated | not separated | not separated | not separated
+2enc,train_only,auc,BandC,C-pooled,False,True,False,behind,behind
+2enc,train_only,auc,TunedQ_head,D-b1 T-rbf T-pool,True,False,False,not separated | ahead | behind,not separated | not separated | behind
+2enc,train_only,auc,Wide_head,W-rbf DW-q DW-rbf,True,True,True,not separated | not separated | not separated,not separated | not separated | not separated
+2enc,train_only,f1,BandA,A,True,True,True,ahead,ahead
+2enc,train_only,f1,BandB,B1 B2 B3,True,True,True,not separated | not separated | not separated,not separated | not separated | not separated
+2enc,train_only,f1,BandB_all6,B1 B2 B3 B4 B5 B6,True,True,True,not separated | not separated | not separated | not separated | not separated | not separated,not separated | not separated | not separated | not separated | not separated | not separated
+2enc,train_only,f1,BandC,C-pooled,False,False,False,not separated,behind
+2enc,train_only,f1,TunedQ_head,D-b1 T-rbf T-pool,True,True,True,not separated | not separated | behind,not separated | not separated | behind
+2enc,train_only,f1,Wide_head,W-rbf DW-q DW-rbf,True,False,False,ahead | not separated | not separated,not separated | not separated | not separated
+2enc,transductive,auc,BandA,A,True,False,False,ahead,not separated
+2enc,transductive,auc,BandB,B1 B2 B3,True,True,True,not separated | not separated | not separated,not separated | not separated | not separated
+2enc,transductive,auc,BandB_all6,B1 B2 B3 B4 B5 B6,True,True,True,not separated | not separated | not separated | not separated | not separated | not separated,not separated | not separated | not separated | not separated | not separated | not separated
+2enc,transductive,auc,BandC,C-pooled,False,True,False,behind,behind
+2enc,transductive,auc,TunedQ_head,D-b1 T-rbf T-pool,True,False,False,not separated | ahead | behind,not separated | not separated | behind
+2enc,transductive,auc,Wide_head,W-rbf DW-q DW-rbf,True,False,False,not separated | not separated | not separated,ahead | not separated | not separated
+2enc,transductive,f1,BandA,A,True,True,True,ahead,ahead
+2enc,transductive,f1,BandB,B1 B2 B3,True,True,True,not separated | not separated | not separated,not separated | not separated | not separated
+2enc,transductive,f1,BandB_all6,B1 B2 B3 B4 B5 B6,True,True,True,not separated | not separated | not separated | not separated | not separated | not separated,not separated | not separated | not separated | not separated | not separated | not separated
+2enc,transductive,f1,BandC,C-pooled,False,False,False,not separated,behind
+2enc,transductive,f1,TunedQ_head,D-b1 T-rbf T-pool,True,True,True,not separated | not separated | behind,not separated | not separated | behind
+2enc,transductive,f1,Wide_head,W-rbf DW-q DW-rbf,True,True,True,not separated | not separated | not separated,not separated | not separated | not separated
+3enc,train_only,auc,BandA,A,True,False,False,ahead,not separated
+3enc,train_only,auc,BandB,B1 B2 B3,True,True,True,not separated | not separated | not separated,not separated | not separated | not separated
+3enc,train_only,auc,BandB_all6,B1 B2 B3 B4 B5 B6,True,True,True,not separated | not separated | not separated | not separated | not separated | not separated,not separated | not separated | not separated | not separated | not separated | not separated
+3enc,train_only,auc,BandC,C-pooled,True,True,True,behind,behind
+3enc,train_only,auc,TunedQ_head,D-b1 T-rbf T-pool,True,True,True,not separated | not separated | behind,not separated | not separated | behind
+3enc,train_only,auc,Wide_head,W-rbf DW-q DW-rbf,True,True,True,not separated | not separated | not separated,not separated | not separated | not separated
+3enc,train_only,f1,BandA,A,True,True,True,ahead,ahead
+3enc,train_only,f1,BandB,B1 B2 B3,True,True,True,not separated | not separated | not separated,not separated | not separated | not separated
+3enc,train_only,f1,BandB_all6,B1 B2 B3 B4 B5 B6,True,True,True,not separated | not separated | not separated | not separated | not separated | not separated,not separated | not separated | not separated | not separated | not separated | not separated
+3enc,train_only,f1,BandC,C-pooled,True,True,True,behind,behind
+3enc,train_only,f1,TunedQ_head,D-b1 T-rbf T-pool,True,False,False,ahead | not separated | behind,not separated | not separated | behind
+3enc,train_only,f1,Wide_head,W-rbf DW-q DW-rbf,True,False,False,ahead | not separated | not separated,not separated | not separated | not separated
+3enc,transductive,auc,BandA,A,True,True,True,ahead,ahead
+3enc,transductive,auc,BandB,B1 B2 B3,True,True,True,not separated | not separated | not separated,not separated | not separated | not separated
+3enc,transductive,auc,BandB_all6,B1 B2 B3 B4 B5 B6,True,True,True,not separated | not separated | not separated | not separated | not separated | not separated,not separated | not separated | not separated | not separated | not separated | not separated
+3enc,transductive,auc,BandC,C-pooled,True,True,True,behind,behind
+3enc,transductive,auc,TunedQ_head,D-b1 T-rbf T-pool,True,True,True,not separated | not separated | behind,not separated | not separated | behind
+3enc,transductive,auc,Wide_head,W-rbf DW-q DW-rbf,True,True,True,not separated | not separated | not separated,not separated | not separated | not separated
+3enc,transductive,f1,BandA,A,True,True,True,ahead,ahead
+3enc,transductive,f1,BandB,B1 B2 B3,True,True,True,not separated | not separated | not separated,not separated | not separated | not separated
+3enc,transductive,f1,BandB_all6,B1 B2 B3 B4 B5 B6,True,True,True,not separated | not separated | not separated | not separated | not separated | not separated,not separated | not separated | not separated | not separated | not separated | not separated
+3enc,transductive,f1,BandC,C-pooled,True,False,False,not separated,behind
+3enc,transductive,f1,TunedQ_head,D-b1 T-rbf T-pool,True,False,False,ahead | not separated | behind,not separated | not separated | behind
+3enc,transductive,f1,Wide_head,W-rbf DW-q DW-rbf,True,True,True,not separated | not separated | not separated,not separated | not separated | not separated

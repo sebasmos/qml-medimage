@@ -1,0 +1,10 @@
+c086ed58ce2f90f6aab3a667d257852a  delta_vs_v1.csv
+7f3a9a60d17ee33191d65426cd032f5f  effrank_11.csv
+18cb00dde5ef4a9fc0db3bdf01833484  effrank_16.csv
+df067e92c9731d9fe2bd798330c2af8a  effrank_4.csv
+5d10d711946723891cf3e0d029740f22  effrank_6.csv
+5032e53c8e6ec4084783da1a4a2e3f7b  effrank_8.csv
+c17a19a337c44bfe3852df0cadfff7a9  effrank_all.csv
+26143a537c1fa5ae684c914511baef00  effrank_summary.csv
+f96d474bf3c8dd208df9009d471b4881  run.py
+e3b5a5d8fb886c41ee4938ff3a026ac7  run_effrank.sbatch

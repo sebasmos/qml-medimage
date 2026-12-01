@@ -1,0 +1,13 @@
+seeds_set,label,model,seeds,model_rows,max_fold_signatures_per_seed,max_cpu_types_per_seed,max_hosts_per_seed,max_repeated_patient_rows,cpu_types_overall
+disc,Atelectasis,medsiglip-v2,10,350,1,1,1,0,11
+disc,Atelectasis,rad-dino,10,350,1,1,1,0,11
+disc,Cardiomegaly,medsiglip-v2,10,350,1,1,1,0,11
+disc,Cardiomegaly,rad-dino,10,350,1,1,1,0,11
+disc,Lung Opacity,medsiglip-v2,10,350,1,1,1,0,11
+disc,Lung Opacity,rad-dino,10,350,1,2,2,0,11
+disc,No Finding,medsiglip-v2,10,350,1,1,1,0,11
+disc,No Finding,rad-dino,10,350,1,1,1,0,11
+disc,Pleural Effusion,medsiglip-v2,10,350,1,1,1,0,11
+disc,Pleural Effusion,rad-dino,10,350,1,2,2,0,11
+disc,Support Devices,medsiglip-v2,10,350,1,1,1,0,11
+disc,Support Devices,rad-dino,10,350,1,1,1,0,11

@@ -1,0 +1,423 @@
+experiment,source_file,protocol,quantum_arm,comparator,metric,comparator_class,n_cells,family_size_with_p,nominally_ahead,ahead_raw_p_lt_0_05,ahead_after_holm,behind_after_holm,interval_above_0,interval_below_0,max_delta,min_delta,smallest_holm_p
+"MIMIC insurance, bands A and B",2026-11_rerun_v2/comparison.csv,,qsvm_unbal,svm_linear_unbal,F1,"untuned, unweighted",33,33,29,21,0,0,0,0,0.3293553128729972,0.0,0.064453125
+"MIMIC insurance, bands A and B",2026-11_rerun_v2/comparison.csv,,qsvm_unbal,svm_linear_bal,F1,untuned,33,33,0,0,0,0,0,0,-0.1504622236962708,-0.5068706450212632,0.064453125
+"MIMIC insurance, bands A and B",2026-11_rerun_v2/comparison.csv,,qsvm_unbal,svm_rbf_unbal,F1,"untuned, unweighted",33,33,10,1,0,0,0,0,0.0273944970095396,-0.2883811805347904,0.064453125
+"MIMIC insurance, bands A and B",2026-11_rerun_v2/comparison.csv,,qsvm_unbal,svm_rbf_bal,F1,untuned,33,33,0,0,0,0,0,0,-0.1426404286464232,-0.5003713320559852,0.064453125
+"MIMIC insurance, bands A and B",2026-11_rerun_v2/comparison.csv,,qsvm_unbal,svm_rbf_cv,F1,tuned or matched classical,33,33,0,0,0,0,0,0,-0.1512281403909973,-0.5036501640443208,0.064453125
+"MIMIC insurance, bands A and B",2026-11_rerun_v2/comparison.csv,,qsvm_unbal,logreg_bal,F1,untuned,33,33,0,0,0,0,0,0,-0.1481712443049982,-0.5025853388167991,0.064453125
+"MIMIC insurance, bands A and B",2026-11_rerun_v2/comparison.csv,,qsvm_bal,svm_linear_unbal,F1,"untuned, unweighted",33,33,33,33,0,0,0,0,0.5444525437141742,0.1622998952601399,0.064453125
+"MIMIC insurance, bands A and B",2026-11_rerun_v2/comparison.csv,,qsvm_bal,svm_linear_bal,F1,untuned,33,33,10,0,0,0,0,0,0.0226962681740201,-0.022969056716295,0.2578125
+"MIMIC insurance, bands A and B",2026-11_rerun_v2/comparison.csv,,qsvm_bal,svm_rbf_unbal,F1,"untuned, unweighted",33,33,33,33,0,0,0,0,0.4472820818568165,0.1501660846503185,0.064453125
+"MIMIC insurance, bands A and B",2026-11_rerun_v2/comparison.csv,,qsvm_bal,svm_rbf_bal,F1,untuned,33,33,18,1,0,0,0,0,0.010068534290834,-0.0112853129304395,1.0
+"MIMIC insurance, bands A and B",2026-11_rerun_v2/comparison.csv,,qsvm_bal,svm_rbf_cv,F1,tuned or matched classical,33,33,9,1,0,0,0,0,0.0176401205004735,-0.0226481732631596,0.322265625
+"MIMIC insurance, bands A and B",2026-11_rerun_v2/comparison.csv,,qsvm_bal,logreg_bal,F1,untuned,33,33,11,0,0,0,0,0,0.0165875678968762,-0.0282316504130161,0.580078125
+"MIMIC insurance, bands A and B",2026-11_rerun_v2/comparison.csv,,qsvm_bal_b0.25,svm_linear_unbal,F1,"untuned, unweighted",33,33,33,33,0,0,0,0,0.5447216064962458,0.179161079567382,0.064453125
+"MIMIC insurance, bands A and B",2026-11_rerun_v2/comparison.csv,,qsvm_bal_b0.25,svm_linear_bal,F1,untuned,33,33,17,1,0,0,0,0,0.0092360078433903,-0.0094031943608934,1.0
+"MIMIC insurance, bands A and B",2026-11_rerun_v2/comparison.csv,,qsvm_bal_b0.25,svm_rbf_unbal,F1,"untuned, unweighted",33,33,33,33,0,0,0,0,0.459064504905882,0.1560614270425896,0.064453125
+"MIMIC insurance, bands A and B",2026-11_rerun_v2/comparison.csv,,qsvm_bal_b0.25,svm_rbf_bal,F1,untuned,33,33,21,3,0,0,0,0,0.0219599061878729,-0.0186052756538264,0.322265625
+"MIMIC insurance, bands A and B",2026-11_rerun_v2/comparison.csv,,qsvm_bal_b0.25,svm_rbf_cv,F1,tuned or matched classical,33,33,9,0,0,0,0,0,0.0088067614623969,-0.0168247310879931,0.7734375
+"MIMIC insurance, bands A and B",2026-11_rerun_v2/comparison.csv,,qsvm_bal_b0.25,logreg_bal,F1,untuned,33,33,15,0,0,0,0,0,0.0103084906016111,-0.0161138398831233,0.2578125
+"MIMIC insurance, bands A and B",2026-11_rerun_v2/comparison.csv,,qsvm_paper_unbal,svm_linear_unbal,F1,"untuned, unweighted",11,11,11,11,11,0,0,0,0.4356366397846544,0.1079596550149644,0.021484375
+"MIMIC insurance, bands A and B",2026-11_rerun_v2/comparison.csv,,qsvm_paper_unbal,svm_linear_bal,F1,untuned,11,11,0,0,0,11,0,0,-0.0464965456072718,-0.1977811959643357,0.021484375
+"MIMIC insurance, bands A and B",2026-11_rerun_v2/comparison.csv,,qsvm_paper_unbal,svm_rbf_unbal,F1,"untuned, unweighted",11,11,11,10,10,0,0,0,0.1483147403323876,0.0181693362624538,0.021484375
+"MIMIC insurance, bands A and B",2026-11_rerun_v2/comparison.csv,,qsvm_paper_unbal,svm_rbf_bal,F1,untuned,11,11,0,0,0,10,0,0,-0.03930956158885,-0.1847850829114908,0.021484375
+"MIMIC insurance, bands A and B",2026-11_rerun_v2/comparison.csv,,qsvm_paper_unbal,svm_rbf_cv,F1,tuned or matched classical,11,11,0,0,0,11,0,0,-0.0472624623019983,-0.1970996472470765,0.021484375
+"MIMIC insurance, bands A and B",2026-11_rerun_v2/comparison.csv,,qsvm_paper_unbal,logreg_bal,F1,untuned,11,11,0,0,0,11,0,0,-0.042392132323394,-0.1960348220195548,0.021484375
+"MIMIC insurance, bands A and B",2026-11_rerun_v2/comparison.csv,,qsvm_paper_bal,svm_linear_unbal,F1,"untuned, unweighted",11,11,11,11,11,0,0,0,0.5141475164048304,0.1485933496775353,0.021484375
+"MIMIC insurance, bands A and B",2026-11_rerun_v2/comparison.csv,,qsvm_paper_bal,svm_linear_bal,F1,untuned,11,11,0,0,0,0,0,0,-0.002607823156226,-0.0289366209251127,0.0859375
+"MIMIC insurance, bands A and B",2026-11_rerun_v2/comparison.csv,,qsvm_paper_bal,svm_rbf_unbal,F1,"untuned, unweighted",11,11,11,11,11,0,0,0,0.220122458616682,0.1364048979722736,0.021484375
+"MIMIC insurance, bands A and B",2026-11_rerun_v2/comparison.csv,,qsvm_paper_bal,svm_rbf_bal,F1,untuned,11,11,4,0,0,0,0,0,0.0087564649248903,-0.0306628386695044,0.236328125
+"MIMIC insurance, bands A and B",2026-11_rerun_v2/comparison.csv,,qsvm_paper_bal,svm_rbf_cv,F1,tuned or matched classical,11,11,2,0,0,0,0,0,0.0023932103014498,-0.0364812601583092,0.0859375
+"MIMIC insurance, bands A and B",2026-11_rerun_v2/comparison.csv,,qsvm_paper_bal,logreg_bal,F1,untuned,11,11,0,0,0,0,0,0,-0.0011578415901047,-0.0325353771635609,0.21484375
+"MIMIC insurance, band C",2026-11_method_best_classical/comparison.csv,pca/cv,qsvm_bal,"best classical (pca set, CV selection)",F1,best tuned classical set,6,6,3,2,0,0,0,0,0.0105786487456661,-0.0161130195443132,0.2109375
+"MIMIC insurance, band C",2026-11_method_best_classical/comparison.csv,pca/cv,qsvm_bal_b0.25,"best classical (pca set, CV selection)",F1,best tuned classical set,6,6,4,0,0,0,0,0,0.0115886112317742,-0.009982917773798,0.2578125
+"MIMIC insurance, band C",2026-11_method_best_classical/comparison.csv,pca/oracle,qsvm_bal,"best classical (pca set, oracle selection)",F1,best tuned classical set,6,6,0,0,0,2,0,0,-0.0052216896995967,-0.0258845487704413,0.0234375
+"MIMIC insurance, band C",2026-11_method_best_classical/comparison.csv,pca/oracle,qsvm_bal_b0.25,"best classical (pca set, oracle selection)",F1,best tuned classical set,6,6,0,0,0,3,0,0,-0.0090233644631992,-0.0245079027158139,0.01171875
+"MIMIC insurance, band C",2026-11_method_best_classical/comparison.csv,full/cv,qsvm_bal,"best classical (full set, CV selection)",F1,best tuned classical set,6,6,0,0,0,3,0,0,-0.0080250778427978,-0.0777086725860893,0.01171875
+"MIMIC insurance, band C",2026-11_method_best_classical/comparison.csv,full/cv,qsvm_bal_b0.25,"best classical (full set, CV selection)",F1,best tuned classical set,6,6,0,0,0,3,0,0,-0.0137786892555356,-0.075839832727504,0.01171875
+"MIMIC insurance, band C",2026-11_method_best_classical/comparison.csv,full/oracle,qsvm_bal,"best classical (full set, oracle selection)",F1,best tuned classical set,6,6,0,0,0,5,0,0,-0.0118129112946173,-0.0850911764021191,0.01171875
+"MIMIC insurance, band C",2026-11_method_best_classical/comparison.csv,full/oracle,qsvm_bal_b0.25,"best classical (full set, oracle selection)",F1,best tuned classical set,6,6,0,0,0,5,0,0,-0.0175665227073551,-0.0832223365435338,0.01171875
+"MIMIC insurance, band C",2026-11_method_best_classical/comparison.csv,pooled/cv,qsvm_bal,"best classical (pooled set, CV selection)",F1,best tuned classical set,6,6,0,0,0,3,0,0,-0.0080250778427978,-0.0777086725860893,0.01171875
+"MIMIC insurance, band C",2026-11_method_best_classical/comparison.csv,pooled/cv,qsvm_bal_b0.25,"best classical (pooled set, CV selection)",F1,best tuned classical set,6,6,0,0,0,3,0,0,-0.0060177579840808,-0.075839832727504,0.01171875
+"MIMIC insurance, band C",2026-11_method_best_classical/comparison.csv,pooled/oracle,qsvm_bal,"best classical (pooled set, oracle selection)",F1,best tuned classical set,6,6,0,0,0,5,0,0,-0.018539375586178,-0.0850911764021191,0.01171875
+"MIMIC insurance, band C",2026-11_method_best_classical/comparison.csv,pooled/oracle,qsvm_bal_b0.25,"best classical (pooled set, oracle selection)",F1,best tuned classical set,6,6,0,0,0,6,0,0,-0.0242929869989158,-0.0832223365435338,0.01171875
+"Encoder screen, insurance",2026-11_extract/summary.csv,,qsvm,lin,F1,untuned,71,71,16,2,0,0,0,0,0.0324917662887449,-0.025163714805005,0.138671875
+"Encoder screen, insurance",2026-11_extract/summary.csv,,qsvm,rbf,F1,untuned,71,71,41,3,0,0,0,0,0.0195878547076337,-0.0116563689567783,0.27734375
+"MIMIC, CheXpert finding labels",2026-11_method_chexpert_labels/comparison.csv,,qsvm_bal,svm_linear_bal,F1,untuned,54,54,28,5,0,0,0,0,0.0404818663787786,-0.0278474122879074,0.2109375
+"MIMIC, CheXpert finding labels",2026-11_method_chexpert_labels/comparison.csv,,qsvm_bal,svm_rbf_bal,F1,untuned,54,54,17,0,0,0,0,0,0.0074606387550843,-0.0141113833387602,0.31640625
+"MIMIC, CheXpert finding labels",2026-11_method_chexpert_labels/comparison.csv,,qsvm_bal,svm_rbf_cv,F1,tuned or matched classical,54,54,13,0,0,0,0,0,0.012800031302099,-0.0299079494187566,0.31640625
+"MIMIC, CheXpert finding labels",2026-11_method_chexpert_labels/comparison.csv,,qsvm_bal_b0.25,svm_linear_bal,F1,untuned,54,54,23,0,0,0,0,0,0.0100194321331081,-0.0109475778553574,0.10546875
+"MIMIC, CheXpert finding labels",2026-11_method_chexpert_labels/comparison.csv,,qsvm_bal_b0.25,svm_rbf_bal,F1,untuned,54,54,23,1,0,0,0,0,0.0270061989109791,-0.0391019395321655,0.10546875
+"MIMIC, CheXpert finding labels",2026-11_method_chexpert_labels/comparison.csv,,qsvm_bal_b0.25,svm_rbf_cv,F1,tuned or matched classical,54,54,21,0,0,0,0,0,0.0151106901900967,-0.0363372495058431,0.10546875
+"MIMIC, comorbidity labels",2026-11_method_comorbidity_labels/comparison.csv,,qsvm_bal,svm_linear_bal,F1,untuned,27,27,14,2,0,0,0,0,0.0241339021474633,-0.0180842488197426,0.263671875
+"MIMIC, comorbidity labels",2026-11_method_comorbidity_labels/comparison.csv,,qsvm_bal,svm_rbf_bal,F1,untuned,27,27,13,0,0,0,0,0,0.0073212334925077,-0.0125719485525385,0.421875
+"MIMIC, comorbidity labels",2026-11_method_comorbidity_labels/comparison.csv,,qsvm_bal,svm_rbf_cv,F1,tuned or matched classical,27,27,10,1,0,0,0,0,0.0130611235041971,-0.0214045141101583,0.73828125
+"MIMIC, comorbidity labels",2026-11_method_comorbidity_labels/comparison.csv,,qsvm_bal_b0.25,svm_linear_bal,F1,untuned,27,27,14,1,0,0,0,0,0.0092052448792429,-0.0121788309179044,1.0
+"MIMIC, comorbidity labels",2026-11_method_comorbidity_labels/comparison.csv,,qsvm_bal_b0.25,svm_rbf_bal,F1,untuned,27,27,12,1,0,0,0,0,0.0167675421776968,-0.0337341123163486,0.10546875
+"MIMIC, comorbidity labels",2026-11_method_comorbidity_labels/comparison.csv,,qsvm_bal_b0.25,svm_rbf_cv,F1,tuned or matched classical,27,27,10,0,0,0,0,0,0.0082756897537373,-0.0349773948616743,0.2109375
+"MIMIC, demographic labels (v1 folder)",2026-11_tier3_labels/labels_comparison.csv,,qsvm_bal,linear_bal,F1,untuned,30,30,20,0,0,0,0,0,0.0586459820395132,-0.0291459108622858,1.0
+"MIMIC, demographic labels (v1 folder)",2026-11_tier3_labels/labels_comparison.csv,,qsvm_bal,rbf_bal,F1,untuned,30,30,10,0,0,0,0,0,0.0130548863774,-0.0245268733724464,1.0
+"MIMIC insurance, tuned quantum (v1 folder)",2026-11_tier3_labels/tier3_comparison.csv,,qsvm_tuned,rbf_tuned,F1,tuned or matched classical,15,15,5,1,0,0,0,0,0.0082331224450486,-0.0107054616622037,0.41015625
+"MIMIC insurance, tuned quantum (v1 folder)",2026-11_tier3_labels/tier3_comparison.csv,,qsvm_tuned,linear_tuned,F1,tuned or matched classical,15,15,8,0,0,0,0,0,0.0125308579843709,-0.0137535920857929,0.556640625
+"MIMIC insurance, tuned quantum (v1 folder)",2026-11_tier3_labels/tier3_comparison.csv,,qsvm_tuned,logreg_tuned,F1,tuned or matched classical,15,15,7,0,0,0,0,0,0.0112165997581939,-0.0134834485636886,0.146484375
+CheXpert insurance,2026-11_method_chexpert_insurance/comparison.csv,band A,qsvm_unbal,svm_linear_unbal,test_f1,"untuned, unweighted",17,17,6,2,0,0,0,0,0.0507638875847996,-0.0603670791819345,0.1328125
+CheXpert insurance,2026-11_method_chexpert_insurance/comparison.csv,band A,qsvm_unbal,svm_rbf_unbal,test_f1,"untuned, unweighted",17,17,13,4,0,0,0,0,0.037210840559992,-0.0180334607527712,0.3984375
+CheXpert insurance,2026-11_method_chexpert_insurance/comparison.csv,band B,qsvm_bal,svm_linear_bal,test_f1,untuned,17,17,7,0,0,1,0,0,0.0419428046375821,-0.0804668976983636,0.033203125
+CheXpert insurance,2026-11_method_chexpert_insurance/comparison.csv,band B,qsvm_bal,svm_rbf_bal,test_f1,untuned,17,17,11,0,0,0,0,0,0.0244674513695137,-0.0258662941360082,0.962890625
+CheXpert insurance,2026-11_method_chexpert_insurance/comparison.csv,band B,qsvm_bal,svm_rbf_cv,test_f1,tuned or matched classical,17,17,12,0,0,0,0,0,0.0423869269416217,-0.0300785293383285,1.0
+CheXpert insurance,2026-11_method_chexpert_insurance/comparison.csv,band B,qsvm_bal,logreg_bal,test_f1,untuned,17,17,5,0,0,0,0,0,0.0394746915726942,-0.0623315026550025,0.232421875
+CheXpert insurance,2026-11_method_chexpert_insurance/comparison.csv,band B,qsvm_bal_b0.25,svm_linear_bal,test_f1,untuned,17,17,10,1,0,0,0,0,0.025251374551605,-0.0234904265498798,0.19921875
+CheXpert insurance,2026-11_method_chexpert_insurance/comparison.csv,band B,qsvm_bal_b0.25,svm_rbf_bal,test_f1,untuned,17,17,12,2,0,0,0,0,0.0884352551578455,-0.0444564640924959,0.099609375
+CheXpert insurance,2026-11_method_chexpert_insurance/comparison.csv,band B,qsvm_bal_b0.25,svm_rbf_cv,test_f1,tuned or matched classical,17,17,13,0,0,0,0,0,0.0657878380130014,-0.0385488130864423,1.0
+CheXpert insurance,2026-11_method_chexpert_insurance/comparison.csv,band B,qsvm_bal_b0.25,logreg_bal,test_f1,untuned,17,17,5,3,0,0,0,0,0.0415471502670865,-0.0354292525106942,0.232421875
+CheXpert insurance,2026-11_method_chexpert_insurance/comparison.csv,band A,qsvm_unbal,svm_linear_unbal,test_auc,"untuned, unweighted",17,17,6,0,0,0,0,0,0.0383751087780809,-0.0443215535911733,0.06640625
+CheXpert insurance,2026-11_method_chexpert_insurance/comparison.csv,band A,qsvm_unbal,svm_rbf_unbal,test_auc,"untuned, unweighted",17,17,6,1,0,0,0,0,0.0177701464083186,-0.0087673068179367,0.166015625
+CheXpert insurance,2026-11_method_chexpert_insurance/comparison.csv,band B,qsvm_bal,svm_linear_bal,test_auc,untuned,17,17,7,0,0,1,0,0,0.0379338785256373,-0.0452998257796393,0.033203125
+CheXpert insurance,2026-11_method_chexpert_insurance/comparison.csv,band B,qsvm_bal,svm_rbf_bal,test_auc,untuned,17,17,5,1,0,0,0,0,0.0167572472839924,-0.0105474152283217,0.53125
+CheXpert insurance,2026-11_method_chexpert_insurance/comparison.csv,band B,qsvm_bal,svm_rbf_cv,test_auc,tuned or matched classical,17,17,5,1,0,0,0,0,0.0218638297484517,-0.0363699512151226,0.6640625
+CheXpert insurance,2026-11_method_chexpert_insurance/comparison.csv,band B,qsvm_bal,logreg_bal,test_auc,untuned,17,17,6,1,0,0,0,0,0.0395020949055549,-0.0384855139915024,0.099609375
+CheXpert insurance,2026-11_method_chexpert_insurance/comparison.csv,band B,qsvm_bal_b0.25,svm_linear_bal,test_auc,untuned,17,17,9,0,0,0,0,0,0.0132185530921923,-0.0090658253838733,1.0
+CheXpert insurance,2026-11_method_chexpert_insurance/comparison.csv,band B,qsvm_bal_b0.25,svm_rbf_bal,test_auc,untuned,17,17,12,2,0,0,0,0,0.0404597773818668,-0.0352795291353929,0.19921875
+CheXpert insurance,2026-11_method_chexpert_insurance/comparison.csv,band B,qsvm_bal_b0.25,svm_rbf_cv,test_auc,tuned or matched classical,17,17,11,0,0,0,0,0,0.0289541326233824,-0.0154127475824317,1.0
+CheXpert insurance,2026-11_method_chexpert_insurance/comparison.csv,band B,qsvm_bal_b0.25,logreg_bal,test_auc,untuned,17,17,10,3,0,0,0,0,0.020518369681608,-0.0118559797268391,0.265625
+Ten public tabular datasets,2026-11_method_uci_datasets/comparison.csv,,qsvm_b1,rbf_bal,bal_acc,untuned,16,16,9,0,0,1,0,0,0.0116666666666666,-0.025,0.03125
+Ten public tabular datasets,2026-11_method_uci_datasets/comparison.csv,,qsvm_b1,rbf_bal,f1_min,untuned,16,16,9,0,0,1,0,0,0.0134098510185466,-0.0317920996010913,0.03125
+Ten public tabular datasets,2026-11_method_uci_datasets/comparison.csv,,qsvm_b1,rbf_bal,auc,untuned,16,16,6,1,0,0,0,0,0.0118181818181818,-0.0145454545454545,0.21875
+Ten public tabular datasets,2026-11_method_uci_datasets/comparison.csv,,qsvm_b1,linear_bal,bal_acc,untuned,16,16,12,6,1,0,0,0,0.1063636363636363,-0.0095238095238095,0.03125
+Ten public tabular datasets,2026-11_method_uci_datasets/comparison.csv,,qsvm_b1,linear_bal,f1_min,untuned,16,16,11,6,1,0,0,0,0.1005202045441925,-0.0090653786588066,0.03125
+Ten public tabular datasets,2026-11_method_uci_datasets/comparison.csv,,qsvm_b1,linear_bal,auc,untuned,16,16,13,6,3,0,0,0,0.0909090909090909,-0.0163809523809523,0.03125
+Ten public tabular datasets,2026-11_method_uci_datasets/comparison.csv,,qsvm_b1,rbf_cv,bal_acc,tuned or matched classical,16,16,6,0,0,1,0,0,0.0227272727272727,-0.0200332821300563,0.03125
+Ten public tabular datasets,2026-11_method_uci_datasets/comparison.csv,,qsvm_b1,rbf_cv,f1_min,tuned or matched classical,16,16,6,0,0,1,0,0,0.0188102698814773,-0.024430163656022,0.03125
+Ten public tabular datasets,2026-11_method_uci_datasets/comparison.csv,,qsvm_b1,rbf_cv,auc,tuned or matched classical,16,16,8,0,0,1,0,0,0.0172727272727272,-0.0097404387726968,0.03125
+Ten public tabular datasets,2026-11_method_uci_datasets/comparison.csv,,qsvm_b0.25,rbf_bal,bal_acc,untuned,16,16,6,0,0,6,0,0,0.0128571428571428,-0.1159090909090908,0.03125
+Ten public tabular datasets,2026-11_method_uci_datasets/comparison.csv,,qsvm_b0.25,rbf_bal,f1_min,untuned,16,16,6,0,0,6,0,0,0.0160619154608672,-0.1081553305580765,0.03125
+Ten public tabular datasets,2026-11_method_uci_datasets/comparison.csv,,qsvm_b0.25,rbf_bal,auc,untuned,16,16,3,1,0,3,0,0,0.0146666666666666,-0.0845454545454545,0.03125
+Ten public tabular datasets,2026-11_method_uci_datasets/comparison.csv,,qsvm_b0.25,linear_bal,bal_acc,untuned,16,16,7,1,1,3,0,0,0.0408026755852843,-0.0518181818181818,0.03125
+Ten public tabular datasets,2026-11_method_uci_datasets/comparison.csv,,qsvm_b0.25,linear_bal,f1_min,untuned,16,16,7,1,1,2,0,0,0.0631590005308146,-0.0485928272083878,0.03125
+Ten public tabular datasets,2026-11_method_uci_datasets/comparison.csv,,qsvm_b0.25,linear_bal,auc,untuned,16,16,7,2,0,1,0,0,0.0254180602006689,-0.0334733893557423,0.03125
+Ten public tabular datasets,2026-11_method_uci_datasets/comparison.csv,,qsvm_b0.25,rbf_cv,bal_acc,tuned or matched classical,16,16,4,0,0,4,0,0,0.0104761904761905,-0.1013636363636363,0.03125
+Ten public tabular datasets,2026-11_method_uci_datasets/comparison.csv,,qsvm_b0.25,rbf_cv,f1_min,tuned or matched classical,16,16,4,0,0,4,0,0,0.0110691889344876,-0.0916939102087843,0.03125
+Ten public tabular datasets,2026-11_method_uci_datasets/comparison.csv,,qsvm_b0.25,rbf_cv,auc,tuned or matched classical,16,16,3,1,0,3,0,0,0.0140476190476189,-0.079090909090909,0.03125
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_b1,linear,acc,untuned,48,48,38,28,0,0,0,0,0.0499999999999999,-0.0054,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_b1,rbf,acc,untuned,48,48,19,5,0,0,0,0,0.0143,-0.0072,0.1875
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_b1,rbf_cv,acc,tuned or matched classical,48,48,7,0,0,0,0,0,0.0049,-0.0523999999999999,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_b1,logreg,acc,untuned,48,48,42,35,0,0,0,0,0.0813999999999999,-0.0065999999999999,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_bw,linear,acc,untuned,24,24,21,17,15,1,0,0,0.0573999999999999,-0.0067,0.046875
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_bw,rbf,acc,untuned,24,24,12,4,2,1,0,0,0.0118999999999999,-0.007,0.046875
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_bw,rbf_cv,acc,tuned or matched classical,24,24,3,0,0,5,0,0,0.0066999999999999,-0.0404999999999999,0.046875
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_bw,logreg,acc,untuned,24,24,22,19,16,1,0,0,0.0887999999999999,-0.0056,0.046875
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_b1_cvC,linear,acc,untuned,48,48,40,33,0,0,0,0,0.0672,-0.0081999999999999,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_b1_cvC,rbf,acc,untuned,48,48,35,22,0,0,0,0,0.0443999999999999,-0.0081999999999999,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_b1_cvC,rbf_cv,acc,tuned or matched classical,48,48,17,1,0,0,0,0,0.0048,-0.0125999999999999,0.1875
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_b1_cvC,logreg,acc,untuned,48,48,43,39,0,0,0,0,0.0969999999999999,-0.0101999999999999,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_b1,linear,acc,untuned,48,48,38,29,0,0,0,0,0.0479999999999999,-0.0073999999999999,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_b1,rbf,acc,untuned,48,48,19,5,0,0,0,0,0.0055,-0.0070999999999999,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_b1,rbf_cv,acc,tuned or matched classical,48,48,4,0,0,0,0,0,0.0072999999999999,-0.0482,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_b1,logreg,acc,untuned,48,48,42,34,0,0,0,0,0.0816999999999999,-0.0078,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_bw,linear,acc,untuned,24,24,22,18,11,0,0,0,0.0549999999999999,-0.0066,0.046875
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_bw,rbf,acc,untuned,24,24,14,4,1,1,0,0,0.0104999999999999,-0.0073999999999999,0.046875
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_bw,rbf_cv,acc,tuned or matched classical,24,24,4,1,0,6,0,0,0.0095999999999999,-0.0424999999999999,0.046875
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_bw,logreg,acc,untuned,24,24,22,18,16,1,0,0,0.0886999999999999,-0.006,0.046875
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_b1_cvC,linear,acc,untuned,48,48,40,31,0,0,0,0,0.0644999999999999,-0.0064,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_b1_cvC,rbf,acc,untuned,48,48,35,24,0,0,0,0,0.0451999999999999,-0.0085999999999999,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_b1_cvC,rbf_cv,acc,tuned or matched classical,48,48,14,1,0,0,0,0,0.0038,-0.0114999999999999,0.1875
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_b1_cvC,logreg,acc,untuned,48,48,43,37,0,0,0,0,0.0981999999999999,-0.0113,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_b1,linear,acc,untuned,48,48,35,17,0,0,0,0,0.0487999999999999,-0.0239999999999999,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_b1,rbf,acc,untuned,48,48,26,6,0,0,0,0,0.032,-0.0139999999999999,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_b1,rbf_cv,acc,tuned or matched classical,48,48,7,0,0,0,0,0,0.012,-0.0502,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_b1,logreg,acc,untuned,48,48,36,29,0,0,0,0,0.0836,-0.0279999999999999,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_bw,linear,acc,untuned,24,24,20,12,7,0,0,0,0.0607999999999999,-0.03,0.046875
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_bw,rbf,acc,untuned,24,24,17,6,0,0,0,0,0.024,-0.022,0.140625
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_bw,rbf_cv,acc,tuned or matched classical,24,24,3,0,0,3,0,0,0.006,-0.0399999999999999,0.046875
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_bw,logreg,acc,untuned,24,24,20,15,10,0,0,0,0.1019999999999999,-0.04,0.046875
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_b1_cvC,linear,acc,untuned,48,48,39,29,0,0,0,0,0.0767999999999999,-0.0419999999999999,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_b1_cvC,rbf,acc,untuned,48,48,40,22,0,0,0,0,0.0668,-0.0339999999999999,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_b1_cvC,rbf_cv,acc,tuned or matched classical,48,48,14,0,0,0,0,0,0.006,-0.044,0.375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_b1_cvC,logreg,acc,untuned,48,48,40,30,0,0,0,0,0.118,-0.0519999999999999,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_b1,linear,acc,untuned,48,48,36,19,0,0,0,0,0.0459999999999999,-0.0199999999999999,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_b1,rbf,acc,untuned,48,48,26,7,0,0,0,0,0.028,-0.0139999999999999,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_b1,rbf_cv,acc,tuned or matched classical,48,48,6,0,0,0,0,0,0.016,-0.0466,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_b1,logreg,acc,untuned,48,48,36,26,0,0,0,0,0.0828,-0.02,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_bw,linear,acc,untuned,24,24,18,11,7,0,0,0,0.0575999999999999,-0.032,0.046875
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_bw,rbf,acc,untuned,24,24,16,5,1,0,0,0,0.0359999999999999,-0.024,0.046875
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_bw,rbf_cv,acc,tuned or matched classical,24,24,3,0,0,5,0,0,0.0059999999999999,-0.0435999999999999,0.046875
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_bw,logreg,acc,untuned,24,24,19,13,9,0,0,0,0.0951999999999999,-0.036,0.046875
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_b1_cvC,linear,acc,untuned,48,48,38,30,0,0,0,0,0.0743999999999999,-0.044,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_b1_cvC,rbf,acc,untuned,48,48,38,21,0,0,0,0,0.0634,-0.036,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_b1_cvC,rbf_cv,acc,tuned or matched classical,48,48,18,1,0,0,0,0,0.014,-0.044,1.0
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_b1_cvC,logreg,acc,untuned,48,48,40,29,0,0,0,0,0.112,-0.048,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_b1,linear,macro_f1,untuned,48,48,40,28,0,0,0,0,0.0513848232331664,-0.00540280027866,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_b1,rbf,macro_f1,untuned,48,48,19,7,0,0,0,0,0.0164054012222888,-0.0064810617864076,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_b1,rbf_cv,macro_f1,tuned or matched classical,48,48,7,0,0,0,0,0,0.0038099153569452,-0.0672073266770621,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_b1,logreg,macro_f1,untuned,48,48,41,35,0,0,0,0,0.0856789982477686,-0.0067003371994014,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_bw,linear,macro_f1,untuned,24,24,22,17,15,1,0,0,0.0590318687100935,-0.0067372557532374,0.046875
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_bw,rbf,macro_f1,untuned,24,24,12,6,2,1,0,0,0.0191467454714715,-0.0070391141384399,0.046875
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_bw,rbf_cv,macro_f1,tuned or matched classical,24,24,3,0,0,5,0,0,0.0060154589817209,-0.0415795194191829,0.046875
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_bw,logreg,macro_f1,untuned,24,24,22,19,17,1,0,0,0.0933260437246957,-0.0056282338752362,0.046875
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_b1_cvC,linear,macro_f1,untuned,48,48,40,33,0,0,0,0,0.0891765218667174,-0.0072426505985622,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_b1_cvC,rbf,macro_f1,untuned,48,48,36,24,0,0,0,0,0.0606078610937106,-0.0080150889133426,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_b1_cvC,rbf_cv,macro_f1,tuned or matched classical,48,48,17,1,0,0,0,0,0.0044079977488473,-0.011777059910906,0.1875
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_b1_cvC,logreg,macro_f1,untuned,48,48,43,39,0,0,0,0,0.1217197855143771,-0.0099282454079896,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_b1,linear,macro_f1,untuned,48,48,39,29,0,0,0,0,0.0490432403566099,-0.0068869546066287,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_b1,rbf,macro_f1,untuned,48,48,20,5,0,0,0,0,0.0048431580612218,-0.0066324718561847,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_b1,rbf_cv,macro_f1,tuned or matched classical,48,48,5,0,0,0,0,0,0.006164323504631,-0.0480461352999958,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_b1,logreg,macro_f1,untuned,48,48,40,35,0,0,0,0,0.0849526319369049,-0.0085342384536784,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_bw,linear,macro_f1,untuned,24,24,23,18,14,1,0,0,0.0562757305585321,-0.0066365859161662,0.046875
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_bw,rbf,macro_f1,untuned,24,24,13,4,1,1,0,0,0.0105661774968571,-0.0069381959677641,0.046875
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_bw,rbf_cv,macro_f1,tuned or matched classical,24,24,4,1,0,7,0,0,0.0090002080993583,-0.0424039821252235,0.046875
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_bw,logreg,macro_f1,untuned,24,24,22,19,16,1,0,0,0.0921851221388272,-0.0060301808298816,0.046875
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_b1_cvC,linear,macro_f1,untuned,48,48,41,33,0,0,0,0,0.0656891741908002,-0.0059053920534584,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_b1_cvC,rbf,macro_f1,untuned,48,48,36,24,0,0,0,0,0.0451424184527999,-0.008431795672796,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_b1_cvC,rbf_cv,macro_f1,tuned or matched classical,48,48,14,1,0,0,0,0,0.0034738782580712,-0.0113442557499679,0.1875
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_b1_cvC,logreg,macro_f1,untuned,48,48,43,38,0,0,0,0,0.1015985657710952,-0.0112246837002382,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_b1,linear,macro_f1,untuned,48,48,37,18,0,0,0,0,0.0491194386031618,-0.0242121770370785,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_b1,rbf,macro_f1,untuned,48,48,25,6,0,0,0,0,0.0346136863083589,-0.0136510647823528,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_b1,rbf_cv,macro_f1,tuned or matched classical,48,48,7,0,0,0,0,0,0.0071540331014015,-0.051743322029616,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_b1,logreg,macro_f1,untuned,48,48,37,28,0,0,0,0,0.0924382139188148,-0.0307203150893555,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_bw,linear,macro_f1,untuned,24,24,20,11,7,0,0,0,0.0620701943626484,-0.0298685754561127,0.046875
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_bw,rbf,macro_f1,untuned,24,24,17,6,0,0,0,0,0.0243090597874169,-0.0219719619347586,0.140625
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_bw,rbf_cv,macro_f1,tuned or matched classical,24,24,4,0,0,4,0,0,0.0064494072067331,-0.0399933279988432,0.046875
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_bw,logreg,macro_f1,untuned,24,24,20,16,10,0,0,0,0.1112581880496123,-0.0414212888120269,0.046875
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_b1_cvC,linear,macro_f1,untuned,48,48,40,30,0,0,0,0,0.0902945257166103,-0.0424242728372025,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_b1_cvC,rbf,macro_f1,untuned,48,48,40,23,0,0,0,0,0.0745079687063691,-0.0338142721530907,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_b1_cvC,rbf_cv,macro_f1,tuned or matched classical,48,48,15,0,0,0,0,0,0.0259779746397393,-0.0462683979247446,0.375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_b1_cvC,logreg,macro_f1,untuned,48,48,40,31,0,0,0,0,0.1477542950780825,-0.0539769861931168,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_b1,linear,macro_f1,untuned,48,48,37,19,0,0,0,0,0.0461857310048755,-0.0200303134820539,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_b1,rbf,macro_f1,untuned,48,48,28,9,0,0,0,0,0.0296322071679283,-0.0136689198446723,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_b1,rbf_cv,macro_f1,tuned or matched classical,48,48,6,1,0,0,0,0,0.0107231634844518,-0.0485556500233778,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_b1,logreg,macro_f1,untuned,48,48,37,29,0,0,0,0,0.0880830411667901,-0.0220309927191759,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_bw,linear,macro_f1,untuned,24,24,19,12,8,0,0,0,0.0586455901021295,-0.0318855905566284,0.046875
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_bw,rbf,macro_f1,untuned,24,24,16,6,1,0,0,0,0.0366861278340551,-0.0240152639988961,0.046875
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_bw,rbf_cv,macro_f1,tuned or matched classical,24,24,4,0,0,6,0,0,0.0063708771958202,-0.0435638740825603,0.046875
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_bw,logreg,macro_f1,untuned,24,24,19,13,9,0,0,0,0.1009516834535359,-0.0370302627068664,0.046875
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_b1_cvC,linear,macro_f1,untuned,48,48,39,30,0,0,0,0,0.0732874294544594,-0.0450821769397532,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_b1_cvC,rbf,macro_f1,untuned,48,48,39,22,0,0,0,0,0.0652821862872999,-0.0369901588566875,0.09375
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_b1_cvC,rbf_cv,macro_f1,tuned or matched classical,48,48,19,1,0,0,0,0,0.013969866921197,-0.0458303468552331,0.5625
+MNIST and Fashion-MNIST,2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_b1_cvC,logreg,macro_f1,untuned,48,48,40,32,0,0,0,0,0.1155935228058658,-0.0502268490899913,0.09375
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,qsvm_b1,linear,acc,untuned,80,80,30,26,0,0,0,0,0.025,-0.7944000000000001,0.15625
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,qsvm_b1,rbf,acc,untuned,80,80,31,24,0,0,0,0,0.0177,-0.8256,0.15625
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,qsvm_b1,rbf_cv,acc,tuned or matched classical,80,80,8,0,0,0,0,0,0.0035,-0.8312000000000002,0.15625
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,qsvm_b1,logreg,acc,untuned,80,80,31,27,0,0,0,0,0.0538,-0.7724999999999999,0.15625
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,qsvm_bw,linear,acc,untuned,80,80,47,29,0,0,0,0,0.0625999999999999,-0.0336,0.15625
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,qsvm_bw,rbf,acc,untuned,80,80,29,13,0,0,0,0,0.009,-0.0502,0.15625
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,qsvm_bw,rbf_cv,acc,tuned or matched classical,80,80,5,0,0,0,0,0,0.0015,-0.0594,0.15625
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,qsvm_bw,logreg,acc,untuned,80,80,48,38,0,0,0,0,0.0453,-0.0349,0.15625
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,qsvm_b1_cvC,linear,acc,untuned,80,80,31,25,0,0,0,0,0.0329,-0.7944000000000001,0.15625
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,qsvm_b1_cvC,rbf,acc,untuned,80,80,30,25,0,0,0,0,0.0277,-0.8256,0.15625
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,qsvm_b1_cvC,rbf_cv,acc,tuned or matched classical,80,80,15,2,0,0,0,0,0.0050999999999999,-0.8312000000000002,0.15625
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,qsvm_b1_cvC,logreg,acc,untuned,80,80,33,28,0,0,0,0,0.064,-0.7724999999999999,0.15625
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,qsvm_b1,linear,acc,untuned,80,80,30,25,0,0,0,0,0.0251,-0.8055000000000001,0.15625
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,qsvm_b1,rbf,acc,untuned,80,80,30,23,0,0,0,0,0.0175,-0.8356999999999999,0.15625
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,qsvm_b1,rbf_cv,acc,tuned or matched classical,80,80,7,0,0,0,0,0,0.0036,-0.8423,0.15625
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,qsvm_b1,logreg,acc,untuned,80,80,31,27,0,0,0,0,0.0542,-0.7837,0.15625
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,qsvm_bw,linear,acc,untuned,80,80,47,30,0,0,0,0,0.0614999999999999,-0.0342,0.15625
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,qsvm_bw,rbf,acc,untuned,80,80,31,11,0,0,0,0,0.0088,-0.0483,0.15625
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,qsvm_bw,rbf_cv,acc,tuned or matched classical,80,80,5,0,0,0,0,0,0.0018,-0.06,0.15625
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,qsvm_bw,logreg,acc,untuned,80,80,49,39,0,0,0,0,0.0464,-0.0354,0.15625
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,qsvm_b1_cvC,linear,acc,untuned,80,80,31,24,0,0,0,0,0.0324,-0.805,0.15625
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,qsvm_b1_cvC,rbf,acc,untuned,80,80,31,24,0,0,0,0,0.0277,-0.8352,0.15625
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,qsvm_b1_cvC,rbf_cv,acc,tuned or matched classical,80,80,12,2,0,0,0,0,0.0050999999999999,-0.8417999999999999,0.15625
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,qsvm_b1_cvC,logreg,acc,untuned,80,80,33,28,0,0,0,0,0.0641,-0.7832000000000001,0.15625
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,qsvm_b1,linear,acc,untuned,10,10,6,4,4,4,0,0,0.0182,-0.4391999999999999,0.01953125
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,qsvm_b1,rbf,acc,untuned,10,10,6,2,1,2,0,0,0.011,-0.4714,0.01953125
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,qsvm_b1,rbf_cv,acc,tuned or matched classical,10,10,0,0,0,6,0,0,-0.0024,-0.4779999999999999,0.01953125
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,qsvm_b1,logreg,acc,untuned,10,10,6,5,5,4,0,0,0.0221999999999999,-0.4453999999999999,0.01953125
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,qsvm_bw,linear,acc,untuned,10,10,7,6,6,0,0,0,0.0399999999999999,-0.0041999999999999,0.01953125
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,qsvm_bw,rbf,acc,untuned,10,10,10,3,1,0,0,0,0.0111999999999999,0.0013999999999999,0.0390625
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,qsvm_bw,rbf_cv,acc,tuned or matched classical,10,10,0,0,0,3,0,0,-0.0016,-0.017,0.01953125
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,qsvm_bw,logreg,acc,untuned,10,10,8,7,5,0,0,0,0.0308,-0.0099999999999999,0.01953125
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,qsvm_b1_cvC,linear,acc,untuned,10,10,6,5,5,4,0,0,0.0286,-0.4391999999999999,0.01953125
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,qsvm_b1_cvC,rbf,acc,untuned,10,10,6,5,2,2,0,0,0.0206,-0.4714,0.01953125
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,qsvm_b1_cvC,rbf_cv,acc,tuned or matched classical,10,10,2,0,0,4,0,0,0.0016,-0.4779999999999999,0.01953125
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,qsvm_b1_cvC,logreg,acc,untuned,10,10,6,5,5,4,0,0,0.0326,-0.4453999999999999,0.01953125
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,qsvm_b1,linear,acc,untuned,10,10,6,4,4,4,0,0,0.0182,-0.44,0.01953125
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,qsvm_b1,rbf,acc,untuned,10,10,6,2,1,2,0,0,0.0118,-0.471,0.01953125
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,qsvm_b1,rbf_cv,acc,tuned or matched classical,10,10,0,0,0,6,0,0,-0.0028,-0.4779999999999999,0.01953125
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,qsvm_b1,logreg,acc,untuned,10,10,6,5,5,4,0,0,0.0194,-0.4453999999999999,0.01953125
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,qsvm_bw,linear,acc,untuned,10,10,7,6,6,0,0,0,0.0395999999999999,-0.0031999999999999,0.01953125
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,qsvm_bw,rbf,acc,untuned,10,10,10,3,0,0,0,0,0.0075999999999999,0.0017999999999999,0.15625
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,qsvm_bw,rbf_cv,acc,tuned or matched classical,10,10,0,0,0,4,0,0,-0.0016,-0.0166,0.01953125
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,qsvm_bw,logreg,acc,untuned,10,10,8,6,6,1,0,0,0.031,-0.0083999999999999,0.01953125
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,qsvm_b1_cvC,linear,acc,untuned,10,10,6,5,5,4,0,0,0.028,-0.4492,0.01953125
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,qsvm_b1_cvC,rbf,acc,untuned,10,10,6,4,3,2,0,0,0.0218,-0.4801999999999999,0.01953125
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,qsvm_b1_cvC,rbf_cv,acc,tuned or matched classical,10,10,1,0,0,4,0,0,0.0026,-0.4871999999999999,0.01953125
+"MNIST and Fashion-MNIST, larger N",2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,qsvm_b1_cvC,logreg,acc,untuned,10,10,6,5,5,4,0,0,0.0292,-0.4545999999999999,0.01953125
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,pqk_cv,rbf_cv,f1,tuned or matched classical,6,6,1,0,0,0,0,3,0.0008964512765644,-0.0043467647766497,0.49114608764648393
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,pqk_cv,rbf_cv,auc,tuned or matched classical,6,6,2,0,0,0,0,1,0.0011268056236728,-0.0034539505614124,0.3282394409179686
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,pqk_cv,rbf_cv,f1_cvthr,tuned or matched classical,6,6,2,0,0,0,0,0,0.0007493041266362,-0.0026955434537867,1.0
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,fid_cv,rbf_cv,f1,tuned or matched classical,6,6,1,0,0,0,0,1,0.0004352688445887,-0.003140740361438,0.6031494140625
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,fid_cv,rbf_cv,auc,tuned or matched classical,6,6,6,0,0,0,1,0,0.0010230604098671,0.0001370196621219,0.7333831787109372
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,fid_cv,rbf_cv,f1_cvthr,tuned or matched classical,6,6,4,0,0,0,0,0,0.0011503512253595,-0.0021179142222895,0.85711669921875
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_avg,bar_cvsel,f1,tuned or matched classical,6,6,2,0,0,1,0,3,0.0023989046395195,-0.0100589638721701,0.032569885253905806
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_avg,bar_cvsel,auc,tuned or matched classical,6,6,2,1,1,2,1,3,0.0037438363433076,-0.0101653380106349,0.021022796630859
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_avg,C7_avg,f1,tuned or matched classical,6,6,0,0,0,2,0,4,-0.0008760323773884,-0.0156772727617397,0.003753662109375
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_avg,C7_avg,auc,tuned or matched classical,6,6,2,0,0,1,1,2,0.0023948197113688,-0.0045395124823222,0.0037078857421872
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_avg,C7_avg,f1_cvthr,tuned or matched classical,6,6,2,0,0,0,0,0,0.0031614642042094,-0.0023086544684676,1.0
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_avg,C7t_avg,f1,tuned or matched classical,6,6,0,0,0,2,0,2,-0.0008819651224824,-0.0143303237462566,0.011947631835937202
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_avg,C7t_avg,auc,tuned or matched classical,6,6,2,0,0,1,1,2,0.0020857285675768,-0.0044667120522263,0.0036048889160154
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_avg,C7t_avg,f1_cvthr,tuned or matched classical,6,6,3,0,0,0,0,0,0.0013350638697156,-0.0009169262663169,1.0
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_cka_select,bar_cvsel,f1,tuned or matched classical,6,6,3,0,0,0,1,1,0.0096224583172163,-0.0074115062996574,0.1042213439941404
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_cka_select,bar_cvsel,auc,tuned or matched classical,6,6,2,0,0,0,0,2,0.0021847488829567,-0.0047841363605633,0.5539169311523435
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_cka_select,C7_cka_select,f1,tuned or matched classical,6,6,4,2,0,0,4,0,0.0116025678020857,-0.0025902773755422,0.053134918212890396
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_cka_select,C7_cka_select,auc,tuned or matched classical,6,6,4,0,0,0,0,0,0.0019482497939503,-0.0013611068993977,1.0
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_cka_select,C7_cka_select,f1_cvthr,tuned or matched classical,6,6,2,1,0,0,2,0,0.0076292607718198,-0.001693686740596,0.088897705078125
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_cka_select,C7t_cka_select,f1,tuned or matched classical,6,6,4,2,1,0,4,0,0.0121512857508037,-0.0029667841420786,0.0099678039550776
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_cka_select,C7t_cka_select,auc,tuned or matched classical,6,6,4,0,0,0,0,0,0.0019836024722692,-0.0011910060873279,1.0
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_cka_select,C7t_cka_select,f1_cvthr,tuned or matched classical,6,6,2,1,0,0,2,0,0.0078949005954707,-0.0017757397638255,0.0754852294921872
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_cv_select,bar_cvsel,f1,tuned or matched classical,6,6,3,2,0,0,2,0,0.0076620506836611,-0.0025473943027052,0.2738685607910154
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_cv_select,bar_cvsel,auc,tuned or matched classical,6,6,2,0,0,0,0,0,0.0010919807142084,-0.0015366815456297,1.0
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_cv_select,C7_cv_select,f1,tuned or matched classical,6,6,2,1,0,0,1,1,0.0063377899784639,-0.0051653144163137,0.15568542480468722
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_cv_select,C7_cv_select,auc,tuned or matched classical,6,6,2,0,0,0,1,0,0.002162319539208,-0.0012487647529584,0.6635284423828122
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_cv_select,C7_cv_select,f1_cvthr,tuned or matched classical,6,6,5,0,0,0,0,0,0.0018020246716502,-0.0012332257399286,1.0
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_cv_select,C7t_cv_select,f1,tuned or matched classical,6,6,2,1,0,0,2,0,0.0078640942361959,-0.0026734439302641,0.10382080078125
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_cv_select,C7t_cv_select,auc,tuned or matched classical,6,6,2,0,0,0,0,0,0.0018589798877167,-0.0015282449577917,1.0
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_cv_select,C7t_cv_select,f1_cvthr,tuned or matched classical,6,6,5,0,0,0,0,0,0.0024647371844158,-0.0007526202980312,1.0
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_alignf,bar_cvsel,f1,tuned or matched classical,6,6,3,0,0,0,0,2,0.0053399494066998,-0.0074210628831648,0.13343811035156222
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_alignf,bar_cvsel,auc,tuned or matched classical,6,6,3,1,0,0,1,3,0.0032201952282305,-0.0089037101264032,0.0784950256347654
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_alignf,C7_alignf,f1,tuned or matched classical,6,6,6,4,4,0,4,0,0.013698482852227,0.0011300948814704,0.0173721313476558
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_alignf,C7_alignf,auc,tuned or matched classical,6,6,5,0,0,0,1,0,0.0024370835339788,-0.0001519013921731,0.5972671508789058
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_alignf,C7_alignf,f1_cvthr,tuned or matched classical,6,6,5,1,0,0,3,1,0.0072331250843753,-0.0043145801155291,0.2147254943847654
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_alignf,C7t_alignf,f1,tuned or matched classical,6,6,6,4,4,0,5,0,0.0137371933083869,0.0011819901596553,0.0071182250976558
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_alignf,C7t_alignf,auc,tuned or matched classical,6,6,6,0,0,0,3,0,0.0028731016635239,6.271329255942258e-05,0.339717864990234
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_alignf,C7t_alignf,f1_cvthr,tuned or matched classical,6,6,5,1,0,0,3,0,0.0078702136555606,-0.0034767748501494,0.2002601623535154
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_avg,bar_cvsel,f1,tuned or matched classical,6,6,2,0,0,0,0,2,0.0013118573942371,-0.0052869014860257,0.3673095703125
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_avg,bar_cvsel,auc,tuned or matched classical,6,6,2,2,1,1,2,2,0.0032859340851133,-0.0068165111927264,0.037273406982421806
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_avg,C7_avg,f1,tuned or matched classical,6,6,1,0,0,2,0,3,0.0004713111088259,-0.0109052103755953,0.0046005249023436
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_avg,C7_avg,auc,tuned or matched classical,6,6,3,0,0,0,2,0,0.0019369174531745,-0.0011906856644137,0.45396423339843717
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_avg,C7_avg,f1_cvthr,tuned or matched classical,6,6,3,0,0,0,0,0,0.0027137551580823,-0.0014082852621899,1.0
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_avg,C7t_avg,f1,tuned or matched classical,6,6,2,0,0,1,0,2,0.0004653783637319,-0.0095582613601122,0.013298034667968599
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_avg,C7t_avg,auc,tuned or matched classical,6,6,4,0,0,0,2,0,0.0016278263093825,-0.0011178852343178,0.6894721984863277
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_avg,C7t_avg,f1_cvthr,tuned or matched classical,6,6,4,0,0,0,0,0,0.0022354330759933,-0.0011355772154864,1.0
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_cka_select,bar_cvsel,f1,tuned or matched classical,6,6,3,0,0,0,2,1,0.008862912778777,-0.0064379430008372,0.0652542114257808
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_cka_select,bar_cvsel,auc,tuned or matched classical,6,6,2,0,0,0,0,0,0.0021573970602322,-0.0017449650137591,0.949493408203125
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_cka_select,C7_cka_select,f1,tuned or matched classical,6,6,4,1,1,0,3,0,0.0098864031265647,-0.0014207277234488,0.0434188842773436
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_cka_select,C7_cka_select,auc,tuned or matched classical,6,6,5,2,1,0,3,0,0.0032742757591177,-0.0005585426205793,0.0399398803710936
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_cka_select,C7_cka_select,f1_cvthr,tuned or matched classical,6,6,4,1,0,0,2,0,0.006272701201999,-0.0005871132702358,0.071834564208984
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_cka_select,C7t_cka_select,f1,tuned or matched classical,6,6,4,2,1,0,3,0,0.0107807159624765,-0.0017972344899851,0.0061111450195308
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_cka_select,C7t_cka_select,auc,tuned or matched classical,6,6,5,2,1,0,3,0,0.0033690994985198,-0.0003884418085094,0.0336227416992186
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_cka_select,C7t_cka_select,f1_cvthr,tuned or matched classical,6,6,4,1,0,0,2,0,0.0065383410256499,-0.0006691662934653,0.0639724731445308
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_cv_select,bar_cvsel,f1,tuned or matched classical,6,6,3,0,0,0,0,2,0.0044588738295168,-0.0083770107455035,0.19548797607421858
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_cv_select,bar_cvsel,auc,tuned or matched classical,6,6,1,0,0,0,0,1,0.0013159072939393,-0.0021220904704182,0.43040084838867176
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_cv_select,C7_cv_select,f1,tuned or matched classical,6,6,2,0,0,1,0,2,0.0031346131243196,-0.0109949308591121,0.0163993835449218
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_cv_select,C7_cv_select,auc,tuned or matched classical,6,6,2,0,0,0,1,1,0.0023862461189389,-0.002146718931239,0.2991714477539058
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_cv_select,C7_cv_select,f1_cvthr,tuned or matched classical,6,6,4,0,0,0,0,0,0.0029271168147921,-0.0011943188579944,1.0
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_cv_select,C7t_cv_select,f1,tuned or matched classical,6,6,2,0,0,0,0,2,0.0046609173820516,-0.0085030603730625,0.183986663818359
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_cv_select,C7t_cv_select,auc,tuned or matched classical,6,6,2,0,0,0,0,1,0.0020829064674477,-0.0017256324227091,0.5437889099121089
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_cv_select,C7t_cv_select,f1_cvthr,tuned or matched classical,6,6,4,0,0,0,0,0,0.0024689734084268,-0.000713713416097,1.0
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_alignf,bar_cvsel,f1,tuned or matched classical,6,6,3,0,0,0,2,2,0.0062845399619896,-0.0071110147500271,0.1838493347167968
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_alignf,bar_cvsel,auc,tuned or matched classical,6,6,3,1,0,0,1,3,0.0031969633037071,-0.0082398322516253,0.08708953857421861
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_alignf,C7_alignf,f1,tuned or matched classical,6,6,6,4,4,0,5,0,0.0146430734075168,0.0014401430146082,0.010768890380859
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_alignf,C7_alignf,auc,tuned or matched classical,6,6,6,0,0,0,3,0,0.0025257430992988,0.0005119764826048,0.350246429443359
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_alignf,C7_alignf,f1_cvthr,tuned or matched classical,6,6,5,1,0,0,2,0,0.0055256760683632,-0.0022764462593661,0.16607666015625
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_alignf,C7t_alignf,f1,tuned or matched classical,6,6,6,4,4,0,5,0,0.0146817838636767,0.001492038292793,0.0042572021484372
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_alignf,C7t_alignf,auc,tuned or matched classical,6,6,6,3,0,0,3,0,0.0033546994530765,0.0007265911673373,0.2738685607910154
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_alignf,C7t_alignf,f1_cvthr,tuned or matched classical,6,6,5,1,0,0,2,0,0.0061627646395484,-0.0014386409939865,0.1509017944335936
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_cvgrid,bar_cvsel,f1,tuned or matched classical,6,6,3,0,0,0,0,3,0.0037506087339806,-0.0078378213266825,0.072017669677734
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_cvgrid,bar_cvsel,auc,tuned or matched classical,6,6,1,0,0,0,1,1,0.0018860254684628,-0.0020579980217381,0.5212783813476558
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_cvgrid,C7_cvgrid,f1,tuned or matched classical,6,6,0,0,0,3,0,3,-0.0022999985508909,-0.0102665276662984,0.0045089721679686
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_cvgrid,C7_cvgrid,auc,tuned or matched classical,6,6,1,0,0,0,0,1,0.0011179056104314,-0.0018311878945918,0.7220077514648435
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_cvgrid,C7_cvgrid,f1_cvthr,tuned or matched classical,6,6,4,0,0,0,0,1,0.0014776201311557,-0.0046629874065084,0.6259117126464839
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,fid_cv,lr_full,f1,untuned,6,6,0,0,0,5,0,5,-0.0042939539155427,-0.0506215037957927,1.1444091796875e-05
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,fid_cv,lr_full,auc,untuned,6,6,0,0,0,5,0,6,-0.0045517146767918,-0.0453175749672318,1.1444091796875e-05
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,pqk_cv,lr_full,f1,untuned,6,6,0,0,0,5,0,5,-0.0019145018821764,-0.0513217193899397,1.1444091796875e-05
+"Hybrid study, main table",2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,pqk_cv,lr_full,auc,untuned,6,6,0,0,0,5,0,6,-0.0038956302686078,-0.0489085451907662,1.1444091796875e-05
+"Hybrid study, C1 planted-signal controls",2026-11_method_hybrid_kernels_pqk/c1_contrasts.csv,,pqk_rule,rbf_scale,auc,untuned,18,18,7,6,6,8,6,10,0.0064691805405233,-0.0105828179156919,3.4332275390625e-05
+"Hybrid study, C1 planted-signal controls",2026-11_method_hybrid_kernels_pqk/c1_contrasts.csv,,pqk_rule,rbf_scale,f1,untuned,18,18,6,6,6,10,6,11,0.0270168369807988,-0.0189189946049795,3.4332275390625e-05
+"Hybrid study, C1 planted-signal controls",2026-11_method_hybrid_kernels_pqk/c1_contrasts.csv,,fid_rule,rbf_scale,auc,untuned,18,18,14,8,7,3,8,4,0.0039381257791789,-0.0037800987531205,3.4332275390625e-05
+"Hybrid study, C1 planted-signal controls",2026-11_method_hybrid_kernels_pqk/c1_contrasts.csv,,fid_rule,rbf_scale,f1,untuned,18,18,10,9,7,4,9,5,0.0120801179034041,-0.0122154509559134,3.4332275390625e-05
+"Hybrid study, C1 planted-signal controls",2026-11_method_hybrid_kernels_pqk/c1_contrasts.csv,,pqk_cv,rbf_cv,auc,tuned or matched classical,18,18,16,11,10,0,13,0,0.0067398930343366,-0.0002202525742582,3.4332275390625e-05
+"Hybrid study, C1 planted-signal controls",2026-11_method_hybrid_kernels_pqk/c1_contrasts.csv,,pqk_cv,rbf_cv,f1,tuned or matched classical,18,18,18,14,12,0,15,0,0.023329060008,0.0009809714451791,3.4332275390625e-05
+"Hybrid study, C1 planted-signal controls",2026-11_method_hybrid_kernels_pqk/c1_contrasts.csv,,fid_cv,rbf_cv,auc,tuned or matched classical,18,18,13,8,6,0,8,0,0.0027390998597613,-0.0008068193213151,3.4332275390625e-05
+"Hybrid study, C1 planted-signal controls",2026-11_method_hybrid_kernels_pqk/c1_contrasts.csv,,fid_cv,rbf_cv,f1,tuned or matched classical,18,18,12,6,5,0,9,0,0.0116003605881703,-0.0036714105364228,3.4332275390625e-05
+"Hybrid study, C1 planted-signal controls",2026-11_method_hybrid_kernels_pqk/c1_contrasts.csv,,HB_cv_select,C7_cv_select,auc,tuned or matched classical,18,18,16,7,7,0,7,0,0.0022305820868297,-0.0004717359013345,3.4332275390625e-05
+"Hybrid study, C1 planted-signal controls",2026-11_method_hybrid_kernels_pqk/c1_contrasts.csv,,HB_cv_select,C7_cv_select,f1,tuned or matched classical,18,18,17,10,9,0,13,0,0.0098730803538666,-0.0013895498696004,3.4332275390625e-05
+"Hybrid study, C1 planted-signal controls",2026-11_method_hybrid_kernels_pqk/c1_contrasts.csv,,HB_cv_select,C7t_cv_select,auc,tuned or matched classical,18,18,17,7,6,0,8,0,0.0022162217123556,-0.0001301222312784,3.4332275390625e-05
+"Hybrid study, C1 planted-signal controls",2026-11_method_hybrid_kernels_pqk/c1_contrasts.csv,,HB_cv_select,C7t_cv_select,f1,tuned or matched classical,18,18,17,12,9,0,14,0,0.0097006181649756,-0.0009815807299036,3.4332275390625e-05
+"Hybrid study, C1 planted-signal controls",2026-11_method_hybrid_kernels_pqk/c1_contrasts.csv,,H7_cv_select,C7_cv_select,auc,tuned or matched classical,18,18,17,7,7,0,9,0,0.0029928135183999,-0.0001737953718788,3.4332275390625e-05
+"Hybrid study, C1 planted-signal controls",2026-11_method_hybrid_kernels_pqk/c1_contrasts.csv,,H7_cv_select,C7_cv_select,f1,tuned or matched classical,18,18,16,9,8,0,10,0,0.0105139472548702,-0.0003284131227938,3.4332275390625e-05
+"Hybrid study, C2 small training sets",2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,,HB_cka_select,C7_cka_select,auc,tuned or matched classical,10,10,5,0,0,0,3,3,0.0062211779156051,-0.0123707461122743,0.13376235961914001
+"Hybrid study, C2 small training sets",2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,,HB_cka_select,C7_cka_select,f1,tuned or matched classical,10,10,9,2,0,0,2,0,0.0158449453107944,-0.0016891563022186,0.140914916992187
+"Hybrid study, C2 small training sets",2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,,pqk_cv,rbf_cv,auc,tuned or matched classical,10,10,0,0,0,2,0,5,-8.176065518772091e-05,-0.0113123382632356,0.009174346923828
+"Hybrid study, C2 small training sets",2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,,pqk_cv,rbf_cv,f1,tuned or matched classical,10,10,5,2,0,1,2,3,0.0567863190653178,-0.0200259810435266,0.014591217041015
+"Hybrid study, C2 small training sets",2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,,fid_rule,rbf_cv,auc,tuned or matched classical,10,10,0,0,0,10,0,10,-0.014272543654764,-0.0345144032262475,1.9073486328125e-05
+"Hybrid study, C2 small training sets",2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,,fid_rule,rbf_cv,f1,tuned or matched classical,10,10,2,1,0,4,2,6,0.0584946186509543,-0.0264356787338914,0.004348754882812
+"Hybrid study, C2 small training sets",2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,,fid_cv,rbf_cv,auc,tuned or matched classical,10,10,9,1,0,0,3,0,0.0131704166484022,-0.0021634420524403,0.170612335205078
+"Hybrid study, C2 small training sets",2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,,fid_cv,rbf_cv,f1,tuned or matched classical,10,10,9,2,2,0,4,0,0.0574764223222999,-0.0016169729629181,0.01413345336914
+"Hybrid study, C2 small training sets",2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,,HB_cv_select,C7t_cv_select,auc,tuned or matched classical,10,10,1,0,0,0,0,1,0.0001344688961456,-0.0082873792050673,1.0
+"Hybrid study, C2 small training sets",2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,,HB_cv_select,C7t_cv_select,f1,tuned or matched classical,10,10,5,2,0,0,3,1,0.0403778414527065,-0.0076949764038551,0.180740356445312
+"Hybrid study, C2 small training sets",2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,,HB_cv_select,bar_cvsel,auc,tuned or matched classical,10,10,2,0,0,0,0,0,0.007430886369227,-0.0078587511054063,1.0
+"Hybrid study, C2 small training sets",2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,,HB_cv_select,bar_cvsel,f1,tuned or matched classical,10,10,6,2,0,0,3,0,0.0352742083478777,-0.0027103252263755,0.05746841430664
+"Hybrid study, C2 small training sets",2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,,HB_cka_select,C7t_cka_select,auc,tuned or matched classical,10,10,5,0,0,0,3,2,0.0063152526637667,-0.0105525642940925,0.425548553466796
+"Hybrid study, C2 small training sets",2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,,HB_cka_select,C7t_cka_select,f1,tuned or matched classical,10,10,9,3,0,0,3,0,0.0200057493802211,-0.0016891563022186,0.16643524169921797
+"Hybrid study, C2 small training sets",2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,,HB_alignf,C7t_alignf,auc,tuned or matched classical,10,10,8,2,0,0,3,1,0.0071242994230166,-0.0060545392182766,0.300312042236328
+"Hybrid study, C2 small training sets",2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,,HB_alignf,C7t_alignf,f1,tuned or matched classical,10,10,10,6,1,0,10,0,0.0222953425405713,0.0056177739533719,0.040092468261718
+"Hybrid study, C2c small training sets, fresh draws",2026-11_method_hybrid_kernels_pqk/c2c_contrasts.csv,,fid_cv,rbf_cv,auc,tuned or matched classical,12,12,12,4,1,0,9,0,0.0131704166484022,0.0028345176684929,0.0268936157226552
+"Hybrid study, C2c small training sets, fresh draws",2026-11_method_hybrid_kernels_pqk/c2c_contrasts.csv,,fid_cv,rbf_scale,auc,untuned,12,12,12,6,3,0,8,0,0.0127326469262075,0.0055134371798091,0.00034332275390625
+"Hybrid study, C2c small training sets, fresh draws",2026-11_method_hybrid_kernels_pqk/c2c_contrasts.csv,,pqk_cv,rbf_cv,auc,tuned or matched classical,12,12,0,0,0,0,0,5,-8.176065518772091e-05,-0.0113123382632356,0.19143676757812442
+"Hybrid study, C3 six finding labels at q 4 to 12",2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv,,HB_cv_select,bar_cvsel,auc,tuned or matched classical,12,12,2,0,0,0,1,2,0.0024781965368274,-0.003031391296931,0.4038162231445308
+"Hybrid study, C3 six finding labels at q 4 to 12",2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv,,HB_cv_select,bar_cvsel,f1,tuned or matched classical,12,12,1,0,0,1,0,3,0.0003661545513215,-0.006074050352952,0.0039825439453116
+"Hybrid study, C3 six finding labels at q 4 to 12",2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv,,HB_cv_select,C7_cv_select,auc,tuned or matched classical,12,12,5,1,0,0,2,1,0.004318950416191,-0.0031930074424658,0.0873870849609372
+"Hybrid study, C3 six finding labels at q 4 to 12",2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv,,HB_cv_select,C7_cv_select,f1,tuned or matched classical,12,12,2,0,0,1,0,3,0.0010258648497037,-0.0052531483356557,0.0201873779296872
+"Hybrid study, C3 six finding labels at q 4 to 12",2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv,,pqk_cv,rbf_cv,auc,tuned or matched classical,12,12,2,0,0,0,1,4,0.0034965012609867,-0.0042176590038277,0.1657791137695308
+"Hybrid study, C3 six finding labels at q 4 to 12",2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv,,pqk_cv,rbf_cv,f1,tuned or matched classical,12,12,3,0,0,1,0,3,0.0023065300994803,-0.0096346086400858,0.00093841552734375
+"Hybrid study, C3 six finding labels at q 4 to 12",2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv,,fid_rule,rbf_cv,auc,tuned or matched classical,12,12,0,0,0,8,0,9,-0.0019099547993105,-0.0396505211132849,2.288818359375e-05
+"Hybrid study, C3 six finding labels at q 4 to 12",2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv,,fid_rule,rbf_cv,f1,tuned or matched classical,12,12,3,0,0,5,0,6,0.0043956230911598,-0.0353236338570658,6.866455078125e-05
+"Hybrid study, C3 six finding labels at q 4 to 12",2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv,,fid_cv,rbf_cv,auc,tuned or matched classical,12,12,6,0,0,0,0,2,0.0005648150737529,-0.0019402498949322,0.5549468994140616
+"Hybrid study, C3 six finding labels at q 4 to 12",2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv,,fid_cv,rbf_cv,f1,tuned or matched classical,12,12,1,0,0,1,0,2,0.0004611329717426,-0.005814428858502,0.0005035400390625
+"Hybrid study, C3 six finding labels at q 4 to 12",2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv,,HB_cv_select,C7t_cv_select,auc,tuned or matched classical,12,12,4,1,0,0,3,2,0.003179080851894,-0.0031027791536687,0.3362274169921872
+"Hybrid study, C3 six finding labels at q 4 to 12",2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv,,HB_cv_select,C7t_cv_select,f1,tuned or matched classical,12,12,4,0,0,1,0,2,0.0017892018457716,-0.0058897928878905,0.00860595703125
+"Hybrid study, C3 six finding labels at q 4 to 12",2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv,,HB_alignf,C7_alignf,auc,tuned or matched classical,12,12,7,3,2,0,4,0,0.0063358405651906,-0.0017378578919602,0.0017852783203116001
+"Hybrid study, C3 six finding labels at q 4 to 12",2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv,,HB_alignf,C7_alignf,f1,tuned or matched classical,12,12,5,1,1,2,3,2,0.0104925984774466,-0.0094121760186053,0.00016021728515625
+"Hybrid study, C3 six finding labels at q 4 to 12",2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv,,HB_alignf,C7t_alignf,auc,tuned or matched classical,12,12,8,3,2,0,5,0,0.0063117508058009,-0.0016449192103746,0.0019226074218743998
+"Hybrid study, C3 six finding labels at q 4 to 12",2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv,,HB_alignf,C7t_alignf,f1,tuned or matched classical,12,12,6,1,1,2,2,2,0.0100662009953574,-0.0094451259347327,0.00011444091796875
+"Hybrid study, C3 six finding labels at q 4 to 12",2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv,,HB_cka_select,C7t_cka_select,auc,tuned or matched classical,12,12,8,2,0,0,5,1,0.0066664404937357,-0.0021572105629188,0.192626953125
+"Hybrid study, C3 six finding labels at q 4 to 12",2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv,,HB_cka_select,C7t_cka_select,f1,tuned or matched classical,12,12,5,2,0,2,2,4,0.015858497549478,-0.0089491570200238,0.00025177001953125
+"Hybrid study, B02 six finding labels at q 64 to 256",2026-11_method_hybrid_kernels_pqk/b02_contrasts.csv,,HB_cv_select,bar_cvsel,auc,tuned or matched classical,12,12,6,0,0,0,1,3,0.002336830910058,-0.0029612976184443,0.14973449707030984
+"Hybrid study, B02 six finding labels at q 64 to 256",2026-11_method_hybrid_kernels_pqk/b02_contrasts.csv,,HB_cv_select,C7t_cv_select,auc,tuned or matched classical,12,12,7,2,0,0,3,2,0.00301057147207,-0.0027870087864796,0.12469482421874879
+"Hybrid study, B02 six finding labels at q 64 to 256",2026-11_method_hybrid_kernels_pqk/b02_contrasts.csv,,HB_alignf,C7t_alignf,auc,tuned or matched classical,12,12,8,4,1,0,5,1,0.0078088137269916,-0.0024266748171481,0.0089492797851552
+"Hybrid study, B02 six finding labels at q 64 to 256",2026-11_method_hybrid_kernels_pqk/b02_contrasts.csv,,HB_cka_select,C7t_cka_select,auc,tuned or matched classical,12,12,8,5,3,0,5,1,0.0087822451966861,-0.002311418100322,0.00112152099609375
+"Hybrid study, B02 six finding labels at q 64 to 256",2026-11_method_hybrid_kernels_pqk/b02_contrasts.csv,,pqk_cv,rbf_cv,auc,tuned or matched classical,12,12,5,2,0,0,3,1,0.0026773585716344,-0.003047652628222,0.10748291015624879
+"Hybrid study, B02 six finding labels at q 64 to 256",2026-11_method_hybrid_kernels_pqk/b02_contrasts.csv,,fid_cv,rbf_cv,auc,tuned or matched classical,12,12,6,1,0,0,1,2,0.0026224247392461,-0.0028864128855268,0.06168365478515625
+"Hybrid study, B01b Fashion-MNIST 64 qubits",2026-11_method_hybrid_kernels_pqk/b01b_cells.csv,registered,HB_avg,C12_avg,auc,tuned or matched classical,1,1,1,1,1,0,1,0,0.0142115555555555,0.0142115555555555,9.99995000025e-06
+"Hybrid study, B01b Fashion-MNIST 64 qubits",2026-11_method_hybrid_kernels_pqk/b01b_cells.csv,registered,HB_cka_select,C12_cka_select,auc,tuned or matched classical,1,1,1,1,1,0,1,0,0.0039475555555555,0.0039475555555555,0.0006099969500152
+"Hybrid study, B01b Fashion-MNIST 64 qubits",2026-11_method_hybrid_kernels_pqk/b01b_cells.csv,beside,HB_cv_select,C12_cv_select,auc,tuned or matched classical,1,1,1,0,0,0,1,0,0.0015564444444444,0.0015564444444444,0.0508197459012704
+"Hybrid study, B01b Fashion-MNIST 64 qubits",2026-11_method_hybrid_kernels_pqk/b01b_cells.csv,beside,HB_alignf,C12_alignf,auc,tuned or matched classical,1,1,1,1,1,0,1,0,0.0032853333333333,0.0032853333333333,0.0011099944500276
+"Hybrid study, B01b Fashion-MNIST 64 qubits",2026-11_method_hybrid_kernels_pqk/b01b_cells.csv,registered,HB_avg,C7m_avg,auc,tuned or matched classical,1,1,0,0,0,0,0,1,-0.0046346666666666,-0.0046346666666666,1.0
+"Hybrid study, B01b Fashion-MNIST 64 qubits",2026-11_method_hybrid_kernels_pqk/b01b_cells.csv,registered,HB_cka_select,C7m_cka_select,auc,tuned or matched classical,1,1,1,0,0,0,0,0,0.0014515555555555,0.0014515555555555,0.2510287448562756
+"Hybrid study, B01b Fashion-MNIST 64 qubits",2026-11_method_hybrid_kernels_pqk/b01b_cells.csv,beside,HB_cv_select,C7m_cv_select,auc,tuned or matched classical,1,1,0,0,0,0,0,1,-0.0018871111111111,-0.0018871111111111,1.0
+"Hybrid study, B01b Fashion-MNIST 64 qubits",2026-11_method_hybrid_kernels_pqk/b01b_cells.csv,beside,HB_alignf,C7m_alignf,auc,tuned or matched classical,1,1,0,0,0,0,0,0,-0.0004639999999999,-0.0004639999999999,1.0
+"Hybrid study, L56b supervised (PLS) reduction",2026-11_method_hybrid_kernels_pqk/l56b_cells.csv,arm fair,HB_alignf,C7t_alignf,auc,tuned or matched classical,6,0,6,0,0,0,6,0,0.0259707798929071,0.0069014412023234,
+"Hybrid study, L56b supervised (PLS) reduction",2026-11_method_hybrid_kernels_pqk/l56b_cells.csv,arm fair,fid_cv,rbf_cv,auc,tuned or matched classical,6,0,5,0,0,0,5,1,0.0255545967578092,-0.0020081510277529,
+"Hybrid study, L56b supervised (PLS) reduction",2026-11_method_hybrid_kernels_pqk/l56b_cells.csv,arm fair,pqk_cv,rbf_cv,auc,tuned or matched classical,6,0,5,0,0,0,5,1,0.0470340499646689,-0.0034447354083707,
+"Hybrid study, L56b supervised (PLS) reduction",2026-11_method_hybrid_kernels_pqk/l56b_cells.csv,arm nan,HB_alignf,C7t_alignf,auc,tuned or matched classical,6,0,5,0,0,0,0,0,0.0012615216261739,-6.502858061327999e-05,
+"Hybrid study, L56b supervised (PLS) reduction",2026-11_method_hybrid_kernels_pqk/l56b_cells.csv,arm nan,fid_cv,rbf_cv,auc,tuned or matched classical,6,0,1,0,0,0,0,2,0.0008177197475442,-0.0021245931934523,
+"Hybrid study, L56b supervised (PLS) reduction",2026-11_method_hybrid_kernels_pqk/l56b_cells.csv,arm nan,pqk_cv,rbf_cv,auc,tuned or matched classical,6,0,1,0,0,0,0,1,0.0005779070103505,-0.0027982192276433,
+"Hybrid study, L56c random projection and PCA reduction",2026-11_method_hybrid_kernels_pqk/l56c_cells.csv,arm rand,HB_alignf,C7t_alignf,auc,tuned or matched classical,6,0,2,0,0,0,1,0,0.001152074107072,-0.0007409478251075,
+"Hybrid study, L56c random projection and PCA reduction",2026-11_method_hybrid_kernels_pqk/l56c_cells.csv,arm rand,fid_cv,rbf_cv,auc,tuned or matched classical,6,0,1,0,0,0,0,3,0.0003666743228963,-0.0035651133711631,
+"Hybrid study, L56c random projection and PCA reduction",2026-11_method_hybrid_kernels_pqk/l56c_cells.csv,arm rand,pqk_cv,rbf_cv,auc,tuned or matched classical,6,0,0,0,0,0,0,2,-0.0001852314578436,-0.006605394677529,
+"Hybrid study, L56c random projection and PCA reduction",2026-11_method_hybrid_kernels_pqk/l56c_cells.csv,arm pca,HB_alignf,C7t_alignf,auc,tuned or matched classical,6,0,5,0,0,0,2,0,0.0033618585695842,-3.2568180754999344e-05,
+"Hybrid study, L56c random projection and PCA reduction",2026-11_method_hybrid_kernels_pqk/l56c_cells.csv,arm pca,fid_cv,rbf_cv,auc,tuned or matched classical,6,0,1,0,0,0,0,0,0.0008143035819304,-0.0019063094433726,
+"Hybrid study, L56c random projection and PCA reduction",2026-11_method_hybrid_kernels_pqk/l56c_cells.csv,arm pca,pqk_cv,rbf_cv,auc,tuned or matched classical,6,0,3,0,0,0,0,2,0.0010108847236481,-0.0028181068542863,
+"Hybrid study, L56c random projection and PCA reduction",2026-11_method_hybrid_kernels_pqk/l56c_cells.csv,arm pls,HB_alignf,C7t_alignf,auc,tuned or matched classical,6,0,6,0,0,0,6,0,0.0259707798929071,0.0069014412023234,
+"Hybrid study, L56c random projection and PCA reduction",2026-11_method_hybrid_kernels_pqk/l56c_cells.csv,arm pls,fid_cv,rbf_cv,auc,tuned or matched classical,6,0,5,0,0,0,5,1,0.0255545967578092,-0.0020081510277529,
+"Hybrid study, L56c random projection and PCA reduction",2026-11_method_hybrid_kernels_pqk/l56c_cells.csv,arm pls,pqk_cv,rbf_cv,auc,tuned or matched classical,6,0,5,0,0,0,5,1,0.0470340499646689,-0.0034447354083707,
+S9 echo cohort,2026-11_method_larger_n/S9/B_echo.csv,,quantum (tuned),rbf_tuned,auc,tuned or matched classical,32,0,18,0,0,0,0,2,0.0025505921393882,-0.0035616444543818,
+S9 echo cohort,2026-11_method_larger_n/S9/B_echo.csv,,quantum (tuned),logreg_tuned,auc,tuned or matched classical,32,0,15,0,0,0,5,2,0.02750845241241,-0.0166081603923731,
+S9 Covertype,2026-11_method_larger_n/S9/A_covertype.csv,,quantum (tuned),rbf_tuned,auc,tuned or matched classical,4,0,2,0,0,0,0,1,0.0013912131425743,-0.0104065985037117,
+"S9 insurance, full embedding, 36,837-row pool",2026-11_method_larger_n/S9/C_fairness.csv,,quantum (tuned),best classical (rbf_svm),auc,best tuned classical set,2,0,1,0,0,0,0,1,4.353549724389616e-06,-8.924776934993162e-05,
+"Larger cohorts (PE and echo labels, N up to 8,000)",2026-11_method_larger_n/comparison.csv,,qsvm_b1,rbf,f1,untuned,32,32,18,2,0,0,3,1,0.0080046893515779,-0.0090926837227263,1.0
+"Larger cohorts (PE and echo labels, N up to 8,000)",2026-11_method_larger_n/comparison.csv,,qsvm_b1,rbf,auc,untuned,32,32,13,5,0,0,7,13,0.0036771057278869,-0.0087870190188342,0.0625
+"Larger cohorts (PE and echo labels, N up to 8,000)",2026-11_method_larger_n/comparison.csv,,qsvm_b1,linear,f1,untuned,32,32,18,11,0,0,11,4,0.0195844297233284,-0.0141467786556542,0.0625
+"Larger cohorts (PE and echo labels, N up to 8,000)",2026-11_method_larger_n/comparison.csv,,qsvm_b1,linear,auc,untuned,32,32,16,14,0,0,14,16,0.022479775061752,-0.0211941964969653,0.0625
+"Larger cohorts (PE and echo labels, N up to 8,000)",2026-11_method_larger_n/comparison.csv,,qsvm_b1,rbf_cv,f1,tuned or matched classical,32,24,6,0,0,0,0,6,0.0062710900356465,-0.0093494338458796,0.796875
+"Larger cohorts (PE and echo labels, N up to 8,000)",2026-11_method_larger_n/comparison.csv,,qsvm_b1,rbf_cv,auc,tuned or matched classical,32,24,6,1,0,3,3,12,0.0067632870997746,-0.0166562596277847,0.046875
+"Larger cohorts (PE and echo labels, N up to 8,000)",2026-11_method_larger_n/comparison.csv,,qsvm_b1,logreg,f1,untuned,32,32,17,9,0,0,10,2,0.0273609461335823,-0.0111256498341805,0.0625
+"Larger cohorts (PE and echo labels, N up to 8,000)",2026-11_method_larger_n/comparison.csv,,qsvm_b1,logreg,auc,untuned,32,32,16,14,0,0,14,16,0.0222187121725447,-0.0205377928750725,0.0625
+"Larger cohorts (PE and echo labels, N up to 8,000)",2026-11_method_larger_n/comparison.csv,,qsvm_b0.25,rbf,f1,untuned,32,32,11,2,0,0,3,10,0.0128807226297066,-0.0148945089406256,0.0625
+"Larger cohorts (PE and echo labels, N up to 8,000)",2026-11_method_larger_n/comparison.csv,,qsvm_b0.25,rbf,auc,untuned,32,32,16,16,0,0,16,14,0.0131009649235083,-0.0163361151214002,0.0625
+"Larger cohorts (PE and echo labels, N up to 8,000)",2026-11_method_larger_n/comparison.csv,,qsvm_b0.25,linear,f1,untuned,32,32,21,6,0,0,8,3,0.0084760028981903,-0.0087175585696922,0.0625
+"Larger cohorts (PE and echo labels, N up to 8,000)",2026-11_method_larger_n/comparison.csv,,qsvm_b0.25,linear,auc,untuned,32,32,25,16,0,0,17,0,0.0115457520730957,-0.0006035934461779,0.0625
+"Larger cohorts (PE and echo labels, N up to 8,000)",2026-11_method_larger_n/comparison.csv,,qsvm_b0.25,rbf_cv,f1,tuned or matched classical,32,24,4,0,0,1,0,7,0.0028174457541029,-0.018199106506296,0.046875
+"Larger cohorts (PE and echo labels, N up to 8,000)",2026-11_method_larger_n/comparison.csv,,qsvm_b0.25,rbf_cv,auc,tuned or matched classical,32,24,10,1,0,4,2,9,0.0042673428653788,-0.0165753986566244,0.046875
+"Larger cohorts (PE and echo labels, N up to 8,000)",2026-11_method_larger_n/comparison.csv,,qsvm_b0.25,logreg,f1,untuned,32,32,20,6,0,0,8,2,0.0135662034373421,-0.0096080503273945,0.0625
+"Larger cohorts (PE and echo labels, N up to 8,000)",2026-11_method_larger_n/comparison.csv,,qsvm_b0.25,logreg,auc,untuned,32,32,25,12,0,0,12,0,0.0097899790770884,-0.0007112755754149,0.0625

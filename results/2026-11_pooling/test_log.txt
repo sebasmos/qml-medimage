@@ -1,0 +1,6 @@
+ok test_ex1
+ok test_ex2
+ok test_ex3
+ok test_ex4
+ok test_helpers
+5 tests passed

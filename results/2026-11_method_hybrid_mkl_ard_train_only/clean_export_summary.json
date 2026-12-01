@@ -1,0 +1,40 @@
+{
+  "experiment": "2026-11_method_hybrid_mkl_ard_train_only",
+  "export_commit": "74677a77b9ddac904cc73afaf15b9a3a7a45b95c",
+  "units_checked": 40,
+  "total_units": 400,
+  "fraction_checked": 0.1,
+  "prod_nodes": [
+    "node1314",
+    "node1323",
+    "node1326",
+    "node1332",
+    "node1333",
+    "node1378",
+    "node1389",
+    "node1392",
+    "node1398",
+    "node1402",
+    "node1403",
+    "node1408",
+    "node1410",
+    "node1412",
+    "node1413",
+    "node1414",
+    "node1702",
+    "node1703",
+    "node1803"
+  ],
+  "clean_nodes": [
+    "node1324",
+    "node1336"
+  ],
+  "strictly_disjoint_nodes": true,
+  "mean_abs_diff_auc": 1.047793869078939e-05,
+  "max_abs_diff_auc": 0.0004183400267737669,
+  "mean_abs_diff_f1": 2.5677184295429905e-05,
+  "max_abs_diff_f1": 0.007292572201294312,
+  "tolerance_auc_f1": 0.0042,
+  "substituted_cls_mismatches": 0,
+  "verdict": "REPRODUCED"
+}

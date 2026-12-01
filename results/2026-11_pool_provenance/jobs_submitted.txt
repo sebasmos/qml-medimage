@@ -1,0 +1,12 @@
+2026-11-25T13:59:11-05:00 | 30494783 | pp_smoke.sbatch | mit_quicktest | commit=f1b1b38b | Step 0 smoke (8 images x 2 encoders + 42837 pool image check)
+2026-11-25T14:09:58-05:00 | 30496180 | pp_run.sbatch --array=0-1 | mit_preemptable,mit_normal_gpu | commit=c33a7e7a | Step 0 500-image provenance check
+2026-11-25T14:13:53-05:00 | 30496180 | CANCELLED while PENDING (GPU Priority queue); switching to pre-registered pp_run_cpu.sbatch
+2026-11-25T14:13:53-05:00 | 30496562 | pp_run_cpu.sbatch --array=0-1 (32 CPUs) | mit_normal,mit_preemptable | commit=4781308a | Step 0 500-image provenance check on CPU
+2026-11-25T14:14:57-05:00 | 30496562 | CANCELLED while PENDING (32 CPUs > 24-28 idle CPUs); resubmitting native 16-CPU pp_run_cpu.sbatch
+2026-11-25T14:14:58-05:00 | 30496773 | pp_run_cpu.sbatch --array=0-1 (16 CPUs) | mit_normal,mit_preemptable | commit=4781308a | Step 0 500-image provenance check on 16-CPU nodes
+2026-11-25T14:18:56-05:00 | 30496773 | CANCELLED while PENDING; submitting short backfill GPU job (2 CPUs, 16G, 20m, mit_preemptable a100)
+2026-11-25T14:18:57-05:00 | 30497331 | pp_run.sbatch --array=0-1 (a100, 2 CPUs, 20m) | mit_preemptable | commit=89bd00a9 | Step 0 500-image provenance check on A100
+2026-11-25T14:21:16-05:00 | 30497331 | CANCELLED while PENDING; launching task 1 (rad-dino) on mit_quicktest (16 CPUs) and task 0 (medsiglip-v2) on mit_normal,mit_preemptable (24 CPUs)
+2026-11-25T14:21:17-05:00 | 30497657 | pp_run_cpu.sbatch --array=1 (rad-dino, 16 CPUs) | mit_quicktest | commit=6e49f755 | Step 0 500-image rad-dino provenance check
+2026-11-25T14:21:17-05:00 | 30497660 | pp_run_cpu.sbatch --array=0 (medsiglip-v2, 24 CPUs) | mit_normal,mit_preemptable | commit=6e49f755 | Step 0 500-image medsiglip-v2 provenance check
+2026-11-25T14:32:39-05:00 | 30498813 | pp_agg.sbatch | mit_quicktest | commit=d95569b7 | Step 0 aggregation on parts/ only

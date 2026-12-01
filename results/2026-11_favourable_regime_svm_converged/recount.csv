@@ -1,0 +1,104 @@
+quantity,recount,aggregate,agree
+"lead over the RBF SVM with no cap, medsiglip-448-v2, s0-9",0.04308442364287485,0.0430844236428748,1
+"adjusted p, RBF SVM with no cap, medsiglip-448-v2, s0-9",0.0234375,0.0234375,1
+"seeds ahead, RBF SVM with no cap, medsiglip-448-v2, s0-9",10.0,10.0,1
+"lead over the linear SVM with no cap, medsiglip-448-v2, s0-9",0.2553682232386625,0.2553682232386625,1
+"adjusted p, linear SVM with no cap, medsiglip-448-v2, s0-9",0.0234375,0.0234375,1
+"seeds ahead, linear SVM with no cap, medsiglip-448-v2, s0-9",10.0,10.0,1
+"lead over the best classical model, medsiglip-448-v2, s0-9",0.027426869481969974,0.0274268694819699,1
+"adjusted p, best classical model, medsiglip-448-v2, s0-9",0.0234375,0.0234375,1
+"seeds ahead, best classical model, medsiglip-448-v2, s0-9",10.0,10.0,1
+"lead over the RBF SVM with no cap, medsiglip-448-v2, s10-19",0.033133354607665845,0.0331333546076658,1
+"adjusted p, RBF SVM with no cap, medsiglip-448-v2, s10-19",0.0234375,0.0234375,1
+"seeds ahead, RBF SVM with no cap, medsiglip-448-v2, s10-19",10.0,10.0,1
+"lead over the linear SVM with no cap, medsiglip-448-v2, s10-19",0.2567627557352054,0.2567627557352055,1
+"adjusted p, linear SVM with no cap, medsiglip-448-v2, s10-19",0.0234375,0.0234375,1
+"seeds ahead, linear SVM with no cap, medsiglip-448-v2, s10-19",10.0,10.0,1
+"lead over the best classical model, medsiglip-448-v2, s10-19",0.01909052228486332,0.0190905222848633,1
+"adjusted p, best classical model, medsiglip-448-v2, s10-19",0.0234375,0.0234375,1
+"seeds ahead, best classical model, medsiglip-448-v2, s10-19",10.0,10.0,1
+"lead over the RBF SVM with no cap, medsiglip-448-v2, s0-19",0.03810888912527034,0.0381088891252703,1
+"adjusted p, RBF SVM with no cap, medsiglip-448-v2, s0-19",2.288818359375e-05,2.288818359375e-05,1
+"seeds ahead, RBF SVM with no cap, medsiglip-448-v2, s0-19",20.0,20.0,1
+"lead over the linear SVM with no cap, medsiglip-448-v2, s0-19",0.256065489486934,0.256065489486934,1
+"adjusted p, linear SVM with no cap, medsiglip-448-v2, s0-19",2.288818359375e-05,2.288818359375e-05,1
+"seeds ahead, linear SVM with no cap, medsiglip-448-v2, s0-19",20.0,20.0,1
+"lead over the best classical model, medsiglip-448-v2, s0-19",0.023258695883416648,0.0232586958834166,1
+"adjusted p, best classical model, medsiglip-448-v2, s0-19",2.288818359375e-05,2.288818359375e-05,1
+"seeds ahead, best classical model, medsiglip-448-v2, s0-19",20.0,20.0,1
+"lead over the RBF SVM with no cap, rad-dino, s0-9",0.023313122717441424,0.0233131227174414,1
+"adjusted p, RBF SVM with no cap, rad-dino, s0-9",0.0234375,0.0234375,1
+"seeds ahead, RBF SVM with no cap, rad-dino, s0-9",10.0,10.0,1
+"lead over the linear SVM with no cap, rad-dino, s0-9",0.24829415310427966,0.2482941531042796,1
+"adjusted p, linear SVM with no cap, rad-dino, s0-9",0.0234375,0.0234375,1
+"seeds ahead, linear SVM with no cap, rad-dino, s0-9",10.0,10.0,1
+"lead over the best classical model, rad-dino, s0-9",0.016491862567811988,0.016491862567812,1
+"adjusted p, best classical model, rad-dino, s0-9",0.0234375,0.0234375,1
+"seeds ahead, best classical model, rad-dino, s0-9",10.0,10.0,1
+"lead over the RBF SVM with no cap, rad-dino, s10-19",0.022479878027160328,0.0224798780271603,1
+"adjusted p, RBF SVM with no cap, rad-dino, s10-19",0.0234375,0.0234375,1
+"seeds ahead, RBF SVM with no cap, rad-dino, s10-19",10.0,10.0,1
+"lead over the linear SVM with no cap, rad-dino, s10-19",0.2607290004609439,0.2607290004609439,1
+"adjusted p, linear SVM with no cap, rad-dino, s10-19",0.0234375,0.0234375,1
+"seeds ahead, linear SVM with no cap, rad-dino, s10-19",10.0,10.0,1
+"lead over the best classical model, rad-dino, s10-19",0.011451618622132443,0.0114516186221324,1
+"adjusted p, best classical model, rad-dino, s10-19",0.0234375,0.0234375,1
+"seeds ahead, best classical model, rad-dino, s10-19",10.0,10.0,1
+"lead over the RBF SVM with no cap, rad-dino, s0-19",0.022896500372300878,0.0228965003723008,1
+"adjusted p, RBF SVM with no cap, rad-dino, s0-19",2.288818359375e-05,2.288818359375e-05,1
+"seeds ahead, RBF SVM with no cap, rad-dino, s0-19",20.0,20.0,1
+"lead over the linear SVM with no cap, rad-dino, s0-19",0.2545115767826118,0.2545115767826118,1
+"adjusted p, linear SVM with no cap, rad-dino, s0-19",2.288818359375e-05,2.288818359375e-05,1
+"seeds ahead, linear SVM with no cap, rad-dino, s0-19",20.0,20.0,1
+"lead over the best classical model, rad-dino, s0-19",0.013971740594972215,0.0139717405949722,1
+"adjusted p, best classical model, rad-dino, s0-19",2.288818359375e-05,2.288818359375e-05,1
+"seeds ahead, best classical model, rad-dino, s0-19",20.0,20.0,1
+quantum SVM: CV fits,15000.0,15000.0,1
+"quantum SVM: CV fits at the cap, this run",0.0,0.0,1
+quantum SVM: CV fits with no cap that ended within the limit,15000.0,15000.0,1
+quantum SVM: CV fits with no cap that did not end within the limit,0.0,0.0,1
+quantum SVM: scored fits with no cap that ended within the limit,200.0,200.0,1
+RBF SVM: CV fits,180000.0,180000.0,1
+"RBF SVM: CV fits at the cap, this run",3250.0,3250.0,1
+RBF SVM: CV fits with no cap that ended within the limit,180000.0,180000.0,1
+RBF SVM: CV fits with no cap that did not end within the limit,0.0,0.0,1
+RBF SVM: scored fits with no cap that ended within the limit,200.0,200.0,1
+linear SVM: CV fits,13000.0,13000.0,1
+"linear SVM: CV fits at the cap, this run",0.0,0.0,1
+linear SVM: CV fits with no cap that ended within the limit,13000.0,13000.0,1
+linear SVM: CV fits with no cap that did not end within the limit,0.0,0.0,1
+linear SVM: scored fits with no cap that ended within the limit,200.0,200.0,1
+quantum SVM: stored CV fits at the cap (stage 5 grid),0.0,0.0,1
+quantum SVM: stored scored fits at the cap,0.0,0.0,1
+RBF SVM: stored CV fits at the cap (stage 5 grid),3266.0,3266.0,1
+RBF SVM: stored scored fits at the cap,1.0,1.0,1
+linear SVM: stored CV fits at the cap (stage 5 grid),0.0,0.0,1
+linear SVM: stored scored fits at the cap,0.0,0.0,1
+"combined table: lead over the best classical model of the fully enlarged set, medsiglip-448-v2, s0-9",0.024062688366485806,0.0240626883664858,1
+"combined table: adjusted p, medsiglip-448-v2, s0-9",0.0234375,0.0234375,1
+"combined table: seeds ahead, medsiglip-448-v2, s0-9",10.0,10.0,1
+"combined table: lead over the best classical model of the fully enlarged set, medsiglip-448-v2, s10-19",0.016229124561216925,0.0162291245612169,1
+"combined table: adjusted p, medsiglip-448-v2, s10-19",0.0234375,0.0234375,1
+"combined table: seeds ahead, medsiglip-448-v2, s10-19",10.0,10.0,1
+"combined table: lead over the best classical model of the fully enlarged set, medsiglip-448-v2, s0-19",0.020145906463851365,0.0201459064638513,1
+"combined table: adjusted p, medsiglip-448-v2, s0-19",2.288818359375e-05,2.288818359375e-05,1
+"combined table: seeds ahead, medsiglip-448-v2, s0-19",20.0,20.0,1
+"combined table: lead over the best classical model of the fully enlarged set, rad-dino, s0-9",0.014724674679998606,0.0147246746799986,1
+"combined table: adjusted p, rad-dino, s0-9",0.0234375,0.0234375,1
+"combined table: seeds ahead, rad-dino, s0-9",10.0,10.0,1
+"combined table: lead over the best classical model of the fully enlarged set, rad-dino, s10-19",0.011700173740382337,0.0117001737403823,1
+"combined table: adjusted p, rad-dino, s10-19",0.0234375,0.0234375,1
+"combined table: seeds ahead, rad-dino, s10-19",10.0,10.0,1
+"combined table: lead over the best classical model of the fully enlarged set, rad-dino, s0-19",0.013212424210190471,0.0132124242101904,1
+"combined table: adjusted p, rad-dino, s0-19",2.288818359375e-05,2.288818359375e-05,1
+"combined table: seeds ahead, rad-dino, s0-19",20.0,20.0,1
+"combined table: lead at 4 qubits, medsiglip-448-v2",0.007146402864943458,0.0071464028649434,1
+"combined table: lead at 6 qubits, medsiglip-448-v2",0.010726695741587772,0.0107266957415877,1
+"combined table: lead at 8 qubits, medsiglip-448-v2",0.018079636918058355,0.0180796369180583,1
+"combined table: lead at 11 qubits, medsiglip-448-v2",0.025660390738573912,0.0256603907385739,1
+"combined table: lead at 16 qubits, medsiglip-448-v2",0.03911640605609332,0.0391164060560933,1
+"combined table: lead at 4 qubits, rad-dino",0.0025210084033613356,0.0025210084033613,1
+"combined table: lead at 6 qubits, rad-dino",0.008202141616140112,0.0082021416161401,1
+"combined table: lead at 8 qubits, rad-dino",0.015354749494734605,0.0153547494947346,1
+"combined table: lead at 11 qubits, rad-dino",0.019166400737510185,0.0191664007375101,1
+"combined table: lead at 16 qubits, rad-dino",0.020817820799205754,0.0208178207992057,1

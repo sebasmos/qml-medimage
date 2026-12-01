@@ -1,0 +1,93 @@
+{
+  "n_b01_units": 1200,
+  "n_b01b_c12_seeds": 100,
+  "n_b01b_c7m_seeds": 100,
+  "b01b_reading0_valid": true,
+  "b01b_reading0_max_diff": 0.0,
+  "r1_n_ahead_to": 1,
+  "r1_n_ahead_t": 2,
+  "r1_ahead_cells_to": [
+    "fmnist_coat_pullover:q64:HB_avg_minus_C7t_avg"
+  ],
+  "r1_n_behind_to": 41,
+  "r1_n_behind_t": 42,
+  "total_test_rows_outside_range": 3518,
+  "max_abs_test_angle": 96.16078861979432,
+  "n_verdicts_checked": 122,
+  "n_changed": 9,
+  "overall_status": "CHANGED",
+  "changed_items": [
+    {
+      "group": "B01_Reading1_80cells",
+      "item": "dyrk1a:q12:HB_cka_select_minus_C7t_cka_select",
+      "verdict_t": "no difference",
+      "verdict_to": "behind",
+      "value_t": -0.0039199235232067,
+      "value_to": -0.004627623945147677
+    },
+    {
+      "group": "B01_Reading1_80cells",
+      "item": "fmnist_coat_pullover:q4:HB_avg_minus_C7t_avg",
+      "verdict_t": "behind",
+      "verdict_to": "no difference",
+      "value_t": -0.0027128888888888,
+      "value_to": -0.002350222222222228
+    },
+    {
+      "group": "B01_Reading1_80cells",
+      "item": "fmnist_coat_pullover:q4:HB_alignf_minus_C7t_alignf",
+      "verdict_t": "behind",
+      "verdict_to": "no difference",
+      "value_t": -0.0042897777777777,
+      "value_to": -0.0038079999999999937
+    },
+    {
+      "group": "B01_Reading1_80cells",
+      "item": "fmnist_coat_pullover:q64:pqk_cv_minus_rbf_cv",
+      "verdict_t": "no difference",
+      "verdict_to": "behind",
+      "value_t": -0.0013911111111111,
+      "value_to": -0.003711111111111113
+    },
+    {
+      "group": "B01_Reading1_80cells",
+      "item": "fmnist_coat_pullover:q64:fid_cv_minus_bar_cvsel",
+      "verdict_t": "behind",
+      "verdict_to": "no difference",
+      "value_t": -0.0044995555555555,
+      "value_to": -0.0015777777777778057
+    },
+    {
+      "group": "B01_Reading1_80cells",
+      "item": "fmnist_coat_pullover:q64:HB_cka_select_minus_C7t_cka_select",
+      "verdict_t": "ahead",
+      "verdict_to": "no difference",
+      "value_t": 0.0038924444444444,
+      "value_to": 0.0009724444444444613
+    },
+    {
+      "group": "B01_Reading3_planted",
+      "item": "fmnist_coat_pullover:q8:pqk_cv_minus_rbf_cv",
+      "verdict_t": "NOT detected",
+      "verdict_to": "detected",
+      "value_t": 0.0012165744579807,
+      "value_to": 0.0023316136967606316
+    },
+    {
+      "group": "B01b_controls",
+      "item": "HB_cka_select_minus_C12_cka_select",
+      "verdict_t": "survives",
+      "verdict_to": "does not survive",
+      "value_t": 0.0039475555555555,
+      "value_to": 0.0010275555555555715
+    },
+    {
+      "group": "B01b_controls",
+      "item": "HB_cka_select_minus_C7m_cka_select",
+      "verdict_t": "does not survive",
+      "verdict_to": "survives",
+      "value_t": 0.0014515555555555,
+      "value_to": 0.005396444444444442
+    }
+  ]
+}

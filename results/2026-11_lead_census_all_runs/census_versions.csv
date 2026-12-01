@@ -1,0 +1,5 @@
+version,contrasts,families,contrasts_with_p,ahead_on_mean,behind_on_mean,equal_on_mean,no_mean_stored,ahead_raw_p_lt_0_05,behind_raw_p_lt_0_05,ahead_after_holm,behind_after_holm,ahead_after_holm_and_stored_holm,interval_above_0_no_p,interval_below_0_no_p
+V1 all stored contrasts,89288,3821,85262,40953,48168,135,32,19833,21711,3891,7052,3702,570,1284
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,86647,3663,82890,39909,46571,135,32,18888,20493,3607,6797,3419,515,1095
+V3 additionally without the experiments on the earlier embedding files,86338,3649,82587,39837,46334,135,32,18884,20380,3607,6797,3419,515,1095
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,86530,3660,82779,39884,46479,135,32,18888,20459,3607,6863,3419,515,1095

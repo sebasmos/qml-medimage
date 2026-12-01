@@ -1,0 +1,21 @@
+folder,quantum_arm,comparator,comparator_class_what_it_is,contrasts,largest_family,ahead_on_mean,behind_on_mean,ahead_after_holm,behind_after_holm,ahead_by_the_holm_stored_in_the_folder,behind_by_the_holm_stored_in_the_folder
+2026-11_bands_two_repetition_edges,r2_k0j0,best:pool,best tuned classical set,180,15,9,171,0,92,0,92
+2026-11_bands_two_repetition_edges,r2_k0j0,svm_rbf_cv (stored grid),tuned or matched classical,180,15,88,92,0,0,0,0
+2026-11_bands_two_repetition_edges,r2_k0j0,svm_rbf_cv (wide grid),tuned or matched classical,180,15,108,72,0,1,0,1
+2026-11_bands_two_repetition_edges,r2_k1j0,best:pool,best tuned classical set,176,15,8,168,0,87,0,87
+2026-11_bands_two_repetition_edges,r2_k1j0,svm_rbf_cv (stored grid),tuned or matched classical,176,15,98,78,0,0,0,0
+2026-11_bands_two_repetition_edges,r2_k1j0,svm_rbf_cv (wide grid),tuned or matched classical,176,15,114,62,0,0,0,0
+2026-11_bands_two_repetition_edges,r2_k2j0,best:pool,best tuned classical set,140,14,9,131,0,72,0,66
+2026-11_bands_two_repetition_edges,r2_k2j0,svm_rbf_cv (stored grid),tuned or matched classical,140,14,85,55,0,0,0,0
+2026-11_bands_two_repetition_edges,r2_k2j0,svm_rbf_cv (wide grid),tuned or matched classical,140,14,94,46,0,0,0,0
+2026-11_bands_two_repetition_edges,r2_k3j0,best:pool,best tuned classical set,124,13,10,114,0,68,0,63
+2026-11_bands_two_repetition_edges,r2_k3j0,svm_rbf_cv (stored grid),tuned or matched classical,124,13,72,52,0,0,0,0
+2026-11_bands_two_repetition_edges,r2_k3j0,svm_rbf_cv (wide grid),tuned or matched classical,124,13,76,48,0,0,0,0
+2026-11_two_repetition_finding_labels_widegrid,r2_C1,best:pool,best tuned classical set,1080,90,4,1076,0,331,0,937
+2026-11_two_repetition_finding_labels_widegrid,r2_C1,svm_rbf_cv (wide grid),tuned or matched classical,1080,90,111,969,0,130,1,281
+2026-11_two_repetition_finding_labels_widegrid,r2_g1,best:pool,best tuned classical set,1052,90,68,984,0,252,0,657
+2026-11_two_repetition_finding_labels_widegrid,r2_g1,svm_rbf_cv (first-run grid),tuned or matched classical,1076,90,546,530,0,0,1,1
+2026-11_two_repetition_finding_labels_widegrid,r2_tuned,best:full,best tuned classical set,336,34,51,285,0,60,0,115
+2026-11_two_repetition_finding_labels_widegrid,r2_tuned,best:pca,best tuned classical set,1080,90,605,475,0,0,0,3
+2026-11_two_repetition_finding_labels_widegrid,r2_tuned,best:pool,best tuned classical set,1080,90,66,1014,0,251,0,671
+2026-11_two_repetition_finding_labels_widegrid,r2_tuned,svm_rbf_cv (wide grid),tuned or matched classical,1080,90,513,567,0,0,2,2

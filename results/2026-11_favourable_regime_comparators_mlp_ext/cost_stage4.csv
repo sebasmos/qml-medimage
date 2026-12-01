@@ -1,0 +1,6 @@
+item,fits_per_fold,cpu_hours_lower_bound,cpu_hours_with_profile_epochs
+"stored stage 3, as stored (16 CPUs x the stored wall time of the stage; for a unit that was run in two parts this is the last part only)",336,3365.85288888889,3365.85288888889
+"stored stage 3, from the stored seconds of all its fits (same method as the rows below)",336,4232.593585201197,4232.593585201197
+"stage 4, fits that exist in the stored run, run again to patience 800",294,7367.829819962034,8009.202378306191
+"stage 4, fits of the two new networks (1280, 640) and (640, 320, 160)",84,7117.441868065649,7740.22843650585
+"stage 4, total",378,14485.271688027684,15749.430814812044

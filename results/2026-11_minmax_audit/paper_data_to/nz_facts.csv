@@ -1,0 +1,63 @@
+key,value,note
+n_tasks,60,"tasks (encoder, q, seed)"
+test_rows_min,237,"test rows per task, smallest"
+test_rows_max,238,"test rows per task, largest"
+test_prevalence_mean,0.3038027869375598,"share of the positive class among the test rows, mean over tasks"
+f1_all_positive_mean,0.46602567501968256,"F1 of labelling every test row positive, 2p/(1+p), mean over tasks"
+arm_f1_mean_min,0.49156450938674434,smallest cell mean of test F1 over all arms of cell_summary.csv
+arm_f1_mean_max,0.5392887660235276,largest cell mean of test F1 over all arms
+arm_auc_mean_min,0.6623624980029,smallest cell mean of test AUC over all arms
+arm_auc_mean_max,0.7045890963442323,largest cell mean of test AUC over all arms
+f1_sd_seeds_min,0.01298958787595887,"smallest standard deviation of test F1 between seeds, over arms and cells"
+f1_sd_seeds_max,0.05447960195901356,largest standard deviation of test F1 between seeds
+rbf_gamma_not_numeric,11,tasks of 60 that select a gamma given by name (scale)
+rbf_grid_C,0.01 0.1 1 10 100,grid of C of the tuned RBF SVM (qml_exact.svm.RBF_GRID)
+rbf_grid_gamma,scale 0.01 0.1 1,grid of gamma of the tuned RBF SVM
+rbf_C_at_upper_edge,15,tasks of 60 that select the largest C
+rbf_C_at_lower_edge,0,tasks of 60 that select the smallest C
+rbf_gamma_at_lower_edge,24,tasks of 60 that select the smallest numeric gamma
+rbf_gamma_at_upper_edge,6,tasks of 60 that select the largest numeric gamma
+rbf_corner_largest_C_smallest_gamma,11,tasks of 60 at that corner of the grid
+rbf_any_edge,34,tasks of 60 with C or gamma at an edge of the grid
+f1_mean_rad-dino_q4_rbf_cv,0.5189748224085006,"cell mean of test F1, tuned RBF SVM"
+f1_mean_rad-dino_q4_rbf_bal,0.5204400424590908,"cell mean of test F1, RBF SVM with C = 1"
+f1_mean_rad-dino_q4_linear_bal,0.5202596180858785,"cell mean of test F1, linear SVM with C = 1"
+f1_mean_rad-dino_q6_rbf_cv,0.5327277027966393,"cell mean of test F1, tuned RBF SVM"
+f1_mean_rad-dino_q6_rbf_bal,0.5201246523570623,"cell mean of test F1, RBF SVM with C = 1"
+f1_mean_rad-dino_q6_linear_bal,0.531955303314863,"cell mean of test F1, linear SVM with C = 1"
+f1_mean_rad-dino_q8_rbf_cv,0.5220535704292633,"cell mean of test F1, tuned RBF SVM"
+f1_mean_rad-dino_q8_rbf_bal,0.5125956849159524,"cell mean of test F1, RBF SVM with C = 1"
+f1_mean_rad-dino_q8_linear_bal,0.5290144476466717,"cell mean of test F1, linear SVM with C = 1"
+f1_mean_medsiglip-448_q4_rbf_cv,0.49156450938674434,"cell mean of test F1, tuned RBF SVM"
+f1_mean_medsiglip-448_q4_rbf_bal,0.5088527656963535,"cell mean of test F1, RBF SVM with C = 1"
+f1_mean_medsiglip-448_q4_linear_bal,0.50837911992676,"cell mean of test F1, linear SVM with C = 1"
+f1_mean_medsiglip-448_q6_rbf_cv,0.5170326431001973,"cell mean of test F1, tuned RBF SVM"
+f1_mean_medsiglip-448_q6_rbf_bal,0.5189173479032387,"cell mean of test F1, RBF SVM with C = 1"
+f1_mean_medsiglip-448_q6_linear_bal,0.5203523955889114,"cell mean of test F1, linear SVM with C = 1"
+f1_mean_medsiglip-448_q8_rbf_cv,0.530568552009182,"cell mean of test F1, tuned RBF SVM"
+f1_mean_medsiglip-448_q8_rbf_bal,0.5092461660568837,"cell mean of test F1, RBF SVM with C = 1"
+f1_mean_medsiglip-448_q8_linear_bal,0.5199444648610224,"cell mean of test F1, linear SVM with C = 1"
+medsiglip_q8_minus_rbfcv_f1_arms,15,"quantum arms (noiseless exact, noiseless shots and three levels, psd and raw)"
+medsiglip_q8_minus_rbfcv_f1_min,-0.015060233028225494,most negative mean difference over those arms
+medsiglip_q8_minus_rbfcv_f1_max,-0.007170457943332509,least negative mean difference over those arms
+medsiglip_q8_minus_rbfcv_f1_p_min,0.0234375,smallest uncorrected p over those arms
+medsiglip_q8_minus_rbfcv_f1_p_max,0.29296875,largest uncorrected p over those arms
+medsiglip_q8_minus_rbfcv_f1_holm_min,0.140625,smallest Holm-adjusted p over those arms
+q_minus_rbfcv_test_f1_t90_edge_max_all_arms,0.034063770287134656,"largest absolute edge of the Student t 90 percent interval, all cells and all quantum arms"
+q_minus_rbfcv_test_f1_t90_edge_max_reading_arms,0.034063770287134656,"the same for the two arms of reading N2 (noiseless exact; base level, 4,096 shots, psd)"
+q_minus_rbfcv_test_f1_holm_min_all_arms,0.140625,"smallest Holm-adjusted p, all cells and all quantum arms"
+q_minus_rbfcv_test_auc_t90_edge_max_all_arms,0.02887839522242002,"largest absolute edge of the Student t 90 percent interval, all cells and all quantum arms"
+q_minus_rbfcv_test_auc_t90_edge_max_reading_arms,0.025287027123998856,"the same for the two arms of reading N2 (noiseless exact; base level, 4,096 shots, psd)"
+q_minus_rbfcv_test_auc_holm_min_all_arms,0.15234375,"smallest Holm-adjusted p, all cells and all quantum arms"
+q_minus_noiseless_test_f1_exp_half_t90_edge_max,0.012146817515845842,"largest absolute edge of the Student t 90 percent interval of the change against the noiseless kernel, six cells, psd"
+q_minus_noiseless_test_f1_exp_base_t90_edge_max,0.010878421670279009,"largest absolute edge of the Student t 90 percent interval of the change against the noiseless kernel, six cells, psd"
+q_minus_noiseless_test_f1_exp_double_t90_edge_max,0.018321419584069222,"largest absolute edge of the Student t 90 percent interval of the change against the noiseless kernel, six cells, psd"
+q_minus_noiseless_test_f1_shots_half_t90_edge_max,0.009980012756656855,"largest absolute edge of the Student t 90 percent interval of the change against the noiseless kernel, six cells, psd"
+q_minus_noiseless_test_f1_shots_base_t90_edge_max,0.009612012753249053,"largest absolute edge of the Student t 90 percent interval of the change against the noiseless kernel, six cells, psd"
+q_minus_noiseless_test_f1_shots_double_t90_edge_max,0.013090969186149352,"largest absolute edge of the Student t 90 percent interval of the change against the noiseless kernel, six cells, psd"
+q_minus_noiseless_test_auc_exp_half_t90_edge_max,0.002268433291682395,"largest absolute edge of the Student t 90 percent interval of the change against the noiseless kernel, six cells, psd"
+q_minus_noiseless_test_auc_exp_base_t90_edge_max,0.003826748283989756,"largest absolute edge of the Student t 90 percent interval of the change against the noiseless kernel, six cells, psd"
+q_minus_noiseless_test_auc_exp_double_t90_edge_max,0.007215534848171009,"largest absolute edge of the Student t 90 percent interval of the change against the noiseless kernel, six cells, psd"
+q_minus_noiseless_test_auc_shots_half_t90_edge_max,0.004660536595693423,"largest absolute edge of the Student t 90 percent interval of the change against the noiseless kernel, six cells, psd"
+q_minus_noiseless_test_auc_shots_base_t90_edge_max,0.004010251298669974,"largest absolute edge of the Student t 90 percent interval of the change against the noiseless kernel, six cells, psd"
+q_minus_noiseless_test_auc_shots_double_t90_edge_max,0.004950301950013825,"largest absolute edge of the Student t 90 percent interval of the change against the noiseless kernel, six cells, psd"

@@ -1,0 +1,33 @@
+% src: results/2026-11_rerun_v2/cell_means.csv (MedSigLIP v2; qsvm_paper_* = saved trace-normalised train kernel with raw test kernel, qsvm_* = both raw; 10 seeds)
+% data: data/a_cell_means.csv <- results/2026-11_rerun_v2/cell_means.csv (commit eeea02566d, md5 86eb6b60a7033407bd13e518abab83c2)
+% data: data/a_comparison.csv <- results/2026-11_rerun_v2/comparison.csv (commit eeea02566d, md5 1eecef17ba461cb9d0d72902606f7c99)
+\begin{table}[!htbp]
+\centering\small
+\caption{Pitfall 1, kernel scaling: the original scaling path (train Gram divided by its trace, test block raw) against the corrected raw kernels, MedSigLIP v2, mean over 10 seeds.}
+\label{tab:pitfall_scaling}
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.05}
+\fit{\begin{tabular}{rcccccccc}
+\toprule
+\multirow{2}{*}{\textbf{$q$}} & \multicolumn{4}{c}{\textbf{Unweighted SVC}} & \multicolumn{4}{c}{\textbf{Class-weighted SVC}} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+ & \multicolumn{2}{c}{Training-only scaling} & \multicolumn{2}{c}{Matched scaling} & \multicolumn{2}{c}{Training-only scaling} & \multicolumn{2}{c}{Matched scaling} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+ & Test F1 & Train F1 & Test F1 & Train F1 & Test F1 & Train F1 & Test F1 & Train F1 \\
+\midrule
+2 & \pcn{0.307}{30.7} & \slcell{\pcn{0.000}{0.0}} & \pcn{0.000}{0.0} & \pcn{0.001}{0.1} & \pcn{0.500}{50.0} & \pcn{0.234}{23.4} & \pcn{0.501}{50.1} & \pcn{0.512}{51.2} \\
+3 & \pcn{0.368}{36.8} & \slcell{\pcn{0.000}{0.0}} & \pcn{0.019}{1.9} & \pcn{0.035}{3.5} & \pcn{0.498}{49.8} & \pcn{0.234}{23.4} & \pcn{0.495}{49.5} & \pcn{0.515}{51.5} \\
+4 & \pcn{0.433}{43.3} & \slcell{\pcn{0.000}{0.0}} & \pcn{0.240}{24.0} & \pcn{0.251}{25.1} & \pcn{0.501}{50.1} & \pcn{0.234}{23.4} & \pcn{0.506}{50.6} & \pcn{0.519}{51.9} \\
+5 & \pcn{0.436}{43.6} & \slcell{\pcn{0.000}{0.0}} & \pcn{0.258}{25.8} & \pcn{0.275}{27.5} & \pcn{0.507}{50.7} & \pcn{0.234}{23.4} & \pcn{0.520}{52.0} & \pcn{0.536}{53.6} \\
+6 & \pcn{0.432}{43.2} & \slcell{\pcn{0.000}{0.0}} & \pcn{0.281}{28.1} & \pcn{0.317}{31.7} & \pcn{0.514}{51.4} & \pcn{0.234}{23.4} & \pcn{0.517}{51.7} & \pcn{0.553}{55.3} \\
+8 & \pcn{0.466}{46.6} & \slcell{\pcn{0.000}{0.0}} & \pcn{0.326}{32.6} & \pcn{0.369}{36.9} & \pcn{0.523}{52.3} & \pcn{0.234}{23.4} & \pcn{0.523}{52.3} & \pcn{0.586}{58.6} \\
+9 & \pcn{0.465}{46.5} & \slcell{\pcn{0.000}{0.0}} & \pcn{0.330}{33.0} & \pcn{0.397}{39.7} & \pcn{0.527}{52.7} & \pcn{0.234}{23.4} & \pcn{0.546}{54.6} & \pcn{0.601}{60.1} \\
+10 & \pcn{0.506}{50.6} & \slcell{\pcn{0.000}{0.0}} & \pcn{0.378}{37.8} & \pcn{0.458}{45.8} & \pcn{0.535}{53.5} & \pcn{0.234}{23.4} & \pcn{0.550}{55.0} & \pcn{0.633}{63.3} \\
+11 & \pcn{0.514}{51.4} & \slcell{\pcn{0.000}{0.0}} & \pcn{0.410}{41.0} & \pcn{0.484}{48.4} & \pcn{0.538}{53.8} & \pcn{0.234}{23.4} & \pcn{0.549}{54.9} & \pcn{0.650}{65.0} \\
+12 & \pcn{0.511}{51.1} & \slcell{\pcn{0.000}{0.0}} & \pcn{0.405}{40.5} & \pcn{0.503}{50.3} & \pcn{0.537}{53.7} & \pcn{0.234}{23.4} & \pcn{0.565}{56.5} & \pcn{0.663}{66.3} \\
+16 & \pcn{0.495}{49.5} & \slcell{\pcn{0.000}{0.0}} & \pcn{0.412}{41.2} & \pcn{0.587}{58.7} & \pcn{0.536}{53.6} & \pcn{0.234}{23.4} & \pcn{0.550}{55.0} & \pcn{0.725}{72.5} \\
+\midrule
+\rowcolor{gainblue}\textbf{Mean} & \textbf{\pcn{0.449}{44.9}} & \textbf{\pcn{0.000}{0.0}} & \textbf{\pcn{0.278}{27.8}} & \textbf{\pcn{0.334}{33.4}} & \textbf{\pcn{0.520}{52.0}} & \textbf{\pcn{0.234}{23.4}} & \textbf{\pcn{0.529}{52.9}} & \textbf{\pcn{0.590}{59.0}} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Red: training F1 = \pct{0.000}{0.0} with positive test F1, the signature of mismatched train and test kernel scales. Corrected = both Grams raw (unit diagonal). Proportions in percent; differences in percentage points.}
+\end{table}

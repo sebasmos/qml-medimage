@@ -1,0 +1,24 @@
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{Bands A and B per cell on the 36,837-row pool (primary analysis: scaling fitted on the training rows, all 6,000 test rows, twenty training draws of 1,896 rows): mean test F$_1$, the difference quantum kernel SVM minus comparator and its 90\% two-level interval (draws and test rows).}
+\label{tab:pool_bands_cells}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{lrrrrcrrrrrc}
+\toprule
+ & & \multicolumn{6}{c}{\textbf{Band A, unweighted}} & \multicolumn{4}{c}{\textbf{Band B, class-weighted}} \\
+\cmidrule(lr){3-8}\cmidrule(lr){9-12}
+\textbf{Encoder} & $q$ & QSVM & Linear & Diff. & 90\% interval & Holm $p$ & Diff. on 2,370 rows & QSVM & RBF & Diff. & 90\% interval \\
+\midrule
+RAD-DINO & 4 & \pcn{0.151}{15.1} & \pcn{0.017}{1.7} & \scell{+\pcn{0.134}{13.4}} & [+\pcn{0.093}{9.3}, +\pcn{0.177}{17.7}] & 0.008 & +0.194 & \pcn{0.545}{54.5} & \pcn{0.543}{54.3} & \tcell{+\pcn{0.002}{0.2}} & [\pcn{0.000}{0.0}, +\pcn{0.004}{0.4}] \\
+ & 8 & \pcn{0.319}{31.9} & \pcn{0.052}{5.2} & \scell{+\pcn{0.267}{26.7}} & [+\pcn{0.222}{22.2}, +\pcn{0.308}{30.8}] & 0.008 & +0.284 & \pcn{0.555}{55.5} & \pcn{0.554}{55.4} & \tcell{+\pcn{0.001}{0.1}} & [$-$\pcn{0.001}{0.1}, +\pcn{0.003}{0.3}] \\
+ & 12 & \pcn{0.371}{37.1} & \pcn{0.124}{12.4} & \scell{+\pcn{0.247}{24.7}} & [+\pcn{0.194}{19.4}, +\pcn{0.297}{29.7}] & 0.008 & +0.316 & \pcn{0.563}{56.3} & \pcn{0.563}{56.3} & \tcell{\pcn{0.000}{0.0}} & [$-$\pcn{0.002}{0.2}, +\pcn{0.001}{0.1}] \\
+ & 16 & \pcn{0.396}{39.6} & \pcn{0.153}{15.3} & \scell{+\pcn{0.243}{24.3}} & [+\pcn{0.184}{18.4}, +\pcn{0.296}{29.6}] & 0.008 & +0.251 & \pcn{0.565}{56.5} & \pcn{0.569}{56.9} & \tcell{$-$\pcn{0.003}{0.3}} & [$-$\pcn{0.006}{0.6}, $-$\pcn{0.001}{0.1}] \\
+\midrule
+MedSigLIP & 4 & \pcn{0.255}{25.5} & \pcn{0.000}{0.0} & \scell{+\pcn{0.255}{25.5}} & [+\pcn{0.205}{20.5}, +\pcn{0.304}{30.4}] & 0.008 & +0.240 & \pcn{0.537}{53.7} & \pcn{0.534}{53.4} & \tcell{+\pcn{0.003}{0.3}} & [\pcn{0.000}{0.0}, +\pcn{0.006}{0.6}] \\
+ & 8 & \pcn{0.380}{38.0} & \pcn{0.127}{12.7} & \scell{+\pcn{0.253}{25.3}} & [+\pcn{0.184}{18.4}, +\pcn{0.316}{31.6}] & 0.008 & +0.294 & \pcn{0.564}{56.4} & \pcn{0.561}{56.1} & \tcell{+\pcn{0.003}{0.3}} & [+\pcn{0.001}{0.1}, +\pcn{0.005}{0.5}] \\
+ & 12 & \pcn{0.434}{43.4} & \pcn{0.393}{39.3} & \wcell{+\pcn{0.041}{4.1}} & [+\pcn{0.002}{0.2}, +\pcn{0.086}{8.6}] & 0.164 & +0.049 & \pcn{0.580}{58.0} & \pcn{0.580}{58.0} & \tcell{\pcn{0.000}{0.0}} & [$-$\pcn{0.001}{0.1}, +\pcn{0.002}{0.2}] \\
+ & 16 & \pcn{0.444}{44.4} & \pcn{0.406}{40.6} & \wcell{+\pcn{0.037}{3.7}} & [$-$\pcn{0.006}{0.6}, +\pcn{0.087}{8.7}] & 0.179 & +0.024 & \pcn{0.572}{57.2} & \pcn{0.578}{57.8} & \slcell{$-$\pcn{0.005}{0.5}} & [$-$\pcn{0.008}{0.8}, $-$\pcn{0.003}{0.3}] \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Band A: unweighted quantum kernel SVM against the unweighted linear SVM; Band B: class-weighted quantum kernel SVM against the class-weighted RBF SVM. Holm $p$: two-level bootstrap test, adjusted over the cells. Dark green: ahead after the correction; red: behind after the correction; no shading: no difference after the correction. Proportions in percent; differences in percentage points.}
+\end{table}

@@ -1,0 +1,18 @@
+model,q,seed,check,n_points_stored,n_points_this_run,n_points_compared,n_points_equal_in_all_five_folds,max_abs_diff_fold_accuracy,mean_abs_diff_cv_accuracy,same_stage_and_order,host
+medsiglip-448-v2,16,0,"perceptron, pca: fits of this run (one node) against the stored table of fits",1764,1764,1764,187,0.2955145118733509,0.003957440403370533,1764,node1911
+medsiglip-448-v2,16,0,"perceptron, full: fits of this run (one node) against the stored table of fits",576,576,576,576,0.0,0.0,576,node1607
+medsiglip-448-v2,16,0,"perceptron, pca: stored staged code (stages 0 and 1) against the single pass of this folder, same CPU model",324,324,324,324,0.0,,324,node1610
+medsiglip-448-v2,16,0,"perceptron, full: stored staged code (stages 0 and 1) against the single pass of this folder, same CPU model",576,576,576,576,0.0,,576,node1604;node1607
+rad-dino,16,0,"perceptron, pca: fits of this run (one node) against the stored table of fits",1764,1764,1764,1764,0.0,0.0,1764,node1911
+rad-dino,16,0,"perceptron, full: fits of this run (one node) against the stored table of fits",576,576,576,571,0.03430079155672816,3.38808074495831e-05,576,node1610
+rad-dino,16,0,"perceptron, pca: stored staged code (stages 0 and 1) against the single pass of this folder, same CPU model",324,324,324,324,0.0,,324,node1604;node1607
+rad-dino,16,0,"perceptron, full: stored staged code (stages 0 and 1) against the single pass of this folder, same CPU model",576,576,576,576,0.0,,576,node1603;node1609
+rad-dino,16,0,"perceptron, pca, repeated after the fits were put into one pool: stored staged code (stages 0 and 1) against the single pass of this folder, same CPU model",324,324,324,324,0.0,,324,node1609
+medsiglip-448-v2,16,10,"perceptron, pca: fits of this run (one node) against the stored table of fits",1764,1764,1764,180,0.44854881266490765,0.003765353199558761,1764,node1907
+medsiglip-448-v2,16,10,"perceptron, full: fits of this run (one node) against the stored table of fits",576,576,576,576,0.0,0.0,576,node1607
+medsiglip-448-v2,16,10,"perceptron, pca: stored staged code (stages 0 and 1) against the single pass of this folder, same CPU model",324,324,324,324,0.0,,324,node1604;node1607
+medsiglip-448-v2,16,10,"perceptron, full: stored staged code (stages 0 and 1) against the single pass of this folder, same CPU model",576,576,576,576,0.0,,576,node1913
+rad-dino,16,10,"perceptron, pca: fits of this run (one node) against the stored table of fits",1764,1579,1579,181,0.3693931398416886,0.0031268421219732426,1579,node3616
+rad-dino,16,10,"perceptron, full: fits of this run (one node) against the stored table of fits",576,576,576,576,0.0,0.0,576,node1609
+rad-dino,16,10,"perceptron, pca: stored staged code (stages 0 and 1) against the single pass of this folder, same CPU model",324,324,324,324,0.0,,324,node1604;node1609
+rad-dino,16,10,"perceptron, full: stored staged code (stages 0 and 1) against the single pass of this folder, same CPU model",576,576,576,576,0.0,,576,node1913

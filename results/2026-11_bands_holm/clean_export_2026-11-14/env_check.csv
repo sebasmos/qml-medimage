@@ -1,0 +1,8 @@
+package,recorded,now,same,key_package
+joblib,1.4.2,1.4.2,True,True
+numpy,2.2.6,2.2.6,True,True
+pandas,3.0.1,3.0.1,True,True
+pyarrow,23.0.1,23.0.1,True,True
+scikit-learn,1.6.1,1.6.1,True,True
+scipy,1.14.1,1.14.1,True,True
+threadpoolctl,3.6.0,3.6.0,True,True

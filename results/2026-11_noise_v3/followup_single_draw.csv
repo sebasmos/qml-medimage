@@ -1,0 +1,9 @@
+metric,level,mode,proj,n_cells,n_seed_draws,mean_abs_change,sd_change,max_abs_change,share_abs_change_above_002,n_draw_indices,n_draw_indices_all_cells_unchanged,cell_readings_unchanged,cell_readings_not_resolved,cell_readings_degraded,cell_readings_improved
+test_f1,noiseless,shots,psd,6,1200,0.012504571,0.015735075,0.05514552,0.19583333,20,15,113,7,0,0
+test_f1,half,shots,psd,6,1200,0.012944987,0.016191795,0.05405405,0.2175,20,10,109,11,0,0
+test_f1,base,shots,psd,6,1200,0.013768361,0.017189305,0.05666496,0.23833333,20,13,112,8,0,0
+test_f1,double,shots,psd,6,1200,0.014974268,0.018658159,0.05805305,0.30166667,20,9,108,12,0,0
+test_auc,noiseless,shots,psd,6,1200,0.0055191758,0.0065931629,0.02307823,0.0025,20,20,120,0,0,0
+test_auc,half,shots,psd,6,1200,0.0057848635,0.0070841231,0.02739726,0.0066666667,20,20,120,0,0,0
+test_auc,base,shots,psd,6,1200,0.0058480902,0.0071495391,0.02282369,0.0058333333,20,20,120,0,0,0
+test_auc,double,shots,psd,6,1200,0.0065508289,0.0081304816,0.02925181,0.01,20,20,120,0,0,0

@@ -1,0 +1,12 @@
+quantity,n_rows,max_abs_diff,n_rows_differing,mean_here,mean_pilot
+gate_qsvm_bal_exact test_f1 vs pilot qsvm_bal_exact,6,0,0,0.49205308,0.49205308
+gate_qsvm_bal_exact test_auc vs pilot qsvm_bal_exact,6,0,0,0.66382608,0.66382608
+gate_svm_rbf_bal test_f1 vs pilot svm_rbf_bal,6,0,0,0.49662998,0.49662998
+gate_svm_rbf_bal test_auc vs pilot svm_rbf_bal,6,0,0,0.65073832,0.65073832
+gate_svm_linear_bal test_f1 vs pilot svm_linear_bal,6,0,0,0.50443405,0.50443405
+gate_svm_linear_bal test_auc vs pilot svm_linear_bal,6,0,0,0.6736665,0.6736665
+q|noiseless|exp|raw test_f1 vs pilot qsvm_bal_exact,6,0,0,0.49205308,0.49205308
+q|noiseless|exp|raw test_auc vs pilot qsvm_bal_exact,6,0,0,0.66382608,0.66382608
+base level train_offdiag_mean_signed_diff (exact expectation) vs pilot train_mean_signed (4096 shots),6,2.9423898e-05,6,-0.055221842,-0.055231217
+base level train_offdiag_mean_abs_diff (exact expectation) vs pilot train_offdiag_mean_abs (4096 shots),6,0.00017140405,6,0.057699761,0.057823445
+base level test_mean_signed_diff (exact expectation) vs pilot test_mean_signed (4096 shots),6,2.7840441e-05,6,-0.054932248,-0.05492242

@@ -1,0 +1,29 @@
+% data: data/cmp_by_q.csv <- results/2026-11_minmax_audit/paper_data_to/cmp_by_q.csv (commit c4dcda9585, md5 b81e2c3ad1361cac4c7108afcbe3d5f4)
+% data: data/cmp_per_seed.csv <- results/2026-11_minmax_audit/paper_data_to/cmp_per_seed.csv (commit c4dcda9585, md5 13125fb0d06ecc5097342ace028613f8)
+% data: data/mlp_per_seed.csv <- results/2026-11_minmax_audit/paper_data_to/mlp_per_seed.csv (commit c4dcda9585, md5 da1d28be4e3a9e132f499942e89168ca)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{\rev{Labels engineered from the kernel geometry (not a clinical task): the lead of the two-repetition feature map over the best classical model by number of qubits, after each of the two comparator controls, and the kernel ridge classifier on the same quantum kernel.}}
+\label{tab:lead_by_q}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{lcrrrrrrrrrr}
+\toprule
+ & & & \multicolumn{4}{c}{\textbf{First control}} & \multicolumn{4}{c}{\textbf{Perceptron of the last stage}} & \textbf{Quantum kernel ridge} \\
+\cmidrule(lr){4-7}\cmidrule(lr){8-11}\cmidrule(lr){12-12}
+\textbf{Encoder} & $q$ & \shortstack{Quantum\\SVM} & \shortstack{Best\\classical} & Lead & \shortstack{Seeds ahead /\\tied / behind} & $p$ & \shortstack{Best\\classical} & Lead & \shortstack{Seeds ahead /\\tied / behind} & $p$ & \shortstack{Lead, first\\control} \\
+\midrule
+MedSigLIP v2 & 4 & \rev{\pcn{0.9897}{98.97}} & \pcn{0.9828}{98.28} & \scell{\rev{+\pcn{0.0069}{0.69}}} & \rev{17 / 1 / 2} & $<$0.001 & \rev{\pcn{0.9830}{98.30}} & \scell{\rev{+\pcn{0.0067}{0.67}}} & 15 / 3 / 2 & $<$0.001 & \slcell{\rev{$-$\pcn{0.0168}{1.68}}} \\
+ & 6 & \rev{\pcn{0.9802}{98.02}} & \rev{\pcn{0.9659}{96.59}} & \scell{\rev{+\pcn{0.0143}{1.43}}} & \rev{17 / 2 / 1} & $<$0.001 & \rev{\pcn{0.9659}{96.59}} & \scell{\rev{+\pcn{0.0143}{1.43}}} & \rev{17 / 1 / 2} & $<$0.001 & \lcell{\rev{$-$\pcn{0.0025}{0.25}}} \\
+ & 8 & \rev{\pcn{0.9676}{96.76}} & \rev{\pcn{0.9502}{95.02}} & \scell{\rev{+\pcn{0.0174}{1.74}}} & \rev{18 / 2 / 0} & $<$0.001 & \rev{\pcn{0.9531}{95.31}} & \scell{\rev{+\pcn{0.0145}{1.45}}} & 16 / 1 / 3 & $<$0.001 & \wcell{\rev{+\pcn{0.0038}{0.38}}} \\
+ & 11 & \rev{\pcn{0.9626}{96.26}} & \rev{\pcn{0.9399}{93.99}} & \scell{\rev{+\pcn{0.0227}{2.27}}} & \rev{18 / 1 / 1} & $<$0.001 & \rev{\pcn{0.9405}{94.05}} & \scell{\rev{+\pcn{0.0221}{2.21}}} & \rev{18 / 0 / 2} & $<$0.001 & \wcell{\rev{+\pcn{0.0002}{0.02}}} \\
+ & 16 & \rev{\pcn{0.9569}{95.69}} & \rev{\pcn{0.9007}{90.07}} & \scell{\rev{+\pcn{0.0561}{5.61}}} & 20 / 0 / 0 & $<$0.001 & \rev{\pcn{0.9102}{91.02}} & \scell{\rev{+\pcn{0.0467}{4.67}}} & \rev{19 / 0 / 1} & $<$0.001 & \scell{\rev{+\pcn{0.0299}{2.99}}} \\
+\midrule
+RAD-DINO & 4 & \rev{\pcn{0.9903}{99.03}} & \rev{\pcn{0.9907}{99.07}} & \lcell{\rev{$-$\pcn{0.0004}{0.04}}} & \rev{7 / 5 / 8} & \rev{0.762} & \rev{\pcn{0.9891}{98.91}} & \wcell{\rev{+\pcn{0.0013}{0.13}}} & \rev{9 / 4 / 7} & \rev{0.580} & \slcell{\rev{$-$\pcn{0.0246}{2.46}}} \\
+ & 6 & \rev{\pcn{0.9827}{98.27}} & \rev{\pcn{0.9724}{97.24}} & \scell{\rev{+\pcn{0.0103}{1.03}}} & \rev{15 / 1 / 4} & \rev{0.003} & \rev{\pcn{0.9714}{97.14}} & \scell{\rev{+\pcn{0.0114}{1.14}}} & \rev{15 / 2 / 3} & \rev{0.001} & \slcell{\rev{$-$\pcn{0.0107}{1.07}}} \\
+ & 8 & \rev{\pcn{0.9785}{97.85}} & \rev{\pcn{0.9613}{96.13}} & \scell{\rev{+\pcn{0.0172}{1.72}}} & \rev{16 / 0 / 4} & $<$0.001 & \rev{\pcn{0.9659}{96.59}} & \scell{\rev{+\pcn{0.0126}{1.26}}} & \rev{17 / 2 / 1} & $<$0.001 & \lcell{\rev{$-$\pcn{0.0053}{0.53}}} \\
+ & 11 & \rev{\pcn{0.9686}{96.86}} & \rev{\pcn{0.9518}{95.18}} & \scell{\rev{+\pcn{0.0168}{1.68}}} & \rev{17 / 2 / 1} & $<$0.001 & \rev{\pcn{0.9552}{95.52}} & \scell{\rev{+\pcn{0.0135}{1.35}}} & \rev{19 / 0 / 1} & $<$0.001 & \wcell{\rev{+\pcn{0.0002}{0.02}}} \\
+ & 16 & \rev{\pcn{0.9543}{95.43}} & \rev{\pcn{0.9264}{92.64}} & \scell{\rev{+\pcn{0.0280}{2.80}}} & \rev{18 / 0 / 2} & $<$0.001 & \rev{\pcn{0.9308}{93.08}} & \scell{\rev{+\pcn{0.0236}{2.36}}} & \rev{19 / 1 / 0} & $<$0.001 & \scell{\rev{+\pcn{0.0116}{1.16}}} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Test accuracy and differences in test accuracy over the 20 seeds, one unit per seed. First control: best classical model of the enlarged set with the perceptron retuned once. \rev{Perceptron of the last stage: the same set with the perceptron of the fourth stage of the widening.} Lead: quantum kernel SVM minus best classical model; last column: kernel ridge classifier on the quantum kernel minus the best classical model of the first control. $p$: exact two-sided sign-flip test over the seeds, not adjusted; these contrasts are descriptive. Dark green: ahead with $p<0.05$; light green: ahead with $p\geq0.05$; red: behind (dark with $p<0.05$). Proportions in percent; differences in percentage points.}
+\end{table}

@@ -1,0 +1,40 @@
+key,value,note
+cells,48.0,"cells (method, N, encoder, q)"
+cells_interval_excludes_zero,26.0,cells whose 90 percent interval of the change excludes zero
+cells_interval_excludes_zero_negative,21.0,"of these, change negative (against the quantum kernel)"
+cells_interval_excludes_zero_positive,5.0,"of these, change positive"
+cells_interval_excludes_zero_negative_gradmatch,5.0,"negative, this method"
+cells_interval_excludes_zero_positive_gradmatch,3.0,"positive, this method"
+mean_change_gradmatch,-0.00014742314458859122,mean change over the 24 cells of this method
+sizes_with_negative_mean_change_gradmatch,2.0,sizes of 4 with a negative mean change
+cells_interval_excludes_zero_negative_uncertainty,16.0,"negative, this method"
+cells_interval_excludes_zero_positive_uncertainty,2.0,"positive, this method"
+mean_change_uncertainty,-0.0008345263980261626,mean change over the 24 cells of this method
+sizes_with_negative_mean_change_uncertainty,4.0,sizes of 4 with a negative mean change
+mean_change,-0.0004909747713073768,mean change over the 48 cells
+max_abs_change,0.0029407716205922,largest absolute change over the 48 cells
+cells_small_sizes,24.0,"cells at 2,000 and 2,370 rows (tuned on all selected rows)"
+cells_small_sizes_matter,0.0,"of these, cells that matter by the fixed rule"
+max_abs_change_small_sizes,0.0029407716205922,"largest absolute change at 2,000 and 2,370 rows"
+level_change_quantum_mean,-0.012845803094836064,"mean test AUC of the quantum kernel SVM, coreset minus random, 48 cells"
+level_change_rbf_mean,-0.012354828323528666,the same for the tuned RBF SVM
+level_change_quantum_by_method_size_min,-0.021742877902094376,"largest drop over the 8 (method, N) means: un_msel 2370"
+level_change_quantum_by_method_size_max,-0.005154043741309196,"smallest drop over the 8 (method, N) means: gm_msel 8000"
+level_change_quantum_gm_msel_medsiglip,-0.0035482198527245026,mean over the 12 cells of this method and downstream encoder
+level_change_quantum_gm_msel_rad-dino,-0.0112388870841576,mean over the 12 cells of this method and downstream encoder
+level_change_quantum_un_msel_medsiglip,-0.006357181353131884,mean over the 12 cells of this method and downstream encoder
+level_change_quantum_un_msel_rad-dino,-0.030238924089330266,mean over the 12 cells of this method and downstream encoder
+gap_coreset_min_cell,-0.003606275718755,"smallest quantum minus tuned RBF difference on the selected rows, cell means"
+gap_coreset_max_cell,0.0029933983540253,largest
+gap_coreset_min_single_seed,-0.0093830520662778,smallest over single selection seeds
+gap_coreset_max_single_seed,0.008396973053704,largest over single selection seeds
+tasks,240.0,downstream tasks on the selected rows
+quantum_beta_at_lower_edge,110.0,"tasks whose tuned quantum kernel selects the smallest bandwidth of its grid ([0.25, 0.5, 1.0, 2.0])"
+quantum_beta_at_upper_edge,0.0,tasks at the largest bandwidth
+rbf_gamma_at_lower_edge,114.0,"tasks whose tuned RBF kernel selects the smallest factor of its grid ([0.1, 0.3, 1, 3, 10])"
+rbf_gamma_at_upper_edge,0.0,tasks at the largest factor
+inner_cv_auc_quantum_minus_rbf_mean,-0.00041061887649895823,"mean inner cross-validation AUC, tuned quantum minus tuned RBF, 240 tasks"
+coreset_selections_large_sizes,40.0,"coreset selections at 8,000 and 16,000 rows, both selection encoders"
+pathology_share_tuning_rows_large_sizes_max,0.0,largest share of studies with a pathology finding among the tuning rows of these selections
+pathology_share_selection_large_sizes_mean,0.49015625000000007,mean share in the whole selection
+pathology_share_tuning_rows_random_large_sizes_mean,0.4859,mean share among the tuning rows of the random arm at the same sizes

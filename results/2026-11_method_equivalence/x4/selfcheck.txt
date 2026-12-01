@@ -1,0 +1,15 @@
+by_cell: rows that differ between T and R: 27 of 1700; by set: {'r5': 27}
+summary: rows that differ between T and R: 14 of 366; by set: {'r5': 14}
+flag flips (equiv_* or set_equiv_* columns): 3; by file and column: {('by_cell', 'equiv_ci_0.01'): 1, ('by_cell', 'equiv_ci_0.03'): 2}
+self-check p_tost_t_0.01 vs T: 0 mismatches of 1700
+self-check p_tost_t_0.01 vs R: 0 mismatches of 1700
+self-check p_tost_t_0.02 vs T: 0 mismatches of 1700
+self-check p_tost_t_0.02 vs R: 0 mismatches of 1700
+self-check p_tost_t_0.03 vs T: 0 mismatches of 1700
+self-check p_tost_t_0.03 vs R: 0 mismatches of 1700
+self-check equiv_holm_0.01 vs T: 0 mismatches of 1700
+self-check equiv_holm_0.01 vs R: 0 mismatches of 1700
+self-check equiv_holm_0.02 vs T: 0 mismatches of 1700
+self-check equiv_holm_0.02 vs R: 0 mismatches of 1700
+self-check equiv_holm_0.03 vs T: 0 mismatches of 1700
+self-check equiv_holm_0.03 vs R: 0 mismatches of 1700

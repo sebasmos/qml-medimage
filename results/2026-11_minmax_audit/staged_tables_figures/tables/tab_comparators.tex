@@ -1,0 +1,26 @@
+% data: data/cmp_arm_means.csv <- results/2026-11_minmax_audit/paper_data_to/cmp_arm_means.csv (commit c4dcda9585, md5 5621a63e40456fa786016b9db3a7286e)
+% data: data/cmp_contrasts.csv <- results/2026-11_minmax_audit/paper_data_to/cmp_contrasts.csv (commit c4dcda9585, md5 5509c954472c4579588a6bb1ca5ccf8f)
+% data: data/cmp_decision.json <- results/2026-11_favourable_regime_comparators/decision.json (commit f71c2b0db6, md5 116462a92a6fa4c1c5efe181be75abfa)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{\rev{Labels engineered from the kernel geometry (not a clinical task), comparator control of the lead of the two-repetition feature map: kernel ridge classifiers solved in closed form and a retuned multilayer perceptron and gradient boosting, beside the original quantum kernel SVM and tuned RBF SVM.}}
+\label{tab:comparators}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{llrrrrrrrrr}
+\toprule
+ & & \multicolumn{2}{c}{\textbf{Quantum kernel}} & \multicolumn{5}{c}{\textbf{Classical models}} & \multicolumn{2}{c}{\textbf{Lead over the best classical model}} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-9}\cmidrule(lr){10-11}
+Seeds & \textbf{Encoder} & SVM & \shortstack{Kernel\\ridge} & \shortstack{RBF\\SVM} & \shortstack{RBF kernel\\ridge} & Perceptron & Boosting & \shortstack{Best\\classical} & \shortstack{Quantum SVM\\(adjusted $p$)} & \shortstack{Quantum kernel ridge\\(adjusted $p$; unadjusted $p$)} \\
+\midrule
+0 to 9 & MedSigLIP v2 & \rev{\pcn{0.9700}{97.00}} & \rev{\pcn{0.9471}{94.71}} & \rev{\pcn{0.9313}{93.13}} & \rev{\pcn{0.9166}{91.66}} & \rev{\pcn{0.9433}{94.33}} & \rev{\pcn{0.9024}{90.24}} & \rev{\pcn{0.9437}{94.37}} & \scell{\rev{+0.0262 (0.023)}} & \tcell{\rev{+0.0034 (1.000; 0.320)}} \\
+ & RAD-DINO & \rev{\pcn{0.9752}{97.52}} & \rev{\pcn{0.9547}{95.47}} & \rev{\pcn{0.9492}{94.92}} & \rev{\pcn{0.9338}{93.38}} & \rev{\pcn{0.9562}{95.62}} & \rev{\pcn{0.9167}{91.67}} & \rev{\pcn{0.9596}{95.96}} & \scell{\rev{+0.0156 (0.047)}} & \tcell{\rev{$-$0.0049 (1.000; 0.129)}} \\
+\midrule
+10 to 19 & MedSigLIP v2 & \rev{\pcn{0.9728}{97.28}} & \rev{\pcn{0.9545}{95.45}} & \rev{\pcn{0.9405}{94.05}} & \rev{\pcn{0.9273}{92.73}} & \rev{\pcn{0.9490}{94.90}} & \rev{\pcn{0.9082}{90.82}} & \rev{\pcn{0.9521}{95.21}} & \scell{\rev{+0.0208 (0.023)}} & \tcell{\rev{+0.0024 (1.000; 0.254)}} \\
+ & RAD-DINO & \rev{\pcn{0.9746}{97.46}} & \rev{\pcn{0.9548}{95.48}} & \rev{\pcn{0.9541}{95.41}} & \rev{\pcn{0.9356}{93.56}} & \rev{\pcn{0.9594}{95.94}} & \rev{\pcn{0.9182}{91.82}} & \rev{\pcn{0.9614}{96.14}} & \scell{\rev{+0.0131 (0.023)}} & \tcell{\rev{$-$0.0066 (1.000; 0.092)}} \\
+\midrule
+0 to 19 & MedSigLIP v2 & \rev{\pcn{0.9714}{97.14}} & \rev{\pcn{0.9508}{95.08}} & \rev{\pcn{0.9359}{93.59}} & \rev{\pcn{0.9219}{92.19}} & \rev{\pcn{0.9462}{94.62}} & \rev{\pcn{0.9053}{90.53}} & \rev{\pcn{0.9479}{94.79}} & \scell{\rev{+0.0235 ($<$0.001)}} & \tcell{\rev{+0.0029 (1.000; 0.105)}} \\
+ & RAD-DINO & \rev{\pcn{0.9749}{97.49}} & \rev{\pcn{0.9548}{95.48}} & \rev{\pcn{0.9517}{95.17}} & \rev{\pcn{0.9347}{93.47}} & \rev{\pcn{0.9578}{95.78}} & \rev{\pcn{0.9175}{91.75}} & \rev{\pcn{0.9605}{96.05}} & \scell{\rev{+0.0144 ($<$0.001)}} & \tcell{\rev{$-$0.0058 (0.238; 0.020)}} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Test accuracy, mean over 4, 6, 8, 11 and 16 qubits and the seeds of the row (200 units in all). Kernel ridge: a classifier solved in closed form, without an iterative solver, on the quantum kernel (13 ridge values) and on the RBF kernel (156 grid points: the same ridge values and twelve bandwidths). Perceptron and boosting: retuned on 96 and 72 grid points on the reduced features and on the full embedding; the feature set with the higher cross-validated accuracy is shown. Quantum SVM and RBF SVM: the original models of the second rerun with $C$ up to $10^{8}$. Best classical: the candidate with the highest cross-validated accuracy among the ten saved candidates and the five new ones. Lead: quantum model minus best classical model, paired over seeds, exact sign-flip test. Adjusted $p$: twelve times $p$, the largest value that the Holm correction over the twelve feature maps of the original run can give. Green: ahead after the adjustment; no shading: no difference detected after the adjustment, with the unadjusted $p$ printed beside the adjusted one. Proportions in percent; differences in percentage points.}
+\end{table}

@@ -1,0 +1,4 @@
+model,seeds,max_fold_signatures_per_seed,seeds_with_the_reported_signature,max_cpu_types_per_seed,max_hosts_per_seed,max_repeated_patient_rows,cpu_types_overall
+medsiglip-v2,20,1,20,1,2,0,10
+rad-dino,20,1,20,1,2,0,10
+vit-b32-timm,20,1,20,1,1,0,10

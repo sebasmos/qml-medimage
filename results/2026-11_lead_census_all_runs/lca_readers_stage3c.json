@@ -1,0 +1,366 @@
+{
+ "about": "Readers of amendment 10 of the census of stored contrasts (stage 3c): the folder 2026-11_favourable_regime_large_q (run 11), final at commit fa0d0160 with its stage 4 check, released by the owner on 22 Nov 2026. Same layout as lca_readers_stage3.json; both readers are paired readers.",
+ "readers": [
+  {
+   "id": "G10-01",
+   "file": "2026-11_favourable_regime_large_q/series.csv",
+   "rows_in_file": 132,
+   "rows_qualify": 72,
+   "where": [
+    [
+     "source",
+     "in",
+     [
+      "this run"
+     ]
+    ],
+    [
+     "comparator",
+     "in",
+     [
+      "best classical model (19 candidates)",
+      "tuned RBF SVM, no cap",
+      "best classical model (19 candidates), quantum C grid after the widening rule"
+     ]
+    ]
+   ],
+   "order": [
+    [
+     "comparator",
+     [
+      "best classical model (19 candidates)",
+      "tuned RBF SVM, no cap",
+      "best classical model (19 candidates), quantum C grid after the widening rule"
+     ]
+    ],
+    [
+     "seedset",
+     [
+      "s0-9",
+      "s10-19",
+      "s0-19"
+     ]
+    ]
+   ],
+   "experiment": "Favourable regime beyond 16 qubits, map bsp_r2, per encoder and q (20, 24, 28, 32), engineered labels built at each q",
+   "protocol": {
+    "t": "{seedset}",
+    "map": {
+     "s0-9": "large-q run, seeds 0 to 9",
+     "s10-19": "large-q run, seeds 10 to 19",
+     "s0-19": "large-q run, seeds 0 to 19 pooled"
+    },
+    "default": null
+   },
+   "arm": {
+    "t": "{comparator}",
+    "map": {
+     "best classical model (19 candidates)": "quantum SVM, tuned, no iteration cap",
+     "tuned RBF SVM, no cap": "quantum SVM, tuned, no iteration cap",
+     "best classical model (19 candidates), quantum C grid after the widening rule": "quantum SVM, tuned, no iteration cap, C grid after the widening rule"
+    },
+    "default": null
+   },
+   "comparator": {
+    "t": "{comparator}",
+    "map": {
+     "best classical model (19 candidates)": "best classical model (19 candidates: fully enlarged set, CV pick)",
+     "tuned RBF SVM, no cap": "tuned RBF SVM, no iteration cap",
+     "best classical model (19 candidates), quantum C grid after the widening rule": "best classical model (19 candidates: fully enlarged set, CV pick)"
+    },
+    "default": null
+   },
+   "models": {
+    "quantum SVM, tuned, no iteration cap": {
+     "side": "q",
+     "role": "quantum SVM, tuned",
+     "kind": "pure quantum",
+     "weighted": 1,
+     "mis_scaled": 0,
+     "tuned": 1,
+     "evidence": "2026-11_favourable_regime_large_q/flq_run.py:444-452 arm_svm, as svc_run.step_fit of 2026-11_favourable_regime_svm_converged (svc_run.py:154, 160 SVC precomputed, max_iter -1; wg2_run.py:127 class_weight balanced); stored quantum grid C = 1e-6 to 1e8, selection A (RUNBOOK.md section 5.1); column q_A_acc of per_seed.csv"
+    },
+    "quantum SVM, tuned, no iteration cap, C grid after the widening rule": {
+     "side": "q",
+     "role": "quantum SVM, tuned",
+     "kind": "pure quantum",
+     "weighted": 1,
+     "mis_scaled": 0,
+     "tuned": 1,
+     "evidence": "2026-11_favourable_regime_large_q/flq_run.py:529-535 arm_qx: the same SVC (class_weight balanced, no cap) on the extension ladder of C (1e-12 to 1e14), five CV fits and one scored refit per value, stage chosen by CV accuracy only (RUNBOOK.md section 5.4); column qext_acc of per_seed.csv; qext_stage 0 and qext_C equal to q_A_C in 160 of 160 units"
+    },
+    "best classical model (19 candidates: fully enlarged set, CV pick)": {
+     "side": "c",
+     "role": "best classical model",
+     "class": "best tuned classical set",
+     "weighted": 1,
+     "tuned": 1,
+     "evidence": "2026-11_favourable_regime_large_q/flq_aggregate.py:46-52 (POOL, the 19 tuned candidates of svc_combined.py in the stored order), pick_best (first maximum of the CV accuracy on the training rows); RUNBOOK.md section 5.2; every candidate class-weighted as in the stored folder (G6-16)"
+    },
+    "tuned RBF SVM, no iteration cap": {
+     "side": "c",
+     "role": "tuned RBF SVM",
+     "class": "tuned or matched classical",
+     "weighted": 1,
+     "tuned": 1,
+     "evidence": "2026-11_favourable_regime_large_q/flq_aggregate.py:46-52 candidate pca:svm_rbf_no_cap (svm arm, rbf_A): svc_run.py:156, 160 no cap; wg2_run.py:103 SVC rbf class_weight balanced; selection A (RUNBOOK.md section 5.2, item 18)"
+    }
+   },
+   "n": "n_seeds",
+   "delta": "lead",
+   "delta_sign": 1,
+   "p": "p_two_sided",
+   "p_kind": "two",
+   "lo": null,
+   "hi": null,
+   "holm_stored": "p_adjusted",
+   "reading_kind": {
+    "t": "{seedset}|{comparator}",
+    "map": {
+     "s0-9|best classical model (19 candidates)": "first seed set of the run",
+     "s0-9|tuned RBF SVM, no cap": "first seed set of the run",
+     "s10-19|best classical model (19 candidates)": "other seeds or splits",
+     "s10-19|tuned RBF SVM, no cap": "other seeds or splits",
+     "s0-19|best classical model (19 candidates)": "pooled seeds (overlaps a reading already counted)",
+     "s0-19|tuned RBF SVM, no cap": "pooled seeds (overlaps a reading already counted)",
+     "s0-9|best classical model (19 candidates), quantum C grid after the widening rule": "wider or other tuning grid, or refit, of the same units",
+     "s10-19|best classical model (19 candidates), quantum C grid after the widening rule": "wider or other tuning grid, or refit, of the same units",
+     "s0-19|best classical model (19 candidates), quantum C grid after the widening rule": "wider or other tuning grid, or refit, of the same units"
+    },
+    "default": null
+   },
+   "same_fits_as": [],
+   "same_fits_within": true,
+   "note": "Rows of this run (source \"this run\"): q 20, 24, 28, 32 x 2 encoders x 3 seed sets x 3 comparisons. Lead = test accuracy of the quantum SVM with no iteration cap minus test accuracy of the comparator, mean over the seeds; p = exact two-sided sign-flip (wg_aggregate.paired of the stored runs, flq_aggregate.py:79-83); p_adjusted = min(1, 12 x p), the bound for the 12 feature maps of the parent run (flq_aggregate.py:40, 194), read as the stored Holm as for stage 1 files 8 to 10. The labels are engineered at each q, so q 20 to 32 are cells that did not exist. The rows with the quantum C grid after the widening rule repeat the stored-grid rows of the same cell, seeds and comparator: per_seed.csv stores the same pick (qext_C = q_A_C, stage 0) and the same test accuracy in 160 of 160 units, so by the one rule of amendment 9 they are duplicates (same_fits_within). Left out: the 60 rows with source \"stored\" (q 4 to 16), see duplicate_checks G10-D01, G10-D02 and not_read.",
+   "line": "favourable regime",
+   "label": "engineered huang label, map bsp_r2",
+   "label_kind": "engineered",
+   "encoder": "{model}",
+   "cell": "q{q}",
+   "variant": "",
+   "metric": "accuracy",
+   "run_status": "post hoc",
+   "runbook_before_run": "yes",
+   "earlier_files": 0,
+   "mixed_files": 0,
+   "full_size_mimic": 0,
+   "commit_group": "C",
+   "pooled_cell": 0
+  },
+  {
+   "id": "G10-02",
+   "file": "2026-11_favourable_regime_large_q/stage4_screen.csv",
+   "rows_in_file": 15,
+   "rows_qualify": 10,
+   "where": [
+    [
+     "scope",
+     "in",
+     [
+      "medsiglip-448-v2",
+      "rad-dino"
+     ]
+    ]
+   ],
+   "order": [],
+   "experiment": "Favourable regime beyond 16 qubits, stage 4 check of the perceptron ladder on 4 units per encoder and q (16 to 32), map bsp_r2",
+   "protocol": "stage 4 check of the large-q run, 4 units per cell (seeds 0, 1, 10, 11)",
+   "encoder": "{scope}",
+   "arm": "quantum SVM, tuned, no iteration cap",
+   "comparator": "best classical model (20 candidates: fully enlarged set and the stage-4 perceptron, CV pick)",
+   "models": {
+    "quantum SVM, tuned, no iteration cap": {
+     "side": "q",
+     "role": "quantum SVM, tuned",
+     "kind": "pure quantum",
+     "weighted": 1,
+     "mis_scaled": 0,
+     "tuned": 1,
+     "evidence": "2026-11_favourable_regime_large_q/flq_run.py:444-452 arm_svm, as svc_run.step_fit of 2026-11_favourable_regime_svm_converged (svc_run.py:154, 160 SVC precomputed, max_iter -1; wg2_run.py:127 class_weight balanced); stored quantum grid C = 1e-6 to 1e8, selection A (RUNBOOK.md section 5.1); column q_A_acc of per_seed.csv; at 16 qubits the stored per-unit value of combined_per_seed.csv of 2026-11_favourable_regime_svm_converged (flq_stage4_agg.py:84-88)"
+    },
+    "best classical model (20 candidates: fully enlarged set and the stage-4 perceptron, CV pick)": {
+     "side": "c",
+     "role": "best classical model",
+     "class": "best tuned classical set",
+     "weighted": 1,
+     "tuned": 1,
+     "evidence": "2026-11_favourable_regime_large_q/flq_stage4_agg.py:84-104: the 19 candidates of the unit (stored combined table at 16 qubits, per_seed.csv of this run at 20 to 32) plus the stage 4 perceptron fitted in this run (flq_stage4.py), placed after the two stage 3 perceptrons, pick by CV accuracy (pick20_by_rule); RUNBOOK.md amendment 8"
+    }
+   },
+   "n": "n_units",
+   "delta": "lead20",
+   "delta_sign": 1,
+   "p": null,
+   "p_kind": null,
+   "lo": null,
+   "hi": null,
+   "holm_stored": null,
+   "reading_kind": "larger candidate set of the best classical model",
+   "same_fits_as": [],
+   "same_fits_within": false,
+   "note": "Sensitivity check of the run (its RUNBOOK amendment 8): the best classical model of 20 candidates (the 19 plus a stage 4 perceptron fitted in this run on the reduced features) on the four seeds 0, 1, 10 and 11 per encoder and q. One row per encoder and q (scope), mean over the 4 units; no paired test is stored (with 4 seeds the smallest two-sided p is 0.125), no interval: the rows enter no count after Holm. Read as a larger candidate set of the best classical model, as G6-12 reads the same check of the run on 4 to 16 qubits. At 16 qubits the quantum side and the 19 candidates are stored values and the stage 4 perceptron is fitted again in this run (stage4_vs_run10.csv compares it with the other run): a reading, not a copy. Left out: the 5 rows of scope \"both encoders\" (pooled over encoders) and the column lead19 (the 19-candidate lead on the subset: fits read elsewhere, restricted to four seeds, no new fit; as G6-12).",
+   "line": "favourable regime",
+   "label": "engineered huang label, map bsp_r2",
+   "label_kind": "engineered",
+   "cell": "q{q}",
+   "variant": "",
+   "metric": "accuracy",
+   "run_status": "post hoc",
+   "runbook_before_run": "yes",
+   "earlier_files": 0,
+   "mixed_files": 0,
+   "full_size_mimic": 0,
+   "commit_group": "C",
+   "pooled_cell": 0
+  }
+ ],
+ "overrides": {},
+ "duplicate_checks": [
+  {
+   "id": "G10-D01",
+   "file": "2026-11_favourable_regime_large_q/series.csv",
+   "where": [
+    [
+     "source",
+     "in",
+     [
+      "stored"
+     ]
+    ],
+    [
+     "seedset",
+     "in",
+     [
+      "s0-19"
+     ]
+    ],
+    [
+     "comparator",
+     "in",
+     [
+      "best classical model (19 candidates)"
+     ]
+    ]
+   ],
+   "rows": 10,
+   "original_file": "2026-11_favourable_regime_svm_converged/combined_by_q.csv",
+   "original_where": [],
+   "keys": [
+    [
+     "model",
+     "model"
+    ],
+    [
+     "q",
+     "q"
+    ]
+   ],
+   "delta": "lead",
+   "original_delta": "lead_over_the_best_classical_model",
+   "sign": 1,
+   "rows_with_counterpart": 10,
+   "identical_expected": 10,
+   "note": "Rows with source \"stored\", seeds 0 to 19, against the best of 19: computed from combined_per_seed.csv of the stored folder and stated by the README of run 11 to equal its combined table (read by G6-16); no reader."
+  },
+  {
+   "id": "G10-D02",
+   "file": "2026-11_favourable_regime_large_q/series.csv",
+   "where": [
+    [
+     "source",
+     "in",
+     [
+      "stored"
+     ]
+    ],
+    [
+     "seedset",
+     "in",
+     [
+      "s0-19"
+     ]
+    ],
+    [
+     "comparator",
+     "in",
+     [
+      "tuned RBF SVM, no cap"
+     ]
+    ]
+   ],
+   "rows": 10,
+   "original_file": "2026-11_favourable_regime_svm_converged/by_q.csv",
+   "original_where": [],
+   "keys": [
+    [
+     "model",
+     "model"
+    ],
+    [
+     "q",
+     "q"
+    ]
+   ],
+   "delta": "lead",
+   "original_delta": "lead_over_rbf_svm_no_cap",
+   "sign": 1,
+   "rows_with_counterpart": 10,
+   "identical_expected": 10,
+   "note": "Rows with source \"stored\", seeds 0 to 19, against the tuned RBF SVM with no cap: the stored fits of by_q.csv (read by G6-13); no reader."
+  }
+ ],
+ "covered": [
+  {
+   "file": "2026-11_favourable_regime_large_q/series.csv",
+   "pairings": "mean_quantum and mean_comparator of every row",
+   "covered_by": [
+    "G10-01",
+    "G10-D01",
+    "G10-D02"
+   ],
+   "check": "each row also stores the paired difference (lead); the 40 stored rows on one seed set of ten are listed under not_read"
+  }
+ ],
+ "not_read": [
+  {
+   "file": "2026-11_favourable_regime_large_q/series.csv (40 rows: source \"stored\", seed sets s0-9 and s10-19)",
+   "reason": "stored fits at q 4 to 16 (per-seed values of 2026-11_favourable_regime_svm_converged/combined_per_seed.csv and per_seed.csv) tabulated again per q on one seed set of ten; no new fit. The stored folder tabulates these seed sets only pooled over q (stage 1 files 8 and 9), so no row of the census has the same key and number of seeds; they are re-tabulations of fits that are in the table (class iv logic) and are not added. Put to the owner."
+  },
+  {
+   "file": "2026-11_favourable_regime_large_q/stage4_screen.csv (5 rows of scope \"both encoders\"; column lead19 of the 10 encoder rows)",
+   "reason": "pooled over the two encoders, whose rows are read; lead19 is the 19-candidate lead of fits read through G10-01 or the stored folder, restricted to four seeds"
+  },
+  {
+   "file": "2026-11_favourable_regime_large_q/per_seed.csv, stage4_per_unit.csv",
+   "reason": "per-fit tables (one row per unit)"
+  },
+  {
+   "file": "2026-11_favourable_regime_large_q/growth_paired.csv",
+   "reason": "difference of the lead between two qubit counts (a difference of two contrasts), not a contrast"
+  },
+  {
+   "file": "2026-11_favourable_regime_large_q/picks.csv",
+   "reason": "classical candidates only (share of picks and mean CV and test accuracy per candidate); no quantum side"
+  },
+  {
+   "file": "2026-11_favourable_regime_large_q/perceptron_ladder.csv, edge_shares.csv, extension.csv, cap_counts.csv, concentration.csv, cost.csv, task_size.csv",
+   "reason": "shares of picks on grid ends, ladder stages, iteration caps, kernel concentration, cost and sizes; no test means of two models"
+  },
+  {
+   "file": "2026-11_favourable_regime_large_q/stage4_vs_run10.csv, recount.csv, stage4_recount.csv, smoke_reproduction.csv, smoke_perceptron.csv, smoke_units.csv, gates.csv, kernel_checks.csv, sv_spot_check.csv, outage_check.csv, outage_check_2.csv, incident_check_0510.csv",
+   "reason": "checks, recounts, gates and storage records"
+  },
+  {
+   "file": "2026-11_favourable_regime_large_q/decision.json, stage4_decision.json",
+   "reason": "verdicts by the rule of the folder"
+  }
+ ],
+ "file_md5": {
+  "2026-11_favourable_regime_large_q/series.csv": "aae9e479e0ed238e26f553af205b5c58",
+  "2026-11_favourable_regime_large_q/stage4_screen.csv": "8c163b6b3e9effcc22c56b28c8b89e9e"
+ },
+ "first_commit_unix": {
+  "2026-11_favourable_regime_large_q/series.csv": 1795244959,
+  "2026-11_favourable_regime_large_q/stage4_screen.csv": 1795356257
+ }
+}

@@ -1,0 +1,26 @@
+{
+  "experiment": "2026-11_issues_55_56_57_exact_train_only",
+  "export_commit": "7e298689373354425293f1d3f3cd72af0e991980",
+  "units_checked": 24,
+  "total_units": 240,
+  "fraction_checked": 0.1,
+  "prod_nodes": [
+    "node1408",
+    "node1462",
+    "node1703",
+    "node3313"
+  ],
+  "clean_nodes": [
+    "node1620",
+    "node1621"
+  ],
+  "strictly_disjoint_nodes": true,
+  "mean_abs_diff_f1": 6.320032160887235e-05,
+  "max_abs_diff_f1": 0.0034840566537908124,
+  "mean_abs_diff_auc": 6.627988678473261e-05,
+  "max_abs_diff_auc": 0.014898989898989856,
+  "tolerance_f1_auc": 0.0042,
+  "substituted_outcome_mismatches": 0,
+  "substituted_primary_mismatches": 0,
+  "verdict": "REPRODUCED"
+}

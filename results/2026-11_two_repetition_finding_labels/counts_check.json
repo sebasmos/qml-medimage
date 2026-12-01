@@ -1,0 +1,53 @@
+{
+ "written": "2026-11-20 06:51:25",
+ "verification_passed": true,
+ "checks": {
+  "stored_label_counts_seeds_0_4": {
+   "rows_compared": 60,
+   "rows_expected": 60,
+   "rows_differing": 0
+  },
+  "stored_unit_counts_seeds_0_9": {
+   "rows_compared": 120,
+   "rows_expected": 120,
+   "rows_differing": 0
+  },
+  "join_seeds_10_19": {
+   "groups": 12,
+   "groups_failing_nomatch": 0,
+   "groups_failing_class_share": 0,
+   "groups_failing_rows": 0
+  },
+  "repeated_patients": {
+   "max_train_rows_repeated_patient": 0,
+   "max_test_patients_also_in_train": 0
+  },
+  "encoder_files_agree_on_rows_and_positives": {
+   "label_seed_pairs": 120,
+   "pairs_equal": 96
+  }
+ },
+ "clause": {
+  "min_test_pos": 10,
+  "min_train_pos": 50,
+  "min_mean_test_pos": 30
+ },
+ "testable": {
+  "s0_9": [
+   "Atelectasis",
+   "Cardiomegaly",
+   "Lung Opacity",
+   "No Finding",
+   "Pleural Effusion",
+   "Support Devices"
+  ],
+  "s10_19": [
+   "Atelectasis",
+   "Cardiomegaly",
+   "Lung Opacity",
+   "No Finding",
+   "Pleural Effusion",
+   "Support Devices"
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+{
+  "status": "post hoc",
+  "folder": "results/2026-11_interpretability_disjoint_pool",
+  "caveat_resolved": "CAV-10 (supp_interp.tex:5 all models retuned per unit on both 20 original subsets and 18 random groups, exact complex128 CPU)",
+  "units_completed": 232,
+  "units_expected": 232,
+  "verdict_20_original_subsets": "HOLDS",
+  "verdict_18_random_groups": "HOLDS",
+  "s8_primary_verdicts_matched_20": "14 of 14",
+  "s8_primary_verdicts_matched_18": "14 of 14",
+  "s8_20_vs_18_same_verdict_count": "16 of 16",
+  "age_beats_quantum_ci90_below_zero_20": "6 of 6",
+  "age_beats_quantum_ci90_below_zero_18": "6 of 6",
+  "nocx_minus_quantum_auc_range_20": [
+    -0.0004,
+    0.001
+  ],
+  "nocx_minus_quantum_auc_range_18": [
+    -0.0012,
+    0.0025
+  ]
+}

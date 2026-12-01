@@ -1,0 +1,58 @@
+% src: results/2026-11_rerun_v2/ (comparison.csv, cell_means.csv; tier1_v2.tex)
+% src: (classifiers qsvm_unbal vs svm_linear_unbal; seeds 0-9; exact two-sided sign-flip p; CI 10,000-resample paired bootstrap)
+% data: data/a_comparison.csv <- results/2026-11_rerun_v2/comparison.csv (commit eeea02566d, md5 1eecef17ba461cb9d0d72902606f7c99)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{Band A, untuned (the unmatched design: unweighted SVMs, $C=1$). Test F1 (positive = Private), mean $\pm$ sd over 10 seeds; QSVM against the unweighted linear SVM on the same PCA-$q$ features.}
+\label{tab:bandA}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.12}
+\fit{\begin{tabular}{llccrcrr}
+\toprule
+\multicolumn{8}{c}{\cellcolor{winstrong}\textbf{QSVM ahead in 21 of 33 cells ($p<0.05$)\quad positive in 29, tied in 4, behind in 0}} \\
+\midrule
+\textbf{Encoder} & \textbf{$q$} & \textbf{QSVM F1} & \textbf{Linear F1} & \textbf{$\Delta$ F1} & \textbf{95\% CI} & \textbf{W/T/L} & \textbf{$p$} \\
+\midrule
+\multirow{11}{*}{MedSigLIP v2} & 2 & 0.000 $\pm$ 0.000 & 0.000 $\pm$ 0.000 & \tcell{0.000} & \tcell{[0.000, 0.000]} & \tcell{0/10/0} & \tcell{1.000} \\
+ & 3 & 0.019 $\pm$ 0.051 & 0.000 $\pm$ 0.000 & \wcell{+0.019} & \wcell{[0.000, +0.051]} & \wcell{2/8/0} & \wcell{0.500} \\
+ & 4 & 0.240 $\pm$ 0.128 & 0.000 $\pm$ 0.000 & \scell{+0.240} & \scell{[+0.160, +0.309]} & \scell{9/1/0} & \scell{0.004} \\
+ & 5 & 0.258 $\pm$ 0.108 & 0.000 $\pm$ 0.000 & \scell{+0.258} & \scell{[+0.189, +0.315]} & \scell{9/1/0} & \scell{0.004} \\
+ & 6 & 0.281 $\pm$ 0.089 & 0.000 $\pm$ 0.000 & \scell{+0.281} & \scell{[+0.225, +0.330]} & \scell{10/0/0} & \scell{0.002} \\
+ & 8 & 0.326 $\pm$ 0.098 & 0.032 $\pm$ 0.101 & \scell{+0.294} & \scell{[+0.206, +0.371]} & \scell{9/1/0} & \scell{0.004} \\
+ & 9 & 0.330 $\pm$ 0.088 & 0.035 $\pm$ 0.112 & \scell{+0.295} & \scell{[+0.204, +0.369]} & \scell{9/0/1} & \scell{0.004} \\
+ & 10 & 0.378 $\pm$ 0.078 & 0.346 $\pm$ 0.188 & \wcell{+0.033} & \wcell{[$-$0.038, +0.121]} & \wcell{4/1/5} & \wcell{0.484} \\
+ & 11 & 0.410 $\pm$ 0.065 & 0.353 $\pm$ 0.193 & \wcell{+0.057} & \wcell{[$-$0.015, +0.152]} & \wcell{5/0/5} & \wcell{0.371} \\
+ & 12 & 0.405 $\pm$ 0.056 & 0.357 $\pm$ 0.188 & \wcell{+0.049} & \wcell{[$-$0.030, +0.146]} & \wcell{4/1/5} & \wcell{0.434} \\
+ & 16 & 0.412 $\pm$ 0.077 & 0.387 $\pm$ 0.146 & \wcell{+0.024} & \wcell{[$-$0.017, +0.074]} & \wcell{6/0/4} & \wcell{0.406} \\
+\rowcolor{subtotal}\multicolumn{2}{r}{\emph{Mean, 11 cells}} & 0.278 & 0.137 & +0.141 & \multicolumn{3}{c}{\emph{5 of 11 cells with $p<0.05$}} \\
+\midrule
+\multirow{11}{*}{RAD-DINO} & 2 & 0.005 $\pm$ 0.017 & 0.000 $\pm$ 0.000 & \wcell{+0.005} & \wcell{[0.000, +0.016]} & \wcell{1/9/0} & \wcell{1.000} \\
+ & 3 & 0.095 $\pm$ 0.113 & 0.000 $\pm$ 0.000 & \wcell{+0.095} & \wcell{[+0.030, +0.162]} & \wcell{5/5/0} & \wcell{0.062} \\
+ & 4 & 0.194 $\pm$ 0.139 & 0.000 $\pm$ 0.000 & \scell{+0.194} & \scell{[+0.108, +0.271]} & \scell{7/3/0} & \scell{0.016} \\
+ & 5 & 0.195 $\pm$ 0.144 & 0.000 $\pm$ 0.000 & \scell{+0.195} & \scell{[+0.107, +0.275]} & \scell{7/3/0} & \scell{0.016} \\
+ & 6 & 0.229 $\pm$ 0.115 & 0.000 $\pm$ 0.000 & \scell{+0.229} & \scell{[+0.156, +0.291]} & \scell{9/1/0} & \scell{0.004} \\
+ & 8 & 0.284 $\pm$ 0.102 & 0.000 $\pm$ 0.000 & \scell{+0.284} & \scell{[+0.220, +0.340]} & \scell{10/0/0} & \scell{0.002} \\
+ & 9 & 0.303 $\pm$ 0.106 & 0.000 $\pm$ 0.000 & \scell{+0.303} & \scell{[+0.239, +0.364]} & \scell{10/0/0} & \scell{0.002} \\
+ & 10 & 0.315 $\pm$ 0.098 & 0.000 $\pm$ 0.000 & \scell{+0.315} & \scell{[+0.256, +0.371]} & \scell{10/0/0} & \scell{0.002} \\
+ & 11 & 0.329 $\pm$ 0.098 & 0.000 $\pm$ 0.000 & \bcell{+0.329} & \scell{[+0.270, +0.384]} & \scell{10/0/0} & \scell{0.002} \\
+ & 12 & 0.343 $\pm$ 0.106 & 0.027 $\pm$ 0.085 & \scell{+0.316} & \scell{[+0.250, +0.379]} & \scell{10/0/0} & \scell{0.002} \\
+ & 16 & 0.374 $\pm$ 0.078 & 0.123 $\pm$ 0.141 & \scell{+0.251} & \scell{[+0.184, +0.323]} & \scell{10/0/0} & \scell{0.002} \\
+\rowcolor{subtotal}\multicolumn{2}{r}{\emph{Mean, 11 cells}} & 0.243 & 0.014 & +0.229 & \multicolumn{3}{c}{\emph{9 of 11 cells with $p<0.05$}} \\
+\midrule
+\multirow{11}{*}{ViT-B/32 (timm)} & 2 & 0.000 $\pm$ 0.000 & 0.000 $\pm$ 0.000 & \tcell{0.000} & \tcell{[0.000, 0.000]} & \tcell{0/10/0} & \tcell{1.000} \\
+ & 3 & 0.000 $\pm$ 0.000 & 0.000 $\pm$ 0.000 & \tcell{0.000} & \tcell{[0.000, 0.000]} & \tcell{0/10/0} & \tcell{1.000} \\
+ & 4 & 0.000 $\pm$ 0.000 & 0.000 $\pm$ 0.000 & \tcell{0.000} & \tcell{[0.000, 0.000]} & \tcell{0/10/0} & \tcell{1.000} \\
+ & 5 & 0.052 $\pm$ 0.070 & 0.000 $\pm$ 0.000 & \wcell{+0.052} & \wcell{[+0.015, +0.096]} & \wcell{5/5/0} & \wcell{0.062} \\
+ & 6 & 0.139 $\pm$ 0.099 & 0.000 $\pm$ 0.000 & \scell{+0.139} & \scell{[+0.078, +0.194]} & \scell{7/3/0} & \scell{0.016} \\
+ & 8 & 0.235 $\pm$ 0.068 & 0.000 $\pm$ 0.000 & \scell{+0.235} & \scell{[+0.195, +0.274]} & \scell{10/0/0} & \scell{0.002} \\
+ & 9 & 0.259 $\pm$ 0.040 & 0.000 $\pm$ 0.000 & \scell{+0.259} & \scell{[+0.234, +0.281]} & \scell{10/0/0} & \scell{0.002} \\
+ & 10 & 0.278 $\pm$ 0.047 & 0.000 $\pm$ 0.000 & \scell{+0.278} & \scell{[+0.249, +0.305]} & \scell{10/0/0} & \scell{0.002} \\
+ & 11 & 0.298 $\pm$ 0.048 & 0.000 $\pm$ 0.000 & \scell{+0.298} & \scell{[+0.269, +0.325]} & \scell{10/0/0} & \scell{0.002} \\
+ & 12 & 0.305 $\pm$ 0.042 & 0.000 $\pm$ 0.000 & \scell{+0.305} & \scell{[+0.279, +0.328]} & \scell{10/0/0} & \scell{0.002} \\
+ & 16 & 0.311 $\pm$ 0.036 & 0.000 $\pm$ 0.000 & \scell{+0.311} & \scell{[+0.290, +0.332]} & \scell{10/0/0} & \scell{0.002} \\
+\rowcolor{subtotal}\multicolumn{2}{r}{\emph{Mean, 11 cells}} & 0.171 & 0.000 & +0.171 & \multicolumn{3}{c}{\emph{7 of 11 cells with $p<0.05$}} \\
+\midrule
+\rowcolor{gainblue}\multicolumn{2}{r}{\textbf{Mean, 33 cells}} & \textbf{0.230} & \textbf{0.050} & \textbf{+0.180} & \multicolumn{3}{c}{\textbf{21 of 33 cells with $p<0.05$}} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{\keyall{} Blue: largest gain. W/T/L: seeds where the QSVM is above, equal to, below the linear SVM.}
+\end{table}

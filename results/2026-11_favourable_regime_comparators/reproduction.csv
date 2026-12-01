@@ -1,0 +1,10 @@
+quantity,n_units,n_equal_1e-12,max_abs_diff,mean_abs_diff,mean_signed_diff_this_run_minus_stored,n_units_this_run_higher,n_units_this_run_lower,note
+"row counts (train, test) equal to the stored unit",200,200,0.0,0.0,,-1,-1,difference = 1 if a row count differs
+"class share, training rows",200,200,5.551115123125783e-17,2.7755575615628914e-17,,-1,-1,rebuilt engineered label against the stored second widening
+"class share, test rows",200,200,5.551115123125783e-17,2.4980018054066023e-17,,-1,-1,rebuilt engineered label against the stored second widening
+"test accuracy, quantum SVM at the stored stage 5 pick",200,200,1.1102230246251563e-16,5.773159728050813e-17,0.0,0,0,refit in this run against the stored second widening
+"test accuracy, RBF SVM at the stored stage 5 pick",200,181,0.0168067226890754,0.0005469276318122543,8.421089954969373e-05,10,9,refit in this run against the stored second widening
+"CV accuracy, perceptron on the pca features, best of the original grid points",200,81,0.015831134564644023,0.0010443410637411483,-0.00020052770448548195,56,63,recomputed in this run against the stored original run
+"CV accuracy, gradient boosting on the pca features, best of the original grid points",200,70,0.015296486599083337,0.0015267115678377968,-0.00015052770448547415,67,63,recomputed in this run against the stored original run
+"CV accuracy, perceptron on the full features, best of the original grid points",200,200,0.0,0.0,0.0,0,0,recomputed in this run against the stored original run
+"CV accuracy, gradient boosting on the full features, best of the original grid points",200,200,0.0,0.0,0.0,0,0,recomputed in this run against the stored original run

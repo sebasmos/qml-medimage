@@ -1,0 +1,118 @@
+[
+ {
+  "draw": 0,
+  "status": "captured",
+  "n_gpu_rerun": 16000,
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "gpu_shortcut_used_per_class": [
+   true,
+   true
+  ],
+  "gradient_shape_per_class": [
+   [
+    258,
+    18781
+   ],
+   [
+    258,
+    18056
+   ]
+  ],
+  "n_production": 16000,
+  "overlap_share_gpu_rerun_vs_production": 1.0,
+  "gate_capture_reproduces_production": true,
+  "status_fast_cpu": "finished",
+  "n_fast_cpu": 16000,
+  "overlap_share_fast_cpu_vs_gpu_rerun": 1.0,
+  "overlap_share_fast_cpu_vs_production": 1.0,
+  "production_rows_not_selected_by_fast_cpu": 0,
+  "fast_cpu_at_least_098": true,
+  "status_exact_cpu": "not finished",
+  "cpu_fast_shortcut_used_per_class": [
+   true,
+   true
+  ],
+  "cpu_fast_seconds_per_class": [
+   5605.9,
+   8255.4
+  ],
+  "exact_cpu_checkpoint_steps_per_class": [
+   0,
+   0
+  ],
+  "F3_share_cpu_rerun_vs_production": 0.6775625,
+  "same_class_rows_and_budget_as_F3_cpu_capture": [
+   true,
+   true
+  ],
+  "relative_difference_gradients_gpu_vs_F3_cpu_per_class": [
+   1.0493079963497998,
+   0.9686909468970811
+  ],
+  "relative_difference_target_gpu_vs_F3_cpu_per_class": [
+   0.39793828650770635,
+   0.3661031869610392
+  ]
+ },
+ {
+  "draw": 1,
+  "status": "captured",
+  "n_gpu_rerun": 16000,
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "gpu_shortcut_used_per_class": [
+   true,
+   true
+  ],
+  "gradient_shape_per_class": [
+   [
+    258,
+    18781
+   ],
+   [
+    258,
+    18056
+   ]
+  ],
+  "n_production": 16000,
+  "overlap_share_gpu_rerun_vs_production": 1.0,
+  "gate_capture_reproduces_production": true,
+  "status_fast_cpu": "finished",
+  "n_fast_cpu": 16000,
+  "overlap_share_fast_cpu_vs_gpu_rerun": 1.0,
+  "overlap_share_fast_cpu_vs_production": 1.0,
+  "production_rows_not_selected_by_fast_cpu": 0,
+  "fast_cpu_at_least_098": true,
+  "status_exact_cpu": "finished",
+  "n_exact_cpu": 16000,
+  "overlap_share_exact_cpu_vs_gpu_rerun": 1.0,
+  "overlap_share_exact_cpu_vs_production": 1.0,
+  "production_rows_not_selected_by_exact_cpu": 0,
+  "exact_cpu_at_least_098": true,
+  "cpu_fast_shortcut_used_per_class": [
+   true,
+   true
+  ],
+  "cpu_fast_seconds_per_class": [
+   6666.7,
+   797.9
+  ],
+  "rows_differing_exact_cpu_vs_fast_cpu": 0,
+  "exact_nnls_seconds_per_class": [
+   17746.0,
+   4181.1
+  ],
+  "F3_share_cpu_rerun_vs_production": 0.7038125,
+  "same_class_rows_and_budget_as_F3_cpu_capture": [
+   true,
+   true
+  ],
+  "relative_difference_gradients_gpu_vs_F3_cpu_per_class": [
+   1.0418669791900232,
+   1.101532606856138
+  ],
+  "relative_difference_target_gpu_vs_F3_cpu_per_class": [
+   0.3331954380502989,
+   0.352201653306438
+  ]
+ }
+]

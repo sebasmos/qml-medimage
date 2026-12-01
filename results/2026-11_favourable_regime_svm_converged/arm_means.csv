@@ -1,0 +1,91 @@
+seedset,model,arm,version,n_seeds,n_units,test_acc_mean,cv_acc_mean
+s0-9,medsiglip-448-v2,quantum SVM,stored,10,50,0.9719788674963656,0.9690619636161644
+s0-9,medsiglip-448-v2,quantum SVM,"this run, stored cap",10,50,0.9722320320533274,0.9690513262046938
+s0-9,medsiglip-448-v2,quantum SVM,"no cap (selection A, the rule)",10,50,0.9722320320533274,0.9690513262046938
+s0-9,medsiglip-448-v2,quantum SVM,"no cap (selection B, ended fits only)",10,50,0.9722320320533274,0.9690513262046938
+s0-9,medsiglip-448-v2,RBF SVM,stored,10,50,0.9288958621423253,0.9340623802249688
+s0-9,medsiglip-448-v2,RBF SVM,"this run, stored cap",10,50,0.9291476084104527,0.9340202749618107
+s0-9,medsiglip-448-v2,RBF SVM,"no cap (selection A, the rule)",10,50,0.9291476084104527,0.9340202749618107
+s0-9,medsiglip-448-v2,RBF SVM,"no cap (selection B, ended fits only)",10,50,0.9291476084104527,0.9340202749618107
+s0-9,medsiglip-448-v2,linear SVM,stored,10,50,0.7168638088146652,0.7224800999861131
+s0-9,medsiglip-448-v2,linear SVM,"this run, stored cap",10,50,0.7168638088146652,0.7224800999861131
+s0-9,medsiglip-448-v2,linear SVM,"no cap (selection A, the rule)",10,50,0.7168638088146652,0.7224800999861131
+s0-9,medsiglip-448-v2,linear SVM,"no cap (selection B, ended fits only)",10,50,0.7168638088146652,0.7224800999861131
+s0-9,medsiglip-448-v2,best classical model of the enlarged set,stored (comparators run),10,50,0.9448051625713576,0.947997778086377
+s0-9,medsiglip-448-v2,best classical model of the enlarged set,with the SVMs of selection A,10,50,0.9448051625713576,0.9480083321760867
+s0-9,medsiglip-448-v2,best classical model of the enlarged set,with the SVMs of selection B,10,50,0.9448051625713576,0.9480083321760867
+s0-9,rad-dino,quantum SVM,stored,10,50,0.9747434670070559,0.9721945563116234
+s0-9,rad-dino,quantum SVM,"this run, stored cap",10,50,0.9747434670070559,0.9721945563116234
+s0-9,rad-dino,quantum SVM,"no cap (selection A, the rule)",10,50,0.9747434670070559,0.9721945563116234
+s0-9,rad-dino,quantum SVM,"no cap (selection B, ended fits only)",10,50,0.9747434670070559,0.9721945563116234
+s0-9,rad-dino,RBF SVM,stored,10,50,0.9530287558061199,0.9484516594917374
+s0-9,rad-dino,RBF SVM,"this run, stored cap",10,50,0.9514303442896146,0.9484414109151507
+s0-9,rad-dino,RBF SVM,"no cap (selection A, the rule)",10,50,0.9514303442896146,0.9484414109151507
+s0-9,rad-dino,RBF SVM,"no cap (selection B, ended fits only)",10,50,0.9514303442896146,0.9484414109151507
+s0-9,rad-dino,linear SVM,stored,10,50,0.7264493139027763,0.713591056797667
+s0-9,rad-dino,linear SVM,"this run, stored cap",10,50,0.7264493139027763,0.713591056797667
+s0-9,rad-dino,linear SVM,"no cap (selection A, the rule)",10,50,0.7264493139027763,0.713591056797667
+s0-9,rad-dino,linear SVM,"no cap (selection B, ended fits only)",10,50,0.7264493139027763,0.713591056797667
+s0-9,rad-dino,best classical model of the enlarged set,stored (comparators run),10,50,0.9589256462078503,0.956530954034162
+s0-9,rad-dino,best classical model of the enlarged set,with the SVMs of selection A,10,50,0.958251604439244,0.9565731148451604
+s0-9,rad-dino,best classical model of the enlarged set,with the SVMs of selection B,10,50,0.958251604439244,0.9565731148451604
+s10-19,medsiglip-448-v2,quantum SVM,stored,10,50,0.9725809311066198,0.9733465352034439
+s10-19,medsiglip-448-v2,quantum SVM,"this run, stored cap",10,50,0.9725809311066198,0.9733359811137342
+s10-19,medsiglip-448-v2,quantum SVM,"no cap (selection A, the rule)",10,50,0.9725809311066198,0.9733359811137342
+s10-19,medsiglip-448-v2,quantum SVM,"no cap (selection B, ended fits only)",10,50,0.9725809311066198,0.9733359811137342
+s10-19,medsiglip-448-v2,RBF SVM,stored,10,50,0.9402049427365883,0.9395214831273433
+s10-19,medsiglip-448-v2,RBF SVM,"this run, stored cap",10,50,0.9397837109527355,0.9394895986668518
+s10-19,medsiglip-448-v2,RBF SVM,"no cap (selection A, the rule)",10,50,0.939447576498954,0.9394896264407719
+s10-19,medsiglip-448-v2,RBF SVM,"no cap (selection B, ended fits only)",10,50,0.939447576498954,0.9394896264407719
+s10-19,medsiglip-448-v2,linear SVM,stored,10,50,0.7158181753714143,0.7110014164699348
+s10-19,medsiglip-448-v2,linear SVM,"this run, stored cap",10,50,0.7158181753714143,0.710990862380225
+s10-19,medsiglip-448-v2,linear SVM,"no cap (selection A, the rule)",10,50,0.7158181753714143,0.710990862380225
+s10-19,medsiglip-448-v2,linear SVM,"no cap (selection B, ended fits only)",10,50,0.7158181753714143,0.710990862380225
+s10-19,medsiglip-448-v2,best classical model of the enlarged set,stored (comparators run),10,50,0.9534067297805198,0.951936258852937
+s10-19,medsiglip-448-v2,best classical model of the enlarged set,with the SVMs of selection A,10,50,0.9534904088217566,0.9519678655742257
+s10-19,medsiglip-448-v2,best classical model of the enlarged set,with the SVMs of selection B,10,50,0.9534904088217566,0.9519678655742257
+s10-19,rad-dino,quantum SVM,stored,10,50,0.9751678899407864,0.9731040688793222
+s10-19,rad-dino,quantum SVM,"this run, stored cap",10,50,0.9751678899407864,0.9731040688793222
+s10-19,rad-dino,quantum SVM,"no cap (selection A, the rule)",10,50,0.9751678899407864,0.9731040688793222
+s10-19,rad-dino,quantum SVM,"no cap (selection B, ended fits only)",10,50,0.9751678899407864,0.9731040688793222
+s10-19,rad-dino,RBF SVM,stored,10,50,0.9536137999503598,0.9528727398972364
+s10-19,rad-dino,RBF SVM,"this run, stored cap",10,50,0.9526880119136262,0.9529148729343146
+s10-19,rad-dino,RBF SVM,"no cap (selection A, the rule)",10,50,0.9526880119136262,0.9529148729343146
+s10-19,rad-dino,RBF SVM,"no cap (selection B, ended fits only)",10,50,0.9526880119136262,0.9529148729343146
+s10-19,rad-dino,linear SVM,stored,10,50,0.7144388894798426,0.7094808221080405
+s10-19,rad-dino,linear SVM,"this run, stored cap",10,50,0.7144388894798426,0.709470295792251
+s10-19,rad-dino,linear SVM,"no cap (selection A, the rule)",10,50,0.7144388894798426,0.709470295792251
+s10-19,rad-dino,linear SVM,"no cap (selection B, ended fits only)",10,50,0.7144388894798426,0.709470295792251
+s10-19,rad-dino,best classical model of the enlarged set,stored (comparators run),10,50,0.9634638159061094,0.9597505346479656
+s10-19,rad-dino,best classical model of the enlarged set,with the SVMs of selection A,10,50,0.9637162713186541,0.9598033884182753
+s10-19,rad-dino,best classical model of the enlarged set,with the SVMs of selection B,10,50,0.9637162713186541,0.9598033884182753
+s0-19,medsiglip-448-v2,quantum SVM,stored,20,100,0.9722798993014928,0.9712042494098041
+s0-19,medsiglip-448-v2,quantum SVM,"this run, stored cap",20,100,0.9724064815799738,0.971193653659214
+s0-19,medsiglip-448-v2,quantum SVM,"no cap (selection A, the rule)",20,100,0.9724064815799738,0.971193653659214
+s0-19,medsiglip-448-v2,quantum SVM,"no cap (selection B, ended fits only)",20,100,0.9724064815799738,0.971193653659214
+s0-19,medsiglip-448-v2,RBF SVM,stored,20,100,0.9345504024394566,0.9367919316761559
+s0-19,medsiglip-448-v2,RBF SVM,"this run, stored cap",20,100,0.9344656596815941,0.9367549368143313
+s0-19,medsiglip-448-v2,RBF SVM,"no cap (selection A, the rule)",20,100,0.9342975924547033,0.9367549507012913
+s0-19,medsiglip-448-v2,RBF SVM,"no cap (selection B, ended fits only)",20,100,0.9342975924547033,0.9367549507012913
+s0-19,medsiglip-448-v2,linear SVM,stored,20,100,0.7163409920930397,0.7167407582280239
+s0-19,medsiglip-448-v2,linear SVM,"this run, stored cap",20,100,0.7163409920930397,0.716735481183169
+s0-19,medsiglip-448-v2,linear SVM,"no cap (selection A, the rule)",20,100,0.7163409920930397,0.716735481183169
+s0-19,medsiglip-448-v2,linear SVM,"no cap (selection B, ended fits only)",20,100,0.7163409920930397,0.716735481183169
+s0-19,medsiglip-448-v2,best classical model of the enlarged set,stored (comparators run),20,100,0.9491059461759388,0.9499670184696569
+s0-19,medsiglip-448-v2,best classical model of the enlarged set,with the SVMs of selection A,20,100,0.9491477856965572,0.9499880988751563
+s0-19,medsiglip-448-v2,best classical model of the enlarged set,with the SVMs of selection B,20,100,0.9491477856965572,0.9499880988751563
+s0-19,rad-dino,quantum SVM,stored,20,100,0.9749556784739213,0.9726493125954729
+s0-19,rad-dino,quantum SVM,"this run, stored cap",20,100,0.9749556784739213,0.9726493125954729
+s0-19,rad-dino,quantum SVM,"no cap (selection A, the rule)",20,100,0.9749556784739213,0.9726493125954729
+s0-19,rad-dino,quantum SVM,"no cap (selection B, ended fits only)",20,100,0.9749556784739213,0.9726493125954729
+s0-19,rad-dino,RBF SVM,stored,20,100,0.95332127787824,0.9506621996944868
+s0-19,rad-dino,RBF SVM,"this run, stored cap",20,100,0.9520591781016204,0.9506781419247327
+s0-19,rad-dino,RBF SVM,"no cap (selection A, the rule)",20,100,0.9520591781016204,0.9506781419247327
+s0-19,rad-dino,RBF SVM,"no cap (selection B, ended fits only)",20,100,0.9520591781016204,0.9506781419247327
+s0-19,rad-dino,linear SVM,stored,20,100,0.7204441016913095,0.7115359394528539
+s0-19,rad-dino,linear SVM,"this run, stored cap",20,100,0.7204441016913095,0.7115306762949591
+s0-19,rad-dino,linear SVM,"no cap (selection A, the rule)",20,100,0.7204441016913095,0.7115306762949591
+s0-19,rad-dino,linear SVM,"no cap (selection B, ended fits only)",20,100,0.7204441016913095,0.7115306762949591
+s0-19,rad-dino,best classical model of the enlarged set,stored (comparators run),20,100,0.9611947310569796,0.9581407443410639
+s0-19,rad-dino,best classical model of the enlarged set,with the SVMs of selection A,20,100,0.960983937878949,0.9581882516317177
+s0-19,rad-dino,best classical model of the enlarged set,with the SVMs of selection B,20,100,0.960983937878949,0.9581882516317177

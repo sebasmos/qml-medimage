@@ -1,0 +1,2 @@
+file,seed_from_filename,seed_used,feature_method,k,c,samples_total,status
+/orcd/pool/006/lceli_shared/DATASET/qml-mimic-cxr-embeddings/medsiglip-448-embeddings/20-seeds/seed_0/data_type9_n2371.parquet,0,0,mi,4,1.0,2371,OK

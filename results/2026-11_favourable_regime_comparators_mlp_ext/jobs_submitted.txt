@@ -1,0 +1,10 @@
+QFX_mlx_smoke 29764224 (smoke test, first submission: cancelled by its job id within a minute of its submission, before it wrote anything; the list of units inside --export was cut at its first comma by sbatch)
+QFX_mlx_smoke 29764229 (smoke test, second submission, node1705): no log file after 10 minutes, cancelled by its job id; nothing written
+QFX_mlx_smoke 29764857 (smoke test: stage 3 of ten units from the stored parts, one 16-CPU job, node1705 excluded; completed; output /orcd/pool/005/sebasmos/qfx_controls/mlp_ext/profile/smoke_ten.csv)
+QFX_mlx_profile 29764231 (stage 4 networks at patience 800, unit rad-dino:16:1), 29764232 (unit medsiglip-448:4:2), 29764233 (unit rad-dino:8:3): completed; seconds and epochs only
+QFX_mlx_profile 29764230 (stage 4 networks at patience 800, unit medsiglip-448:16:0): preempted by the scheduler after 28 minutes and restarted on node2407; still running after 93 minutes, cancelled by its job id when the runbook was fixed; nothing of it is used
+QFX_mlx_profile 29764234 (largest network of the extended ladder at patience 3,200, unit medsiglip-448:16:0), 29764235 (unit rad-dino:16:1): completed; seconds and epochs only
+QFX_mlx_cost 29766334 (test of mlx_cost.py on the two stage 4 profile units finished at that time; tables overwritten)
+QFX_mlx_cost 29770840 (cost of stage 4 from the stored timings of stage 3 and the profile: cost_stage4.csv, cost_stage4.json, profile_summary.csv)
+No production job: by clause (e) of the runbook stage 4 is not run.
+QFX_mlx_agg 29771254 (tables of the folder, independent recount: all 55 numbers agree, README, checksums)

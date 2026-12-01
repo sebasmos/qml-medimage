@@ -1,0 +1,42 @@
+{
+ "stage1": {
+  "bar_method_per_cell": {
+   "medsiglip-448-v2|4": "linear",
+   "medsiglip-448-v2|8": "rbf_cv",
+   "medsiglip-448-v2|12": "C_cv_select",
+   "rad-dino|4": "rbf_scale",
+   "rad-dino|8": "C_avg",
+   "rad-dino|12": "rbf_cv"
+  },
+  "candidates_top3_by_pooled_delta_seeds_0_9": [
+   "Q8_cv_select",
+   "H_cv_select",
+   "H_cka_weight"
+  ],
+  "pooled_delta_seeds_0_9": {
+   "Q8_cv_select": -0.00348,
+   "H_cv_select": -0.00387,
+   "H_cka_weight": -0.00487
+  }
+ },
+ "stage2": {
+  "bar_method_per_cell": {
+   "medsiglip-448-v2|64": "linear",
+   "medsiglip-448-v2|128": "rbf_cv",
+   "medsiglip-448-v2|256": "C7_cv_select",
+   "rad-dino|64": "C7_avg",
+   "rad-dino|128": "rbf_cv",
+   "rad-dino|256": "C7_cv_select"
+  },
+  "candidates_top3_by_pooled_delta_seeds_0_9": [
+   "H7_cv_select",
+   "pqk_rule_cv",
+   "H7_cka_select"
+  ],
+  "pooled_delta_seeds_0_9": {
+   "H7_cv_select": -0.00427,
+   "pqk_rule_cv": -0.00563,
+   "H7_cka_select": -0.00876
+  }
+ }
+}

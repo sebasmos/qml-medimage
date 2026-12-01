@@ -1,0 +1,65 @@
+{
+  "timestamp_utc": "2026-11-29T12:24:36.574036Z",
+  "parts_root": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/results",
+  "inputs_check": {
+    "ok": true,
+    "n_total": 755,
+    "n_missing": 0,
+    "n_size_mismatch": 0,
+    "n_md5_mismatch": 0,
+    "n_uuid": 0
+  },
+  "pinned_revisions": {
+    "medsiglip-v2": {
+      "ok": true,
+      "revision": "9cea28a1a1195f665105faa6e8544c112fd960a4",
+      "verdict": "CERTIFIED"
+    },
+    "rad-dino": {
+      "ok": true,
+      "revision": "110cbc18d5133582e320b43d53bf5c44e410c936",
+      "verdict": "CERTIFIED"
+    },
+    "vit-patch32-cls": {
+      "ok": true,
+      "revision": "ddee2f84",
+      "min_cosine": 0.9992674434795792
+    }
+  },
+  "pinned_revisions_all_ok": true,
+  "recompute_ok": true,
+  "recompute_error": "",
+  "recompute_summary": {
+    "timestamp_utc": "2026-11-28T03:36:02.080749Z",
+    "ast_zero_repo_imports_verified": true,
+    "parts_root": "/orcd/pool/005/sebasmos/code/QML-MedImage-draft/results",
+    "imports_used": [
+      "argparse",
+      "ast",
+      "csv",
+      "datetime",
+      "glob",
+      "json",
+      "math",
+      "numpy",
+      "os",
+      "pandas",
+      "scipy",
+      "sys"
+    ],
+    "checks_pass": 35,
+    "checks_fail": 0,
+    "checks_pending": 0,
+    "total_scalar_items_verified": 29137,
+    "overall_status": "PASS_ALL"
+  },
+  "build_ledger_ok": true,
+  "supp_table_ok": true,
+  "extended_ledger_ok": true,
+  "text_clean_issues": [],
+  "rows_total": 121,
+  "rows_pass": 121,
+  "rows_fail": 0,
+  "rows_pending": 0,
+  "overall": "PASS_ALL"
+}

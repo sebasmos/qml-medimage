@@ -1,0 +1,2 @@
+flq_verify.py
+flq_aggregate.py --smoke --out /orcd/pool/005/sebasmos/code/QML-MedImage-draft/work/qtn_large_q/tmp/regen

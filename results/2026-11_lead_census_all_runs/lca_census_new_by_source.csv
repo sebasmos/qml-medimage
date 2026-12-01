@@ -1,0 +1,190 @@
+census_stage,commit_group,source_folder,source_file,reading_class,run_status,label_kind,contrasts,families,contrasts_with_p,ahead_on_mean,behind_on_mean,equal_on_mean,no_mean_stored,ahead_raw_p_lt_0_05,behind_raw_p_lt_0_05,ahead_after_holm,behind_after_holm,ahead_after_holm_and_stored_holm,interval_above_0_no_p,interval_below_0_no_p
+stage 1,C,2026-11_scale_v3_seeds10to19,2026-11_scale_v3_seeds10to19/paired_tests_s10to19.csv,repeat reading,post hoc,real,924,28,924,180,744,0,0,13,272,0,0,0,0,0
+stage 1,C,2026-11_scale_v3_seeds10to19,2026-11_scale_v3_seeds10to19/paired_tests_s0to19.csv,repeat reading,post hoc,real,924,28,924,163,761,0,0,36,414,6,248,6,0,0
+stage 1,C,2026-11_scale_v3_widegrid,2026-11_scale_v3_widegrid/paired_tests_wide.csv,repeat reading,post hoc,real,1462,50,1052,531,931,0,0,13,116,0,0,0,31,85
+stage 1,C,2026-11_scale_v3_cpu_check,2026-11_scale_v3_cpu_check/paired_tests_haswell_A.csv,repeat reading,post hoc,real,792,24,792,156,636,0,0,24,314,0,0,0,0,0
+stage 1,C,2026-11_scale_v3_cpu_check,2026-11_scale_v3_cpu_check/paired_tests_haswell_B.csv,repeat reading,post hoc,real,792,24,792,145,647,0,0,12,251,0,0,0,0,0
+stage 1,C,2026-11_scale_v3_cpu_check,2026-11_scale_v3_cpu_check/paired_tests_haswell_C.csv,repeat reading,post hoc,real,924,28,924,163,761,0,0,36,417,6,249,6,0,0
+stage 1,C,2026-11_scale_v3_cpu_check,2026-11_scale_v3_cpu_check/paired_tests_cooperlake_A.csv,repeat reading,post hoc,real,924,28,924,182,742,0,0,27,341,0,0,0,0,0
+stage 1,C,2026-11_scale_v3_cpu_check,2026-11_scale_v3_cpu_check/paired_tests_cooperlake_B.csv,repeat reading,post hoc,real,924,28,924,180,744,0,0,13,272,0,0,0,0,0
+stage 1,C,2026-11_scale_v3_cpu_check,2026-11_scale_v3_cpu_check/paired_tests_cooperlake_C.csv,repeat reading,post hoc,real,924,28,924,165,759,0,0,35,415,7,249,7,0,0
+stage 1,C,2026-11_scale_v3_cpu_check,2026-11_scale_v3_cpu_check/paired_tests_skylakex_A.csv,repeat reading,post hoc,real,924,28,924,182,742,0,0,27,341,0,0,0,0,0
+stage 1,C,2026-11_scale_v3_cpu_check,2026-11_scale_v3_cpu_check/paired_tests_skylakex_B.csv,repeat reading,post hoc,real,924,28,924,182,742,0,0,14,271,0,0,0,0,0
+stage 1,C,2026-11_scale_v3_cpu_check,2026-11_scale_v3_cpu_check/paired_tests_skylakex_C.csv,repeat reading,post hoc,real,924,28,924,164,760,0,0,35,416,8,248,8,0,0
+stage 1,C,2026-11_two_repetition_finding_labels,2026-11_two_repetition_finding_labels/cells.csv,first reading,post hoc,real,960,16,960,276,684,0,0,36,367,0,0,0,0,0
+stage 1,C,2026-11_two_repetition_finding_labels,2026-11_two_repetition_finding_labels/cells.csv,repeat reading,post hoc,real,358,8,358,118,240,0,0,4,92,0,0,0,0,0
+stage 1,C,2026-11_two_repetition_finding_labels,2026-11_two_repetition_finding_labels/holdout_cells.csv,repeat reading,post hoc,real,1328,24,1328,442,886,0,0,35,402,0,1,0,0,0
+stage 1,C,2026-11_two_repetition_finding_labels,2026-11_two_repetition_finding_labels/pooled20_cells.csv,repeat reading,post hoc,real,1344,24,1344,407,937,0,0,57,533,11,392,11,0,0
+stage 1,C,2026-11_bands_two_repetition_widegrid,2026-11_bands_two_repetition_widegrid/stored_families_cells.csv,first reading,post hoc,real,240,16,240,91,149,0,0,13,50,0,19,0,0,0
+stage 1,C,2026-11_bands_two_repetition_widegrid,2026-11_bands_two_repetition_widegrid/stored_families_cells.csv,repeat reading,post hoc,real,1704,128,1704,420,1284,0,0,51,732,2,428,2,0,0
+stage 1,C,2026-11_bands_two_repetition_widegrid,2026-11_bands_two_repetition_widegrid/cells.csv,repeat reading,post hoc,real,816,56,816,306,510,0,0,19,229,0,133,0,0,0
+stage 1,C,2026-11_bands_two_repetition_widegrid,2026-11_bands_two_repetition_widegrid/cells.csv,first reading,post hoc,real,60,4,60,36,24,0,0,0,1,0,0,0,0,0
+stage 1,C,2026-11_favourable_regime_svm_converged,2026-11_favourable_regime_svm_converged/contrasts.csv,repeat reading,post hoc,engineered,60,30,60,60,0,0,0,60,0,60,0,60,0,0
+stage 1,C,2026-11_favourable_regime_svm_converged,2026-11_favourable_regime_svm_converged/combined_contrasts.csv,repeat reading,post hoc,engineered,4,2,4,4,0,0,0,4,0,4,0,4,0,0
+stage 1,C,2026-11_finite_shot_large_q,2026-11_finite_shot_large_q/contrasts.csv,first reading,post hoc,real,220,22,220,10,210,0,0,1,175,1,153,1,0,0
+stage 1,C,2026-11_noise_v3_all_rows,2026-11_noise_v3_all_rows/contrasts.csv,first reading,post hoc,real,28,14,28,10,18,0,0,1,3,0,2,0,0,0
+stage 1,C,2026-11_echo_new_splits,2026-11_echo_new_splits/tasks_by_split.csv,repeat reading,post hoc,real,160,20,0,98,62,0,0,0,0,0,0,0,27,13
+stage 2,A,2026-11_method_chexpert_labels,2026-11_method_chexpert_labels/s1_comparison.csv,first reading,fixed in advance,real,18,2,18,9,9,0,0,0,0,0,0,0,0,0
+stage 2,A,2026-11_method_chexpert_labels,2026-11_method_chexpert_labels/null_comparison.csv,first reading,fixed in advance,permuted,108,2,108,37,71,0,0,3,7,0,0,0,0,0
+stage 2,A,2026-11_method_comorbidity_labels,2026-11_method_comorbidity_labels/null_comparison.csv,first reading,fixed in advance,permuted,54,2,54,15,39,0,0,0,6,0,0,0,0,0
+stage 2,C,2026-11_tier3_labels_v2,2026-11_tier3_labels_v2/labels_comparison.csv,first reading,fixed in advance,real,30,2,30,15,15,0,0,4,3,0,0,0,0,0
+stage 2,C,2026-11_tier3_labels_v2,2026-11_tier3_labels_v2/labels_comparison.csv,repeat reading,fixed in advance,real,30,2,30,18,12,0,0,4,3,0,0,0,0,0
+stage 2,A,2026-11_method_hybrid_kernels_pqk,2026-11_method_hybrid_kernels_pqk/comparison.csv,first reading,fixed in advance,real,120,20,120,33,87,0,0,4,21,0,10,0,0,0
+stage 2,A,2026-11_method_hybrid_kernels_pqk,2026-11_method_hybrid_kernels_pqk/scale_comparison.csv,first reading,fixed in advance,real,72,12,72,7,65,0,0,0,23,0,10,0,0,0
+stage 2,A,2026-11_method_hybrid_kernels_pqk,2026-11_method_hybrid_kernels_pqk/ent_comparison.csv,first reading,fixed in advance,real,752,128,752,55,697,0,0,3,501,0,459,0,0,0
+stage 2,A,2026-11_method_hybrid_kernels_pqk,2026-11_method_hybrid_kernels_pqk/fam_comparison.csv,first reading,fixed in advance,real,384,64,384,41,343,0,0,1,270,0,259,0,0,0
+stage 2,A,2026-11_method_hybrid_kernels_pqk,2026-11_method_hybrid_kernels_pqk/confirmatory_tests.csv,first reading,fixed in advance,real,12,6,12,8,4,0,0,2,0,1,0,1,0,0
+stage 2,A,2026-11_method_hybrid_kernels_pqk,2026-11_method_hybrid_kernels_pqk/confirmatory_tests.csv,repeat reading,fixed in advance,real,12,6,12,6,6,0,0,1,4,1,3,1,0,0
+stage 2,A,2026-11_method_hybrid_kernels_pqk,2026-11_method_hybrid_kernels_pqk/samerule_stage1.csv,first reading,not stated,real,28,14,14,5,23,0,0,0,0,0,0,0,0,0
+stage 2,A,2026-11_method_hybrid_kernels_pqk,2026-11_method_hybrid_kernels_pqk/samerule_stage1.csv,repeat reading,not stated,real,28,14,14,7,21,0,0,0,1,0,1,0,0,0
+stage 2,A,2026-11_method_hybrid_kernels_pqk,2026-11_method_hybrid_kernels_pqk/rm1_contrasts.csv,first reading,fixed in advance,real,32,4,32,19,13,0,0,6,2,2,1,2,0,0
+stage 2,A,2026-11_method_hybrid_kernels_pqk,2026-11_method_hybrid_kernels_pqk/b01_cells.csv,first reading,fixed in advance,benchmark; planted,168,14,168,77,91,0,0,37,69,34,60,32,0,0
+stage 2,A,2026-11_method_hybrid_kernels_pqk,2026-11_method_hybrid_kernels_pqk/p2_contrasts.csv,first reading,fixed in advance,real,30,15,30,1,29,0,0,0,17,0,16,0,0,0
+stage 2,A,2026-11_method_hybrid_kernels_pqk,2026-11_method_hybrid_kernels_pqk/xgb_contrasts.csv,first reading,fixed in advance,real,20,5,20,14,6,0,0,13,4,13,3,10,0,0
+stage 2,A,2026-11_method_hybrid_kernels_pqk,2026-11_method_hybrid_kernels_pqk/xgb_contrasts.csv,repeat reading,fixed in advance,real,20,5,20,14,6,0,0,13,4,13,4,8,0,0
+stage 2,A,2026-11_method_hybrid_kernels_pqk,2026-11_method_hybrid_kernels_pqk/c12_contrasts.csv,first reading,fixed in advance,real,126,5,126,47,79,0,0,18,30,4,11,0,0,0
+stage 2,A,2026-11_method_hybrid_kernels_pqk,2026-11_method_hybrid_kernels_pqk/c12_contrasts.csv,repeat reading,fixed in advance,real,82,4,82,45,37,0,0,11,1,2,0,1,0,0
+stage 2,A,2026-11_method_hybrid_kernels_pqk,2026-11_method_hybrid_kernels_pqk/h2_contrasts.csv,first reading,fixed in advance,real,217,9,217,69,148,0,0,15,47,5,24,1,0,0
+stage 2,A,2026-11_method_hybrid_kernels_pqk,2026-11_method_hybrid_kernels_pqk/h2_contrasts.csv,repeat reading,fixed in advance,real,22,1,22,0,22,0,0,0,15,0,7,0,0,0
+stage 2,A,2026-11_method_hybrid_kernels_pqk,2026-11_method_hybrid_kernels_pqk/e1_contrasts.csv,repeat reading,not stated,real,7,2,7,4,3,0,0,0,0,0,0,0,0,0
+stage 2,A,2026-11_method_hybrid_kernels_pqk,2026-11_method_hybrid_kernels_pqk/e2_contrasts.csv,first reading,fixed in advance,real,6,3,6,0,6,0,0,0,2,0,2,0,0,0
+stage 2,A,2026-11_method_hybrid_kernels_pqk,2026-11_method_hybrid_kernels_pqk/p1_contrasts.csv,first reading,fixed in advance,planted,48,6,48,37,11,0,0,25,4,21,4,21,0,0
+stage 2,A,2026-11_method_hybrid_kernels_pqk,2026-11_method_hybrid_kernels_pqk/neg_contrasts.csv,first reading,fixed in advance,permuted,103,28,103,46,57,0,0,0,2,0,0,0,0,0
+stage 2,A,2026-11_method_hybrid_kernels_pqk,2026-11_method_hybrid_kernels_pqk/k09_cells.csv,first reading,fixed in advance,real,30,5,0,21,9,0,0,0,0,0,0,0,4,1
+stage 2,A,2026-11_method_hybrid_kernels_pqk,2026-11_method_hybrid_kernels_pqk/l55_cells.csv,first reading,fixed in advance,real,12,3,0,7,5,0,0,0,0,0,0,0,1,2
+stage 2,A,2026-11_method_hybrid_kernels_pqk,2026-11_method_hybrid_kernels_pqk/l56_cells.csv,repeat reading,fixed in advance,real,18,3,0,17,1,0,0,0,0,0,0,0,16,0
+stage 2,A,2026-11_method_hybrid_kernels_pqk,2026-11_method_hybrid_kernels_pqk/l56_cells.csv,first reading,fixed in advance,real,18,3,0,5,13,0,0,0,0,0,0,0,1,6
+stage 2,A,2026-11_method_hybrid_kernels_pqk,2026-11_method_hybrid_kernels_pqk/l57_cells.csv,first reading,fixed in advance,real,12,2,0,3,9,0,0,0,0,0,0,0,1,2
+stage 2,A,2026-11_method_hybrid_kernels_pqk,2026-11_method_hybrid_kernels_pqk/l57b_cells.csv,repeat reading,fixed in advance,real,12,2,0,8,4,0,0,0,0,0,0,0,0,0
+stage 2,A,2026-11_method_hybrid_kernels_pqk,2026-11_method_hybrid_kernels_pqk/o08_cells.csv,first reading,fixed in advance,real,16,3,0,2,14,0,0,0,0,0,0,0,0,1
+stage 2,A,2026-11_method_hybrid_kernels_pqk,2026-11_method_hybrid_kernels_pqk/o08_cells.csv,repeat reading,fixed in advance,real,2,1,0,0,2,0,0,0,0,0,0,0,0,0
+stage 2,A,2026-11_method_hybrid_kernels_pqk,2026-11_method_hybrid_kernels_pqk/o08b_cells.csv,first reading,fixed in advance,real,8,2,0,3,5,0,0,0,0,0,0,0,0,5
+stage 2,A,2026-11_method_hybrid_kernels_pqk,2026-11_method_hybrid_kernels_pqk/o08b_cells.csv,repeat reading,fixed in advance,real,4,1,0,2,2,0,0,0,0,0,0,0,0,0
+stage 2,A,2026-11_method_hybrid_kernels_pqk,2026-11_method_hybrid_kernels_pqk/t07_cells.csv,first reading,fixed in advance,real,12,2,0,5,7,0,0,0,0,0,0,0,0,2
+stage 2,A,2026-11_method_hybrid_kernels_pqk,2026-11_method_hybrid_kernels_pqk/w27_contrasts.csv,repeat reading,fixed in advance,real,12,2,0,2,10,0,0,0,0,0,0,0,0,0
+stage 2,A,2026-11_method_hybrid_kernels_pqk,2026-11_method_hybrid_kernels_pqk/w27_contrasts.csv,first reading,fixed in advance,real,12,2,0,10,2,0,0,0,0,0,0,0,1,0
+stage 2,A,2026-11_method_hybrid_kernels_pqk,2026-11_method_hybrid_kernels_pqk/x03_cells.csv,repeat reading,fixed in advance,real,28,6,0,13,15,0,0,0,0,0,0,0,1,4
+stage 2,A,2026-11_method_hybrid_kernels_pqk,2026-11_method_hybrid_kernels_pqk/x03_cells.csv,first reading,fixed in advance,real,8,4,0,4,4,0,0,0,0,0,0,0,1,1
+stage 2,A,2026-11_method_hybrid_kernels_pqk,2026-11_method_hybrid_kernels_pqk/m22b_cells.csv,first reading,fixed in advance,real,84,10,0,48,36,0,0,0,0,0,0,0,0,0
+stage 2,A,2026-11_method_hybrid_kernels_pqk,2026-11_method_hybrid_kernels_pqk/m22b_cells.csv,repeat reading,fixed in advance,real,60,9,0,29,31,0,0,0,0,0,0,0,0,0
+stage 2,A,2026-11_method_hybrid_kernels_pqk,2026-11_method_hybrid_kernels_pqk/d20_cells.csv,repeat reading,fixed in advance,real,144,12,0,95,49,0,0,0,0,0,0,0,0,0
+stage 2,A,2026-11_method_hybrid_kernels_pqk,2026-11_method_hybrid_kernels_pqk/b33_contrasts.csv,first reading,fixed in advance,real,24,6,0,10,14,0,0,0,0,0,0,0,0,0
+stage 2,A,2026-11_method_hybrid_kernels_pqk,2026-11_method_hybrid_kernels_pqk/l1_contrasts.csv,first reading,fixed in advance,real,12,3,0,3,9,0,0,0,0,0,0,0,0,0
+stage 2,A,2026-11_method_hybrid_kernels_pqk,2026-11_method_hybrid_kernels_pqk/c13_intervals.csv,repeat reading,fixed in advance,real,24,6,0,16,8,0,0,0,0,0,0,0,6,3
+stage 2,A,2026-11_method_hybrid_kernels_pqk,2026-11_method_hybrid_kernels_pqk/d20b_noise.csv,repeat reading,fixed in advance,real,4,1,0,1,3,0,0,0,0,0,0,0,0,0
+stage 2,A,2026-11_method_larger_n,2026-11_method_larger_n/S5/gaps_large.csv,first reading,fixed in advance,benchmark; real,459,4,0,259,200,0,0,0,0,0,0,0,191,118
+stage 2,A,2026-11_method_larger_n,2026-11_method_larger_n/S5/gaps_large.csv,repeat reading,fixed in advance,benchmark,3,1,0,1,2,0,0,0,0,0,0,0,1,1
+stage 2,A,2026-11_method_larger_n,2026-11_method_larger_n/S5/gaps_low.csv,first reading,fixed in advance,real,36,2,18,12,24,0,0,0,0,0,0,0,0,0
+stage 2,A,2026-11_method_larger_n,2026-11_method_larger_n/S5/gaps_arms.csv,first reading,fixed in advance,real,36,2,0,12,24,0,0,0,0,0,0,0,5,15
+stage 2,A,2026-11_method_larger_n,2026-11_method_larger_n/S6/gaps_s6.csv,first reading,fixed in advance,real,102,5,0,57,45,0,0,0,0,0,0,0,0,0
+stage 2,C,2026-11_method_larger_n,2026-11_method_larger_n/S6b_medsiglip/gaps_s6b.csv,first reading,fixed in advance,real,96,4,0,42,54,0,0,0,0,0,0,0,0,0
+stage 2,C,2026-11_method_larger_n,2026-11_method_larger_n/S6c_shuffled_tuning/gaps_s6c.csv,repeat reading,post hoc,real,48,4,0,9,39,0,0,0,0,0,0,0,0,0
+stage 2,A,2026-11_method_larger_n,2026-11_method_larger_n/S7/A_richer_input.csv,first reading,fixed in advance,real,64,2,0,24,40,0,0,0,0,0,0,0,10,17
+stage 2,A,2026-11_method_larger_n,2026-11_method_larger_n/S7/A_richer_input_wide.csv,repeat reading,post hoc,real,8,2,0,4,4,0,0,0,0,0,0,0,2,2
+stage 2,A,2026-11_method_larger_n,2026-11_method_larger_n/S7/C_echo.csv,repeat reading,fixed in advance,real,64,2,0,23,41,0,0,0,0,0,0,0,5,8
+stage 2,A,2026-11_method_larger_n,2026-11_method_larger_n/S7/B_covertype.csv,repeat reading,fixed in advance,benchmark,4,1,0,0,4,0,0,0,0,0,0,0,0,4
+stage 2,A,2026-11_method_larger_n,2026-11_method_larger_n/S7/B_covertype_wide.csv,repeat reading,post hoc,benchmark,2,1,0,2,0,0,0,0,0,0,0,0,0,0
+stage 2,A,2026-11_method_larger_n,2026-11_method_larger_n/S7/B_covertype_wide2.csv,repeat reading,post hoc,benchmark,1,1,0,1,0,0,0,0,0,0,0,0,0,0
+stage 2,C,2026-11_round8_followups,2026-11_round8_followups/F4/B_echo_F4.csv,repeat reading,fixed in advance,real,64,2,0,28,36,0,0,0,0,0,0,0,8,8
+stage 2,C,2026-11_round8_followups,2026-11_round8_followups/F4b_partition_bandwidth/B_echo_p1g1.csv,repeat reading,post hoc,real,10,2,0,3,7,0,0,0,0,0,0,0,0,1
+stage 2,C,2026-11_round8_followups,2026-11_round8_followups/F4b_partition_bandwidth/B_echo_p2g0.csv,repeat reading,post hoc,real,64,2,0,26,38,0,0,0,0,0,0,0,8,4
+stage 2,C,2026-11_round8_followups,2026-11_round8_followups/F4b_partition_bandwidth/B_echo_p2g1.csv,repeat reading,post hoc,real,9,2,0,2,7,0,0,0,0,0,0,0,1,3
+stage 2,A,2026-11_baselines,2026-11_baselines/comparison.csv,first reading,not stated,real,231,12,0,62,169,0,0,0,0,0,0,0,55,151
+stage 2,A,2026-11_balanced_qsvm,2026-11_balanced_qsvm/comparison_balanced.csv,first reading,not stated,real,132,8,132,37,95,0,0,33,52,33,7,33,0,0
+stage 2,A,2026-11_balanced_qsvm,2026-11_balanced_qsvm/comparison_scaling.csv,first reading,not stated,real,264,12,264,5,259,0,0,0,231,0,0,0,0,0
+stage 2,A,2026-11_balanced_qsvm,2026-11_balanced_qsvm/comparison_scaling.csv,repeat reading,not stated,real,132,6,132,16,116,0,0,3,78,0,0,0,0,0
+stage 2,A,2026-11_noise,2026-11_noise/noise_comparison.csv,first reading,not stated,real,6,3,0,1,5,0,0,0,0,0,0,0,0,0
+stage 2,A,2026-11_noise_v2,2026-11_noise_v2/noise_comparison.csv,first reading,not stated,real,6,3,0,2,4,0,0,0,0,0,0,0,0,0
+stage 2,A,2026-11_method_data_matched_entanglement,2026-11_method_data_matched_entanglement/comparison.csv,first reading,fixed in advance,real,120,20,120,69,51,0,0,6,0,3,0,3,0,0
+stage 2,A,2026-11_method_encoding_range,2026-11_method_encoding_range/comparison.csv,first reading,fixed in advance,benchmark; real; synthetic,504,43,504,85,418,1,0,22,312,1,249,1,0,0
+stage 2,A,2026-11_method_encoding_range,2026-11_method_encoding_range/comparison.csv,repeat reading,fixed in advance,benchmark; real; synthetic,132,12,132,29,103,0,0,6,80,0,71,0,0,0
+stage 2,A,2026-11_method_equivalence,2026-11_method_equivalence/equivalence_by_cell.csv,first reading,fixed in advance,real,60,10,0,41,19,0,0,0,0,0,0,0,19,4
+stage 2,A,2026-11_method_geometry_guided,2026-11_method_geometry_guided/paired_stats.csv,first reading,post hoc,real,60,6,60,14,46,0,0,0,0,0,0,0,0,0
+stage 2,A,2026-11_method_interpretability,2026-11_method_interpretability/contrasts.csv,repeat reading,fixed in advance,real,24,2,0,19,5,0,0,0,0,0,0,0,14,1
+stage 2,A,2026-11_method_q2sar_replication,2026-11_method_q2sar_replication/q2sar_summary.csv,first reading,fixed in advance,benchmark,93,93,0,46,47,0,0,0,0,0,0,0,40,36
+stage 2,A,2026-11_method_reopen_dead_ends,2026-11_method_reopen_dead_ends/comparison.csv,first reading,post hoc,real,228,114,228,29,199,0,0,3,130,1,126,1,0,0
+stage 2,A,2026-11_method_reopen_dead_ends,2026-11_method_reopen_dead_ends/comparison.csv,repeat reading,post hoc,real,24,4,24,14,10,0,0,0,2,0,0,0,0,0
+stage 2,A,2026-11_method_stacking_diversity,2026-11_method_stacking_diversity/comparison.csv,first reading,fixed in advance,real,32,4,32,10,22,0,0,0,1,0,0,0,0,0
+stage 2,A,2026-11_method_subgroup_behaviour,2026-11_method_subgroup_behaviour/subgroup_comparison.csv,first reading,fixed in advance,real,180,30,180,94,86,0,0,10,15,3,7,3,0,0
+stage 2,A,2026-11_method_trained_kernel,2026-11_method_trained_kernel/comparison.csv,first reading,post hoc,real,72,9,24,35,37,0,0,2,2,0,1,0,0,0
+stage 2,C,2026-11_scale_v3,2026-11_scale_v3/paired_tests.csv,first reading,fixed in advance,real,924,28,924,185,739,0,0,26,342,0,0,0,0,0
+stage 2,C,2026-11_finite_shot,2026-11_finite_shot/contrasts.csv,repeat reading,fixed in advance,real,8,1,8,3,5,0,0,0,1,0,0,0,0,0
+stage 2,C,2026-11_finite_shot,2026-11_finite_shot/contrasts.csv,first reading,fixed in advance,real,256,45,256,19,237,0,0,0,187,0,158,0,0,0
+stage 2,C,2026-11_noise_v3,2026-11_noise_v3/contrasts.csv,first reading,fixed in advance,real,180,30,180,77,103,0,0,0,21,0,0,0,0,0
+stage 2,C,2026-11_noise_v3,2026-11_noise_v3/followup_linear_contrasts.csv,first reading,post hoc,real,84,14,84,12,72,0,0,0,7,0,0,0,0,0
+stage 2,C,2026-11_bands_pool,2026-11_bands_pool/comparison.csv,first reading,fixed in advance,real,224,28,0,113,111,0,0,0,0,0,0,0,74,74
+stage 2,C,2026-11_bands_holm,2026-11_bands_holm/refit_rerun_v2/comparison.csv,repeat reading,fixed in advance,real,726,30,726,331,391,4,0,203,218,43,43,43,0,0
+stage 2,C,2026-11_bands_holm,2026-11_bands_holm/refit_best_classical/comparison.csv,repeat reading,fixed in advance,real,72,12,72,7,65,0,0,2,48,0,38,0,0,0
+stage 2,C,2026-11_bands_holdout,2026-11_bands_holdout/rerun_v2_holdout/comparison.csv,repeat reading,fixed in advance,real,726,30,726,350,370,6,0,205,221,44,57,44,0,0
+stage 2,C,2026-11_bands_holdout,2026-11_bands_holdout/cells.csv,repeat reading,fixed in advance,real,72,12,72,6,66,0,0,0,50,0,43,0,0,0
+stage 2,C,2026-11_bands_holdout,2026-11_bands_holdout/pooled20_cells.csv,repeat reading,fixed in advance,real,303,19,303,124,175,4,0,31,67,24,53,24,0,0
+stage 2,C,2026-11_bands_auc,2026-11_bands_auc/cells.csv,first reading,fixed in advance,real,292,14,292,162,130,0,0,28,53,0,22,0,0,0
+stage 2,C,2026-11_bands_auc,2026-11_bands_auc/cells.csv,repeat reading,fixed in advance,real,641,30,641,359,282,0,0,86,108,7,66,7,0,0
+stage 2,C,2026-11_bands_holm,2026-11_bands_holm/clean_export_2026-11-14/clean_tables/2026-11_bands_holm/refit_rerun_v2/comparison.csv,repeat reading,fixed in advance,real,726,30,726,331,391,4,0,203,217,43,43,43,0,0
+stage 2,C,2026-11_bands_holm,2026-11_bands_holm/clean_export_2026-11-14/clean_tables/2026-11_bands_holm/refit_best_classical/comparison.csv,repeat reading,fixed in advance,real,72,12,72,7,65,0,0,2,49,0,38,0,0,0
+stage 2,C,2026-11_bands_holm,2026-11_bands_holm/clean_export_2026-11-14/clean_tables/2026-11_bands_holdout/rerun_v2_holdout/comparison.csv,repeat reading,fixed in advance,real,726,30,726,349,371,6,0,205,221,44,57,44,0,0
+stage 2,C,2026-11_bands_holm,2026-11_bands_holm/clean_export_2026-11-14/clean_tables/2026-11_bands_holdout/cells.csv,repeat reading,fixed in advance,real,72,12,72,6,66,0,0,0,50,0,42,0,0,0
+stage 2,C,2026-11_bands_holm,2026-11_bands_holm/clean_export_2026-11-14/clean_tables/2026-11_bands_holdout/pooled20_cells.csv,repeat reading,fixed in advance,real,303,19,303,125,174,4,0,31,69,24,54,24,0,0
+stage 2,C,2026-11_bands_holm,2026-11_bands_holm/clean_export_2026-11-14/clean_tables/2026-11_bands_auc/cells.csv,repeat reading,fixed in advance,real,933,43,933,522,411,0,0,114,161,7,89,7,0,0
+stage 2,C,2026-11_bands_tuned_quantum,2026-11_bands_tuned_quantum/cells.csv,first reading,fixed in advance,real,636,20,636,95,541,0,0,6,321,0,0,0,0,0
+stage 2,C,2026-11_bands_tuned_quantum,2026-11_bands_tuned_quantum/cells.csv,repeat reading,fixed in advance,real,454,20,454,139,315,0,0,9,68,0,1,0,0,0
+stage 2,C,2026-11_bands_tuned_quantum,2026-11_bands_tuned_quantum/holdout_cells.csv,repeat reading,fixed in advance,real,1104,36,1104,370,734,0,0,18,318,0,10,0,0,0
+stage 2,C,2026-11_bands_tuned_quantum,2026-11_bands_tuned_quantum/pooled20_cells.csv,repeat reading,fixed in advance,real,1108,36,1108,294,814,0,0,13,445,0,341,0,0,0
+stage 2,C,2026-11_bands_tuned_quantum_widegrid,2026-11_bands_tuned_quantum_widegrid/cells.csv,repeat reading,post hoc,real,2220,68,2220,873,1347,0,0,40,407,0,102,0,0,0
+stage 2,C,2026-11_bands_tuned_quantum_widegrid,2026-11_bands_tuned_quantum_widegrid/cells.csv,first reading,post hoc,real,132,4,132,58,74,0,0,4,13,0,0,0,0,0
+stage 2,C,2026-11_bands_tuned_quantum_widegrid,2026-11_bands_tuned_quantum_widegrid/bands_cells.csv,first reading,post hoc,real,396,12,396,227,165,4,0,50,39,0,0,0,0,0
+stage 2,C,2026-11_bands_tuned_quantum_widegrid,2026-11_bands_tuned_quantum_widegrid/bands_cells.csv,repeat reading,post hoc,real,2772,84,2772,1528,1220,24,0,352,261,64,41,64,0,0
+stage 2,C,2026-11_bands_two_repetition,2026-11_bands_two_repetition/cells.csv,first reading,fixed in advance,real,240,16,240,92,148,0,0,18,50,0,23,0,0,0
+stage 2,C,2026-11_bands_two_repetition,2026-11_bands_two_repetition/cells.csv,repeat reading,fixed in advance,real,221,18,221,48,173,0,0,2,107,0,65,0,0,0
+stage 2,C,2026-11_bands_two_repetition,2026-11_bands_two_repetition/holdout_cells.csv,repeat reading,fixed in advance,real,474,34,474,120,354,0,0,2,166,0,64,0,0,0
+stage 2,C,2026-11_bands_two_repetition,2026-11_bands_two_repetition/pooled20_cells.csv,repeat reading,fixed in advance,real,477,34,477,121,356,0,0,15,216,1,173,1,0,0
+stage 2,C,2026-11_favourable_regime,2026-11_favourable_regime/cells.csv,first reading,fixed in advance,engineered,8640,40,8640,6549,2089,2,0,4916,785,0,0,0,0,0
+stage 2,C,2026-11_favourable_regime,2026-11_favourable_regime/cells.csv,repeat reading,fixed in advance,engineered,12832,86,12832,9296,3535,1,0,7166,1681,1229,174,1221,0,0
+stage 2,C,2026-11_favourable_regime_widegrid,2026-11_favourable_regime_widegrid/cells.csv,repeat reading,post hoc,engineered,1809,45,1809,1606,203,0,0,1303,38,537,5,447,0,0
+stage 2,C,2026-11_favourable_regime_widegrid,2026-11_favourable_regime_widegrid/map_level.csv,first reading,post hoc,engineered,90,9,90,72,18,0,0,63,2,62,0,59,0,0
+stage 2,C,2026-11_favourable_regime_widegrid,2026-11_favourable_regime_widegrid/map_level.csv,repeat reading,post hoc,engineered,753,81,753,632,121,0,0,546,17,528,11,504,0,0
+stage 2,C,2026-11_favourable_regime_widegrid2,2026-11_favourable_regime_widegrid2/map_level.csv,first reading,post hoc,engineered,6,3,6,6,0,0,0,6,0,6,0,6,0,0
+stage 2,C,2026-11_favourable_regime_widegrid2,2026-11_favourable_regime_widegrid2/map_level.csv,repeat reading,post hoc,engineered,292,150,292,292,0,0,0,292,0,292,0,292,0,0
+stage 2,C,2026-11_favourable_regime_comparators,2026-11_favourable_regime_comparators/by_q.csv,repeat reading,post hoc,engineered,10,1,10,10,0,0,0,9,0,9,0,9,0,0
+stage 2,C,2026-11_favourable_regime_comparators,2026-11_favourable_regime_comparators/by_q.csv,first reading,post hoc,engineered,10,1,10,3,7,0,0,1,4,1,3,1,0,0
+stage 2,C,2026-11_favourable_regime_comparators,2026-11_favourable_regime_comparators/contrasts.csv,first reading,post hoc,engineered,18,9,18,16,2,0,0,14,0,14,0,14,0,0
+stage 2,C,2026-11_favourable_regime_comparators,2026-11_favourable_regime_comparators/contrasts.csv,repeat reading,post hoc,engineered,44,22,44,38,6,0,0,32,3,31,2,30,0,0
+stage 2,C,2026-11_favourable_regime_comparators,2026-11_favourable_regime_comparators/descriptive_contrasts.csv,repeat reading,post hoc,engineered,10,5,10,10,0,0,0,9,0,9,0,9,0,0
+stage 2,C,2026-11_favourable_regime_comparators,2026-11_favourable_regime_comparators/descriptive_contrasts.csv,first reading,post hoc,engineered,2,1,2,2,0,0,0,1,0,1,0,1,0,0
+stage 2,C,2026-11_favourable_regime_comparators_mlp,2026-11_favourable_regime_comparators_mlp/contrasts.csv,repeat reading,post hoc,engineered,47,24,47,47,0,0,0,47,0,47,0,46,0,0
+stage 2,C,2026-11_favourable_regime_fresh_patients,2026-11_favourable_regime_fresh_patients/by_q.csv,repeat reading,post hoc,engineered,10,1,10,10,0,0,0,7,0,0,0,0,0,0
+stage 2,C,2026-11_favourable_regime_comparators_mlp_stage4_subset,2026-11_favourable_regime_comparators_mlp_stage4_subset/lead.csv,repeat reading,post hoc,engineered,2,1,2,2,0,0,0,0,0,0,0,0,0,0
+stage 2,C,2026-11_favourable_regime_svm_converged,2026-11_favourable_regime_svm_converged/by_q.csv,repeat reading,post hoc,engineered,30,3,30,30,0,0,0,28,0,28,0,28,0,0
+stage 2,C,2026-11_favourable_regime_svm_converged,2026-11_favourable_regime_svm_converged/combined_by_q.csv,repeat reading,post hoc,engineered,10,1,10,10,0,0,0,9,0,9,0,9,0,0
+stage 2,C,2026-11_favourable_regime_svm_converged,2026-11_favourable_regime_svm_converged/combined_history.csv,repeat reading,post hoc,engineered,6,3,0,6,0,0,0,0,0,0,0,0,0,0
+stage 2,C,2026-11_trained_circuit_t07c,2026-11_trained_circuit_t07c/t07c_cells.csv,repeat reading,fixed in advance,real,12,2,0,2,10,0,0,0,0,0,0,0,0,2
+stage 2,C,2026-11_trained_circuit_t07c,2026-11_trained_circuit_t07c/t07c_cells.csv,first reading,fixed in advance,real,20,4,0,5,15,0,0,0,0,0,0,0,0,4
+stage 2,C,2026-11_trained_circuit_t07d,2026-11_trained_circuit_t07d/t07d_A_cells.csv,repeat reading,post hoc,real,32,4,0,7,25,0,0,0,0,0,0,0,0,7
+stage 2,C,2026-11_trained_circuit_t07d,2026-11_trained_circuit_t07d/t07d_B_cells.csv,repeat reading,post hoc,real,16,2,0,3,13,0,0,0,0,0,0,0,0,6
+stage 2,C,2026-11_issues_55_56_57_exact,2026-11_issues_55_56_57_exact/i55_contrasts.csv,first reading,fixed in advance,real,288,36,288,164,124,0,0,22,13,1,4,1,0,0
+stage 2,C,2026-11_issues_55_56_57_exact,2026-11_issues_55_56_57_exact/i55_contrasts.csv,repeat reading,fixed in advance,real,96,12,96,45,51,0,0,4,7,0,1,0,0,0
+stage 2,C,2026-11_issues_55_56_57_exact,2026-11_issues_55_56_57_exact/i56_contrasts.csv,first reading,fixed in advance,permuted; real,384,48,384,132,252,0,0,27,99,8,69,8,0,0
+stage 2,C,2026-11_issues_55_56_57_exact,2026-11_issues_55_56_57_exact/i56_contrasts.csv,repeat reading,fixed in advance,real,31,8,31,15,16,0,0,0,7,0,4,0,0,0
+stage 2,C,2026-11_issues_55_56_57_exact,2026-11_issues_55_56_57_exact/i57_contrasts.csv,first reading,fixed in advance,real,384,48,384,164,220,0,0,30,28,8,1,8,0,0
+stage 2,C,2026-11_issues_55_56_57_exact,2026-11_issues_55_56_57_exact/i57_contrasts.csv,repeat reading,fixed in advance,real,10,3,10,5,5,0,0,0,1,0,1,0,0,0
+stage 2,C,2026-11_pos_p2_covariant,2026-11_pos_p2_covariant/gate_summary.csv,first reading,fixed in advance,real,18,6,0,3,15,0,0,0,0,0,0,0,1,12
+stage 2,C,2026-11_pos_p3_residual,2026-11_pos_p3_residual/gate_families.csv,first reading,fixed in advance,real,284,24,0,19,265,0,0,0,0,0,0,0,3,224
+stage 2,C,2026-11_pos_p4_bottleneck,2026-11_pos_p4_bottleneck/gate_contrasts.csv,first reading,post hoc,real,176,4,0,6,170,0,0,0,0,0,0,0,3,162
+stage 2,C,2026-11_pos_p4_bottleneck,2026-11_pos_p4_bottleneck/gate_summary.csv,first reading,post hoc,real,44,1,0,0,44,0,0,0,0,0,0,0,0,44
+stage 2,C,2026-11_pos_p5_density,2026-11_pos_p5_density/gate_contrasts.csv,first reading,fixed in advance,real,30,5,0,1,29,0,0,0,0,0,0,0,0,26
+stage 2,C,2026-11_pos_p6_noise_model,2026-11_pos_p6_noise_model/contrasts.csv,first reading,fixed in advance,benchmark; real,144,12,0,10,134,0,0,0,0,0,0,0,0,103
+stage 2,C,2026-11_pos_p6_noise_model,2026-11_pos_p6_noise_model/sensitivity_widegrid/contrasts.csv,repeat reading,post hoc,benchmark; real,144,12,0,9,135,0,0,0,0,0,0,0,0,102
+stage 3,C,2026-11_bands_two_repetition_edges,2026-11_bands_two_repetition_edges/cells.csv,repeat reading,post hoc,real,1860,144,1860,771,1089,0,0,17,484,0,320,0,0,0
+stage 3,C,2026-11_two_repetition_finding_labels_widegrid,2026-11_two_repetition_finding_labels_widegrid/train_only_cells.csv,first reading,post hoc,real,720,8,720,109,611,0,0,2,400,0,0,0,0,0
+stage 3,C,2026-11_two_repetition_finding_labels_widegrid,2026-11_two_repetition_finding_labels_widegrid/train_only_cells.csv,repeat reading,post hoc,real,580,8,580,193,387,0,0,5,170,0,2,0,0,0
+stage 3,C,2026-11_two_repetition_finding_labels_widegrid,2026-11_two_repetition_finding_labels_widegrid/train_only_holdout_cells.csv,repeat reading,post hoc,real,1302,16,1302,348,954,0,0,17,547,0,0,0,0,0
+stage 3,C,2026-11_two_repetition_finding_labels_widegrid,2026-11_two_repetition_finding_labels_widegrid/train_only_pooled20_cells.csv,repeat reading,post hoc,real,1326,16,1326,321,1005,0,0,19,663,0,512,0,0,0
+stage 3,C,2026-11_two_repetition_finding_labels_widegrid,2026-11_two_repetition_finding_labels_widegrid/transductive_cells.csv,repeat reading,post hoc,real,1062,16,1062,282,780,0,0,11,418,0,1,0,0,0
+stage 3,C,2026-11_two_repetition_finding_labels_widegrid,2026-11_two_repetition_finding_labels_widegrid/transductive_cells.csv,first reading,post hoc,real,240,8,240,36,204,0,0,0,156,0,0,0,0,0
+stage 3,C,2026-11_two_repetition_finding_labels_widegrid,2026-11_two_repetition_finding_labels_widegrid/transductive_holdout_cells.csv,repeat reading,post hoc,real,1306,16,1306,346,960,0,0,15,538,0,0,0,0,0
+stage 3,C,2026-11_two_repetition_finding_labels_widegrid,2026-11_two_repetition_finding_labels_widegrid/transductive_pooled20_cells.csv,repeat reading,post hoc,real,1328,16,1328,329,999,0,0,13,657,0,509,0,0,0
+stage 3c,C,2026-11_favourable_regime_large_q,2026-11_favourable_regime_large_q/series.csv,first reading,post hoc,engineered,16,2,16,16,0,0,0,16,0,16,0,16,0,0
+stage 3c,C,2026-11_favourable_regime_large_q,2026-11_favourable_regime_large_q/series.csv,repeat reading,post hoc,engineered,32,4,32,32,0,0,0,32,0,32,0,32,0,0
+stage 3c,C,2026-11_favourable_regime_large_q,2026-11_favourable_regime_large_q/stage4_screen.csv,repeat reading,post hoc,engineered,10,1,0,10,0,0,0,0,0,0,0,0,0,0
+stage 4,C,2026-11_candidate_leads_new_data,2026-11_candidate_leads_new_data/qrp_cells.csv,first reading,fixed in advance,benchmark; real,32,24,32,23,9,0,0,11,0,9,0,5,0,0
+stage 4,C,2026-11_candidate_leads_new_data,2026-11_candidate_leads_new_data/qrp_cells.csv,repeat reading,fixed in advance,real,18,13,18,17,1,0,0,9,0,9,0,2,0,0

@@ -1,0 +1,4 @@
+seeds_set,model,seeds,model_rows,max_fold_signatures_per_seed,max_cpu_types_per_seed,max_hosts_per_seed,max_repeated_patient_rows,cpu_types_overall
+holdout,medsiglip-v2,10,2420,1,2,2,0,4
+holdout,rad-dino,10,2420,1,2,3,0,4
+holdout,vit-b32-timm,10,2420,1,2,2,0,4

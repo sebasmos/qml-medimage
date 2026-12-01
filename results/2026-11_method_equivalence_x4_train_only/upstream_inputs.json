@@ -1,0 +1,32 @@
+{
+  "step4": {
+    "path": "results/2026-11_bands_tuned_quantum_widegrid/all_results.csv",
+    "md5": "b91cb06943456689b13f583851700379",
+    "git_commit": "4aae339d"
+  },
+  "r1": {
+    "path": "results/2026-11_bands_tuned_quantum/all_results.csv",
+    "md5": "248617fc0fd51a2367b4c06a66e84722",
+    "git_commit": "805a7e65"
+  },
+  "r2": {
+    "path": "results/2026-11_method_uci_datasets/all_results.csv",
+    "md5": "ca671999f460f4e1ac0e6ddffba6f673",
+    "git_commit": "1f5c3f2d"
+  },
+  "r3": {
+    "path": "results/2026-11_method_encoding_range_train_only/all_results.csv",
+    "md5": "d7b94b405b688103085db7610981ffcb",
+    "git_commit": "f5dc503f"
+  },
+  "r4": {
+    "path": "results/2026-11_method_chexpert_insurance_train_only/all_results.csv",
+    "md5": "84afebbc41b58639f1fd018f595fb540",
+    "git_commit": "1538969f"
+  },
+  "r5": {
+    "path": "results/2026-11_method_mnist_fmnist/all_results.csv",
+    "md5": "a80aeecf9639a0af0ee2172fbc611e48",
+    "git_commit": "0794f3b5"
+  }
+}

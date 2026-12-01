@@ -1,0 +1,9 @@
+seeds_set,classifier,grid,grid_points,axis,side,edge_value,units,picks_on_edge,share
+holdout,r2_tuned,ext,30,C,low,0.01,150,0,0.0
+holdout,r2_tuned,ext,30,C,high,100.0,150,65,0.43333333333333335
+holdout,r2_tuned,ext,30,beta,low,0.0625,150,47,0.31333333333333335
+holdout,r2_tuned,ext,30,beta,high,2.0,150,0,0.0
+holdout,r2_tuned_base,base,20,C,low,0.01,150,0,0.0
+holdout,r2_tuned_base,base,20,C,high,100.0,150,32,0.21333333333333335
+holdout,r2_tuned_base,base,20,beta,low,0.25,150,114,0.76
+holdout,r2_tuned_base,base,20,beta,high,2.0,150,1,0.006666666666666667

@@ -1,0 +1,19 @@
+enc,model,n_train,n_test,auc,source
+rad-dino,quantum_S7,36837,6000,0.7854492588017571,S7 scores
+rad-dino,rbf_S7,36837,6000,0.785473971598722,S7 scores
+rad-dino,logreg_S7,36837,6000,0.7837089913222229,S7 scores
+rad-dino,age_only,36837,6000,0.7739095350293653,"metadata only, fit here"
+rad-dino,age_sex_view,36837,6000,0.7898284176421713,"metadata only, fit here"
+rad-dino,meta_all,36837,6000,0.802672669784918,"metadata only, fit here"
+rad-dino,quantum_S8_q16_N8000,8000,6000,0.7420214734998788,"S8 draw mean, context only (q = 16)"
+rad-dino,age_only_S8_N8000,8000,6000,0.7742519033015144,"S8 draw mean, context only (q = 16)"
+rad-dino,meta_all_S8_N8000,8000,6000,0.8016169595858699,"S8 draw mean, context only (q = 16)"
+medsiglip,quantum_S7,36837,6000,0.7809814924198937,S7 scores
+medsiglip,rbf_S7,36837,6000,0.7810088941740413,S7 scores
+medsiglip,logreg_S7,36837,6000,0.7767696891527083,S7 scores
+medsiglip,age_only,36837,6000,0.7739095350293653,"metadata only, fit here"
+medsiglip,age_sex_view,36837,6000,0.7898284176421713,"metadata only, fit here"
+medsiglip,meta_all,36837,6000,0.802672669784918,"metadata only, fit here"
+medsiglip,quantum_S8_q16_N8000,8000,6000,0.7614094181877735,"S8 draw mean, context only (q = 16)"
+medsiglip,age_only_S8_N8000,8000,6000,0.7742519033015144,"S8 draw mean, context only (q = 16)"
+medsiglip,meta_all_S8_N8000,8000,6000,0.8016169595858699,"S8 draw mean, context only (q = 16)"

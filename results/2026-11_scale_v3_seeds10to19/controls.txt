@@ -1,0 +1,45 @@
+Controls of aggregate_ext.py (written by the script)
+
+1. Sign-flip p value: the split enumeration against the stored function on 31 test vectors of 3 to 16 values, largest absolute difference 0.0e+00 (ok).
+
+2. Reading A (seeds 0 to 9) recomputed by this script from the stored parts, against the stored files of ../2026-11_scale_v3 (md5):
+  ok   scale_all.csv f2e7d0070dcb1903702ca9a2940ac78c
+  ok   scale_summary.csv d8588765eba0d62faa4c351e89c895d2
+  ok   threshold.csv 5abe1ff45d2d6f80f2355d3f563b5e5c
+  ok   paired_tests.csv 7b2cc238fbb6922b160663d59cefca8e
+  ok   pooled_tests.csv 4215a79d0b532138e9c2b8fbcf32c02d
+  ok   tuning_summary.csv 98b58707a03334126b34677a91767904
+  ok   prep_shift.csv 7c84cedb9df7f75cc506779a56b01550
+  ok   v2_check.csv bc1bf18e2a8639ecec39168a973ee7ec
+  ok   summary.md d6dc5be2d53de26e18ba23c07d715c67
+  all identical (9 files; the stored README.md was edited by hand on 12 Nov 2026 and is not compared)
+
+3. Numbers of the stored README (seeds 0 to 9) recomputed by the functions that write the new README, from the stored tables:
+  ok   primary F1 counts tie/lower/higher/not settled: (12, 4, 0, 17)
+  ok   primary F1, cells below zero: 31
+  ok   primary F1, MedSigLIP: (1, 4, 0, 6)
+  ok   primary F1, RAD-DINO: (8, 0, 0, 3)
+  ok   primary F1, ViT-B/32: (3, 0, 0, 8)
+  ok   AUC counts, primary arm: (30, 0, 0, 3)
+  ok   AUC ties per encoder: (9, 11, 10)
+  ok   AUC ties, transductive arm: 33
+  ok   jointly tuned counts: (22, 1, 0, 10)
+  ok   without the rule, lower/failed/tie/higher/not settled: (21, 3, 1, 0, 8)
+  ok   without the rule, lower per encoder: (10, 4, 7)
+  ok   without the rule, by the F1 verdict alone: (1, 21, 0, 11)
+  ok   cells whose verdict differs between arms: 4
+  ok   transductive arm counts: (11, 3, 0, 19)
+  ok   brackets, primary arm: (('48', '64'), ('48', '64'), ('64', '96'))
+  ok   C = 1 against untuned RBF, primary arm: (33, 0, 0, 0)
+  ok   C = 1 against untuned RBF, transductive arm: (31, 0, 0, 2)
+  ok   against tuned linear SVM: (5, 6, 0, 22)
+  ok   RBF_cv gamma = 0.01 in more than half the seeds, cells of 66: 49
+  ok   RBF_cv gamma = 0.01, percent of seed fits: 72
+  ok   wide RBF smallest multiplier, percent of seed fits: 22
+  ok   losses that stay below 0.05 under sign-flip with Holm: [('medsiglip-448', '48', 0.021)]
+  ok   lowest cell difference: ('rad-dino', '512', -0.125)
+  all reproduced
+
+4. Rows: reading A 2640 (2,640 expected), reading B 2640 (2,640 expected), reading C 5280 (5,280 expected); part files: stored 132, new 132, both 264 (132, 132 and 264 expected); seeds per cell in the primary contrast: A 10 to 10, B 10 to 10, C 20 to 20.
+
+Status: COMPLETE

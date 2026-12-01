@@ -1,0 +1,981 @@
+reading,contrast,role,metric,prep,slice,n_cells,parity,quantum_lower,quantum_higher,not_shown,one_class_failed,lower_or_failed,n_mean_diff_neg,min_mean_diff,min_cell,max_mean_diff,max_cell
+full_18_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,train_only,all_completed,33,21,8,0,4,0,8,32,-0.03735388009632065,medsiglip-448:512,0.0023417898973285586,medsiglip-448:full
+full_18_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,train_only,two_enc_ms_rd,22,15,6,0,1,0,6,21,-0.03735388009632065,medsiglip-448:512,0.0023417898973285586,medsiglip-448:full
+full_18_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,train_only,medsiglip-448,11,5,5,0,1,0,5,10,-0.03735388009632065,medsiglip-448:512,0.0023417898973285586,medsiglip-448:full
+full_18_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,train_only,rad-dino,11,10,1,0,0,0,1,11,-0.03708586066672835,rad-dino:512,-0.0005977638432946637,rad-dino:20
+full_18_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,train_only,vit-patch32-cls,11,6,2,0,3,0,2,11,-0.021668824540498365,vit-patch32-cls:256,-0.0054977908901386536,vit-patch32-cls:96
+full_18_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,transductive,all_completed,33,26,6,0,1,0,6,32,-0.026436157708939326,rad-dino:512,0.00046707134756930765,rad-dino:20
+full_18_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,transductive,two_enc_ms_rd,22,15,6,0,1,0,6,21,-0.026436157708939326,rad-dino:512,0.00046707134756930765,rad-dino:20
+full_18_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,transductive,medsiglip-448,11,5,5,0,1,0,5,11,-0.025975045861742995,medsiglip-448:256,-2.1451587322535775e-05,medsiglip-448:full
+full_18_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,transductive,rad-dino,11,10,1,0,0,0,1,10,-0.026436157708939326,rad-dino:512,0.00046707134756930765,rad-dino:20
+full_18_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,transductive,vit-patch32-cls,11,11,0,0,0,0,0,11,-0.01827630139436511,vit-patch32-cls:256,-0.0005578128567376964,vit-patch32-cls:96
+full_18_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,train_only,all_completed,33,32,0,0,1,0,0,27,-0.02000421242875544,vit-patch32-cls:512,0.0035318250993440275,rad-dino:128
+full_18_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,train_only,two_enc_ms_rd,22,22,0,0,0,0,0,16,-0.00919540899427019,medsiglip-448:48,0.0035318250993440275,rad-dino:128
+full_18_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,train_only,medsiglip-448,11,11,0,0,0,0,0,10,-0.00919540899427019,medsiglip-448:48,0.001990972223518603,medsiglip-448:512
+full_18_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,train_only,rad-dino,11,11,0,0,0,0,0,6,-0.006933412834432323,rad-dino:24,0.0035318250993440275,rad-dino:128
+full_18_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,train_only,vit-patch32-cls,11,10,0,0,1,0,0,11,-0.02000421242875544,vit-patch32-cls:512,-0.0025102567013598723,vit-patch32-cls:128
+full_18_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,transductive,all_completed,33,33,0,0,0,0,0,27,-0.011833548659572103,vit-patch32-cls:512,0.003790354297103498,rad-dino:128
+full_18_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,transductive,two_enc_ms_rd,22,22,0,0,0,0,0,16,-0.00912827646829347,medsiglip-448:28,0.003790354297103498,rad-dino:128
+full_18_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,transductive,medsiglip-448,11,11,0,0,0,0,0,10,-0.00912827646829347,medsiglip-448:28,0.0017541012153590534,medsiglip-448:512
+full_18_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,transductive,rad-dino,11,11,0,0,0,0,0,6,-0.007083613494660474,rad-dino:28,0.003790354297103498,rad-dino:128
+full_18_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,transductive,vit-patch32-cls,11,11,0,0,0,0,0,11,-0.011833548659572103,vit-patch32-cls:512,-0.001077454322846579,vit-patch32-cls:128
+full_18_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,train_only,all_completed,33,3,28,0,2,16,28,32,-0.3667557677171868,rad-dino:96,0.00016142509795557473,medsiglip-448:20
+full_18_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,train_only,two_enc_ms_rd,22,3,18,0,1,11,18,21,-0.3667557677171868,rad-dino:96,0.00016142509795557473,medsiglip-448:20
+full_18_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,train_only,medsiglip-448,11,1,10,0,0,5,10,10,-0.36377525490577217,medsiglip-448:96,0.00016142509795557473,medsiglip-448:20
+full_18_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,train_only,rad-dino,11,2,8,0,1,6,8,11,-0.3667557677171868,rad-dino:96,-0.0014143634112115358,rad-dino:20
+full_18_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,train_only,vit-patch32-cls,11,0,10,0,1,5,10,11,-0.3326334332411789,vit-patch32-cls:128,-0.013168358205129713,vit-patch32-cls:20
+full_18_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,transductive,all_completed,33,3,29,0,1,16,29,33,-0.3651973548420433,rad-dino:96,-0.0003944857572952111,rad-dino:20
+full_18_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,transductive,two_enc_ms_rd,22,3,18,0,1,11,18,22,-0.3651973548420433,rad-dino:96,-0.0003944857572952111,rad-dino:20
+full_18_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,transductive,medsiglip-448,11,1,10,0,0,5,10,11,-0.3627701908948052,medsiglip-448:128,-0.002255081386777972,medsiglip-448:20
+full_18_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,transductive,rad-dino,11,2,8,0,1,6,8,11,-0.3651973548420433,rad-dino:96,-0.0003944857572952111,rad-dino:20
+full_18_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,transductive,vit-patch32-cls,11,0,11,0,0,5,11,11,-0.3332178904493342,vit-patch32-cls:full,-0.014099186475970542,vit-patch32-cls:20
+full_18_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,train_only,all_completed,33,11,22,0,0,16,22,33,-0.24636578022822953,medsiglip-448:full,-0.007143737864721222,rad-dino:20
+full_18_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,train_only,two_enc_ms_rd,22,8,14,0,0,11,14,22,-0.24636578022822953,medsiglip-448:full,-0.007143737864721222,rad-dino:20
+full_18_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,train_only,medsiglip-448,11,4,7,0,0,5,7,11,-0.24636578022822953,medsiglip-448:full,-0.009609717298880308,medsiglip-448:20
+full_18_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,train_only,rad-dino,11,4,7,0,0,6,7,11,-0.23951400370137416,rad-dino:full,-0.007143737864721222,rad-dino:20
+full_18_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,train_only,vit-patch32-cls,11,3,8,0,0,5,8,11,-0.21255758901481253,vit-patch32-cls:full,-0.011243722604455572,vit-patch32-cls:20
+full_18_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,transductive,all_completed,33,11,21,0,1,16,21,33,-0.24668864565725201,medsiglip-448:full,-0.005415409182051418,rad-dino:20
+full_18_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,transductive,two_enc_ms_rd,22,8,13,0,1,11,13,22,-0.24668864565725201,medsiglip-448:full,-0.005415409182051418,rad-dino:20
+full_18_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,transductive,medsiglip-448,11,4,7,0,0,5,7,11,-0.24668864565725201,medsiglip-448:full,-0.008782590985399038,medsiglip-448:20
+full_18_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,transductive,rad-dino,11,4,6,0,1,6,6,11,-0.23922406812143363,rad-dino:full,-0.005415409182051418,rad-dino:20
+full_18_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,transductive,vit-patch32-cls,11,3,8,0,0,5,8,11,-0.2099747234791862,vit-patch32-cls:full,-0.011884555157857801,vit-patch32-cls:20
+full_18_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,train_only,all_completed,33,24,8,0,1,0,8,31,-0.03914410488899148,rad-dino:512,0.0023417898973285586,medsiglip-448:full
+full_18_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,train_only,two_enc_ms_rd,22,15,6,0,1,0,6,20,-0.03914410488899148,rad-dino:512,0.0023417898973285586,medsiglip-448:full
+full_18_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,train_only,medsiglip-448,11,5,5,0,1,0,5,9,-0.03735388009632065,medsiglip-448:512,0.0023417898973285586,medsiglip-448:full
+full_18_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,train_only,rad-dino,11,10,1,0,0,0,1,11,-0.03914410488899148,rad-dino:512,-0.00019793579689287978,rad-dino:20
+full_18_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,train_only,vit-patch32-cls,11,9,2,0,0,0,2,11,-0.02617143348146037,vit-patch32-cls:512,-0.0028115829310624255,vit-patch32-cls:96
+full_18_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,transductive,all_completed,33,26,6,0,1,0,6,32,-0.026436157708939326,rad-dino:512,0.002046312305099471,vit-patch32-cls:96
+full_18_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,transductive,two_enc_ms_rd,22,15,6,0,1,0,6,22,-0.026436157708939326,rad-dino:512,-2.1451587322535775e-05,medsiglip-448:full
+full_18_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,transductive,medsiglip-448,11,5,5,0,1,0,5,11,-0.025975045861742995,medsiglip-448:256,-2.1451587322535775e-05,medsiglip-448:full
+full_18_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,transductive,rad-dino,11,10,1,0,0,0,1,11,-0.026436157708939326,rad-dino:512,-3.765639491451786e-05,rad-dino:20
+full_18_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,transductive,vit-patch32-cls,11,11,0,0,0,0,0,10,-0.018073366255753027,vit-patch32-cls:256,0.002046312305099471,vit-patch32-cls:96
+full_18_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,train_only,all_completed,33,33,0,0,0,0,0,26,-0.010721191167805214,vit-patch32-cls:24,0.005637263253929455,rad-dino:512
+full_18_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,train_only,two_enc_ms_rd,22,22,0,0,0,0,0,16,-0.009311941361195349,medsiglip-448:28,0.005637263253929455,rad-dino:512
+full_18_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,train_only,medsiglip-448,11,11,0,0,0,0,0,10,-0.009311941361195349,medsiglip-448:28,0.001990972223518603,medsiglip-448:512
+full_18_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,train_only,rad-dino,11,11,0,0,0,0,0,6,-0.004864572228768997,rad-dino:28,0.005637263253929455,rad-dino:512
+full_18_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,train_only,vit-patch32-cls,11,11,0,0,0,0,0,10,-0.010721191167805214,vit-patch32-cls:24,0.0024775791935724187,vit-patch32-cls:512
+full_18_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,transductive,all_completed,33,33,0,0,0,0,0,26,-0.01049852822283229,vit-patch32-cls:24,0.003790354297103498,rad-dino:128
+full_18_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,transductive,two_enc_ms_rd,22,22,0,0,0,0,0,16,-0.009308651648668644,medsiglip-448:28,0.003790354297103498,rad-dino:128
+full_18_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,transductive,medsiglip-448,11,11,0,0,0,0,0,10,-0.009308651648668644,medsiglip-448:28,0.0017541012153590534,medsiglip-448:512
+full_18_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,transductive,rad-dino,11,11,0,0,0,0,0,6,-0.005133701913580862,rad-dino:28,0.003790354297103498,rad-dino:128
+full_18_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,transductive,vit-patch32-cls,11,11,0,0,0,0,0,10,-0.01049852822283229,vit-patch32-cls:24,0.0005910181169885287,vit-patch32-cls:512
+full_18_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,train_only,all_completed,33,33,0,0,0,0,0,20,-0.007718746927303942,rad-dino:64,0.014534129275214993,medsiglip-448:512
+full_18_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,train_only,two_enc_ms_rd,22,22,0,0,0,0,0,14,-0.007718746927303942,rad-dino:64,0.014534129275214993,medsiglip-448:512
+full_18_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,train_only,medsiglip-448,11,11,0,0,0,0,0,6,-0.004949090636523342,medsiglip-448:20,0.014534129275214993,medsiglip-448:512
+full_18_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,train_only,rad-dino,11,11,0,0,0,0,0,8,-0.007718746927303942,rad-dino:64,0.00932417282318904,rad-dino:512
+full_18_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,train_only,vit-patch32-cls,11,11,0,0,0,0,0,6,-0.005394211395182958,vit-patch32-cls:20,0.012071807199537786,vit-patch32-cls:256
+full_18_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,transductive,all_completed,33,32,0,0,1,0,0,18,-0.006416636300911747,rad-dino:64,0.019506055241550985,medsiglip-448:512
+full_18_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,transductive,two_enc_ms_rd,22,21,0,0,1,0,0,14,-0.006416636300911747,rad-dino:64,0.019506055241550985,medsiglip-448:512
+full_18_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,transductive,medsiglip-448,11,10,0,0,1,0,0,6,-0.004316603816331465,medsiglip-448:20,0.019506055241550985,medsiglip-448:512
+full_18_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,transductive,rad-dino,11,11,0,0,0,0,0,8,-0.006416636300911747,rad-dino:64,0.005824221541246736,rad-dino:512
+full_18_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,transductive,vit-patch32-cls,11,11,0,0,0,0,0,4,-0.004139936175172548,vit-patch32-cls:full,0.011774613786282659,vit-patch32-cls:512
+full_18_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,train_only,all_completed,33,33,0,0,0,0,0,23,-0.0043987092583442295,rad-dino:20,0.004427982543387764,medsiglip-448:512
+full_18_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,train_only,two_enc_ms_rd,22,22,0,0,0,0,0,16,-0.0043987092583442295,rad-dino:20,0.004427982543387764,medsiglip-448:512
+full_18_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,train_only,medsiglip-448,11,11,0,0,0,0,0,9,-0.0026554385595944116,medsiglip-448:20,0.004427982543387764,medsiglip-448:512
+full_18_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,train_only,rad-dino,11,11,0,0,0,0,0,7,-0.0043987092583442295,rad-dino:20,0.004062231716527482,rad-dino:512
+full_18_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,train_only,vit-patch32-cls,11,11,0,0,0,0,0,7,-0.0026876367743160984,vit-patch32-cls:24,0.002533698475820498,vit-patch32-cls:512
+full_18_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,transductive,all_completed,33,33,0,0,0,0,0,21,-0.004546483564531523,rad-dino:20,0.004292289804194845,medsiglip-448:512
+full_18_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,transductive,two_enc_ms_rd,22,22,0,0,0,0,0,14,-0.004546483564531523,rad-dino:20,0.004292289804194845,medsiglip-448:512
+full_18_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,transductive,medsiglip-448,11,11,0,0,0,0,0,8,-0.002401620680340888,medsiglip-448:20,0.004292289804194845,medsiglip-448:512
+full_18_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,transductive,rad-dino,11,11,0,0,0,0,0,6,-0.004546483564531523,rad-dino:20,0.0034467456468992973,rad-dino:512
+full_18_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,transductive,vit-patch32-cls,11,11,0,0,0,0,0,7,-0.00264654034212893,vit-patch32-cls:20,0.002258230102981219,vit-patch32-cls:512
+full_18_stored_rule,S3_Qsel_minus_RBFwide,secondary,f1,train_only,all_completed,33,27,5,0,1,0,5,20,-0.05145939078571221,medsiglip-448:512,0.0071494133091659145,rad-dino:48
+full_18_stored_rule,S3_Qsel_minus_RBFwide,secondary,f1,train_only,two_enc_ms_rd,22,18,3,0,1,0,3,13,-0.05145939078571221,medsiglip-448:512,0.0071494133091659145,rad-dino:48
+full_18_stored_rule,S3_Qsel_minus_RBFwide,secondary,f1,train_only,medsiglip-448,11,9,1,0,1,0,1,6,-0.05145939078571221,medsiglip-448:512,0.0063262903579169305,medsiglip-448:32
+full_18_stored_rule,S3_Qsel_minus_RBFwide,secondary,f1,train_only,rad-dino,11,9,2,0,0,0,2,7,-0.044799291693829464,rad-dino:512,0.0071494133091659145,rad-dino:48
+full_18_stored_rule,S3_Qsel_minus_RBFwide,secondary,f1,train_only,vit-patch32-cls,11,9,2,0,0,0,2,7,-0.036924292943210285,vit-patch32-cls:512,0.005690175047254676,vit-patch32-cls:20
+full_18_stored_rule,S3_Qsel_minus_RBFwide,secondary,f1,transductive,all_completed,33,26,6,0,1,0,6,17,-0.04356157846441582,medsiglip-448:512,0.007886025799753128,medsiglip-448:32
+full_18_stored_rule,S3_Qsel_minus_RBFwide,secondary,f1,transductive,two_enc_ms_rd,22,17,4,0,1,0,4,10,-0.04356157846441582,medsiglip-448:512,0.007886025799753128,medsiglip-448:32
+full_18_stored_rule,S3_Qsel_minus_RBFwide,secondary,f1,transductive,medsiglip-448,11,9,2,0,0,0,2,4,-0.04356157846441582,medsiglip-448:512,0.007886025799753128,medsiglip-448:32
+full_18_stored_rule,S3_Qsel_minus_RBFwide,secondary,f1,transductive,rad-dino,11,8,2,0,1,0,2,6,-0.028292343319268956,rad-dino:512,0.0063450301665677455,rad-dino:48
+full_18_stored_rule,S3_Qsel_minus_RBFwide,secondary,f1,transductive,vit-patch32-cls,11,9,2,0,0,0,2,7,-0.040688292956506014,vit-patch32-cls:512,0.0045518756308931575,vit-patch32-cls:20
+full_18_stored_rule,S3_Qsel_minus_RBFwide,secondary,auc,train_only,all_completed,33,32,0,0,1,0,0,12,-0.018701506575882057,vit-patch32-cls:512,0.005852279856736148,rad-dino:512
+full_18_stored_rule,S3_Qsel_minus_RBFwide,secondary,auc,train_only,two_enc_ms_rd,22,22,0,0,0,0,0,7,-0.005202871481939739,medsiglip-448:512,0.005852279856736148,rad-dino:512
+full_18_stored_rule,S3_Qsel_minus_RBFwide,secondary,auc,train_only,medsiglip-448,11,11,0,0,0,0,0,4,-0.005202871481939739,medsiglip-448:512,0.0044964676734349784,medsiglip-448:24
+full_18_stored_rule,S3_Qsel_minus_RBFwide,secondary,auc,train_only,rad-dino,11,11,0,0,0,0,0,3,-0.003091680470595141,rad-dino:32,0.005852279856736148,rad-dino:512
+full_18_stored_rule,S3_Qsel_minus_RBFwide,secondary,auc,train_only,vit-patch32-cls,11,10,0,0,1,0,0,5,-0.018701506575882057,vit-patch32-cls:512,0.0030889587898157,vit-patch32-cls:64
+full_18_stored_rule,S3_Qsel_minus_RBFwide,secondary,auc,transductive,all_completed,33,33,0,0,0,0,0,15,-0.01693407900153263,vit-patch32-cls:512,0.007469291790720379,rad-dino:512
+full_18_stored_rule,S3_Qsel_minus_RBFwide,secondary,auc,transductive,two_enc_ms_rd,22,22,0,0,0,0,0,8,-0.0051172525628008165,medsiglip-448:full,0.007469291790720379,rad-dino:512
+full_18_stored_rule,S3_Qsel_minus_RBFwide,secondary,auc,transductive,medsiglip-448,11,11,0,0,0,0,0,6,-0.0051172525628008165,medsiglip-448:full,0.004559041521479432,medsiglip-448:24
+full_18_stored_rule,S3_Qsel_minus_RBFwide,secondary,auc,transductive,rad-dino,11,11,0,0,0,0,0,2,-0.0025955374454219703,rad-dino:full,0.007469291790720379,rad-dino:512
+full_18_stored_rule,S3_Qsel_minus_RBFwide,secondary,auc,transductive,vit-patch32-cls,11,11,0,0,0,0,0,7,-0.01693407900153263,vit-patch32-cls:512,0.001807086487273932,vit-patch32-cls:128
+full_18_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,train_only,all_completed,33,22,8,0,3,0,8,30,-0.05843016386424665,medsiglip-448:512,0.003893076190383704,rad-dino:20
+full_18_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,train_only,two_enc_ms_rd,22,16,4,0,2,0,4,19,-0.05843016386424665,medsiglip-448:512,0.003893076190383704,rad-dino:20
+full_18_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,train_only,medsiglip-448,11,6,3,0,2,0,3,10,-0.05843016386424665,medsiglip-448:512,0.0003184465824708031,medsiglip-448:20
+full_18_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,train_only,rad-dino,11,10,1,0,0,0,1,9,-0.05750314750567736,rad-dino:512,0.003893076190383704,rad-dino:20
+full_18_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,train_only,vit-patch32-cls,11,6,4,0,1,0,4,11,-0.03953627274480728,vit-patch32-cls:512,-0.008263373464827417,vit-patch32-cls:96
+full_18_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,transductive,all_completed,33,22,9,0,2,0,9,31,-0.04644245629147945,rad-dino:512,0.0069950919434102355,rad-dino:20
+full_18_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,transductive,two_enc_ms_rd,22,14,6,0,2,0,6,20,-0.04644245629147945,rad-dino:512,0.0069950919434102355,rad-dino:20
+full_18_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,transductive,medsiglip-448,11,5,5,0,1,0,5,11,-0.04219099061763827,medsiglip-448:512,-0.0027181861909138638,medsiglip-448:20
+full_18_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,transductive,rad-dino,11,9,1,0,1,0,1,9,-0.04644245629147945,rad-dino:512,0.0069950919434102355,rad-dino:20
+full_18_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,transductive,vit-patch32-cls,11,8,3,0,0,0,3,11,-0.036241125931204814,vit-patch32-cls:512,-0.00852170167636171,vit-patch32-cls:96
+full_18_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,train_only,all_completed,33,32,0,0,1,0,0,25,-0.01795574763750322,vit-patch32-cls:512,0.011515319244597644,rad-dino:512
+full_18_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,train_only,two_enc_ms_rd,22,22,0,0,0,0,0,15,-0.009177881943374575,medsiglip-448:20,0.011515319244597644,rad-dino:512
+full_18_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,train_only,medsiglip-448,11,11,0,0,0,0,0,10,-0.009177881943374575,medsiglip-448:20,0.0002276236890115123,medsiglip-448:128
+full_18_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,train_only,rad-dino,11,11,0,0,0,0,0,5,-0.006571041772530391,rad-dino:28,0.011515319244597644,rad-dino:512
+full_18_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,train_only,vit-patch32-cls,11,10,0,0,1,0,0,10,-0.01795574763750322,vit-patch32-cls:512,0.0008152255982388347,vit-patch32-cls:128
+full_18_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,transductive,all_completed,33,32,0,0,1,0,0,25,-0.01561192400766179,vit-patch32-cls:512,0.011541242035862598,rad-dino:512
+full_18_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,transductive,two_enc_ms_rd,22,22,0,0,0,0,0,15,-0.009502863393568107,medsiglip-448:20,0.011541242035862598,rad-dino:512
+full_18_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,transductive,medsiglip-448,11,11,0,0,0,0,0,10,-0.009502863393568107,medsiglip-448:20,0.0005937653616791056,medsiglip-448:128
+full_18_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,transductive,rad-dino,11,11,0,0,0,0,0,5,-0.006706309842534681,rad-dino:28,0.011541242035862598,rad-dino:512
+full_18_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,transductive,vit-patch32-cls,11,10,0,0,1,0,0,10,-0.01561192400766179,vit-patch32-cls:512,0.0008222902327995915,vit-patch32-cls:128
+full_18_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,train_only,all_completed,33,5,28,0,0,11,28,32,-0.5753467740391706,medsiglip-448:256,0.00016142509795557473,medsiglip-448:20
+full_18_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,train_only,two_enc_ms_rd,22,4,18,0,0,8,18,21,-0.5753467740391706,medsiglip-448:256,0.00016142509795557473,medsiglip-448:20
+full_18_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,train_only,medsiglip-448,11,1,10,0,0,4,10,10,-0.5753467740391706,medsiglip-448:256,0.00016142509795557473,medsiglip-448:20
+full_18_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,train_only,rad-dino,11,3,8,0,0,4,8,11,-0.5723449051123962,rad-dino:128,-0.00226732600589569,rad-dino:20
+full_18_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,train_only,vit-patch32-cls,11,1,10,0,0,3,10,11,-0.5485733106795093,vit-patch32-cls:full,-0.008965986469309776,vit-patch32-cls:20
+full_18_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,transductive,all_completed,33,5,28,0,0,11,28,33,-0.5759574775367141,medsiglip-448:256,-0.002255081386777972,medsiglip-448:20
+full_18_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,transductive,two_enc_ms_rd,22,4,18,0,0,8,18,22,-0.5759574775367141,medsiglip-448:256,-0.002255081386777972,medsiglip-448:20
+full_18_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,transductive,medsiglip-448,11,1,10,0,0,4,10,11,-0.5759574775367141,medsiglip-448:256,-0.002255081386777972,medsiglip-448:20
+full_18_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,transductive,rad-dino,11,3,8,0,0,4,8,11,-0.5719100641190549,rad-dino:128,-0.0033275769621153336,rad-dino:20
+full_18_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,transductive,vit-patch32-cls,11,1,10,0,0,3,10,11,-0.549574169708746,vit-patch32-cls:full,-0.011504350005598747,vit-patch32-cls:20
+full_18_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,train_only,all_completed,33,13,20,0,0,11,20,33,-0.24636578022822953,medsiglip-448:full,-0.005610714280648589,rad-dino:48
+full_18_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,train_only,two_enc_ms_rd,22,10,12,0,0,8,12,22,-0.24636578022822953,medsiglip-448:full,-0.005610714280648589,rad-dino:48
+full_18_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,train_only,medsiglip-448,11,4,7,0,0,4,7,11,-0.24636578022822953,medsiglip-448:full,-0.009609717298880308,medsiglip-448:20
+full_18_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,train_only,rad-dino,11,6,5,0,0,4,5,11,-0.23951400370137416,rad-dino:full,-0.005610714280648589,rad-dino:48
+full_18_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,train_only,vit-patch32-cls,11,3,8,0,0,3,8,11,-0.21255752588051316,vit-patch32-cls:full,-0.013014670799293963,vit-patch32-cls:20
+full_18_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,transductive,all_completed,33,14,19,0,0,11,19,33,-0.24668864565725201,medsiglip-448:full,-0.005412596097348479,rad-dino:20
+full_18_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,transductive,two_enc_ms_rd,22,11,11,0,0,8,11,22,-0.24668864565725201,medsiglip-448:full,-0.005412596097348479,rad-dino:20
+full_18_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,transductive,medsiglip-448,11,4,7,0,0,4,7,11,-0.24668864565725201,medsiglip-448:full,-0.008782590985399038,medsiglip-448:20
+full_18_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,transductive,rad-dino,11,7,4,0,0,4,4,11,-0.23922406812143363,rad-dino:full,-0.005412596097348479,rad-dino:20
+full_18_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,transductive,vit-patch32-cls,11,3,8,0,0,3,8,11,-0.2099721972700782,vit-patch32-cls:full,-0.012715518603291343,vit-patch32-cls:20
+full_18_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,train_only,all_completed,33,21,8,0,4,0,8,32,-0.03735388009632065,medsiglip-448:512,0.0023417898973285586,medsiglip-448:full
+full_18_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,train_only,two_enc_ms_rd,22,15,6,0,1,0,6,21,-0.03735388009632065,medsiglip-448:512,0.0023417898973285586,medsiglip-448:full
+full_18_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,train_only,medsiglip-448,11,5,5,0,1,0,5,10,-0.03735388009632065,medsiglip-448:512,0.0023417898973285586,medsiglip-448:full
+full_18_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,train_only,rad-dino,11,10,1,0,0,0,1,11,-0.03708586066672835,rad-dino:512,-0.0005977638432946637,rad-dino:20
+full_18_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,train_only,vit-patch32-cls,11,6,2,0,3,0,2,11,-0.021668824540498365,vit-patch32-cls:256,-0.0054977908901386536,vit-patch32-cls:96
+full_18_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,transductive,all_completed,33,26,7,0,0,0,7,32,-0.026436157708939326,rad-dino:512,0.00046707134756930765,rad-dino:20
+full_18_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,transductive,two_enc_ms_rd,22,15,7,0,0,0,7,21,-0.026436157708939326,rad-dino:512,0.00046707134756930765,rad-dino:20
+full_18_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,transductive,medsiglip-448,11,5,6,0,0,0,6,11,-0.025975045861742995,medsiglip-448:256,-2.1451587322535775e-05,medsiglip-448:full
+full_18_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,transductive,rad-dino,11,10,1,0,0,0,1,10,-0.026436157708939326,rad-dino:512,0.00046707134756930765,rad-dino:20
+full_18_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,transductive,vit-patch32-cls,11,11,0,0,0,0,0,11,-0.01827630139436511,vit-patch32-cls:256,-0.0005578128567376964,vit-patch32-cls:96
+full_18_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,train_only,all_completed,33,32,1,0,0,0,1,27,-0.02000421242875544,vit-patch32-cls:512,0.0035318250993440275,rad-dino:128
+full_18_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,train_only,two_enc_ms_rd,22,22,0,0,0,0,0,16,-0.00919540899427019,medsiglip-448:48,0.0035318250993440275,rad-dino:128
+full_18_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,train_only,medsiglip-448,11,11,0,0,0,0,0,10,-0.00919540899427019,medsiglip-448:48,0.001990972223518603,medsiglip-448:512
+full_18_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,train_only,rad-dino,11,11,0,0,0,0,0,6,-0.006933412834432323,rad-dino:24,0.0035318250993440275,rad-dino:128
+full_18_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,train_only,vit-patch32-cls,11,10,1,0,0,0,1,11,-0.02000421242875544,vit-patch32-cls:512,-0.0025102567013598723,vit-patch32-cls:128
+full_18_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,transductive,all_completed,33,33,0,0,0,0,0,27,-0.011833548659572103,vit-patch32-cls:512,0.003790354297103498,rad-dino:128
+full_18_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,transductive,two_enc_ms_rd,22,22,0,0,0,0,0,16,-0.00912827646829347,medsiglip-448:28,0.003790354297103498,rad-dino:128
+full_18_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,transductive,medsiglip-448,11,11,0,0,0,0,0,10,-0.00912827646829347,medsiglip-448:28,0.0017541012153590534,medsiglip-448:512
+full_18_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,transductive,rad-dino,11,11,0,0,0,0,0,6,-0.007083613494660474,rad-dino:28,0.003790354297103498,rad-dino:128
+full_18_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,transductive,vit-patch32-cls,11,11,0,0,0,0,0,11,-0.011833548659572103,vit-patch32-cls:512,-0.001077454322846579,vit-patch32-cls:128
+full_18_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,train_only,all_completed,33,3,28,0,2,16,28,32,-0.3667557677171868,rad-dino:96,0.00016142509795557473,medsiglip-448:20
+full_18_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,train_only,two_enc_ms_rd,22,3,18,0,1,11,18,21,-0.3667557677171868,rad-dino:96,0.00016142509795557473,medsiglip-448:20
+full_18_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,train_only,medsiglip-448,11,1,10,0,0,5,10,10,-0.36377525490577217,medsiglip-448:96,0.00016142509795557473,medsiglip-448:20
+full_18_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,train_only,rad-dino,11,2,8,0,1,6,8,11,-0.3667557677171868,rad-dino:96,-0.0014143634112115358,rad-dino:20
+full_18_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,train_only,vit-patch32-cls,11,0,10,0,1,5,10,11,-0.3326334332411789,vit-patch32-cls:128,-0.013168358205129713,vit-patch32-cls:20
+full_18_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,transductive,all_completed,33,3,29,0,1,16,29,33,-0.3651973548420433,rad-dino:96,-0.0003944857572952111,rad-dino:20
+full_18_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,transductive,two_enc_ms_rd,22,3,18,0,1,11,18,22,-0.3651973548420433,rad-dino:96,-0.0003944857572952111,rad-dino:20
+full_18_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,transductive,medsiglip-448,11,1,10,0,0,5,10,11,-0.3627701908948052,medsiglip-448:128,-0.002255081386777972,medsiglip-448:20
+full_18_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,transductive,rad-dino,11,2,8,0,1,6,8,11,-0.3651973548420433,rad-dino:96,-0.0003944857572952111,rad-dino:20
+full_18_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,transductive,vit-patch32-cls,11,0,11,0,0,5,11,11,-0.3332178904493342,vit-patch32-cls:full,-0.014099186475970542,vit-patch32-cls:20
+full_18_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,train_only,all_completed,33,11,21,0,1,16,21,33,-0.24636578022822953,medsiglip-448:full,-0.007143737864721222,rad-dino:20
+full_18_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,train_only,two_enc_ms_rd,22,8,13,0,1,11,13,22,-0.24636578022822953,medsiglip-448:full,-0.007143737864721222,rad-dino:20
+full_18_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,train_only,medsiglip-448,11,4,7,0,0,5,7,11,-0.24636578022822953,medsiglip-448:full,-0.009609717298880308,medsiglip-448:20
+full_18_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,train_only,rad-dino,11,4,6,0,1,6,6,11,-0.23951400370137416,rad-dino:full,-0.007143737864721222,rad-dino:20
+full_18_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,train_only,vit-patch32-cls,11,3,8,0,0,5,8,11,-0.21255758901481253,vit-patch32-cls:full,-0.011243722604455572,vit-patch32-cls:20
+full_18_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,transductive,all_completed,33,11,21,0,1,16,21,33,-0.24668864565725201,medsiglip-448:full,-0.005415409182051418,rad-dino:20
+full_18_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,transductive,two_enc_ms_rd,22,8,13,0,1,11,13,22,-0.24668864565725201,medsiglip-448:full,-0.005415409182051418,rad-dino:20
+full_18_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,transductive,medsiglip-448,11,4,7,0,0,5,7,11,-0.24668864565725201,medsiglip-448:full,-0.008782590985399038,medsiglip-448:20
+full_18_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,transductive,rad-dino,11,4,6,0,1,6,6,11,-0.23922406812143363,rad-dino:full,-0.005415409182051418,rad-dino:20
+full_18_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,transductive,vit-patch32-cls,11,3,8,0,0,5,8,11,-0.2099747234791862,vit-patch32-cls:full,-0.011884555157857801,vit-patch32-cls:20
+full_18_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,train_only,all_completed,33,24,8,0,1,0,8,31,-0.03914410488899148,rad-dino:512,0.0023417898973285586,medsiglip-448:full
+full_18_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,train_only,two_enc_ms_rd,22,15,6,0,1,0,6,20,-0.03914410488899148,rad-dino:512,0.0023417898973285586,medsiglip-448:full
+full_18_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,train_only,medsiglip-448,11,5,5,0,1,0,5,9,-0.03735388009632065,medsiglip-448:512,0.0023417898973285586,medsiglip-448:full
+full_18_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,train_only,rad-dino,11,10,1,0,0,0,1,11,-0.03914410488899148,rad-dino:512,-0.00019793579689287978,rad-dino:20
+full_18_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,train_only,vit-patch32-cls,11,9,2,0,0,0,2,11,-0.02617143348146037,vit-patch32-cls:512,-0.0028115829310624255,vit-patch32-cls:96
+full_18_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,transductive,all_completed,33,26,7,0,0,0,7,32,-0.026436157708939326,rad-dino:512,0.002046312305099471,vit-patch32-cls:96
+full_18_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,transductive,two_enc_ms_rd,22,15,7,0,0,0,7,22,-0.026436157708939326,rad-dino:512,-2.1451587322535775e-05,medsiglip-448:full
+full_18_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,transductive,medsiglip-448,11,5,6,0,0,0,6,11,-0.025975045861742995,medsiglip-448:256,-2.1451587322535775e-05,medsiglip-448:full
+full_18_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,transductive,rad-dino,11,10,1,0,0,0,1,11,-0.026436157708939326,rad-dino:512,-3.765639491451786e-05,rad-dino:20
+full_18_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,transductive,vit-patch32-cls,11,11,0,0,0,0,0,10,-0.018073366255753027,vit-patch32-cls:256,0.002046312305099471,vit-patch32-cls:96
+full_18_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,train_only,all_completed,33,33,0,0,0,0,0,26,-0.010721191167805214,vit-patch32-cls:24,0.005637263253929455,rad-dino:512
+full_18_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,train_only,two_enc_ms_rd,22,22,0,0,0,0,0,16,-0.009311941361195349,medsiglip-448:28,0.005637263253929455,rad-dino:512
+full_18_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,train_only,medsiglip-448,11,11,0,0,0,0,0,10,-0.009311941361195349,medsiglip-448:28,0.001990972223518603,medsiglip-448:512
+full_18_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,train_only,rad-dino,11,11,0,0,0,0,0,6,-0.004864572228768997,rad-dino:28,0.005637263253929455,rad-dino:512
+full_18_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,train_only,vit-patch32-cls,11,11,0,0,0,0,0,10,-0.010721191167805214,vit-patch32-cls:24,0.0024775791935724187,vit-patch32-cls:512
+full_18_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,transductive,all_completed,33,33,0,0,0,0,0,26,-0.01049852822283229,vit-patch32-cls:24,0.003790354297103498,rad-dino:128
+full_18_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,transductive,two_enc_ms_rd,22,22,0,0,0,0,0,16,-0.009308651648668644,medsiglip-448:28,0.003790354297103498,rad-dino:128
+full_18_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,transductive,medsiglip-448,11,11,0,0,0,0,0,10,-0.009308651648668644,medsiglip-448:28,0.0017541012153590534,medsiglip-448:512
+full_18_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,transductive,rad-dino,11,11,0,0,0,0,0,6,-0.005133701913580862,rad-dino:28,0.003790354297103498,rad-dino:128
+full_18_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,transductive,vit-patch32-cls,11,11,0,0,0,0,0,10,-0.01049852822283229,vit-patch32-cls:24,0.0005910181169885287,vit-patch32-cls:512
+full_18_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,train_only,all_completed,33,33,0,0,0,0,0,20,-0.007718746927303942,rad-dino:64,0.014534129275214993,medsiglip-448:512
+full_18_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,train_only,two_enc_ms_rd,22,22,0,0,0,0,0,14,-0.007718746927303942,rad-dino:64,0.014534129275214993,medsiglip-448:512
+full_18_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,train_only,medsiglip-448,11,11,0,0,0,0,0,6,-0.004949090636523342,medsiglip-448:20,0.014534129275214993,medsiglip-448:512
+full_18_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,train_only,rad-dino,11,11,0,0,0,0,0,8,-0.007718746927303942,rad-dino:64,0.00932417282318904,rad-dino:512
+full_18_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,train_only,vit-patch32-cls,11,11,0,0,0,0,0,6,-0.005394211395182958,vit-patch32-cls:20,0.012071807199537786,vit-patch32-cls:256
+full_18_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,transductive,all_completed,33,32,0,1,0,0,0,18,-0.006416636300911747,rad-dino:64,0.019506055241550985,medsiglip-448:512
+full_18_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,transductive,two_enc_ms_rd,22,21,0,1,0,0,0,14,-0.006416636300911747,rad-dino:64,0.019506055241550985,medsiglip-448:512
+full_18_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,transductive,medsiglip-448,11,10,0,1,0,0,0,6,-0.004316603816331465,medsiglip-448:20,0.019506055241550985,medsiglip-448:512
+full_18_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,transductive,rad-dino,11,11,0,0,0,0,0,8,-0.006416636300911747,rad-dino:64,0.005824221541246736,rad-dino:512
+full_18_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,transductive,vit-patch32-cls,11,11,0,0,0,0,0,4,-0.004139936175172548,vit-patch32-cls:full,0.011774613786282659,vit-patch32-cls:512
+full_18_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,train_only,all_completed,33,33,0,0,0,0,0,23,-0.0043987092583442295,rad-dino:20,0.004427982543387764,medsiglip-448:512
+full_18_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,train_only,two_enc_ms_rd,22,22,0,0,0,0,0,16,-0.0043987092583442295,rad-dino:20,0.004427982543387764,medsiglip-448:512
+full_18_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,train_only,medsiglip-448,11,11,0,0,0,0,0,9,-0.0026554385595944116,medsiglip-448:20,0.004427982543387764,medsiglip-448:512
+full_18_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,train_only,rad-dino,11,11,0,0,0,0,0,7,-0.0043987092583442295,rad-dino:20,0.004062231716527482,rad-dino:512
+full_18_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,train_only,vit-patch32-cls,11,11,0,0,0,0,0,7,-0.0026876367743160984,vit-patch32-cls:24,0.002533698475820498,vit-patch32-cls:512
+full_18_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,transductive,all_completed,33,33,0,0,0,0,0,21,-0.004546483564531523,rad-dino:20,0.004292289804194845,medsiglip-448:512
+full_18_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,transductive,two_enc_ms_rd,22,22,0,0,0,0,0,14,-0.004546483564531523,rad-dino:20,0.004292289804194845,medsiglip-448:512
+full_18_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,transductive,medsiglip-448,11,11,0,0,0,0,0,8,-0.002401620680340888,medsiglip-448:20,0.004292289804194845,medsiglip-448:512
+full_18_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,transductive,rad-dino,11,11,0,0,0,0,0,6,-0.004546483564531523,rad-dino:20,0.0034467456468992973,rad-dino:512
+full_18_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,transductive,vit-patch32-cls,11,11,0,0,0,0,0,7,-0.00264654034212893,vit-patch32-cls:20,0.002258230102981219,vit-patch32-cls:512
+full_18_signflip_rule,S3_Qsel_minus_RBFwide,secondary,f1,train_only,all_completed,33,27,5,0,1,0,5,20,-0.05145939078571221,medsiglip-448:512,0.0071494133091659145,rad-dino:48
+full_18_signflip_rule,S3_Qsel_minus_RBFwide,secondary,f1,train_only,two_enc_ms_rd,22,18,3,0,1,0,3,13,-0.05145939078571221,medsiglip-448:512,0.0071494133091659145,rad-dino:48
+full_18_signflip_rule,S3_Qsel_minus_RBFwide,secondary,f1,train_only,medsiglip-448,11,9,1,0,1,0,1,6,-0.05145939078571221,medsiglip-448:512,0.0063262903579169305,medsiglip-448:32
+full_18_signflip_rule,S3_Qsel_minus_RBFwide,secondary,f1,train_only,rad-dino,11,9,2,0,0,0,2,7,-0.044799291693829464,rad-dino:512,0.0071494133091659145,rad-dino:48
+full_18_signflip_rule,S3_Qsel_minus_RBFwide,secondary,f1,train_only,vit-patch32-cls,11,9,2,0,0,0,2,7,-0.036924292943210285,vit-patch32-cls:512,0.005690175047254676,vit-patch32-cls:20
+full_18_signflip_rule,S3_Qsel_minus_RBFwide,secondary,f1,transductive,all_completed,33,26,6,0,1,0,6,17,-0.04356157846441582,medsiglip-448:512,0.007886025799753128,medsiglip-448:32
+full_18_signflip_rule,S3_Qsel_minus_RBFwide,secondary,f1,transductive,two_enc_ms_rd,22,17,4,0,1,0,4,10,-0.04356157846441582,medsiglip-448:512,0.007886025799753128,medsiglip-448:32
+full_18_signflip_rule,S3_Qsel_minus_RBFwide,secondary,f1,transductive,medsiglip-448,11,9,2,0,0,0,2,4,-0.04356157846441582,medsiglip-448:512,0.007886025799753128,medsiglip-448:32
+full_18_signflip_rule,S3_Qsel_minus_RBFwide,secondary,f1,transductive,rad-dino,11,8,2,0,1,0,2,6,-0.028292343319268956,rad-dino:512,0.0063450301665677455,rad-dino:48
+full_18_signflip_rule,S3_Qsel_minus_RBFwide,secondary,f1,transductive,vit-patch32-cls,11,9,2,0,0,0,2,7,-0.040688292956506014,vit-patch32-cls:512,0.0045518756308931575,vit-patch32-cls:20
+full_18_signflip_rule,S3_Qsel_minus_RBFwide,secondary,auc,train_only,all_completed,33,32,0,0,1,0,0,12,-0.018701506575882057,vit-patch32-cls:512,0.005852279856736148,rad-dino:512
+full_18_signflip_rule,S3_Qsel_minus_RBFwide,secondary,auc,train_only,two_enc_ms_rd,22,22,0,0,0,0,0,7,-0.005202871481939739,medsiglip-448:512,0.005852279856736148,rad-dino:512
+full_18_signflip_rule,S3_Qsel_minus_RBFwide,secondary,auc,train_only,medsiglip-448,11,11,0,0,0,0,0,4,-0.005202871481939739,medsiglip-448:512,0.0044964676734349784,medsiglip-448:24
+full_18_signflip_rule,S3_Qsel_minus_RBFwide,secondary,auc,train_only,rad-dino,11,11,0,0,0,0,0,3,-0.003091680470595141,rad-dino:32,0.005852279856736148,rad-dino:512
+full_18_signflip_rule,S3_Qsel_minus_RBFwide,secondary,auc,train_only,vit-patch32-cls,11,10,0,0,1,0,0,5,-0.018701506575882057,vit-patch32-cls:512,0.0030889587898157,vit-patch32-cls:64
+full_18_signflip_rule,S3_Qsel_minus_RBFwide,secondary,auc,transductive,all_completed,33,33,0,0,0,0,0,15,-0.01693407900153263,vit-patch32-cls:512,0.007469291790720379,rad-dino:512
+full_18_signflip_rule,S3_Qsel_minus_RBFwide,secondary,auc,transductive,two_enc_ms_rd,22,22,0,0,0,0,0,8,-0.0051172525628008165,medsiglip-448:full,0.007469291790720379,rad-dino:512
+full_18_signflip_rule,S3_Qsel_minus_RBFwide,secondary,auc,transductive,medsiglip-448,11,11,0,0,0,0,0,6,-0.0051172525628008165,medsiglip-448:full,0.004559041521479432,medsiglip-448:24
+full_18_signflip_rule,S3_Qsel_minus_RBFwide,secondary,auc,transductive,rad-dino,11,11,0,0,0,0,0,2,-0.0025955374454219703,rad-dino:full,0.007469291790720379,rad-dino:512
+full_18_signflip_rule,S3_Qsel_minus_RBFwide,secondary,auc,transductive,vit-patch32-cls,11,11,0,0,0,0,0,7,-0.01693407900153263,vit-patch32-cls:512,0.001807086487273932,vit-patch32-cls:128
+full_18_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,train_only,all_completed,33,22,8,0,3,0,8,30,-0.05843016386424665,medsiglip-448:512,0.003893076190383704,rad-dino:20
+full_18_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,train_only,two_enc_ms_rd,22,16,4,0,2,0,4,19,-0.05843016386424665,medsiglip-448:512,0.003893076190383704,rad-dino:20
+full_18_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,train_only,medsiglip-448,11,6,3,0,2,0,3,10,-0.05843016386424665,medsiglip-448:512,0.0003184465824708031,medsiglip-448:20
+full_18_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,train_only,rad-dino,11,10,1,0,0,0,1,9,-0.05750314750567736,rad-dino:512,0.003893076190383704,rad-dino:20
+full_18_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,train_only,vit-patch32-cls,11,6,4,0,1,0,4,11,-0.03953627274480728,vit-patch32-cls:512,-0.008263373464827417,vit-patch32-cls:96
+full_18_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,transductive,all_completed,33,22,9,0,2,0,9,31,-0.04644245629147945,rad-dino:512,0.0069950919434102355,rad-dino:20
+full_18_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,transductive,two_enc_ms_rd,22,14,6,0,2,0,6,20,-0.04644245629147945,rad-dino:512,0.0069950919434102355,rad-dino:20
+full_18_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,transductive,medsiglip-448,11,5,5,0,1,0,5,11,-0.04219099061763827,medsiglip-448:512,-0.0027181861909138638,medsiglip-448:20
+full_18_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,transductive,rad-dino,11,9,1,0,1,0,1,9,-0.04644245629147945,rad-dino:512,0.0069950919434102355,rad-dino:20
+full_18_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,transductive,vit-patch32-cls,11,8,3,0,0,0,3,11,-0.036241125931204814,vit-patch32-cls:512,-0.00852170167636171,vit-patch32-cls:96
+full_18_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,train_only,all_completed,33,32,0,0,1,0,0,25,-0.01795574763750322,vit-patch32-cls:512,0.011515319244597644,rad-dino:512
+full_18_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,train_only,two_enc_ms_rd,22,22,0,0,0,0,0,15,-0.009177881943374575,medsiglip-448:20,0.011515319244597644,rad-dino:512
+full_18_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,train_only,medsiglip-448,11,11,0,0,0,0,0,10,-0.009177881943374575,medsiglip-448:20,0.0002276236890115123,medsiglip-448:128
+full_18_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,train_only,rad-dino,11,11,0,0,0,0,0,5,-0.006571041772530391,rad-dino:28,0.011515319244597644,rad-dino:512
+full_18_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,train_only,vit-patch32-cls,11,10,0,0,1,0,0,10,-0.01795574763750322,vit-patch32-cls:512,0.0008152255982388347,vit-patch32-cls:128
+full_18_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,transductive,all_completed,33,32,0,0,1,0,0,25,-0.01561192400766179,vit-patch32-cls:512,0.011541242035862598,rad-dino:512
+full_18_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,transductive,two_enc_ms_rd,22,22,0,0,0,0,0,15,-0.009502863393568107,medsiglip-448:20,0.011541242035862598,rad-dino:512
+full_18_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,transductive,medsiglip-448,11,11,0,0,0,0,0,10,-0.009502863393568107,medsiglip-448:20,0.0005937653616791056,medsiglip-448:128
+full_18_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,transductive,rad-dino,11,11,0,0,0,0,0,5,-0.006706309842534681,rad-dino:28,0.011541242035862598,rad-dino:512
+full_18_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,transductive,vit-patch32-cls,11,10,0,0,1,0,0,10,-0.01561192400766179,vit-patch32-cls:512,0.0008222902327995915,vit-patch32-cls:128
+full_18_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,train_only,all_completed,33,5,28,0,0,11,28,32,-0.5753467740391706,medsiglip-448:256,0.00016142509795557473,medsiglip-448:20
+full_18_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,train_only,two_enc_ms_rd,22,4,18,0,0,8,18,21,-0.5753467740391706,medsiglip-448:256,0.00016142509795557473,medsiglip-448:20
+full_18_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,train_only,medsiglip-448,11,1,10,0,0,4,10,10,-0.5753467740391706,medsiglip-448:256,0.00016142509795557473,medsiglip-448:20
+full_18_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,train_only,rad-dino,11,3,8,0,0,4,8,11,-0.5723449051123962,rad-dino:128,-0.00226732600589569,rad-dino:20
+full_18_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,train_only,vit-patch32-cls,11,1,10,0,0,3,10,11,-0.5485733106795093,vit-patch32-cls:full,-0.008965986469309776,vit-patch32-cls:20
+full_18_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,transductive,all_completed,33,5,28,0,0,11,28,33,-0.5759574775367141,medsiglip-448:256,-0.002255081386777972,medsiglip-448:20
+full_18_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,transductive,two_enc_ms_rd,22,4,18,0,0,8,18,22,-0.5759574775367141,medsiglip-448:256,-0.002255081386777972,medsiglip-448:20
+full_18_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,transductive,medsiglip-448,11,1,10,0,0,4,10,11,-0.5759574775367141,medsiglip-448:256,-0.002255081386777972,medsiglip-448:20
+full_18_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,transductive,rad-dino,11,3,8,0,0,4,8,11,-0.5719100641190549,rad-dino:128,-0.0033275769621153336,rad-dino:20
+full_18_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,transductive,vit-patch32-cls,11,1,10,0,0,3,10,11,-0.549574169708746,vit-patch32-cls:full,-0.011504350005598747,vit-patch32-cls:20
+full_18_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,train_only,all_completed,33,13,20,0,0,11,20,33,-0.24636578022822953,medsiglip-448:full,-0.005610714280648589,rad-dino:48
+full_18_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,train_only,two_enc_ms_rd,22,10,12,0,0,8,12,22,-0.24636578022822953,medsiglip-448:full,-0.005610714280648589,rad-dino:48
+full_18_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,train_only,medsiglip-448,11,4,7,0,0,4,7,11,-0.24636578022822953,medsiglip-448:full,-0.009609717298880308,medsiglip-448:20
+full_18_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,train_only,rad-dino,11,6,5,0,0,4,5,11,-0.23951400370137416,rad-dino:full,-0.005610714280648589,rad-dino:48
+full_18_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,train_only,vit-patch32-cls,11,3,8,0,0,3,8,11,-0.21255752588051316,vit-patch32-cls:full,-0.013014670799293963,vit-patch32-cls:20
+full_18_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,transductive,all_completed,33,14,19,0,0,11,19,33,-0.24668864565725201,medsiglip-448:full,-0.005412596097348479,rad-dino:20
+full_18_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,transductive,two_enc_ms_rd,22,11,11,0,0,8,11,22,-0.24668864565725201,medsiglip-448:full,-0.005412596097348479,rad-dino:20
+full_18_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,transductive,medsiglip-448,11,4,7,0,0,4,7,11,-0.24668864565725201,medsiglip-448:full,-0.008782590985399038,medsiglip-448:20
+full_18_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,transductive,rad-dino,11,7,4,0,0,4,4,11,-0.23922406812143363,rad-dino:full,-0.005412596097348479,rad-dino:20
+full_18_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,transductive,vit-patch32-cls,11,3,8,0,0,3,8,11,-0.2099721972700782,vit-patch32-cls:full,-0.012715518603291343,vit-patch32-cls:20
+half_a_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,train_only,all_completed,33,8,6,0,19,0,6,29,-0.04019878281660284,medsiglip-448:256,0.010233580033403793,rad-dino:20
+half_a_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,train_only,two_enc_ms_rd,22,6,4,0,12,0,4,18,-0.04019878281660284,medsiglip-448:256,0.010233580033403793,rad-dino:20
+half_a_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,train_only,medsiglip-448,11,2,3,0,6,0,3,10,-0.04019878281660284,medsiglip-448:256,0.0011519675271406157,medsiglip-448:full
+half_a_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,train_only,rad-dino,11,4,1,0,6,0,1,8,-0.037762136733994076,rad-dino:512,0.010233580033403793,rad-dino:20
+half_a_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,train_only,vit-patch32-cls,11,2,2,0,7,0,2,11,-0.02772755532516087,vit-patch32-cls:256,-0.002029583405017626,vit-patch32-cls:512
+half_a_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,transductive,all_completed,33,6,3,0,24,0,3,30,-0.0399087304584645,medsiglip-448:256,0.011083787167320176,rad-dino:20
+half_a_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,transductive,two_enc_ms_rd,22,5,2,0,15,0,2,19,-0.0399087304584645,medsiglip-448:256,0.011083787167320176,rad-dino:20
+half_a_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,transductive,medsiglip-448,11,1,2,0,8,0,2,11,-0.0399087304584645,medsiglip-448:256,-0.0014972932046599663,medsiglip-448:full
+half_a_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,transductive,rad-dino,11,4,0,0,7,0,0,8,-0.02470645436378412,rad-dino:512,0.011083787167320176,rad-dino:20
+half_a_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,transductive,vit-patch32-cls,11,1,1,0,9,0,1,11,-0.028450038286279518,vit-patch32-cls:256,-0.0035944718287969513,vit-patch32-cls:96
+half_a_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,train_only,all_completed,33,33,0,0,0,0,0,28,-0.014502476285057235,vit-patch32-cls:512,0.004551250555935465,rad-dino:512
+half_a_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,train_only,two_enc_ms_rd,22,22,0,0,0,0,0,17,-0.010927804264259162,medsiglip-448:24,0.004551250555935465,rad-dino:512
+half_a_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,train_only,medsiglip-448,11,11,0,0,0,0,0,10,-0.010927804264259162,medsiglip-448:24,0.0001861494644594952,medsiglip-448:512
+half_a_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,train_only,rad-dino,11,11,0,0,0,0,0,7,-0.006221991077742548,rad-dino:28,0.004551250555935465,rad-dino:512
+half_a_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,train_only,vit-patch32-cls,11,11,0,0,0,0,0,11,-0.014502476285057235,vit-patch32-cls:512,-0.002816331486928219,vit-patch32-cls:64
+half_a_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,transductive,all_completed,33,32,0,0,1,0,0,27,-0.0161229585686513,vit-patch32-cls:512,0.003201847087028716,rad-dino:128
+half_a_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,transductive,two_enc_ms_rd,22,22,0,0,0,0,0,16,-0.009842893963570163,medsiglip-448:28,0.003201847087028716,rad-dino:128
+half_a_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,transductive,medsiglip-448,11,11,0,0,0,0,0,10,-0.009842893963570163,medsiglip-448:28,0.0004666110276649007,medsiglip-448:512
+half_a_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,transductive,rad-dino,11,11,0,0,0,0,0,6,-0.006705301080310039,rad-dino:28,0.003201847087028716,rad-dino:128
+half_a_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,transductive,vit-patch32-cls,11,10,0,0,1,0,0,11,-0.0161229585686513,vit-patch32-cls:512,-0.003071112334201468,vit-patch32-cls:full
+half_a_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,train_only,all_completed,33,1,22,0,10,16,22,31,-0.4622954529018568,rad-dino:96,0.008123885780445452,medsiglip-448:20
+half_a_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,train_only,two_enc_ms_rd,22,1,15,0,6,11,15,20,-0.4622954529018568,rad-dino:96,0.008123885780445452,medsiglip-448:20
+half_a_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,train_only,medsiglip-448,11,0,9,0,2,5,9,10,-0.4597865913583454,medsiglip-448:96,0.008123885780445452,medsiglip-448:20
+half_a_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,train_only,rad-dino,11,1,6,0,4,6,6,10,-0.4622954529018568,rad-dino:96,0.004271401371587602,rad-dino:20
+half_a_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,train_only,vit-patch32-cls,11,0,7,0,4,5,7,11,-0.43218671089672767,vit-patch32-cls:128,-0.014696389066201996,vit-patch32-cls:20
+half_a_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,transductive,all_completed,33,2,23,0,8,16,23,31,-0.46000915938441383,medsiglip-448:128,0.007557227220591236,rad-dino:20
+half_a_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,transductive,two_enc_ms_rd,22,2,15,0,5,11,15,20,-0.46000915938441383,medsiglip-448:128,0.007557227220591236,rad-dino:20
+half_a_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,transductive,medsiglip-448,11,0,9,0,2,5,9,10,-0.46000915938441383,medsiglip-448:128,0.005243724216595814,medsiglip-448:20
+half_a_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,transductive,rad-dino,11,2,6,0,3,6,6,10,-0.459995874524292,rad-dino:96,0.007557227220591236,rad-dino:20
+half_a_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,transductive,vit-patch32-cls,11,0,8,0,3,5,8,11,-0.4324241359825278,vit-patch32-cls:128,-0.018579506466873723,vit-patch32-cls:20
+half_a_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,train_only,all_completed,33,7,22,0,4,16,24,33,-0.23201142331907,medsiglip-448:full,-0.007149880528632635,medsiglip-448:20
+half_a_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,train_only,two_enc_ms_rd,22,5,13,0,4,11,15,22,-0.23201142331907,medsiglip-448:full,-0.007149880528632635,medsiglip-448:20
+half_a_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,train_only,medsiglip-448,11,3,8,0,0,5,8,11,-0.23201142331907,medsiglip-448:full,-0.007149880528632635,medsiglip-448:20
+half_a_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,train_only,rad-dino,11,2,5,0,4,6,7,11,-0.22308283279934787,rad-dino:full,-0.007958502171060644,rad-dino:20
+half_a_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,train_only,vit-patch32-cls,11,2,9,0,0,5,9,11,-0.19371886835677146,vit-patch32-cls:full,-0.014349936769966444,vit-patch32-cls:20
+half_a_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,transductive,all_completed,33,7,21,0,5,16,23,33,-0.23204236231857298,medsiglip-448:full,-0.0044293571373169955,rad-dino:20
+half_a_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,transductive,two_enc_ms_rd,22,6,11,0,5,11,13,22,-0.23204236231857298,medsiglip-448:full,-0.0044293571373169955,rad-dino:20
+half_a_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,transductive,medsiglip-448,11,3,7,0,1,5,7,11,-0.23204236231857298,medsiglip-448:full,-0.00696608310100434,medsiglip-448:20
+half_a_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,transductive,rad-dino,11,3,4,0,4,6,6,11,-0.2227924216758153,rad-dino:full,-0.0044293571373169955,rad-dino:20
+half_a_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,transductive,vit-patch32-cls,11,1,10,0,0,5,10,11,-0.19056068388938277,vit-patch32-cls:full,-0.015093377561521244,vit-patch32-cls:20
+half_a_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,train_only,all_completed,33,7,6,0,20,0,6,29,-0.04019878281660284,medsiglip-448:256,0.015796574108023913,rad-dino:20
+half_a_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,train_only,two_enc_ms_rd,22,5,4,0,13,0,4,18,-0.04019878281660284,medsiglip-448:256,0.015796574108023913,rad-dino:20
+half_a_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,train_only,medsiglip-448,11,2,3,0,6,0,3,9,-0.04019878281660284,medsiglip-448:256,0.0021241357930152794,medsiglip-448:20
+half_a_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,train_only,rad-dino,11,3,1,0,7,0,1,9,-0.037762136733994076,rad-dino:512,0.015796574108023913,rad-dino:20
+half_a_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,train_only,vit-patch32-cls,11,2,2,0,7,0,2,11,-0.029823349672985486,vit-patch32-cls:256,-0.008964577264641227,vit-patch32-cls:full
+half_a_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,transductive,all_completed,33,7,3,0,23,0,3,30,-0.0399087304584645,medsiglip-448:256,0.013799790625481145,rad-dino:20
+half_a_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,transductive,two_enc_ms_rd,22,4,2,0,16,0,2,19,-0.0399087304584645,medsiglip-448:256,0.013799790625481145,rad-dino:20
+half_a_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,transductive,medsiglip-448,11,1,2,0,8,0,2,10,-0.0399087304584645,medsiglip-448:256,0.0015785099932433082,medsiglip-448:20
+half_a_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,transductive,rad-dino,11,3,0,0,8,0,0,9,-0.02470645436378412,rad-dino:512,0.013799790625481145,rad-dino:20
+half_a_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,transductive,vit-patch32-cls,11,3,1,0,7,0,1,11,-0.029333153126326266,vit-patch32-cls:256,-0.0015364566411658804,vit-patch32-cls:96
+half_a_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,train_only,all_completed,33,33,0,0,0,0,0,25,-0.018237891616096014,vit-patch32-cls:24,0.004551250555935465,rad-dino:512
+half_a_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,train_only,two_enc_ms_rd,22,22,0,0,0,0,0,16,-0.010177391449120728,medsiglip-448:28,0.004551250555935465,rad-dino:512
+half_a_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,train_only,medsiglip-448,11,11,0,0,0,0,0,10,-0.010177391449120728,medsiglip-448:28,0.0001861494644594952,medsiglip-448:512
+half_a_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,train_only,rad-dino,11,11,0,0,0,0,0,6,-0.002965004737547905,rad-dino:48,0.004551250555935465,rad-dino:512
+half_a_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,train_only,vit-patch32-cls,11,11,0,0,0,0,0,9,-0.018237891616096014,vit-patch32-cls:24,0.0021639676962015666,vit-patch32-cls:512
+half_a_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,transductive,all_completed,33,33,0,0,0,0,0,25,-0.018385208448599907,vit-patch32-cls:24,0.003201847087028716,rad-dino:128
+half_a_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,transductive,two_enc_ms_rd,22,22,0,0,0,0,0,16,-0.010203644324320514,medsiglip-448:28,0.003201847087028716,rad-dino:128
+half_a_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,transductive,medsiglip-448,11,11,0,0,0,0,0,10,-0.010203644324320514,medsiglip-448:28,0.0004666110276649007,medsiglip-448:512
+half_a_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,transductive,rad-dino,11,11,0,0,0,0,0,6,-0.0029748695172544773,rad-dino:48,0.003201847087028716,rad-dino:128
+half_a_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,transductive,vit-patch32-cls,11,11,0,0,0,0,0,9,-0.018385208448599907,vit-patch32-cls:24,0.00042646423077149126,vit-patch32-cls:512
+half_a_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,train_only,all_completed,33,32,0,0,1,0,0,17,-0.010397737087872148,rad-dino:28,0.01773417183317068,medsiglip-448:512
+half_a_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,train_only,two_enc_ms_rd,22,21,0,0,1,0,0,11,-0.010397737087872148,rad-dino:28,0.01773417183317068,medsiglip-448:512
+half_a_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,train_only,medsiglip-448,11,10,0,0,1,0,0,5,-0.004439042199794802,medsiglip-448:20,0.01773417183317068,medsiglip-448:512
+half_a_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,train_only,rad-dino,11,11,0,0,0,0,0,6,-0.010397737087872148,rad-dino:28,0.006775345907550757,rad-dino:512
+half_a_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,train_only,vit-patch32-cls,11,11,0,0,0,0,0,6,-0.007548609576860327,vit-patch32-cls:20,0.010071038799357081,vit-patch32-cls:256
+half_a_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,transductive,all_completed,33,32,0,0,1,0,0,19,-0.011767922569093906,rad-dino:28,0.023816560798079936,medsiglip-448:512
+half_a_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,transductive,two_enc_ms_rd,22,21,0,0,1,0,0,13,-0.011767922569093906,rad-dino:28,0.023816560798079936,medsiglip-448:512
+half_a_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,transductive,medsiglip-448,11,10,0,0,1,0,0,5,-0.004892985066047283,medsiglip-448:20,0.023816560798079936,medsiglip-448:512
+half_a_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,transductive,rad-dino,11,11,0,0,0,0,0,8,-0.011767922569093906,rad-dino:28,0.0057144650284681985,rad-dino:48
+half_a_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,transductive,vit-patch32-cls,11,11,0,0,0,0,0,6,-0.005039105476924186,vit-patch32-cls:full,0.007465428597716952,vit-patch32-cls:256
+half_a_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,train_only,all_completed,33,33,0,0,0,0,0,22,-0.0035034288962028093,medsiglip-448:20,0.0038347063433448797,medsiglip-448:512
+half_a_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,train_only,two_enc_ms_rd,22,22,0,0,0,0,0,15,-0.0035034288962028093,medsiglip-448:20,0.0038347063433448797,medsiglip-448:512
+half_a_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,train_only,medsiglip-448,11,11,0,0,0,0,0,6,-0.0035034288962028093,medsiglip-448:20,0.0038347063433448797,medsiglip-448:512
+half_a_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,train_only,rad-dino,11,11,0,0,0,0,0,9,-0.0029497459189047584,rad-dino:20,0.0032097098912450025,rad-dino:512
+half_a_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,train_only,vit-patch32-cls,11,11,0,0,0,0,0,7,-0.003138987522850899,vit-patch32-cls:24,0.002265295824587035,vit-patch32-cls:512
+half_a_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,transductive,all_completed,33,33,0,0,0,0,0,22,-0.0032676266378788166,rad-dino:20,0.0031941714413186656,medsiglip-448:512
+half_a_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,transductive,two_enc_ms_rd,22,22,0,0,0,0,0,14,-0.0032676266378788166,rad-dino:20,0.0031941714413186656,medsiglip-448:512
+half_a_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,transductive,medsiglip-448,11,11,0,0,0,0,0,6,-0.003129821601965189,medsiglip-448:20,0.0031941714413186656,medsiglip-448:512
+half_a_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,transductive,rad-dino,11,11,0,0,0,0,0,8,-0.0032676266378788166,rad-dino:20,0.002177508089281842,rad-dino:512
+half_a_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,transductive,vit-patch32-cls,11,11,0,0,0,0,0,8,-0.0024897281750130653,vit-patch32-cls:28,0.0020082011139336154,vit-patch32-cls:512
+half_a_stored_rule,S3_Qsel_minus_RBFwide,secondary,f1,train_only,all_completed,33,24,3,0,6,0,3,17,-0.04907607313710437,medsiglip-448:512,0.01340349104410421,medsiglip-448:20
+half_a_stored_rule,S3_Qsel_minus_RBFwide,secondary,f1,train_only,two_enc_ms_rd,22,16,2,0,4,0,2,10,-0.04907607313710437,medsiglip-448:512,0.01340349104410421,medsiglip-448:20
+half_a_stored_rule,S3_Qsel_minus_RBFwide,secondary,f1,train_only,medsiglip-448,11,8,1,0,2,0,1,4,-0.04907607313710437,medsiglip-448:512,0.01340349104410421,medsiglip-448:20
+half_a_stored_rule,S3_Qsel_minus_RBFwide,secondary,f1,train_only,rad-dino,11,8,1,0,2,0,1,6,-0.04034028662083844,rad-dino:512,0.010690737121071147,rad-dino:48
+half_a_stored_rule,S3_Qsel_minus_RBFwide,secondary,f1,train_only,vit-patch32-cls,11,8,1,0,2,0,1,7,-0.03000174922082892,vit-patch32-cls:256,0.008623177720888338,vit-patch32-cls:20
+half_a_stored_rule,S3_Qsel_minus_RBFwide,secondary,f1,transductive,all_completed,33,24,3,0,6,0,3,16,-0.055280039856204985,vit-patch32-cls:512,0.01398127095429924,medsiglip-448:32
+half_a_stored_rule,S3_Qsel_minus_RBFwide,secondary,f1,transductive,two_enc_ms_rd,22,16,1,0,5,0,1,9,-0.04887063510541158,medsiglip-448:512,0.01398127095429924,medsiglip-448:32
+half_a_stored_rule,S3_Qsel_minus_RBFwide,secondary,f1,transductive,medsiglip-448,11,8,1,0,2,0,1,3,-0.04887063510541158,medsiglip-448:512,0.01398127095429924,medsiglip-448:32
+half_a_stored_rule,S3_Qsel_minus_RBFwide,secondary,f1,transductive,rad-dino,11,8,0,0,3,0,0,6,-0.02943894713654483,rad-dino:full,0.0126087078854668,rad-dino:48
+half_a_stored_rule,S3_Qsel_minus_RBFwide,secondary,f1,transductive,vit-patch32-cls,11,8,2,0,1,0,2,7,-0.055280039856204985,vit-patch32-cls:512,0.006992503921822459,vit-patch32-cls:96
+half_a_stored_rule,S3_Qsel_minus_RBFwide,secondary,auc,train_only,all_completed,33,32,0,0,1,0,0,14,-0.015063428892195843,vit-patch32-cls:512,0.006052930230097083,rad-dino:512
+half_a_stored_rule,S3_Qsel_minus_RBFwide,secondary,auc,train_only,two_enc_ms_rd,22,22,0,0,0,0,0,8,-0.0031974619679658867,medsiglip-448:64,0.006052930230097083,rad-dino:512
+half_a_stored_rule,S3_Qsel_minus_RBFwide,secondary,auc,train_only,medsiglip-448,11,11,0,0,0,0,0,5,-0.0031974619679658867,medsiglip-448:64,0.0044597586729329,medsiglip-448:20
+half_a_stored_rule,S3_Qsel_minus_RBFwide,secondary,auc,train_only,rad-dino,11,11,0,0,0,0,0,3,-0.0030566672897223888,rad-dino:full,0.006052930230097083,rad-dino:512
+half_a_stored_rule,S3_Qsel_minus_RBFwide,secondary,auc,train_only,vit-patch32-cls,11,10,0,0,1,0,0,6,-0.015063428892195843,vit-patch32-cls:512,0.004068743330221336,vit-patch32-cls:64
+half_a_stored_rule,S3_Qsel_minus_RBFwide,secondary,auc,transductive,all_completed,33,32,0,0,1,0,0,18,-0.021860401451311247,vit-patch32-cls:512,0.004468216408938932,rad-dino:512
+half_a_stored_rule,S3_Qsel_minus_RBFwide,secondary,auc,transductive,two_enc_ms_rd,22,22,0,0,0,0,0,10,-0.0059615453255264204,medsiglip-448:512,0.004468216408938932,rad-dino:512
+half_a_stored_rule,S3_Qsel_minus_RBFwide,secondary,auc,transductive,medsiglip-448,11,11,0,0,0,0,0,7,-0.0059615453255264204,medsiglip-448:512,0.0021424615834113345,medsiglip-448:20
+half_a_stored_rule,S3_Qsel_minus_RBFwide,secondary,auc,transductive,rad-dino,11,11,0,0,0,0,0,3,-0.0040829320500960714,rad-dino:full,0.004468216408938932,rad-dino:512
+half_a_stored_rule,S3_Qsel_minus_RBFwide,secondary,auc,transductive,vit-patch32-cls,11,10,0,0,1,0,0,8,-0.021860401451311247,vit-patch32-cls:512,0.003343588315757725,vit-patch32-cls:48
+half_a_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,train_only,all_completed,33,5,5,0,23,0,5,29,-0.06992939218047477,rad-dino:512,0.007234160814943559,rad-dino:20
+half_a_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,train_only,two_enc_ms_rd,22,5,3,0,14,0,3,18,-0.06992939218047477,rad-dino:512,0.007234160814943559,rad-dino:20
+half_a_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,train_only,medsiglip-448,11,2,2,0,7,0,2,10,-0.06348238242848943,medsiglip-448:512,0.006245021865038009,medsiglip-448:20
+half_a_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,train_only,rad-dino,11,3,1,0,7,0,1,8,-0.06992939218047477,rad-dino:512,0.007234160814943559,rad-dino:20
+half_a_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,train_only,vit-patch32-cls,11,0,2,0,9,0,2,11,-0.03400713992972597,vit-patch32-cls:256,-0.008258098599023081,vit-patch32-cls:64
+half_a_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,transductive,all_completed,33,4,6,0,23,0,6,31,-0.05505156263381369,rad-dino:512,0.013842140918537575,rad-dino:20
+half_a_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,transductive,two_enc_ms_rd,22,4,2,0,16,0,2,20,-0.05505156263381369,rad-dino:512,0.013842140918537575,rad-dino:20
+half_a_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,transductive,medsiglip-448,11,1,1,0,9,0,1,11,-0.04491235695810517,medsiglip-448:512,-0.0021200706294914142,medsiglip-448:20
+half_a_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,transductive,rad-dino,11,3,1,0,7,0,1,9,-0.05505156263381369,rad-dino:512,0.013842140918537575,rad-dino:20
+half_a_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,transductive,vit-patch32-cls,11,0,4,0,7,0,4,11,-0.04589519054250687,vit-patch32-cls:512,-0.008117530748682026,vit-patch32-cls:24
+half_a_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,train_only,all_completed,33,31,0,0,2,0,0,25,-0.015058541355142865,vit-patch32-cls:20,0.007129069601488933,rad-dino:full
+half_a_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,train_only,two_enc_ms_rd,22,22,0,0,0,0,0,15,-0.01055966480730656,medsiglip-448:48,0.007129069601488933,rad-dino:full
+half_a_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,train_only,medsiglip-448,11,11,0,0,0,0,0,11,-0.01055966480730656,medsiglip-448:48,-0.0002426852194547339,medsiglip-448:256
+half_a_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,train_only,rad-dino,11,11,0,0,0,0,0,4,-0.005567352029648161,rad-dino:32,0.007129069601488933,rad-dino:full
+half_a_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,train_only,vit-patch32-cls,11,9,0,0,2,0,0,10,-0.015058541355142865,vit-patch32-cls:20,0.0003765961398070801,vit-patch32-cls:128
+half_a_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,transductive,all_completed,33,31,0,0,2,0,0,25,-0.021357734928380494,vit-patch32-cls:512,0.006772886404855429,rad-dino:full
+half_a_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,transductive,two_enc_ms_rd,22,22,0,0,0,0,0,15,-0.01136404094933584,medsiglip-448:48,0.006772886404855429,rad-dino:full
+half_a_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,transductive,medsiglip-448,11,11,0,0,0,0,0,11,-0.01136404094933584,medsiglip-448:48,-0.0005857683953038625,medsiglip-448:128
+half_a_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,transductive,rad-dino,11,11,0,0,0,0,0,4,-0.006726283049034023,rad-dino:24,0.006772886404855429,rad-dino:full
+half_a_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,transductive,vit-patch32-cls,11,9,0,0,2,0,0,10,-0.021357734928380494,vit-patch32-cls:512,0.00017865749144409094,vit-patch32-cls:128
+half_a_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,train_only,all_completed,33,2,25,0,6,11,25,31,-0.5679189840130096,medsiglip-448:256,0.01476952861779813,rad-dino:20
+half_a_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,train_only,two_enc_ms_rd,22,2,16,0,4,8,16,20,-0.5679189840130096,medsiglip-448:256,0.01476952861779813,rad-dino:20
+half_a_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,train_only,medsiglip-448,11,0,9,0,2,4,9,10,-0.5679189840130096,medsiglip-448:256,0.008123885780445452,medsiglip-448:20
+half_a_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,train_only,rad-dino,11,2,7,0,2,4,7,10,-0.5603415032939711,rad-dino:full,0.01476952861779813,rad-dino:20
+half_a_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,train_only,vit-patch32-cls,11,0,9,0,2,3,9,11,-0.532796152943194,vit-patch32-cls:full,-0.010026438612058616,vit-patch32-cls:20
+half_a_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,transductive,all_completed,33,2,24,0,7,11,24,31,-0.568148968458761,medsiglip-448:256,0.012980366283762257,rad-dino:20
+half_a_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,transductive,two_enc_ms_rd,22,2,16,0,4,8,16,20,-0.568148968458761,medsiglip-448:256,0.012980366283762257,rad-dino:20
+half_a_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,transductive,medsiglip-448,11,0,9,0,2,4,9,10,-0.568148968458761,medsiglip-448:256,0.005243724216595814,medsiglip-448:20
+half_a_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,transductive,rad-dino,11,2,7,0,2,4,7,10,-0.5595478435853125,rad-dino:full,0.012980366283762257,rad-dino:20
+half_a_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,transductive,vit-patch32-cls,11,0,8,0,3,3,8,11,-0.5341278735927624,vit-patch32-cls:full,-0.017469889447229738,vit-patch32-cls:20
+half_a_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,train_only,all_completed,33,8,22,0,3,11,23,33,-0.23201142331907,medsiglip-448:full,-0.0018476211682043485,rad-dino:20
+half_a_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,train_only,two_enc_ms_rd,22,8,11,0,3,8,12,22,-0.23201142331907,medsiglip-448:full,-0.0018476211682043485,rad-dino:20
+half_a_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,train_only,medsiglip-448,11,3,8,0,0,4,8,11,-0.23201142331907,medsiglip-448:full,-0.007149880528632635,medsiglip-448:20
+half_a_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,train_only,rad-dino,11,5,3,0,3,4,4,11,-0.22308283279934787,rad-dino:full,-0.0018476211682043485,rad-dino:20
+half_a_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,train_only,vit-patch32-cls,11,0,11,0,0,3,11,11,-0.19371883854149008,vit-patch32-cls:full,-0.020265218978737884,vit-patch32-cls:64
+half_a_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,transductive,all_completed,33,8,21,0,4,11,22,33,-0.23204236231857298,medsiglip-448:full,-0.001235209606749721,rad-dino:20
+half_a_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,transductive,two_enc_ms_rd,22,8,10,0,4,8,11,22,-0.23204236231857298,medsiglip-448:full,-0.001235209606749721,rad-dino:20
+half_a_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,transductive,medsiglip-448,11,3,7,0,1,4,7,11,-0.23204236231857298,medsiglip-448:full,-0.00696608310100434,medsiglip-448:20
+half_a_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,transductive,rad-dino,11,5,3,0,3,4,4,11,-0.2227924216758153,rad-dino:full,-0.001235209606749721,rad-dino:20
+half_a_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,transductive,vit-patch32-cls,11,0,11,0,0,3,11,11,-0.19057866063530016,vit-patch32-cls:full,-0.01925870811574067,vit-patch32-cls:20
+half_a_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,train_only,all_completed,33,8,3,0,22,0,3,29,-0.04019878281660284,medsiglip-448:256,0.010233580033403793,rad-dino:20
+half_a_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,train_only,two_enc_ms_rd,22,6,1,0,15,0,1,18,-0.04019878281660284,medsiglip-448:256,0.010233580033403793,rad-dino:20
+half_a_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,train_only,medsiglip-448,11,2,0,0,9,0,0,10,-0.04019878281660284,medsiglip-448:256,0.0011519675271406157,medsiglip-448:full
+half_a_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,train_only,rad-dino,11,4,1,0,6,0,1,8,-0.037762136733994076,rad-dino:512,0.010233580033403793,rad-dino:20
+half_a_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,train_only,vit-patch32-cls,11,2,2,0,7,0,2,11,-0.02772755532516087,vit-patch32-cls:256,-0.002029583405017626,vit-patch32-cls:512
+half_a_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,transductive,all_completed,33,4,3,0,26,0,3,30,-0.0399087304584645,medsiglip-448:256,0.011083787167320176,rad-dino:20
+half_a_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,transductive,two_enc_ms_rd,22,3,2,0,17,0,2,19,-0.0399087304584645,medsiglip-448:256,0.011083787167320176,rad-dino:20
+half_a_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,transductive,medsiglip-448,11,1,2,0,8,0,2,11,-0.0399087304584645,medsiglip-448:256,-0.0014972932046599663,medsiglip-448:full
+half_a_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,transductive,rad-dino,11,2,0,0,9,0,0,8,-0.02470645436378412,rad-dino:512,0.011083787167320176,rad-dino:20
+half_a_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,transductive,vit-patch32-cls,11,1,1,0,9,0,1,11,-0.028450038286279518,vit-patch32-cls:256,-0.0035944718287969513,vit-patch32-cls:96
+half_a_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,train_only,all_completed,33,33,0,0,0,0,0,28,-0.014502476285057235,vit-patch32-cls:512,0.004551250555935465,rad-dino:512
+half_a_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,train_only,two_enc_ms_rd,22,22,0,0,0,0,0,17,-0.010927804264259162,medsiglip-448:24,0.004551250555935465,rad-dino:512
+half_a_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,train_only,medsiglip-448,11,11,0,0,0,0,0,10,-0.010927804264259162,medsiglip-448:24,0.0001861494644594952,medsiglip-448:512
+half_a_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,train_only,rad-dino,11,11,0,0,0,0,0,7,-0.006221991077742548,rad-dino:28,0.004551250555935465,rad-dino:512
+half_a_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,train_only,vit-patch32-cls,11,11,0,0,0,0,0,11,-0.014502476285057235,vit-patch32-cls:512,-0.002816331486928219,vit-patch32-cls:64
+half_a_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,transductive,all_completed,33,32,0,0,1,0,0,27,-0.0161229585686513,vit-patch32-cls:512,0.003201847087028716,rad-dino:128
+half_a_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,transductive,two_enc_ms_rd,22,22,0,0,0,0,0,16,-0.009842893963570163,medsiglip-448:28,0.003201847087028716,rad-dino:128
+half_a_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,transductive,medsiglip-448,11,11,0,0,0,0,0,10,-0.009842893963570163,medsiglip-448:28,0.0004666110276649007,medsiglip-448:512
+half_a_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,transductive,rad-dino,11,11,0,0,0,0,0,6,-0.006705301080310039,rad-dino:28,0.003201847087028716,rad-dino:128
+half_a_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,transductive,vit-patch32-cls,11,10,0,0,1,0,0,11,-0.0161229585686513,vit-patch32-cls:512,-0.003071112334201468,vit-patch32-cls:full
+half_a_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,train_only,all_completed,33,1,22,0,10,16,23,31,-0.4622954529018568,rad-dino:96,0.008123885780445452,medsiglip-448:20
+half_a_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,train_only,two_enc_ms_rd,22,1,15,0,6,11,15,20,-0.4622954529018568,rad-dino:96,0.008123885780445452,medsiglip-448:20
+half_a_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,train_only,medsiglip-448,11,0,8,0,3,5,8,10,-0.4597865913583454,medsiglip-448:96,0.008123885780445452,medsiglip-448:20
+half_a_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,train_only,rad-dino,11,1,7,0,3,6,7,10,-0.4622954529018568,rad-dino:96,0.004271401371587602,rad-dino:20
+half_a_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,train_only,vit-patch32-cls,11,0,7,0,4,5,8,11,-0.43218671089672767,vit-patch32-cls:128,-0.014696389066201996,vit-patch32-cls:20
+half_a_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,transductive,all_completed,33,2,23,0,8,16,24,31,-0.46000915938441383,medsiglip-448:128,0.007557227220591236,rad-dino:20
+half_a_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,transductive,two_enc_ms_rd,22,2,16,0,4,11,16,20,-0.46000915938441383,medsiglip-448:128,0.007557227220591236,rad-dino:20
+half_a_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,transductive,medsiglip-448,11,0,9,0,2,5,9,10,-0.46000915938441383,medsiglip-448:128,0.005243724216595814,medsiglip-448:20
+half_a_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,transductive,rad-dino,11,2,7,0,2,6,7,10,-0.459995874524292,rad-dino:96,0.007557227220591236,rad-dino:20
+half_a_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,transductive,vit-patch32-cls,11,0,7,0,4,5,8,11,-0.4324241359825278,vit-patch32-cls:128,-0.018579506466873723,vit-patch32-cls:20
+half_a_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,train_only,all_completed,33,6,21,0,6,16,23,33,-0.23201142331907,medsiglip-448:full,-0.007149880528632635,medsiglip-448:20
+half_a_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,train_only,two_enc_ms_rd,22,5,11,0,6,11,13,22,-0.23201142331907,medsiglip-448:full,-0.007149880528632635,medsiglip-448:20
+half_a_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,train_only,medsiglip-448,11,3,7,0,1,5,7,11,-0.23201142331907,medsiglip-448:full,-0.007149880528632635,medsiglip-448:20
+half_a_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,train_only,rad-dino,11,2,4,0,5,6,6,11,-0.22308283279934787,rad-dino:full,-0.007958502171060644,rad-dino:20
+half_a_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,train_only,vit-patch32-cls,11,1,10,0,0,5,10,11,-0.19371886835677146,vit-patch32-cls:full,-0.014349936769966444,vit-patch32-cls:20
+half_a_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,transductive,all_completed,33,6,21,0,6,16,23,33,-0.23204236231857298,medsiglip-448:full,-0.0044293571373169955,rad-dino:20
+half_a_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,transductive,two_enc_ms_rd,22,5,11,0,6,11,13,22,-0.23204236231857298,medsiglip-448:full,-0.0044293571373169955,rad-dino:20
+half_a_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,transductive,medsiglip-448,11,3,7,0,1,5,7,11,-0.23204236231857298,medsiglip-448:full,-0.00696608310100434,medsiglip-448:20
+half_a_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,transductive,rad-dino,11,2,4,0,5,6,6,11,-0.2227924216758153,rad-dino:full,-0.0044293571373169955,rad-dino:20
+half_a_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,transductive,vit-patch32-cls,11,1,10,0,0,5,10,11,-0.19056068388938277,vit-patch32-cls:full,-0.015093377561521244,vit-patch32-cls:20
+half_a_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,train_only,all_completed,33,6,3,0,24,0,3,29,-0.04019878281660284,medsiglip-448:256,0.015796574108023913,rad-dino:20
+half_a_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,train_only,two_enc_ms_rd,22,4,1,0,17,0,1,18,-0.04019878281660284,medsiglip-448:256,0.015796574108023913,rad-dino:20
+half_a_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,train_only,medsiglip-448,11,2,0,0,9,0,0,9,-0.04019878281660284,medsiglip-448:256,0.0021241357930152794,medsiglip-448:20
+half_a_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,train_only,rad-dino,11,2,1,0,8,0,1,9,-0.037762136733994076,rad-dino:512,0.015796574108023913,rad-dino:20
+half_a_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,train_only,vit-patch32-cls,11,2,2,0,7,0,2,11,-0.029823349672985486,vit-patch32-cls:256,-0.008964577264641227,vit-patch32-cls:full
+half_a_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,transductive,all_completed,33,5,4,0,24,0,4,30,-0.0399087304584645,medsiglip-448:256,0.013799790625481145,rad-dino:20
+half_a_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,transductive,two_enc_ms_rd,22,3,2,0,17,0,2,19,-0.0399087304584645,medsiglip-448:256,0.013799790625481145,rad-dino:20
+half_a_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,transductive,medsiglip-448,11,1,2,0,8,0,2,10,-0.0399087304584645,medsiglip-448:256,0.0015785099932433082,medsiglip-448:20
+half_a_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,transductive,rad-dino,11,2,0,0,9,0,0,9,-0.02470645436378412,rad-dino:512,0.013799790625481145,rad-dino:20
+half_a_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,transductive,vit-patch32-cls,11,2,2,0,7,0,2,11,-0.029333153126326266,vit-patch32-cls:256,-0.0015364566411658804,vit-patch32-cls:96
+half_a_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,train_only,all_completed,33,33,0,0,0,0,0,25,-0.018237891616096014,vit-patch32-cls:24,0.004551250555935465,rad-dino:512
+half_a_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,train_only,two_enc_ms_rd,22,22,0,0,0,0,0,16,-0.010177391449120728,medsiglip-448:28,0.004551250555935465,rad-dino:512
+half_a_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,train_only,medsiglip-448,11,11,0,0,0,0,0,10,-0.010177391449120728,medsiglip-448:28,0.0001861494644594952,medsiglip-448:512
+half_a_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,train_only,rad-dino,11,11,0,0,0,0,0,6,-0.002965004737547905,rad-dino:48,0.004551250555935465,rad-dino:512
+half_a_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,train_only,vit-patch32-cls,11,11,0,0,0,0,0,9,-0.018237891616096014,vit-patch32-cls:24,0.0021639676962015666,vit-patch32-cls:512
+half_a_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,transductive,all_completed,33,33,0,0,0,0,0,25,-0.018385208448599907,vit-patch32-cls:24,0.003201847087028716,rad-dino:128
+half_a_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,transductive,two_enc_ms_rd,22,22,0,0,0,0,0,16,-0.010203644324320514,medsiglip-448:28,0.003201847087028716,rad-dino:128
+half_a_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,transductive,medsiglip-448,11,11,0,0,0,0,0,10,-0.010203644324320514,medsiglip-448:28,0.0004666110276649007,medsiglip-448:512
+half_a_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,transductive,rad-dino,11,11,0,0,0,0,0,6,-0.0029748695172544773,rad-dino:48,0.003201847087028716,rad-dino:128
+half_a_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,transductive,vit-patch32-cls,11,11,0,0,0,0,0,9,-0.018385208448599907,vit-patch32-cls:24,0.00042646423077149126,vit-patch32-cls:512
+half_a_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,train_only,all_completed,33,32,0,0,1,0,0,17,-0.010397737087872148,rad-dino:28,0.01773417183317068,medsiglip-448:512
+half_a_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,train_only,two_enc_ms_rd,22,21,0,0,1,0,0,11,-0.010397737087872148,rad-dino:28,0.01773417183317068,medsiglip-448:512
+half_a_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,train_only,medsiglip-448,11,10,0,0,1,0,0,5,-0.004439042199794802,medsiglip-448:20,0.01773417183317068,medsiglip-448:512
+half_a_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,train_only,rad-dino,11,11,0,0,0,0,0,6,-0.010397737087872148,rad-dino:28,0.006775345907550757,rad-dino:512
+half_a_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,train_only,vit-patch32-cls,11,11,0,0,0,0,0,6,-0.007548609576860327,vit-patch32-cls:20,0.010071038799357081,vit-patch32-cls:256
+half_a_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,transductive,all_completed,33,32,0,0,1,0,0,19,-0.011767922569093906,rad-dino:28,0.023816560798079936,medsiglip-448:512
+half_a_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,transductive,two_enc_ms_rd,22,21,0,0,1,0,0,13,-0.011767922569093906,rad-dino:28,0.023816560798079936,medsiglip-448:512
+half_a_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,transductive,medsiglip-448,11,10,0,0,1,0,0,5,-0.004892985066047283,medsiglip-448:20,0.023816560798079936,medsiglip-448:512
+half_a_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,transductive,rad-dino,11,11,0,0,0,0,0,8,-0.011767922569093906,rad-dino:28,0.0057144650284681985,rad-dino:48
+half_a_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,transductive,vit-patch32-cls,11,11,0,0,0,0,0,6,-0.005039105476924186,vit-patch32-cls:full,0.007465428597716952,vit-patch32-cls:256
+half_a_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,train_only,all_completed,33,33,0,0,0,0,0,22,-0.0035034288962028093,medsiglip-448:20,0.0038347063433448797,medsiglip-448:512
+half_a_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,train_only,two_enc_ms_rd,22,22,0,0,0,0,0,15,-0.0035034288962028093,medsiglip-448:20,0.0038347063433448797,medsiglip-448:512
+half_a_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,train_only,medsiglip-448,11,11,0,0,0,0,0,6,-0.0035034288962028093,medsiglip-448:20,0.0038347063433448797,medsiglip-448:512
+half_a_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,train_only,rad-dino,11,11,0,0,0,0,0,9,-0.0029497459189047584,rad-dino:20,0.0032097098912450025,rad-dino:512
+half_a_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,train_only,vit-patch32-cls,11,11,0,0,0,0,0,7,-0.003138987522850899,vit-patch32-cls:24,0.002265295824587035,vit-patch32-cls:512
+half_a_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,transductive,all_completed,33,33,0,0,0,0,0,22,-0.0032676266378788166,rad-dino:20,0.0031941714413186656,medsiglip-448:512
+half_a_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,transductive,two_enc_ms_rd,22,22,0,0,0,0,0,14,-0.0032676266378788166,rad-dino:20,0.0031941714413186656,medsiglip-448:512
+half_a_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,transductive,medsiglip-448,11,11,0,0,0,0,0,6,-0.003129821601965189,medsiglip-448:20,0.0031941714413186656,medsiglip-448:512
+half_a_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,transductive,rad-dino,11,11,0,0,0,0,0,8,-0.0032676266378788166,rad-dino:20,0.002177508089281842,rad-dino:512
+half_a_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,transductive,vit-patch32-cls,11,11,0,0,0,0,0,8,-0.0024897281750130653,vit-patch32-cls:28,0.0020082011139336154,vit-patch32-cls:512
+half_a_signflip_rule,S3_Qsel_minus_RBFwide,secondary,f1,train_only,all_completed,33,23,2,0,8,0,2,17,-0.04907607313710437,medsiglip-448:512,0.01340349104410421,medsiglip-448:20
+half_a_signflip_rule,S3_Qsel_minus_RBFwide,secondary,f1,train_only,two_enc_ms_rd,22,15,2,0,5,0,2,10,-0.04907607313710437,medsiglip-448:512,0.01340349104410421,medsiglip-448:20
+half_a_signflip_rule,S3_Qsel_minus_RBFwide,secondary,f1,train_only,medsiglip-448,11,7,1,0,3,0,1,4,-0.04907607313710437,medsiglip-448:512,0.01340349104410421,medsiglip-448:20
+half_a_signflip_rule,S3_Qsel_minus_RBFwide,secondary,f1,train_only,rad-dino,11,8,1,0,2,0,1,6,-0.04034028662083844,rad-dino:512,0.010690737121071147,rad-dino:48
+half_a_signflip_rule,S3_Qsel_minus_RBFwide,secondary,f1,train_only,vit-patch32-cls,11,8,0,0,3,0,0,7,-0.03000174922082892,vit-patch32-cls:256,0.008623177720888338,vit-patch32-cls:20
+half_a_signflip_rule,S3_Qsel_minus_RBFwide,secondary,f1,transductive,all_completed,33,24,2,0,7,0,2,16,-0.055280039856204985,vit-patch32-cls:512,0.01398127095429924,medsiglip-448:32
+half_a_signflip_rule,S3_Qsel_minus_RBFwide,secondary,f1,transductive,two_enc_ms_rd,22,16,1,0,5,0,1,9,-0.04887063510541158,medsiglip-448:512,0.01398127095429924,medsiglip-448:32
+half_a_signflip_rule,S3_Qsel_minus_RBFwide,secondary,f1,transductive,medsiglip-448,11,8,1,0,2,0,1,3,-0.04887063510541158,medsiglip-448:512,0.01398127095429924,medsiglip-448:32
+half_a_signflip_rule,S3_Qsel_minus_RBFwide,secondary,f1,transductive,rad-dino,11,8,0,0,3,0,0,6,-0.02943894713654483,rad-dino:full,0.0126087078854668,rad-dino:48
+half_a_signflip_rule,S3_Qsel_minus_RBFwide,secondary,f1,transductive,vit-patch32-cls,11,8,1,0,2,0,1,7,-0.055280039856204985,vit-patch32-cls:512,0.006992503921822459,vit-patch32-cls:96
+half_a_signflip_rule,S3_Qsel_minus_RBFwide,secondary,auc,train_only,all_completed,33,32,0,0,1,0,0,14,-0.015063428892195843,vit-patch32-cls:512,0.006052930230097083,rad-dino:512
+half_a_signflip_rule,S3_Qsel_minus_RBFwide,secondary,auc,train_only,two_enc_ms_rd,22,22,0,0,0,0,0,8,-0.0031974619679658867,medsiglip-448:64,0.006052930230097083,rad-dino:512
+half_a_signflip_rule,S3_Qsel_minus_RBFwide,secondary,auc,train_only,medsiglip-448,11,11,0,0,0,0,0,5,-0.0031974619679658867,medsiglip-448:64,0.0044597586729329,medsiglip-448:20
+half_a_signflip_rule,S3_Qsel_minus_RBFwide,secondary,auc,train_only,rad-dino,11,11,0,0,0,0,0,3,-0.0030566672897223888,rad-dino:full,0.006052930230097083,rad-dino:512
+half_a_signflip_rule,S3_Qsel_minus_RBFwide,secondary,auc,train_only,vit-patch32-cls,11,10,0,0,1,0,0,6,-0.015063428892195843,vit-patch32-cls:512,0.004068743330221336,vit-patch32-cls:64
+half_a_signflip_rule,S3_Qsel_minus_RBFwide,secondary,auc,transductive,all_completed,33,32,0,0,1,0,0,18,-0.021860401451311247,vit-patch32-cls:512,0.004468216408938932,rad-dino:512
+half_a_signflip_rule,S3_Qsel_minus_RBFwide,secondary,auc,transductive,two_enc_ms_rd,22,22,0,0,0,0,0,10,-0.0059615453255264204,medsiglip-448:512,0.004468216408938932,rad-dino:512
+half_a_signflip_rule,S3_Qsel_minus_RBFwide,secondary,auc,transductive,medsiglip-448,11,11,0,0,0,0,0,7,-0.0059615453255264204,medsiglip-448:512,0.0021424615834113345,medsiglip-448:20
+half_a_signflip_rule,S3_Qsel_minus_RBFwide,secondary,auc,transductive,rad-dino,11,11,0,0,0,0,0,3,-0.0040829320500960714,rad-dino:full,0.004468216408938932,rad-dino:512
+half_a_signflip_rule,S3_Qsel_minus_RBFwide,secondary,auc,transductive,vit-patch32-cls,11,10,0,0,1,0,0,8,-0.021860401451311247,vit-patch32-cls:512,0.003343588315757725,vit-patch32-cls:48
+half_a_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,train_only,all_completed,33,3,3,0,27,0,3,29,-0.06992939218047477,rad-dino:512,0.007234160814943559,rad-dino:20
+half_a_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,train_only,two_enc_ms_rd,22,3,2,0,17,0,2,18,-0.06992939218047477,rad-dino:512,0.007234160814943559,rad-dino:20
+half_a_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,train_only,medsiglip-448,11,1,1,0,9,0,1,10,-0.06348238242848943,medsiglip-448:512,0.006245021865038009,medsiglip-448:20
+half_a_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,train_only,rad-dino,11,2,1,0,8,0,1,8,-0.06992939218047477,rad-dino:512,0.007234160814943559,rad-dino:20
+half_a_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,train_only,vit-patch32-cls,11,0,1,0,10,0,1,11,-0.03400713992972597,vit-patch32-cls:256,-0.008258098599023081,vit-patch32-cls:64
+half_a_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,transductive,all_completed,33,3,6,0,24,0,6,31,-0.05505156263381369,rad-dino:512,0.013842140918537575,rad-dino:20
+half_a_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,transductive,two_enc_ms_rd,22,3,2,0,17,0,2,20,-0.05505156263381369,rad-dino:512,0.013842140918537575,rad-dino:20
+half_a_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,transductive,medsiglip-448,11,1,1,0,9,0,1,11,-0.04491235695810517,medsiglip-448:512,-0.0021200706294914142,medsiglip-448:20
+half_a_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,transductive,rad-dino,11,2,1,0,8,0,1,9,-0.05505156263381369,rad-dino:512,0.013842140918537575,rad-dino:20
+half_a_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,transductive,vit-patch32-cls,11,0,4,0,7,0,4,11,-0.04589519054250687,vit-patch32-cls:512,-0.008117530748682026,vit-patch32-cls:24
+half_a_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,train_only,all_completed,33,31,0,0,2,0,0,25,-0.015058541355142865,vit-patch32-cls:20,0.007129069601488933,rad-dino:full
+half_a_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,train_only,two_enc_ms_rd,22,22,0,0,0,0,0,15,-0.01055966480730656,medsiglip-448:48,0.007129069601488933,rad-dino:full
+half_a_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,train_only,medsiglip-448,11,11,0,0,0,0,0,11,-0.01055966480730656,medsiglip-448:48,-0.0002426852194547339,medsiglip-448:256
+half_a_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,train_only,rad-dino,11,11,0,0,0,0,0,4,-0.005567352029648161,rad-dino:32,0.007129069601488933,rad-dino:full
+half_a_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,train_only,vit-patch32-cls,11,9,0,0,2,0,0,10,-0.015058541355142865,vit-patch32-cls:20,0.0003765961398070801,vit-patch32-cls:128
+half_a_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,transductive,all_completed,33,31,0,0,2,0,0,25,-0.021357734928380494,vit-patch32-cls:512,0.006772886404855429,rad-dino:full
+half_a_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,transductive,two_enc_ms_rd,22,22,0,0,0,0,0,15,-0.01136404094933584,medsiglip-448:48,0.006772886404855429,rad-dino:full
+half_a_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,transductive,medsiglip-448,11,11,0,0,0,0,0,11,-0.01136404094933584,medsiglip-448:48,-0.0005857683953038625,medsiglip-448:128
+half_a_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,transductive,rad-dino,11,11,0,0,0,0,0,4,-0.006726283049034023,rad-dino:24,0.006772886404855429,rad-dino:full
+half_a_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,transductive,vit-patch32-cls,11,9,0,0,2,0,0,10,-0.021357734928380494,vit-patch32-cls:512,0.00017865749144409094,vit-patch32-cls:128
+half_a_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,train_only,all_completed,33,2,23,0,8,11,23,31,-0.5679189840130096,medsiglip-448:256,0.01476952861779813,rad-dino:20
+half_a_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,train_only,two_enc_ms_rd,22,2,15,0,5,8,15,20,-0.5679189840130096,medsiglip-448:256,0.01476952861779813,rad-dino:20
+half_a_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,train_only,medsiglip-448,11,0,8,0,3,4,8,10,-0.5679189840130096,medsiglip-448:256,0.008123885780445452,medsiglip-448:20
+half_a_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,train_only,rad-dino,11,2,7,0,2,4,7,10,-0.5603415032939711,rad-dino:full,0.01476952861779813,rad-dino:20
+half_a_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,train_only,vit-patch32-cls,11,0,8,0,3,3,8,11,-0.532796152943194,vit-patch32-cls:full,-0.010026438612058616,vit-patch32-cls:20
+half_a_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,transductive,all_completed,33,2,24,0,7,11,24,31,-0.568148968458761,medsiglip-448:256,0.012980366283762257,rad-dino:20
+half_a_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,transductive,two_enc_ms_rd,22,2,16,0,4,8,16,20,-0.568148968458761,medsiglip-448:256,0.012980366283762257,rad-dino:20
+half_a_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,transductive,medsiglip-448,11,0,9,0,2,4,9,10,-0.568148968458761,medsiglip-448:256,0.005243724216595814,medsiglip-448:20
+half_a_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,transductive,rad-dino,11,2,7,0,2,4,7,10,-0.5595478435853125,rad-dino:full,0.012980366283762257,rad-dino:20
+half_a_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,transductive,vit-patch32-cls,11,0,8,0,3,3,8,11,-0.5341278735927624,vit-patch32-cls:full,-0.017469889447229738,vit-patch32-cls:20
+half_a_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,train_only,all_completed,33,7,22,0,4,11,23,33,-0.23201142331907,medsiglip-448:full,-0.0018476211682043485,rad-dino:20
+half_a_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,train_only,two_enc_ms_rd,22,7,11,0,4,8,12,22,-0.23201142331907,medsiglip-448:full,-0.0018476211682043485,rad-dino:20
+half_a_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,train_only,medsiglip-448,11,3,7,0,1,4,7,11,-0.23201142331907,medsiglip-448:full,-0.007149880528632635,medsiglip-448:20
+half_a_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,train_only,rad-dino,11,4,4,0,3,4,5,11,-0.22308283279934787,rad-dino:full,-0.0018476211682043485,rad-dino:20
+half_a_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,train_only,vit-patch32-cls,11,0,11,0,0,3,11,11,-0.19371883854149008,vit-patch32-cls:full,-0.020265218978737884,vit-patch32-cls:64
+half_a_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,transductive,all_completed,33,7,22,0,4,11,23,33,-0.23204236231857298,medsiglip-448:full,-0.001235209606749721,rad-dino:20
+half_a_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,transductive,two_enc_ms_rd,22,7,11,0,4,8,12,22,-0.23204236231857298,medsiglip-448:full,-0.001235209606749721,rad-dino:20
+half_a_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,transductive,medsiglip-448,11,3,7,0,1,4,7,11,-0.23204236231857298,medsiglip-448:full,-0.00696608310100434,medsiglip-448:20
+half_a_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,transductive,rad-dino,11,4,4,0,3,4,5,11,-0.2227924216758153,rad-dino:full,-0.001235209606749721,rad-dino:20
+half_a_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,transductive,vit-patch32-cls,11,0,11,0,0,3,11,11,-0.19057866063530016,vit-patch32-cls:full,-0.01925870811574067,vit-patch32-cls:20
+half_b_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,train_only,all_completed,33,19,2,0,12,0,2,30,-0.037335380512075904,vit-patch32-cls:512,0.003820985905098014,vit-patch32-cls:128
+half_b_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,train_only,two_enc_ms_rd,22,14,1,0,7,0,1,21,-0.036409584599462634,rad-dino:512,0.0035316122675165015,medsiglip-448:full
+half_b_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,train_only,medsiglip-448,11,4,0,0,7,0,0,10,-0.035864907219135156,medsiglip-448:512,0.0035316122675165015,medsiglip-448:full
+half_b_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,train_only,rad-dino,11,10,1,0,0,0,1,11,-0.036409584599462634,rad-dino:512,-0.0013184937787723066,rad-dino:28
+half_b_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,train_only,vit-patch32-cls,11,5,1,0,5,0,1,9,-0.037335380512075904,vit-patch32-cls:512,0.003820985905098014,vit-patch32-cls:128
+half_b_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,transductive,all_completed,33,17,1,0,15,0,1,29,-0.028165861054094528,rad-dino:512,0.0024788461153215586,vit-patch32-cls:96
+half_b_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,transductive,two_enc_ms_rd,22,13,1,0,8,0,1,20,-0.028165861054094528,rad-dino:512,0.0014543900300148947,medsiglip-448:full
+half_b_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,transductive,medsiglip-448,11,4,0,0,7,0,0,10,-0.025769978811933658,medsiglip-448:512,0.0014543900300148947,medsiglip-448:full
+half_b_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,transductive,rad-dino,11,9,1,0,1,0,1,10,-0.028165861054094528,rad-dino:512,0.0009018234616138389,rad-dino:28
+half_b_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,transductive,vit-patch32-cls,11,4,0,0,7,0,0,9,-0.013511608696998424,vit-patch32-cls:32,0.0024788461153215586,vit-patch32-cls:96
+half_b_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,train_only,all_completed,33,32,0,0,1,0,0,26,-0.025505948572453647,vit-patch32-cls:512,0.004860999615530128,rad-dino:96
+half_b_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,train_only,two_enc_ms_rd,22,22,0,0,0,0,0,16,-0.009530468284998792,medsiglip-448:48,0.004860999615530128,rad-dino:96
+half_b_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,train_only,medsiglip-448,11,11,0,0,0,0,0,10,-0.009530468284998792,medsiglip-448:48,0.003795794982577711,medsiglip-448:512
+half_b_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,train_only,rad-dino,11,11,0,0,0,0,0,6,-0.008871671088405118,rad-dino:24,0.004860999615530128,rad-dino:96
+half_b_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,train_only,vit-patch32-cls,11,10,0,0,1,0,0,10,-0.025505948572453647,vit-patch32-cls:512,0.0018687814004732825,vit-patch32-cls:128
+half_b_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,transductive,all_completed,33,33,0,0,0,0,0,25,-0.009330418606639536,rad-dino:48,0.00484831140748174,rad-dino:512
+half_b_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,transductive,two_enc_ms_rd,22,22,0,0,0,0,0,15,-0.009330418606639536,rad-dino:48,0.00484831140748174,rad-dino:512
+half_b_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,transductive,medsiglip-448,11,11,0,0,0,0,0,9,-0.008604909467962465,medsiglip-448:48,0.003041591403053206,medsiglip-448:512
+half_b_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,transductive,rad-dino,11,11,0,0,0,0,0,6,-0.009330418606639536,rad-dino:48,0.00484831140748174,rad-dino:512
+half_b_stored_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,transductive,vit-patch32-cls,11,11,0,0,0,0,0,10,-0.008323469247301417,vit-patch32-cls:48,0.002401743025158042,vit-patch32-cls:128
+half_b_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,train_only,all_completed,33,1,3,0,29,16,19,33,-0.2712160825325167,rad-dino:96,-0.0008902531702381768,rad-dino:28
+half_b_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,train_only,two_enc_ms_rd,22,1,2,0,19,11,13,22,-0.2712160825325167,rad-dino:96,-0.0008902531702381768,rad-dino:28
+half_b_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,train_only,medsiglip-448,11,0,2,0,9,5,7,11,-0.26776391845319897,medsiglip-448:96,-0.007801035584534303,medsiglip-448:20
+half_b_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,train_only,rad-dino,11,1,0,0,10,6,6,11,-0.2712160825325167,rad-dino:96,-0.0008902531702381768,rad-dino:28
+half_b_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,train_only,vit-patch32-cls,11,0,1,0,10,5,6,11,-0.24062587875758157,vit-patch32-cls:full,-0.01164032734405743,vit-patch32-cls:20
+half_b_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,transductive,all_completed,33,2,4,0,27,16,20,32,-0.27039883515979435,rad-dino:96,0.0001215831477725773,rad-dino:28
+half_b_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,transductive,two_enc_ms_rd,22,2,3,0,17,11,14,21,-0.27039883515979435,rad-dino:96,0.0001215831477725773,rad-dino:28
+half_b_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,transductive,medsiglip-448,11,0,3,0,8,5,8,11,-0.26581611984556497,medsiglip-448:96,-0.009753886990151759,medsiglip-448:20
+half_b_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,transductive,rad-dino,11,2,0,0,9,6,6,10,-0.27039883515979435,rad-dino:96,0.0001215831477725773,rad-dino:28
+half_b_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,transductive,vit-patch32-cls,11,0,1,0,10,5,6,11,-0.2412958761664864,vit-patch32-cls:full,-0.00961886648506736,vit-patch32-cls:20
+half_b_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,train_only,all_completed,33,4,20,0,9,16,23,33,-0.260720137137389,medsiglip-448:full,-0.006328973558381801,rad-dino:20
+half_b_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,train_only,two_enc_ms_rd,22,2,13,0,7,11,16,22,-0.260720137137389,medsiglip-448:full,-0.006328973558381801,rad-dino:20
+half_b_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,train_only,medsiglip-448,11,1,9,0,1,5,9,11,-0.260720137137389,medsiglip-448:full,-0.012069554069127983,medsiglip-448:20
+half_b_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,train_only,rad-dino,11,1,4,0,6,6,7,11,-0.2559451746034003,rad-dino:full,-0.006328973558381801,rad-dino:20
+half_b_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,train_only,vit-patch32-cls,11,2,7,0,2,5,7,11,-0.23139630967285355,vit-patch32-cls:full,-0.008137508438944698,vit-patch32-cls:20
+half_b_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,transductive,all_completed,33,4,19,0,10,16,22,33,-0.261334928995931,medsiglip-448:full,-0.006401461226785841,rad-dino:20
+half_b_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,transductive,two_enc_ms_rd,22,2,13,0,7,11,16,22,-0.261334928995931,medsiglip-448:full,-0.006401461226785841,rad-dino:20
+half_b_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,transductive,medsiglip-448,11,1,9,0,1,5,9,11,-0.261334928995931,medsiglip-448:full,-0.010599098869793735,medsiglip-448:20
+half_b_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,transductive,rad-dino,11,1,4,0,6,6,7,11,-0.2556557145670519,rad-dino:full,-0.006401461226785841,rad-dino:20
+half_b_stored_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,transductive,vit-patch32-cls,11,2,6,0,3,5,6,11,-0.22938876306898962,vit-patch32-cls:full,-0.008675732754194358,vit-patch32-cls:20
+half_b_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,train_only,all_completed,33,18,1,0,14,0,1,29,-0.04052607304398887,rad-dino:512,0.007648834705804217,vit-patch32-cls:96
+half_b_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,train_only,two_enc_ms_rd,22,13,1,0,8,0,1,20,-0.04052607304398887,rad-dino:512,0.005219255531827572,rad-dino:28
+half_b_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,train_only,medsiglip-448,11,4,0,0,7,0,0,10,-0.035864907219135156,medsiglip-448:512,0.0035316122675165015,medsiglip-448:full
+half_b_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,train_only,rad-dino,11,9,1,0,1,0,1,10,-0.04052607304398887,rad-dino:512,0.005219255531827572,rad-dino:28
+half_b_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,train_only,vit-patch32-cls,11,5,0,0,6,0,0,9,-0.028722230066232465,vit-patch32-cls:512,0.007648834705804217,vit-patch32-cls:96
+half_b_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,transductive,all_completed,33,21,1,0,11,0,1,28,-0.028165861054094528,rad-dino:512,0.0066175364862602025,rad-dino:28
+half_b_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,transductive,two_enc_ms_rd,22,12,1,0,9,0,1,19,-0.028165861054094528,rad-dino:512,0.0066175364862602025,rad-dino:28
+half_b_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,transductive,medsiglip-448,11,4,0,0,7,0,0,10,-0.025769978811933658,medsiglip-448:512,0.0014543900300148947,medsiglip-448:full
+half_b_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,transductive,rad-dino,11,8,1,0,2,0,1,9,-0.028165861054094528,rad-dino:512,0.0066175364862602025,rad-dino:28
+half_b_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,transductive,vit-patch32-cls,11,9,0,0,2,0,0,9,-0.010971451488590602,vit-patch32-cls:32,0.005629081251364822,vit-patch32-cls:96
+half_b_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,train_only,all_completed,33,33,0,0,0,0,0,26,-0.009530468284998792,medsiglip-448:48,0.006723275951923445,rad-dino:512
+half_b_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,train_only,two_enc_ms_rd,22,22,0,0,0,0,0,16,-0.009530468284998792,medsiglip-448:48,0.006723275951923445,rad-dino:512
+half_b_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,train_only,medsiglip-448,11,11,0,0,0,0,0,10,-0.009530468284998792,medsiglip-448:48,0.003795794982577711,medsiglip-448:512
+half_b_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,train_only,rad-dino,11,11,0,0,0,0,0,6,-0.009152288907609737,rad-dino:32,0.006723275951923445,rad-dino:512
+half_b_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,train_only,vit-patch32-cls,11,11,0,0,0,0,0,10,-0.009125362235090147,vit-patch32-cls:48,0.0027911906909432707,vit-patch32-cls:512
+half_b_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,transductive,all_completed,33,33,0,0,0,0,0,25,-0.009074977066576093,rad-dino:32,0.00484831140748174,rad-dino:512
+half_b_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,transductive,two_enc_ms_rd,22,22,0,0,0,0,0,15,-0.009074977066576093,rad-dino:32,0.00484831140748174,rad-dino:512
+half_b_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,transductive,medsiglip-448,11,11,0,0,0,0,0,9,-0.008604909467962465,medsiglip-448:48,0.003041591403053206,medsiglip-448:512
+half_b_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,transductive,rad-dino,11,11,0,0,0,0,0,6,-0.009074977066576093,rad-dino:32,0.00484831140748174,rad-dino:512
+half_b_stored_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,transductive,vit-patch32-cls,11,11,0,0,0,0,0,10,-0.008685759161771993,vit-patch32-cls:48,0.0007555720032055661,vit-patch32-cls:512
+half_b_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,train_only,all_completed,33,33,0,0,0,0,0,18,-0.008803702702962435,rad-dino:20,0.014072575599718492,vit-patch32-cls:256
+half_b_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,train_only,two_enc_ms_rd,22,22,0,0,0,0,0,12,-0.008803702702962435,rad-dino:20,0.011872999738827321,rad-dino:512
+half_b_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,train_only,medsiglip-448,11,11,0,0,0,0,0,5,-0.008352170154900985,medsiglip-448:32,0.011334086717259304,medsiglip-448:512
+half_b_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,train_only,rad-dino,11,11,0,0,0,0,0,7,-0.008803702702962435,rad-dino:20,0.011872999738827321,rad-dino:512
+half_b_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,train_only,vit-patch32-cls,11,11,0,0,0,0,0,6,-0.004076578098534271,vit-patch32-cls:full,0.014072575599718492,vit-patch32-cls:256
+half_b_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,transductive,all_completed,33,33,0,0,0,0,0,18,-0.008642982971370826,rad-dino:20,0.01735484725687121,vit-patch32-cls:512
+half_b_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,transductive,two_enc_ms_rd,22,22,0,0,0,0,0,14,-0.008642982971370826,rad-dino:20,0.015195549685022038,medsiglip-448:512
+half_b_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,transductive,medsiglip-448,11,11,0,0,0,0,0,7,-0.005187708258533073,medsiglip-448:32,0.015195549685022038,medsiglip-448:512
+half_b_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,transductive,rad-dino,11,11,0,0,0,0,0,7,-0.008642982971370826,rad-dino:20,0.011840415181843478,rad-dino:512
+half_b_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,transductive,vit-patch32-cls,11,11,0,0,0,0,0,4,-0.006785177987079893,vit-patch32-cls:20,0.01735484725687121,vit-patch32-cls:512
+half_b_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,train_only,all_completed,33,33,0,0,0,0,0,21,-0.006395495646862099,rad-dino:28,0.005021258743430648,medsiglip-448:512
+half_b_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,train_only,two_enc_ms_rd,22,22,0,0,0,0,0,15,-0.006395495646862099,rad-dino:28,0.005021258743430648,medsiglip-448:512
+half_b_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,train_only,medsiglip-448,11,11,0,0,0,0,0,9,-0.003365971576978118,medsiglip-448:24,0.005021258743430648,medsiglip-448:512
+half_b_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,train_only,rad-dino,11,11,0,0,0,0,0,6,-0.006395495646862099,rad-dino:28,0.0049147535418099615,rad-dino:512
+half_b_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,train_only,vit-patch32-cls,11,11,0,0,0,0,0,6,-0.0028377431366553513,vit-patch32-cls:20,0.002802101127053961,vit-patch32-cls:512
+half_b_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,transductive,all_completed,33,33,0,0,0,0,0,21,-0.006387128207908235,rad-dino:28,0.005390408167071025,medsiglip-448:512
+half_b_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,transductive,two_enc_ms_rd,22,22,0,0,0,0,0,15,-0.006387128207908235,rad-dino:28,0.005390408167071025,medsiglip-448:512
+half_b_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,transductive,medsiglip-448,11,11,0,0,0,0,0,9,-0.0031963754395333893,medsiglip-448:32,0.005390408167071025,medsiglip-448:512
+half_b_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,transductive,rad-dino,11,11,0,0,0,0,0,6,-0.006387128207908235,rad-dino:28,0.004715983204516753,rad-dino:512
+half_b_stored_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,transductive,vit-patch32-cls,11,11,0,0,0,0,0,6,-0.002804527914133449,vit-patch32-cls:20,0.002508259092028823,vit-patch32-cls:512
+half_b_stored_rule,S3_Qsel_minus_RBFwide,secondary,f1,train_only,all_completed,33,25,3,0,5,0,3,20,-0.053842708434320055,medsiglip-448:512,0.006095336792700874,medsiglip-448:32
+half_b_stored_rule,S3_Qsel_minus_RBFwide,secondary,f1,train_only,two_enc_ms_rd,22,16,2,0,4,0,2,15,-0.053842708434320055,medsiglip-448:512,0.006095336792700874,medsiglip-448:32
+half_b_stored_rule,S3_Qsel_minus_RBFwide,secondary,f1,train_only,medsiglip-448,11,8,1,0,2,0,1,7,-0.053842708434320055,medsiglip-448:512,0.006095336792700874,medsiglip-448:32
+half_b_stored_rule,S3_Qsel_minus_RBFwide,secondary,f1,train_only,rad-dino,11,8,1,0,2,0,1,8,-0.04925829676682048,rad-dino:512,0.0036653527283559357,rad-dino:96
+half_b_stored_rule,S3_Qsel_minus_RBFwide,secondary,f1,train_only,vit-patch32-cls,11,9,1,0,1,0,1,5,-0.045183740956222004,vit-patch32-cls:512,0.004881669986360724,vit-patch32-cls:128
+half_b_stored_rule,S3_Qsel_minus_RBFwide,secondary,f1,transductive,all_completed,33,22,2,0,9,0,2,20,-0.038252521823420066,medsiglip-448:512,0.008554629670934257,vit-patch32-cls:128
+half_b_stored_rule,S3_Qsel_minus_RBFwide,secondary,f1,transductive,two_enc_ms_rd,22,15,2,0,5,0,2,12,-0.038252521823420066,medsiglip-448:512,0.0077711062351833015,medsiglip-448:24
+half_b_stored_rule,S3_Qsel_minus_RBFwide,secondary,f1,transductive,medsiglip-448,11,7,1,0,3,0,1,5,-0.038252521823420066,medsiglip-448:512,0.0077711062351833015,medsiglip-448:24
+half_b_stored_rule,S3_Qsel_minus_RBFwide,secondary,f1,transductive,rad-dino,11,8,1,0,2,0,1,7,-0.029277534459813775,rad-dino:512,0.0027302642077971567,rad-dino:96
+half_b_stored_rule,S3_Qsel_minus_RBFwide,secondary,f1,transductive,vit-patch32-cls,11,7,0,0,4,0,0,8,-0.026096546056807043,vit-patch32-cls:512,0.008554629670934257,vit-patch32-cls:128
+half_b_stored_rule,S3_Qsel_minus_RBFwide,secondary,auc,train_only,all_completed,33,32,0,0,1,0,0,16,-0.022339584259568265,vit-patch32-cls:512,0.007230229305441458,medsiglip-448:24
+half_b_stored_rule,S3_Qsel_minus_RBFwide,secondary,auc,train_only,two_enc_ms_rd,22,22,0,0,0,0,0,10,-0.007527958126308699,medsiglip-448:512,0.007230229305441458,medsiglip-448:24
+half_b_stored_rule,S3_Qsel_minus_RBFwide,secondary,auc,train_only,medsiglip-448,11,11,0,0,0,0,0,7,-0.007527958126308699,medsiglip-448:512,0.007230229305441458,medsiglip-448:24
+half_b_stored_rule,S3_Qsel_minus_RBFwide,secondary,auc,train_only,rad-dino,11,11,0,0,0,0,0,3,-0.0034714099630760074,rad-dino:32,0.00614471354297736,rad-dino:256
+half_b_stored_rule,S3_Qsel_minus_RBFwide,secondary,auc,train_only,vit-patch32-cls,11,10,0,0,1,0,0,6,-0.022339584259568265,vit-patch32-cls:512,0.003664662968101837,vit-patch32-cls:24
+half_b_stored_rule,S3_Qsel_minus_RBFwide,secondary,auc,transductive,all_completed,33,33,0,0,0,0,0,15,-0.012007756551754012,vit-patch32-cls:512,0.010470367172501827,rad-dino:512
+half_b_stored_rule,S3_Qsel_minus_RBFwide,secondary,auc,transductive,two_enc_ms_rd,22,22,0,0,0,0,0,9,-0.007705436092173174,medsiglip-448:full,0.010470367172501827,rad-dino:512
+half_b_stored_rule,S3_Qsel_minus_RBFwide,secondary,auc,transductive,medsiglip-448,11,11,0,0,0,0,0,6,-0.007705436092173174,medsiglip-448:full,0.009407817762809943,medsiglip-448:24
+half_b_stored_rule,S3_Qsel_minus_RBFwide,secondary,auc,transductive,rad-dino,11,11,0,0,0,0,0,3,-0.0024277574230696284,rad-dino:28,0.010470367172501827,rad-dino:512
+half_b_stored_rule,S3_Qsel_minus_RBFwide,secondary,auc,transductive,vit-patch32-cls,11,11,0,0,0,0,0,6,-0.012007756551754012,vit-patch32-cls:512,0.00410042571634095,vit-patch32-cls:128
+half_b_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,train_only,all_completed,33,15,3,0,15,0,3,31,-0.053377945300003865,medsiglip-448:512,0.0027785253838932514,medsiglip-448:128
+half_b_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,train_only,two_enc_ms_rd,22,9,2,0,11,0,2,20,-0.053377945300003865,medsiglip-448:512,0.0027785253838932514,medsiglip-448:128
+half_b_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,train_only,medsiglip-448,11,4,1,0,6,0,1,10,-0.053377945300003865,medsiglip-448:512,0.0027785253838932514,medsiglip-448:128
+half_b_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,train_only,rad-dino,11,5,1,0,5,0,1,10,-0.04507690283087994,rad-dino:512,0.0005519915658238493,rad-dino:20
+half_b_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,train_only,vit-patch32-cls,11,6,1,0,4,0,1,11,-0.04629721764117334,vit-patch32-cls:512,-0.0005411712094796196,vit-patch32-cls:128
+half_b_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,transductive,all_completed,33,10,1,0,22,0,1,31,-0.03946962427717136,medsiglip-448:512,0.0011133767871256046,medsiglip-448:128
+half_b_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,transductive,two_enc_ms_rd,22,8,1,0,13,0,1,20,-0.03946962427717136,medsiglip-448:512,0.0011133767871256046,medsiglip-448:128
+half_b_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,transductive,medsiglip-448,11,2,1,0,8,0,1,10,-0.03946962427717136,medsiglip-448:512,0.0011133767871256046,medsiglip-448:128
+half_b_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,transductive,rad-dino,11,6,0,0,5,0,0,10,-0.037833349949145216,rad-dino:512,0.00014804296828289468,rad-dino:20
+half_b_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,transductive,vit-patch32-cls,11,2,0,0,9,0,0,11,-0.026587061319902756,vit-patch32-cls:512,-0.0027158600115294953,vit-patch32-cls:20
+half_b_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,train_only,all_completed,33,31,0,0,2,0,0,26,-0.02278036761166904,vit-patch32-cls:512,0.01612855487041682,rad-dino:512
+half_b_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,train_only,two_enc_ms_rd,22,21,0,0,1,0,0,16,-0.009536627636324062,medsiglip-448:20,0.01612855487041682,rad-dino:512
+half_b_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,train_only,medsiglip-448,11,11,0,0,0,0,0,10,-0.009536627636324062,medsiglip-448:20,0.001445497088010857,medsiglip-448:128
+half_b_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,train_only,rad-dino,11,10,0,0,1,0,0,6,-0.007812324133264344,rad-dino:28,0.01612855487041682,rad-dino:512
+half_b_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,train_only,vit-patch32-cls,11,10,0,0,1,0,0,10,-0.02278036761166904,vit-patch32-cls:512,0.0012538550566705891,vit-patch32-cls:128
+half_b_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,transductive,all_completed,33,31,0,0,2,0,0,26,-0.010528678426463236,medsiglip-448:20,0.01984151792373703,rad-dino:512
+half_b_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,transductive,two_enc_ms_rd,22,21,0,0,1,0,0,16,-0.010528678426463236,medsiglip-448:20,0.01984151792373703,rad-dino:512
+half_b_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,transductive,medsiglip-448,11,11,0,0,0,0,0,10,-0.010528678426463236,medsiglip-448:20,0.0017732991186620738,medsiglip-448:128
+half_b_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,transductive,rad-dino,11,10,0,0,1,0,0,6,-0.008849430049874398,rad-dino:48,0.01984151792373703,rad-dino:512
+half_b_stored_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,transductive,vit-patch32-cls,11,10,0,0,1,0,0,10,-0.010421326902269304,vit-patch32-cls:48,0.0014659229741550922,vit-patch32-cls:128
+half_b_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,train_only,all_completed,33,1,24,0,8,11,24,33,-0.5878288168100929,medsiglip-448:128,-0.007801035584534303,medsiglip-448:20
+half_b_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,train_only,two_enc_ms_rd,22,0,17,0,5,8,17,22,-0.5878288168100929,medsiglip-448:128,-0.007801035584534303,medsiglip-448:20
+half_b_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,train_only,medsiglip-448,11,0,10,0,1,4,10,11,-0.5878288168100929,medsiglip-448:128,-0.007801035584534303,medsiglip-448:20
+half_b_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,train_only,rad-dino,11,0,7,0,4,4,7,11,-0.5857442870238933,rad-dino:128,-0.009407610963383531,rad-dino:24
+half_b_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,train_only,vit-patch32-cls,11,1,7,0,3,3,7,11,-0.5643504684158245,vit-patch32-cls:full,-0.007905534326560937,vit-patch32-cls:20
+half_b_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,transductive,all_completed,33,1,24,0,8,11,24,33,-0.5865461377728547,rad-dino:128,-0.0036016619120228244,rad-dino:24
+half_b_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,transductive,two_enc_ms_rd,22,0,17,0,5,8,17,22,-0.5865461377728547,rad-dino:128,-0.0036016619120228244,rad-dino:24
+half_b_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,transductive,medsiglip-448,11,0,10,0,1,4,10,11,-0.5837659866146673,medsiglip-448:256,-0.009753886990151759,medsiglip-448:20
+half_b_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,transductive,rad-dino,11,0,7,0,4,4,7,11,-0.5865461377728547,rad-dino:128,-0.0036016619120228244,rad-dino:24
+half_b_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,transductive,vit-patch32-cls,11,1,7,0,3,3,7,11,-0.5650204658247293,vit-patch32-cls:full,-0.005538810563967754,vit-patch32-cls:20
+half_b_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,train_only,all_completed,33,4,15,0,14,11,16,33,-0.260720137137389,medsiglip-448:full,-0.004225335474262491,rad-dino:48
+half_b_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,train_only,two_enc_ms_rd,22,2,12,0,8,8,13,22,-0.260720137137389,medsiglip-448:full,-0.004225335474262491,rad-dino:48
+half_b_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,train_only,medsiglip-448,11,1,9,0,1,4,9,11,-0.260720137137389,medsiglip-448:full,-0.012069554069127983,medsiglip-448:20
+half_b_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,train_only,rad-dino,11,1,3,0,7,4,4,11,-0.2559451746034003,rad-dino:full,-0.004225335474262491,rad-dino:48
+half_b_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,train_only,vit-patch32-cls,11,2,3,0,6,3,3,11,-0.2313962132195362,vit-patch32-cls:full,-0.005650806083973355,vit-patch32-cls:20
+half_b_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,transductive,all_completed,33,3,15,0,15,11,16,33,-0.261334928995931,medsiglip-448:full,-0.005690611552523557,rad-dino:48
+half_b_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,transductive,two_enc_ms_rd,22,1,12,0,9,8,13,22,-0.261334928995931,medsiglip-448:full,-0.005690611552523557,rad-dino:48
+half_b_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,transductive,medsiglip-448,11,1,9,0,1,4,9,11,-0.261334928995931,medsiglip-448:full,-0.010599098869793735,medsiglip-448:20
+half_b_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,transductive,rad-dino,11,0,3,0,8,4,4,11,-0.2556557145670519,rad-dino:full,-0.005690611552523557,rad-dino:48
+half_b_stored_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,transductive,vit-patch32-cls,11,2,3,0,6,3,3,11,-0.22936573390485618,vit-patch32-cls:full,-0.006172329090842014,vit-patch32-cls:20
+half_b_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,train_only,all_completed,33,18,1,0,14,0,1,30,-0.037335380512075904,vit-patch32-cls:512,0.003820985905098014,vit-patch32-cls:128
+half_b_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,train_only,two_enc_ms_rd,22,14,1,0,7,0,1,21,-0.036409584599462634,rad-dino:512,0.0035316122675165015,medsiglip-448:full
+half_b_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,train_only,medsiglip-448,11,4,0,0,7,0,0,10,-0.035864907219135156,medsiglip-448:512,0.0035316122675165015,medsiglip-448:full
+half_b_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,train_only,rad-dino,11,10,1,0,0,0,1,11,-0.036409584599462634,rad-dino:512,-0.0013184937787723066,rad-dino:28
+half_b_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,train_only,vit-patch32-cls,11,4,0,0,7,0,0,9,-0.037335380512075904,vit-patch32-cls:512,0.003820985905098014,vit-patch32-cls:128
+half_b_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,transductive,all_completed,33,17,2,0,14,0,2,29,-0.028165861054094528,rad-dino:512,0.0024788461153215586,vit-patch32-cls:96
+half_b_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,transductive,two_enc_ms_rd,22,13,2,0,7,0,2,20,-0.028165861054094528,rad-dino:512,0.0014543900300148947,medsiglip-448:full
+half_b_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,transductive,medsiglip-448,11,4,1,0,6,0,1,10,-0.025769978811933658,medsiglip-448:512,0.0014543900300148947,medsiglip-448:full
+half_b_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,transductive,rad-dino,11,9,1,0,1,0,1,10,-0.028165861054094528,rad-dino:512,0.0009018234616138389,rad-dino:28
+half_b_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,transductive,vit-patch32-cls,11,4,0,0,7,0,0,9,-0.013511608696998424,vit-patch32-cls:32,0.0024788461153215586,vit-patch32-cls:96
+half_b_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,train_only,all_completed,33,32,0,0,1,0,0,26,-0.025505948572453647,vit-patch32-cls:512,0.004860999615530128,rad-dino:96
+half_b_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,train_only,two_enc_ms_rd,22,22,0,0,0,0,0,16,-0.009530468284998792,medsiglip-448:48,0.004860999615530128,rad-dino:96
+half_b_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,train_only,medsiglip-448,11,11,0,0,0,0,0,10,-0.009530468284998792,medsiglip-448:48,0.003795794982577711,medsiglip-448:512
+half_b_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,train_only,rad-dino,11,11,0,0,0,0,0,6,-0.008871671088405118,rad-dino:24,0.004860999615530128,rad-dino:96
+half_b_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,train_only,vit-patch32-cls,11,10,0,0,1,0,0,10,-0.025505948572453647,vit-patch32-cls:512,0.0018687814004732825,vit-patch32-cls:128
+half_b_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,transductive,all_completed,33,33,0,0,0,0,0,25,-0.009330418606639536,rad-dino:48,0.00484831140748174,rad-dino:512
+half_b_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,transductive,two_enc_ms_rd,22,22,0,0,0,0,0,15,-0.009330418606639536,rad-dino:48,0.00484831140748174,rad-dino:512
+half_b_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,transductive,medsiglip-448,11,11,0,0,0,0,0,9,-0.008604909467962465,medsiglip-448:48,0.003041591403053206,medsiglip-448:512
+half_b_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,transductive,rad-dino,11,11,0,0,0,0,0,6,-0.009330418606639536,rad-dino:48,0.00484831140748174,rad-dino:512
+half_b_signflip_rule,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,transductive,vit-patch32-cls,11,11,0,0,0,0,0,10,-0.008323469247301417,vit-patch32-cls:48,0.002401743025158042,vit-patch32-cls:128
+half_b_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,train_only,all_completed,33,0,21,0,12,16,22,33,-0.2712160825325167,rad-dino:96,-0.0008902531702381768,rad-dino:28
+half_b_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,train_only,two_enc_ms_rd,22,0,17,0,5,11,17,22,-0.2712160825325167,rad-dino:96,-0.0008902531702381768,rad-dino:28
+half_b_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,train_only,medsiglip-448,11,0,10,0,1,5,10,11,-0.26776391845319897,medsiglip-448:96,-0.007801035584534303,medsiglip-448:20
+half_b_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,train_only,rad-dino,11,0,7,0,4,6,7,11,-0.2712160825325167,rad-dino:96,-0.0008902531702381768,rad-dino:28
+half_b_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,train_only,vit-patch32-cls,11,0,4,0,7,5,5,11,-0.24062587875758157,vit-patch32-cls:full,-0.01164032734405743,vit-patch32-cls:20
+half_b_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,transductive,all_completed,33,0,24,0,9,16,25,32,-0.27039883515979435,rad-dino:96,0.0001215831477725773,rad-dino:28
+half_b_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,transductive,two_enc_ms_rd,22,0,16,0,6,11,17,21,-0.27039883515979435,rad-dino:96,0.0001215831477725773,rad-dino:28
+half_b_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,transductive,medsiglip-448,11,0,10,0,1,5,10,11,-0.26581611984556497,medsiglip-448:96,-0.009753886990151759,medsiglip-448:20
+half_b_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,transductive,rad-dino,11,0,6,0,5,6,7,10,-0.27039883515979435,rad-dino:96,0.0001215831477725773,rad-dino:28
+half_b_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,transductive,vit-patch32-cls,11,0,8,0,3,5,8,11,-0.2412958761664864,vit-patch32-cls:full,-0.00961886648506736,vit-patch32-cls:20
+half_b_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,train_only,all_completed,33,3,13,0,17,16,18,33,-0.260720137137389,medsiglip-448:full,-0.006328973558381801,rad-dino:20
+half_b_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,train_only,two_enc_ms_rd,22,2,10,0,10,11,13,22,-0.260720137137389,medsiglip-448:full,-0.006328973558381801,rad-dino:20
+half_b_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,train_only,medsiglip-448,11,1,6,0,4,5,6,11,-0.260720137137389,medsiglip-448:full,-0.012069554069127983,medsiglip-448:20
+half_b_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,train_only,rad-dino,11,1,4,0,6,6,7,11,-0.2559451746034003,rad-dino:full,-0.006328973558381801,rad-dino:20
+half_b_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,train_only,vit-patch32-cls,11,1,3,0,7,5,5,11,-0.23139630967285355,vit-patch32-cls:full,-0.008137508438944698,vit-patch32-cls:20
+half_b_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,transductive,all_completed,33,3,14,0,16,16,19,33,-0.261334928995931,medsiglip-448:full,-0.006401461226785841,rad-dino:20
+half_b_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,transductive,two_enc_ms_rd,22,2,11,0,9,11,14,22,-0.261334928995931,medsiglip-448:full,-0.006401461226785841,rad-dino:20
+half_b_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,transductive,medsiglip-448,11,1,7,0,3,5,7,11,-0.261334928995931,medsiglip-448:full,-0.010599098869793735,medsiglip-448:20
+half_b_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,transductive,rad-dino,11,1,4,0,6,6,7,11,-0.2556557145670519,rad-dino:full,-0.006401461226785841,rad-dino:20
+half_b_signflip_rule,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,transductive,vit-patch32-cls,11,1,3,0,7,5,5,11,-0.22938876306898962,vit-patch32-cls:full,-0.008675732754194358,vit-patch32-cls:20
+half_b_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,train_only,all_completed,33,18,1,0,14,0,1,29,-0.04052607304398887,rad-dino:512,0.007648834705804217,vit-patch32-cls:96
+half_b_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,train_only,two_enc_ms_rd,22,12,1,0,9,0,1,20,-0.04052607304398887,rad-dino:512,0.005219255531827572,rad-dino:28
+half_b_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,train_only,medsiglip-448,11,4,0,0,7,0,0,10,-0.035864907219135156,medsiglip-448:512,0.0035316122675165015,medsiglip-448:full
+half_b_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,train_only,rad-dino,11,8,1,0,2,0,1,10,-0.04052607304398887,rad-dino:512,0.005219255531827572,rad-dino:28
+half_b_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,train_only,vit-patch32-cls,11,6,0,0,5,0,0,9,-0.028722230066232465,vit-patch32-cls:512,0.007648834705804217,vit-patch32-cls:96
+half_b_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,transductive,all_completed,33,15,2,0,16,0,2,28,-0.028165861054094528,rad-dino:512,0.0066175364862602025,rad-dino:28
+half_b_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,transductive,two_enc_ms_rd,22,6,2,0,14,0,2,19,-0.028165861054094528,rad-dino:512,0.0066175364862602025,rad-dino:28
+half_b_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,transductive,medsiglip-448,11,4,1,0,6,0,1,10,-0.025769978811933658,medsiglip-448:512,0.0014543900300148947,medsiglip-448:full
+half_b_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,transductive,rad-dino,11,2,1,0,8,0,1,9,-0.028165861054094528,rad-dino:512,0.0066175364862602025,rad-dino:28
+half_b_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,f1,transductive,vit-patch32-cls,11,9,0,0,2,0,0,9,-0.010971451488590602,vit-patch32-cls:32,0.005629081251364822,vit-patch32-cls:96
+half_b_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,train_only,all_completed,33,33,0,0,0,0,0,26,-0.009530468284998792,medsiglip-448:48,0.006723275951923445,rad-dino:512
+half_b_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,train_only,two_enc_ms_rd,22,22,0,0,0,0,0,16,-0.009530468284998792,medsiglip-448:48,0.006723275951923445,rad-dino:512
+half_b_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,train_only,medsiglip-448,11,11,0,0,0,0,0,10,-0.009530468284998792,medsiglip-448:48,0.003795794982577711,medsiglip-448:512
+half_b_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,train_only,rad-dino,11,11,0,0,0,0,0,6,-0.009152288907609737,rad-dino:32,0.006723275951923445,rad-dino:512
+half_b_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,train_only,vit-patch32-cls,11,11,0,0,0,0,0,10,-0.009125362235090147,vit-patch32-cls:48,0.0027911906909432707,vit-patch32-cls:512
+half_b_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,transductive,all_completed,33,33,0,0,0,0,0,25,-0.009074977066576093,rad-dino:32,0.00484831140748174,rad-dino:512
+half_b_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,transductive,two_enc_ms_rd,22,22,0,0,0,0,0,15,-0.009074977066576093,rad-dino:32,0.00484831140748174,rad-dino:512
+half_b_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,transductive,medsiglip-448,11,11,0,0,0,0,0,9,-0.008604909467962465,medsiglip-448:48,0.003041591403053206,medsiglip-448:512
+half_b_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,transductive,rad-dino,11,11,0,0,0,0,0,6,-0.009074977066576093,rad-dino:32,0.00484831140748174,rad-dino:512
+half_b_signflip_rule,S1_QC1_rule_minus_RBFcv,secondary,auc,transductive,vit-patch32-cls,11,11,0,0,0,0,0,10,-0.008685759161771993,vit-patch32-cls:48,0.0007555720032055661,vit-patch32-cls:512
+half_b_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,train_only,all_completed,33,32,0,0,1,0,0,18,-0.008803702702962435,rad-dino:20,0.014072575599718492,vit-patch32-cls:256
+half_b_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,train_only,two_enc_ms_rd,22,22,0,0,0,0,0,12,-0.008803702702962435,rad-dino:20,0.011872999738827321,rad-dino:512
+half_b_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,train_only,medsiglip-448,11,11,0,0,0,0,0,5,-0.008352170154900985,medsiglip-448:32,0.011334086717259304,medsiglip-448:512
+half_b_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,train_only,rad-dino,11,11,0,0,0,0,0,7,-0.008803702702962435,rad-dino:20,0.011872999738827321,rad-dino:512
+half_b_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,train_only,vit-patch32-cls,11,10,0,0,1,0,0,6,-0.004076578098534271,vit-patch32-cls:full,0.014072575599718492,vit-patch32-cls:256
+half_b_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,transductive,all_completed,33,33,0,0,0,0,0,18,-0.008642982971370826,rad-dino:20,0.01735484725687121,vit-patch32-cls:512
+half_b_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,transductive,two_enc_ms_rd,22,22,0,0,0,0,0,14,-0.008642982971370826,rad-dino:20,0.015195549685022038,medsiglip-448:512
+half_b_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,transductive,medsiglip-448,11,11,0,0,0,0,0,7,-0.005187708258533073,medsiglip-448:32,0.015195549685022038,medsiglip-448:512
+half_b_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,transductive,rad-dino,11,11,0,0,0,0,0,7,-0.008642982971370826,rad-dino:20,0.011840415181843478,rad-dino:512
+half_b_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,transductive,vit-patch32-cls,11,11,0,0,0,0,0,4,-0.006785177987079893,vit-patch32-cls:20,0.01735484725687121,vit-patch32-cls:512
+half_b_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,train_only,all_completed,33,33,0,0,0,0,0,21,-0.006395495646862099,rad-dino:28,0.005021258743430648,medsiglip-448:512
+half_b_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,train_only,two_enc_ms_rd,22,22,0,0,0,0,0,15,-0.006395495646862099,rad-dino:28,0.005021258743430648,medsiglip-448:512
+half_b_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,train_only,medsiglip-448,11,11,0,0,0,0,0,9,-0.003365971576978118,medsiglip-448:24,0.005021258743430648,medsiglip-448:512
+half_b_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,train_only,rad-dino,11,11,0,0,0,0,0,6,-0.006395495646862099,rad-dino:28,0.0049147535418099615,rad-dino:512
+half_b_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,train_only,vit-patch32-cls,11,11,0,0,0,0,0,6,-0.0028377431366553513,vit-patch32-cls:20,0.002802101127053961,vit-patch32-cls:512
+half_b_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,transductive,all_completed,33,33,0,0,0,0,0,21,-0.006387128207908235,rad-dino:28,0.005390408167071025,medsiglip-448:512
+half_b_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,transductive,two_enc_ms_rd,22,22,0,0,0,0,0,15,-0.006387128207908235,rad-dino:28,0.005390408167071025,medsiglip-448:512
+half_b_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,transductive,medsiglip-448,11,11,0,0,0,0,0,9,-0.0031963754395333893,medsiglip-448:32,0.005390408167071025,medsiglip-448:512
+half_b_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,transductive,rad-dino,11,11,0,0,0,0,0,6,-0.006387128207908235,rad-dino:28,0.004715983204516753,rad-dino:512
+half_b_signflip_rule,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,transductive,vit-patch32-cls,11,11,0,0,0,0,0,6,-0.002804527914133449,vit-patch32-cls:20,0.002508259092028823,vit-patch32-cls:512
+half_b_signflip_rule,S3_Qsel_minus_RBFwide,secondary,f1,train_only,all_completed,33,24,2,0,7,0,2,20,-0.053842708434320055,medsiglip-448:512,0.006095336792700874,medsiglip-448:32
+half_b_signflip_rule,S3_Qsel_minus_RBFwide,secondary,f1,train_only,two_enc_ms_rd,22,16,2,0,4,0,2,15,-0.053842708434320055,medsiglip-448:512,0.006095336792700874,medsiglip-448:32
+half_b_signflip_rule,S3_Qsel_minus_RBFwide,secondary,f1,train_only,medsiglip-448,11,8,1,0,2,0,1,7,-0.053842708434320055,medsiglip-448:512,0.006095336792700874,medsiglip-448:32
+half_b_signflip_rule,S3_Qsel_minus_RBFwide,secondary,f1,train_only,rad-dino,11,8,1,0,2,0,1,8,-0.04925829676682048,rad-dino:512,0.0036653527283559357,rad-dino:96
+half_b_signflip_rule,S3_Qsel_minus_RBFwide,secondary,f1,train_only,vit-patch32-cls,11,8,0,0,3,0,0,5,-0.045183740956222004,vit-patch32-cls:512,0.004881669986360724,vit-patch32-cls:128
+half_b_signflip_rule,S3_Qsel_minus_RBFwide,secondary,f1,transductive,all_completed,33,22,1,0,10,0,1,20,-0.038252521823420066,medsiglip-448:512,0.008554629670934257,vit-patch32-cls:128
+half_b_signflip_rule,S3_Qsel_minus_RBFwide,secondary,f1,transductive,two_enc_ms_rd,22,15,1,0,6,0,1,12,-0.038252521823420066,medsiglip-448:512,0.0077711062351833015,medsiglip-448:24
+half_b_signflip_rule,S3_Qsel_minus_RBFwide,secondary,f1,transductive,medsiglip-448,11,7,0,0,4,0,0,5,-0.038252521823420066,medsiglip-448:512,0.0077711062351833015,medsiglip-448:24
+half_b_signflip_rule,S3_Qsel_minus_RBFwide,secondary,f1,transductive,rad-dino,11,8,1,0,2,0,1,7,-0.029277534459813775,rad-dino:512,0.0027302642077971567,rad-dino:96
+half_b_signflip_rule,S3_Qsel_minus_RBFwide,secondary,f1,transductive,vit-patch32-cls,11,7,0,0,4,0,0,8,-0.026096546056807043,vit-patch32-cls:512,0.008554629670934257,vit-patch32-cls:128
+half_b_signflip_rule,S3_Qsel_minus_RBFwide,secondary,auc,train_only,all_completed,33,32,0,0,1,0,0,16,-0.022339584259568265,vit-patch32-cls:512,0.007230229305441458,medsiglip-448:24
+half_b_signflip_rule,S3_Qsel_minus_RBFwide,secondary,auc,train_only,two_enc_ms_rd,22,22,0,0,0,0,0,10,-0.007527958126308699,medsiglip-448:512,0.007230229305441458,medsiglip-448:24
+half_b_signflip_rule,S3_Qsel_minus_RBFwide,secondary,auc,train_only,medsiglip-448,11,11,0,0,0,0,0,7,-0.007527958126308699,medsiglip-448:512,0.007230229305441458,medsiglip-448:24
+half_b_signflip_rule,S3_Qsel_minus_RBFwide,secondary,auc,train_only,rad-dino,11,11,0,0,0,0,0,3,-0.0034714099630760074,rad-dino:32,0.00614471354297736,rad-dino:256
+half_b_signflip_rule,S3_Qsel_minus_RBFwide,secondary,auc,train_only,vit-patch32-cls,11,10,0,0,1,0,0,6,-0.022339584259568265,vit-patch32-cls:512,0.003664662968101837,vit-patch32-cls:24
+half_b_signflip_rule,S3_Qsel_minus_RBFwide,secondary,auc,transductive,all_completed,33,33,0,0,0,0,0,15,-0.012007756551754012,vit-patch32-cls:512,0.010470367172501827,rad-dino:512
+half_b_signflip_rule,S3_Qsel_minus_RBFwide,secondary,auc,transductive,two_enc_ms_rd,22,22,0,0,0,0,0,9,-0.007705436092173174,medsiglip-448:full,0.010470367172501827,rad-dino:512
+half_b_signflip_rule,S3_Qsel_minus_RBFwide,secondary,auc,transductive,medsiglip-448,11,11,0,0,0,0,0,6,-0.007705436092173174,medsiglip-448:full,0.009407817762809943,medsiglip-448:24
+half_b_signflip_rule,S3_Qsel_minus_RBFwide,secondary,auc,transductive,rad-dino,11,11,0,0,0,0,0,3,-0.0024277574230696284,rad-dino:28,0.010470367172501827,rad-dino:512
+half_b_signflip_rule,S3_Qsel_minus_RBFwide,secondary,auc,transductive,vit-patch32-cls,11,11,0,0,0,0,0,6,-0.012007756551754012,vit-patch32-cls:512,0.00410042571634095,vit-patch32-cls:128
+half_b_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,train_only,all_completed,33,10,1,0,22,0,1,31,-0.053377945300003865,medsiglip-448:512,0.0027785253838932514,medsiglip-448:128
+half_b_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,train_only,two_enc_ms_rd,22,6,1,0,15,0,1,20,-0.053377945300003865,medsiglip-448:512,0.0027785253838932514,medsiglip-448:128
+half_b_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,train_only,medsiglip-448,11,4,0,0,7,0,0,10,-0.053377945300003865,medsiglip-448:512,0.0027785253838932514,medsiglip-448:128
+half_b_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,train_only,rad-dino,11,2,1,0,8,0,1,10,-0.04507690283087994,rad-dino:512,0.0005519915658238493,rad-dino:20
+half_b_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,train_only,vit-patch32-cls,11,4,0,0,7,0,0,11,-0.04629721764117334,vit-patch32-cls:512,-0.0005411712094796196,vit-patch32-cls:128
+half_b_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,transductive,all_completed,33,5,2,0,26,0,2,31,-0.03946962427717136,medsiglip-448:512,0.0011133767871256046,medsiglip-448:128
+half_b_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,transductive,two_enc_ms_rd,22,4,2,0,16,0,2,20,-0.03946962427717136,medsiglip-448:512,0.0011133767871256046,medsiglip-448:128
+half_b_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,transductive,medsiglip-448,11,2,1,0,8,0,1,10,-0.03946962427717136,medsiglip-448:512,0.0011133767871256046,medsiglip-448:128
+half_b_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,transductive,rad-dino,11,2,1,0,8,0,1,10,-0.037833349949145216,rad-dino:512,0.00014804296828289468,rad-dino:20
+half_b_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,f1,transductive,vit-patch32-cls,11,1,0,0,10,0,0,11,-0.026587061319902756,vit-patch32-cls:512,-0.0027158600115294953,vit-patch32-cls:20
+half_b_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,train_only,all_completed,33,31,0,0,2,0,0,26,-0.02278036761166904,vit-patch32-cls:512,0.01612855487041682,rad-dino:512
+half_b_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,train_only,two_enc_ms_rd,22,21,0,0,1,0,0,16,-0.009536627636324062,medsiglip-448:20,0.01612855487041682,rad-dino:512
+half_b_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,train_only,medsiglip-448,11,11,0,0,0,0,0,10,-0.009536627636324062,medsiglip-448:20,0.001445497088010857,medsiglip-448:128
+half_b_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,train_only,rad-dino,11,10,0,0,1,0,0,6,-0.007812324133264344,rad-dino:28,0.01612855487041682,rad-dino:512
+half_b_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,train_only,vit-patch32-cls,11,10,0,0,1,0,0,10,-0.02278036761166904,vit-patch32-cls:512,0.0012538550566705891,vit-patch32-cls:128
+half_b_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,transductive,all_completed,33,31,0,1,1,0,0,26,-0.010528678426463236,medsiglip-448:20,0.01984151792373703,rad-dino:512
+half_b_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,transductive,two_enc_ms_rd,22,21,0,1,0,0,0,16,-0.010528678426463236,medsiglip-448:20,0.01984151792373703,rad-dino:512
+half_b_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,transductive,medsiglip-448,11,11,0,0,0,0,0,10,-0.010528678426463236,medsiglip-448:20,0.0017732991186620738,medsiglip-448:128
+half_b_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,transductive,rad-dino,11,10,0,1,0,0,0,6,-0.008849430049874398,rad-dino:48,0.01984151792373703,rad-dino:512
+half_b_signflip_rule,S4_Qcv_rule_minus_LINcv,secondary,auc,transductive,vit-patch32-cls,11,10,0,0,1,0,0,10,-0.010421326902269304,vit-patch32-cls:48,0.0014659229741550922,vit-patch32-cls:128
+half_b_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,train_only,all_completed,33,1,24,0,8,11,24,33,-0.5878288168100929,medsiglip-448:128,-0.007801035584534303,medsiglip-448:20
+half_b_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,train_only,two_enc_ms_rd,22,0,17,0,5,8,17,22,-0.5878288168100929,medsiglip-448:128,-0.007801035584534303,medsiglip-448:20
+half_b_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,train_only,medsiglip-448,11,0,10,0,1,4,10,11,-0.5878288168100929,medsiglip-448:128,-0.007801035584534303,medsiglip-448:20
+half_b_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,train_only,rad-dino,11,0,7,0,4,4,7,11,-0.5857442870238933,rad-dino:128,-0.009407610963383531,rad-dino:24
+half_b_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,train_only,vit-patch32-cls,11,1,7,0,3,3,7,11,-0.5643504684158245,vit-patch32-cls:full,-0.007905534326560937,vit-patch32-cls:20
+half_b_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,transductive,all_completed,33,1,24,0,8,11,24,33,-0.5865461377728547,rad-dino:128,-0.0036016619120228244,rad-dino:24
+half_b_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,transductive,two_enc_ms_rd,22,0,17,0,5,8,17,22,-0.5865461377728547,rad-dino:128,-0.0036016619120228244,rad-dino:24
+half_b_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,transductive,medsiglip-448,11,0,10,0,1,4,10,11,-0.5837659866146673,medsiglip-448:256,-0.009753886990151759,medsiglip-448:20
+half_b_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,transductive,rad-dino,11,0,7,0,4,4,7,11,-0.5865461377728547,rad-dino:128,-0.0036016619120228244,rad-dino:24
+half_b_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,transductive,vit-patch32-cls,11,1,7,0,3,3,7,11,-0.5650204658247293,vit-patch32-cls:full,-0.005538810563967754,vit-patch32-cls:20
+half_b_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,train_only,all_completed,33,3,12,0,18,11,13,33,-0.260720137137389,medsiglip-448:full,-0.004225335474262491,rad-dino:48
+half_b_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,train_only,two_enc_ms_rd,22,2,9,0,11,8,10,22,-0.260720137137389,medsiglip-448:full,-0.004225335474262491,rad-dino:48
+half_b_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,train_only,medsiglip-448,11,1,6,0,4,4,6,11,-0.260720137137389,medsiglip-448:full,-0.012069554069127983,medsiglip-448:20
+half_b_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,train_only,rad-dino,11,1,3,0,7,4,4,11,-0.2559451746034003,rad-dino:full,-0.004225335474262491,rad-dino:48
+half_b_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,train_only,vit-patch32-cls,11,1,3,0,7,3,3,11,-0.2313962132195362,vit-patch32-cls:full,-0.005650806083973355,vit-patch32-cls:20
+half_b_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,transductive,all_completed,33,3,12,0,18,11,13,33,-0.261334928995931,medsiglip-448:full,-0.005690611552523557,rad-dino:48
+half_b_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,transductive,two_enc_ms_rd,22,2,9,0,11,8,10,22,-0.261334928995931,medsiglip-448:full,-0.005690611552523557,rad-dino:48
+half_b_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,transductive,medsiglip-448,11,1,6,0,4,4,6,11,-0.261334928995931,medsiglip-448:full,-0.010599098869793735,medsiglip-448:20
+half_b_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,transductive,rad-dino,11,1,3,0,7,4,4,11,-0.2556557145670519,rad-dino:full,-0.005690611552523557,rad-dino:48
+half_b_signflip_rule,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,transductive,vit-patch32-cls,11,1,3,0,7,3,3,11,-0.22936573390485618,vit-patch32-cls:full,-0.006172329090842014,vit-patch32-cls:20
+stored_s0_9,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,train_only,all_completed,33,12,4,0,17,0,4,31,-0.1249880413430056,rad-dino:512,0.0028634615785832,rad-dino:20
+stored_s0_9,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,train_only,two_enc_ms_rd,22,9,4,0,9,0,4,20,-0.1249880413430056,rad-dino:512,0.0028634615785832,rad-dino:20
+stored_s0_9,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,train_only,medsiglip-448,11,1,4,0,6,0,4,11,-0.035005536864646,medsiglip-448:32,-0.0061403063739701,medsiglip-448:full
+stored_s0_9,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,train_only,rad-dino,11,8,0,0,3,0,0,9,-0.1249880413430056,rad-dino:512,0.0028634615785832,rad-dino:20
+stored_s0_9,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,train_only,vit-patch32-cls,11,3,0,0,8,0,0,11,-0.0850439067678816,vit-patch32-cls:512,-0.0058915999931264,vit-patch32-cls:full
+stored_s0_9,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,transductive,all_completed,33,11,3,0,19,0,3,30,-0.0406897536717262,medsiglip-448:512,0.0019160970664609,rad-dino:20
+stored_s0_9,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,transductive,two_enc_ms_rd,22,8,3,0,11,0,3,19,-0.0406897536717262,medsiglip-448:512,0.0019160970664609,rad-dino:20
+stored_s0_9,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,transductive,medsiglip-448,11,1,3,0,7,0,3,11,-0.0406897536717262,medsiglip-448:512,-0.0051507898574965,medsiglip-448:full
+stored_s0_9,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,transductive,rad-dino,11,7,0,0,4,0,0,8,-0.0261225154912387,rad-dino:512,0.0019160970664609,rad-dino:20
+stored_s0_9,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),f1,transductive,vit-patch32-cls,11,3,0,0,8,0,0,11,-0.0260412390902278,vit-patch32-cls:32,-0.0004782447026029,vit-patch32-cls:256
+stored_s0_9,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,train_only,all_completed,33,30,0,0,3,0,0,24,-0.0361625339389665,vit-patch32-cls:512,0.0069123397451601,rad-dino:48
+stored_s0_9,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,train_only,two_enc_ms_rd,22,20,0,0,2,0,0,14,-0.0159019856106706,medsiglip-448:20,0.0069123397451601,rad-dino:48
+stored_s0_9,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,train_only,medsiglip-448,11,9,0,0,2,0,0,11,-0.0159019856106706,medsiglip-448:20,-0.0012658428965449,medsiglip-448:96
+stored_s0_9,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,train_only,rad-dino,11,11,0,0,0,0,0,3,-0.0021475809812411,rad-dino:24,0.0069123397451601,rad-dino:48
+stored_s0_9,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,train_only,vit-patch32-cls,11,10,0,0,1,0,0,10,-0.0361625339389665,vit-patch32-cls:512,0.0008367110159671,vit-patch32-cls:96
+stored_s0_9,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,transductive,all_completed,33,33,0,0,0,0,0,25,-0.0158075641341683,medsiglip-448:20,0.006821814231296,rad-dino:48
+stored_s0_9,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,transductive,two_enc_ms_rd,22,22,0,0,0,0,0,15,-0.0158075641341683,medsiglip-448:20,0.006821814231296,rad-dino:48
+stored_s0_9,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,transductive,medsiglip-448,11,11,0,0,0,0,0,11,-0.0158075641341683,medsiglip-448:20,-0.0002022728966183,medsiglip-448:128
+stored_s0_9,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,transductive,rad-dino,11,11,0,0,0,0,0,4,-0.002109717942605,rad-dino:24,0.006821814231296,rad-dino:48
+stored_s0_9,C2_primary_Qcv_rule_minus_RBFcv,PRIMARY (C2),auc,transductive,vit-patch32-cls,11,11,0,0,0,0,0,10,-0.0138815783957617,vit-patch32-cls:24,0.0001081804262412,vit-patch32-cls:256
+stored_s0_9,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,train_only,all_completed,33,1,21,0,11,16,24,32,-0.3607000191769212,rad-dino:64,0.0005534436576885,rad-dino:20
+stored_s0_9,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,train_only,two_enc_ms_rd,22,1,14,0,7,11,16,21,-0.3607000191769212,rad-dino:64,0.0005534436576885,rad-dino:20
+stored_s0_9,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,train_only,medsiglip-448,11,0,10,0,1,5,10,11,-0.3457380426036202,medsiglip-448:64,-0.0228452318390906,medsiglip-448:20
+stored_s0_9,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,train_only,rad-dino,11,1,4,0,6,6,6,10,-0.3607000191769212,rad-dino:64,0.0005534436576885,rad-dino:20
+stored_s0_9,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,train_only,vit-patch32-cls,11,0,7,0,4,5,8,11,-0.3357484966170517,vit-patch32-cls:96,-0.0269407340855088,vit-patch32-cls:20
+stored_s0_9,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,transductive,all_completed,33,1,21,0,11,16,25,32,-0.3541517770878787,rad-dino:64,0.0002361590229047,rad-dino:20
+stored_s0_9,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,transductive,two_enc_ms_rd,22,1,17,0,4,11,17,21,-0.3541517770878787,rad-dino:64,0.0002361590229047,rad-dino:20
+stored_s0_9,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,transductive,medsiglip-448,11,0,11,0,0,5,11,11,-0.3469055881252801,medsiglip-448:64,-0.0270802974469082,medsiglip-448:24
+stored_s0_9,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,transductive,rad-dino,11,1,6,0,4,6,6,10,-0.3541517770878787,rad-dino:64,0.0002361590229047,rad-dino:20
+stored_s0_9,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",f1,transductive,vit-patch32-cls,11,0,4,0,7,5,8,11,-0.3283795431106496,vit-patch32-cls:96,-0.0222671997567657,vit-patch32-cls:20
+stored_s0_9,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,train_only,all_completed,33,5,27,0,1,16,27,33,-0.2501610639195065,rad-dino:full,-0.0017574113744892,rad-dino:28
+stored_s0_9,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,train_only,two_enc_ms_rd,22,5,17,0,0,11,17,22,-0.2501610639195065,rad-dino:full,-0.0017574113744892,rad-dino:28
+stored_s0_9,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,train_only,medsiglip-448,11,0,11,0,0,5,11,11,-0.248391625323457,medsiglip-448:full,-0.014463565293986,medsiglip-448:24
+stored_s0_9,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,train_only,rad-dino,11,5,6,0,0,6,6,11,-0.2501610639195065,rad-dino:full,-0.0017574113744892,rad-dino:28
+stored_s0_9,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,train_only,vit-patch32-cls,11,0,10,0,1,5,10,11,-0.2094311724617445,vit-patch32-cls:full,-0.0127752528287883,vit-patch32-cls:20
+stored_s0_9,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,transductive,all_completed,33,5,27,0,1,16,27,33,-0.2501981536236383,rad-dino:full,-0.0028824714310513,rad-dino:20
+stored_s0_9,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,transductive,two_enc_ms_rd,22,5,17,0,0,11,17,22,-0.2501981536236383,rad-dino:full,-0.0028824714310513,rad-dino:20
+stored_s0_9,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,transductive,medsiglip-448,11,0,11,0,0,5,11,11,-0.2485521017976284,medsiglip-448:full,-0.0154914285219994,medsiglip-448:24
+stored_s0_9,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,transductive,rad-dino,11,5,6,0,0,6,6,11,-0.2501981536236383,rad-dino:full,-0.0028824714310513,rad-dino:20
+stored_s0_9,C3_Qcv_beta1_minus_RBFcv,"C3, without the rule",auc,transductive,vit-patch32-cls,11,0,10,0,1,5,10,11,-0.2085094335036378,vit-patch32-cls:full,-0.0105836641066972,vit-patch32-cls:20
+stored_s0_9,S1_QC1_rule_minus_RBFcv,secondary,f1,train_only,all_completed,33,11,5,0,17,0,5,30,-0.0389179540532462,rad-dino:512,0.001742809449716,rad-dino:48
+stored_s0_9,S1_QC1_rule_minus_RBFcv,secondary,f1,train_only,two_enc_ms_rd,22,9,4,0,9,0,4,19,-0.0389179540532462,rad-dino:512,0.001742809449716,rad-dino:48
+stored_s0_9,S1_QC1_rule_minus_RBFcv,secondary,f1,train_only,medsiglip-448,11,1,3,0,7,0,3,11,-0.03336400222063,medsiglip-448:32,-0.0061403063739701,medsiglip-448:full
+stored_s0_9,S1_QC1_rule_minus_RBFcv,secondary,f1,train_only,rad-dino,11,8,1,0,2,0,1,8,-0.0389179540532462,rad-dino:512,0.001742809449716,rad-dino:48
+stored_s0_9,S1_QC1_rule_minus_RBFcv,secondary,f1,train_only,vit-patch32-cls,11,2,1,0,8,0,1,11,-0.0319745381774798,vit-patch32-cls:32,-0.0041144280669571,vit-patch32-cls:128
+stored_s0_9,S1_QC1_rule_minus_RBFcv,secondary,f1,transductive,all_completed,33,12,4,0,17,0,4,31,-0.0380647777983426,medsiglip-448:512,0.0004602482984998,rad-dino:64
+stored_s0_9,S1_QC1_rule_minus_RBFcv,secondary,f1,transductive,two_enc_ms_rd,22,9,3,0,10,0,3,20,-0.0380647777983426,medsiglip-448:512,0.0004602482984998,rad-dino:64
+stored_s0_9,S1_QC1_rule_minus_RBFcv,secondary,f1,transductive,medsiglip-448,11,1,3,0,7,0,3,11,-0.0380647777983426,medsiglip-448:512,-0.0051507898574965,medsiglip-448:full
+stored_s0_9,S1_QC1_rule_minus_RBFcv,secondary,f1,transductive,rad-dino,11,8,0,0,3,0,0,9,-0.0261225154912387,rad-dino:512,0.0004602482984998,rad-dino:64
+stored_s0_9,S1_QC1_rule_minus_RBFcv,secondary,f1,transductive,vit-patch32-cls,11,3,1,0,7,0,1,11,-0.0279221822102478,vit-patch32-cls:32,-0.0010376852620435,vit-patch32-cls:256
+stored_s0_9,S1_QC1_rule_minus_RBFcv,secondary,auc,train_only,all_completed,33,30,0,0,3,0,0,18,-0.0184289855021283,medsiglip-448:20,0.0069123397451601,rad-dino:48
+stored_s0_9,S1_QC1_rule_minus_RBFcv,secondary,auc,train_only,two_enc_ms_rd,22,21,0,0,1,0,0,12,-0.0184289855021283,medsiglip-448:20,0.0069123397451601,rad-dino:48
+stored_s0_9,S1_QC1_rule_minus_RBFcv,secondary,auc,train_only,medsiglip-448,11,10,0,0,1,0,0,10,-0.0184289855021283,medsiglip-448:20,0.0021052629436594,medsiglip-448:512
+stored_s0_9,S1_QC1_rule_minus_RBFcv,secondary,auc,train_only,rad-dino,11,11,0,0,0,0,0,2,-0.0032288492668787,rad-dino:24,0.0069123397451601,rad-dino:48
+stored_s0_9,S1_QC1_rule_minus_RBFcv,secondary,auc,train_only,vit-patch32-cls,11,9,0,0,2,0,0,6,-0.0178031649779768,vit-patch32-cls:24,0.0030911191742048,vit-patch32-cls:512
+stored_s0_9,S1_QC1_rule_minus_RBFcv,secondary,auc,transductive,all_completed,33,30,0,0,3,0,0,21,-0.0184915035834619,medsiglip-448:20,0.006821814231296,rad-dino:48
+stored_s0_9,S1_QC1_rule_minus_RBFcv,secondary,auc,transductive,two_enc_ms_rd,22,21,0,0,1,0,0,14,-0.0184915035834619,medsiglip-448:20,0.006821814231296,rad-dino:48
+stored_s0_9,S1_QC1_rule_minus_RBFcv,secondary,auc,transductive,medsiglip-448,11,10,0,0,1,0,0,10,-0.0184915035834619,medsiglip-448:20,0.0027637546392006,medsiglip-448:512
+stored_s0_9,S1_QC1_rule_minus_RBFcv,secondary,auc,transductive,rad-dino,11,11,0,0,0,0,0,4,-0.0033482621150934,rad-dino:24,0.006821814231296,rad-dino:48
+stored_s0_9,S1_QC1_rule_minus_RBFcv,secondary,auc,transductive,vit-patch32-cls,11,9,0,0,2,0,0,7,-0.0172734308753599,vit-patch32-cls:24,0.0016792245648026,vit-patch32-cls:512
+stored_s0_9,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,train_only,all_completed,33,33,0,0,0,0,0,20,-0.010189686832502,vit-patch32-cls:48,0.0148360667573972,vit-patch32-cls:512
+stored_s0_9,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,train_only,two_enc_ms_rd,22,22,0,0,0,0,0,14,-0.0099805961412182,rad-dino:28,0.0126647212478865,medsiglip-448:512
+stored_s0_9,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,train_only,medsiglip-448,11,11,0,0,0,0,0,6,-0.0063742405971709,medsiglip-448:full,0.0126647212478865,medsiglip-448:512
+stored_s0_9,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,train_only,rad-dino,11,11,0,0,0,0,0,8,-0.0099805961412182,rad-dino:28,0.0098653942629451,rad-dino:512
+stored_s0_9,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,train_only,vit-patch32-cls,11,11,0,0,0,0,0,6,-0.010189686832502,vit-patch32-cls:48,0.0148360667573972,vit-patch32-cls:512
+stored_s0_9,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,transductive,all_completed,33,31,0,0,2,0,0,21,-0.0113304687102697,vit-patch32-cls:48,0.018316780133231,medsiglip-448:512
+stored_s0_9,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,transductive,two_enc_ms_rd,22,21,0,0,1,0,0,14,-0.009987495303902,rad-dino:28,0.018316780133231,medsiglip-448:512
+stored_s0_9,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,transductive,medsiglip-448,11,10,0,0,1,0,0,7,-0.0067457043563914,medsiglip-448:64,0.018316780133231,medsiglip-448:512
+stored_s0_9,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,transductive,rad-dino,11,11,0,0,0,0,0,7,-0.009987495303902,rad-dino:28,0.0144073274818128,rad-dino:512
+stored_s0_9,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),f1,transductive,vit-patch32-cls,11,10,0,0,1,0,0,7,-0.0113304687102697,vit-patch32-cls:48,0.0179673605306295,vit-patch32-cls:512
+stored_s0_9,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,train_only,all_completed,33,33,0,0,0,0,0,20,-0.0058489505476554,vit-patch32-cls:20,0.0039918064778294,medsiglip-448:512
+stored_s0_9,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,train_only,two_enc_ms_rd,22,22,0,0,0,0,0,12,-0.0046088595187865,rad-dino:24,0.0039918064778294,medsiglip-448:512
+stored_s0_9,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,train_only,medsiglip-448,11,11,0,0,0,0,0,7,-0.0043704627172798,medsiglip-448:20,0.0039918064778294,medsiglip-448:512
+stored_s0_9,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,train_only,rad-dino,11,11,0,0,0,0,0,5,-0.0046088595187865,rad-dino:24,0.0026670048642024,rad-dino:512
+stored_s0_9,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,train_only,vit-patch32-cls,11,11,0,0,0,0,0,8,-0.0058489505476554,vit-patch32-cls:20,0.0020091524155401,vit-patch32-cls:512
+stored_s0_9,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,transductive,all_completed,33,33,0,0,0,0,0,20,-0.0057727645478655,vit-patch32-cls:20,0.0041278330557032,medsiglip-448:512
+stored_s0_9,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,transductive,two_enc_ms_rd,22,22,0,0,0,0,0,13,-0.00454576561698,rad-dino:24,0.0041278330557032,medsiglip-448:512
+stored_s0_9,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,transductive,medsiglip-448,11,11,0,0,0,0,0,7,-0.0044750047316323,medsiglip-448:20,0.0041278330557032,medsiglip-448:512
+stored_s0_9,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,transductive,rad-dino,11,11,0,0,0,0,0,6,-0.00454576561698,rad-dino:24,0.0025023546040515,rad-dino:512
+stored_s0_9,S2_QC1_rule_minus_RBFC1,secondary (v1 and v2 contrast),auc,transductive,vit-patch32-cls,11,11,0,0,0,0,0,7,-0.0057727645478655,vit-patch32-cls:20,0.0013801578119828,vit-patch32-cls:512
+stored_s0_9,S3_Qsel_minus_RBFwide,secondary,f1,train_only,all_completed,33,22,1,0,10,0,1,25,-0.1059269659212834,vit-patch32-cls:512,0.0071177504343683,rad-dino:20
+stored_s0_9,S3_Qsel_minus_RBFwide,secondary,f1,train_only,two_enc_ms_rd,22,16,1,0,5,0,1,16,-0.0916136772533842,rad-dino:512,0.0071177504343683,rad-dino:20
+stored_s0_9,S3_Qsel_minus_RBFwide,secondary,f1,train_only,medsiglip-448,11,8,1,0,2,0,1,9,-0.0552262663113039,medsiglip-448:512,0.0058123156888999,medsiglip-448:48
+stored_s0_9,S3_Qsel_minus_RBFwide,secondary,f1,train_only,rad-dino,11,8,0,0,3,0,0,7,-0.0916136772533842,rad-dino:512,0.0071177504343683,rad-dino:20
+stored_s0_9,S3_Qsel_minus_RBFwide,secondary,f1,train_only,vit-patch32-cls,11,6,0,0,5,0,0,9,-0.1059269659212834,vit-patch32-cls:512,0.0027616413323892,vit-patch32-cls:24
+stored_s0_9,S3_Qsel_minus_RBFwide,secondary,f1,transductive,all_completed,33,26,1,0,6,0,1,25,-0.0419182311353631,medsiglip-448:512,0.0076827957547984,medsiglip-448:48
+stored_s0_9,S3_Qsel_minus_RBFwide,secondary,f1,transductive,two_enc_ms_rd,22,16,0,0,6,0,0,16,-0.0419182311353631,medsiglip-448:512,0.0076827957547984,medsiglip-448:48
+stored_s0_9,S3_Qsel_minus_RBFwide,secondary,f1,transductive,medsiglip-448,11,8,0,0,3,0,0,10,-0.0419182311353631,medsiglip-448:512,0.0076827957547984,medsiglip-448:48
+stored_s0_9,S3_Qsel_minus_RBFwide,secondary,f1,transductive,rad-dino,11,8,0,0,3,0,0,6,-0.038095111571656,rad-dino:512,0.0045030801565701,rad-dino:96
+stored_s0_9,S3_Qsel_minus_RBFwide,secondary,f1,transductive,vit-patch32-cls,11,10,1,0,0,0,1,9,-0.0315561619098219,vit-patch32-cls:512,0.0043120161147194,vit-patch32-cls:24
+stored_s0_9,S3_Qsel_minus_RBFwide,secondary,auc,train_only,all_completed,33,31,0,0,2,0,0,23,-0.0468885114200807,vit-patch32-cls:512,0.0055588383133085,rad-dino:128
+stored_s0_9,S3_Qsel_minus_RBFwide,secondary,auc,train_only,two_enc_ms_rd,22,21,0,0,1,0,0,14,-0.0176213420535036,rad-dino:512,0.0055588383133085,rad-dino:128
+stored_s0_9,S3_Qsel_minus_RBFwide,secondary,auc,train_only,medsiglip-448,11,11,0,0,0,0,0,8,-0.0072714871329204,medsiglip-448:512,0.0031048225196666,medsiglip-448:128
+stored_s0_9,S3_Qsel_minus_RBFwide,secondary,auc,train_only,rad-dino,11,10,0,0,1,0,0,6,-0.0176213420535036,rad-dino:512,0.0055588383133085,rad-dino:128
+stored_s0_9,S3_Qsel_minus_RBFwide,secondary,auc,train_only,vit-patch32-cls,11,10,0,0,1,0,0,9,-0.0468885114200807,vit-patch32-cls:512,0.0013769317313849,vit-patch32-cls:24
+stored_s0_9,S3_Qsel_minus_RBFwide,secondary,auc,transductive,all_completed,33,33,0,0,0,0,0,22,-0.0140669387617332,vit-patch32-cls:512,0.0049489806152965,rad-dino:512
+stored_s0_9,S3_Qsel_minus_RBFwide,secondary,auc,transductive,two_enc_ms_rd,22,22,0,0,0,0,0,14,-0.005699872201888,medsiglip-448:512,0.0049489806152965,rad-dino:512
+stored_s0_9,S3_Qsel_minus_RBFwide,secondary,auc,transductive,medsiglip-448,11,11,0,0,0,0,0,9,-0.005699872201888,medsiglip-448:512,0.003402195597233,medsiglip-448:128
+stored_s0_9,S3_Qsel_minus_RBFwide,secondary,auc,transductive,rad-dino,11,11,0,0,0,0,0,5,-0.0033188015987128,rad-dino:20,0.0049489806152965,rad-dino:512
+stored_s0_9,S3_Qsel_minus_RBFwide,secondary,auc,transductive,vit-patch32-cls,11,11,0,0,0,0,0,8,-0.0140669387617332,vit-patch32-cls:512,0.0010575980023677,vit-patch32-cls:256
+stored_s0_9,S4_Qcv_rule_minus_LINcv,secondary,f1,train_only,all_completed,33,5,6,0,22,0,6,30,-0.1366591141246622,rad-dino:512,0.0139794915002163,rad-dino:20
+stored_s0_9,S4_Qcv_rule_minus_LINcv,secondary,f1,train_only,two_enc_ms_rd,22,5,5,0,12,0,5,19,-0.1366591141246622,rad-dino:512,0.0139794915002163,rad-dino:20
+stored_s0_9,S4_Qcv_rule_minus_LINcv,secondary,f1,train_only,medsiglip-448,11,0,5,0,6,0,5,11,-0.0614123598864718,medsiglip-448:512,-0.0037061311541811,medsiglip-448:96
+stored_s0_9,S4_Qcv_rule_minus_LINcv,secondary,f1,train_only,rad-dino,11,5,0,0,6,0,0,8,-0.1366591141246622,rad-dino:512,0.0139794915002163,rad-dino:20
+stored_s0_9,S4_Qcv_rule_minus_LINcv,secondary,f1,train_only,vit-patch32-cls,11,0,1,0,10,0,1,11,-0.0993420359202542,vit-patch32-cls:512,-0.0102872920572976,vit-patch32-cls:256
+stored_s0_9,S4_Qcv_rule_minus_LINcv,secondary,f1,transductive,all_completed,33,8,6,0,19,0,6,29,-0.0499426249143959,medsiglip-448:512,0.0088680084070882,rad-dino:20
+stored_s0_9,S4_Qcv_rule_minus_LINcv,secondary,f1,transductive,two_enc_ms_rd,22,6,4,0,12,0,4,18,-0.0499426249143959,medsiglip-448:512,0.0088680084070882,rad-dino:20
+stored_s0_9,S4_Qcv_rule_minus_LINcv,secondary,f1,transductive,medsiglip-448,11,0,4,0,7,0,4,11,-0.0499426249143959,medsiglip-448:512,-0.0051541684363154,medsiglip-448:96
+stored_s0_9,S4_Qcv_rule_minus_LINcv,secondary,f1,transductive,rad-dino,11,6,0,0,5,0,0,7,-0.0376201934398536,rad-dino:512,0.0088680084070882,rad-dino:20
+stored_s0_9,S4_Qcv_rule_minus_LINcv,secondary,f1,transductive,vit-patch32-cls,11,2,2,0,7,0,2,11,-0.0294234659023666,vit-patch32-cls:512,-0.0070299604879043,vit-patch32-cls:256
+stored_s0_9,S4_Qcv_rule_minus_LINcv,secondary,auc,train_only,all_completed,33,30,0,0,3,0,0,18,-0.0288895575722207,vit-patch32-cls:512,0.0107342176148326,rad-dino:48
+stored_s0_9,S4_Qcv_rule_minus_LINcv,secondary,auc,train_only,two_enc_ms_rd,22,20,0,0,2,0,0,8,-0.0171341305242327,medsiglip-448:20,0.0107342176148326,rad-dino:48
+stored_s0_9,S4_Qcv_rule_minus_LINcv,secondary,auc,train_only,medsiglip-448,11,9,0,0,2,0,0,8,-0.0171341305242327,medsiglip-448:20,0.0054867893353172,medsiglip-448:96
+stored_s0_9,S4_Qcv_rule_minus_LINcv,secondary,auc,train_only,rad-dino,11,11,0,0,0,0,0,0,0.003531409878332,rad-dino:28,0.0107342176148326,rad-dino:48
+stored_s0_9,S4_Qcv_rule_minus_LINcv,secondary,auc,train_only,vit-patch32-cls,11,10,0,0,1,0,0,10,-0.0288895575722207,vit-patch32-cls:512,0.0004645736830789,vit-patch32-cls:256
+stored_s0_9,S4_Qcv_rule_minus_LINcv,secondary,auc,transductive,all_completed,33,31,0,0,2,0,0,18,-0.016766384422906,medsiglip-448:20,0.0103665889068802,rad-dino:48
+stored_s0_9,S4_Qcv_rule_minus_LINcv,secondary,auc,transductive,two_enc_ms_rd,22,20,0,0,2,0,0,8,-0.016766384422906,medsiglip-448:20,0.0103665889068802,rad-dino:48
+stored_s0_9,S4_Qcv_rule_minus_LINcv,secondary,auc,transductive,medsiglip-448,11,9,0,0,2,0,0,8,-0.016766384422906,medsiglip-448:20,0.0061488199247444,medsiglip-448:96
+stored_s0_9,S4_Qcv_rule_minus_LINcv,secondary,auc,transductive,rad-dino,11,11,0,0,0,0,0,0,0.0039171746875677,rad-dino:20,0.0103665889068802,rad-dino:48
+stored_s0_9,S4_Qcv_rule_minus_LINcv,secondary,auc,transductive,vit-patch32-cls,11,11,0,0,0,0,0,10,-0.0123608319521557,vit-patch32-cls:24,0.0015141774275802,vit-patch32-cls:256
+stored_s0_9,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,train_only,all_completed,33,0,26,0,7,11,26,32,-0.5666648029643101,medsiglip-448:128,0.0011388451374375,rad-dino:20
+stored_s0_9,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,train_only,two_enc_ms_rd,22,0,17,0,5,8,17,21,-0.5666648029643101,medsiglip-448:128,0.0011388451374375,rad-dino:20
+stored_s0_9,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,train_only,medsiglip-448,11,0,10,0,1,4,10,11,-0.5666648029643101,medsiglip-448:128,-0.0228452318390906,medsiglip-448:20
+stored_s0_9,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,train_only,rad-dino,11,0,7,0,4,4,7,10,-0.5584993173473802,rad-dino:128,0.0011388451374375,rad-dino:20
+stored_s0_9,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,train_only,vit-patch32-cls,11,0,9,0,2,3,9,11,-0.5354765141577575,vit-patch32-cls:full,-0.0227297874920106,vit-patch32-cls:24
+stored_s0_9,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,transductive,all_completed,33,0,26,0,7,11,26,32,-0.5701412655018002,medsiglip-448:128,0.0003108352728274,rad-dino:20
+stored_s0_9,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,transductive,two_enc_ms_rd,22,0,17,0,5,8,17,21,-0.5701412655018002,medsiglip-448:128,0.0003108352728274,rad-dino:20
+stored_s0_9,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,transductive,medsiglip-448,11,0,10,0,1,4,10,11,-0.5701412655018002,medsiglip-448:128,-0.0219342278313885,medsiglip-448:20
+stored_s0_9,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,transductive,rad-dino,11,0,7,0,4,4,7,10,-0.5595076079798937,rad-dino:full,0.0003108352728274,rad-dino:20
+stored_s0_9,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",f1,transductive,vit-patch32-cls,11,0,9,0,2,3,9,11,-0.5355784915873868,vit-patch32-cls:full,-0.0188317652501158,vit-patch32-cls:24
+stored_s0_9,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,train_only,all_completed,33,6,24,0,3,11,24,32,-0.2501610639195065,rad-dino:full,0.0032059047096215,rad-dino:48
+stored_s0_9,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,train_only,two_enc_ms_rd,22,6,13,0,3,8,13,21,-0.2501610639195065,rad-dino:full,0.0032059047096215,rad-dino:48
+stored_s0_9,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,train_only,medsiglip-448,11,0,8,0,3,4,8,11,-0.248391625323457,medsiglip-448:full,-0.014463565293986,medsiglip-448:24
+stored_s0_9,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,train_only,rad-dino,11,6,5,0,0,4,5,10,-0.2501610639195065,rad-dino:full,0.0032059047096215,rad-dino:48
+stored_s0_9,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,train_only,vit-patch32-cls,11,0,11,0,0,3,11,11,-0.2094353558620122,vit-patch32-cls:full,-0.0187303805885188,vit-patch32-cls:64
+stored_s0_9,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,transductive,all_completed,33,6,20,0,7,11,20,32,-0.2501981536236383,rad-dino:full,0.0034482556660584,rad-dino:48
+stored_s0_9,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,transductive,two_enc_ms_rd,22,6,10,0,6,8,10,21,-0.2501981536236383,rad-dino:full,0.0034482556660584,rad-dino:48
+stored_s0_9,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,transductive,medsiglip-448,11,0,6,0,5,4,6,11,-0.2485521017976284,medsiglip-448:full,-0.0154914285219994,medsiglip-448:24
+stored_s0_9,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,transductive,rad-dino,11,6,4,0,1,4,4,10,-0.2501981536236383,rad-dino:full,0.0034482556660584,rad-dino:48
+stored_s0_9,S5_QC1_beta1_minus_RBFcv,"secondary, without the rule at C = 1",auc,transductive,vit-patch32-cls,11,0,10,0,1,3,10,11,-0.208517765612348,vit-patch32-cls:full,-0.0200930361570591,vit-patch32-cls:20

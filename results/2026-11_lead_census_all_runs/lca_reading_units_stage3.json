@@ -1,0 +1,495 @@
+{
+ "about": "Data units of the reading groups of the stage 3a readers (same format and same unit names as lca_reading_units.json).",
+ "units": [
+  {
+   "source_file": "2026-11_bands_two_repetition_edges/cells.csv",
+   "protocol": "edges run, s0_9/train_only/grid k0j0",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 0-9",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 10-19"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Seeds 0 to 9 of the 15 insurance cells: the two-repetition quantum arm is fitted again at every point of grid k0j0 (bandwidths from 2 down to 1/16, C up to 10,000) with no iteration cap, while the tuned RBF SVM is the stored fit of the wide-grid run and the best classical model is a stored fit of 2026-11_bands_tuned_quantum, not of the wide-grid run; preprocessing arm train_only.",
+   "readme_presents_as": "sensitivity check",
+   "readme_quote": "README.md:3: Post hoc sensitivity analysis, not confirmatory: specified on 20 Nov 2026 after every result of `results/2026-11_bands_two_repetition_widegrid` (the wide-grid run) was known.",
+   "evidence": "2026-11_bands_two_repetition_edges/run.py:5-14 (same rows, split, features and folds as the wide-grid run; only the quantum arm is fitted), 52 (bandwidths); analyze.py:9-13, 311 (every other model from the stores that the wide-grid run used: the tuned RBF SVM from the wide-grid run itself, the best classical model from the tracked rows of 2026-11_bands_tuned_quantum, 2026-11_bands_tuned_quantum_widegrid/analyze.py:96-100); README.md:3-6, 12-13; the pooled rows equal the average of the two seed sets in 2100 of 2100 rows (script); seed files 0 to 9 and 10 to 19 are different stored subsets of one cohort that share part of their images (2026-11_scale_v3_seeds10to19/RUNBOOK.md:188-194)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_bands_two_repetition_edges/cells.csv",
+   "protocol": "edges run, s0_9/train_only/grid k1j0",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 0-9",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 10-19"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Seeds 0 to 9 of the 15 insurance cells: the two-repetition quantum arm is fitted again at every point of grid k1j0 (bandwidths from 2 down to 1/32, C up to 10,000) with no iteration cap, while the tuned RBF SVM is the stored fit of the wide-grid run and the best classical model is a stored fit of 2026-11_bands_tuned_quantum, not of the wide-grid run; preprocessing arm train_only.",
+   "readme_presents_as": "sensitivity check",
+   "readme_quote": "README.md:3: Post hoc sensitivity analysis, not confirmatory: specified on 20 Nov 2026 after every result of `results/2026-11_bands_two_repetition_widegrid` (the wide-grid run) was known.",
+   "evidence": "2026-11_bands_two_repetition_edges/run.py:5-14 (same rows, split, features and folds as the wide-grid run; only the quantum arm is fitted), 52 (bandwidths); analyze.py:9-13, 311 (every other model from the stores that the wide-grid run used: the tuned RBF SVM from the wide-grid run itself, the best classical model from the tracked rows of 2026-11_bands_tuned_quantum, 2026-11_bands_tuned_quantum_widegrid/analyze.py:96-100); README.md:3-6, 12-13; the pooled rows equal the average of the two seed sets in 2100 of 2100 rows (script); seed files 0 to 9 and 10 to 19 are different stored subsets of one cohort that share part of their images (2026-11_scale_v3_seeds10to19/RUNBOOK.md:188-194)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_bands_two_repetition_edges/cells.csv",
+   "protocol": "edges run, s0_9/train_only/grid k2j0",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 0-9",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 10-19"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Seeds 0 to 9 of the 15 insurance cells: the two-repetition quantum arm is fitted again at every point of grid k2j0 (bandwidths from 2 down to 1/64, C up to 10,000) with no iteration cap, while the tuned RBF SVM is the stored fit of the wide-grid run and the best classical model is a stored fit of 2026-11_bands_tuned_quantum, not of the wide-grid run; preprocessing arm train_only.",
+   "readme_presents_as": "sensitivity check",
+   "readme_quote": "README.md:3: Post hoc sensitivity analysis, not confirmatory: specified on 20 Nov 2026 after every result of `results/2026-11_bands_two_repetition_widegrid` (the wide-grid run) was known.",
+   "evidence": "2026-11_bands_two_repetition_edges/run.py:5-14 (same rows, split, features and folds as the wide-grid run; only the quantum arm is fitted), 52 (bandwidths); analyze.py:9-13, 311 (every other model from the stores that the wide-grid run used: the tuned RBF SVM from the wide-grid run itself, the best classical model from the tracked rows of 2026-11_bands_tuned_quantum, 2026-11_bands_tuned_quantum_widegrid/analyze.py:96-100); README.md:3-6, 12-13; the pooled rows equal the average of the two seed sets in 2100 of 2100 rows (script); seed files 0 to 9 and 10 to 19 are different stored subsets of one cohort that share part of their images (2026-11_scale_v3_seeds10to19/RUNBOOK.md:188-194)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_bands_two_repetition_edges/cells.csv",
+   "protocol": "edges run, s0_9/train_only/grid k3j0",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 0-9",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 10-19"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Seeds 0 to 9 of the 15 insurance cells: the two-repetition quantum arm is fitted again at every point of grid k3j0 (bandwidths from 2 down to 1/128, C up to 10,000) with no iteration cap, while the tuned RBF SVM is the stored fit of the wide-grid run and the best classical model is a stored fit of 2026-11_bands_tuned_quantum, not of the wide-grid run; preprocessing arm train_only.",
+   "readme_presents_as": "sensitivity check",
+   "readme_quote": "README.md:3: Post hoc sensitivity analysis, not confirmatory: specified on 20 Nov 2026 after every result of `results/2026-11_bands_two_repetition_widegrid` (the wide-grid run) was known.",
+   "evidence": "2026-11_bands_two_repetition_edges/run.py:5-14 (same rows, split, features and folds as the wide-grid run; only the quantum arm is fitted), 52 (bandwidths); analyze.py:9-13, 311 (every other model from the stores that the wide-grid run used: the tuned RBF SVM from the wide-grid run itself, the best classical model from the tracked rows of 2026-11_bands_tuned_quantum, 2026-11_bands_tuned_quantum_widegrid/analyze.py:96-100); README.md:3-6, 12-13; the pooled rows equal the average of the two seed sets in 2100 of 2100 rows (script); seed files 0 to 9 and 10 to 19 are different stored subsets of one cohort that share part of their images (2026-11_scale_v3_seeds10to19/RUNBOOK.md:188-194)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_bands_two_repetition_edges/cells.csv",
+   "protocol": "edges run, s0_9/transductive/grid k0j0",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 0-9",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 10-19"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Seeds 0 to 9 of the 15 insurance cells: the two-repetition quantum arm is fitted again at every point of grid k0j0 (bandwidths from 2 down to 1/16, C up to 10,000) with no iteration cap, while the tuned RBF SVM is the stored fit of the wide-grid run and the best classical model is a stored fit of 2026-11_bands_tuned_quantum, not of the wide-grid run; preprocessing arm transductive.",
+   "readme_presents_as": "sensitivity check",
+   "readme_quote": "README.md:3: Post hoc sensitivity analysis, not confirmatory: specified on 20 Nov 2026 after every result of `results/2026-11_bands_two_repetition_widegrid` (the wide-grid run) was known.",
+   "evidence": "2026-11_bands_two_repetition_edges/run.py:5-14 (same rows, split, features and folds as the wide-grid run; only the quantum arm is fitted), 52 (bandwidths); analyze.py:9-13, 311 (every other model from the stores that the wide-grid run used: the tuned RBF SVM from the wide-grid run itself, the best classical model from the tracked rows of 2026-11_bands_tuned_quantum, 2026-11_bands_tuned_quantum_widegrid/analyze.py:96-100); README.md:3-6, 12-13; the pooled rows equal the average of the two seed sets in 2100 of 2100 rows (script); seed files 0 to 9 and 10 to 19 are different stored subsets of one cohort that share part of their images (2026-11_scale_v3_seeds10to19/RUNBOOK.md:188-194)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_bands_two_repetition_edges/cells.csv",
+   "protocol": "edges run, s0_9/transductive/grid k1j0",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 0-9",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 10-19"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Seeds 0 to 9 of the 15 insurance cells: the two-repetition quantum arm is fitted again at every point of grid k1j0 (bandwidths from 2 down to 1/32, C up to 10,000) with no iteration cap, while the tuned RBF SVM is the stored fit of the wide-grid run and the best classical model is a stored fit of 2026-11_bands_tuned_quantum, not of the wide-grid run; preprocessing arm transductive.",
+   "readme_presents_as": "sensitivity check",
+   "readme_quote": "README.md:3: Post hoc sensitivity analysis, not confirmatory: specified on 20 Nov 2026 after every result of `results/2026-11_bands_two_repetition_widegrid` (the wide-grid run) was known.",
+   "evidence": "2026-11_bands_two_repetition_edges/run.py:5-14 (same rows, split, features and folds as the wide-grid run; only the quantum arm is fitted), 52 (bandwidths); analyze.py:9-13, 311 (every other model from the stores that the wide-grid run used: the tuned RBF SVM from the wide-grid run itself, the best classical model from the tracked rows of 2026-11_bands_tuned_quantum, 2026-11_bands_tuned_quantum_widegrid/analyze.py:96-100); README.md:3-6, 12-13; the pooled rows equal the average of the two seed sets in 2100 of 2100 rows (script); seed files 0 to 9 and 10 to 19 are different stored subsets of one cohort that share part of their images (2026-11_scale_v3_seeds10to19/RUNBOOK.md:188-194)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_bands_two_repetition_edges/cells.csv",
+   "protocol": "edges run, s0_9/transductive/grid k2j0",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 0-9",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 10-19"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Seeds 0 to 9 of the 15 insurance cells: the two-repetition quantum arm is fitted again at every point of grid k2j0 (bandwidths from 2 down to 1/64, C up to 10,000) with no iteration cap, while the tuned RBF SVM is the stored fit of the wide-grid run and the best classical model is a stored fit of 2026-11_bands_tuned_quantum, not of the wide-grid run; preprocessing arm transductive.",
+   "readme_presents_as": "sensitivity check",
+   "readme_quote": "README.md:3: Post hoc sensitivity analysis, not confirmatory: specified on 20 Nov 2026 after every result of `results/2026-11_bands_two_repetition_widegrid` (the wide-grid run) was known.",
+   "evidence": "2026-11_bands_two_repetition_edges/run.py:5-14 (same rows, split, features and folds as the wide-grid run; only the quantum arm is fitted), 52 (bandwidths); analyze.py:9-13, 311 (every other model from the stores that the wide-grid run used: the tuned RBF SVM from the wide-grid run itself, the best classical model from the tracked rows of 2026-11_bands_tuned_quantum, 2026-11_bands_tuned_quantum_widegrid/analyze.py:96-100); README.md:3-6, 12-13; the pooled rows equal the average of the two seed sets in 2100 of 2100 rows (script); seed files 0 to 9 and 10 to 19 are different stored subsets of one cohort that share part of their images (2026-11_scale_v3_seeds10to19/RUNBOOK.md:188-194)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_bands_two_repetition_edges/cells.csv",
+   "protocol": "edges run, s0_9/transductive/grid k3j0",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 0-9",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 10-19"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Seeds 0 to 9 of the 15 insurance cells: the two-repetition quantum arm is fitted again at every point of grid k3j0 (bandwidths from 2 down to 1/128, C up to 10,000) with no iteration cap, while the tuned RBF SVM is the stored fit of the wide-grid run and the best classical model is a stored fit of 2026-11_bands_tuned_quantum, not of the wide-grid run; preprocessing arm transductive.",
+   "readme_presents_as": "sensitivity check",
+   "readme_quote": "README.md:3: Post hoc sensitivity analysis, not confirmatory: specified on 20 Nov 2026 after every result of `results/2026-11_bands_two_repetition_widegrid` (the wide-grid run) was known.",
+   "evidence": "2026-11_bands_two_repetition_edges/run.py:5-14 (same rows, split, features and folds as the wide-grid run; only the quantum arm is fitted), 52 (bandwidths); analyze.py:9-13, 311 (every other model from the stores that the wide-grid run used: the tuned RBF SVM from the wide-grid run itself, the best classical model from the tracked rows of 2026-11_bands_tuned_quantum, 2026-11_bands_tuned_quantum_widegrid/analyze.py:96-100); README.md:3-6, 12-13; the pooled rows equal the average of the two seed sets in 2100 of 2100 rows (script); seed files 0 to 9 and 10 to 19 are different stored subsets of one cohort that share part of their images (2026-11_scale_v3_seeds10to19/RUNBOOK.md:188-194)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_bands_two_repetition_edges/cells.csv",
+   "protocol": "edges run, s10_19/train_only/grid k0j0",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 10-19",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 0-9"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Seeds 10 to 19 of the 15 insurance cells: the two-repetition quantum arm is fitted again at every point of grid k0j0 (bandwidths from 2 down to 1/16, C up to 10,000) with no iteration cap, while the tuned RBF SVM is the stored fit of the wide-grid run and the best classical model is a stored fit of 2026-11_bands_tuned_quantum, not of the wide-grid run; preprocessing arm train_only.",
+   "readme_presents_as": "sensitivity check",
+   "readme_quote": "README.md:3: Post hoc sensitivity analysis, not confirmatory: specified on 20 Nov 2026 after every result of `results/2026-11_bands_two_repetition_widegrid` (the wide-grid run) was known.",
+   "evidence": "2026-11_bands_two_repetition_edges/run.py:5-14 (same rows, split, features and folds as the wide-grid run; only the quantum arm is fitted), 52 (bandwidths); analyze.py:9-13, 311 (every other model from the stores that the wide-grid run used: the tuned RBF SVM from the wide-grid run itself, the best classical model from the tracked rows of 2026-11_bands_tuned_quantum, 2026-11_bands_tuned_quantum_widegrid/analyze.py:96-100); README.md:3-6, 12-13; the pooled rows equal the average of the two seed sets in 2100 of 2100 rows (script); seed files 0 to 9 and 10 to 19 are different stored subsets of one cohort that share part of their images (2026-11_scale_v3_seeds10to19/RUNBOOK.md:188-194)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_bands_two_repetition_edges/cells.csv",
+   "protocol": "edges run, s10_19/train_only/grid k1j0",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 10-19",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 0-9"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Seeds 10 to 19 of the 15 insurance cells: the two-repetition quantum arm is fitted again at every point of grid k1j0 (bandwidths from 2 down to 1/32, C up to 10,000) with no iteration cap, while the tuned RBF SVM is the stored fit of the wide-grid run and the best classical model is a stored fit of 2026-11_bands_tuned_quantum, not of the wide-grid run; preprocessing arm train_only.",
+   "readme_presents_as": "sensitivity check",
+   "readme_quote": "README.md:3: Post hoc sensitivity analysis, not confirmatory: specified on 20 Nov 2026 after every result of `results/2026-11_bands_two_repetition_widegrid` (the wide-grid run) was known.",
+   "evidence": "2026-11_bands_two_repetition_edges/run.py:5-14 (same rows, split, features and folds as the wide-grid run; only the quantum arm is fitted), 52 (bandwidths); analyze.py:9-13, 311 (every other model from the stores that the wide-grid run used: the tuned RBF SVM from the wide-grid run itself, the best classical model from the tracked rows of 2026-11_bands_tuned_quantum, 2026-11_bands_tuned_quantum_widegrid/analyze.py:96-100); README.md:3-6, 12-13; the pooled rows equal the average of the two seed sets in 2100 of 2100 rows (script); seed files 0 to 9 and 10 to 19 are different stored subsets of one cohort that share part of their images (2026-11_scale_v3_seeds10to19/RUNBOOK.md:188-194)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_bands_two_repetition_edges/cells.csv",
+   "protocol": "edges run, s10_19/train_only/grid k2j0",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 10-19",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 0-9"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Seeds 10 to 19 of the 15 insurance cells: the two-repetition quantum arm is fitted again at every point of grid k2j0 (bandwidths from 2 down to 1/64, C up to 10,000) with no iteration cap, while the tuned RBF SVM is the stored fit of the wide-grid run and the best classical model is a stored fit of 2026-11_bands_tuned_quantum, not of the wide-grid run; preprocessing arm train_only.",
+   "readme_presents_as": "sensitivity check",
+   "readme_quote": "README.md:3: Post hoc sensitivity analysis, not confirmatory: specified on 20 Nov 2026 after every result of `results/2026-11_bands_two_repetition_widegrid` (the wide-grid run) was known.",
+   "evidence": "2026-11_bands_two_repetition_edges/run.py:5-14 (same rows, split, features and folds as the wide-grid run; only the quantum arm is fitted), 52 (bandwidths); analyze.py:9-13, 311 (every other model from the stores that the wide-grid run used: the tuned RBF SVM from the wide-grid run itself, the best classical model from the tracked rows of 2026-11_bands_tuned_quantum, 2026-11_bands_tuned_quantum_widegrid/analyze.py:96-100); README.md:3-6, 12-13; the pooled rows equal the average of the two seed sets in 2100 of 2100 rows (script); seed files 0 to 9 and 10 to 19 are different stored subsets of one cohort that share part of their images (2026-11_scale_v3_seeds10to19/RUNBOOK.md:188-194)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_bands_two_repetition_edges/cells.csv",
+   "protocol": "edges run, s10_19/train_only/grid k3j0",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 10-19",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 0-9"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Seeds 10 to 19 of the 15 insurance cells: the two-repetition quantum arm is fitted again at every point of grid k3j0 (bandwidths from 2 down to 1/128, C up to 10,000) with no iteration cap, while the tuned RBF SVM is the stored fit of the wide-grid run and the best classical model is a stored fit of 2026-11_bands_tuned_quantum, not of the wide-grid run; preprocessing arm train_only.",
+   "readme_presents_as": "sensitivity check",
+   "readme_quote": "README.md:3: Post hoc sensitivity analysis, not confirmatory: specified on 20 Nov 2026 after every result of `results/2026-11_bands_two_repetition_widegrid` (the wide-grid run) was known.",
+   "evidence": "2026-11_bands_two_repetition_edges/run.py:5-14 (same rows, split, features and folds as the wide-grid run; only the quantum arm is fitted), 52 (bandwidths); analyze.py:9-13, 311 (every other model from the stores that the wide-grid run used: the tuned RBF SVM from the wide-grid run itself, the best classical model from the tracked rows of 2026-11_bands_tuned_quantum, 2026-11_bands_tuned_quantum_widegrid/analyze.py:96-100); README.md:3-6, 12-13; the pooled rows equal the average of the two seed sets in 2100 of 2100 rows (script); seed files 0 to 9 and 10 to 19 are different stored subsets of one cohort that share part of their images (2026-11_scale_v3_seeds10to19/RUNBOOK.md:188-194)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_bands_two_repetition_edges/cells.csv",
+   "protocol": "edges run, s10_19/transductive/grid k0j0",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 10-19",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 0-9"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Seeds 10 to 19 of the 15 insurance cells: the two-repetition quantum arm is fitted again at every point of grid k0j0 (bandwidths from 2 down to 1/16, C up to 10,000) with no iteration cap, while the tuned RBF SVM is the stored fit of the wide-grid run and the best classical model is a stored fit of 2026-11_bands_tuned_quantum, not of the wide-grid run; preprocessing arm transductive.",
+   "readme_presents_as": "sensitivity check",
+   "readme_quote": "README.md:3: Post hoc sensitivity analysis, not confirmatory: specified on 20 Nov 2026 after every result of `results/2026-11_bands_two_repetition_widegrid` (the wide-grid run) was known.",
+   "evidence": "2026-11_bands_two_repetition_edges/run.py:5-14 (same rows, split, features and folds as the wide-grid run; only the quantum arm is fitted), 52 (bandwidths); analyze.py:9-13, 311 (every other model from the stores that the wide-grid run used: the tuned RBF SVM from the wide-grid run itself, the best classical model from the tracked rows of 2026-11_bands_tuned_quantum, 2026-11_bands_tuned_quantum_widegrid/analyze.py:96-100); README.md:3-6, 12-13; the pooled rows equal the average of the two seed sets in 2100 of 2100 rows (script); seed files 0 to 9 and 10 to 19 are different stored subsets of one cohort that share part of their images (2026-11_scale_v3_seeds10to19/RUNBOOK.md:188-194)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_bands_two_repetition_edges/cells.csv",
+   "protocol": "edges run, s10_19/transductive/grid k1j0",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 10-19",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 0-9"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Seeds 10 to 19 of the 15 insurance cells: the two-repetition quantum arm is fitted again at every point of grid k1j0 (bandwidths from 2 down to 1/32, C up to 10,000) with no iteration cap, while the tuned RBF SVM is the stored fit of the wide-grid run and the best classical model is a stored fit of 2026-11_bands_tuned_quantum, not of the wide-grid run; preprocessing arm transductive.",
+   "readme_presents_as": "sensitivity check",
+   "readme_quote": "README.md:3: Post hoc sensitivity analysis, not confirmatory: specified on 20 Nov 2026 after every result of `results/2026-11_bands_two_repetition_widegrid` (the wide-grid run) was known.",
+   "evidence": "2026-11_bands_two_repetition_edges/run.py:5-14 (same rows, split, features and folds as the wide-grid run; only the quantum arm is fitted), 52 (bandwidths); analyze.py:9-13, 311 (every other model from the stores that the wide-grid run used: the tuned RBF SVM from the wide-grid run itself, the best classical model from the tracked rows of 2026-11_bands_tuned_quantum, 2026-11_bands_tuned_quantum_widegrid/analyze.py:96-100); README.md:3-6, 12-13; the pooled rows equal the average of the two seed sets in 2100 of 2100 rows (script); seed files 0 to 9 and 10 to 19 are different stored subsets of one cohort that share part of their images (2026-11_scale_v3_seeds10to19/RUNBOOK.md:188-194)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_bands_two_repetition_edges/cells.csv",
+   "protocol": "edges run, s10_19/transductive/grid k2j0",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 10-19",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 0-9"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Seeds 10 to 19 of the 15 insurance cells: the two-repetition quantum arm is fitted again at every point of grid k2j0 (bandwidths from 2 down to 1/64, C up to 10,000) with no iteration cap, while the tuned RBF SVM is the stored fit of the wide-grid run and the best classical model is a stored fit of 2026-11_bands_tuned_quantum, not of the wide-grid run; preprocessing arm transductive.",
+   "readme_presents_as": "sensitivity check",
+   "readme_quote": "README.md:3: Post hoc sensitivity analysis, not confirmatory: specified on 20 Nov 2026 after every result of `results/2026-11_bands_two_repetition_widegrid` (the wide-grid run) was known.",
+   "evidence": "2026-11_bands_two_repetition_edges/run.py:5-14 (same rows, split, features and folds as the wide-grid run; only the quantum arm is fitted), 52 (bandwidths); analyze.py:9-13, 311 (every other model from the stores that the wide-grid run used: the tuned RBF SVM from the wide-grid run itself, the best classical model from the tracked rows of 2026-11_bands_tuned_quantum, 2026-11_bands_tuned_quantum_widegrid/analyze.py:96-100); README.md:3-6, 12-13; the pooled rows equal the average of the two seed sets in 2100 of 2100 rows (script); seed files 0 to 9 and 10 to 19 are different stored subsets of one cohort that share part of their images (2026-11_scale_v3_seeds10to19/RUNBOOK.md:188-194)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_bands_two_repetition_edges/cells.csv",
+   "protocol": "edges run, s10_19/transductive/grid k3j0",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 10-19",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 0-9"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Seeds 10 to 19 of the 15 insurance cells: the two-repetition quantum arm is fitted again at every point of grid k3j0 (bandwidths from 2 down to 1/128, C up to 10,000) with no iteration cap, while the tuned RBF SVM is the stored fit of the wide-grid run and the best classical model is a stored fit of 2026-11_bands_tuned_quantum, not of the wide-grid run; preprocessing arm transductive.",
+   "readme_presents_as": "sensitivity check",
+   "readme_quote": "README.md:3: Post hoc sensitivity analysis, not confirmatory: specified on 20 Nov 2026 after every result of `results/2026-11_bands_two_repetition_widegrid` (the wide-grid run) was known.",
+   "evidence": "2026-11_bands_two_repetition_edges/run.py:5-14 (same rows, split, features and folds as the wide-grid run; only the quantum arm is fitted), 52 (bandwidths); analyze.py:9-13, 311 (every other model from the stores that the wide-grid run used: the tuned RBF SVM from the wide-grid run itself, the best classical model from the tracked rows of 2026-11_bands_tuned_quantum, 2026-11_bands_tuned_quantum_widegrid/analyze.py:96-100); README.md:3-6, 12-13; the pooled rows equal the average of the two seed sets in 2100 of 2100 rows (script); seed files 0 to 9 and 10 to 19 are different stored subsets of one cohort that share part of their images (2026-11_scale_v3_seeds10to19/RUNBOOK.md:188-194)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_bands_two_repetition_edges/cells.csv",
+   "protocol": "edges run, pooled20/train_only/grid k0j0",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 0-19",
+   "contains": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 0-9",
+    "MIMIC-CXR insurance seed files, random splits, seeds 10-19"
+   ],
+   "overlaps": [],
+   "same_fits_as": "2026-11_bands_two_repetition_edges/cells.csv, edges run, s0_9/train_only/grid k0j0; edges run, s10_19/train_only/grid k0j0",
+   "what_differs_from_the_first_reading": "Seeds 0 to 19 of the 15 insurance cells: the two-repetition quantum arm is fitted again at every point of grid k0j0 (bandwidths from 2 down to 1/16, C up to 10,000) with no iteration cap, while the tuned RBF SVM is the stored fit of the wide-grid run and the best classical model is a stored fit of 2026-11_bands_tuned_quantum, not of the wide-grid run; preprocessing arm train_only; the 20 seeds of the two seed sets are read together, without a new fit.",
+   "readme_presents_as": "sensitivity check",
+   "readme_quote": "README.md:3: Post hoc sensitivity analysis, not confirmatory: specified on 20 Nov 2026 after every result of `results/2026-11_bands_two_repetition_widegrid` (the wide-grid run) was known.",
+   "evidence": "2026-11_bands_two_repetition_edges/run.py:5-14 (same rows, split, features and folds as the wide-grid run; only the quantum arm is fitted), 52 (bandwidths); analyze.py:9-13, 311 (every other model from the stores that the wide-grid run used: the tuned RBF SVM from the wide-grid run itself, the best classical model from the tracked rows of 2026-11_bands_tuned_quantum, 2026-11_bands_tuned_quantum_widegrid/analyze.py:96-100); README.md:3-6, 12-13; the pooled rows equal the average of the two seed sets in 2100 of 2100 rows (script)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_bands_two_repetition_edges/cells.csv",
+   "protocol": "edges run, pooled20/train_only/grid k1j0",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 0-19",
+   "contains": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 0-9",
+    "MIMIC-CXR insurance seed files, random splits, seeds 10-19"
+   ],
+   "overlaps": [],
+   "same_fits_as": "2026-11_bands_two_repetition_edges/cells.csv, edges run, s0_9/train_only/grid k1j0; edges run, s10_19/train_only/grid k1j0",
+   "what_differs_from_the_first_reading": "Seeds 0 to 19 of the 15 insurance cells: the two-repetition quantum arm is fitted again at every point of grid k1j0 (bandwidths from 2 down to 1/32, C up to 10,000) with no iteration cap, while the tuned RBF SVM is the stored fit of the wide-grid run and the best classical model is a stored fit of 2026-11_bands_tuned_quantum, not of the wide-grid run; preprocessing arm train_only; the 20 seeds of the two seed sets are read together, without a new fit.",
+   "readme_presents_as": "sensitivity check",
+   "readme_quote": "README.md:3: Post hoc sensitivity analysis, not confirmatory: specified on 20 Nov 2026 after every result of `results/2026-11_bands_two_repetition_widegrid` (the wide-grid run) was known.",
+   "evidence": "2026-11_bands_two_repetition_edges/run.py:5-14 (same rows, split, features and folds as the wide-grid run; only the quantum arm is fitted), 52 (bandwidths); analyze.py:9-13, 311 (every other model from the stores that the wide-grid run used: the tuned RBF SVM from the wide-grid run itself, the best classical model from the tracked rows of 2026-11_bands_tuned_quantum, 2026-11_bands_tuned_quantum_widegrid/analyze.py:96-100); README.md:3-6, 12-13; the pooled rows equal the average of the two seed sets in 2100 of 2100 rows (script)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_bands_two_repetition_edges/cells.csv",
+   "protocol": "edges run, pooled20/train_only/grid k2j0",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 0-19",
+   "contains": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 0-9",
+    "MIMIC-CXR insurance seed files, random splits, seeds 10-19"
+   ],
+   "overlaps": [],
+   "same_fits_as": "2026-11_bands_two_repetition_edges/cells.csv, edges run, s0_9/train_only/grid k2j0; edges run, s10_19/train_only/grid k2j0",
+   "what_differs_from_the_first_reading": "Seeds 0 to 19 of the 15 insurance cells: the two-repetition quantum arm is fitted again at every point of grid k2j0 (bandwidths from 2 down to 1/64, C up to 10,000) with no iteration cap, while the tuned RBF SVM is the stored fit of the wide-grid run and the best classical model is a stored fit of 2026-11_bands_tuned_quantum, not of the wide-grid run; preprocessing arm train_only; the 20 seeds of the two seed sets are read together, without a new fit.",
+   "readme_presents_as": "sensitivity check",
+   "readme_quote": "README.md:3: Post hoc sensitivity analysis, not confirmatory: specified on 20 Nov 2026 after every result of `results/2026-11_bands_two_repetition_widegrid` (the wide-grid run) was known.",
+   "evidence": "2026-11_bands_two_repetition_edges/run.py:5-14 (same rows, split, features and folds as the wide-grid run; only the quantum arm is fitted), 52 (bandwidths); analyze.py:9-13, 311 (every other model from the stores that the wide-grid run used: the tuned RBF SVM from the wide-grid run itself, the best classical model from the tracked rows of 2026-11_bands_tuned_quantum, 2026-11_bands_tuned_quantum_widegrid/analyze.py:96-100); README.md:3-6, 12-13; the pooled rows equal the average of the two seed sets in 2100 of 2100 rows (script)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_bands_two_repetition_edges/cells.csv",
+   "protocol": "edges run, pooled20/train_only/grid k3j0",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 0-19",
+   "contains": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 0-9",
+    "MIMIC-CXR insurance seed files, random splits, seeds 10-19"
+   ],
+   "overlaps": [],
+   "same_fits_as": "2026-11_bands_two_repetition_edges/cells.csv, edges run, s0_9/train_only/grid k3j0; edges run, s10_19/train_only/grid k3j0",
+   "what_differs_from_the_first_reading": "Seeds 0 to 19 of the 15 insurance cells: the two-repetition quantum arm is fitted again at every point of grid k3j0 (bandwidths from 2 down to 1/128, C up to 10,000) with no iteration cap, while the tuned RBF SVM is the stored fit of the wide-grid run and the best classical model is a stored fit of 2026-11_bands_tuned_quantum, not of the wide-grid run; preprocessing arm train_only; the 20 seeds of the two seed sets are read together, without a new fit.",
+   "readme_presents_as": "sensitivity check",
+   "readme_quote": "README.md:3: Post hoc sensitivity analysis, not confirmatory: specified on 20 Nov 2026 after every result of `results/2026-11_bands_two_repetition_widegrid` (the wide-grid run) was known.",
+   "evidence": "2026-11_bands_two_repetition_edges/run.py:5-14 (same rows, split, features and folds as the wide-grid run; only the quantum arm is fitted), 52 (bandwidths); analyze.py:9-13, 311 (every other model from the stores that the wide-grid run used: the tuned RBF SVM from the wide-grid run itself, the best classical model from the tracked rows of 2026-11_bands_tuned_quantum, 2026-11_bands_tuned_quantum_widegrid/analyze.py:96-100); README.md:3-6, 12-13; the pooled rows equal the average of the two seed sets in 2100 of 2100 rows (script)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_bands_two_repetition_edges/cells.csv",
+   "protocol": "edges run, pooled20/transductive/grid k0j0",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 0-19",
+   "contains": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 0-9",
+    "MIMIC-CXR insurance seed files, random splits, seeds 10-19"
+   ],
+   "overlaps": [],
+   "same_fits_as": "2026-11_bands_two_repetition_edges/cells.csv, edges run, s0_9/transductive/grid k0j0; edges run, s10_19/transductive/grid k0j0",
+   "what_differs_from_the_first_reading": "Seeds 0 to 19 of the 15 insurance cells: the two-repetition quantum arm is fitted again at every point of grid k0j0 (bandwidths from 2 down to 1/16, C up to 10,000) with no iteration cap, while the tuned RBF SVM is the stored fit of the wide-grid run and the best classical model is a stored fit of 2026-11_bands_tuned_quantum, not of the wide-grid run; preprocessing arm transductive; the 20 seeds of the two seed sets are read together, without a new fit.",
+   "readme_presents_as": "sensitivity check",
+   "readme_quote": "README.md:3: Post hoc sensitivity analysis, not confirmatory: specified on 20 Nov 2026 after every result of `results/2026-11_bands_two_repetition_widegrid` (the wide-grid run) was known.",
+   "evidence": "2026-11_bands_two_repetition_edges/run.py:5-14 (same rows, split, features and folds as the wide-grid run; only the quantum arm is fitted), 52 (bandwidths); analyze.py:9-13, 311 (every other model from the stores that the wide-grid run used: the tuned RBF SVM from the wide-grid run itself, the best classical model from the tracked rows of 2026-11_bands_tuned_quantum, 2026-11_bands_tuned_quantum_widegrid/analyze.py:96-100); README.md:3-6, 12-13; the pooled rows equal the average of the two seed sets in 2100 of 2100 rows (script)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_bands_two_repetition_edges/cells.csv",
+   "protocol": "edges run, pooled20/transductive/grid k1j0",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 0-19",
+   "contains": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 0-9",
+    "MIMIC-CXR insurance seed files, random splits, seeds 10-19"
+   ],
+   "overlaps": [],
+   "same_fits_as": "2026-11_bands_two_repetition_edges/cells.csv, edges run, s0_9/transductive/grid k1j0; edges run, s10_19/transductive/grid k1j0",
+   "what_differs_from_the_first_reading": "Seeds 0 to 19 of the 15 insurance cells: the two-repetition quantum arm is fitted again at every point of grid k1j0 (bandwidths from 2 down to 1/32, C up to 10,000) with no iteration cap, while the tuned RBF SVM is the stored fit of the wide-grid run and the best classical model is a stored fit of 2026-11_bands_tuned_quantum, not of the wide-grid run; preprocessing arm transductive; the 20 seeds of the two seed sets are read together, without a new fit.",
+   "readme_presents_as": "sensitivity check",
+   "readme_quote": "README.md:3: Post hoc sensitivity analysis, not confirmatory: specified on 20 Nov 2026 after every result of `results/2026-11_bands_two_repetition_widegrid` (the wide-grid run) was known.",
+   "evidence": "2026-11_bands_two_repetition_edges/run.py:5-14 (same rows, split, features and folds as the wide-grid run; only the quantum arm is fitted), 52 (bandwidths); analyze.py:9-13, 311 (every other model from the stores that the wide-grid run used: the tuned RBF SVM from the wide-grid run itself, the best classical model from the tracked rows of 2026-11_bands_tuned_quantum, 2026-11_bands_tuned_quantum_widegrid/analyze.py:96-100); README.md:3-6, 12-13; the pooled rows equal the average of the two seed sets in 2100 of 2100 rows (script)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_bands_two_repetition_edges/cells.csv",
+   "protocol": "edges run, pooled20/transductive/grid k2j0",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 0-19",
+   "contains": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 0-9",
+    "MIMIC-CXR insurance seed files, random splits, seeds 10-19"
+   ],
+   "overlaps": [],
+   "same_fits_as": "2026-11_bands_two_repetition_edges/cells.csv, edges run, s0_9/transductive/grid k2j0; edges run, s10_19/transductive/grid k2j0",
+   "what_differs_from_the_first_reading": "Seeds 0 to 19 of the 15 insurance cells: the two-repetition quantum arm is fitted again at every point of grid k2j0 (bandwidths from 2 down to 1/64, C up to 10,000) with no iteration cap, while the tuned RBF SVM is the stored fit of the wide-grid run and the best classical model is a stored fit of 2026-11_bands_tuned_quantum, not of the wide-grid run; preprocessing arm transductive; the 20 seeds of the two seed sets are read together, without a new fit.",
+   "readme_presents_as": "sensitivity check",
+   "readme_quote": "README.md:3: Post hoc sensitivity analysis, not confirmatory: specified on 20 Nov 2026 after every result of `results/2026-11_bands_two_repetition_widegrid` (the wide-grid run) was known.",
+   "evidence": "2026-11_bands_two_repetition_edges/run.py:5-14 (same rows, split, features and folds as the wide-grid run; only the quantum arm is fitted), 52 (bandwidths); analyze.py:9-13, 311 (every other model from the stores that the wide-grid run used: the tuned RBF SVM from the wide-grid run itself, the best classical model from the tracked rows of 2026-11_bands_tuned_quantum, 2026-11_bands_tuned_quantum_widegrid/analyze.py:96-100); README.md:3-6, 12-13; the pooled rows equal the average of the two seed sets in 2100 of 2100 rows (script)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_bands_two_repetition_edges/cells.csv",
+   "protocol": "edges run, pooled20/transductive/grid k3j0",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR insurance seed files, random splits, seeds 0-19",
+   "contains": [
+    "MIMIC-CXR insurance seed files, random splits, seeds 0-9",
+    "MIMIC-CXR insurance seed files, random splits, seeds 10-19"
+   ],
+   "overlaps": [],
+   "same_fits_as": "2026-11_bands_two_repetition_edges/cells.csv, edges run, s0_9/transductive/grid k3j0; edges run, s10_19/transductive/grid k3j0",
+   "what_differs_from_the_first_reading": "Seeds 0 to 19 of the 15 insurance cells: the two-repetition quantum arm is fitted again at every point of grid k3j0 (bandwidths from 2 down to 1/128, C up to 10,000) with no iteration cap, while the tuned RBF SVM is the stored fit of the wide-grid run and the best classical model is a stored fit of 2026-11_bands_tuned_quantum, not of the wide-grid run; preprocessing arm transductive; the 20 seeds of the two seed sets are read together, without a new fit.",
+   "readme_presents_as": "sensitivity check",
+   "readme_quote": "README.md:3: Post hoc sensitivity analysis, not confirmatory: specified on 20 Nov 2026 after every result of `results/2026-11_bands_two_repetition_widegrid` (the wide-grid run) was known.",
+   "evidence": "2026-11_bands_two_repetition_edges/run.py:5-14 (same rows, split, features and folds as the wide-grid run; only the quantum arm is fitted), 52 (bandwidths); analyze.py:9-13, 311 (every other model from the stores that the wide-grid run used: the tuned RBF SVM from the wide-grid run itself, the best classical model from the tracked rows of 2026-11_bands_tuned_quantum, 2026-11_bands_tuned_quantum_widegrid/analyze.py:96-100); README.md:3-6, 12-13; the pooled rows equal the average of the two seed sets in 2100 of 2100 rows (script)",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_two_repetition_finding_labels_widegrid/train_only_cells.csv",
+   "protocol": "wide-grid run, seeds 0 to 9/train_only",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR seed files, rows with a definite finding label, random splits, seeds 0-9",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR seed files, rows with a definite finding label, random splits, seeds 10-19"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Seeds 0 to 9: the six finding labels fitted again with wide grids on both arms and no iteration cap, scaling fitted on the training rows only (primary arm), with ViT-B/32 as third encoder.",
+   "readme_presents_as": "sensitivity check",
+   "readme_quote": "README.md:10: The first run stated three limits: grids not extended, band-table preprocessing only, two encoders.",
+   "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:5-8 (labels, join, split and inner folds of the first run, its label reader called unchanged), 12-19 (what is fitted), 99 (ViT-B/32 join); RUNBOOK.md:1-12 (post hoc), 62-82 (grids, candidates); README.md:3-12; label_counts_vit.csv (rows of the third encoder); the pooled rows equal the average of the two seed sets in 1800 of 1800 rows per arm (script). The rows come from the same seed files as the insurance runs, with other rows kept and another stratified split; seed files 0 to 9 and 10 to 19 share part of their images",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_two_repetition_finding_labels_widegrid/train_only_holdout_cells.csv",
+   "protocol": "wide-grid run, seeds 10 to 19/train_only",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR seed files, rows with a definite finding label, random splits, seeds 10-19",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR seed files, rows with a definite finding label, random splits, seeds 0-9"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Seeds 10 to 19 instead of 0 to 9: the six finding labels fitted again with wide grids on both arms and no iteration cap, scaling fitted on the training rows only (primary arm), with ViT-B/32 as third encoder; read after the tables of seeds 0 to 9 were frozen.",
+   "readme_presents_as": "replication on new data",
+   "readme_quote": "README.md:4: the tables of seeds 0 to 9 were frozen (`freeze.json`) and pushed before any test value of seeds 10 to 19 was read",
+   "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:5-8 (labels, join, split and inner folds of the first run, its label reader called unchanged), 12-19 (what is fitted), 99 (ViT-B/32 join); RUNBOOK.md:1-12 (post hoc), 62-82 (grids, candidates); README.md:3-12; label_counts_vit.csv (rows of the third encoder); the pooled rows equal the average of the two seed sets in 1800 of 1800 rows per arm (script). The rows come from the same seed files as the insurance runs, with other rows kept and another stratified split; seed files 0 to 9 and 10 to 19 share part of their images",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_two_repetition_finding_labels_widegrid/train_only_pooled20_cells.csv",
+   "protocol": "wide-grid run, 20 seeds pooled/train_only",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR seed files, rows with a definite finding label, random splits, seeds 0-19",
+   "contains": [
+    "MIMIC-CXR seed files, rows with a definite finding label, random splits, seeds 0-9",
+    "MIMIC-CXR seed files, rows with a definite finding label, random splits, seeds 10-19"
+   ],
+   "overlaps": [],
+   "same_fits_as": "2026-11_two_repetition_finding_labels_widegrid/train_only_cells.csv, wide-grid run, seeds 0 to 9/train_only; 2026-11_two_repetition_finding_labels_widegrid/train_only_holdout_cells.csv, wide-grid run, seeds 10 to 19/train_only",
+   "what_differs_from_the_first_reading": "Reads the 20 seeds of the two tables of this preprocessing arm together, without a new fit: the six finding labels fitted again with wide grids on both arms and no iteration cap, scaling fitted on the training rows only (primary arm), with ViT-B/32 as third encoder.",
+   "readme_presents_as": "same data computed again",
+   "readme_quote": "",
+   "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:5-8 (labels, join, split and inner folds of the first run, its label reader called unchanged), 12-19 (what is fitted), 99 (ViT-B/32 join); RUNBOOK.md:1-12 (post hoc), 62-82 (grids, candidates); README.md:3-12; label_counts_vit.csv (rows of the third encoder); the pooled rows equal the average of the two seed sets in 1800 of 1800 rows per arm (script). The rows come from the same seed files as the insurance runs, with other rows kept and another stratified split",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_two_repetition_finding_labels_widegrid/transductive_cells.csv",
+   "protocol": "wide-grid run, seeds 0 to 9/transductive",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR seed files, rows with a definite finding label, random splits, seeds 0-9",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR seed files, rows with a definite finding label, random splits, seeds 10-19"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Seeds 0 to 9: the six finding labels fitted again with wide grids on both arms and no iteration cap, band-table path, final scaling on training plus test rows, with ViT-B/32 as third encoder.",
+   "readme_presents_as": "sensitivity check",
+   "readme_quote": "README.md:10: The first run stated three limits: grids not extended, band-table preprocessing only, two encoders.",
+   "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:5-8 (labels, join, split and inner folds of the first run, its label reader called unchanged), 12-19 (what is fitted), 99 (ViT-B/32 join); RUNBOOK.md:1-12 (post hoc), 62-82 (grids, candidates); README.md:3-12; label_counts_vit.csv (rows of the third encoder); the pooled rows equal the average of the two seed sets in 1800 of 1800 rows per arm (script). The rows come from the same seed files as the insurance runs, with other rows kept and another stratified split; seed files 0 to 9 and 10 to 19 share part of their images",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_two_repetition_finding_labels_widegrid/transductive_holdout_cells.csv",
+   "protocol": "wide-grid run, seeds 10 to 19/transductive",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR seed files, rows with a definite finding label, random splits, seeds 10-19",
+   "contains": [],
+   "overlaps": [
+    "MIMIC-CXR seed files, rows with a definite finding label, random splits, seeds 0-9"
+   ],
+   "same_fits_as": "",
+   "what_differs_from_the_first_reading": "Seeds 10 to 19 instead of 0 to 9: the six finding labels fitted again with wide grids on both arms and no iteration cap, band-table path, final scaling on training plus test rows, with ViT-B/32 as third encoder; read after the tables of seeds 0 to 9 were frozen.",
+   "readme_presents_as": "replication on new data",
+   "readme_quote": "README.md:4: the tables of seeds 0 to 9 were frozen (`freeze.json`) and pushed before any test value of seeds 10 to 19 was read",
+   "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:5-8 (labels, join, split and inner folds of the first run, its label reader called unchanged), 12-19 (what is fitted), 99 (ViT-B/32 join); RUNBOOK.md:1-12 (post hoc), 62-82 (grids, candidates); README.md:3-12; label_counts_vit.csv (rows of the third encoder); the pooled rows equal the average of the two seed sets in 1800 of 1800 rows per arm (script). The rows come from the same seed files as the insurance runs, with other rows kept and another stratified split; seed files 0 to 9 and 10 to 19 share part of their images",
+   "not_used_for_status": ""
+  },
+  {
+   "source_file": "2026-11_two_repetition_finding_labels_widegrid/transductive_pooled20_cells.csv",
+   "protocol": "wide-grid run, 20 seeds pooled/transductive",
+   "cell_prefix": "",
+   "data_unit": "MIMIC-CXR seed files, rows with a definite finding label, random splits, seeds 0-19",
+   "contains": [
+    "MIMIC-CXR seed files, rows with a definite finding label, random splits, seeds 0-9",
+    "MIMIC-CXR seed files, rows with a definite finding label, random splits, seeds 10-19"
+   ],
+   "overlaps": [],
+   "same_fits_as": "2026-11_two_repetition_finding_labels_widegrid/transductive_cells.csv, wide-grid run, seeds 0 to 9/transductive; 2026-11_two_repetition_finding_labels_widegrid/transductive_holdout_cells.csv, wide-grid run, seeds 10 to 19/transductive",
+   "what_differs_from_the_first_reading": "Reads the 20 seeds of the two tables of this preprocessing arm together, without a new fit: the six finding labels fitted again with wide grids on both arms and no iteration cap, band-table path, final scaling on training plus test rows, with ViT-B/32 as third encoder.",
+   "readme_presents_as": "same data computed again",
+   "readme_quote": "",
+   "evidence": "2026-11_two_repetition_finding_labels_widegrid/run.py:5-8 (labels, join, split and inner folds of the first run, its label reader called unchanged), 12-19 (what is fitted), 99 (ViT-B/32 join); RUNBOOK.md:1-12 (post hoc), 62-82 (grids, candidates); README.md:3-12; label_counts_vit.csv (rows of the third encoder); the pooled rows equal the average of the two seed sets in 1800 of 1800 rows per arm (script). The rows come from the same seed files as the insurance runs, with other rows kept and another stratified split",
+   "not_used_for_status": ""
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+% src: results/2026-11_extract/ (vit16_cells.csv, vit16_readings.md)
+% data: data/k_vit16_cells.csv <- results/2026-11_extract_train_only/vit16_cells.csv (commit b3c0cff9de, md5 29681772fd58b750b6e135b897b8bc49)
+% data: data/k_vit16_readings.md <- results/2026-11_extract_train_only/vit16_readings.md (commit b3c0cff9de, md5 bf472e38167d1eaa6ad3774529c0970f)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{Pooling and patch size at every qubit count: test F$_1$ of the quantum kernel SVM minus the class-balanced RBF SVM (mean over ten seeds) for ViT-B/32 and ViT-B/16 (in21k) with the CLS token or the mean of the patch tokens, 2 to 16 qubits (MIMIC-CXR embeddings, insurance label).}
+\label{tab:pooling_patch}
+\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{lrrrrrrrrrrrr}
+\toprule
+\textbf{Encoder variant} & $q=2$ & 3 & 4 & 5 & 6 & 8 & 9 & 10 & 11 & 12 & 16 & \textbf{mean} \\
+\midrule
+ViT-B/32, CLS & \lcell{\rev{$-$\pcn{0.004}{0.4}}} & \tcell{\pcn{0.000}{0.0}} & \wcell{\rev{+\pcn{0.010}{1.0}}} & \wcell{\rev{+\pcn{0.007}{0.7}}} & \wcell{\rev{+\pcn{0.005}{0.5}}} & \wcell{+\pcn{0.004}{0.4}} & \lcell{\rev{$-$\pcn{0.003}{0.3}}} & \wcell{\rev{+\pcn{0.002}{0.2}}} & \tcell{\rev{\pcn{0.000}{0.0}}} & \wcell{\rev{+\pcn{0.001}{0.1}}} & \tcell{\rev{\pcn{0.000}{0.0}}} & \rev{+\pcn{0.002}{0.2}} \\
+ViT-B/32, mean patch & \wcell{\rev{+\pcn{0.003}{0.3}}} & \wcell{\rev{+\pcn{0.006}{0.6}}} & \wcell{+\pcn{0.002}{0.2}} & \wcell{\rev{+\pcn{0.011}{1.1}}} & \wcell{\rev{+\pcn{0.003}{0.3}}} & \wcell{\rev{+\pcn{0.006}{0.6}}} & \wcell{+\pcn{0.006}{0.6}} & \lcell{\rev{$-$\pcn{0.005}{0.5}}} & \wcell{\rev{+\pcn{0.005}{0.5}}} & \wcell{\rev{+\pcn{0.004}{0.4}}} & \lcell{\rev{$-$\pcn{0.007}{0.7}}} & \rev{+\pcn{0.003}{0.3}} \\
+ViT-B/16, CLS & \lcell{\rev{$-$\pcn{0.013}{1.3}}} & \lcell{\rev{$-$\pcn{0.004}{0.4}}} & \wcell{\rev{+\pcn{0.009}{0.9}}} & \wcell{\rev{+\pcn{0.018}{1.8}}} & \wcell{\rev{+\pcn{0.013}{1.3}}} & \wcell{\rev{+\pcn{0.006}{0.6}}} & \wcell{\rev{+\pcn{0.004}{0.4}}} & \lcell{\rev{$-$\pcn{0.003}{0.3}}} & \lcell{\rev{$-$\pcn{0.002}{0.2}}} & \lcell{$-$\pcn{0.004}{0.4}} & \lcell{\rev{$-$\pcn{0.004}{0.4}}} & \rev{+\pcn{0.002}{0.2}} \\
+ViT-B/16, mean patch & \lcell{$-$\pcn{0.004}{0.4}} & \lcell{\rev{$-$\pcn{0.001}{0.1}}} & \tcell{\rev{\pcn{0.000}{0.0}}} & \wcell{\rev{+\pcn{0.003}{0.3}}} & \lcell{$-$\pcn{0.006}{0.6}} & \lcell{\rev{$-$\pcn{0.004}{0.4}}} & \lcell{\rev{$-$\pcn{0.001}{0.1}}} & \wcell{+\pcn{0.007}{0.7}} & \wcell{\rev{+\pcn{0.003}{0.3}}} & \lcell{\rev{$-$\pcn{0.002}{0.2}}} & \lcell{\rev{$-$\pcn{0.006}{0.6}}} & $-$\pcn{0.001}{0.1} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Green: quantum kernel ahead, red: behind, no shading: within \pts{0.0005}{0.05}; no cell is significant after Holm correction over the 44 cells, but that test needs all ten seeds to agree (the best cell has 9 of 10), so it has little power. \rev{Pooling (CLS minus mean patch, contrast averaged over $q$, 95 percent bootstrap interval over seeds): ViT-B/32 $-$\pts{0.0010}{0.10} [$-$\pcn{0.0089}{0.89}, +\pts{0.0066}{0.66}], ViT-B/16 +\pts{0.0027}{0.27} [+\pcn{0.0004}{0.04}, +\pts{0.0051}{0.51}].} \rev{Patch size (ViT-B/16 minus ViT-B/32): CLS $-$\pts{0.0002}{0.02} [$-$\pcn{0.0067}{0.67}, +\pts{0.0083}{0.83}], mean patch $-$\pts{0.0040}{0.40} [$-$\pcn{0.0112}{1.12}, +\pts{0.0035}{0.35}].} All four intervals lie inside $\pm0.02$, the margin set in the protocol, which is 4 to 7 times the typical contrast; the widest bound is 0.013. Patch size is confounded with the extraction device (CPU against GPU) in 7 of 10 seeds, but re-extracting three seeds on the other device changes the contrast by at most 0.0025. Proportions in percent; differences in percentage points.}
+\end{table}

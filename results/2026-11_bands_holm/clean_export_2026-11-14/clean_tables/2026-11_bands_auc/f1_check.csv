@@ -1,0 +1,52 @@
+arm,table,column,rows,max_abs_diff
+disc,cells,delta_mean,267,1.1102230246251565e-16
+disc,cells,two_lo90,267,9.8879238130678e-17
+disc,cells,two_hi90,267,9.8879238130678e-17
+disc,cells,clu_lo90,267,9.942133921692076e-17
+disc,cells,clu_hi90,267,9.974659986866641e-17
+disc,cells,p_signflip_two_sided,267,0.0
+disc,cells,p_holm_family,267,0.0
+disc,cells,p_holm_band,267,0.0
+disc,cells,verdict_holm,267,0.0
+disc,family_level,mean_delta,10,8.055622141567298e-17
+disc,family_level,two_lo90,10,9.80118763926896e-17
+disc,family_level,two_hi90,10,9.540979117872439e-17
+disc,family_level,p_signflip_two_sided,10,0.0
+disc,family_level,p_holm_band,10,0.0
+disc,family_level,verdict,10,0.0
+disc,store against part files,test_f1,300,8.326672684688674e-17
+disc,store against part files,test_auc,300,2.220446049250313e-16
+holdout,cells,delta_mean,267,1.1796119636642288e-16
+holdout,cells,two_lo90,267,9.8879238130678e-17
+holdout,cells,two_hi90,267,9.8879238130678e-17
+holdout,cells,clu_lo90,267,9.8879238130678e-17
+holdout,cells,clu_hi90,267,9.93129189996722e-17
+holdout,cells,p_signflip_two_sided,267,0.0
+holdout,cells,p_holm_family,267,0.0
+holdout,cells,p_holm_band,267,0.0
+holdout,cells,verdict_holm,267,0.0
+holdout,family_level,mean_delta,10,8.326672684688674e-17
+holdout,family_level,two_lo90,10,9.71445146547012e-17
+holdout,family_level,two_hi90,10,9.84455572616838e-17
+holdout,family_level,p_signflip_two_sided,10,0.0
+holdout,family_level,p_holm_band,10,0.0
+holdout,family_level,verdict,10,0.0
+holdout,store against part files,test_f1,300,8.326672684688674e-17
+holdout,store against part files,test_auc,300,2.220446049250313e-16
+pooled20,cells,delta_mean,267,1.6653345369377348e-16
+pooled20,cells,two_lo90,267,9.8879238130678e-17
+pooled20,cells,two_hi90,267,9.8879238130678e-17
+pooled20,cells,clu_lo90,267,9.8879238130678e-17
+pooled20,cells,clu_hi90,267,9.90960785651751e-17
+pooled20,cells,p_signflip_two_sided,267,1.1102230246251565e-16
+pooled20,cells,p_holm_family,267,1.1102230246251565e-16
+pooled20,cells,p_holm_band,267,8.326672684688674e-17
+pooled20,cells,verdict_holm,267,0.0
+pooled20,family_level,mean_delta,10,8.066464163292153e-17
+pooled20,family_level,two_lo90,10,7.155734338404329e-17
+pooled20,family_level,two_hi90,10,9.84455572616838e-17
+pooled20,family_level,p_signflip_two_sided,10,6.245004513516506e-17
+pooled20,family_level,p_holm_band,10,7.45931094670027e-17
+pooled20,family_level,verdict,10,0.0
+pooled20,store against part files,test_f1,300,8.326672684688674e-17
+pooled20,store against part files,test_auc,300,2.220446049250313e-16

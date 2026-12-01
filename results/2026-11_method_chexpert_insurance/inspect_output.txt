@@ -1,0 +1,27 @@
+records 615
+keys {'sex': 615, 'lung_lesion': 615, 'insurance_type': 615, 'atelectasis': 615, 'support_devices': 615, 'race': 615, 'pleural_effusion': 615, 'age': 615, 'pneumothorax': 615, 'cardiomegaly': 615, 'dataset': 615, 'image': 615, 'no_finding': 615, 'enlarged_cardiomediastinum': 615, 'patient': 615, 'airspace_opacity': 615, 'fracture': 615, 'study': 615, 'consolidation': 615, 'jpg_bytes': 615, 'pneumonia': 615, 'view': 615, 'pleural_other': 615, 'edema': 615}
+insurance_type {'Medicare': 165, 'Private Insurance': 317, 'Medicaid': 133}
+n_patients 513 images/patient dist {1: 435, 4: 1, 2: 60, 3: 15, 5: 1, 6: 1}
+patients with >1 insurance value 0
+n_studies 22 dup image ids 613 datasets {1: 615}
+sex {'Male': 325, 'Female': 290}
+race {'White': 298, 'Asian': 80, 'Other': 126, 'Unknown': 42, 'Pacific Islander': 14, 'Black': 53, 'Patient Refused': 2}
+view {0: 615}
+age mean 43.2 sd 12.8 min 18 max 64 nan 0
+finding no_finding {3: 615}
+finding enlarged_cardiomediastinum {0: 331, 1: 284}
+finding cardiomegaly {0: 514, 1: 101}
+finding airspace_opacity {0: 559, 1: 56}
+finding lung_lesion {0: 605, 1: 10}
+finding edema {0: 497, 1: 118}
+finding consolidation {0: 329, 1: 286}
+finding pneumonia {0: 584, 1: 31}
+finding atelectasis {0: 608, 1: 7}
+finding pneumothorax {0: 240, 1: 375}
+finding pleural_effusion {0: 258, 1: 357}
+finding pleural_other {0: 615}
+finding fracture {0: 566, 1: 49}
+finding support_devices {0: 532, 1: 35, 3: 48}
+image sizes {(320, 320): 615} modes {'L': 615} undecodable 0
+ins x sex {('Medicare', 'Male'): 80, ('Medicare', 'Female'): 85, ('Private Insurance', 'Female'): 135, ('Private Insurance', 'Male'): 182, ('Medicaid', 'Female'): 70, ('Medicaid', 'Male'): 63}
+ins x race {('Medicare', 'White'): 92, ('Medicare', 'Asian'): 18, ('Medicare', 'Other'): 27, ('Private Insurance', 'White'): 178, ('Private Insurance', 'Other'): 44, ('Medicare', 'Unknown'): 4, ('Private Insurance', 'Asian'): 55, ('Private Insurance', 'Unknown'): 22, ('Medicaid', 'Pacific Islander'): 7, ('Medicaid', 'Other'): 55, ('Medicare', 'Black'): 21, ('Medicaid', 'White'): 28, ('Private Insurance', 'Patient Refused'): 2, ('Medicaid', 'Unknown'): 16, ('Medicaid', 'Black'): 20, ('Medicaid', 'Asian'): 7, ('Private Insurance', 'Black'): 12, ('Private Insurance', 'Pacific Islander'): 4, ('Medicare', 'Pacific Islander'): 3}

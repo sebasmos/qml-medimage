@@ -1,0 +1,18 @@
+% src: results/2026-11_noise_v2/README.md (Headline table; noise_comparison.csv, noise_kernels_stats.csv). Depolarizing p1 = 0.001, p2 = 0.01, readout 0.02, MedSigLIP v2
+\begin{table}[!htbp]
+\centering\small
+\caption{Noise model: exact, 4096-shot and noisy (Aer density matrix) QSVM test F1 against the balanced linear and RBF SVMs, MedSigLIP v2; kernel change is the mean absolute difference on the train Gram against the exact kernel.}
+\label{tab:noise}
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.1}
+\fit{\begin{tabular}{ccccccrr}
+\toprule
+\multirow{2}{*}{\textbf{$q$}} & \multicolumn{5}{c}{\textbf{Mean test F1, 3 seeds, 400 training rows}} & \multicolumn{2}{c}{\textbf{Kernel change}} \\
+\cmidrule(lr){2-6}\cmidrule(lr){7-8}
+ & Exact & 4096 shots & Noisy (Aer) & Linear & RBF & Shots only & Noisy \\
+\midrule
+4 & \pcn{0.484}{48.4} & \pcn{0.506}{50.6} & \pcn{0.484}{48.4} & \pcn{0.499}{49.9} & \pcn{0.489}{48.9} & \pcn{0.0051}{0.51} & \pcn{0.0526}{5.26} \\
+6 & \pcn{0.500}{50.0} & \pcn{0.501}{50.1} & \pcn{0.501}{50.1} & \pcn{0.510}{51.0} & \pcn{0.504}{50.4} & \pcn{0.0050}{0.50} & \pcn{0.0636}{6.36} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{No collapse in any run. With 3 seeds the F1 differences are small against the seed-to-seed spread, and no significance test was run. Proportions in percent; differences in percentage points.}
+\end{table}

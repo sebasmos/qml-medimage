@@ -1,0 +1,35 @@
+arm,kind,classifier,rows,rows_differing_test_f1,max_abs_diff_test_f1,rows_differing_test_auc,rows_test_auc_moved_above_0_001,max_abs_diff_test_auc,rows_differing_hyperparams
+disc,"rerun cells (bands A, B)",logreg_bal,330,0,0.0,2,0,0.0002545392838960714,0
+disc,"rerun cells (bands A, B)",qsvm_bal,330,4,0.00870129870129871,106,0,0.00025100401606426015,0
+disc,"rerun cells (bands A, B)",qsvm_bal_b0.25,330,5,0.008078817733990218,73,0,0.00033467202141901353,0
+disc,"rerun cells (bands A, B)",qsvm_paper_bal,110,0,0.0,0,0,0.0,0
+disc,"rerun cells (bands A, B)",qsvm_paper_unbal,110,0,0.0,3,1,0.007056870070568766,0
+disc,"rerun cells (bands A, B)",qsvm_unbal,330,0,0.0,174,35,0.13922356091030796,0
+disc,"rerun cells (bands A, B)",svm_linear_bal,330,3,0.00853609356096241,138,0,0.0004119973632169538,0
+disc,"rerun cells (bands A, B)",svm_linear_unbal,330,0,0.0,201,120,0.30257086354647345,0
+disc,"rerun cells (bands A, B)",svm_rbf_bal,330,1,0.008225616921269108,120,0,0.0004151100041510647,1
+disc,"rerun cells (bands A, B)",svm_rbf_cv,330,7,0.016545601291364065,100,3,0.031375502008032186,39
+disc,"rerun cells (bands A, B)",svm_rbf_unbal,330,1,0.0033003300330032848,168,20,0.06941047482499785,1
+disc,best-classical cells (band C),hgb,80,13,0.0359702501690331,17,10,0.017988621151271866,4
+disc,best-classical cells (band C),logreg,80,0,0.0,1,0,8.302200083010192e-05,0
+disc,best-classical cells (band C),mlp,80,9,0.04274179888205076,27,7,0.045223146105549006,4
+disc,best-classical cells (band C),qsvm_bal,60,0,0.0,18,0,0.0002510040160641491,0
+disc,best-classical cells (band C),qsvm_bal_b0.25,60,1,0.0027931187710277805,12,0,0.00016969285593082528,0
+disc,best-classical cells (band C),rf,80,18,0.024370691037357728,34,6,0.004119973632168761,4
+disc,best-classical cells (band C),svm_rbf,80,2,0.0031225604996096834,17,0,0.0002510040160641491,0
+holdout,"rerun cells (bands A, B)",logreg_bal,330,0,0.0,0,0,0.0,0
+holdout,"rerun cells (bands A, B)",qsvm_bal,330,1,0.0029926679634894038,104,0,0.00033467202141912455,0
+holdout,"rerun cells (bands A, B)",qsvm_bal_b0.25,330,3,0.009119496855345965,63,0,0.0004183400267736559,0
+holdout,"rerun cells (bands A, B)",qsvm_paper_bal,110,0,0.0,0,0,0.0,0
+holdout,"rerun cells (bands A, B)",qsvm_paper_unbal,110,1,0.022510822510822426,8,1,0.008302200083022182,0
+holdout,"rerun cells (bands A, B)",qsvm_unbal,330,1,0.001960784313725511,143,27,0.1532797858099063,0
+holdout,"rerun cells (bands A, B)",svm_linear_bal,330,11,0.00941094457999303,120,0,0.00033467202141901353,0
+holdout,"rerun cells (bands A, B)",svm_linear_unbal,330,0,0.0,185,111,0.2285714285714286,0
+holdout,"rerun cells (bands A, B)",svm_rbf_bal,330,3,0.007905560600395323,96,0,0.00033467202141901353,1
+holdout,"rerun cells (bands A, B)",svm_rbf_cv,330,8,0.02064752197066222,74,5,0.025435073627844806,36
+holdout,"rerun cells (bands A, B)",svm_rbf_unbal,330,3,0.0187003272557269,146,10,0.021170610211706076,1
+holdout,best-classical cells (band C),hgb,80,11,0.02339181286549713,14,9,0.011891709538669026,4
+holdout,best-classical cells (band C),logreg,80,0,0.0,0,0,0.0,0
+holdout,best-classical cells (band C),mlp,80,15,0.025910931174089158,28,10,0.009630552096305589,7
+holdout,best-classical cells (band C),rf,80,12,0.023487858719646815,37,9,0.010876840696117718,7
+holdout,best-classical cells (band C),svm_rbf,80,3,0.008604269293924494,29,1,0.004448246364413877,1

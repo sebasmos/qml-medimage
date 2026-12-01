@@ -1,0 +1,20 @@
+{
+ "union_9_11": 34428,
+ "pool_rows_in_orig_csv": 24126,
+ "has_pathology_agreement": 0.9632761336317666,
+ "orig_csv_has_pathology_rate": 0.4376191660449308,
+ "mine_has_pathology_rate": 0.4041283262869933,
+ "insurance_agreement": 1.0,
+ "pool_N": 34428,
+ "train_split": 27542,
+ "pool_private": 0.3055361914720576,
+ "pool_path": 0.523963053328686,
+ "Uncertainty_seed_to_seed_jaccard_mine_vs_aldo": [
+  0.09717221416059581,
+  0.03269775490272041
+ ],
+ "GradMatch_seed_to_seed_jaccard_mine_vs_aldo": [
+  0.09108879543897395,
+  0.03306003905441179
+ ]
+}

@@ -1,0 +1,17 @@
+reading,description,encoder,original_20_cells,original_20_verdict,original_20_mean_metric,groups_18_cells,groups_18_verdict,groups_18_mean_metric,difference_18_minus_20,same_verdict
+R1,Importance rankings of quantum and RBF models agree (Spearman >= 0.8),medsiglip-v2,3 of 3,supported,0.9881419234360411,3 of 3,supported,0.9920634920634921,0.0039215686274509665,True
+R1,Importance rankings of quantum and RBF models agree (Spearman >= 0.8),rad-dino,3 of 3,supported,0.9910462086932675,3 of 3,supported,0.9980392156862745,0.006993006993006978,True
+R3,The most important component reflects patient age,medsiglip-v2,3 of 3,supported,0.35751005140189845,3 of 3,supported,0.3742759677913368,0.016765916389438362,True
+R3,The most important component reflects patient age,rad-dino,3 of 3,supported,0.3294422576363715,3 of 3,supported,0.36516493967240504,0.035722682036033515,True
+R4,Attribution is concentrated (top 3 qubits >= 50% of Shapley share),medsiglip-v2,3 of 3,supported,0.6044784972278808,3 of 3,supported,0.6191427805751327,0.014664283347251894,True
+R4,Attribution is concentrated (top 3 qubits >= 50% of Shapley share),rad-dino,3 of 3,supported,0.7569033040131675,3 of 3,supported,0.6602157490489268,-0.09668755496424075,True
+R7,Two-qubit correlators matter,medsiglip-v2,0 of 3,not supported,0.0033062306487859016,0 of 3,not supported,0.003976463163394086,0.0006702325146081844,True
+R7,Two-qubit correlators matter,rad-dino,0 of 3,not supported,-0.000176147476991619,0 of 3,not supported,0.0017318715354341992,0.0019080190124258181,True
+R8,Entanglement matters at circuit level,medsiglip-v2,0 of 3,not supported,-0.00028932836644335504,0 of 3,not supported,-0.0003893776863847386,-0.00010004931994138356,True
+R8,Entanglement matters at circuit level,rad-dino,0 of 3,not supported,-0.0001376091383461305,0 of 3,not supported,-0.0003214268281864733,-0.00018381768984034283,True
+R5,The rows on which quantum and RBF models disagree differ from the rest,medsiglip-v2,2 of 3,mixed,-0.18652334042495844,1 of 3,mixed,-0.08030373623734835,0.10621960418761009,True
+R5,The rows on which quantum and RBF models disagree differ from the rest,rad-dino,1 of 3,mixed,-0.1247893976488501,2 of 3,mixed,-0.16987783266074663,-0.045088435011896535,True
+R6,Entanglement entropy relates to the margin,medsiglip-v2,0 of 3,not supported,-0.016066138056608305,0 of 3,not supported,-0.005624560248662625,0.01044157780794568,True
+R6,Entanglement entropy relates to the margin,rad-dino,0 of 3,not supported,0.029708075025367153,0 of 3,not supported,0.030883589937441044,0.0011755149120738911,True
+R2,The fidelity kernel factorises over the qubits,medsiglip-v2,0 of 1,not supported,0.9998785504710341,0 of 1,not supported,0.9999891830816038,0.00011063261056964979,True
+R2,The fidelity kernel factorises over the qubits,rad-dino,0 of 1,not supported,0.9999989171371073,0 of 1,not supported,0.9999923240025501,-6.5931345571978994e-06,True

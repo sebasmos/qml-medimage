@@ -1,0 +1,20 @@
+reading_class,reading_kind,contrasts,families,contrasts_with_p,ahead_on_mean,behind_on_mean,equal_on_mean,no_mean_stored,ahead_raw_p_lt_0_05,behind_raw_p_lt_0_05,ahead_after_holm,behind_after_holm,ahead_after_holm_and_stored_holm,interval_above_0_no_p,interval_below_0_no_p
+repeat reading,other seeds or splits,16248,336,16060,9453,6776,19,0,5821,3039,94,140,86,28,17
+repeat reading,pooled seeds (overlaps a reading already counted),11843,396,11829,5351,6476,16,0,2650,3526,1922,2436,1901,0,0
+repeat reading,stored grids computed again,2090,193,2062,1126,964,0,0,602,335,365,80,357,6,3
+repeat reading,"wider or other tuning grid, or refit, of the same units",11772,615,11046,5309,6445,18,0,1911,2633,685,680,593,45,180
+repeat reading,sensitivity added after the results were seen,608,42,316,244,364,0,0,20,28,18,0,18,19,39
+repeat reading,other hardware,8052,244,8052,1519,6533,0,0,223,3038,21,746,21,0,0
+first reading,first seed set of the run,20353,1184,18309,9801,10545,7,0,5385,4629,161,1664,147,315,940
+repeat reading,other candidate set of the best classical model,3190,132,3190,1089,2101,0,0,37,995,0,587,0,0,0
+repeat reading,first seed set of the run,1497,73,1342,640,857,0,0,334,419,20,96,12,22,15
+first reading,"wider or other tuning grid, or refit, of the same units",571,46,520,207,364,0,0,84,160,79,6,76,1,33
+repeat reading,reference or restated rows of an earlier run,142,22,142,78,64,0,0,31,16,30,7,30,0,0
+repeat reading,larger candidate set of the best classical model,40,8,30,40,0,0,0,26,0,26,0,26,0,0
+first reading,other seeds or splits,78,26,56,32,46,0,0,6,3,1,0,1,1,1
+first reading,stored grids computed again,78,8,78,28,50,0,0,6,19,1,7,1,0,0
+first reading,reference or restated rows of an earlier run,153,8,87,88,65,0,0,8,32,3,21,0,55,2
+first reading,larger candidate set of the best classical model,30,5,0,21,9,0,0,0,0,0,0,0,4,1
+first reading,sensitivity added after the results were seen,400,57,304,158,242,0,0,10,24,3,5,3,0,0
+first reading,sensitivity selection of the same fits,112,14,0,56,56,0,0,0,0,0,0,0,34,33
+repeat reading,sensitivity selection of the same fits,1982,48,1982,590,1392,0,0,21,686,0,224,0,0,0

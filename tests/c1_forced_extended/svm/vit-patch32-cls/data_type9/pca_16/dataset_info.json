@@ -1,0 +1,22 @@
+{
+  "experiment": {
+    "type": "Classical SVM C=1",
+    "date": "2026-04-07 17:52:31",
+    "pca_components": 16,
+    "C": 1.0
+  },
+  "data": {
+    "source_path": "/orcd/pool/006/lceli_shared/DATASET/qml-mimic-cxr-embeddings/vit-base-patch32-224-embeddings/20-seeds/seed_0/data_type9_n2371_cls_embedding.parquet"
+  },
+  "seed": 0,
+  "samples": {
+    "total": 2371,
+    "train": 1896,
+    "val": 237,
+    "test": 238
+  },
+  "classes": [
+    "Medicaid_Medicare",
+    "Private"
+  ]
+}

@@ -1,0 +1,121 @@
+scope,line,contrasts,families,contrasts_with_p,ahead_on_mean,behind_on_mean,equal_on_mean,no_mean_stored,ahead_raw_p_lt_0_05,behind_raw_p_lt_0_05,ahead_after_holm,behind_after_holm,ahead_after_holm_and_stored_holm,interval_above_0_no_p,interval_below_0_no_p
+count 1: stored rows and every new row,candidate leads on new data (run 17),50,37,50,40,10,0,0,20,0,18,0,7,0,0
+count 1: stored rows and every new row,covariant kernel on echo clip sets (P2 gate),18,6,0,3,15,0,0,0,0,0,0,0,1,12
+count 1: stored rows and every new row,data-matched entanglement,120,20,120,69,51,0,0,6,0,3,0,3,0,0
+count 1: stored rows and every new row,density-matrix classifier (P5 gate),30,5,0,1,29,0,0,0,0,0,0,0,0,26
+count 1: stored rows and every new row,encoding range,624,53,624,108,515,1,0,28,391,1,320,1,0,0
+count 1: stored rows and every new row,favourable regime,24743,525,24727,18759,5981,3,0,14561,2530,2915,195,2788,0,0
+count 1: stored rows and every new row,finite-shot sweep,468,66,468,26,442,0,0,1,360,1,310,1,0,0
+count 1: stored rows and every new row,geometry-guided kernel selection,60,6,60,14,46,0,0,0,0,0,0,0,0,0
+count 1: stored rows and every new row,"hybrid study, per q grid",1920,330,1418,439,1481,0,0,17,824,4,745,4,8,14
+count 1: stored rows and every new row,"hybrid study, permuted labels N1",103,28,103,46,57,0,0,0,2,0,0,0,0,0
+count 1: stored rows and every new row,"hybrid study, planted labels at q 64 to 256",48,6,48,37,11,0,0,25,4,21,4,21,0,0
+count 1: stored rows and every new row,"hybrid study, public data B01",168,14,168,77,91,0,0,37,69,34,60,32,0,0
+count 1: stored rows and every new row,"insurance bands, AUC",3076,127,3076,1649,1427,0,0,338,607,14,259,14,0,0
+count 1: stored rows and every new row,"insurance bands, earlier files",462,17,286,64,398,0,0,22,231,22,4,22,36,118
+count 1: stored rows and every new row,"insurance bands, pool draws",224,28,0,113,111,0,0,0,0,0,0,0,74,74
+count 1: stored rows and every new row,"insurance bands, tuned quantum SVM",6536,210,6536,2557,3965,14,0,279,1366,34,370,34,0,0
+count 1: stored rows and every new row,issues 55 to 57,984,123,984,414,570,0,0,74,135,16,71,16,0,0
+count 1: stored rows and every new row,"larger cohorts, S5 pool",801,23,18,410,391,0,0,0,0,0,0,0,210,134
+count 1: stored rows and every new row,"larger cohorts, S5 pool, richer input",72,4,0,28,44,0,0,0,0,0,0,0,12,19
+count 1: stored rows and every new row,learned bottleneck with connected two-body kernel (P4 gate),220,5,0,6,214,0,0,0,0,0,0,0,3,206
+count 1: stored rows and every new row,local-observable kernels under a device noise model (P6),288,24,0,19,269,0,0,0,0,0,0,0,0,205
+count 1: stored rows and every new row,"noise comparison, 3 seeds",12,6,0,3,9,0,0,0,0,0,0,0,0,0
+count 1: stored rows and every new row,noise model,292,58,292,99,193,0,0,1,31,0,2,0,0,0
+count 1: stored rows and every new row,"permuted-label null, comorbidity labels",54,2,54,15,39,0,0,0,6,0,0,0,0,0
+count 1: stored rows and every new row,"permuted-label null, finding labels",108,2,108,37,71,0,0,3,7,0,0,0,0,0
+count 1: stored rows and every new row,q2sar replication,93,93,0,46,47,0,0,0,0,0,0,0,40,36
+count 1: stored rows and every new row,re-uploading circuits on matched finding labels (P3 gate),284,24,0,19,265,0,0,0,0,0,0,0,3,224
+count 1: stored rows and every new row,reopened dead ends,228,114,228,29,199,0,0,3,130,1,126,1,0,0
+count 1: stored rows and every new row,scale v3,12286,378,11876,2578,9708,0,0,311,4182,27,994,27,31,85
+count 1: stored rows and every new row,stacking diversity,32,4,32,10,22,0,0,0,1,0,0,0,0,0
+count 1: stored rows and every new row,stored:2026-11_extract/summary.csv,142,2,142,57,85,0,0,5,14,0,0,0,0,0
+count 1: stored rows and every new row,stored:2026-11_method_best_classical/comparison.csv,807,103,747,92,715,0,0,8,532,0,368,0,19,4
+count 1: stored rows and every new row,stored:2026-11_method_chexpert_insurance/comparison.csv,340,20,340,171,169,0,0,21,25,0,2,0,0,0
+count 1: stored rows and every new row,stored:2026-11_method_chexpert_labels/comparison.csv,324,6,324,125,199,0,0,6,37,0,0,0,0,0
+count 1: stored rows and every new row,stored:2026-11_method_comorbidity_labels/comparison.csv,162,6,162,73,89,0,0,5,5,0,0,0,0,0
+count 1: stored rows and every new row,stored:2026-11_method_hybrid_kernels_pqk/b01b_cells.csv,8,8,8,5,3,0,0,3,2,3,2,3,0,0
+count 1: stored rows and every new row,stored:2026-11_method_hybrid_kernels_pqk/b02_contrasts.csv,72,6,72,40,32,0,0,14,9,4,0,3,0,0
+count 1: stored rows and every new row,stored:2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,637,129,603,324,313,0,0,82,84,49,60,18,7,5
+count 1: stored rows and every new row,stored:2026-11_method_hybrid_kernels_pqk/c1_contrasts.csv,252,14,252,196,56,0,0,120,27,105,25,101,0,0
+count 1: stored rows and every new row,stored:2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,340,34,340,135,205,0,0,31,68,5,33,1,0,0
+count 1: stored rows and every new row,stored:2026-11_method_hybrid_kernels_pqk/c2c_contrasts.csv,36,3,36,24,12,0,0,10,3,4,0,4,0,0
+count 1: stored rows and every new row,stored:2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv,431,36,431,148,283,0,0,41,79,15,50,6,0,0
+count 1: stored rows and every new row,stored:2026-11_method_hybrid_kernels_pqk/l56b_cells.csv,72,12,0,45,27,0,0,0,0,0,0,0,33,11
+count 1: stored rows and every new row,stored:2026-11_method_hybrid_kernels_pqk/l56c_cells.csv,54,9,0,28,26,0,0,0,0,0,0,0,19,9
+count 1: stored rows and every new row,stored:2026-11_method_larger_n/S9/A_covertype.csv,14,5,0,6,8,0,0,0,0,0,0,0,1,6
+count 1: stored rows and every new row,stored:2026-11_method_larger_n/S9/B_echo.csv,435,32,0,213,222,0,0,0,0,0,0,0,54,41
+count 1: stored rows and every new row,stored:2026-11_method_larger_n/S9/C_fairness.csv,2,1,0,1,1,0,0,0,0,0,0,0,0,1
+count 1: stored rows and every new row,stored:2026-11_method_larger_n/comparison.csv,512,16,480,242,238,0,32,115,91,0,8,0,0,0
+count 1: stored rows and every new row,stored:2026-11_method_mnist_fmnist/big_comparison.csv,2160,48,2160,800,1355,5,0,552,1046,69,68,69,0,0
+count 1: stored rows and every new row,stored:2026-11_method_mnist_fmnist/comparison.csv,3840,96,3840,2394,1388,58,0,1492,424,195,52,195,0,0
+count 1: stored rows and every new row,stored:2026-11_method_uci_datasets/comparison.csv,288,18,288,127,153,8,0,25,66,7,37,7,0,0
+count 1: stored rows and every new row,stored:2026-11_rerun_v2/comparison.csv,5743,253,5688,2618,3079,46,0,1207,1399,307,291,307,19,33
+count 1: stored rows and every new row,stored:2026-11_tier3_labels/labels_comparison.csv,120,4,120,63,57,0,0,8,6,0,0,0,0,0
+count 1: stored rows and every new row,stored:2026-11_tier3_labels/tier3_comparison.csv,45,3,45,20,25,0,0,1,2,0,0,0,0,0
+count 1: stored rows and every new row,subgroup behaviour,180,30,180,94,86,0,0,10,15,3,7,3,0,0
+count 1: stored rows and every new row,trained circuit T07,92,12,0,22,70,0,0,0,0,0,0,0,0,21
+count 1: stored rows and every new row,trained kernel,72,9,24,35,37,0,0,2,2,0,1,0,0,0
+count 1: stored rows and every new row,trained kernel on finding labels,18,2,18,9,9,0,0,0,0,0,0,0,0,0
+count 1: stored rows and every new row,two-repetition bands,5832,432,5832,1924,3908,0,0,135,1956,3,1171,3,0,0
+count 1: stored rows and every new row,two-repetition finding labels,11854,168,11854,3207,8647,0,0,214,4943,11,1417,11,0,0
+count 2: stored rows and first readings of new cells,candidate leads on new data (run 17),32,24,32,23,9,0,0,11,0,9,0,5,0,0
+count 2: stored rows and first readings of new cells,covariant kernel on echo clip sets (P2 gate),18,6,0,3,15,0,0,0,0,0,0,0,1,12
+count 2: stored rows and first readings of new cells,data-matched entanglement,120,20,120,69,51,0,0,6,0,3,0,3,0,0
+count 2: stored rows and first readings of new cells,density-matrix classifier (P5 gate),30,5,0,1,29,0,0,0,0,0,0,0,0,26
+count 2: stored rows and first readings of new cells,encoding range,504,43,504,85,418,1,0,22,312,1,249,1,0,0
+count 2: stored rows and first readings of new cells,favourable regime,8782,65,8782,6664,2116,2,0,5017,791,100,3,97,0,0
+count 2: stored rows and first readings of new cells,finite-shot sweep,468,66,468,26,442,0,0,1,360,1,310,1,0,0
+count 2: stored rows and first readings of new cells,geometry-guided kernel selection,60,6,60,14,46,0,0,0,0,0,0,0,0,0
+count 2: stored rows and first readings of new cells,"hybrid study, per q grid",1618,291,1392,277,1341,0,0,16,819,3,741,3,7,10
+count 2: stored rows and first readings of new cells,"hybrid study, permuted labels N1",103,28,103,46,57,0,0,0,2,0,0,0,0,0
+count 2: stored rows and first readings of new cells,"hybrid study, planted labels at q 64 to 256",48,6,48,37,11,0,0,25,4,21,4,21,0,0
+count 2: stored rows and first readings of new cells,"hybrid study, public data B01",168,14,168,77,91,0,0,37,69,34,60,32,0,0
+count 2: stored rows and first readings of new cells,"insurance bands, AUC",354,17,354,165,189,0,0,28,104,0,24,0,0,0
+count 2: stored rows and first readings of new cells,"insurance bands, earlier files",462,17,286,64,398,0,0,22,231,22,4,22,36,118
+count 2: stored rows and first readings of new cells,"insurance bands, pool draws",224,28,0,113,111,0,0,0,0,0,0,0,74,74
+count 2: stored rows and first readings of new cells,"insurance bands, tuned quantum SVM",1056,32,1056,379,673,4,0,60,285,0,0,0,0,0
+count 2: stored rows and first readings of new cells,issues 55 to 57,936,117,936,390,546,0,0,70,130,16,70,16,0,0
+count 2: stored rows and first readings of new cells,"larger cohorts, S5 pool",729,17,18,382,347,0,0,0,0,0,0,0,196,133
+count 2: stored rows and first readings of new cells,"larger cohorts, S5 pool, richer input",64,2,0,24,40,0,0,0,0,0,0,0,10,17
+count 2: stored rows and first readings of new cells,learned bottleneck with connected two-body kernel (P4 gate),220,5,0,6,214,0,0,0,0,0,0,0,3,206
+count 2: stored rows and first readings of new cells,local-observable kernels under a device noise model (P6),144,12,0,10,134,0,0,0,0,0,0,0,0,103
+count 2: stored rows and first readings of new cells,"noise comparison, 3 seeds",12,6,0,3,9,0,0,0,0,0,0,0,0,0
+count 2: stored rows and first readings of new cells,noise model,292,58,292,99,193,0,0,1,31,0,2,0,0,0
+count 2: stored rows and first readings of new cells,"permuted-label null, comorbidity labels",54,2,54,15,39,0,0,0,6,0,0,0,0,0
+count 2: stored rows and first readings of new cells,"permuted-label null, finding labels",108,2,108,37,71,0,0,3,7,0,0,0,0,0
+count 2: stored rows and first readings of new cells,q2sar replication,93,93,0,46,47,0,0,0,0,0,0,0,40,36
+count 2: stored rows and first readings of new cells,re-uploading circuits on matched finding labels (P3 gate),284,24,0,19,265,0,0,0,0,0,0,0,3,224
+count 2: stored rows and first readings of new cells,reopened dead ends,228,114,228,29,199,0,0,3,130,1,126,1,0,0
+count 2: stored rows and first readings of new cells,scale v3,924,28,924,185,739,0,0,26,342,0,0,0,0,0
+count 2: stored rows and first readings of new cells,stacking diversity,32,4,32,10,22,0,0,0,1,0,0,0,0,0
+count 2: stored rows and first readings of new cells,stored:2026-11_extract/summary.csv,142,2,142,57,85,0,0,5,14,0,0,0,0,0
+count 2: stored rows and first readings of new cells,stored:2026-11_method_best_classical/comparison.csv,186,24,126,49,137,0,0,2,87,0,38,0,19,4
+count 2: stored rows and first readings of new cells,stored:2026-11_method_chexpert_insurance/comparison.csv,340,20,340,171,169,0,0,21,25,0,2,0,0,0
+count 2: stored rows and first readings of new cells,stored:2026-11_method_chexpert_labels/comparison.csv,324,6,324,125,199,0,0,6,37,0,0,0,0,0
+count 2: stored rows and first readings of new cells,stored:2026-11_method_comorbidity_labels/comparison.csv,162,6,162,73,89,0,0,5,5,0,0,0,0,0
+count 2: stored rows and first readings of new cells,stored:2026-11_method_hybrid_kernels_pqk/b01b_cells.csv,8,8,8,5,3,0,0,3,2,3,2,3,0,0
+count 2: stored rows and first readings of new cells,stored:2026-11_method_hybrid_kernels_pqk/b02_contrasts.csv,72,6,72,40,32,0,0,14,9,4,0,3,0,0
+count 2: stored rows and first readings of new cells,stored:2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,566,111,560,278,288,0,0,66,80,36,56,10,1,2
+count 2: stored rows and first readings of new cells,stored:2026-11_method_hybrid_kernels_pqk/c1_contrasts.csv,252,14,252,196,56,0,0,120,27,105,25,101,0,0
+count 2: stored rows and first readings of new cells,stored:2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,300,30,300,121,179,0,0,29,58,5,32,1,0,0
+count 2: stored rows and first readings of new cells,stored:2026-11_method_hybrid_kernels_pqk/c2c_contrasts.csv,36,3,36,24,12,0,0,10,3,4,0,4,0,0
+count 2: stored rows and first readings of new cells,stored:2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv,383,32,383,128,255,0,0,35,73,13,46,5,0,0
+count 2: stored rows and first readings of new cells,stored:2026-11_method_hybrid_kernels_pqk/l56b_cells.csv,54,9,0,28,26,0,0,0,0,0,0,0,17,11
+count 2: stored rows and first readings of new cells,stored:2026-11_method_hybrid_kernels_pqk/l56c_cells.csv,54,9,0,28,26,0,0,0,0,0,0,0,19,9
+count 2: stored rows and first readings of new cells,stored:2026-11_method_larger_n/S9/A_covertype.csv,4,1,0,2,2,0,0,0,0,0,0,0,0,1
+count 2: stored rows and first readings of new cells,stored:2026-11_method_larger_n/S9/B_echo.csv,64,2,0,33,31,0,0,0,0,0,0,0,5,4
+count 2: stored rows and first readings of new cells,stored:2026-11_method_larger_n/S9/C_fairness.csv,2,1,0,1,1,0,0,0,0,0,0,0,0,1
+count 2: stored rows and first readings of new cells,stored:2026-11_method_larger_n/comparison.csv,512,16,480,242,238,0,32,115,91,0,8,0,0,0
+count 2: stored rows and first readings of new cells,stored:2026-11_method_mnist_fmnist/big_comparison.csv,2160,48,2160,800,1355,5,0,552,1046,69,68,69,0,0
+count 2: stored rows and first readings of new cells,stored:2026-11_method_mnist_fmnist/comparison.csv,3840,96,3840,2394,1388,58,0,1492,424,195,52,195,0,0
+count 2: stored rows and first readings of new cells,stored:2026-11_method_uci_datasets/comparison.csv,288,18,288,127,153,8,0,25,66,7,37,7,0,0
+count 2: stored rows and first readings of new cells,stored:2026-11_rerun_v2/comparison.csv,1011,60,956,441,566,4,0,223,279,55,83,55,19,33
+count 2: stored rows and first readings of new cells,stored:2026-11_tier3_labels/labels_comparison.csv,90,4,90,45,45,0,0,4,3,0,0,0,0,0
+count 2: stored rows and first readings of new cells,stored:2026-11_tier3_labels/tier3_comparison.csv,45,3,45,20,25,0,0,1,2,0,0,0,0,0
+count 2: stored rows and first readings of new cells,subgroup behaviour,180,30,180,94,86,0,0,10,15,3,7,3,0,0
+count 2: stored rows and first readings of new cells,trained circuit T07,32,6,0,10,22,0,0,0,0,0,0,0,0,6
+count 2: stored rows and first readings of new cells,trained kernel,72,9,24,35,37,0,0,2,2,0,1,0,0,0
+count 2: stored rows and first readings of new cells,trained kernel on finding labels,18,2,18,9,9,0,0,0,0,0,0,0,0,0
+count 2: stored rows and first readings of new cells,two-repetition bands,540,36,540,219,321,0,0,31,101,0,42,0,0,0
+count 2: stored rows and first readings of new cells,two-repetition finding labels,1920,32,1920,421,1499,0,0,38,923,0,0,0,0,0

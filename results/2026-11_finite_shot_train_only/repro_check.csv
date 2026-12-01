@@ -1,0 +1,6 @@
+reference,arm,ref_column,n_matched,max_abs_diff_f1,max_abs_diff_auc
+results/2026-11_rerun_v2/all_results.csv,q_exact,qsvm_bal,80,0.0135,0.00257
+results/2026-11_rerun_v2/all_results.csv,rbf_cv,svm_rbf_cv,80,0.0381,0.0219
+results/2026-11_rerun_v2/all_results.csv,rbf_bal,svm_rbf_bal,80,0.0112,0.00136
+"results/2026-11_scale_v2/scale_all.csv (q 64, seeds 0 to 2)",q_exact,qsvm_bal_test_f1,12,0.0187,
+"results/2026-11_scale_v2/scale_all.csv (q 64, seeds 0 to 2)",rbf_bal,rbf_bal_test_f1,12,0.00916,

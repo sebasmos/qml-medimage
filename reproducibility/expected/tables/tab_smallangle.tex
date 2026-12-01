@@ -1,0 +1,23 @@
+% data: data/prop_summary.csv <- results/2026-11_proposition_check/summary.csv (commit b97be1abdb, md5 4ba39b46c4d749346e074d5458ebe51f)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{The small-angle form of Proposition~\ref{prop:gaussian} under the bandwidth rule $\beta=1/\sqrt{q/16}$: relative error of the exponent (the remainder of Eq.~\ref{eq:smallangle} divided by $Q$) over pairs of rows, and absolute difference between the kernel entry and the Gaussian $e^{-Q}$.}
+\label{tab:smallangle}
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{ccccccccc}
+\toprule
+ & & \multicolumn{2}{c}{\textbf{Uniform inputs}} & \multicolumn{4}{c}{\textbf{Training rows of the three encoders}} & \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-8}
+$q$ & $\beta$ & \shortstack{Relative error\\of the exponent:\\mean} & Largest & \shortstack{Relative error\\of the exponent:\\mean} & Largest & \shortstack{Difference of\\kernel entries:\\mean} & Largest & \shortstack{Gaussian coefficient\\over default RBF\\coefficient} \\
+\midrule
+16 & 1.000 & 0.11 & 1.4 & 0.078 & 2.9 & 0.013 & 0.13 & 1.25 to 1.43 \\
+32 & 0.707 & 0.038 & 0.79 & 0.026 & 1.2 & 0.0062 & 0.072 & 1.18 to 1.33 \\
+64 & 0.500 & 0.015 & 0.12 & 0.0099 & 0.19 & 0.003 & 0.037 & 1.01 to 1.20 \\
+128 & 0.354 & 0.0069 & 0.038 & 0.0042 & 0.053 & 0.0014 & 0.015 & 0.90 to 1.11 \\
+256 & 0.250 & 0.0033 & 0.016 & 0.002 & 0.015 & 0.00063 & 0.0045 & 0.86 to 1.04 \\
+512 & 0.177 & 0.0016 & 0.0077 & 0.00095 & 0.0068 & 0.00029 & 0.0019 & 0.91 to 1.04 \\
+full & 0.118 or 0.144 & 0.00069 & 0.0032 & 0.00068 & 0.0047 & 0.00021 & 0.0017 & 1.04 to 1.25 \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Uniform inputs: 160 rows uniform in $[-1,1]^q$ per seed (12,720 pairs), five seeds. Training rows: 400 training rows per seed of the original subsets (79,800 pairs), five seeds, preprocessing fitted on the training rows; the largest value over the three encoders is shown. Full: every embedding dimension (1,152 for MedSigLIP, 768 for RAD-DINO and ViT-B/32; uniform inputs at 1,152). Last column: $\frac34\beta^2$ divided by the default coefficient $1/(q\,\mathrm{Var})$ of the RBF kernel, smallest and largest over the encoders. The check was specified after the main results. The proposition applies to the rows with $\beta\le\frac14$ (256 qubits and more).}
+\end{table}

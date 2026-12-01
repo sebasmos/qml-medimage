@@ -1,0 +1,15 @@
+metric,level,mode,proj,n_cells,delta_mean_over_cells,delta_min_cell,delta_max_cell,p_holm_min,n_behind,cells_behind,n_ahead,cells_ahead,n_no_detectable_difference,cells_no_detectable_difference
+test_f1,noiseless,exp,raw,2,0.00094120075,-0.0071306003,0.0090130018,0.20703125,0,,0,,2,RAD-DINO q 8; MedSigLIP q 8
+test_f1,noiseless,shots,psd,2,-0.0032852465,-0.010521866,0.0039513727,0.44921875,0,,0,,2,RAD-DINO q 8; MedSigLIP q 8
+test_f1,noiseless,shots,raw,2,-0.001540711,-0.0093573165,0.0062758944,0.46875,0,,0,,2,RAD-DINO q 8; MedSigLIP q 8
+test_f1,base,exp,psd,2,0.00077652451,-0.0095247575,0.011077806,0.1015625,0,,0,,2,RAD-DINO q 8; MedSigLIP q 8
+test_f1,base,exp,raw,2,0.0011050134,-0.010317291,0.012527318,0.05859375,0,,0,,2,RAD-DINO q 8; MedSigLIP q 8
+test_f1,base,shots,psd,2,-0.0027968212,-0.0087285894,0.003134947,0.45703125,0,,0,,2,RAD-DINO q 8; MedSigLIP q 8
+test_f1,base,shots,raw,2,-0.0013041552,-0.0068957012,0.0042873909,0.73828125,0,,0,,2,RAD-DINO q 8; MedSigLIP q 8
+test_auc,noiseless,exp,raw,2,-0.0012785495,-0.0070070986,0.0044499997,0.16796875,0,,0,,2,RAD-DINO q 8; MedSigLIP q 8
+test_auc,noiseless,shots,psd,2,-0.010339645,-0.015043527,-0.005635764,0.01171875,1,MedSigLIP q 8,0,,1,RAD-DINO q 8
+test_auc,noiseless,shots,raw,2,-0.007975866,-0.012874026,-0.0030777057,0.0234375,1,MedSigLIP q 8,0,,1,RAD-DINO q 8
+test_auc,base,exp,psd,2,-6.0048764e-05,-0.0045549967,0.0044348991,0.44921875,0,,0,,2,RAD-DINO q 8; MedSigLIP q 8
+test_auc,base,exp,raw,2,-0.00010911725,-0.0046191616,0.0044009271,0.45703125,0,,0,,2,RAD-DINO q 8; MedSigLIP q 8
+test_auc,base,shots,psd,2,-0.0086858204,-0.01233654,-0.0050351012,0.05078125,0,,0,,2,RAD-DINO q 8; MedSigLIP q 8
+test_auc,base,shots,raw,2,-0.006189618,-0.01008546,-0.0022937761,0.11328125,0,,0,,2,RAD-DINO q 8; MedSigLIP q 8

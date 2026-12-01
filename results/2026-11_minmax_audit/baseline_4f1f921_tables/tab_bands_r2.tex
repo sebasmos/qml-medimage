@@ -1,0 +1,27 @@
+% data: data/r2b_family.csv <- results/2026-11_bands_two_repetition/family_level.csv (commit 83961fd36a, md5 4e270c68cdbec9fc82b872d877e7a2c3)
+% data: data/r2b_hold_family.csv <- results/2026-11_bands_two_repetition/holdout_family_level.csv (commit 961fd46e42, md5 befe815e1f232692522397b198533a3d)
+% data: data/r2b_replication.csv <- results/2026-11_bands_two_repetition/replication.csv (commit 961fd46e42, md5 e2c88a61ee2addcf484896ddf66672c6)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{The two-repetition feature map, which leads on engineered labels, on the insurance label: difference in test F$_1$ between the two-repetition quantum kernel SVM and each comparator, tuned and at $C=1$, on the two seed sets.}
+\label{tab:bands_r2}
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{>{\raggedright\arraybackslash}p{0.3\linewidth}rrrrrrc}
+\toprule
+ & \multicolumn{3}{c}{\textbf{Seeds 0 to 9}} & \multicolumn{3}{c}{\textbf{Seeds 10 to 19}} & \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+\textbf{Two-repetition quantum SVM} & Difference & 90\% interval & Holm $p$ & Difference & 90\% interval & Holm $p$ & \shortstack{Cells with the same\\result in both sets} \\
+\midrule
+Tuned, minus tuned RBF SVM & \tcell{+\pcn{0.0003}{0.03}} & [$-$\pcn{0.0035}{0.35}, +\pcn{0.0039}{0.39}] & 0.842 & \tcell{+\pcn{0.0009}{0.09}} & [$-$\pcn{0.0041}{0.41}, +\pcn{0.0056}{0.56}] & 1.000 & 15 of 15 \\
+Tuned, minus best of five tuned classical models on the same reduced features & \tcell{+\pcn{0.0019}{0.19}} & [$-$\pcn{0.0027}{0.27}, +\pcn{0.0065}{0.65}] & 0.305 & \tcell{+\pcn{0.0016}{0.16}} & [$-$\pcn{0.0035}{0.35}, +\pcn{0.0066}{0.66}] & 0.523 & 15 of 15 \\
+Tuned, minus best of ten tuned classical models & \slcell{$-$\pcn{0.0282}{2.82}} & [$-$\pcn{0.0431}{4.31}, $-$\pcn{0.0132}{1.32}] & 0.012 & \slcell{$-$\pcn{0.0261}{2.61}} & [$-$\pcn{0.0404}{4.04}, $-$\pcn{0.0126}{1.26}] & 0.018 & 14 of 15 \\
+For comparison: tuned RBF SVM minus best of ten tuned classical models & $-$\pcn{0.0285}{2.85} & -- & -- & $-$\pcn{0.0269}{2.69} & -- & -- & -- \\
+Tuned, minus tuned one-repetition quantum SVM & \tcell{+\pcn{0.0020}{0.20}} & [$-$\pcn{0.0015}{0.15}, +\pcn{0.0055}{0.55}] & 0.127 & \tcell{$-$\pcn{0.0005}{0.05}} & [$-$\pcn{0.0041}{0.41}, +\pcn{0.0030}{0.30}] & 0.609 & 15 of 15 \\
+\midrule
+$C=1$, minus tuned RBF SVM & \slcell{$-$\pcn{0.0177}{1.77}} & [$-$\pcn{0.0273}{2.73}, $-$\pcn{0.0082}{0.82}] & 0.023 & \slcell{$-$\pcn{0.0138}{1.38}} & [$-$\pcn{0.0218}{2.18}, $-$\pcn{0.0057}{0.57}] & 0.023 & 10 of 15 \\
+$C=1$, minus best of ten tuned classical models & \slcell{$-$\pcn{0.0462}{4.62}} & [$-$\pcn{0.0621}{6.21}, $-$\pcn{0.0300}{3.00}] & 0.012 & \slcell{$-$\pcn{0.0407}{4.07}} & [$-$\pcn{0.0567}{5.67}, $-$\pcn{0.0254}{2.54}] & 0.012 & 7 of 15 \\
+$C=1$, minus one-repetition quantum SVM at $C=1$ & \slcell{$-$\pcn{0.0118}{1.18}} & [$-$\pcn{0.0198}{1.98}, $-$\pcn{0.0035}{0.35}] & 0.012 & \slcell{$-$\pcn{0.0112}{1.12}} & [$-$\pcn{0.0179}{1.79}, $-$\pcn{0.0049}{0.49}] & 0.004 & 14 of 15 \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Test F$_1$ of the positive class, first model minus second, paired by seed, mean over 15 cells (three encoders, 4, 6, 8, 11 and 16 qubits) and ten seeds; the rescaling is that of the band tables. Tuned: $C$ and bandwidth by inner five-fold cross-validation on a grid of 30 points; the classical candidates and the tuned one-repetition model are the original ones of the tuned quantum arm. Interval: two-level patient-cluster bootstrap. Holm $p$: exact sign-flip test, corrected over the families of its band. Red: behind (corrected $p<0.05$ and interval below zero); no shading: no difference detected. Last column: cells of 15 with the same corrected result in both seed sets; the rule of the run asked for at least 13, and in no family is a cell ahead in one set and behind in the other. The row of the tuned RBF SVM is the difference of two family means over the same seeds and cells; no interval or test was computed for it (dashes). Proportions in percent; differences in percentage points.}
+\end{table}

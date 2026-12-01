@@ -1,0 +1,601 @@
+round,prep,model,q,seed,host,cpu,family,host_wide_grid_run,cpu_wide_grid_run,family_wide_grid_run,same_family
+r1,train_only,medsiglip-v2,4,0,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,4,1,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2516,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,4,2,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,4,3,node1430,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node1461,AMD EPYC 7542 32-Core Processor,haswell (AVX2),True
+r1,train_only,medsiglip-v2,4,4,node1393,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,node2003,AMD EPYC 7763 64-Core Processor,haswell (AVX2),False
+r1,train_only,medsiglip-v2,4,5,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,4,6,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2516,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,4,7,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,4,8,node1430,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node1461,AMD EPYC 7542 32-Core Processor,haswell (AVX2),True
+r1,train_only,medsiglip-v2,4,9,node1393,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,node2003,AMD EPYC 7763 64-Core Processor,haswell (AVX2),False
+r1,train_only,medsiglip-v2,4,10,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,4,11,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2516,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,4,12,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,4,13,node1430,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node1461,AMD EPYC 7542 32-Core Processor,haswell (AVX2),True
+r1,train_only,medsiglip-v2,4,14,node1393,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,node2003,AMD EPYC 7763 64-Core Processor,haswell (AVX2),False
+r1,train_only,medsiglip-v2,4,15,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,4,16,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2516,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,4,17,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,4,18,node1430,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node1461,AMD EPYC 7542 32-Core Processor,haswell (AVX2),True
+r1,train_only,medsiglip-v2,4,19,node1393,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,node2003,AMD EPYC 7763 64-Core Processor,haswell (AVX2),False
+r1,train_only,medsiglip-v2,6,0,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,6,1,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2516,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,6,2,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,6,3,node1430,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node1461,AMD EPYC 7542 32-Core Processor,haswell (AVX2),True
+r1,train_only,medsiglip-v2,6,4,node1393,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,node2003,AMD EPYC 7763 64-Core Processor,haswell (AVX2),False
+r1,train_only,medsiglip-v2,6,5,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,6,6,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2516,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,6,7,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,6,8,node1430,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node1461,AMD EPYC 7542 32-Core Processor,haswell (AVX2),True
+r1,train_only,medsiglip-v2,6,9,node1393,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,node2003,AMD EPYC 7763 64-Core Processor,haswell (AVX2),False
+r1,train_only,medsiglip-v2,6,10,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,6,11,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2516,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,6,12,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,6,13,node1430,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node1461,AMD EPYC 7542 32-Core Processor,haswell (AVX2),True
+r1,train_only,medsiglip-v2,6,14,node1393,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,node2003,AMD EPYC 7763 64-Core Processor,haswell (AVX2),False
+r1,train_only,medsiglip-v2,6,15,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,6,16,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2516,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,6,17,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,6,18,node1430,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node1461,AMD EPYC 7542 32-Core Processor,haswell (AVX2),True
+r1,train_only,medsiglip-v2,6,19,node1393,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,node2003,AMD EPYC 7763 64-Core Processor,haswell (AVX2),False
+r1,train_only,medsiglip-v2,8,0,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,8,1,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2516,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,8,2,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,8,3,node1430,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node1461,AMD EPYC 7542 32-Core Processor,haswell (AVX2),True
+r1,train_only,medsiglip-v2,8,4,node1393,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,node2003,AMD EPYC 7763 64-Core Processor,haswell (AVX2),False
+r1,train_only,medsiglip-v2,8,5,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,8,6,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2516,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,8,7,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,8,8,node1430,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node1461,AMD EPYC 7542 32-Core Processor,haswell (AVX2),True
+r1,train_only,medsiglip-v2,8,9,node1393,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,node2003,AMD EPYC 7763 64-Core Processor,haswell (AVX2),False
+r1,train_only,medsiglip-v2,8,10,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,8,11,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2516,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,8,12,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,8,13,node1430,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node1461,AMD EPYC 7542 32-Core Processor,haswell (AVX2),True
+r1,train_only,medsiglip-v2,8,14,node1393,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,node2003,AMD EPYC 7763 64-Core Processor,haswell (AVX2),False
+r1,train_only,medsiglip-v2,8,15,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,8,16,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2516,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,8,17,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,8,18,node1430,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node1461,AMD EPYC 7542 32-Core Processor,haswell (AVX2),True
+r1,train_only,medsiglip-v2,8,19,node1393,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,node2003,AMD EPYC 7763 64-Core Processor,haswell (AVX2),False
+r1,train_only,medsiglip-v2,11,0,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,11,1,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2516,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,11,2,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,11,3,node1430,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node1461,AMD EPYC 7542 32-Core Processor,haswell (AVX2),True
+r1,train_only,medsiglip-v2,11,4,node1393,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,node2003,AMD EPYC 7763 64-Core Processor,haswell (AVX2),False
+r1,train_only,medsiglip-v2,11,5,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,11,6,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2516,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,11,7,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,11,8,node1430,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node1461,AMD EPYC 7542 32-Core Processor,haswell (AVX2),True
+r1,train_only,medsiglip-v2,11,9,node1393,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,node2003,AMD EPYC 7763 64-Core Processor,haswell (AVX2),False
+r1,train_only,medsiglip-v2,11,10,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,11,11,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2516,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,11,12,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,11,13,node1430,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node1461,AMD EPYC 7542 32-Core Processor,haswell (AVX2),True
+r1,train_only,medsiglip-v2,11,14,node1393,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,node2003,AMD EPYC 7763 64-Core Processor,haswell (AVX2),False
+r1,train_only,medsiglip-v2,11,15,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,11,16,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2516,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,11,17,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,11,18,node1430,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node1461,AMD EPYC 7542 32-Core Processor,haswell (AVX2),True
+r1,train_only,medsiglip-v2,11,19,node1393,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,node2003,AMD EPYC 7763 64-Core Processor,haswell (AVX2),False
+r1,train_only,medsiglip-v2,16,0,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,16,1,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2516,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,16,2,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,16,3,node1621,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),node1461,AMD EPYC 7542 32-Core Processor,haswell (AVX2),False
+r1,train_only,medsiglip-v2,16,4,node1393,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,node2003,AMD EPYC 7763 64-Core Processor,haswell (AVX2),False
+r1,train_only,medsiglip-v2,16,5,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,16,6,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2516,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,16,7,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,16,8,node1430,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node1461,AMD EPYC 7542 32-Core Processor,haswell (AVX2),True
+r1,train_only,medsiglip-v2,16,9,node1393,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,node2003,AMD EPYC 7763 64-Core Processor,haswell (AVX2),False
+r1,train_only,medsiglip-v2,16,10,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,16,11,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2516,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,16,12,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,16,13,node1430,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node1461,AMD EPYC 7542 32-Core Processor,haswell (AVX2),True
+r1,train_only,medsiglip-v2,16,14,node1393,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,node2003,AMD EPYC 7763 64-Core Processor,haswell (AVX2),False
+r1,train_only,medsiglip-v2,16,15,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,16,16,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2516,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,16,17,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,medsiglip-v2,16,18,node1430,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node1461,AMD EPYC 7542 32-Core Processor,haswell (AVX2),True
+r1,train_only,medsiglip-v2,16,19,node1393,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,node2003,AMD EPYC 7763 64-Core Processor,haswell (AVX2),False
+r1,train_only,rad-dino,4,0,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2426,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,train_only,rad-dino,4,1,node5702-c1,INTEL(R) XEON(R) PLATINUM 8570,not surveyed,node2517,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),False
+r1,train_only,rad-dino,4,2,node1908,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,rad-dino,4,3,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node3203,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake (AVX-512 with BF16),True
+r1,train_only,rad-dino,4,4,node1363,Intel(R) Xeon(R) Gold 6238R CPU @ 2.20GHz,not surveyed,node2013,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,train_only,rad-dino,4,5,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2426,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,train_only,rad-dino,4,6,node5702-c1,INTEL(R) XEON(R) PLATINUM 8570,not surveyed,node2517,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),False
+r1,train_only,rad-dino,4,7,node1908,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,rad-dino,4,8,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node3203,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake (AVX-512 with BF16),True
+r1,train_only,rad-dino,4,9,node1363,Intel(R) Xeon(R) Gold 6238R CPU @ 2.20GHz,not surveyed,node2013,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,train_only,rad-dino,4,10,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2426,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,train_only,rad-dino,4,11,node2020,AMD EPYC 7513 32-Core Processor,haswell (AVX2),node2517,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),False
+r1,train_only,rad-dino,4,12,node1428,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,rad-dino,4,13,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node3203,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake (AVX-512 with BF16),True
+r1,train_only,rad-dino,4,14,node1363,Intel(R) Xeon(R) Gold 6238R CPU @ 2.20GHz,not surveyed,node2013,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,train_only,rad-dino,4,15,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2426,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,train_only,rad-dino,4,16,node2020,AMD EPYC 7513 32-Core Processor,haswell (AVX2),node2517,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),False
+r1,train_only,rad-dino,4,17,node1428,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,rad-dino,4,18,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node3203,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake (AVX-512 with BF16),True
+r1,train_only,rad-dino,4,19,node1363,Intel(R) Xeon(R) Gold 6238R CPU @ 2.20GHz,not surveyed,node2013,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,train_only,rad-dino,6,0,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2426,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,train_only,rad-dino,6,1,node5702-c1,INTEL(R) XEON(R) PLATINUM 8570,not surveyed,node2517,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),False
+r1,train_only,rad-dino,6,2,node1908,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,rad-dino,6,3,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node3203,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake (AVX-512 with BF16),True
+r1,train_only,rad-dino,6,4,node1363,Intel(R) Xeon(R) Gold 6238R CPU @ 2.20GHz,not surveyed,node2013,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,train_only,rad-dino,6,5,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2426,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,train_only,rad-dino,6,6,node5702-c1,INTEL(R) XEON(R) PLATINUM 8570,not surveyed,node2517,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),False
+r1,train_only,rad-dino,6,7,node1908,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,rad-dino,6,8,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node3203,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake (AVX-512 with BF16),True
+r1,train_only,rad-dino,6,9,node1363,Intel(R) Xeon(R) Gold 6238R CPU @ 2.20GHz,not surveyed,node2013,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,train_only,rad-dino,6,10,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2426,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,train_only,rad-dino,6,11,node2020,AMD EPYC 7513 32-Core Processor,haswell (AVX2),node2517,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),False
+r1,train_only,rad-dino,6,12,node1428,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,rad-dino,6,13,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node3203,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake (AVX-512 with BF16),True
+r1,train_only,rad-dino,6,14,node1363,Intel(R) Xeon(R) Gold 6238R CPU @ 2.20GHz,not surveyed,node2013,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,train_only,rad-dino,6,15,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2426,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,train_only,rad-dino,6,16,node2020,AMD EPYC 7513 32-Core Processor,haswell (AVX2),node2517,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),False
+r1,train_only,rad-dino,6,17,node1428,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,rad-dino,6,18,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node3203,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake (AVX-512 with BF16),True
+r1,train_only,rad-dino,6,19,node1363,Intel(R) Xeon(R) Gold 6238R CPU @ 2.20GHz,not surveyed,node2013,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,train_only,rad-dino,8,0,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2426,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,train_only,rad-dino,8,1,node5702-c1,INTEL(R) XEON(R) PLATINUM 8570,not surveyed,node2517,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),False
+r1,train_only,rad-dino,8,2,node1908,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,rad-dino,8,3,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node3203,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake (AVX-512 with BF16),True
+r1,train_only,rad-dino,8,4,node1363,Intel(R) Xeon(R) Gold 6238R CPU @ 2.20GHz,not surveyed,node2013,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,train_only,rad-dino,8,5,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2426,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,train_only,rad-dino,8,6,node5702-c1,INTEL(R) XEON(R) PLATINUM 8570,not surveyed,node2517,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),False
+r1,train_only,rad-dino,8,7,node1908,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,rad-dino,8,8,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node3203,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake (AVX-512 with BF16),True
+r1,train_only,rad-dino,8,9,node1363,Intel(R) Xeon(R) Gold 6238R CPU @ 2.20GHz,not surveyed,node2013,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,train_only,rad-dino,8,10,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2426,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,train_only,rad-dino,8,11,node2020,AMD EPYC 7513 32-Core Processor,haswell (AVX2),node2517,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),False
+r1,train_only,rad-dino,8,12,node1428,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,rad-dino,8,13,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node3203,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake (AVX-512 with BF16),True
+r1,train_only,rad-dino,8,14,node1363,Intel(R) Xeon(R) Gold 6238R CPU @ 2.20GHz,not surveyed,node2013,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,train_only,rad-dino,8,15,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2426,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,train_only,rad-dino,8,16,node2020,AMD EPYC 7513 32-Core Processor,haswell (AVX2),node2517,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),False
+r1,train_only,rad-dino,8,17,node1428,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,rad-dino,8,18,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node3203,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake (AVX-512 with BF16),True
+r1,train_only,rad-dino,8,19,node1363,Intel(R) Xeon(R) Gold 6238R CPU @ 2.20GHz,not surveyed,node2013,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,train_only,rad-dino,11,0,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2426,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,train_only,rad-dino,11,1,node5702-c1,INTEL(R) XEON(R) PLATINUM 8570,not surveyed,node2517,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),False
+r1,train_only,rad-dino,11,2,node1908,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,rad-dino,11,3,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node3203,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake (AVX-512 with BF16),True
+r1,train_only,rad-dino,11,4,node1363,Intel(R) Xeon(R) Gold 6238R CPU @ 2.20GHz,not surveyed,node2013,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,train_only,rad-dino,11,5,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2426,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,train_only,rad-dino,11,6,node5702-c1,INTEL(R) XEON(R) PLATINUM 8570,not surveyed,node2517,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),False
+r1,train_only,rad-dino,11,7,node1908,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,rad-dino,11,8,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node3203,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake (AVX-512 with BF16),True
+r1,train_only,rad-dino,11,9,node1363,Intel(R) Xeon(R) Gold 6238R CPU @ 2.20GHz,not surveyed,node2013,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,train_only,rad-dino,11,10,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2426,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,train_only,rad-dino,11,11,node2020,AMD EPYC 7513 32-Core Processor,haswell (AVX2),node2517,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),False
+r1,train_only,rad-dino,11,12,node1428,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,rad-dino,11,13,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node3203,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake (AVX-512 with BF16),True
+r1,train_only,rad-dino,11,14,node1363,Intel(R) Xeon(R) Gold 6238R CPU @ 2.20GHz,not surveyed,node2013,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,train_only,rad-dino,11,15,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2426,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,train_only,rad-dino,11,16,node2020,AMD EPYC 7513 32-Core Processor,haswell (AVX2),node2517,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),False
+r1,train_only,rad-dino,11,17,node1428,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,rad-dino,11,18,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node3203,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake (AVX-512 with BF16),True
+r1,train_only,rad-dino,11,19,node1363,Intel(R) Xeon(R) Gold 6238R CPU @ 2.20GHz,not surveyed,node2013,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,train_only,rad-dino,16,0,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2426,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,train_only,rad-dino,16,1,node5702-c1,INTEL(R) XEON(R) PLATINUM 8570,not surveyed,node2517,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),False
+r1,train_only,rad-dino,16,2,node1908,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,rad-dino,16,3,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node3203,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake (AVX-512 with BF16),True
+r1,train_only,rad-dino,16,4,node1363,Intel(R) Xeon(R) Gold 6238R CPU @ 2.20GHz,not surveyed,node2013,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,train_only,rad-dino,16,5,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2426,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,train_only,rad-dino,16,6,node5702-c1,INTEL(R) XEON(R) PLATINUM 8570,not surveyed,node2517,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),False
+r1,train_only,rad-dino,16,7,node1908,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,rad-dino,16,8,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node3203,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake (AVX-512 with BF16),True
+r1,train_only,rad-dino,16,9,node1363,Intel(R) Xeon(R) Gold 6238R CPU @ 2.20GHz,not surveyed,node2013,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,train_only,rad-dino,16,10,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2426,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,train_only,rad-dino,16,11,node2020,AMD EPYC 7513 32-Core Processor,haswell (AVX2),node2517,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),False
+r1,train_only,rad-dino,16,12,node1908,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,rad-dino,16,13,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node3203,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake (AVX-512 with BF16),True
+r1,train_only,rad-dino,16,14,node1363,Intel(R) Xeon(R) Gold 6238R CPU @ 2.20GHz,not surveyed,node2013,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,train_only,rad-dino,16,15,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2426,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,train_only,rad-dino,16,16,node2020,AMD EPYC 7513 32-Core Processor,haswell (AVX2),node2517,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),False
+r1,train_only,rad-dino,16,17,node1908,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,rad-dino,16,18,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node3203,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake (AVX-512 with BF16),True
+r1,train_only,rad-dino,16,19,node1363,Intel(R) Xeon(R) Gold 6238R CPU @ 2.20GHz,not surveyed,node2013,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,train_only,vit-b32-timm,4,0,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2515,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,train_only,vit-b32-timm,4,1,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1397,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,False
+r1,train_only,vit-b32-timm,4,2,node1429,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,vit-b32-timm,4,3,node1709,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1906,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,vit-b32-timm,4,4,node2011,AMD EPYC 7452 32-Core Processor,haswell (AVX2),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,vit-b32-timm,4,5,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2515,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,train_only,vit-b32-timm,4,6,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1397,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,False
+r1,train_only,vit-b32-timm,4,7,node1429,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,vit-b32-timm,4,8,node1709,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1906,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,vit-b32-timm,4,9,node2011,AMD EPYC 7452 32-Core Processor,haswell (AVX2),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,vit-b32-timm,4,10,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2515,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,train_only,vit-b32-timm,4,11,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1397,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,False
+r1,train_only,vit-b32-timm,4,12,node1429,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,vit-b32-timm,4,13,node1709,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1906,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,vit-b32-timm,4,14,node2011,AMD EPYC 7452 32-Core Processor,haswell (AVX2),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,vit-b32-timm,4,15,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2515,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,train_only,vit-b32-timm,4,16,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1397,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,False
+r1,train_only,vit-b32-timm,4,17,node1429,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,vit-b32-timm,4,18,node1709,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1906,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,vit-b32-timm,4,19,node2011,AMD EPYC 7452 32-Core Processor,haswell (AVX2),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,vit-b32-timm,6,0,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2515,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,train_only,vit-b32-timm,6,1,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1397,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,False
+r1,train_only,vit-b32-timm,6,2,node1429,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,vit-b32-timm,6,3,node1709,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1906,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,vit-b32-timm,6,4,node2011,AMD EPYC 7452 32-Core Processor,haswell (AVX2),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,vit-b32-timm,6,5,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2515,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,train_only,vit-b32-timm,6,6,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1397,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,False
+r1,train_only,vit-b32-timm,6,7,node1429,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,vit-b32-timm,6,8,node1709,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1906,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,vit-b32-timm,6,9,node2011,AMD EPYC 7452 32-Core Processor,haswell (AVX2),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,vit-b32-timm,6,10,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2515,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,train_only,vit-b32-timm,6,11,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1397,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,False
+r1,train_only,vit-b32-timm,6,12,node1429,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,vit-b32-timm,6,13,node1709,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1906,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,vit-b32-timm,6,14,node2011,AMD EPYC 7452 32-Core Processor,haswell (AVX2),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,vit-b32-timm,6,15,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2515,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,train_only,vit-b32-timm,6,16,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1397,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,False
+r1,train_only,vit-b32-timm,6,17,node1429,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,vit-b32-timm,6,18,node1709,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1906,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,vit-b32-timm,6,19,node2011,AMD EPYC 7452 32-Core Processor,haswell (AVX2),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,vit-b32-timm,8,0,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2515,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,train_only,vit-b32-timm,8,1,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1397,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,False
+r1,train_only,vit-b32-timm,8,2,node1429,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,vit-b32-timm,8,3,node1709,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1906,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,vit-b32-timm,8,4,node2011,AMD EPYC 7452 32-Core Processor,haswell (AVX2),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,vit-b32-timm,8,5,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2515,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,train_only,vit-b32-timm,8,6,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1397,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,False
+r1,train_only,vit-b32-timm,8,7,node1429,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,vit-b32-timm,8,8,node1709,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1906,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,vit-b32-timm,8,9,node2011,AMD EPYC 7452 32-Core Processor,haswell (AVX2),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,vit-b32-timm,8,10,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2515,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,train_only,vit-b32-timm,8,11,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1397,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,False
+r1,train_only,vit-b32-timm,8,12,node1429,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,vit-b32-timm,8,13,node1709,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1906,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,vit-b32-timm,8,14,node2011,AMD EPYC 7452 32-Core Processor,haswell (AVX2),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,vit-b32-timm,8,15,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2515,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,train_only,vit-b32-timm,8,16,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1397,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,False
+r1,train_only,vit-b32-timm,8,17,node1429,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,vit-b32-timm,8,18,node1709,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1906,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,vit-b32-timm,8,19,node2011,AMD EPYC 7452 32-Core Processor,haswell (AVX2),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,vit-b32-timm,11,0,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2515,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,train_only,vit-b32-timm,11,1,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1397,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,False
+r1,train_only,vit-b32-timm,11,2,node1429,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,vit-b32-timm,11,3,node1709,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1906,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,vit-b32-timm,11,4,node2011,AMD EPYC 7452 32-Core Processor,haswell (AVX2),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,vit-b32-timm,11,5,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2515,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,train_only,vit-b32-timm,11,6,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1397,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,False
+r1,train_only,vit-b32-timm,11,7,node1429,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,vit-b32-timm,11,8,node1709,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1906,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,vit-b32-timm,11,9,node2011,AMD EPYC 7452 32-Core Processor,haswell (AVX2),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,vit-b32-timm,11,10,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2515,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,train_only,vit-b32-timm,11,11,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1397,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,False
+r1,train_only,vit-b32-timm,11,12,node1429,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,vit-b32-timm,11,13,node1709,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1906,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,vit-b32-timm,11,14,node2011,AMD EPYC 7452 32-Core Processor,haswell (AVX2),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,vit-b32-timm,11,15,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2515,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,train_only,vit-b32-timm,11,16,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1397,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,False
+r1,train_only,vit-b32-timm,11,17,node1429,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,vit-b32-timm,11,18,node1709,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1906,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,vit-b32-timm,11,19,node2011,AMD EPYC 7452 32-Core Processor,haswell (AVX2),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,vit-b32-timm,16,0,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2515,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,train_only,vit-b32-timm,16,1,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1397,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,False
+r1,train_only,vit-b32-timm,16,2,node1429,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,vit-b32-timm,16,3,node1709,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1906,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,vit-b32-timm,16,4,node2011,AMD EPYC 7452 32-Core Processor,haswell (AVX2),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,vit-b32-timm,16,5,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2515,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,train_only,vit-b32-timm,16,6,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1397,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,False
+r1,train_only,vit-b32-timm,16,7,node1429,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,vit-b32-timm,16,8,node1709,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1906,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,vit-b32-timm,16,9,node2011,AMD EPYC 7452 32-Core Processor,haswell (AVX2),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,vit-b32-timm,16,10,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2515,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,train_only,vit-b32-timm,16,11,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1397,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,False
+r1,train_only,vit-b32-timm,16,12,node1429,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,vit-b32-timm,16,13,node1709,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1906,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,vit-b32-timm,16,14,node2011,AMD EPYC 7452 32-Core Processor,haswell (AVX2),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,vit-b32-timm,16,15,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2515,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,train_only,vit-b32-timm,16,16,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1397,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,False
+r1,train_only,vit-b32-timm,16,17,node1429,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,train_only,vit-b32-timm,16,18,node1709,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1906,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,train_only,vit-b32-timm,16,19,node2011,AMD EPYC 7452 32-Core Processor,haswell (AVX2),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,medsiglip-v2,4,0,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,4,1,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2516,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,4,2,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,4,3,node1430,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node1461,AMD EPYC 7542 32-Core Processor,haswell (AVX2),True
+r1,transductive,medsiglip-v2,4,4,node1393,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,node2003,AMD EPYC 7763 64-Core Processor,haswell (AVX2),False
+r1,transductive,medsiglip-v2,4,5,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,4,6,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2516,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,4,7,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,4,8,node1430,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node1461,AMD EPYC 7542 32-Core Processor,haswell (AVX2),True
+r1,transductive,medsiglip-v2,4,9,node1393,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,node2003,AMD EPYC 7763 64-Core Processor,haswell (AVX2),False
+r1,transductive,medsiglip-v2,4,10,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,4,11,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2516,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,4,12,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,4,13,node1430,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node1461,AMD EPYC 7542 32-Core Processor,haswell (AVX2),True
+r1,transductive,medsiglip-v2,4,14,node1393,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,node2003,AMD EPYC 7763 64-Core Processor,haswell (AVX2),False
+r1,transductive,medsiglip-v2,4,15,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,4,16,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2516,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,4,17,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,4,18,node1430,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node1461,AMD EPYC 7542 32-Core Processor,haswell (AVX2),True
+r1,transductive,medsiglip-v2,4,19,node1393,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,node2003,AMD EPYC 7763 64-Core Processor,haswell (AVX2),False
+r1,transductive,medsiglip-v2,6,0,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,6,1,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2516,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,6,2,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,6,3,node1430,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node1461,AMD EPYC 7542 32-Core Processor,haswell (AVX2),True
+r1,transductive,medsiglip-v2,6,4,node1393,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,node2003,AMD EPYC 7763 64-Core Processor,haswell (AVX2),False
+r1,transductive,medsiglip-v2,6,5,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,6,6,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2516,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,6,7,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,6,8,node1430,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node1461,AMD EPYC 7542 32-Core Processor,haswell (AVX2),True
+r1,transductive,medsiglip-v2,6,9,node1393,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,node2003,AMD EPYC 7763 64-Core Processor,haswell (AVX2),False
+r1,transductive,medsiglip-v2,6,10,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,6,11,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2516,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,6,12,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,6,13,node1430,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node1461,AMD EPYC 7542 32-Core Processor,haswell (AVX2),True
+r1,transductive,medsiglip-v2,6,14,node1393,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,node2003,AMD EPYC 7763 64-Core Processor,haswell (AVX2),False
+r1,transductive,medsiglip-v2,6,15,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,6,16,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2516,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,6,17,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,6,18,node1430,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node1461,AMD EPYC 7542 32-Core Processor,haswell (AVX2),True
+r1,transductive,medsiglip-v2,6,19,node1393,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,node2003,AMD EPYC 7763 64-Core Processor,haswell (AVX2),False
+r1,transductive,medsiglip-v2,8,0,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,8,1,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2516,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,8,2,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,8,3,node1430,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node1461,AMD EPYC 7542 32-Core Processor,haswell (AVX2),True
+r1,transductive,medsiglip-v2,8,4,node1393,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,node2003,AMD EPYC 7763 64-Core Processor,haswell (AVX2),False
+r1,transductive,medsiglip-v2,8,5,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,8,6,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2516,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,8,7,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,8,8,node1430,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node1461,AMD EPYC 7542 32-Core Processor,haswell (AVX2),True
+r1,transductive,medsiglip-v2,8,9,node1393,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,node2003,AMD EPYC 7763 64-Core Processor,haswell (AVX2),False
+r1,transductive,medsiglip-v2,8,10,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,8,11,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2516,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,8,12,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,8,13,node1430,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node1461,AMD EPYC 7542 32-Core Processor,haswell (AVX2),True
+r1,transductive,medsiglip-v2,8,14,node1393,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,node2003,AMD EPYC 7763 64-Core Processor,haswell (AVX2),False
+r1,transductive,medsiglip-v2,8,15,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,8,16,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2516,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,8,17,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,8,18,node1430,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node1461,AMD EPYC 7542 32-Core Processor,haswell (AVX2),True
+r1,transductive,medsiglip-v2,8,19,node1393,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,node2003,AMD EPYC 7763 64-Core Processor,haswell (AVX2),False
+r1,transductive,medsiglip-v2,11,0,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,11,1,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2516,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,11,2,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,11,3,node1430,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node1461,AMD EPYC 7542 32-Core Processor,haswell (AVX2),True
+r1,transductive,medsiglip-v2,11,4,node1393,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,node2003,AMD EPYC 7763 64-Core Processor,haswell (AVX2),False
+r1,transductive,medsiglip-v2,11,5,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,11,6,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2516,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,11,7,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,11,8,node1430,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node1461,AMD EPYC 7542 32-Core Processor,haswell (AVX2),True
+r1,transductive,medsiglip-v2,11,9,node1393,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,node2003,AMD EPYC 7763 64-Core Processor,haswell (AVX2),False
+r1,transductive,medsiglip-v2,11,10,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,11,11,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2516,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,11,12,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,11,13,node1430,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node1461,AMD EPYC 7542 32-Core Processor,haswell (AVX2),True
+r1,transductive,medsiglip-v2,11,14,node1393,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,node2003,AMD EPYC 7763 64-Core Processor,haswell (AVX2),False
+r1,transductive,medsiglip-v2,11,15,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,11,16,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2516,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,11,17,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,11,18,node1430,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node1461,AMD EPYC 7542 32-Core Processor,haswell (AVX2),True
+r1,transductive,medsiglip-v2,11,19,node1393,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,node2003,AMD EPYC 7763 64-Core Processor,haswell (AVX2),False
+r1,transductive,medsiglip-v2,16,0,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,16,1,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2516,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,16,2,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,16,3,node1430,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node1461,AMD EPYC 7542 32-Core Processor,haswell (AVX2),True
+r1,transductive,medsiglip-v2,16,4,node1393,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,node2003,AMD EPYC 7763 64-Core Processor,haswell (AVX2),False
+r1,transductive,medsiglip-v2,16,5,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,16,6,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2516,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,16,7,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,16,8,node1430,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node1461,AMD EPYC 7542 32-Core Processor,haswell (AVX2),True
+r1,transductive,medsiglip-v2,16,9,node1393,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,node2003,AMD EPYC 7763 64-Core Processor,haswell (AVX2),False
+r1,transductive,medsiglip-v2,16,10,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,16,11,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2516,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,16,12,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,16,13,node1430,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node1461,AMD EPYC 7542 32-Core Processor,haswell (AVX2),True
+r1,transductive,medsiglip-v2,16,14,node1393,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,node2003,AMD EPYC 7763 64-Core Processor,haswell (AVX2),False
+r1,transductive,medsiglip-v2,16,15,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,16,16,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2516,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,16,17,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,medsiglip-v2,16,18,node1430,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node1461,AMD EPYC 7542 32-Core Processor,haswell (AVX2),True
+r1,transductive,medsiglip-v2,16,19,node1393,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,node2003,AMD EPYC 7763 64-Core Processor,haswell (AVX2),False
+r1,transductive,rad-dino,4,0,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2426,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,transductive,rad-dino,4,1,node5702-c1,INTEL(R) XEON(R) PLATINUM 8570,not surveyed,node2517,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),False
+r1,transductive,rad-dino,4,2,node1908,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,rad-dino,4,3,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node3203,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake (AVX-512 with BF16),True
+r1,transductive,rad-dino,4,4,node1363,Intel(R) Xeon(R) Gold 6238R CPU @ 2.20GHz,not surveyed,node2013,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,transductive,rad-dino,4,5,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2426,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,transductive,rad-dino,4,6,node5702-c1,INTEL(R) XEON(R) PLATINUM 8570,not surveyed,node2517,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),False
+r1,transductive,rad-dino,4,7,node1908,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,rad-dino,4,8,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node3203,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake (AVX-512 with BF16),True
+r1,transductive,rad-dino,4,9,node1363,Intel(R) Xeon(R) Gold 6238R CPU @ 2.20GHz,not surveyed,node2013,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,transductive,rad-dino,4,10,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2426,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,transductive,rad-dino,4,11,node2020,AMD EPYC 7513 32-Core Processor,haswell (AVX2),node2517,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),False
+r1,transductive,rad-dino,4,12,node1428,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,rad-dino,4,13,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node3203,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake (AVX-512 with BF16),True
+r1,transductive,rad-dino,4,14,node1363,Intel(R) Xeon(R) Gold 6238R CPU @ 2.20GHz,not surveyed,node2013,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,transductive,rad-dino,4,15,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2426,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,transductive,rad-dino,4,16,node2020,AMD EPYC 7513 32-Core Processor,haswell (AVX2),node2517,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),False
+r1,transductive,rad-dino,4,17,node1428,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,rad-dino,4,18,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node3203,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake (AVX-512 with BF16),True
+r1,transductive,rad-dino,4,19,node1363,Intel(R) Xeon(R) Gold 6238R CPU @ 2.20GHz,not surveyed,node2013,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,transductive,rad-dino,6,0,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2426,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,transductive,rad-dino,6,1,node5702-c1,INTEL(R) XEON(R) PLATINUM 8570,not surveyed,node2517,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),False
+r1,transductive,rad-dino,6,2,node1908,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,rad-dino,6,3,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node3203,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake (AVX-512 with BF16),True
+r1,transductive,rad-dino,6,4,node1363,Intel(R) Xeon(R) Gold 6238R CPU @ 2.20GHz,not surveyed,node2013,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,transductive,rad-dino,6,5,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2426,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,transductive,rad-dino,6,6,node5702-c1,INTEL(R) XEON(R) PLATINUM 8570,not surveyed,node2517,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),False
+r1,transductive,rad-dino,6,7,node1908,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,rad-dino,6,8,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node3203,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake (AVX-512 with BF16),True
+r1,transductive,rad-dino,6,9,node1363,Intel(R) Xeon(R) Gold 6238R CPU @ 2.20GHz,not surveyed,node2013,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,transductive,rad-dino,6,10,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2426,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,transductive,rad-dino,6,11,node2020,AMD EPYC 7513 32-Core Processor,haswell (AVX2),node2517,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),False
+r1,transductive,rad-dino,6,12,node1428,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,rad-dino,6,13,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node3203,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake (AVX-512 with BF16),True
+r1,transductive,rad-dino,6,14,node1363,Intel(R) Xeon(R) Gold 6238R CPU @ 2.20GHz,not surveyed,node2013,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,transductive,rad-dino,6,15,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2426,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,transductive,rad-dino,6,16,node2020,AMD EPYC 7513 32-Core Processor,haswell (AVX2),node2517,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),False
+r1,transductive,rad-dino,6,17,node1428,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,rad-dino,6,18,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node3203,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake (AVX-512 with BF16),True
+r1,transductive,rad-dino,6,19,node1363,Intel(R) Xeon(R) Gold 6238R CPU @ 2.20GHz,not surveyed,node2013,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,transductive,rad-dino,8,0,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2426,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,transductive,rad-dino,8,1,node5702-c1,INTEL(R) XEON(R) PLATINUM 8570,not surveyed,node2517,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),False
+r1,transductive,rad-dino,8,2,node1908,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,rad-dino,8,3,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node3203,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake (AVX-512 with BF16),True
+r1,transductive,rad-dino,8,4,node1363,Intel(R) Xeon(R) Gold 6238R CPU @ 2.20GHz,not surveyed,node2013,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,transductive,rad-dino,8,5,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2426,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,transductive,rad-dino,8,6,node5702-c1,INTEL(R) XEON(R) PLATINUM 8570,not surveyed,node2517,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),False
+r1,transductive,rad-dino,8,7,node1908,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,rad-dino,8,8,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node3203,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake (AVX-512 with BF16),True
+r1,transductive,rad-dino,8,9,node1363,Intel(R) Xeon(R) Gold 6238R CPU @ 2.20GHz,not surveyed,node2013,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,transductive,rad-dino,8,10,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2426,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,transductive,rad-dino,8,11,node2020,AMD EPYC 7513 32-Core Processor,haswell (AVX2),node2517,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),False
+r1,transductive,rad-dino,8,12,node1428,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,rad-dino,8,13,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node3203,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake (AVX-512 with BF16),True
+r1,transductive,rad-dino,8,14,node1363,Intel(R) Xeon(R) Gold 6238R CPU @ 2.20GHz,not surveyed,node2013,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,transductive,rad-dino,8,15,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2426,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,transductive,rad-dino,8,16,node2020,AMD EPYC 7513 32-Core Processor,haswell (AVX2),node2517,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),False
+r1,transductive,rad-dino,8,17,node1428,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,rad-dino,8,18,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node3203,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake (AVX-512 with BF16),True
+r1,transductive,rad-dino,8,19,node1363,Intel(R) Xeon(R) Gold 6238R CPU @ 2.20GHz,not surveyed,node2013,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,transductive,rad-dino,11,0,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2426,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,transductive,rad-dino,11,1,node5702-c1,INTEL(R) XEON(R) PLATINUM 8570,not surveyed,node2517,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),False
+r1,transductive,rad-dino,11,2,node1908,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,rad-dino,11,3,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node3203,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake (AVX-512 with BF16),True
+r1,transductive,rad-dino,11,4,node1363,Intel(R) Xeon(R) Gold 6238R CPU @ 2.20GHz,not surveyed,node2013,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,transductive,rad-dino,11,5,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2426,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,transductive,rad-dino,11,6,node5702-c1,INTEL(R) XEON(R) PLATINUM 8570,not surveyed,node2517,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),False
+r1,transductive,rad-dino,11,7,node1908,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,rad-dino,11,8,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node3203,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake (AVX-512 with BF16),True
+r1,transductive,rad-dino,11,9,node1363,Intel(R) Xeon(R) Gold 6238R CPU @ 2.20GHz,not surveyed,node2013,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,transductive,rad-dino,11,10,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2426,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,transductive,rad-dino,11,11,node2020,AMD EPYC 7513 32-Core Processor,haswell (AVX2),node2517,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),False
+r1,transductive,rad-dino,11,12,node1428,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,rad-dino,11,13,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node3203,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake (AVX-512 with BF16),True
+r1,transductive,rad-dino,11,14,node1363,Intel(R) Xeon(R) Gold 6238R CPU @ 2.20GHz,not surveyed,node2013,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,transductive,rad-dino,11,15,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2426,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,transductive,rad-dino,11,16,node2020,AMD EPYC 7513 32-Core Processor,haswell (AVX2),node2517,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),False
+r1,transductive,rad-dino,11,17,node1428,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,rad-dino,11,18,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node3203,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake (AVX-512 with BF16),True
+r1,transductive,rad-dino,11,19,node1363,Intel(R) Xeon(R) Gold 6238R CPU @ 2.20GHz,not surveyed,node2013,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,transductive,rad-dino,16,0,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2426,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,transductive,rad-dino,16,1,node5702-c1,INTEL(R) XEON(R) PLATINUM 8570,not surveyed,node2517,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),False
+r1,transductive,rad-dino,16,2,node1908,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,rad-dino,16,3,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node3203,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake (AVX-512 with BF16),True
+r1,transductive,rad-dino,16,4,node1363,Intel(R) Xeon(R) Gold 6238R CPU @ 2.20GHz,not surveyed,node2013,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,transductive,rad-dino,16,5,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2426,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,transductive,rad-dino,16,6,node5702-c1,INTEL(R) XEON(R) PLATINUM 8570,not surveyed,node2517,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),False
+r1,transductive,rad-dino,16,7,node1908,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,rad-dino,16,8,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node3203,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake (AVX-512 with BF16),True
+r1,transductive,rad-dino,16,9,node1363,Intel(R) Xeon(R) Gold 6238R CPU @ 2.20GHz,not surveyed,node2013,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,transductive,rad-dino,16,10,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2426,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,transductive,rad-dino,16,11,node2020,AMD EPYC 7513 32-Core Processor,haswell (AVX2),node2517,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),False
+r1,transductive,rad-dino,16,12,node1428,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,rad-dino,16,13,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node3203,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake (AVX-512 with BF16),True
+r1,transductive,rad-dino,16,14,node1363,Intel(R) Xeon(R) Gold 6238R CPU @ 2.20GHz,not surveyed,node2013,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,transductive,rad-dino,16,15,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2426,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,transductive,rad-dino,16,16,node2020,AMD EPYC 7513 32-Core Processor,haswell (AVX2),node2517,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),False
+r1,transductive,rad-dino,16,17,node1428,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,rad-dino,16,18,node1708,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node3203,INTEL(R) XEON(R) PLATINUM 8562Y+,cooperlake (AVX-512 with BF16),True
+r1,transductive,rad-dino,16,19,node1363,Intel(R) Xeon(R) Gold 6238R CPU @ 2.20GHz,not surveyed,node2013,AMD EPYC 7513 32-Core Processor,haswell (AVX2),False
+r1,transductive,vit-b32-timm,4,0,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2515,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,transductive,vit-b32-timm,4,1,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1397,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,False
+r1,transductive,vit-b32-timm,4,2,node1429,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,vit-b32-timm,4,3,node1709,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1906,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,vit-b32-timm,4,4,node2011,AMD EPYC 7452 32-Core Processor,haswell (AVX2),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,vit-b32-timm,4,5,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2515,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,transductive,vit-b32-timm,4,6,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1397,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,False
+r1,transductive,vit-b32-timm,4,7,node1429,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,vit-b32-timm,4,8,node1709,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1906,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,vit-b32-timm,4,9,node2011,AMD EPYC 7452 32-Core Processor,haswell (AVX2),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,vit-b32-timm,4,10,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2515,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,transductive,vit-b32-timm,4,11,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1397,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,False
+r1,transductive,vit-b32-timm,4,12,node1429,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,vit-b32-timm,4,13,node1709,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1906,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,vit-b32-timm,4,14,node2011,AMD EPYC 7452 32-Core Processor,haswell (AVX2),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,vit-b32-timm,4,15,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2515,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,transductive,vit-b32-timm,4,16,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1397,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,False
+r1,transductive,vit-b32-timm,4,17,node1429,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,vit-b32-timm,4,18,node1709,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1906,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,vit-b32-timm,4,19,node2011,AMD EPYC 7452 32-Core Processor,haswell (AVX2),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,vit-b32-timm,6,0,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2515,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,transductive,vit-b32-timm,6,1,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1397,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,False
+r1,transductive,vit-b32-timm,6,2,node1429,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,vit-b32-timm,6,3,node1709,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1906,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,vit-b32-timm,6,4,node2011,AMD EPYC 7452 32-Core Processor,haswell (AVX2),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,vit-b32-timm,6,5,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2515,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,transductive,vit-b32-timm,6,6,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1397,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,False
+r1,transductive,vit-b32-timm,6,7,node1429,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,vit-b32-timm,6,8,node1709,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1906,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,vit-b32-timm,6,9,node2011,AMD EPYC 7452 32-Core Processor,haswell (AVX2),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,vit-b32-timm,6,10,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2515,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,transductive,vit-b32-timm,6,11,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1397,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,False
+r1,transductive,vit-b32-timm,6,12,node1429,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,vit-b32-timm,6,13,node1709,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1906,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,vit-b32-timm,6,14,node2011,AMD EPYC 7452 32-Core Processor,haswell (AVX2),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,vit-b32-timm,6,15,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2515,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,transductive,vit-b32-timm,6,16,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1397,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,False
+r1,transductive,vit-b32-timm,6,17,node1429,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,vit-b32-timm,6,18,node1709,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1906,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,vit-b32-timm,6,19,node2011,AMD EPYC 7452 32-Core Processor,haswell (AVX2),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,vit-b32-timm,8,0,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2515,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,transductive,vit-b32-timm,8,1,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1397,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,False
+r1,transductive,vit-b32-timm,8,2,node1429,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,vit-b32-timm,8,3,node1709,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1906,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,vit-b32-timm,8,4,node2011,AMD EPYC 7452 32-Core Processor,haswell (AVX2),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,vit-b32-timm,8,5,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2515,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,transductive,vit-b32-timm,8,6,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1397,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,False
+r1,transductive,vit-b32-timm,8,7,node1429,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,vit-b32-timm,8,8,node1709,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1906,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,vit-b32-timm,8,9,node2011,AMD EPYC 7452 32-Core Processor,haswell (AVX2),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,vit-b32-timm,8,10,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2515,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,transductive,vit-b32-timm,8,11,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1397,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,False
+r1,transductive,vit-b32-timm,8,12,node1429,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,vit-b32-timm,8,13,node1709,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1906,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,vit-b32-timm,8,14,node2011,AMD EPYC 7452 32-Core Processor,haswell (AVX2),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,vit-b32-timm,8,15,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2515,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,transductive,vit-b32-timm,8,16,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1397,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,False
+r1,transductive,vit-b32-timm,8,17,node1429,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,vit-b32-timm,8,18,node1709,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1906,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,vit-b32-timm,8,19,node2011,AMD EPYC 7452 32-Core Processor,haswell (AVX2),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,vit-b32-timm,11,0,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2515,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,transductive,vit-b32-timm,11,1,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1397,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,False
+r1,transductive,vit-b32-timm,11,2,node1429,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,vit-b32-timm,11,3,node1709,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1906,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,vit-b32-timm,11,4,node2011,AMD EPYC 7452 32-Core Processor,haswell (AVX2),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,vit-b32-timm,11,5,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2515,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,transductive,vit-b32-timm,11,6,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1397,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,False
+r1,transductive,vit-b32-timm,11,7,node1429,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,vit-b32-timm,11,8,node1709,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1906,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,vit-b32-timm,11,9,node2011,AMD EPYC 7452 32-Core Processor,haswell (AVX2),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,vit-b32-timm,11,10,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2515,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,transductive,vit-b32-timm,11,11,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1397,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,False
+r1,transductive,vit-b32-timm,11,12,node1429,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,vit-b32-timm,11,13,node1709,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1906,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,vit-b32-timm,11,14,node2011,AMD EPYC 7452 32-Core Processor,haswell (AVX2),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,vit-b32-timm,11,15,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2515,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,transductive,vit-b32-timm,11,16,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1397,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,False
+r1,transductive,vit-b32-timm,11,17,node1429,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,vit-b32-timm,11,18,node1709,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1906,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,vit-b32-timm,11,19,node2011,AMD EPYC 7452 32-Core Processor,haswell (AVX2),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,vit-b32-timm,16,0,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2515,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,transductive,vit-b32-timm,16,1,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1397,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,False
+r1,transductive,vit-b32-timm,16,2,node1429,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,vit-b32-timm,16,3,node1709,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1906,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,vit-b32-timm,16,4,node2011,AMD EPYC 7452 32-Core Processor,haswell (AVX2),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,vit-b32-timm,16,5,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2515,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,transductive,vit-b32-timm,16,6,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1397,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,False
+r1,transductive,vit-b32-timm,16,7,node1429,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,vit-b32-timm,16,8,node1709,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1906,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,vit-b32-timm,16,9,node2011,AMD EPYC 7452 32-Core Processor,haswell (AVX2),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,vit-b32-timm,16,10,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2515,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,transductive,vit-b32-timm,16,11,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1397,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,False
+r1,transductive,vit-b32-timm,16,12,node1429,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,vit-b32-timm,16,13,node1709,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1906,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,vit-b32-timm,16,14,node2011,AMD EPYC 7452 32-Core Processor,haswell (AVX2),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,vit-b32-timm,16,15,node4414,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node2515,Intel(R) Xeon(R) Gold 6448Y,cooperlake (AVX-512 with BF16),True
+r1,transductive,vit-b32-timm,16,16,node4416,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1397,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,not surveyed,False
+r1,transductive,vit-b32-timm,16,17,node1429,AMD EPYC 7542 32-Core Processor,haswell (AVX2),node2525,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),False
+r1,transductive,vit-b32-timm,16,18,node1709,AMD EPYC 9474F 48-Core Processor,cooperlake (AVX-512 with BF16),node1906,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),True
+r1,transductive,vit-b32-timm,16,19,node2011,AMD EPYC 7452 32-Core Processor,haswell (AVX2),node1907,AMD EPYC 9654 96-Core Processor,cooperlake (AVX-512 with BF16),False

@@ -1,0 +1,29 @@
+{
+ "decided_on": "seeds 0 to 9, train_only, base grids, inner-CV picks only (no test metric, no hold-out file)",
+ "threshold": 0.5,
+ "quantum": {
+  "shares": {
+   "C_low": 0.0303,
+   "C_high": 0.1394,
+   "bandwidth_low": 0.5788,
+   "bandwidth_high": 0.0121
+  },
+  "units": 330,
+  "fired": [
+   "bandwidth_low"
+  ],
+  "grid": "ext"
+ },
+ "rbf": {
+  "shares": {
+   "C_low": 0.0152,
+   "C_high": 0.3242,
+   "bandwidth_low": 0.4848,
+   "bandwidth_high": 0.0788
+  },
+  "units": 330,
+  "fired": [],
+  "grid": "base"
+ },
+ "second_pass_needed": []
+}

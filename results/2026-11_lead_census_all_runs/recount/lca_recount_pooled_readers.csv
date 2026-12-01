@@ -1,0 +1,5 @@
+kind,readers,pairings_formed,pooled_copies_marked,counted,not_counted_pooled_copy,not_counted_duplicate,of_the_duplicates_also_a_pooled_copy,not_counted_set_aside
+(a) tuning summaries of the wide-grid finding-label run,6,378,162,216,162,0,0,0
+(b) tuning summaries of the first finding-label run,6,504,288,216,288,0,0,0
+(c) model_means.csv of the wide-grid band run,8,576,120,456,120,0,0,0
+all pooled readers,20,1458,570,888,570,0,0,0

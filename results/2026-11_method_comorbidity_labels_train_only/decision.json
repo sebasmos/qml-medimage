@@ -1,0 +1,54 @@
+{
+  "folder": "results/2026-11_method_comorbidity_labels_train_only",
+  "gap_id": "GAP-2c",
+  "post_hoc": true,
+  "n_units_core": 270,
+  "n_units_null": 270,
+  "folder_verdict": "CHANGED",
+  "favourable_b1_to": 0,
+  "favourable_b1_t": 0,
+  "favourable_b025_to": 0,
+  "favourable_b025_t": 0,
+  "favourable_null_to": 0,
+  "favourable_null_t": 0,
+  "census_ext012_to": {
+    "untuned_108_ahead": 0,
+    "untuned_108_behind": 0,
+    "tuned_54_ahead": 0,
+    "tuned_54_behind": 0
+  },
+  "census_ext012_t": {
+    "untuned_108_ahead": 0,
+    "untuned_108_behind": 0,
+    "tuned_54_ahead": 0,
+    "tuned_54_behind": 0
+  },
+  "census_ext012_status": "SAME",
+  "core_cell_verdict_changes_162": 1,
+  "null_cell_verdict_changes_54": 0,
+  "changed_core_cell_rows": [
+    {
+      "model": "medsiglip-448-v2",
+      "q": 4,
+      "label": "C2",
+      "qsvm": "qsvm_bal",
+      "baseline": "svm_rbf_cv",
+      "delta_to": 0.012010132236194737,
+      "delta_t": 0.0130611235041971,
+      "p_sf_holm_to": 0.0703125,
+      "p_sf_holm_t": 0.041015625,
+      "p_boot_holm_to": 0.0183,
+      "p_boot_holm_t": 0.0123,
+      "verdict_to": "not ahead",
+      "verdict_t": "ahead"
+    }
+  ],
+  "stored_t_recompute_max_diff": 9.898765834792655e-17,
+  "units_with_test_outside_minus1_1": 178,
+  "units_with_zero_outside_range": 92,
+  "zero_outside_det_identical_rows": "367/368",
+  "zero_outside_det_max_abs_diff": 0.0028658032515844756,
+  "mean_test_rows_outside_per_unit": 1.525925925925926,
+  "max_abs_test_angle": 1.3113186359405518,
+  "clean_export_verdict": "REPRODUCED"
+}

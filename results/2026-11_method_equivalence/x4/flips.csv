@@ -1,0 +1,57 @@
+file,set,comparison,cell_or_subset,column,tracked,regen,is_flag
+by_cell,r5,qsvm_b1 vs rbf (untuned),fmnist_shirt_v_tshirt|their|2000|8|A,mean_diff,0.0,1.11022e-17,False
+by_cell,r5,qsvm_b1 vs rbf_cv (untuned Q vs tuned RBF),mnist_0v1|fair|200|8|B,mean_diff,-1.11022e-17,0.0,False
+by_cell,r5,qsvm_b1 vs linear,mnist_0v1|fair|2000|16|A,mean_diff,1.11022e-17,0.0,False
+by_cell,r5,qsvm_b1 vs rbf (untuned),mnist_0v1|their|2000|8|A,mean_diff,-1.11022e-17,0.0,False
+by_cell,r5,qsvm_b1 vs linear,mnist_0v1|their|2000|16|A,mean_diff,1.11022e-17,0.0,False
+by_cell,r5,qsvm_b1_cvC vs rbf_cv (tuned),mnist_10c|fair|1000|16|B,mean_diff,-1.11022e-17,0.0,False
+by_cell,r5,qsvm_b1 vs rbf (untuned),mnist_7v9|fair|2000|8|B,mean_diff,2.22045e-17,0.0,False
+by_cell,r5,qsvm_b1_cvC vs rbf_cv (tuned),mnist_7v9|their|2000|8|B,mean_diff,0.0,2.22045e-17,False
+by_cell,r5,qsvm_b1 vs rbf_cv (untuned Q vs tuned RBF),mnist_0v1|fair|200|8|A,ci90_lo,-2.22045e-17,0.0,False
+by_cell,r5,qsvm_b1 vs linear,mnist_0v1|their|2000|8|B,ci90_lo,-2.22045e-17,0.0,False
+by_cell,r5,qsvm_b1_cvC vs rbf_cv (tuned),mnist_0v1|their|2000|16|B,ci90_lo,-2.22045e-17,0.0,False
+by_cell,r5,qsvm_b1 vs rbf (untuned),mnist_3v5|their|1000|16|A,ci90_lo,-1.11022e-17,1.11022e-17,False
+by_cell,r5,qsvm_b1_cvC vs rbf_cv (tuned),mnist_4v9|fair|1000|8|B,ci90_lo,-4.44089e-17,0.0,False
+by_cell,r5,qsvm_b1 vs rbf (untuned),mnist_4v9|their|1000|16|A,ci90_lo,-4.44089e-17,-1.11022e-17,False
+by_cell,r5,qsvm_b1 vs rbf (untuned),fmnist_coat_v_pullover|their|1000|8|A,ci90_hi,3.33067e-17,0.0,False
+by_cell,r5,qsvm_b1 vs rbf (untuned),fmnist_shirt_v_tshirt|their|1000|8|A,ci90_hi,-2.22045e-17,0.0,False
+by_cell,r5,qsvm_b1 vs rbf_cv (untuned Q vs tuned RBF),mnist_0v1|fair|1000|8|B,ci90_hi,-2.22045e-17,0.0,False
+by_cell,r5,qsvm_b1 vs rbf_cv (untuned Q vs tuned RBF),mnist_0v1|fair|1000|16|B,ci90_hi,1.11022e-17,0.0,False
+by_cell,r5,qsvm_b1 vs linear,mnist_0v1|fair|1000|16|B,ci90_hi,1.11022e-17,0.0,False
+by_cell,r5,qsvm_b1 vs rbf (untuned),mnist_10c|their|1000|8|B,ci90_hi,2.22045e-17,3.33067e-17,False
+by_cell,r5,qsvm_b1_cvC vs rbf_cv (tuned),mnist_10c|their|2000|16|A,ci90_hi,-1.11022e-17,0.0,False
+by_cell,r5,qsvm_b1_cvC vs rbf_cv (tuned),mnist_3v5|fair|2000|8|A,ci90_hi,-2.22045e-17,0.0,False
+by_cell,r5,qsvm_b1 vs rbf_cv (untuned Q vs tuned RBF),mnist_4v9|their|1000|16|A,ci90_hi,-1.11022e-17,-3.33067e-17,False
+by_cell,r5,qsvm_b1 vs rbf_cv (untuned Q vs tuned RBF),mnist_7v9|fair|2000|8|A,ci90_hi,-2.22045e-17,0.0,False
+by_cell,r5,qsvm_b1_cvC vs rbf_cv (tuned),fmnist_10c|fair|200|16|B,equiv_ci_0.01,False,True,True
+by_cell,r5,qsvm_b1 vs rbf_cv (untuned Q vs tuned RBF),fmnist_shirt_v_tshirt|their|1000|8|B,equiv_ci_0.03,False,True,True
+by_cell,r5,qsvm_b1 vs linear,mnist_3v5|their|2000|16|A,equiv_ci_0.03,False,True,True
+summary,r5,qsvm_b1_cvC vs rbf_cv (tuned),fair|bandB|N1000,mean_q,0.886888,0.886887,False
+summary,r5,qsvm_b1 vs linear,their|bandA|N2000,mean_c,0.862537,0.862538,False
+summary,r5,qsvm_b1 vs linear,fair|bandA|N1000,mean_diff,0.0136188,0.0136187,False
+summary,r5,qsvm_b1 vs linear,fair|bandA|N1000,ci_seed_lo,0.0126438,0.0126437,False
+summary,r5,qsvm_b1 vs linear,fair|bandB|N1000,ci_seed_lo,0.0125688,0.0125687,False
+summary,r5,qsvm_b1 vs linear,fair|bandB|N2000,ci_seed_lo,0.0151313,0.0151312,False
+summary,r5,qsvm_b1 vs linear,fair|bandB|allN,ci_seed_lo,0.0106813,0.0106812,False
+summary,r5,qsvm_b1 vs rbf_cv (untuned Q vs tuned RBF),fair|bandA|N1000,ci_seed_lo,-0.0144812,-0.0144813,False
+summary,r5,qsvm_b1 vs linear,fair|bandA|N1000,ci_seed_hi,0.0145063,0.0145062,False
+summary,r5,qsvm_b1 vs linear,fair|bandB|N2000,ci_seed_hi,0.0171813,0.0171812,False
+summary,r5,qsvm_b1 vs rbf (untuned),fair|bandA|allN,ci_seed_hi,-1.35661e-18,8.84438e-19,False
+summary,r5,qsvm_b1 vs linear,fair|bandA|N2000,ci_cell_lo,0.0105438,0.0105437,False
+summary,r5,qsvm_b1 vs linear,fair|bandA|N1000,ci_cell_hi,0.0189938,0.0189937,False
+summary,r5,qsvm_b1 vs linear,fair|bandB|N2000,ci_cell_hi,0.0221688,0.0221687,False
+summary,r5,qsvm_b1 vs linear,fair|bandB|allN,ci_cell_hi,0.0148313,0.0148312,False
+summary,r5,qsvm_b1 vs linear,fair|bandA|N2000,ci90_lo,0.0105438,0.0105437,False
+summary,r5,qsvm_b1 vs linear,fair|bandA|N1000,ci90_hi,0.0189938,0.0189937,False
+summary,r5,qsvm_b1 vs linear,fair|bandB|N2000,ci90_hi,0.0221688,0.0221687,False
+summary,r5,qsvm_b1 vs linear,fair|bandB|allN,ci90_hi,0.0148313,0.0148312,False
+summary,r5,qsvm_b1 vs linear,fair|bandA|N1000,bound,0.0189938,0.0189937,False
+summary,r5,qsvm_b1 vs linear,fair|bandB|N2000,bound,0.0221688,0.0221687,False
+summary,r5,qsvm_b1 vs linear,fair|bandB|allN,bound,0.0148313,0.0148312,False
+summary,r5,qsvm_b1 vs linear,fair|bandA|N2000,min_cell_diff,1.11022e-17,0.0,False
+summary,r5,qsvm_b1_cvC vs rbf_cv (tuned),fair|bandB|N200,frac_ci_0.01,0.6875,0.75,False
+summary,r5,qsvm_b1_cvC vs rbf_cv (tuned),fair|bandB|allN,frac_ci_0.01,0.875,0.895833,False
+summary,r5,qsvm_b1 vs linear,their|bandA|N2000,frac_ci_0.03,0.6875,0.75,False
+summary,r5,qsvm_b1 vs linear,their|bandA|allN,frac_ci_0.03,0.604167,0.625,False
+summary,r5,qsvm_b1 vs rbf_cv (untuned Q vs tuned RBF),their|bandB|N1000,frac_ci_0.03,0.625,0.6875,False
+summary,r5,qsvm_b1 vs rbf_cv (untuned Q vs tuned RBF),their|bandB|allN,frac_ci_0.03,0.583333,0.604167,False

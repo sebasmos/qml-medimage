@@ -1,0 +1,73 @@
+design,encoder,q,quantity,controlled_for,mean_abs_r,boot_lo90,boot_hi90,lo90_ge_030
+original_20,medsiglip-v2,8,Quantum decision function,none,0.6216749757044555,0.610406409121504,0.6338590552690837,True
+original_20,medsiglip-v2,8,Quantum decision function,view and portable,0.6020654202863718,0.5894185380941924,0.6157195725314545,True
+original_20,medsiglip-v2,8,Quantum decision function,"view, portable, sex and race",0.5885049452890913,0.5722918031437587,0.6058786753289167,True
+original_20,medsiglip-v2,8,Most important component,none,0.3504960781206575,0.3292867082222673,0.3721733731827886,True
+original_20,medsiglip-v2,8,Most important component,view and portable,0.3432647458008929,0.3172638369811872,0.3662856485991913,True
+original_20,medsiglip-v2,8,Most important component,"view, portable, sex and race",0.34148783079147105,0.3174033151482021,0.36357184595167946,True
+original_20,medsiglip-v2,12,Quantum decision function,none,0.7409274622885235,0.7319566561564773,0.7503843404082386,True
+original_20,medsiglip-v2,12,Quantum decision function,view and portable,0.7252272662686712,0.7142653526340748,0.7366712526015028,True
+original_20,medsiglip-v2,12,Quantum decision function,"view, portable, sex and race",0.7131840588299312,0.6999635968359812,0.7263725209591636,True
+original_20,medsiglip-v2,12,Most important component,none,0.35899351091281295,0.33779740870313485,0.37961504645820265,True
+original_20,medsiglip-v2,12,Most important component,view and portable,0.3586103408826873,0.3337958227470269,0.38067793415673495,True
+original_20,medsiglip-v2,12,Most important component,"view, portable, sex and race",0.35783884534682087,0.3345474852195756,0.37927774152804433,True
+original_20,medsiglip-v2,16,Quantum decision function,none,0.7437873804325159,0.7342283423885786,0.7539185718344286,True
+original_20,medsiglip-v2,16,Quantum decision function,view and portable,0.7287495067798797,0.7172758160911771,0.740213339631852,True
+original_20,medsiglip-v2,16,Quantum decision function,"view, portable, sex and race",0.7188592534369097,0.7057427224372733,0.7321242158836888,True
+original_20,medsiglip-v2,16,Most important component,none,0.3630405651722247,0.343841823733365,0.38236080901718106,True
+original_20,medsiglip-v2,16,Most important component,view and portable,0.36489718144509825,0.3431258287886459,0.3843088028477338,True
+original_20,medsiglip-v2,16,Most important component,"view, portable, sex and race",0.3640471314506368,0.343808250369409,0.3837832989069318,True
+original_20,rad-dino,8,Quantum decision function,none,0.568201958824768,0.5519920692949871,0.585563921132734,True
+original_20,rad-dino,8,Quantum decision function,view and portable,0.5343194443866429,0.514131820644292,0.5556919502377281,True
+original_20,rad-dino,8,Quantum decision function,"view, portable, sex and race",0.5284629712093475,0.510037930337892,0.5468992162507597,True
+original_20,rad-dino,8,Most important component,none,0.3371261709149848,0.31039574578227846,0.36377527777886615,True
+original_20,rad-dino,8,Most important component,view and portable,0.29872892972240433,0.255149399939191,0.3419964659472067,False
+original_20,rad-dino,8,Most important component,"view, portable, sex and race",0.29656692638011223,0.2569765438679748,0.3360267976132187,False
+original_20,rad-dino,12,Quantum decision function,none,0.6051930487063913,0.5876069178637792,0.6245966499454524,True
+original_20,rad-dino,12,Quantum decision function,view and portable,0.5775165654389222,0.5587243563936369,0.5971936745523264,True
+original_20,rad-dino,12,Quantum decision function,"view, portable, sex and race",0.573182086822955,0.5549872766275357,0.5921308164214799,True
+original_20,rad-dino,12,Most important component,none,0.33068630992685644,0.31033423499854335,0.3518279995014048,True
+original_20,rad-dino,12,Most important component,view and portable,0.2796279367589539,0.24139373514089216,0.31892360099575434,False
+original_20,rad-dino,12,Most important component,"view, portable, sex and race",0.27595992803533365,0.24126932634081844,0.31032176029212755,False
+original_20,rad-dino,16,Quantum decision function,none,0.6292504221889681,0.610736011167108,0.6492050670710625,True
+original_20,rad-dino,16,Quantum decision function,view and portable,0.6028566570493176,0.5821949658191287,0.6239112057108915,True
+original_20,rad-dino,16,Quantum decision function,"view, portable, sex and race",0.6011471505252324,0.5811537139616896,0.6218826137130562,True
+original_20,rad-dino,16,Most important component,none,0.32051429206727333,0.30065952249335093,0.341755592234799,True
+original_20,rad-dino,16,Most important component,view and portable,0.2665700948999112,0.23295570729911977,0.30163660143119453,False
+original_20,rad-dino,16,Most important component,"view, portable, sex and race",0.26283943403637977,0.23312080834729765,0.294444920358413,False
+groups_18,medsiglip-v2,8,Quantum decision function,none,0.6374712981469675,0.6225427874521821,0.6523131297503821,True
+groups_18,medsiglip-v2,8,Quantum decision function,view and portable,0.614967884894242,0.5974234937758801,0.6317447546779239,True
+groups_18,medsiglip-v2,8,Quantum decision function,"view, portable, sex and race",0.6035735665864296,0.5865679171678315,0.6196735006799293,True
+groups_18,medsiglip-v2,8,Most important component,none,0.3674402895423195,0.3507928564900786,0.38358237130527495,True
+groups_18,medsiglip-v2,8,Most important component,view and portable,0.3646145710184286,0.3427174385233921,0.38544333507701933,True
+groups_18,medsiglip-v2,8,Most important component,"view, portable, sex and race",0.35577917295349204,0.33385790967125506,0.3759540546507588,True
+groups_18,medsiglip-v2,12,Quantum decision function,none,0.7404892779810779,0.730257494375647,0.751680273596362,True
+groups_18,medsiglip-v2,12,Quantum decision function,view and portable,0.7257010603370745,0.715147619447607,0.7365398782159523,True
+groups_18,medsiglip-v2,12,Quantum decision function,"view, portable, sex and race",0.7150665907633583,0.7033654925470472,0.7265007199374229,True
+groups_18,medsiglip-v2,12,Most important component,none,0.37769380691584553,0.3567957131232094,0.39771609517412065,True
+groups_18,medsiglip-v2,12,Most important component,view and portable,0.36918803538991724,0.3432033463819543,0.39658368954381346,True
+groups_18,medsiglip-v2,12,Most important component,"view, portable, sex and race",0.3575650807412458,0.33099272294065224,0.3837922091911181,True
+groups_18,medsiglip-v2,16,Quantum decision function,none,0.7345016907945798,0.7242188965413775,0.7451940343758313,True
+groups_18,medsiglip-v2,16,Quantum decision function,view and portable,0.7183773171444305,0.7067550936534095,0.7294688032382806,True
+groups_18,medsiglip-v2,16,Quantum decision function,"view, portable, sex and race",0.708181583620505,0.6952857297384796,0.7204260062510071,True
+groups_18,medsiglip-v2,16,Most important component,none,0.37769380691584553,0.3567957131232094,0.39771609517412065,True
+groups_18,medsiglip-v2,16,Most important component,view and portable,0.36918803538991724,0.3432033463819543,0.39658368954381346,True
+groups_18,medsiglip-v2,16,Most important component,"view, portable, sex and race",0.3575650807412458,0.33099272294065224,0.3837922091911181,True
+groups_18,rad-dino,8,Quantum decision function,none,0.5543131553225057,0.5411266077733651,0.5669476215484659,True
+groups_18,rad-dino,8,Quantum decision function,view and portable,0.5113905029645254,0.4966138039945646,0.525521678350991,True
+groups_18,rad-dino,8,Quantum decision function,"view, portable, sex and race",0.5029011336890286,0.48582978496897433,0.5189731652893783,True
+groups_18,rad-dino,8,Most important component,none,0.3702374156349217,0.352955442849514,0.38855149981934295,True
+groups_18,rad-dino,8,Most important component,view and portable,0.3358983692038315,0.30750269327991125,0.3633513935495829,True
+groups_18,rad-dino,8,Most important component,"view, portable, sex and race",0.3239827665213344,0.2929218338215988,0.35368783082928046,False
+groups_18,rad-dino,12,Quantum decision function,none,0.606507137996132,0.5960867619769168,0.6164442369060112,True
+groups_18,rad-dino,12,Quantum decision function,view and portable,0.5717434116454252,0.5587971155271857,0.5843348378615741,True
+groups_18,rad-dino,12,Quantum decision function,"view, portable, sex and race",0.5661682124083713,0.5511518658994768,0.580597192269481,True
+groups_18,rad-dino,12,Most important component,none,0.36586054124307676,0.34872111535464506,0.3838112738235223,True
+groups_18,rad-dino,12,Most important component,view and portable,0.32014326462444714,0.29427847329509504,0.34485958946556144,False
+groups_18,rad-dino,12,Most important component,"view, portable, sex and race",0.3078311480311195,0.2813075164741738,0.3318888688447409,False
+groups_18,rad-dino,16,Quantum decision function,none,0.6303196959418522,0.6186296552451555,0.6415170911501876,True
+groups_18,rad-dino,16,Quantum decision function,view and portable,0.5981647869530524,0.5839360986239498,0.6117892284864159,True
+groups_18,rad-dino,16,Quantum decision function,"view, portable, sex and race",0.5958630184902272,0.580905629998935,0.6103217300375265,True
+groups_18,rad-dino,16,Most important component,none,0.35939686213921673,0.3393739016032992,0.3797908355122947,True
+groups_18,rad-dino,16,Most important component,view and portable,0.3079685217125441,0.2798935718502988,0.3343948438611046,False
+groups_18,rad-dino,16,Most important component,"view, portable, sex and race",0.2961868937503774,0.2682934532327343,0.32239545557632804,False

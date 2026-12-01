@@ -1,0 +1,21 @@
+smoke 30452114 rad-dino:4:0 2026-11-25_06:03:01
+array 30452243 seeds 0-19 2026-11-25_06:05:06
+quick 30453049 medsiglip-448:4:14 medsiglip-448:6:14 medsiglip-448:8:14 medsiglip-448:11:14 2026-11-25_06:18:52
+quick 30453051 rad-dino:4:14 rad-dino:6:14 rad-dino:8:14 rad-dino:11:14 rad-dino:16:14 2026-11-25_06:18:52
+quick 30453052 medsiglip-448:16:14 medsiglip-448:16:17 rad-dino:16:17 2026-11-25_06:18:54
+quick 30453433 rad-dino:16:0 rad-dino:16:1 rad-dino:16:2 2026-11-25_06:24:49
+quick 30453434 rad-dino:16:3 rad-dino:16:4 rad-dino:16:5 2026-11-25_06:24:51
+quick 30453436 rad-dino:16:6 rad-dino:16:8 rad-dino:16:9 2026-11-25_06:24:51
+quick 30453437 rad-dino:16:10 rad-dino:16:11 rad-dino:16:12 2026-11-25_06:24:52
+array 30453649 seeds 15,16 resubmitted after node2517 gave no log in 23 minutes (tasks 30452243_15 and _16 cancelled) 2026-11-25_06:29:44
+quick 30453682 rad-dino:4:15 rad-dino:6:15 rad-dino:8:15 rad-dino:11:15 rad-dino:16:15 2026-11-25_06:30:09
+quick 30453688 rad-dino:4:16 rad-dino:6:16 rad-dino:8:16 rad-dino:11:16 rad-dino:16:16 2026-11-25_06:30:11
+quick 30453433 30453434 30453436 30453437 cancelled while pending (the array reaches those units; the quick queue allows 8 submitted jobs and is needed for the paper build) 2026-11-25_06:30:40
+quick 30454408 rad-dino:16:8 rad-dino:11:8 rad-dino:8:8 2026-11-25_06:40:31
+quick 30454410 rad-dino:16:6 rad-dino:11:6 rad-dino:8:6 2026-11-25_06:40:32
+quick 30454411 medsiglip-448:16:15 medsiglip-448:11:15 medsiglip-448:8:15 2026-11-25_06:40:32
+quick 30454417 rad-dino:16:0 rad-dino:16:5 medsiglip-448:16:16 2026-11-25_06:40:33
+quick 30455209 medsiglip-448:4:15 medsiglip-448:6:15 rad-dino:16:15 2026-11-25_06:50:42
+all 200 units present 2026-11-25_06:59:36; array task 30453649_15 cancelled while repeating a finished unit
+agg 30455920 2026-11-25_06:59:36
+agg 30455990 (final; equality counts per arm added to units.csv and README) 2026-11-25_07:00:42

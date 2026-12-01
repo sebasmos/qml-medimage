@@ -1,0 +1,73 @@
+{
+ "test_rows": 6000,
+ "test_patients": 6000,
+ "test_pos": 1909,
+ "train_pool_rows": 36837,
+ "train_pool_patients": 36837,
+ "test_train_pool_shared_patients": 0,
+ "seed_file_subject_id_disagreeing_with_metadata_rows": 0,
+ "type9_seeds0to19_three_band_encoders": {
+  "distinct_patients_in_these_seed_files": 27178,
+  "test_patients_also_in_seed_files": 3776,
+  "test_patients_absent": 2224,
+  "absent_pos": 738,
+  "absent_prevalence": 0.3318345323741007,
+  "present_prevalence": 0.3101165254237288,
+  "train_pool_rows_also_in_seed_files": 23400
+ },
+ "type9_seeds0to9_three_band_encoders": {
+  "distinct_patients_in_these_seed_files": 17935,
+  "test_patients_also_in_seed_files": 2454,
+  "test_patients_absent": 3546,
+  "absent_pos": 1125,
+  "absent_prevalence": 0.31725888324873097,
+  "present_prevalence": 0.31947840260798693,
+  "train_pool_rows_also_in_seed_files": 15479
+ },
+ "type9_seeds10to19_three_band_encoders": {
+  "distinct_patients_in_these_seed_files": 17873,
+  "test_patients_also_in_seed_files": 2504,
+  "test_patients_absent": 3496,
+  "absent_pos": 1178,
+  "absent_prevalence": 0.33695652173913043,
+  "present_prevalence": 0.2919329073482428,
+  "train_pool_rows_also_in_seed_files": 15368
+ },
+ "type9_seeds0to19_rad-dino": {
+  "distinct_patients_in_these_seed_files": 27176,
+  "test_patients_also_in_seed_files": 3776,
+  "test_patients_absent": 2224,
+  "absent_pos": 738,
+  "absent_prevalence": 0.3318345323741007,
+  "present_prevalence": 0.3101165254237288,
+  "train_pool_rows_also_in_seed_files": 23400
+ },
+ "type9_seeds0to19_medsiglip-v2": {
+  "distinct_patients_in_these_seed_files": 27178,
+  "test_patients_also_in_seed_files": 3776,
+  "test_patients_absent": 2224,
+  "absent_pos": 738,
+  "absent_prevalence": 0.3318345323741007,
+  "present_prevalence": 0.3101165254237288,
+  "train_pool_rows_also_in_seed_files": 23400
+ },
+ "type9_seeds0to19_vit-b32-timm": {
+  "distinct_patients_in_these_seed_files": 27178,
+  "test_patients_also_in_seed_files": 3776,
+  "test_patients_absent": 2224,
+  "absent_pos": 738,
+  "absent_prevalence": 0.3318345323741007,
+  "present_prevalence": 0.3101165254237288,
+  "train_pool_rows_also_in_seed_files": 23400
+ },
+ "all_types_5_9_11_seeds0to19_three_encoders": {
+  "distinct_patients_in_these_seed_files": 42840,
+  "test_patients_also_in_seed_files": 6000,
+  "test_patients_absent": 0,
+  "absent_pos": 0,
+  "absent_prevalence": null,
+  "present_prevalence": 0.31816666666666665,
+  "train_pool_rows_also_in_seed_files": 36837
+ },
+ "test_prevalence": 0.31816666666666665
+}

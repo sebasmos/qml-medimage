@@ -1,0 +1,17 @@
+prep,metric,untuned_reference,comparator,reading_disc,reading_hold,tuned_verdict_disc,tuned_verdict_hold,tuning_verdict_disc,tuning_verdict_hold,role_disc,same_reading
+train_only,f1,q_C1_b1,"tuned RBF SVM, same PCA features",tuned quantum arm behind where the untuned one was not,tuning changes nothing: level before and after,behind,not separated,not separated,not separated,primary,False
+train_only,f1,q_C1_b1,"best classical, pooled (10 tuned candidates)",gap stays open,gap stays open,behind,behind,not separated,not separated,primary,True
+train_only,f1,q_C1_b0.25,"tuned RBF SVM, same PCA features",tuned quantum arm behind where the untuned one was not,tuning changes nothing: level before and after,behind,not separated,not separated,not separated,sensitivity,False
+train_only,f1,q_C1_b0.25,"best classical, pooled (10 tuned candidates)",gap stays open,gap stays open,behind,behind,not separated,not separated,sensitivity,True
+train_only,auc,q_C1_b1,"tuned RBF SVM, same PCA features",tuning closes the gap,tuning changes nothing: level before and after,not separated,not separated,ahead,not separated,sensitivity,False
+train_only,auc,q_C1_b1,"best classical, pooled (10 tuned candidates)",gap stays open (narrowed),gap stays open,behind,behind,ahead,not separated,sensitivity,False
+train_only,auc,q_C1_b0.25,"tuned RBF SVM, same PCA features",tuning changes nothing: level before and after,tuning changes nothing: level before and after,not separated,not separated,not separated,not separated,sensitivity,True
+train_only,auc,q_C1_b0.25,"best classical, pooled (10 tuned candidates)",gap stays open,gap stays open,behind,behind,not separated,not separated,sensitivity,True
+transductive,f1,q_C1_b1,"tuned RBF SVM, same PCA features",tuned quantum arm behind where the untuned one was not,tuning changes nothing: level before and after,behind,not separated,not separated,not separated,sensitivity,False
+transductive,f1,q_C1_b1,"best classical, pooled (10 tuned candidates)",gap stays open,gap stays open,behind,behind,not separated,not separated,sensitivity,True
+transductive,f1,q_C1_b0.25,"tuned RBF SVM, same PCA features",tuned quantum arm behind where the untuned one was not,tuning changes nothing: level before and after,behind,not separated,not separated,not separated,sensitivity,False
+transductive,f1,q_C1_b0.25,"best classical, pooled (10 tuned candidates)",gap stays open,gap stays open,behind,behind,not separated,not separated,sensitivity,True
+transductive,auc,q_C1_b1,"tuned RBF SVM, same PCA features",tuning closes the gap,tuning changes nothing: level before and after,not separated,not separated,ahead,not separated,sensitivity,False
+transductive,auc,q_C1_b1,"best classical, pooled (10 tuned candidates)",gap stays open (narrowed),gap stays open,behind,behind,ahead,not separated,sensitivity,False
+transductive,auc,q_C1_b0.25,"tuned RBF SVM, same PCA features",tuning changes nothing: level before and after,tuning changes nothing: level before and after,not separated,not separated,not separated,not separated,sensitivity,True
+transductive,auc,q_C1_b0.25,"best classical, pooled (10 tuned candidates)",gap stays open,gap stays open,behind,behind,not separated,not separated,sensitivity,True

@@ -1,0 +1,11 @@
+arm,method,N_selected,draw,cpu_repeat_overlap,cpu_repeat_differing_rows,passes_098_threshold,overlap_vs_stored_s6_gpu,selected_private_rate,selected_pathology_rate,selection_cpu_sec
+cpu_gradmatch_16k,GradMatch,16000,0,1.0,0,True,0.5999375,0.272313,0.482375,1.81
+cpu_gradmatch_16k,GradMatch,16000,1,1.0,0,True,0.614875,0.276062,0.48075,2.83
+cpu_gradmatch_16k,GradMatch,16000,2,1.0,0,True,0.6055,0.274438,0.476812,3.04
+cpu_gradmatch_16k,GradMatch,16000,3,1.0,0,True,0.609,0.274187,0.47825,3.13
+cpu_gradmatch_16k,GradMatch,16000,4,1.0,0,True,0.587625,0.272062,0.472,1.74
+cpu_uncertainty_16k,Uncertainty,16000,0,1.0,0,True,0.6751875,0.288938,0.490187,9.34
+cpu_uncertainty_16k,Uncertainty,16000,1,1.0,0,True,0.7025,0.293938,0.490187,5.79
+cpu_uncertainty_16k,Uncertainty,16000,2,1.0,0,True,0.6985,0.297,0.490187,6.28
+cpu_uncertainty_16k,Uncertainty,16000,3,1.0,0,True,0.6883125,0.295438,0.490187,10.96
+cpu_uncertainty_16k,Uncertainty,16000,4,1.0,0,True,0.6716875,0.282875,0.490187,4.62

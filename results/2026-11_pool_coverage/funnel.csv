@@ -1,0 +1,10 @@
+step,stage,description,n_image_rows,n_unique_patients
+1,mimic_cxr_metadata_raw,All rows in mimic-cxr-2.0.0-metadata.csv.gz,377110,65379
+2,valid_ids_dedup_dicom,Non-null dicom_id/subject_id/study_id and unique dicom_id,377110,65379
+3,inner_join_mimiciv31_any_admission,Patients with at least one MIMIC-IV 3.1 hospital admission,332116,51851
+4,inner_join_mimiciv31_valid_insurance_S0,Primary S0: MIMIC-IV 3.1 Private vs Medicaid/Medicare (Other/Unknown/missing excluded),324839,50118
+5,one_image_per_patient_S0,Primary S0 eligible cohort collapsed to one row per patient,50118,50118
+6,in_pool_intersection_S0,"S0 eligible patients inside the 42,837-patient pool",42837,42837
+7,outside_pool_S0,"S0 eligible patients strictly outside the 42,837-patient pool",7281,7281
+8,outside_pool_S0_with_any_jpg,Outside-pool S0 eligible patients with >= 1 non-empty JPG on ORCD,7270,7270
+9,outside_pool_S0_with_frontal_jpg,Outside-pool S0 eligible patients with >= 1 frontal AP/PA non-empty JPG on ORCD,6364,6364

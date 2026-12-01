@@ -1,0 +1,52 @@
+scope,candidate,n_units,picked
+both encoders,pca:logreg,70,0
+both encoders,pca:svm_rbf,70,14
+both encoders,pca:rf,70,0
+both encoders,pca:hgb,70,0
+both encoders,pca:mlp,70,0
+both encoders,full:logreg,70,0
+both encoders,full:svm_rbf,70,0
+both encoders,full:rf,70,0
+both encoders,full:hgb,70,0
+both encoders,full:mlp,70,0
+both encoders,pca:krr_rbf,70,0
+both encoders,pca:mlp_stage_grids,70,56
+both encoders,pca:hgb_retuned,70,0
+both encoders,full:mlp_stage_grids,70,0
+both encoders,full:hgb_retuned,70,0
+both encoders,pca:svm_rbf_no_cap,70,0
+both encoders,pca:svm_linear_no_cap,70,0
+medsiglip-448-v2,pca:logreg,35,0
+medsiglip-448-v2,pca:svm_rbf,35,7
+medsiglip-448-v2,pca:rf,35,0
+medsiglip-448-v2,pca:hgb,35,0
+medsiglip-448-v2,pca:mlp,35,0
+medsiglip-448-v2,full:logreg,35,0
+medsiglip-448-v2,full:svm_rbf,35,0
+medsiglip-448-v2,full:rf,35,0
+medsiglip-448-v2,full:hgb,35,0
+medsiglip-448-v2,full:mlp,35,0
+medsiglip-448-v2,pca:krr_rbf,35,0
+medsiglip-448-v2,pca:mlp_stage_grids,35,28
+medsiglip-448-v2,pca:hgb_retuned,35,0
+medsiglip-448-v2,full:mlp_stage_grids,35,0
+medsiglip-448-v2,full:hgb_retuned,35,0
+medsiglip-448-v2,pca:svm_rbf_no_cap,35,0
+medsiglip-448-v2,pca:svm_linear_no_cap,35,0
+rad-dino,pca:logreg,35,0
+rad-dino,pca:svm_rbf,35,7
+rad-dino,pca:rf,35,0
+rad-dino,pca:hgb,35,0
+rad-dino,pca:mlp,35,0
+rad-dino,full:logreg,35,0
+rad-dino,full:svm_rbf,35,0
+rad-dino,full:rf,35,0
+rad-dino,full:hgb,35,0
+rad-dino,full:mlp,35,0
+rad-dino,pca:krr_rbf,35,0
+rad-dino,pca:mlp_stage_grids,35,28
+rad-dino,pca:hgb_retuned,35,0
+rad-dino,full:mlp_stage_grids,35,0
+rad-dino,full:hgb_retuned,35,0
+rad-dino,pca:svm_rbf_no_cap,35,0
+rad-dino,pca:svm_linear_no_cap,35,0

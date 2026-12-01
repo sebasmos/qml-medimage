@@ -1,0 +1,49 @@
+folder,paper_items,sbatch_in_order,aggregator,compute_upper_bound
+results/2026-11_audit,TS50,D_original_script/run_D.sbatch,,"<= 24 CPU-h, <= 3 GPU-h"
+results/2026-11_bands_auc,F1 F2 T1 TS9 TS12,run_bands_auc.sbatch,,<= 4 CPU-h
+results/2026-11_bands_holdout,F1 F2 T1 TS9 TS12,,,"login node, minutes"
+results/2026-11_bands_holm,F1 F2 T1 TS9 TS12,clean_export_2026-11-14/e9_work.sbatch run_bands.sbatch clean_export_2026-11-14/e9_analysis.sbatch run_analysis.sbatch,analyze.py,<= 1820 CPU-h
+results/2026-11_bands_tuned_quantum,T1 TS12 TS13 TS14,smoke.sbatch run_tq.sbatch run_analysis.sbatch,analyze.py,<= 1160 CPU-h
+results/2026-11_bands_tuned_quantum_widegrid,F1 F2 T1 TS9 TS12,smoke.sbatch run_help.sbatch run_wide.sbatch run_analysis.sbatch,analyze.py,<= 5820 CPU-h
+results/2026-11_bands_two_repetition_edges,F3,profile.sbatch smoke.sbatch test_analysis.sbatch run_e1.sbatch run_analysis.sbatch,analyze.py,<= 2886 CPU-h
+results/2026-11_candidate_leads_new_data,TS21,qrp_draws.sbatch qrp_job.sbatch qrp_agg.sbatch,qrp_aggregate.py,<= 6 CPU-h
+results/2026-11_extract_train_only,TS1 TS2 TS24,ext_smoke.sbatch ext_array.sbatch ext_clean_export.sbatch,ext_aggregate.py,<= 112 CPU-h
+results/2026-11_favourable_regime,F1 F3 FS3 TS15 TS16 TS17 TS18,fv_array.sbatch fv_fill.sbatch fv_agg.sbatch,fv_aggregate.py,<= 4563 CPU-h
+results/2026-11_favourable_regime_b1_train_only,F1 F3 FS3 TS15 TS17 TS18,fb1_array.sbatch fb1_unit.sbatch fb1_clean_export.sbatch fb1_agg.sbatch,fb1_aggregate.py,<= 355 CPU-h
+results/2026-11_favourable_regime_comparators,F1 F3 FS3 TS15 TS17 TS18,cmp_smoke.sbatch cmp_array.sbatch cmp_agg.sbatch,cmp_aggregate.py,<= 5124 CPU-h
+results/2026-11_favourable_regime_comparators_mlp,F1 F3 FS3 TS15 TS17 TS18,qcp_smoke.sbatch qcp_array.sbatch qcp_units.sbatch qcp_agg.sbatch,qcp_aggregate.py,<= 6500 CPU-h
+results/2026-11_favourable_regime_controls_ext,F1 F3 FS3 TS15 TS17 TS18,ext_bench.sbatch ext_pilot_cpu.sbatch ext_pilot_gpu.sbatch ext_smoke.sbatch o1_smoke.sbatch ext_array_cpu.sbatch ext_array_gpu.sbatch o1_gpu.sbatch ext_agg.sbatch,ext_aggregate.py o1_aggregate.py,<= 1 CPU-h
+results/2026-11_favourable_regime_disjoint_pool,F1 F3 FS3 TS15 TS17 TS18,fdp_ctrl_smoke.sbatch fdp_s20_smoke.sbatch fdp_smoke.sbatch fdp_array.sbatch fdp_ctrl_array.sbatch fdp_s20_array.sbatch fdp_unit.sbatch fdp_agg.sbatch,fdp_aggregate.py,<= 8165 CPU-h
+results/2026-11_favourable_regime_train_only,F1 F3 FS3 TS15 TS17 TS18,fto_array.sbatch fto_unit.sbatch fto_agg.sbatch,fto_aggregate.py,<= 485 CPU-h
+results/2026-11_favourable_regime_widegrid,F1 F3 FS3 TS15 TS17 TS18,wg_array.sbatch wg_fill.sbatch wg_fill2.sbatch wg_agg.sbatch,wg_aggregate.py,<= 3590 CPU-h
+results/2026-11_favourable_regime_widegrid2,F1 F3 FS3 TS15 TS17 TS18,wg2_array.sbatch wg2_agg.sbatch,wg2_aggregate.py,<= 1924 CPU-h
+results/2026-11_finite_shot_train_only,F5 TS47 TS48,fst_job.sbatch fst_unit.sbatch fst_agg.sbatch,fst_aggregate.py,<= 194 CPU-h
+results/2026-11_kernel_geometry_effrank_train_only,TS33,kge_smoke.sbatch kge_array.sbatch kge_clean_export.sbatch,kge_aggregate.py,<= 184 CPU-h
+results/2026-11_method_chexpert_insurance_train_only,TS1 TS2 TS27 TS35,r4to_array.sbatch r4to_clean_export.sbatch,r4to_aggregate.py,<= 40 CPU-h
+results/2026-11_method_chexpert_labels_train_only,T2 TS1 TS2 TS26,g2to_core_array.sbatch g2to_null_array.sbatch g2to_s1_array.sbatch g2to_clean_export.sbatch,g2to_aggregate.py,<= 732 CPU-h
+results/2026-11_method_encoding_range_train_only,TS1 TS2 TS30,enc_smoke.sbatch enc_array.sbatch enc_clean_export.sbatch,enc_aggregate.py,<= 80 CPU-h
+results/2026-11_method_equivalence,TS1 TS2 TS11,,,"login node, minutes"
+results/2026-11_method_equivalence_x4_train_only,TS1 TS2 TS11,eqx4_prod.sbatch eqx4_clean_export.sbatch,,<= 2 CPU-h
+results/2026-11_method_geometry_guided_train_only,TS23,gg_to_smoke.sbatch gg_to_array.sbatch gg_to_baselines.sbatch gg_to_clean_export.sbatch gg_to_agg.sbatch,gg_to_aggregate.py,<= 893 CPU-h
+results/2026-11_method_interpretability,TS49,S9b/s9b_cpu.sbatch S9b/s9b_final.sbatch S9b/s9b_worker.sbatch s8_worker.sbatch,s8_aggregate.py,<= 52 CPU-h
+results/2026-11_method_larger_n,F1 FS5 TS1 TS2 TS36 TS40 TS41 TS42 TS43 TS44,S6/s6_omptest.sbatch S6b_medsiglip/s6b_smoke.sbatch S6c_shuffled_tuning/s6c_smoke.sbatch extract.sbatch S5/s5_probe.sbatch S5/s5_worker.sbatch S6/s6_chk16.sbatch S6/s6_final.sbatch S6/s6_nnlscheck.sbatch S6/s6_sel.sbatch S6/s6_val.sbatch S6/s6_worker.sbatch S6b_medsiglip/s6b_selwork.sbatch S6b_medsiglip/s6b_work.sbatch S6c_shuffled_tuning/s6c_work.sbatch S7/s7_cpu.sbatch S7/s7_probe.sbatch S7/s7_worker.sbatch S9/s9_job.sbatch S9_rerun/s9r_job.sbatch run.sbatch S6b_medsiglip/s6b_agg.sbatch S6c_shuffled_tuning/s6c_agg.sbatch,summarize.py,"<= 1098 CPU-h, <= 5 GPU-h"
+results/2026-11_method_mnist_fmnist,TS29 TS32 TS37,check_pca_auto.sbatch replay_nv_merge.sbatch run.sbatch run_big.sbatch run_nv.sbatch run_nv_a6000.sbatch,aggregate.py aggregate_big.py r5b_summaries.py,<= 6427 CPU-h
+results/2026-11_method_mpi_scaling,TS5,run_mpi.sbatch run_mpi_a100.sbatch run_mpi_a6000.sbatch run_mpi_h200.sbatch run_r7b_cpu.sbatch run_r7b_sgpu.sbatch run_r7d.sbatch run_r7g.sbatch run_r7h.sbatch run_split.sbatch run_unchanged.sbatch,aggregate_r7c.py aggregate_r7d.py aggregate_r7e.py aggregate_r7g.py aggregate_r7g_node_repeats.py aggregate_r7h.py aggregate_r7hb.py,"<= 93 CPU-h, < 1 GPU-h"
+results/2026-11_method_reopen_dead_ends_train_only,TS23,reopen_array.sbatch reopen_clean_export.sbatch reopen_agg.sbatch,reopen_aggregate.py,<= 105 CPU-h
+results/2026-11_method_stacking_diversity_train_only,TS23,stack_array.sbatch stack_clean_export.sbatch stack_agg.sbatch,stack_aggregate.py,<= 137 CPU-h
+results/2026-11_method_subgroup_behaviour_train_only,TS23,subgroup_array.sbatch subgroup_clean_export.sbatch subgroup_agg.sbatch,subgroup_aggregate.py,<= 105 CPU-h
+results/2026-11_method_trained_kernel_train_only,TS23,tk_to_smoke.sbatch tk_to_array.sbatch tk_to_baselines.sbatch tk_to_clean_export.sbatch tk_to_agg.sbatch,tk_to_aggregate.py,<= 397 CPU-h
+results/2026-11_method_uci_datasets,TS1 TS2 TS28,run.sbatch,aggregate.py,<= 320 CPU-h
+results/2026-11_minmax_audit,F1 F2 T1 TS9 TS12,,,"login node, minutes"
+results/2026-11_multigpu_h200_same_node,TS5,finalize_x14.sbatch run_x14.sbatch,aggregate_x14.py,<= 5 CPU-h
+results/2026-11_multigpu_l40s_same_node,TS5,finalize_l40s.sbatch run_l40s.sbatch,aggregate_l40s.py,<= 10 CPU-h
+results/2026-11_noise_v3,TS46,nz_job.sbatch,nz_aggregate.py,<= 48 CPU-h
+results/2026-11_noise_v3_all_rows_train_only,TS46,nza_to_smoke.sbatch nza_to_prod.sbatch nza_to_clean_export.sbatch,nza_to_aggregate.py,<= 1760 CPU-h
+results/2026-11_noise_v3_train_only,TS46,nz_smoke.sbatch nz_q4.sbatch nz_q6.sbatch nz_q8.sbatch nz_clean_export.sbatch,nz_to_aggregate.py,<= 1176 CPU-h
+results/2026-11_proposition_check,TS3,prop_check.sbatch,,<= 64 CPU-h
+results/2026-11_public_b01_train_only,TS1 TS2 TS31,b01_smoke.sbatch b01_array.sbatch b01_clean_export.sbatch,b01_aggregate.py,<= 496 CPU-h
+results/2026-11_rerun_v2,F2 TS8,run_rerun_v2.sbatch,,<= 792 CPU-h
+results/2026-11_round8_followups,T3 TS1 TS2 TS34 TS43 TS45,F3/selftest.sbatch F3c_gpu_gradients/f3c_smoke.sbatch F3/after_draw0.sbatch F3/prep0.sbatch F3/prep1.sbatch F1/f1_cpu.sbatch F2/f2_cpu.sbatch F2/f2_final.sbatch F2/f2_worker.sbatch F3/control.sbatch F3/exact.sbatch F3b_solver_medsiglip/f3b.sbatch F3c_gpu_gradients/f3c_cap.sbatch F3c_gpu_gradients/f3c_cpu.sbatch F4/f4_job.sbatch F4/f4_job_v3.sbatch F4/f4_job_v3b.sbatch F4/f4_job_v3c.sbatch F4/f4_job_v3d.sbatch F4/f4_probe_cpu.sbatch F4b_partition_bandwidth/f4b_job.sbatch F3/agg.sbatch F3c_gpu_gradients/f3c_agg.sbatch F4/f4_agg.sbatch,,<= 2482 CPU-h
+results/2026-11_scale_gpu,TS4,crosscheck_mps/run.sbatch crosscheck_mps/time_mps.sbatch run_task.sbatch timing.sbatch,,"<= 94 CPU-h, <= 6 GPU-h"
+results/2026-11_scale_v3,F1 F4 FS4 TS39,run_scale.sbatch agg.sbatch,aggregate.py,<= 2113 CPU-h
+results/2026-11_tier3_labels_v2_train_only,TS1 TS2 TS25,smoke_all_wave_b1.sbatch lv2to_array.sbatch lv2to_clean_export.sbatch,lv2to_aggregate.py,<= 84 CPU-h

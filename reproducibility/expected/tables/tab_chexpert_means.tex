@@ -1,0 +1,24 @@
+% src: results/2026-11_method_chexpert_insurance/ (cell_means.csv; mean test F1 of the positive class, Private insurance, over q = 4, 8, 11, 16 and 10 patient-grouped splits)
+% data: data/r4_cell_means.csv <- results/2026-11_method_chexpert_insurance_train_only/cell_means.csv (commit 1538969f03, md5 094adee860ecc50597c97a042d903b4d)
+% data: data/r4_comparison.csv <- results/2026-11_method_chexpert_insurance_train_only/comparison.csv (commit 1538969f03, md5 f3339a6f68324dfd50c2182e30ab3f98)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{Second chest X-ray set (CheXpert test part, 615 images of 513 patients, positive class Private insurance = 51.5 percent): mean test $F_1$ of the positive class per encoder, over $q=4$, 8, 11, 16 and 10 patient-grouped splits. Bold: best class-weighted model of the row.}
+\label{tab:chexpert_means}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{lrrrrrrrrr}
+\toprule
+\textbf{Encoder} & \multicolumn{3}{c}{Band A, unweighted} & \multicolumn{6}{c}{Band B, class-weighted} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-10}
+ & QSVM & Linear & RBF & QSVM & QSVM, $\beta=0.25$ & Linear & RBF & Tuned RBF & Logistic \\
+\midrule
+MedSigLIP & \pcn{0.529}{52.9} & \pcn{0.565}{56.5} & \pcn{0.526}{52.6} & \pcn{0.502}{50.2} & \pcn{0.539}{53.9} & \pcn{0.546}{54.6} & \pcn{0.508}{50.8} & \pcn{0.502}{50.2} & \best{\pcn{0.552}{55.2}} \\
+RAD-DINO & \pcn{0.549}{54.9} & \pcn{0.575}{57.5} & \pcn{0.534}{53.4} & \pcn{0.521}{52.1} & \best{\pcn{0.557}{55.7}} & \pcn{0.546}{54.6} & \pcn{0.513}{51.3} & \pcn{0.527}{52.7} & \pcn{0.549}{54.9} \\
+XraySigLIP & \pcn{0.579}{57.9} & \pcn{0.541}{54.1} & \pcn{0.574}{57.4} & \best{\pcn{0.549}{54.9}} & \pcn{0.510}{51.0} & \pcn{0.521}{52.1} & \pcn{0.543}{54.3} & \pcn{0.524}{52.4} & \pcn{0.521}{52.1} \\
+ViT-B/32 (timm) & \pcn{0.576}{57.6} & \pcn{0.582}{58.2} & \pcn{0.565}{56.5} & \pcn{0.554}{55.4} & \best{\pcn{0.571}{57.1}} & \pcn{0.561}{56.1} & \pcn{0.540}{54.0} & \pcn{0.538}{53.8} & \pcn{0.570}{57.0} \\
+\midrule
+\rowcolor{gainblue}\textbf{Mean over encoders} & \textbf{\pcn{0.558}{55.8}} & \textbf{\pcn{0.566}{56.6}} & \textbf{\pcn{0.550}{55.0}} & \textbf{\pcn{0.531}{53.1}} & \textbf{\pcn{0.544}{54.4}} & \textbf{\pcn{0.544}{54.4}} & \textbf{\pcn{0.526}{52.6}} & \textbf{\pcn{0.523}{52.3}} & \textbf{\pcn{0.548}{54.8}} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Band A uses unweighted SVMs, Band B class-weighted ones (the same weights on both sides); the QSVM has $\beta=1$ unless stated. The classes are close to balanced here (in MIMIC the positive class is the minority). Proportions in percent; differences in percentage points.}
+\end{table}

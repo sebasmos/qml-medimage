@@ -1,0 +1,22 @@
+% data: data/s8_readings_cells.csv <- results/2026-11_method_interpretability/readings_cells.csv (commit 58ef43fcfd, md5 b4e12edebd5cee9a756d1e3c2dce5c1c)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{What the quantum kernel SVM uses: the outcomes set in the protocol and the number of cells (number of qubits and training size) in which each holds, per encoder.}
+\label{tab:s8_interpretability}
+\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{lcc}
+\toprule
+\textbf{Analysis} & \textbf{RAD-DINO} & \textbf{MedSigLIP} \\
+\midrule
+Importance rankings of the quantum and RBF models agree (Spearman at least 0.8) & \wcell{6 of 6} & \wcell{6 of 6} \\
+The most important component reflects patient age & \wcell{6 of 6} & \wcell{6 of 6} \\
+Attribution is concentrated (three qubits carry at least half of the Shapley share) & \wcell{6 of 6} & \wcell{6 of 6} \\
+Two-qubit correlators matter & \tcell{0 of 6} & \tcell{0 of 6} \\
+Entanglement matters at circuit level & \tcell{0 of 6} & \tcell{0 of 6} \\
+The rows on which the quantum and RBF models disagree differ from the rest & \lcell{5 of 6} & \wcell{6 of 6} \\
+Entanglement entropy relates to the margin & \tcell{0 of 6} & \tcell{0 of 6} \\
+The fidelity kernel factorises over the qubits & \tcell{0 of 1} & \tcell{0 of 1} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{An outcome is supported for an encoder when it holds in all its cells. Green: holds in every cell; no shading: in none; red: in some.}
+\end{table}

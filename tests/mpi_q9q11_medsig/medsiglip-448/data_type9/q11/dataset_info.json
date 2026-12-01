@@ -1,0 +1,45 @@
+{
+  "experiment": {
+    "type": "QSVM",
+    "date": "2026-04-07 07:53:52",
+    "qubits": 11
+  },
+  "data": {
+    "source_path": "/orcd/pool/006/lceli_shared/DATASET/qml-mimic-cxr-embeddings/medsiglip-448-embeddings/20-seeds/seed_0/data_type9_n2371.parquet",
+    "source_filename": "data_type9_n2371.parquet"
+  },
+  "output": {
+    "path": "/orcd/pool/005/sebasmos/code/QML-MedImage/tests/mpi_q9q11_medsig/medsiglip-448/data_type9/q11"
+  },
+  "seed": 0,
+  "qubits": 11,
+  "samples": {
+    "total": 2371,
+    "train": 1896,
+    "val": 237,
+    "test": 238,
+    "split_ratio": "80/10/10"
+  },
+  "features": {
+    "original": 1152,
+    "after_pca": 11
+  },
+  "classes": [
+    "Medicaid_Medicare",
+    "Private"
+  ],
+  "class_distribution": {
+    "train": {
+      "Medicaid_Medicare": 1319,
+      "Private": 577
+    },
+    "val": {
+      "Medicaid_Medicare": 165,
+      "Private": 72
+    },
+    "test": {
+      "Medicaid_Medicare": 166,
+      "Private": 72
+    }
+  }
+}

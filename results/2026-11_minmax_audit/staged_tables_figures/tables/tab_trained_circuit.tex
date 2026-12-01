@@ -1,0 +1,41 @@
+% data: data/t07c_cells.csv <- results/2026-11_trained_circuit_t07c_train_only/t07c_cells.csv (commit 63646f7559, md5 c077b7aaf60bb356a05e0ddc719affa6)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{A trained circuit, fidelity kernel: difference in test AUC between the fidelity kernel of the trained circuit, of the untrained circuit, of the untrained circuit with tuned bandwidth, and the tuned RBF SVM, mean over the seeds with the 95 percent interval and the Holm-adjusted $p$ value.}
+\label{tab:trained_circuit}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{llrrrcr}
+\toprule
+\textbf{Contrast} & \textbf{Encoder} & $q$ & Seeds & Mean diff. & 95\% interval & Holm $p$ \\
+\midrule
+trained minus untrained & MedSigLIP v2 & 4 & 10 & \tcell{\rev{$-$\pcn{0.0015}{0.15}}} & \rev{[$-$\pcn{0.0144}{1.44}, +\pcn{0.0114}{1.14}]} & \rev{0.797} \\
+ & MedSigLIP v2 & 8 & 10 & \tcell{\rev{$-$\pcn{0.0040}{0.40}}} & \rev{[$-$\pcn{0.0072}{0.72}, $-$\pcn{0.0008}{0.08}]} & \rev{0.112} \\
+ & MedSigLIP v2 & 12 & 10 & \tcell{\rev{$-$\pcn{0.0045}{0.45}}} & \rev{[$-$\pcn{0.0121}{1.21}, +\pcn{0.0031}{0.31}]} & \rev{0.639} \\
+ & RAD-DINO & 4 & 10 & \tcell{$-$\pcn{0.0030}{0.30}} & \rev{[$-$\pcn{0.0093}{0.93}, +\pcn{0.0032}{0.32}]} & \rev{0.639} \\
+ & RAD-DINO & 8 & 10 & \tcell{\rev{$-$\pcn{0.0058}{0.58}}} & \rev{[$-$\pcn{0.0115}{1.15}, \pcn{0.0000}{0.00}]} & \rev{0.250} \\
+ & RAD-DINO & 12 & 10 & \tcell{\rev{$-$\pcn{0.0039}{0.39}}} & \rev{[$-$\pcn{0.0086}{0.86}, +\pcn{0.0008}{0.08}]} & \rev{0.379} \\
+\midrule
+trained minus tuned RBF SVM & MedSigLIP v2 & 4 & 10 & \tcell{\rev{$-$\pcn{0.0017}{0.17}}} & \rev{[$-$\pcn{0.0149}{1.49}, +\pcn{0.0114}{1.14}]} & 1.000 \\
+ & MedSigLIP v2 & 8 & 10 & \tcell{\rev{$-$\pcn{0.0021}{0.21}}} & \rev{[$-$\pcn{0.0062}{0.62}, +\pcn{0.0020}{0.20}]} & \rev{1.000} \\
+ & MedSigLIP v2 & 12 & 10 & \tcell{$-$\pcn{0.0029}{0.29}} & \rev{[$-$\pcn{0.0107}{1.07}, +\pcn{0.0048}{0.48}]} & 1.000 \\
+ & RAD-DINO & 4 & 10 & \tcell{\rev{$-$\pcn{0.0010}{0.10}}} & \rev{[$-$\pcn{0.0081}{0.81}, +\pcn{0.0061}{0.61}]} & 1.000 \\
+ & RAD-DINO & 8 & 10 & \tcell{\rev{$-$\pcn{0.0042}{0.42}}} & \rev{[$-$\pcn{0.0114}{1.14}, +\pcn{0.0031}{0.31}]} & \rev{1.000} \\
+ & RAD-DINO & 12 & 10 & \tcell{\rev{$-$\pcn{0.0045}{0.45}}} & \rev{[$-$\pcn{0.0099}{0.99}, +\pcn{0.0009}{0.09}]} & \rev{0.567} \\
+\midrule
+trained minus tuned untrained kernel & MedSigLIP v2 & 4 & 10 & \tcell{\rev{$-$\pcn{0.0040}{0.40}}} & \rev{[$-$\pcn{0.0181}{1.81}, +\pcn{0.0101}{1.01}]} & 1.000 \\
+ & MedSigLIP v2 & 8 & 10 & \tcell{\rev{$-$\pcn{0.0021}{0.21}}} & \rev{[$-$\pcn{0.0063}{0.63}, +\pcn{0.0021}{0.21}]} & \rev{1.000} \\
+ & MedSigLIP v2 & 12 & 10 & \tcell{\rev{$-$\pcn{0.0023}{0.23}}} & \rev{[$-$\pcn{0.0107}{1.07}, +\pcn{0.0061}{0.61}]} & 1.000 \\
+ & RAD-DINO & 4 & 10 & \tcell{$-$\pcn{0.0030}{0.30}} & \rev{[$-$\pcn{0.0108}{1.08}, +\pcn{0.0049}{0.49}]} & 1.000 \\
+ & RAD-DINO & 8 & 10 & \tcell{\rev{$-$\pcn{0.0027}{0.27}}} & \rev{[$-$\pcn{0.0094}{0.94}, +\pcn{0.0040}{0.40}]} & \rev{1.000} \\
+ & RAD-DINO & 12 & 10 & \tcell{\rev{$-$\pcn{0.0045}{0.45}}} & \rev{[$-$\pcn{0.0102}{1.02}, +\pcn{0.0011}{0.11}]} & \rev{0.607} \\
+\midrule
+untrained minus tuned RBF SVM & MedSigLIP v2 & 4 & 10 & \tcell{$-$\pcn{0.0002}{0.02}} & \rev{[$-$\pcn{0.0012}{0.12}, +\pcn{0.0008}{0.08}]} & 1.000 \\
+ & MedSigLIP v2 & 8 & 10 & \tcell{\rev{+\pcn{0.0019}{0.19}}} & \rev{[$-$\pcn{0.0018}{0.18}, +\pcn{0.0056}{0.56}]} & 1.000 \\
+ & MedSigLIP v2 & 12 & 10 & \tcell{\rev{+\pcn{0.0016}{0.16}}} & \rev{[$-$\pcn{0.0011}{0.11}, +\pcn{0.0043}{0.43}]} & 1.000 \\
+ & RAD-DINO & 4 & 10 & \tcell{+\pcn{0.0020}{0.20}} & \rev{[$-$\pcn{0.0009}{0.09}, +\pcn{0.0050}{0.50}]} & \rev{0.911} \\
+ & RAD-DINO & 8 & 10 & \tcell{\rev{+\pcn{0.0016}{0.16}}} & \rev{[$-$\pcn{0.0014}{0.14}, +\pcn{0.0046}{0.46}]} & 1.000 \\
+ & RAD-DINO & 12 & 10 & \tcell{$-$\pcn{0.0006}{0.06}} & \rev{[$-$\pcn{0.0025}{0.25}, +\pcn{0.0014}{0.14}]} & 1.000 \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Ahead needs a mean of at least $+\pts{0.002}{0.2}$, an interval above zero and a Holm-adjusted $p<0.05$ over the cells of the contrast; behind is defined in the same way. Green: ahead, red: behind, no shading: no difference detected (not an equivalence claim). Proportions in percent; differences in percentage points.}
+\end{table}

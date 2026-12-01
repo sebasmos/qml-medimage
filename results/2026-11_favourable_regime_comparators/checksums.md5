@@ -1,0 +1,17 @@
+d0dd5c62888e4991fc45298108ff32a5  jobs_submitted.txt
+f1cd08de5e07884a277c3a34f801658c  cmp_run.py
+c8cadcd2ae459f3b480bef55eee17564  cmp_aggregate.py
+f2d18af4ef31ca87339c6925bb0a1d8e  cmp_readme.py
+0504cab6861a326bd7a5b2c4e63efe7b  cmp_smoke.sbatch
+7e198f880cc8d55e87ca93046ad98c32  cmp_array.sbatch
+5e91fb575ca978024339f48ce71e89c6  cmp_agg.sbatch
+75f7185821ebae1edb6595b001aa608c  per_seed.csv
+211230868d70280312eb7b918dda3eaf  reproduction.csv
+d2ecb5dc0f96b53c888cea4d13f74a88  arm_means.csv
+4799ba4eceaac3c7bc8f93aec090baa4  contrasts.csv
+1ac80182e174ab136ae3d05b5218c854  descriptive_contrasts.csv
+ecce8e5cd53ce525c9342b8db6a35b0f  edge_shares.csv
+58d4182b70534203218a5ed9306a032c  by_q.csv
+ef5cf4b06fdb7511045c2e5837511c58  best_classical_picks.csv
+116462a92a6fa4c1c5efe181be75abfa  decision.json
+85cb3726c29fbdf2197caa5f5674b849  parts_checksums.md5

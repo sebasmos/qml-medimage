@@ -1,0 +1,26 @@
+% src: results/2026-11_method_mnist_fmnist/ (comparison.csv; protocol fair, band A, N = 2000, q = 16, accuracy; qsvm_b1)
+% data: data/r5_comparison.csv <- results/2026-11_method_mnist_fmnist/comparison.csv (commit 0794f3b52d, md5 63502d4a38ed43172c0eb306a5e19d0c)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{MNIST and Fashion-MNIST under the fair protocol (Band A, untuned models): test accuracy of the QSVM ($\beta=1$, 16 qubits, 2000 training images) against linear, logistic regression, RBF and a cross-validated RBF SVM; mean over 10 seeds.}
+\label{tab:mnist}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{lcccccrrrr}
+\toprule
+\textbf{Task} & \textbf{QSVM} & Linear & Logistic & RBF & Tuned RBF & \multicolumn{2}{c}{QSVM minus linear} & \multicolumn{2}{c}{QSVM minus tuned RBF} \\
+\cmidrule(lr){7-8}\cmidrule(lr){9-10}
+ & & & & & & $\Delta$ & $p$ & $\Delta$ & $p$ \\
+\midrule
+MNIST 7 vs 9 & \pcn{0.963}{96.3} & \pcn{0.942}{94.2} & \pcn{0.939}{93.9} & \pcn{0.959}{95.9} & \pcn{0.966}{96.6} & \wcell{+\pcn{0.021}{2.1}} & \wcell{0.094} & \lcell{$-$\pcn{0.003}{0.3}} & \lcell{1.000} \\
+MNIST 3 vs 5 & \pcn{0.973}{97.3} & \pcn{0.949}{94.9} & \pcn{0.948}{94.8} & \pcn{0.971}{97.1} & \pcn{0.975}{97.5} & \wcell{+\pcn{0.023}{2.3}} & \wcell{0.094} & \lcell{$-$\pcn{0.002}{0.2}} & \lcell{1.000} \\
+MNIST 4 vs 9 & \pcn{0.957}{95.7} & \pcn{0.945}{94.5} & \pcn{0.944}{94.4} & \pcn{0.955}{95.5} & \pcn{0.960}{96.0} & \wcell{+\pcn{0.012}{1.2}} & \wcell{0.094} & \lcell{$-$\pcn{0.003}{0.3}} & \lcell{0.334} \\
+MNIST 0 vs 1 & \pcn{0.998}{99.8} & \pcn{0.998}{99.8} & \pcn{0.996}{99.6} & \pcn{0.998}{99.8} & \pcn{0.998}{99.8} & \tcell{\pcn{0.000}{0.0}} & \tcell{1.000} & \wcell{\pcn{0.000}{0.0}} & \wcell{1.000} \\
+MNIST 10 classes & \pcn{0.900}{90.0} & \pcn{0.866}{86.6} & \pcn{0.828}{82.8} & \pcn{0.895}{89.5} & \pcn{0.914}{91.4} & \wcell{+\pcn{0.034}{3.4}} & \wcell{0.094} & \lcell{$-$\pcn{0.015}{1.5}} & \lcell{0.094} \\
+\midrule
+Fashion shirt vs T-shirt & \pcn{0.812}{81.2} & \pcn{0.810}{81.0} & \pcn{0.813}{81.3} & \pcn{0.809}{80.9} & \pcn{0.829}{82.9} & \wcell{+\pcn{0.002}{0.2}} & \wcell{1.000} & \lcell{$-$\pcn{0.016}{1.6}} & \lcell{0.094} \\
+Fashion coat vs pullover & \pcn{0.815}{81.5} & \pcn{0.811}{81.1} & \pcn{0.808}{80.8} & \pcn{0.812}{81.2} & \pcn{0.835}{83.5} & \wcell{+\pcn{0.004}{0.4}} & \wcell{1.000} & \lcell{$-$\pcn{0.019}{1.9}} & \lcell{0.094} \\
+Fashion 10 classes & \pcn{0.769}{76.9} & \pcn{0.761}{76.1} & \pcn{0.738}{73.8} & \pcn{0.767}{76.7} & \pcn{0.801}{80.1} & \wcell{+\pcn{0.008}{0.8}} & \wcell{0.383} & \lcell{$-$\pcn{0.032}{3.2}} & \lcell{0.094} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{\keyall{} Differences are QSVM minus the model; $p$ is Holm-adjusted over the 48 settings in the direction of the difference. Over all 48 settings (8 tasks, 3 training sizes, 2 qubit counts) the QSVM is ahead of linear in 38, of logistic regression in 42, of the untuned RBF in 19 and of the tuned RBF in 7. Proportions in percent; differences in percentage points.}
+\end{table}

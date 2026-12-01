@@ -1,0 +1,16 @@
+{
+ "written": "2026-11-15 10:30:22",
+ "note": "checksums of the discovery files; the hold-out, pooled and replication modes refuse to run if a file differs",
+ "files": {
+  "all_results.csv": "14ff22416732b38511dff5649a1c3888",
+  "cells.csv": "cf6bb3dfebf48004c3179d859e01437f",
+  "counts.csv": "723486fa253b573e8978bbbec869c6c2",
+  "family_level.csv": "4e270c68cdbec9fc82b872d877e7a2c3",
+  "encoder_level.csv": "f49e0ca9769d1d72b7a88e4bbdfced27",
+  "q_level.csv": "70821bd80aff6bb4f29028379d9bf286",
+  "reading.csv": "ceb85ca8d429fd984a67e8c1cbcec9f7",
+  "edge_shares.csv": "d6b16ae7e42f8ca0c6723fecab9ce6ae",
+  "fold_check.csv": "1bba7a16fe07725489719fcedf5f0a30",
+  "repro_check.csv": "b96ef6fe932993bed6823c8450815b05"
+ }
+}

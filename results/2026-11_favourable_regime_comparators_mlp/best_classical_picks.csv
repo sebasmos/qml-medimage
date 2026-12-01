@@ -1,0 +1,46 @@
+stage,scope,candidate,n_units_picked,n_units
+comparators run (stored),both encoders,pca:mlp_retuned,114,200
+comparators run (stored),both encoders,pca:svm_rbf,86,200
+comparators run (stored),both encoders,perceptron pick is the full embedding (within the perceptron),0,200
+comparators run (stored),medsiglip-448-v2,pca:mlp_retuned,62,100
+comparators run (stored),medsiglip-448-v2,pca:svm_rbf,38,100
+comparators run (stored),medsiglip-448-v2,perceptron pick is the full embedding (within the perceptron),0,100
+comparators run (stored),rad-dino,pca:mlp_retuned,52,100
+comparators run (stored),rad-dino,pca:svm_rbf,48,100
+comparators run (stored),rad-dino,perceptron pick is the full embedding (within the perceptron),0,100
+stage 0,both encoders,pca:mlp_widened,114,200
+stage 0,both encoders,pca:svm_rbf,86,200
+stage 0,both encoders,perceptron pick is the full embedding (within the perceptron),0,200
+stage 0,medsiglip-448-v2,pca:mlp_widened,61,100
+stage 0,medsiglip-448-v2,pca:svm_rbf,39,100
+stage 0,medsiglip-448-v2,perceptron pick is the full embedding (within the perceptron),0,100
+stage 0,rad-dino,pca:mlp_widened,53,100
+stage 0,rad-dino,pca:svm_rbf,47,100
+stage 0,rad-dino,perceptron pick is the full embedding (within the perceptron),0,100
+stage 1,both encoders,pca:mlp_widened,137,200
+stage 1,both encoders,pca:svm_rbf,63,200
+stage 1,both encoders,perceptron pick is the full embedding (within the perceptron),0,200
+stage 1,medsiglip-448-v2,pca:mlp_widened,75,100
+stage 1,medsiglip-448-v2,pca:svm_rbf,25,100
+stage 1,medsiglip-448-v2,perceptron pick is the full embedding (within the perceptron),0,100
+stage 1,rad-dino,pca:mlp_widened,62,100
+stage 1,rad-dino,pca:svm_rbf,38,100
+stage 1,rad-dino,perceptron pick is the full embedding (within the perceptron),0,100
+stage 2,both encoders,pca:mlp_widened,147,200
+stage 2,both encoders,pca:svm_rbf,53,200
+stage 2,both encoders,perceptron pick is the full embedding (within the perceptron),0,200
+stage 2,medsiglip-448-v2,pca:mlp_widened,79,100
+stage 2,medsiglip-448-v2,pca:svm_rbf,21,100
+stage 2,medsiglip-448-v2,perceptron pick is the full embedding (within the perceptron),0,100
+stage 2,rad-dino,pca:mlp_widened,68,100
+stage 2,rad-dino,pca:svm_rbf,32,100
+stage 2,rad-dino,perceptron pick is the full embedding (within the perceptron),0,100
+stage 3,both encoders,pca:mlp_widened,158,200
+stage 3,both encoders,pca:svm_rbf,42,200
+stage 3,both encoders,perceptron pick is the full embedding (within the perceptron),0,200
+stage 3,medsiglip-448-v2,pca:mlp_widened,85,100
+stage 3,medsiglip-448-v2,pca:svm_rbf,15,100
+stage 3,medsiglip-448-v2,perceptron pick is the full embedding (within the perceptron),0,100
+stage 3,rad-dino,pca:mlp_widened,73,100
+stage 3,rad-dino,pca:svm_rbf,27,100
+stage 3,rad-dino,perceptron pick is the full embedding (within the perceptron),0,100

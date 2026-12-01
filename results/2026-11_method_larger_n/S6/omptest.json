@@ -1,0 +1,1 @@
+{"results": [{"N": 2000, "fast_sec": 74, "n_fast": 2000, "n_orig": 2000, "overlap_share_of_orig": 1.0}, {"N": 8000, "fast_sec": 1829, "n_fast": 8000, "n_orig": 8000, "overlap_share_of_orig": 1.0}], "rule": "fast solver adopted if overlap_share_of_orig >= 0.98 at both N", "pass": true}

@@ -1,0 +1,63 @@
+{
+  "shuffle_seed": 20261125,
+  "pool_rows": 42837,
+  "pool_unique_patients": 42837,
+  "pool_pos_count": 13626,
+  "pool_pos_rate": 0.31809,
+  "arm_a_fixed_test_patients": 6000,
+  "arm_a_by_n": {
+    "2000": {
+      "k_draws": 18,
+      "assigned_train_patients": 36000,
+      "max_pairwise_train_patient_overlap": 0,
+      "train_test_patient_overlap": 0
+    },
+    "4000": {
+      "k_draws": 9,
+      "assigned_train_patients": 36000,
+      "max_pairwise_train_patient_overlap": 0,
+      "train_test_patient_overlap": 0
+    },
+    "8000": {
+      "k_draws": 4,
+      "assigned_train_patients": 32000,
+      "max_pairwise_train_patient_overlap": 0,
+      "train_test_patient_overlap": 0
+    },
+    "16000": {
+      "k_draws": 2,
+      "assigned_train_patients": 32000,
+      "max_pairwise_train_patient_overlap": 0,
+      "train_test_patient_overlap": 0
+    }
+  },
+  "arm_b_blocks": 2,
+  "arm_b_train_per_block": 16000,
+  "arm_b_test_per_block": 4000,
+  "arm_b_unique_patients_assigned": 40000,
+  "arm_b_cross_block_patient_overlap": 0,
+  "arm_c_cpu_deepcore_draw0_repeat_check": {
+    "GradMatch": {
+      "method": "GradMatch",
+      "draw": 0,
+      "n_selected": 16000,
+      "selection_cpu_sec": 1.52,
+      "selected_private_rate": 0.272313,
+      "selected_pathology_rate": 0.482375,
+      "overlap_vs_stored_s6_gpu": 0.5999375,
+      "cpu_repeat_overlap": 1.0,
+      "cpu_repeat_differing_rows": 0
+    },
+    "Uncertainty": {
+      "method": "Uncertainty",
+      "draw": 0,
+      "n_selected": 16000,
+      "selection_cpu_sec": 5.81,
+      "selected_private_rate": 0.2895,
+      "selected_pathology_rate": 0.490187,
+      "overlap_vs_stored_s6_gpu": 0.6798125,
+      "cpu_repeat_overlap": 1.0,
+      "cpu_repeat_differing_rows": 0
+    }
+  }
+}

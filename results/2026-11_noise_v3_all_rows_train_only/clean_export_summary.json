@@ -1,0 +1,25 @@
+{
+  "export_commit": "3e0fcd32",
+  "n_tasks_checked": 2,
+  "n_different_nodes": 2,
+  "prod_nodes": [
+    "node1339",
+    "node3613"
+  ],
+  "clean_nodes": [
+    "node1314",
+    "node1316"
+  ],
+  "tolerance_metric": 0.0042,
+  "tolerance_kernel": 1e-10,
+  "mean_abs_diff_f1": 4.4794000149395163e-07,
+  "mean_abs_diff_auc": 5.072372824632687e-05,
+  "max_abs_diff_f1": 3.583520011951613e-06,
+  "max_abs_diff_auc": 0.0003221218206158616,
+  "max_abs_diff_kernel_offdiag": 4.095426053840612e-09,
+  "max_abs_diff_kernel_slope": 1.1696118518145227e-09,
+  "max_abs_diff_kernel_r2": 2.673194998692452e-11,
+  "substituted_verdict_changes": 0,
+  "verdict_changes_detail": [],
+  "verdict": "VERDICTS REPRODUCED, TOLERANCE EXCEEDED"
+}

@@ -1,0 +1,31 @@
+reference,prep,this_run,reference_model,rows_compared,rows_differing_f1,max_abs_diff_f1,picks_differing,mean_this_run,mean_reference
+results/2026-11_bands_tuned_quantum,train_only,q_rep,q_tuned_ext,660,20,0.02452775356001169,10.0,0.5293814975945105,0.5293974751869612
+results/2026-11_bands_tuned_quantum,train_only,rbf_rep,rbf_tuned_base,660,13,0.0164243761128976,48.0,0.5317632477163868,0.5317004716663192
+results/2026-11_bands_tuned_quantum,train_only,rbf_ext,rbf_tuned_ext,660,19,0.0164243761128976,60.0,0.5317779301381329,0.5317141317826121
+results/2026-11_bands_tuned_quantum,train_only,q_base,q_tuned_base,660,15,0.027592373774470658,8.0,0.5294100958089353,0.5294303521036564
+results/2026-11_bands_tuned_quantum,train_only,qsvm_bal,q_C1_b1,660,3,0.009803921568627416,0.0,0.5269086644602773,0.5269014091503094
+results/2026-11_bands_tuned_quantum,train_only,qsvm_bal_b0.25,q_C1_b0.25,660,6,0.00894308943089428,0.0,0.530387446209509,0.5303437319954105
+results/2026-11_bands_tuned_quantum,transductive,q_rep,q_tuned_ext,660,21,0.02390998593530247,13.0,0.5299918097002019,0.5299628566392323
+results/2026-11_bands_tuned_quantum,transductive,rbf_rep,rbf_tuned_base,660,14,0.0219663687320103,49.0,0.5314758214630377,0.5314159076144263
+results/2026-11_bands_tuned_quantum,transductive,rbf_ext,rbf_tuned_ext,660,20,0.0219663687320103,60.0,0.5315260538174627,0.5314055669709524
+results/2026-11_bands_tuned_quantum,transductive,q_base,q_tuned_base,660,17,0.04066286032585986,10.0,0.5295285186605323,0.5295995055668474
+results/2026-11_bands_tuned_quantum,transductive,qsvm_bal,q_C1_b1,660,1,0.009803921568627416,0.0,0.5271981333083563,0.5271832788817371
+results/2026-11_bands_tuned_quantum,transductive,qsvm_bal_b0.25,q_C1_b0.25,660,5,0.009240324168749592,0.0,0.5304484854576001,0.5304168350733294
+"2026-11_bands_holm/refit_rerun_v2/all_results.csv, seeds 0 to 9",transductive,qsvm_unbal,qsvm_unbal,330,1,0.014441046551138315,,0.23048480360667092,0.23044104285954625
+"2026-11_bands_holm/refit_rerun_v2/all_results.csv, seeds 0 to 9",transductive,qsvm_bal,qsvm_bal,330,6,0.00870129870129871,,0.5224747088964324,0.5224375363244537
+"2026-11_bands_holm/refit_rerun_v2/all_results.csv, seeds 0 to 9",transductive,qsvm_bal_b0.25,qsvm_bal_b0.25,330,3,0.008078817733990218,,0.525446213161754,0.5254205637724177
+"2026-11_bands_holm/refit_rerun_v2/all_results.csv, seeds 0 to 9",transductive,svm_linear_unbal,svm_linear_unbal,330,0,0.0,,0.050288135506599885,0.050288135506599885
+"2026-11_bands_holm/refit_rerun_v2/all_results.csv, seeds 0 to 9",transductive,svm_linear_bal,svm_linear_bal,330,7,0.008050140877465362,,0.5259665890410615,0.5259892205317976
+"2026-11_bands_holm/refit_rerun_v2/all_results.csv, seeds 0 to 9",transductive,svm_rbf_unbal,svm_rbf_unbal,330,3,0.013493253373313419,,0.27484048172031994,0.27482193725192244
+"2026-11_bands_holm/refit_rerun_v2/all_results.csv, seeds 0 to 9",transductive,svm_rbf_bal,svm_rbf_bal,330,6,0.010044096031357141,,0.521745510748139,0.5217564111839255
+"2026-11_bands_holm/refit_rerun_v2/all_results.csv, seeds 0 to 9",transductive,logreg_bal,logreg_bal,330,0,0.0,,0.5260526371445902,0.5260526371445902
+"2026-11_bands_holm/refit_rerun_v2/all_results.csv, seeds 0 to 9",transductive,rbf_rep,svm_rbf_cv,330,11,0.020326823435631747,,0.5281308514186983,0.5281223656877623
+"2026-11_bands_holdout/rerun_v2_holdout/all_results.csv, seeds 10 to 19",transductive,qsvm_unbal,qsvm_unbal,330,1,0.001960784313725511,,0.20618889817514485,0.2061829564044972
+"2026-11_bands_holdout/rerun_v2_holdout/all_results.csv, seeds 10 to 19",transductive,qsvm_bal,qsvm_bal,330,2,0.003169907016060791,,0.5319215577202802,0.5319037646992139
+"2026-11_bands_holdout/rerun_v2_holdout/all_results.csv, seeds 10 to 19",transductive,qsvm_bal_b0.25,qsvm_bal_b0.25,330,4,0.009119496855345965,,0.5354507577534463,0.5354667476637994
+"2026-11_bands_holdout/rerun_v2_holdout/all_results.csv, seeds 10 to 19",transductive,svm_linear_unbal,svm_linear_unbal,330,0,0.0,,0.0414686999181778,0.0414686999181778
+"2026-11_bands_holdout/rerun_v2_holdout/all_results.csv, seeds 10 to 19",transductive,svm_linear_bal,svm_linear_bal,330,13,0.009149529452771032,,0.5357706838844809,0.5356801894801952
+"2026-11_bands_holdout/rerun_v2_holdout/all_results.csv, seeds 10 to 19",transductive,svm_rbf_unbal,svm_rbf_unbal,330,1,0.0036886041545330928,,0.24708283907222547,0.24707166148387835
+"2026-11_bands_holdout/rerun_v2_holdout/all_results.csv, seeds 10 to 19",transductive,svm_rbf_bal,svm_rbf_bal,330,8,0.00890306291940729,,0.5304102491152607,0.5303956061794416
+"2026-11_bands_holdout/rerun_v2_holdout/all_results.csv, seeds 10 to 19",transductive,logreg_bal,logreg_bal,330,0,0.0,,0.5357426807344725,0.5357426807344725
+"2026-11_bands_holdout/rerun_v2_holdout/all_results.csv, seeds 10 to 19",transductive,rbf_rep,svm_rbf_cv,330,12,0.023121387283236983,,0.5348207915073773,0.5349538099546894

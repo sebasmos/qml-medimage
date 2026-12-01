@@ -1,0 +1,39 @@
+{
+  "folder": "results/2026-11_tier3_labels_v2_train_only",
+  "gap_id": "GAP-2a",
+  "post_hoc": true,
+  "n_units": 300,
+  "n_rows_labels_all": 900,
+  "folder_verdict": "SAME",
+  "level2_verdict_changes": 0,
+  "level1_verdict_changes": 0,
+  "level2_changed_rows": [],
+  "level1_changed_rows": [],
+  "level2_verdict_counts_to": {
+    "linear_bal:ahead": 1,
+    "linear_bal:no difference detected": 9,
+    "rbf_bal:no difference detected": 10
+  },
+  "level2_verdict_counts_t": {
+    "linear_bal:ahead": 1,
+    "linear_bal:no difference detected": 9,
+    "rbf_bal:no difference detected": 10
+  },
+  "tab_datasets_30cells_rbf_range_to": [
+    -0.019674410040325295,
+    0.006953498883147136
+  ],
+  "tab_datasets_30cells_rbf_range_t": [
+    -0.0200193265763792,
+    0.0082582988163499
+  ],
+  "stored_t_recompute_max_diff_level2": 9.150666335777657e-17,
+  "stored_t_recompute_max_diff_level1": 9.80118763926896e-17,
+  "units_with_test_outside_minus1_1": 208,
+  "units_with_zero_outside_range": 92,
+  "zero_outside_identical_rows": "273/276",
+  "zero_outside_max_abs_diff": 0.008717004297114805,
+  "mean_test_rows_outside_per_unit": 1.5666666666666667,
+  "max_abs_test_angle": 1.3475959300994873,
+  "clean_export_verdict": "REPRODUCED"
+}

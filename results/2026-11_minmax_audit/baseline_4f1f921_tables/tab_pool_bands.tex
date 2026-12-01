@@ -1,0 +1,19 @@
+% data: data/xp_comparison.csv <- results/2026-11_bands_pool/comparison.csv (commit c37955c8bc, md5 2dc9f4bd41222db59a5bebfc9dad141d)
+% data: data/xp_reading.csv <- results/2026-11_bands_pool/reading.csv (commit c37955c8bc, md5 3207f7589a6be98b2850b42c334eb981)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{Bands A and B on random training draws from the 36,837-row pool with a fixed test set of 6,000 rows (two encoders, four qubit counts, twenty draws): cells in which Band A has the same result as on the 2,370-row subsets, and cells in which the Band B interval lies inside $\pm0.03$ F$_1$.}
+\label{tab:pool_bands}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{l>{\raggedright\arraybackslash}p{0.12\linewidth}>{\raggedright\arraybackslash}p{0.19\linewidth}rccccc}
+\toprule
+\textbf{Analysis} & \textbf{Scaling fitted on} & \textbf{Test rows} & $n$ & \shortstack{Band A:\\same verdict} & \shortstack{Band A: ahead\\after Holm} & \shortstack{Band B:\\inside $\pm0.03$} & \shortstack{Band B:\\largest $|$diff.$|$} & \shortstack{Band B:\\widest bound} \\
+\midrule
+primary & training rows only & all 6,000 test rows & 6,000 & \scell{8 of 8} & 6 of 8 & \tcell{8 of 8} & \pcn{0.005}{0.5} & \pcn{0.008}{0.8} \\
+primary & training rows only & test patients absent from the seed files & 2,224 & \scell{8 of 8} & 6 of 8 & \tcell{8 of 8} & \pcn{0.005}{0.5} & \pcn{0.008}{0.8} \\
+sensitivity & training and test rows & all 6,000 test rows & 6,000 & \scell{8 of 8} & 6 of 8 & \tcell{8 of 8} & \pcn{0.004}{0.4} & \pcn{0.006}{0.6} \\
+sensitivity & training and test rows & test patients absent from the seed files & 2,224 & \scell{8 of 8} & 6 of 8 & \tcell{8 of 8} & \pcn{0.003}{0.3} & \pcn{0.006}{0.6} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Pre-specified rule: a band reproduces when at least 6 of the 8 cells agree. The test rows come from the same pool as the earlier subsets and 3,776 of the 6,000 test patients (63 percent) also occur in them, so this is a check on other training rows and a larger test set, not on new patients. Green: Band A reproduces (quantum kernel ahead of the unweighted linear SVM); no shading: Band B reproduces (tie). Proportions in percent; differences in percentage points.}
+\end{table}

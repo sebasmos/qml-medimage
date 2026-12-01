@@ -1,0 +1,25 @@
+version,experiment,contrasts,families,contrasts_with_p,ahead_on_mean,behind_on_mean,equal_on_mean,no_mean_stored,ahead_raw_p_lt_0_05,behind_raw_p_lt_0_05,ahead_after_holm,behind_after_holm,ahead_after_holm_and_stored_holm,interval_above_0_no_p,interval_below_0_no_p
+V1 all stored contrasts,"bands A and B, tuned RBF rows",121,5,121,20,101,0,0,1,53,0,11,0,0,0
+V1 all stored contrasts,band C,72,12,72,7,65,0,0,2,48,0,38,0,0,0
+V1 all stored contrasts,"six finding labels, tuned RBF rows",108,2,108,34,74,0,0,0,14,0,0,0,0,0
+V1 all stored contrasts,"three composite labels, tuned RBF rows",54,2,54,20,34,0,0,1,1,0,0,0,0,0
+V1 all stored contrasts,"tuned quantum SVM, earlier files",45,3,45,20,25,0,0,1,2,0,0,0,0,0
+V1 all stored contrasts,all five,400,24,400,101,299,0,0,5,118,0,49,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"bands A and B, tuned RBF rows",66,2,66,18,48,0,0,1,5,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,band C,72,12,72,7,65,0,0,2,48,0,38,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"six finding labels, tuned RBF rows",108,2,108,34,74,0,0,0,14,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"three composite labels, tuned RBF rows",54,2,54,20,34,0,0,1,1,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"tuned quantum SVM, earlier files",45,3,45,20,25,0,0,1,2,0,0,0,0,0
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,all five,345,21,345,99,246,0,0,5,70,0,38,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"bands A and B, tuned RBF rows",66,2,66,18,48,0,0,1,5,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,band C,72,12,72,7,65,0,0,2,48,0,38,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"six finding labels, tuned RBF rows",108,2,108,34,74,0,0,0,14,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"three composite labels, tuned RBF rows",54,2,54,20,34,0,0,1,1,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,"tuned quantum SVM, earlier files",0,0,0,0,0,0,0,0,0,0,0,0,0,0
+V3 additionally without the experiments on the earlier embedding files,all five,300,18,300,79,221,0,0,4,68,0,38,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"bands A and B, tuned RBF rows",66,2,66,18,48,0,0,1,5,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,band C,72,12,72,7,65,0,0,2,48,0,38,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"six finding labels, tuned RBF rows",108,2,108,34,74,0,0,0,14,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"three composite labels, tuned RBF rows",54,2,54,20,34,0,0,1,1,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"tuned quantum SVM, earlier files",30,3,30,17,13,0,0,1,1,0,0,0,0,0
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,all five,330,21,330,96,234,0,0,5,69,0,38,0,0,0

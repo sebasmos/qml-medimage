@@ -1,0 +1,17 @@
+version,comparator_class,contrasts,families,contrasts_with_p,ahead_on_mean,behind_on_mean,equal_on_mean,no_mean_stored,ahead_raw_p_lt_0_05,behind_raw_p_lt_0_05,ahead_after_holm,behind_after_holm,ahead_after_holm_and_stored_holm,interval_above_0_no_p,interval_below_0_no_p
+V1 all stored contrasts,"untuned, unweighted",5136,259,4881,3549,1503,84,0,2372,680,495,93,495,145,63
+V1 all stored contrasts,untuned,22865,802,22561,14072,8771,22,0,8197,3206,869,811,869,24,165
+V1 all stored contrasts,tuned or matched classical,42965,1891,39760,18360,24545,28,32,6926,8807,1848,2350,1691,397,906
+V1 all stored contrasts,best tuned classical set,18322,869,18060,4972,13349,1,0,2338,9018,679,3798,647,4,150
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,"untuned, unweighted",4157,213,3968,2574,1499,84,0,1462,680,245,93,245,90,61
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,untuned,21678,739,21538,14058,7598,22,0,8197,2321,869,625,869,24,17
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,tuned or matched classical,42516,1851,39350,18319,24137,28,32,6899,8479,1821,2285,1665,397,867
+V2 without the mis-scaled kernel arms and the mixed-weight contrasts,best tuned classical set,18296,860,18034,4958,13337,1,0,2330,9013,672,3794,640,4,150
+V3 additionally without the experiments on the earlier embedding files,"untuned, unweighted",4157,213,3968,2574,1499,84,0,1462,680,245,93,245,90,61
+V3 additionally without the experiments on the earlier embedding files,untuned,21480,730,21346,14010,7448,22,0,8196,2247,869,625,869,24,17
+V3 additionally without the experiments on the earlier embedding files,tuned or matched classical,42405,1846,39239,18295,24050,28,32,6896,8440,1821,2285,1665,397,867
+V3 additionally without the experiments on the earlier embedding files,best tuned classical set,18296,860,18034,4958,13337,1,0,2330,9013,672,3794,640,4,150
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,"untuned, unweighted",4157,213,3968,2574,1499,84,0,1462,680,245,93,245,90,61
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,untuned,21598,736,21464,14038,7538,22,0,8197,2299,869,669,869,24,17
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,tuned or matched classical,42479,1851,39313,18314,24105,28,32,6899,8467,1821,2307,1665,397,867
+V3r sensitivity: V2 without only the rows on the mixed MedSigLIP files,best tuned classical set,18296,860,18034,4958,13337,1,0,2330,9013,672,3794,640,4,150

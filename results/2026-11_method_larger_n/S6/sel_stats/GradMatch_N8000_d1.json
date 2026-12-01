@@ -1,0 +1,1 @@
+{"method": "GradMatch", "N_planned": 8000, "draw": 1, "n_selected": 8000, "private": 0.2935, "has_pathology": 0.490125, "entropy_pctile": 0.6264580177538888, "pool_private": 0.3180769335179303, "pool_has_pathology": 0.4901593506528762}

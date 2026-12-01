@@ -1,0 +1,43 @@
+{
+  "status": "REPRODUCED",
+  "export_commit": "7e0a139ecddcb6c1eb3c8e50f4e57b8b6eaa1eea",
+  "ce_shards": [
+    4,
+    9,
+    15,
+    28,
+    42,
+    58
+  ],
+  "ce_shard_fraction": "6/60 (10.0%)",
+  "ce_unit_fraction": "57/560 (10.18%)",
+  "all_nodes_disjoint": true,
+  "prod_nodes": {
+    "04": "node2432",
+    "09": "node4100-c1",
+    "15": "node4502",
+    "28": "node2423",
+    "42": "node2015",
+    "58": "node2314"
+  },
+  "clean_nodes": {
+    "04": "node1912",
+    "09": "node2415",
+    "15": "node2416",
+    "28": "node3202",
+    "42": "node3208",
+    "58": "node3300"
+  },
+  "exact_f1_units": "56/57",
+  "total_pick_mismatches": 0,
+  "total_edge_mismatches": 0,
+  "max_abs_diff_f1_g18_and_full": 0.0,
+  "max_abs_diff_auc_g18_and_full": 0.0,
+  "max_abs_diff_f1_all": 0.004548811099999939,
+  "max_abs_diff_auc_all": 0.00016969290000001802,
+  "max_abs_diff_cv_f1_all": 0.0025155244000000243,
+  "swapped_968_contrasts_holm_verdict_changes": 0,
+  "swapped_968_contrasts_margin_verdict_changes": 0,
+  "swapped_968_contrasts_max_delta_shift": 0.0004548899999999856,
+  "verdict_changes": 0
+}

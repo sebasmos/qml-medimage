@@ -1,0 +1,28 @@
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{Noise model with ten seeds: mean test F$_1$ and AUC of every model at the base noise level (400 training rows, 10 seeds). The quantum kernel SVM uses $C=1$; the tuned RBF SVM is tuned by cross-validation on the same 400 rows.}
+\label{tab:noise_v3_arms}
+\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{lccccccc}
+\toprule
+\textbf{Encoder} & $q$ & \shortstack{Tuned\\RBF} & \shortstack{RBF,\\$C=1$} & \shortstack{Linear,\\$C=1$} & \shortstack{Quantum,\\noiseless} & \shortstack{Quantum, noise,\\exact expectation} & \shortstack{Quantum, noise,\\4,096 shots} \\
+\midrule
+\multicolumn{8}{l}{\textbf{Test F$_1$}} \\
+RAD-DINO & 4 & \rev{\pcn{0.519}{51.9}} & \pcn{0.520}{52.0} & \pcn{0.520}{52.0} & \pcn{0.520}{52.0} & \pcn{0.522}{52.2} & \rev{\pcn{0.518}{51.8}} \\
+ & 6 & \pcn{0.533}{53.3} & \rev{\pcn{0.520}{52.0}} & \rev{\pcn{0.532}{53.2}} & \rev{\pcn{0.534}{53.4}} & \rev{\pcn{0.536}{53.6}} & \rev{\pcn{0.532}{53.2}} \\
+ & 8 & \pcn{0.522}{52.2} & \rev{\pcn{0.513}{51.3}} & \pcn{0.529}{52.9} & \pcn{0.524}{52.4} & \rev{\pcn{0.523}{52.3}} & \pcn{0.524}{52.4} \\
+MedSigLIP & 4 & \pcn{0.492}{49.2} & \rev{\pcn{0.509}{50.9}} & \pcn{0.508}{50.8} & \rev{\pcn{0.505}{50.5}} & \pcn{0.498}{49.8} & \rev{\pcn{0.503}{50.3}} \\
+ & 6 & \rev{\pcn{0.517}{51.7}} & \rev{\pcn{0.519}{51.9}} & \rev{\pcn{0.520}{52.0}} & \rev{\pcn{0.517}{51.7}} & \rev{\pcn{0.516}{51.6}} & \pcn{0.515}{51.5} \\
+ & 8 & \rev{\pcn{0.531}{53.1}} & \rev{\pcn{0.509}{50.9}} & \pcn{0.520}{52.0} & \pcn{0.517}{51.7} & \rev{\pcn{0.517}{51.7}} & \rev{\pcn{0.518}{51.8}} \\
+\midrule
+\multicolumn{8}{l}{\textbf{Test AUC}} \\
+RAD-DINO & 4 & \rev{\pcn{0.683}{68.3}} & \pcn{0.676}{67.6} & \pcn{0.690}{69.0} & \pcn{0.683}{68.3} & \pcn{0.683}{68.3} & \rev{\pcn{0.682}{68.2}} \\
+ & 6 & \rev{\pcn{0.697}{69.7}} & \pcn{0.696}{69.6} & \pcn{0.700}{70.0} & \pcn{0.700}{70.0} & \pcn{0.702}{70.2} & \pcn{0.698}{69.8} \\
+ & 8 & \rev{\pcn{0.696}{69.6}} & \pcn{0.694}{69.4} & \pcn{0.701}{70.1} & \rev{\pcn{0.697}{69.7}} & \pcn{0.698}{69.8} & \pcn{0.696}{69.6} \\
+MedSigLIP & 4 & \pcn{0.663}{66.3} & \rev{\pcn{0.662}{66.2}} & \pcn{0.670}{67.0} & \pcn{0.667}{66.7} & \pcn{0.668}{66.8} & \pcn{0.665}{66.5} \\
+ & 6 & \pcn{0.689}{68.9} & \pcn{0.676}{67.6} & \pcn{0.687}{68.7} & \pcn{0.681}{68.1} & \pcn{0.682}{68.2} & \pcn{0.680}{68.0} \\
+ & 8 & \rev{\pcn{0.705}{70.5}} & \pcn{0.687}{68.7} & \pcn{0.703}{70.3} & \pcn{0.693}{69.3} & \rev{\pcn{0.694}{69.4}} & \rev{\pcn{0.691}{69.1}} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Labelling every test row positive gives F$_1$ \pct{0.466}{46.6} (share of the positive class \pct{0.304}{30.4}). \rev{The tuned RBF SVM selects the largest $C$ of its grid in 15 of 60 fits and the smallest numeric kernel coefficient in 24.} Proportions in percent; differences in percentage points.}
+\end{table}

@@ -1,0 +1,245 @@
+design,stage,scope,candidate,n_picked,n_units,share
+s20,C0_full_hgb,both encoders,pca:svm_rbf_w5,76,200,0.38
+s20,C0_full_hgb,both encoders,pca:mlp_s0,124,200,0.62
+s20,C0_full_hgb,medsiglip-448-v2,pca:svm_rbf_w5,33,100,0.33
+s20,C0_full_hgb,medsiglip-448-v2,pca:mlp_s0,67,100,0.67
+s20,C0_full_hgb,rad-dino,pca:svm_rbf_w5,43,100,0.43
+s20,C0_full_hgb,rad-dino,pca:mlp_s0,57,100,0.57
+s20,M1_with_full_hgb,both encoders,pca:svm_rbf_w5,53,200,0.265
+s20,M1_with_full_hgb,both encoders,pca:mlp_s0,9,200,0.045
+s20,M1_with_full_hgb,both encoders,pca:mlp_s1,138,200,0.69
+s20,M1_with_full_hgb,medsiglip-448-v2,pca:svm_rbf_w5,22,100,0.22
+s20,M1_with_full_hgb,medsiglip-448-v2,pca:mlp_s0,3,100,0.03
+s20,M1_with_full_hgb,medsiglip-448-v2,pca:mlp_s1,75,100,0.75
+s20,M1_with_full_hgb,rad-dino,pca:svm_rbf_w5,31,100,0.31
+s20,M1_with_full_hgb,rad-dino,pca:mlp_s0,6,100,0.06
+s20,M1_with_full_hgb,rad-dino,pca:mlp_s1,63,100,0.63
+s20,M1_with_full_hgb_nocap,both encoders,pca:svm_rbf_w5_nocap,52,200,0.26
+s20,M1_with_full_hgb_nocap,both encoders,pca:mlp_s0,9,200,0.045
+s20,M1_with_full_hgb_nocap,both encoders,pca:mlp_s1,139,200,0.695
+s20,M1_with_full_hgb_nocap,medsiglip-448-v2,pca:svm_rbf_w5_nocap,21,100,0.21
+s20,M1_with_full_hgb_nocap,medsiglip-448-v2,pca:mlp_s0,3,100,0.03
+s20,M1_with_full_hgb_nocap,medsiglip-448-v2,pca:mlp_s1,76,100,0.76
+s20,M1_with_full_hgb_nocap,rad-dino,pca:svm_rbf_w5_nocap,31,100,0.31
+s20,M1_with_full_hgb_nocap,rad-dino,pca:mlp_s0,6,100,0.06
+s20,M1_with_full_hgb_nocap,rad-dino,pca:mlp_s1,63,100,0.63
+s20,M1_full,both encoders,pca:svm_rbf_w5,53,200,0.265
+s20,M1_full,both encoders,pca:mlp_s0,9,200,0.045
+s20,M1_full,both encoders,pca:mlp_s1,138,200,0.69
+s20,M1_full,medsiglip-448-v2,pca:svm_rbf_w5,22,100,0.22
+s20,M1_full,medsiglip-448-v2,pca:mlp_s0,3,100,0.03
+s20,M1_full,medsiglip-448-v2,pca:mlp_s1,75,100,0.75
+s20,M1_full,rad-dino,pca:svm_rbf_w5,31,100,0.31
+s20,M1_full,rad-dino,pca:mlp_s0,6,100,0.06
+s20,M1_full,rad-dino,pca:mlp_s1,63,100,0.63
+s20,M1_full_nocap,both encoders,pca:svm_rbf_w5_nocap,52,200,0.26
+s20,M1_full_nocap,both encoders,pca:mlp_s0,9,200,0.045
+s20,M1_full_nocap,both encoders,pca:mlp_s1,139,200,0.695
+s20,M1_full_nocap,medsiglip-448-v2,pca:svm_rbf_w5_nocap,21,100,0.21
+s20,M1_full_nocap,medsiglip-448-v2,pca:mlp_s0,3,100,0.03
+s20,M1_full_nocap,medsiglip-448-v2,pca:mlp_s1,76,100,0.76
+s20,M1_full_nocap,rad-dino,pca:svm_rbf_w5_nocap,31,100,0.31
+s20,M1_full_nocap,rad-dino,pca:mlp_s0,6,100,0.06
+s20,M1_full_nocap,rad-dino,pca:mlp_s1,63,100,0.63
+s20,M2_pca_mlp_s2,both encoders,pca:svm_rbf_w5,45,200,0.225
+s20,M2_pca_mlp_s2,both encoders,pca:mlp_s0,1,200,0.005
+s20,M2_pca_mlp_s2,both encoders,pca:mlp_s1,28,200,0.14
+s20,M2_pca_mlp_s2,both encoders,pca:mlp_s2,126,200,0.63
+s20,M2_pca_mlp_s2,medsiglip-448-v2,pca:svm_rbf_w5,17,100,0.17
+s20,M2_pca_mlp_s2,medsiglip-448-v2,pca:mlp_s0,1,100,0.01
+s20,M2_pca_mlp_s2,medsiglip-448-v2,pca:mlp_s1,15,100,0.15
+s20,M2_pca_mlp_s2,medsiglip-448-v2,pca:mlp_s2,67,100,0.67
+s20,M2_pca_mlp_s2,rad-dino,pca:svm_rbf_w5,28,100,0.28
+s20,M2_pca_mlp_s2,rad-dino,pca:mlp_s1,13,100,0.13
+s20,M2_pca_mlp_s2,rad-dino,pca:mlp_s2,59,100,0.59
+s20,M2_pca_mlp_s2_nocap,both encoders,pca:svm_rbf_w5_nocap,45,200,0.225
+s20,M2_pca_mlp_s2_nocap,both encoders,pca:mlp_s0,1,200,0.005
+s20,M2_pca_mlp_s2_nocap,both encoders,pca:mlp_s1,28,200,0.14
+s20,M2_pca_mlp_s2_nocap,both encoders,pca:mlp_s2,126,200,0.63
+s20,M2_pca_mlp_s2_nocap,medsiglip-448-v2,pca:svm_rbf_w5_nocap,17,100,0.17
+s20,M2_pca_mlp_s2_nocap,medsiglip-448-v2,pca:mlp_s0,1,100,0.01
+s20,M2_pca_mlp_s2_nocap,medsiglip-448-v2,pca:mlp_s1,15,100,0.15
+s20,M2_pca_mlp_s2_nocap,medsiglip-448-v2,pca:mlp_s2,67,100,0.67
+s20,M2_pca_mlp_s2_nocap,rad-dino,pca:svm_rbf_w5_nocap,28,100,0.28
+s20,M2_pca_mlp_s2_nocap,rad-dino,pca:mlp_s1,13,100,0.13
+s20,M2_pca_mlp_s2_nocap,rad-dino,pca:mlp_s2,59,100,0.59
+s20,M3_pca_mlp_s3,both encoders,pca:svm_rbf_w5,39,200,0.195
+s20,M3_pca_mlp_s3,both encoders,pca:mlp_s1,8,200,0.04
+s20,M3_pca_mlp_s3,both encoders,pca:mlp_s2,55,200,0.275
+s20,M3_pca_mlp_s3,both encoders,pca:mlp_s3,98,200,0.49
+s20,M3_pca_mlp_s3,medsiglip-448-v2,pca:svm_rbf_w5,14,100,0.14
+s20,M3_pca_mlp_s3,medsiglip-448-v2,pca:mlp_s1,3,100,0.03
+s20,M3_pca_mlp_s3,medsiglip-448-v2,pca:mlp_s2,26,100,0.26
+s20,M3_pca_mlp_s3,medsiglip-448-v2,pca:mlp_s3,57,100,0.57
+s20,M3_pca_mlp_s3,rad-dino,pca:svm_rbf_w5,25,100,0.25
+s20,M3_pca_mlp_s3,rad-dino,pca:mlp_s1,5,100,0.05
+s20,M3_pca_mlp_s3,rad-dino,pca:mlp_s2,29,100,0.29
+s20,M3_pca_mlp_s3,rad-dino,pca:mlp_s3,41,100,0.41
+s20,M3_pca_mlp_s3_nocap,both encoders,pca:svm_rbf_w5_nocap,39,200,0.195
+s20,M3_pca_mlp_s3_nocap,both encoders,pca:mlp_s1,8,200,0.04
+s20,M3_pca_mlp_s3_nocap,both encoders,pca:mlp_s2,55,200,0.275
+s20,M3_pca_mlp_s3_nocap,both encoders,pca:mlp_s3,98,200,0.49
+s20,M3_pca_mlp_s3_nocap,medsiglip-448-v2,pca:svm_rbf_w5_nocap,14,100,0.14
+s20,M3_pca_mlp_s3_nocap,medsiglip-448-v2,pca:mlp_s1,3,100,0.03
+s20,M3_pca_mlp_s3_nocap,medsiglip-448-v2,pca:mlp_s2,26,100,0.26
+s20,M3_pca_mlp_s3_nocap,medsiglip-448-v2,pca:mlp_s3,57,100,0.57
+s20,M3_pca_mlp_s3_nocap,rad-dino,pca:svm_rbf_w5_nocap,25,100,0.25
+s20,M3_pca_mlp_s3_nocap,rad-dino,pca:mlp_s1,5,100,0.05
+s20,M3_pca_mlp_s3_nocap,rad-dino,pca:mlp_s2,29,100,0.29
+s20,M3_pca_mlp_s3_nocap,rad-dino,pca:mlp_s3,41,100,0.41
+s20,M4_pca_mlp_s4,both encoders,pca:svm_rbf_w5,37,200,0.185
+s20,M4_pca_mlp_s4,both encoders,pca:mlp_s1,4,200,0.02
+s20,M4_pca_mlp_s4,both encoders,pca:mlp_s2,25,200,0.125
+s20,M4_pca_mlp_s4,both encoders,pca:mlp_s3,50,200,0.25
+s20,M4_pca_mlp_s4,both encoders,pca:mlp_s4,84,200,0.42
+s20,M4_pca_mlp_s4,medsiglip-448-v2,pca:svm_rbf_w5,14,100,0.14
+s20,M4_pca_mlp_s4,medsiglip-448-v2,pca:mlp_s1,1,100,0.01
+s20,M4_pca_mlp_s4,medsiglip-448-v2,pca:mlp_s2,6,100,0.06
+s20,M4_pca_mlp_s4,medsiglip-448-v2,pca:mlp_s3,32,100,0.32
+s20,M4_pca_mlp_s4,medsiglip-448-v2,pca:mlp_s4,47,100,0.47
+s20,M4_pca_mlp_s4,rad-dino,pca:svm_rbf_w5,23,100,0.23
+s20,M4_pca_mlp_s4,rad-dino,pca:mlp_s1,3,100,0.03
+s20,M4_pca_mlp_s4,rad-dino,pca:mlp_s2,19,100,0.19
+s20,M4_pca_mlp_s4,rad-dino,pca:mlp_s3,18,100,0.18
+s20,M4_pca_mlp_s4,rad-dino,pca:mlp_s4,37,100,0.37
+s20,M4_pca_mlp_s4_nocap,both encoders,pca:svm_rbf_w5_nocap,37,200,0.185
+s20,M4_pca_mlp_s4_nocap,both encoders,pca:mlp_s1,4,200,0.02
+s20,M4_pca_mlp_s4_nocap,both encoders,pca:mlp_s2,25,200,0.125
+s20,M4_pca_mlp_s4_nocap,both encoders,pca:mlp_s3,50,200,0.25
+s20,M4_pca_mlp_s4_nocap,both encoders,pca:mlp_s4,84,200,0.42
+s20,M4_pca_mlp_s4_nocap,medsiglip-448-v2,pca:svm_rbf_w5_nocap,14,100,0.14
+s20,M4_pca_mlp_s4_nocap,medsiglip-448-v2,pca:mlp_s1,1,100,0.01
+s20,M4_pca_mlp_s4_nocap,medsiglip-448-v2,pca:mlp_s2,6,100,0.06
+s20,M4_pca_mlp_s4_nocap,medsiglip-448-v2,pca:mlp_s3,32,100,0.32
+s20,M4_pca_mlp_s4_nocap,medsiglip-448-v2,pca:mlp_s4,47,100,0.47
+s20,M4_pca_mlp_s4_nocap,rad-dino,pca:svm_rbf_w5_nocap,23,100,0.23
+s20,M4_pca_mlp_s4_nocap,rad-dino,pca:mlp_s1,3,100,0.03
+s20,M4_pca_mlp_s4_nocap,rad-dino,pca:mlp_s2,19,100,0.19
+s20,M4_pca_mlp_s4_nocap,rad-dino,pca:mlp_s3,18,100,0.18
+s20,M4_pca_mlp_s4_nocap,rad-dino,pca:mlp_s4,37,100,0.37
+g18,C0_full_hgb,both encoders,pca:svm_rbf_w5,70,180,0.3888888888888889
+g18,C0_full_hgb,both encoders,pca:mlp_s0,110,180,0.6111111111111112
+g18,C0_full_hgb,medsiglip-448-v2,pca:svm_rbf_w5,27,90,0.3
+g18,C0_full_hgb,medsiglip-448-v2,pca:mlp_s0,63,90,0.7
+g18,C0_full_hgb,rad-dino,pca:svm_rbf_w5,43,90,0.4777777777777778
+g18,C0_full_hgb,rad-dino,pca:mlp_s0,47,90,0.5222222222222223
+g18,M1_with_full_hgb,both encoders,pca:svm_rbf_w5,48,180,0.26666666666666666
+g18,M1_with_full_hgb,both encoders,pca:mlp_s0,11,180,0.06111111111111111
+g18,M1_with_full_hgb,both encoders,pca:mlp_s1,121,180,0.6722222222222223
+g18,M1_with_full_hgb,medsiglip-448-v2,pca:svm_rbf_w5,20,90,0.2222222222222222
+g18,M1_with_full_hgb,medsiglip-448-v2,pca:mlp_s0,9,90,0.1
+g18,M1_with_full_hgb,medsiglip-448-v2,pca:mlp_s1,61,90,0.6777777777777778
+g18,M1_with_full_hgb,rad-dino,pca:svm_rbf_w5,28,90,0.3111111111111111
+g18,M1_with_full_hgb,rad-dino,pca:mlp_s0,2,90,0.022222222222222223
+g18,M1_with_full_hgb,rad-dino,pca:mlp_s1,60,90,0.6666666666666666
+g18,M1_with_full_hgb_nocap,both encoders,pca:svm_rbf_w5_nocap,48,180,0.26666666666666666
+g18,M1_with_full_hgb_nocap,both encoders,pca:mlp_s0,11,180,0.06111111111111111
+g18,M1_with_full_hgb_nocap,both encoders,pca:mlp_s1,121,180,0.6722222222222223
+g18,M1_with_full_hgb_nocap,medsiglip-448-v2,pca:svm_rbf_w5_nocap,20,90,0.2222222222222222
+g18,M1_with_full_hgb_nocap,medsiglip-448-v2,pca:mlp_s0,9,90,0.1
+g18,M1_with_full_hgb_nocap,medsiglip-448-v2,pca:mlp_s1,61,90,0.6777777777777778
+g18,M1_with_full_hgb_nocap,rad-dino,pca:svm_rbf_w5_nocap,28,90,0.3111111111111111
+g18,M1_with_full_hgb_nocap,rad-dino,pca:mlp_s0,2,90,0.022222222222222223
+g18,M1_with_full_hgb_nocap,rad-dino,pca:mlp_s1,60,90,0.6666666666666666
+g18,M1_full,both encoders,pca:svm_rbf_w5,48,180,0.26666666666666666
+g18,M1_full,both encoders,pca:mlp_s0,11,180,0.06111111111111111
+g18,M1_full,both encoders,pca:mlp_s1,121,180,0.6722222222222223
+g18,M1_full,medsiglip-448-v2,pca:svm_rbf_w5,20,90,0.2222222222222222
+g18,M1_full,medsiglip-448-v2,pca:mlp_s0,9,90,0.1
+g18,M1_full,medsiglip-448-v2,pca:mlp_s1,61,90,0.6777777777777778
+g18,M1_full,rad-dino,pca:svm_rbf_w5,28,90,0.3111111111111111
+g18,M1_full,rad-dino,pca:mlp_s0,2,90,0.022222222222222223
+g18,M1_full,rad-dino,pca:mlp_s1,60,90,0.6666666666666666
+g18,M1_full_nocap,both encoders,pca:svm_rbf_w5_nocap,48,180,0.26666666666666666
+g18,M1_full_nocap,both encoders,pca:mlp_s0,11,180,0.06111111111111111
+g18,M1_full_nocap,both encoders,pca:mlp_s1,121,180,0.6722222222222223
+g18,M1_full_nocap,medsiglip-448-v2,pca:svm_rbf_w5_nocap,20,90,0.2222222222222222
+g18,M1_full_nocap,medsiglip-448-v2,pca:mlp_s0,9,90,0.1
+g18,M1_full_nocap,medsiglip-448-v2,pca:mlp_s1,61,90,0.6777777777777778
+g18,M1_full_nocap,rad-dino,pca:svm_rbf_w5_nocap,28,90,0.3111111111111111
+g18,M1_full_nocap,rad-dino,pca:mlp_s0,2,90,0.022222222222222223
+g18,M1_full_nocap,rad-dino,pca:mlp_s1,60,90,0.6666666666666666
+g18,M2_pca_mlp_s2,both encoders,pca:svm_rbf_w5,42,180,0.23333333333333334
+g18,M2_pca_mlp_s2,both encoders,pca:mlp_s0,1,180,0.005555555555555556
+g18,M2_pca_mlp_s2,both encoders,pca:mlp_s1,37,180,0.20555555555555555
+g18,M2_pca_mlp_s2,both encoders,pca:mlp_s2,100,180,0.5555555555555556
+g18,M2_pca_mlp_s2,medsiglip-448-v2,pca:svm_rbf_w5,17,90,0.18888888888888888
+g18,M2_pca_mlp_s2,medsiglip-448-v2,pca:mlp_s0,1,90,0.011111111111111112
+g18,M2_pca_mlp_s2,medsiglip-448-v2,pca:mlp_s1,21,90,0.23333333333333334
+g18,M2_pca_mlp_s2,medsiglip-448-v2,pca:mlp_s2,51,90,0.5666666666666667
+g18,M2_pca_mlp_s2,rad-dino,pca:svm_rbf_w5,25,90,0.2777777777777778
+g18,M2_pca_mlp_s2,rad-dino,pca:mlp_s1,16,90,0.17777777777777778
+g18,M2_pca_mlp_s2,rad-dino,pca:mlp_s2,49,90,0.5444444444444444
+g18,M2_pca_mlp_s2_nocap,both encoders,pca:svm_rbf_w5_nocap,42,180,0.23333333333333334
+g18,M2_pca_mlp_s2_nocap,both encoders,pca:mlp_s0,1,180,0.005555555555555556
+g18,M2_pca_mlp_s2_nocap,both encoders,pca:mlp_s1,37,180,0.20555555555555555
+g18,M2_pca_mlp_s2_nocap,both encoders,pca:mlp_s2,100,180,0.5555555555555556
+g18,M2_pca_mlp_s2_nocap,medsiglip-448-v2,pca:svm_rbf_w5_nocap,17,90,0.18888888888888888
+g18,M2_pca_mlp_s2_nocap,medsiglip-448-v2,pca:mlp_s0,1,90,0.011111111111111112
+g18,M2_pca_mlp_s2_nocap,medsiglip-448-v2,pca:mlp_s1,21,90,0.23333333333333334
+g18,M2_pca_mlp_s2_nocap,medsiglip-448-v2,pca:mlp_s2,51,90,0.5666666666666667
+g18,M2_pca_mlp_s2_nocap,rad-dino,pca:svm_rbf_w5_nocap,25,90,0.2777777777777778
+g18,M2_pca_mlp_s2_nocap,rad-dino,pca:mlp_s1,16,90,0.17777777777777778
+g18,M2_pca_mlp_s2_nocap,rad-dino,pca:mlp_s2,49,90,0.5444444444444444
+g18,M3_pca_mlp_s3,both encoders,pca:svm_rbf_w5,37,180,0.20555555555555555
+g18,M3_pca_mlp_s3,both encoders,pca:mlp_s0,1,180,0.005555555555555556
+g18,M3_pca_mlp_s3,both encoders,pca:mlp_s1,16,180,0.08888888888888889
+g18,M3_pca_mlp_s3,both encoders,pca:mlp_s2,44,180,0.24444444444444444
+g18,M3_pca_mlp_s3,both encoders,pca:mlp_s3,82,180,0.45555555555555555
+g18,M3_pca_mlp_s3,medsiglip-448-v2,pca:svm_rbf_w5,15,90,0.16666666666666666
+g18,M3_pca_mlp_s3,medsiglip-448-v2,pca:mlp_s0,1,90,0.011111111111111112
+g18,M3_pca_mlp_s3,medsiglip-448-v2,pca:mlp_s1,10,90,0.1111111111111111
+g18,M3_pca_mlp_s3,medsiglip-448-v2,pca:mlp_s2,22,90,0.24444444444444444
+g18,M3_pca_mlp_s3,medsiglip-448-v2,pca:mlp_s3,42,90,0.4666666666666667
+g18,M3_pca_mlp_s3,rad-dino,pca:svm_rbf_w5,22,90,0.24444444444444444
+g18,M3_pca_mlp_s3,rad-dino,pca:mlp_s1,6,90,0.06666666666666667
+g18,M3_pca_mlp_s3,rad-dino,pca:mlp_s2,22,90,0.24444444444444444
+g18,M3_pca_mlp_s3,rad-dino,pca:mlp_s3,40,90,0.4444444444444444
+g18,M3_pca_mlp_s3_nocap,both encoders,pca:svm_rbf_w5_nocap,37,180,0.20555555555555555
+g18,M3_pca_mlp_s3_nocap,both encoders,pca:mlp_s0,1,180,0.005555555555555556
+g18,M3_pca_mlp_s3_nocap,both encoders,pca:mlp_s1,16,180,0.08888888888888889
+g18,M3_pca_mlp_s3_nocap,both encoders,pca:mlp_s2,44,180,0.24444444444444444
+g18,M3_pca_mlp_s3_nocap,both encoders,pca:mlp_s3,82,180,0.45555555555555555
+g18,M3_pca_mlp_s3_nocap,medsiglip-448-v2,pca:svm_rbf_w5_nocap,15,90,0.16666666666666666
+g18,M3_pca_mlp_s3_nocap,medsiglip-448-v2,pca:mlp_s0,1,90,0.011111111111111112
+g18,M3_pca_mlp_s3_nocap,medsiglip-448-v2,pca:mlp_s1,10,90,0.1111111111111111
+g18,M3_pca_mlp_s3_nocap,medsiglip-448-v2,pca:mlp_s2,22,90,0.24444444444444444
+g18,M3_pca_mlp_s3_nocap,medsiglip-448-v2,pca:mlp_s3,42,90,0.4666666666666667
+g18,M3_pca_mlp_s3_nocap,rad-dino,pca:svm_rbf_w5_nocap,22,90,0.24444444444444444
+g18,M3_pca_mlp_s3_nocap,rad-dino,pca:mlp_s1,6,90,0.06666666666666667
+g18,M3_pca_mlp_s3_nocap,rad-dino,pca:mlp_s2,22,90,0.24444444444444444
+g18,M3_pca_mlp_s3_nocap,rad-dino,pca:mlp_s3,40,90,0.4444444444444444
+g18,M4_pca_mlp_s4,both encoders,pca:svm_rbf_w5,34,180,0.18888888888888888
+g18,M4_pca_mlp_s4,both encoders,pca:mlp_s0,1,180,0.005555555555555556
+g18,M4_pca_mlp_s4,both encoders,pca:mlp_s1,8,180,0.044444444444444446
+g18,M4_pca_mlp_s4,both encoders,pca:mlp_s2,30,180,0.16666666666666666
+g18,M4_pca_mlp_s4,both encoders,pca:mlp_s3,49,180,0.2722222222222222
+g18,M4_pca_mlp_s4,both encoders,pca:mlp_s4,58,180,0.32222222222222224
+g18,M4_pca_mlp_s4,medsiglip-448-v2,pca:svm_rbf_w5,13,90,0.14444444444444443
+g18,M4_pca_mlp_s4,medsiglip-448-v2,pca:mlp_s0,1,90,0.011111111111111112
+g18,M4_pca_mlp_s4,medsiglip-448-v2,pca:mlp_s1,5,90,0.05555555555555555
+g18,M4_pca_mlp_s4,medsiglip-448-v2,pca:mlp_s2,12,90,0.13333333333333333
+g18,M4_pca_mlp_s4,medsiglip-448-v2,pca:mlp_s3,22,90,0.24444444444444444
+g18,M4_pca_mlp_s4,medsiglip-448-v2,pca:mlp_s4,37,90,0.4111111111111111
+g18,M4_pca_mlp_s4,rad-dino,pca:svm_rbf_w5,21,90,0.23333333333333334
+g18,M4_pca_mlp_s4,rad-dino,pca:mlp_s1,3,90,0.03333333333333333
+g18,M4_pca_mlp_s4,rad-dino,pca:mlp_s2,18,90,0.2
+g18,M4_pca_mlp_s4,rad-dino,pca:mlp_s3,27,90,0.3
+g18,M4_pca_mlp_s4,rad-dino,pca:mlp_s4,21,90,0.23333333333333334
+g18,M4_pca_mlp_s4_nocap,both encoders,pca:svm_rbf_w5_nocap,34,180,0.18888888888888888
+g18,M4_pca_mlp_s4_nocap,both encoders,pca:mlp_s0,1,180,0.005555555555555556
+g18,M4_pca_mlp_s4_nocap,both encoders,pca:mlp_s1,8,180,0.044444444444444446
+g18,M4_pca_mlp_s4_nocap,both encoders,pca:mlp_s2,30,180,0.16666666666666666
+g18,M4_pca_mlp_s4_nocap,both encoders,pca:mlp_s3,49,180,0.2722222222222222
+g18,M4_pca_mlp_s4_nocap,both encoders,pca:mlp_s4,58,180,0.32222222222222224
+g18,M4_pca_mlp_s4_nocap,medsiglip-448-v2,pca:svm_rbf_w5_nocap,13,90,0.14444444444444443
+g18,M4_pca_mlp_s4_nocap,medsiglip-448-v2,pca:mlp_s0,1,90,0.011111111111111112
+g18,M4_pca_mlp_s4_nocap,medsiglip-448-v2,pca:mlp_s1,5,90,0.05555555555555555
+g18,M4_pca_mlp_s4_nocap,medsiglip-448-v2,pca:mlp_s2,12,90,0.13333333333333333
+g18,M4_pca_mlp_s4_nocap,medsiglip-448-v2,pca:mlp_s3,22,90,0.24444444444444444
+g18,M4_pca_mlp_s4_nocap,medsiglip-448-v2,pca:mlp_s4,37,90,0.4111111111111111
+g18,M4_pca_mlp_s4_nocap,rad-dino,pca:svm_rbf_w5_nocap,21,90,0.23333333333333334
+g18,M4_pca_mlp_s4_nocap,rad-dino,pca:mlp_s1,3,90,0.03333333333333333
+g18,M4_pca_mlp_s4_nocap,rad-dino,pca:mlp_s2,18,90,0.2
+g18,M4_pca_mlp_s4_nocap,rad-dino,pca:mlp_s3,27,90,0.3
+g18,M4_pca_mlp_s4_nocap,rad-dino,pca:mlp_s4,21,90,0.23333333333333334

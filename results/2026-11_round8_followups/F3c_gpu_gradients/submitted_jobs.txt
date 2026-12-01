@@ -1,0 +1,7 @@
+Submitted 14 Nov 2026, 14:40 EST, with: bash f3c_submit.sh 28703698 (every job waits for the F3 aggregation job of the second selection seed). Smoke test: F3_e5_smoke 29106467 (requeued once by id after 10 minutes without log output on node2300; second start on node1927, passed: capture, both CPU solvers, aggregation).
+cap 29108732 fast 29108733 agg1 29108734
+exact d1 c0: 29108735 29108736 29108737 29108738
+exact d1 c1: 29108739 29108740 29108741 29108742
+agg2 29108743
+2026-11-15 07:44:01 time limit of 29108735 and 29108739 (first links of the exact arm) reduced to 1-15:00:00 by scontrol update: maintenance window from 17 Nov 2026 00:00
+2026-11-19 15:30:45 rerun of the fast solver for draw 1, class 1 (runbook amendment of 19 Nov 2026): fast 29679709 agg3 29679710

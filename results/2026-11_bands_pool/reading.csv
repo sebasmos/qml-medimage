@@ -1,0 +1,5 @@
+prep,role,subset,n_rows,n_pos,cells,all_draws_present,rule_applies,band_a_cells_matching,band_a_reproduces,band_a_sig_positive_cells,band_b_cells_inside,band_b_reproduces,band_b_max_abs_delta,band_b_widest_bound
+trainfit,primary,all_6000,6000,1909,8,True,True,8,True,6,8,True,0.005472502149763692,0.007628922591445136
+trainfit,primary,absent_from_seed_files,2224,738,8,True,True,8,True,6,8,True,0.00471995513956105,0.00807989491432294
+paper,sensitivity,all_6000,6000,1909,8,True,True,8,True,6,8,True,0.003812586214209918,0.005942772345382183
+paper,sensitivity,absent_from_seed_files,2224,738,8,True,True,8,True,6,8,True,0.003034732894692388,0.005814748526545018

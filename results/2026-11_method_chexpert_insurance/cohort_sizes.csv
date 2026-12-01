@@ -1,0 +1,14 @@
+quantity,value,definition
+n_images,615,"records of the test part of the re-split, all used"
+n_patients,513,distinct patients
+n_images_positive,317,Private insurance
+n_images_negative,298,Medicare or Medicaid
+share_images_positive,0.5154,positive images over all images
+n_patients_positive,277,patients with Private insurance
+share_patients_positive,0.5400,positive patients over all patients
+n_patients_1_image,435,
+n_patients_2_images,60,
+n_patients_3_images,15,
+n_patients_4_or_more_images,3,
+max_images_per_patient,6,
+label_constant_within_patient,1,1 = yes

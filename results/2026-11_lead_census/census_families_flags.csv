@@ -1,0 +1,423 @@
+source_file,protocol,quantum_arm,comparator,metric,experiment,comparator_class,mis_scaled_kernel,mixed_weight,earlier_files_experiment,planted_signal,kernel_kind,cells,cells_on_mixed_files,ahead_on_mean,ahead_after_holm,behind_after_holm,in_V1,in_V2,in_V3,in_V3r
+2026-11_rerun_v2/comparison.csv,,qsvm_unbal,svm_linear_unbal,F1,"MIMIC insurance, bands A and B","untuned, unweighted",0,0,0,0,pure quantum,33,0,29,0,0,1,1,1,1
+2026-11_rerun_v2/comparison.csv,,qsvm_unbal,svm_linear_bal,F1,"MIMIC insurance, bands A and B",untuned,0,1,0,0,pure quantum,33,0,0,0,0,1,0,0,0
+2026-11_rerun_v2/comparison.csv,,qsvm_unbal,svm_rbf_unbal,F1,"MIMIC insurance, bands A and B","untuned, unweighted",0,0,0,0,pure quantum,33,0,10,0,0,1,1,1,1
+2026-11_rerun_v2/comparison.csv,,qsvm_unbal,svm_rbf_bal,F1,"MIMIC insurance, bands A and B",untuned,0,1,0,0,pure quantum,33,0,0,0,0,1,0,0,0
+2026-11_rerun_v2/comparison.csv,,qsvm_unbal,svm_rbf_cv,F1,"MIMIC insurance, bands A and B",tuned or matched classical,0,1,0,0,pure quantum,33,0,0,0,0,1,0,0,0
+2026-11_rerun_v2/comparison.csv,,qsvm_unbal,logreg_bal,F1,"MIMIC insurance, bands A and B",untuned,0,1,0,0,pure quantum,33,0,0,0,0,1,0,0,0
+2026-11_rerun_v2/comparison.csv,,qsvm_bal,svm_linear_unbal,F1,"MIMIC insurance, bands A and B","untuned, unweighted",0,1,0,0,pure quantum,33,0,33,0,0,1,0,0,0
+2026-11_rerun_v2/comparison.csv,,qsvm_bal,svm_linear_bal,F1,"MIMIC insurance, bands A and B",untuned,0,0,0,0,pure quantum,33,0,10,0,0,1,1,1,1
+2026-11_rerun_v2/comparison.csv,,qsvm_bal,svm_rbf_unbal,F1,"MIMIC insurance, bands A and B","untuned, unweighted",0,1,0,0,pure quantum,33,0,33,0,0,1,0,0,0
+2026-11_rerun_v2/comparison.csv,,qsvm_bal,svm_rbf_bal,F1,"MIMIC insurance, bands A and B",untuned,0,0,0,0,pure quantum,33,0,18,0,0,1,1,1,1
+2026-11_rerun_v2/comparison.csv,,qsvm_bal,svm_rbf_cv,F1,"MIMIC insurance, bands A and B",tuned or matched classical,0,0,0,0,pure quantum,33,0,9,0,0,1,1,1,1
+2026-11_rerun_v2/comparison.csv,,qsvm_bal,logreg_bal,F1,"MIMIC insurance, bands A and B",untuned,0,0,0,0,pure quantum,33,0,11,0,0,1,1,1,1
+2026-11_rerun_v2/comparison.csv,,qsvm_bal_b0.25,svm_linear_unbal,F1,"MIMIC insurance, bands A and B","untuned, unweighted",0,1,0,0,pure quantum,33,0,33,0,0,1,0,0,0
+2026-11_rerun_v2/comparison.csv,,qsvm_bal_b0.25,svm_linear_bal,F1,"MIMIC insurance, bands A and B",untuned,0,0,0,0,pure quantum,33,0,17,0,0,1,1,1,1
+2026-11_rerun_v2/comparison.csv,,qsvm_bal_b0.25,svm_rbf_unbal,F1,"MIMIC insurance, bands A and B","untuned, unweighted",0,1,0,0,pure quantum,33,0,33,0,0,1,0,0,0
+2026-11_rerun_v2/comparison.csv,,qsvm_bal_b0.25,svm_rbf_bal,F1,"MIMIC insurance, bands A and B",untuned,0,0,0,0,pure quantum,33,0,21,0,0,1,1,1,1
+2026-11_rerun_v2/comparison.csv,,qsvm_bal_b0.25,svm_rbf_cv,F1,"MIMIC insurance, bands A and B",tuned or matched classical,0,0,0,0,pure quantum,33,0,9,0,0,1,1,1,1
+2026-11_rerun_v2/comparison.csv,,qsvm_bal_b0.25,logreg_bal,F1,"MIMIC insurance, bands A and B",untuned,0,0,0,0,pure quantum,33,0,15,0,0,1,1,1,1
+2026-11_rerun_v2/comparison.csv,,qsvm_paper_unbal,svm_linear_unbal,F1,"MIMIC insurance, bands A and B","untuned, unweighted",1,0,0,0,pure quantum,11,0,11,11,0,1,0,0,0
+2026-11_rerun_v2/comparison.csv,,qsvm_paper_unbal,svm_linear_bal,F1,"MIMIC insurance, bands A and B",untuned,1,1,0,0,pure quantum,11,0,0,0,11,1,0,0,0
+2026-11_rerun_v2/comparison.csv,,qsvm_paper_unbal,svm_rbf_unbal,F1,"MIMIC insurance, bands A and B","untuned, unweighted",1,0,0,0,pure quantum,11,0,11,10,0,1,0,0,0
+2026-11_rerun_v2/comparison.csv,,qsvm_paper_unbal,svm_rbf_bal,F1,"MIMIC insurance, bands A and B",untuned,1,1,0,0,pure quantum,11,0,0,0,10,1,0,0,0
+2026-11_rerun_v2/comparison.csv,,qsvm_paper_unbal,svm_rbf_cv,F1,"MIMIC insurance, bands A and B",tuned or matched classical,1,1,0,0,pure quantum,11,0,0,0,11,1,0,0,0
+2026-11_rerun_v2/comparison.csv,,qsvm_paper_unbal,logreg_bal,F1,"MIMIC insurance, bands A and B",untuned,1,1,0,0,pure quantum,11,0,0,0,11,1,0,0,0
+2026-11_rerun_v2/comparison.csv,,qsvm_paper_bal,svm_linear_unbal,F1,"MIMIC insurance, bands A and B","untuned, unweighted",1,1,0,0,pure quantum,11,0,11,11,0,1,0,0,0
+2026-11_rerun_v2/comparison.csv,,qsvm_paper_bal,svm_linear_bal,F1,"MIMIC insurance, bands A and B",untuned,1,0,0,0,pure quantum,11,0,0,0,0,1,0,0,0
+2026-11_rerun_v2/comparison.csv,,qsvm_paper_bal,svm_rbf_unbal,F1,"MIMIC insurance, bands A and B","untuned, unweighted",1,1,0,0,pure quantum,11,0,11,11,0,1,0,0,0
+2026-11_rerun_v2/comparison.csv,,qsvm_paper_bal,svm_rbf_bal,F1,"MIMIC insurance, bands A and B",untuned,1,0,0,0,pure quantum,11,0,4,0,0,1,0,0,0
+2026-11_rerun_v2/comparison.csv,,qsvm_paper_bal,svm_rbf_cv,F1,"MIMIC insurance, bands A and B",tuned or matched classical,1,0,0,0,pure quantum,11,0,2,0,0,1,0,0,0
+2026-11_rerun_v2/comparison.csv,,qsvm_paper_bal,logreg_bal,F1,"MIMIC insurance, bands A and B",untuned,1,0,0,0,pure quantum,11,0,0,0,0,1,0,0,0
+2026-11_method_best_classical/comparison.csv,pca/cv,qsvm_bal,"best classical (pca set, CV selection)",F1,"MIMIC insurance, band C",best tuned classical set,0,0,0,0,pure quantum,6,0,3,0,0,1,1,1,1
+2026-11_method_best_classical/comparison.csv,pca/cv,qsvm_bal_b0.25,"best classical (pca set, CV selection)",F1,"MIMIC insurance, band C",best tuned classical set,0,0,0,0,pure quantum,6,0,4,0,0,1,1,1,1
+2026-11_method_best_classical/comparison.csv,pca/oracle,qsvm_bal,"best classical (pca set, oracle selection)",F1,"MIMIC insurance, band C",best tuned classical set,0,0,0,0,pure quantum,6,0,0,0,2,1,1,1,1
+2026-11_method_best_classical/comparison.csv,pca/oracle,qsvm_bal_b0.25,"best classical (pca set, oracle selection)",F1,"MIMIC insurance, band C",best tuned classical set,0,0,0,0,pure quantum,6,0,0,0,3,1,1,1,1
+2026-11_method_best_classical/comparison.csv,full/cv,qsvm_bal,"best classical (full set, CV selection)",F1,"MIMIC insurance, band C",best tuned classical set,0,0,0,0,pure quantum,6,0,0,0,3,1,1,1,1
+2026-11_method_best_classical/comparison.csv,full/cv,qsvm_bal_b0.25,"best classical (full set, CV selection)",F1,"MIMIC insurance, band C",best tuned classical set,0,0,0,0,pure quantum,6,0,0,0,3,1,1,1,1
+2026-11_method_best_classical/comparison.csv,full/oracle,qsvm_bal,"best classical (full set, oracle selection)",F1,"MIMIC insurance, band C",best tuned classical set,0,0,0,0,pure quantum,6,0,0,0,5,1,1,1,1
+2026-11_method_best_classical/comparison.csv,full/oracle,qsvm_bal_b0.25,"best classical (full set, oracle selection)",F1,"MIMIC insurance, band C",best tuned classical set,0,0,0,0,pure quantum,6,0,0,0,5,1,1,1,1
+2026-11_method_best_classical/comparison.csv,pooled/cv,qsvm_bal,"best classical (pooled set, CV selection)",F1,"MIMIC insurance, band C",best tuned classical set,0,0,0,0,pure quantum,6,0,0,0,3,1,1,1,1
+2026-11_method_best_classical/comparison.csv,pooled/cv,qsvm_bal_b0.25,"best classical (pooled set, CV selection)",F1,"MIMIC insurance, band C",best tuned classical set,0,0,0,0,pure quantum,6,0,0,0,3,1,1,1,1
+2026-11_method_best_classical/comparison.csv,pooled/oracle,qsvm_bal,"best classical (pooled set, oracle selection)",F1,"MIMIC insurance, band C",best tuned classical set,0,0,0,0,pure quantum,6,0,0,0,5,1,1,1,1
+2026-11_method_best_classical/comparison.csv,pooled/oracle,qsvm_bal_b0.25,"best classical (pooled set, oracle selection)",F1,"MIMIC insurance, band C",best tuned classical set,0,0,0,0,pure quantum,6,0,0,0,6,1,1,1,1
+2026-11_extract/summary.csv,,qsvm,lin,F1,"Encoder screen, insurance",untuned,0,0,0,0,pure quantum,71,0,16,0,0,1,1,1,1
+2026-11_extract/summary.csv,,qsvm,rbf,F1,"Encoder screen, insurance",untuned,0,0,0,0,pure quantum,71,0,41,0,0,1,1,1,1
+2026-11_method_chexpert_labels/comparison.csv,,qsvm_bal,svm_linear_bal,F1,"MIMIC, CheXpert finding labels",untuned,0,0,0,0,pure quantum,54,0,28,0,0,1,1,1,1
+2026-11_method_chexpert_labels/comparison.csv,,qsvm_bal,svm_rbf_bal,F1,"MIMIC, CheXpert finding labels",untuned,0,0,0,0,pure quantum,54,0,17,0,0,1,1,1,1
+2026-11_method_chexpert_labels/comparison.csv,,qsvm_bal,svm_rbf_cv,F1,"MIMIC, CheXpert finding labels",tuned or matched classical,0,0,0,0,pure quantum,54,0,13,0,0,1,1,1,1
+2026-11_method_chexpert_labels/comparison.csv,,qsvm_bal_b0.25,svm_linear_bal,F1,"MIMIC, CheXpert finding labels",untuned,0,0,0,0,pure quantum,54,0,23,0,0,1,1,1,1
+2026-11_method_chexpert_labels/comparison.csv,,qsvm_bal_b0.25,svm_rbf_bal,F1,"MIMIC, CheXpert finding labels",untuned,0,0,0,0,pure quantum,54,0,23,0,0,1,1,1,1
+2026-11_method_chexpert_labels/comparison.csv,,qsvm_bal_b0.25,svm_rbf_cv,F1,"MIMIC, CheXpert finding labels",tuned or matched classical,0,0,0,0,pure quantum,54,0,21,0,0,1,1,1,1
+2026-11_method_comorbidity_labels/comparison.csv,,qsvm_bal,svm_linear_bal,F1,"MIMIC, comorbidity labels",untuned,0,0,0,0,pure quantum,27,0,14,0,0,1,1,1,1
+2026-11_method_comorbidity_labels/comparison.csv,,qsvm_bal,svm_rbf_bal,F1,"MIMIC, comorbidity labels",untuned,0,0,0,0,pure quantum,27,0,13,0,0,1,1,1,1
+2026-11_method_comorbidity_labels/comparison.csv,,qsvm_bal,svm_rbf_cv,F1,"MIMIC, comorbidity labels",tuned or matched classical,0,0,0,0,pure quantum,27,0,10,0,0,1,1,1,1
+2026-11_method_comorbidity_labels/comparison.csv,,qsvm_bal_b0.25,svm_linear_bal,F1,"MIMIC, comorbidity labels",untuned,0,0,0,0,pure quantum,27,0,14,0,0,1,1,1,1
+2026-11_method_comorbidity_labels/comparison.csv,,qsvm_bal_b0.25,svm_rbf_bal,F1,"MIMIC, comorbidity labels",untuned,0,0,0,0,pure quantum,27,0,12,0,0,1,1,1,1
+2026-11_method_comorbidity_labels/comparison.csv,,qsvm_bal_b0.25,svm_rbf_cv,F1,"MIMIC, comorbidity labels",tuned or matched classical,0,0,0,0,pure quantum,27,0,10,0,0,1,1,1,1
+2026-11_tier3_labels/labels_comparison.csv,,qsvm_bal,linear_bal,F1,"MIMIC, demographic labels (v1 folder)",untuned,0,0,1,0,pure quantum,30,15,20,0,0,1,1,0,1
+2026-11_tier3_labels/labels_comparison.csv,,qsvm_bal,rbf_bal,F1,"MIMIC, demographic labels (v1 folder)",untuned,0,0,1,0,pure quantum,30,15,10,0,0,1,1,0,1
+2026-11_tier3_labels/tier3_comparison.csv,,qsvm_tuned,rbf_tuned,F1,"MIMIC insurance, tuned quantum (v1 folder)",tuned or matched classical,0,0,1,0,pure quantum,15,5,5,0,0,1,1,0,1
+2026-11_tier3_labels/tier3_comparison.csv,,qsvm_tuned,linear_tuned,F1,"MIMIC insurance, tuned quantum (v1 folder)",tuned or matched classical,0,0,1,0,pure quantum,15,5,8,0,0,1,1,0,1
+2026-11_tier3_labels/tier3_comparison.csv,,qsvm_tuned,logreg_tuned,F1,"MIMIC insurance, tuned quantum (v1 folder)",tuned or matched classical,0,0,1,0,pure quantum,15,5,7,0,0,1,1,0,1
+2026-11_method_chexpert_insurance/comparison.csv,band A,qsvm_unbal,svm_linear_unbal,test_f1,CheXpert insurance,"untuned, unweighted",0,0,0,0,pure quantum,17,0,6,0,0,1,1,1,1
+2026-11_method_chexpert_insurance/comparison.csv,band A,qsvm_unbal,svm_rbf_unbal,test_f1,CheXpert insurance,"untuned, unweighted",0,0,0,0,pure quantum,17,0,13,0,0,1,1,1,1
+2026-11_method_chexpert_insurance/comparison.csv,band B,qsvm_bal,svm_linear_bal,test_f1,CheXpert insurance,untuned,0,0,0,0,pure quantum,17,0,7,0,1,1,1,1,1
+2026-11_method_chexpert_insurance/comparison.csv,band B,qsvm_bal,svm_rbf_bal,test_f1,CheXpert insurance,untuned,0,0,0,0,pure quantum,17,0,11,0,0,1,1,1,1
+2026-11_method_chexpert_insurance/comparison.csv,band B,qsvm_bal,svm_rbf_cv,test_f1,CheXpert insurance,tuned or matched classical,0,0,0,0,pure quantum,17,0,12,0,0,1,1,1,1
+2026-11_method_chexpert_insurance/comparison.csv,band B,qsvm_bal,logreg_bal,test_f1,CheXpert insurance,untuned,0,0,0,0,pure quantum,17,0,5,0,0,1,1,1,1
+2026-11_method_chexpert_insurance/comparison.csv,band B,qsvm_bal_b0.25,svm_linear_bal,test_f1,CheXpert insurance,untuned,0,0,0,0,pure quantum,17,0,10,0,0,1,1,1,1
+2026-11_method_chexpert_insurance/comparison.csv,band B,qsvm_bal_b0.25,svm_rbf_bal,test_f1,CheXpert insurance,untuned,0,0,0,0,pure quantum,17,0,12,0,0,1,1,1,1
+2026-11_method_chexpert_insurance/comparison.csv,band B,qsvm_bal_b0.25,svm_rbf_cv,test_f1,CheXpert insurance,tuned or matched classical,0,0,0,0,pure quantum,17,0,13,0,0,1,1,1,1
+2026-11_method_chexpert_insurance/comparison.csv,band B,qsvm_bal_b0.25,logreg_bal,test_f1,CheXpert insurance,untuned,0,0,0,0,pure quantum,17,0,5,0,0,1,1,1,1
+2026-11_method_chexpert_insurance/comparison.csv,band A,qsvm_unbal,svm_linear_unbal,test_auc,CheXpert insurance,"untuned, unweighted",0,0,0,0,pure quantum,17,0,6,0,0,1,1,1,1
+2026-11_method_chexpert_insurance/comparison.csv,band A,qsvm_unbal,svm_rbf_unbal,test_auc,CheXpert insurance,"untuned, unweighted",0,0,0,0,pure quantum,17,0,6,0,0,1,1,1,1
+2026-11_method_chexpert_insurance/comparison.csv,band B,qsvm_bal,svm_linear_bal,test_auc,CheXpert insurance,untuned,0,0,0,0,pure quantum,17,0,7,0,1,1,1,1,1
+2026-11_method_chexpert_insurance/comparison.csv,band B,qsvm_bal,svm_rbf_bal,test_auc,CheXpert insurance,untuned,0,0,0,0,pure quantum,17,0,5,0,0,1,1,1,1
+2026-11_method_chexpert_insurance/comparison.csv,band B,qsvm_bal,svm_rbf_cv,test_auc,CheXpert insurance,tuned or matched classical,0,0,0,0,pure quantum,17,0,5,0,0,1,1,1,1
+2026-11_method_chexpert_insurance/comparison.csv,band B,qsvm_bal,logreg_bal,test_auc,CheXpert insurance,untuned,0,0,0,0,pure quantum,17,0,6,0,0,1,1,1,1
+2026-11_method_chexpert_insurance/comparison.csv,band B,qsvm_bal_b0.25,svm_linear_bal,test_auc,CheXpert insurance,untuned,0,0,0,0,pure quantum,17,0,9,0,0,1,1,1,1
+2026-11_method_chexpert_insurance/comparison.csv,band B,qsvm_bal_b0.25,svm_rbf_bal,test_auc,CheXpert insurance,untuned,0,0,0,0,pure quantum,17,0,12,0,0,1,1,1,1
+2026-11_method_chexpert_insurance/comparison.csv,band B,qsvm_bal_b0.25,svm_rbf_cv,test_auc,CheXpert insurance,tuned or matched classical,0,0,0,0,pure quantum,17,0,11,0,0,1,1,1,1
+2026-11_method_chexpert_insurance/comparison.csv,band B,qsvm_bal_b0.25,logreg_bal,test_auc,CheXpert insurance,untuned,0,0,0,0,pure quantum,17,0,10,0,0,1,1,1,1
+2026-11_method_uci_datasets/comparison.csv,,qsvm_b1,rbf_bal,bal_acc,Ten public tabular datasets,untuned,0,0,0,0,pure quantum,16,0,9,0,1,1,1,1,1
+2026-11_method_uci_datasets/comparison.csv,,qsvm_b1,rbf_bal,f1_min,Ten public tabular datasets,untuned,0,0,0,0,pure quantum,16,0,9,0,1,1,1,1,1
+2026-11_method_uci_datasets/comparison.csv,,qsvm_b1,rbf_bal,auc,Ten public tabular datasets,untuned,0,0,0,0,pure quantum,16,0,6,0,0,1,1,1,1
+2026-11_method_uci_datasets/comparison.csv,,qsvm_b1,linear_bal,bal_acc,Ten public tabular datasets,untuned,0,0,0,0,pure quantum,16,0,12,1,0,1,1,1,1
+2026-11_method_uci_datasets/comparison.csv,,qsvm_b1,linear_bal,f1_min,Ten public tabular datasets,untuned,0,0,0,0,pure quantum,16,0,11,1,0,1,1,1,1
+2026-11_method_uci_datasets/comparison.csv,,qsvm_b1,linear_bal,auc,Ten public tabular datasets,untuned,0,0,0,0,pure quantum,16,0,13,3,0,1,1,1,1
+2026-11_method_uci_datasets/comparison.csv,,qsvm_b1,rbf_cv,bal_acc,Ten public tabular datasets,tuned or matched classical,0,0,0,0,pure quantum,16,0,6,0,1,1,1,1,1
+2026-11_method_uci_datasets/comparison.csv,,qsvm_b1,rbf_cv,f1_min,Ten public tabular datasets,tuned or matched classical,0,0,0,0,pure quantum,16,0,6,0,1,1,1,1,1
+2026-11_method_uci_datasets/comparison.csv,,qsvm_b1,rbf_cv,auc,Ten public tabular datasets,tuned or matched classical,0,0,0,0,pure quantum,16,0,8,0,1,1,1,1,1
+2026-11_method_uci_datasets/comparison.csv,,qsvm_b0.25,rbf_bal,bal_acc,Ten public tabular datasets,untuned,0,0,0,0,pure quantum,16,0,6,0,6,1,1,1,1
+2026-11_method_uci_datasets/comparison.csv,,qsvm_b0.25,rbf_bal,f1_min,Ten public tabular datasets,untuned,0,0,0,0,pure quantum,16,0,6,0,6,1,1,1,1
+2026-11_method_uci_datasets/comparison.csv,,qsvm_b0.25,rbf_bal,auc,Ten public tabular datasets,untuned,0,0,0,0,pure quantum,16,0,3,0,3,1,1,1,1
+2026-11_method_uci_datasets/comparison.csv,,qsvm_b0.25,linear_bal,bal_acc,Ten public tabular datasets,untuned,0,0,0,0,pure quantum,16,0,7,1,3,1,1,1,1
+2026-11_method_uci_datasets/comparison.csv,,qsvm_b0.25,linear_bal,f1_min,Ten public tabular datasets,untuned,0,0,0,0,pure quantum,16,0,7,1,2,1,1,1,1
+2026-11_method_uci_datasets/comparison.csv,,qsvm_b0.25,linear_bal,auc,Ten public tabular datasets,untuned,0,0,0,0,pure quantum,16,0,7,0,1,1,1,1,1
+2026-11_method_uci_datasets/comparison.csv,,qsvm_b0.25,rbf_cv,bal_acc,Ten public tabular datasets,tuned or matched classical,0,0,0,0,pure quantum,16,0,4,0,4,1,1,1,1
+2026-11_method_uci_datasets/comparison.csv,,qsvm_b0.25,rbf_cv,f1_min,Ten public tabular datasets,tuned or matched classical,0,0,0,0,pure quantum,16,0,4,0,4,1,1,1,1
+2026-11_method_uci_datasets/comparison.csv,,qsvm_b0.25,rbf_cv,auc,Ten public tabular datasets,tuned or matched classical,0,0,0,0,pure quantum,16,0,3,0,3,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_b1,linear,acc,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,38,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_b1,rbf,acc,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,19,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_b1,rbf_cv,acc,MNIST and Fashion-MNIST,tuned or matched classical,0,0,0,0,pure quantum,48,0,7,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_b1,logreg,acc,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,42,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_bw,linear,acc,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,24,0,21,15,1,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_bw,rbf,acc,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,24,0,12,2,1,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_bw,rbf_cv,acc,MNIST and Fashion-MNIST,tuned or matched classical,0,0,0,0,pure quantum,24,0,3,0,5,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_bw,logreg,acc,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,24,0,22,16,1,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_b1_cvC,linear,acc,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,40,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_b1_cvC,rbf,acc,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,35,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_b1_cvC,rbf_cv,acc,MNIST and Fashion-MNIST,tuned or matched classical,0,0,0,0,pure quantum,48,0,17,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_b1_cvC,logreg,acc,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,43,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_b1,linear,acc,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,38,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_b1,rbf,acc,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,19,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_b1,rbf_cv,acc,MNIST and Fashion-MNIST,tuned or matched classical,0,0,0,0,pure quantum,48,0,4,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_b1,logreg,acc,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,42,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_bw,linear,acc,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,24,0,22,11,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_bw,rbf,acc,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,24,0,14,1,1,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_bw,rbf_cv,acc,MNIST and Fashion-MNIST,tuned or matched classical,0,0,0,0,pure quantum,24,0,4,0,6,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_bw,logreg,acc,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,24,0,22,16,1,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_b1_cvC,linear,acc,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,40,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_b1_cvC,rbf,acc,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,35,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_b1_cvC,rbf_cv,acc,MNIST and Fashion-MNIST,tuned or matched classical,0,0,0,0,pure quantum,48,0,14,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_b1_cvC,logreg,acc,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,43,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_b1,linear,acc,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,35,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_b1,rbf,acc,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,26,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_b1,rbf_cv,acc,MNIST and Fashion-MNIST,tuned or matched classical,0,0,0,0,pure quantum,48,0,7,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_b1,logreg,acc,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,36,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_bw,linear,acc,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,24,0,20,7,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_bw,rbf,acc,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,24,0,17,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_bw,rbf_cv,acc,MNIST and Fashion-MNIST,tuned or matched classical,0,0,0,0,pure quantum,24,0,3,0,3,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_bw,logreg,acc,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,24,0,20,10,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_b1_cvC,linear,acc,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,39,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_b1_cvC,rbf,acc,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,40,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_b1_cvC,rbf_cv,acc,MNIST and Fashion-MNIST,tuned or matched classical,0,0,0,0,pure quantum,48,0,14,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_b1_cvC,logreg,acc,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,40,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_b1,linear,acc,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,36,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_b1,rbf,acc,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,26,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_b1,rbf_cv,acc,MNIST and Fashion-MNIST,tuned or matched classical,0,0,0,0,pure quantum,48,0,6,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_b1,logreg,acc,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,36,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_bw,linear,acc,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,24,0,18,7,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_bw,rbf,acc,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,24,0,16,1,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_bw,rbf_cv,acc,MNIST and Fashion-MNIST,tuned or matched classical,0,0,0,0,pure quantum,24,0,3,0,5,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_bw,logreg,acc,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,24,0,19,9,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_b1_cvC,linear,acc,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,38,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_b1_cvC,rbf,acc,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,38,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_b1_cvC,rbf_cv,acc,MNIST and Fashion-MNIST,tuned or matched classical,0,0,0,0,pure quantum,48,0,18,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_b1_cvC,logreg,acc,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,40,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_b1,linear,macro_f1,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,40,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_b1,rbf,macro_f1,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,19,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_b1,rbf_cv,macro_f1,MNIST and Fashion-MNIST,tuned or matched classical,0,0,0,0,pure quantum,48,0,7,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_b1,logreg,macro_f1,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,41,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_bw,linear,macro_f1,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,24,0,22,15,1,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_bw,rbf,macro_f1,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,24,0,12,2,1,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_bw,rbf_cv,macro_f1,MNIST and Fashion-MNIST,tuned or matched classical,0,0,0,0,pure quantum,24,0,3,0,5,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_bw,logreg,macro_f1,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,24,0,22,17,1,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_b1_cvC,linear,macro_f1,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,40,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_b1_cvC,rbf,macro_f1,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,36,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_b1_cvC,rbf_cv,macro_f1,MNIST and Fashion-MNIST,tuned or matched classical,0,0,0,0,pure quantum,48,0,17,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band A,qsvm_b1_cvC,logreg,macro_f1,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,43,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_b1,linear,macro_f1,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,39,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_b1,rbf,macro_f1,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,20,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_b1,rbf_cv,macro_f1,MNIST and Fashion-MNIST,tuned or matched classical,0,0,0,0,pure quantum,48,0,5,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_b1,logreg,macro_f1,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,40,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_bw,linear,macro_f1,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,24,0,23,14,1,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_bw,rbf,macro_f1,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,24,0,13,1,1,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_bw,rbf_cv,macro_f1,MNIST and Fashion-MNIST,tuned or matched classical,0,0,0,0,pure quantum,24,0,4,0,7,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_bw,logreg,macro_f1,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,24,0,22,16,1,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_b1_cvC,linear,macro_f1,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,41,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_b1_cvC,rbf,macro_f1,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,36,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_b1_cvC,rbf_cv,macro_f1,MNIST and Fashion-MNIST,tuned or matched classical,0,0,0,0,pure quantum,48,0,14,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,fair/band B,qsvm_b1_cvC,logreg,macro_f1,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,43,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_b1,linear,macro_f1,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,37,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_b1,rbf,macro_f1,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,25,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_b1,rbf_cv,macro_f1,MNIST and Fashion-MNIST,tuned or matched classical,0,0,0,0,pure quantum,48,0,7,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_b1,logreg,macro_f1,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,37,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_bw,linear,macro_f1,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,24,0,20,7,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_bw,rbf,macro_f1,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,24,0,17,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_bw,rbf_cv,macro_f1,MNIST and Fashion-MNIST,tuned or matched classical,0,0,0,0,pure quantum,24,0,4,0,4,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_bw,logreg,macro_f1,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,24,0,20,10,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_b1_cvC,linear,macro_f1,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,40,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_b1_cvC,rbf,macro_f1,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,40,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_b1_cvC,rbf_cv,macro_f1,MNIST and Fashion-MNIST,tuned or matched classical,0,0,0,0,pure quantum,48,0,15,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band A,qsvm_b1_cvC,logreg,macro_f1,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,40,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_b1,linear,macro_f1,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,37,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_b1,rbf,macro_f1,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,28,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_b1,rbf_cv,macro_f1,MNIST and Fashion-MNIST,tuned or matched classical,0,0,0,0,pure quantum,48,0,6,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_b1,logreg,macro_f1,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,37,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_bw,linear,macro_f1,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,24,0,19,8,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_bw,rbf,macro_f1,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,24,0,16,1,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_bw,rbf_cv,macro_f1,MNIST and Fashion-MNIST,tuned or matched classical,0,0,0,0,pure quantum,24,0,4,0,6,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_bw,logreg,macro_f1,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,24,0,19,9,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_b1_cvC,linear,macro_f1,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,39,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_b1_cvC,rbf,macro_f1,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,39,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_b1_cvC,rbf_cv,macro_f1,MNIST and Fashion-MNIST,tuned or matched classical,0,0,0,0,pure quantum,48,0,19,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/comparison.csv,their/band B,qsvm_b1_cvC,logreg,macro_f1,MNIST and Fashion-MNIST,untuned,0,0,0,0,pure quantum,48,0,40,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,qsvm_b1,linear,acc,"MNIST and Fashion-MNIST, larger N",untuned,0,0,0,0,pure quantum,80,0,30,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,qsvm_b1,rbf,acc,"MNIST and Fashion-MNIST, larger N",untuned,0,0,0,0,pure quantum,80,0,31,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,qsvm_b1,rbf_cv,acc,"MNIST and Fashion-MNIST, larger N",tuned or matched classical,0,0,0,0,pure quantum,80,0,8,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,qsvm_b1,logreg,acc,"MNIST and Fashion-MNIST, larger N",untuned,0,0,0,0,pure quantum,80,0,31,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,qsvm_bw,linear,acc,"MNIST and Fashion-MNIST, larger N",untuned,0,0,0,0,pure quantum,80,0,47,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,qsvm_bw,rbf,acc,"MNIST and Fashion-MNIST, larger N",untuned,0,0,0,0,pure quantum,80,0,29,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,qsvm_bw,rbf_cv,acc,"MNIST and Fashion-MNIST, larger N",tuned or matched classical,0,0,0,0,pure quantum,80,0,5,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,qsvm_bw,logreg,acc,"MNIST and Fashion-MNIST, larger N",untuned,0,0,0,0,pure quantum,80,0,48,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,qsvm_b1_cvC,linear,acc,"MNIST and Fashion-MNIST, larger N",untuned,0,0,0,0,pure quantum,80,0,31,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,qsvm_b1_cvC,rbf,acc,"MNIST and Fashion-MNIST, larger N",untuned,0,0,0,0,pure quantum,80,0,30,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,qsvm_b1_cvC,rbf_cv,acc,"MNIST and Fashion-MNIST, larger N",tuned or matched classical,0,0,0,0,pure quantum,80,0,15,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,fair/band A,qsvm_b1_cvC,logreg,acc,"MNIST and Fashion-MNIST, larger N",untuned,0,0,0,0,pure quantum,80,0,33,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,qsvm_b1,linear,acc,"MNIST and Fashion-MNIST, larger N",untuned,0,0,0,0,pure quantum,80,0,30,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,qsvm_b1,rbf,acc,"MNIST and Fashion-MNIST, larger N",untuned,0,0,0,0,pure quantum,80,0,30,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,qsvm_b1,rbf_cv,acc,"MNIST and Fashion-MNIST, larger N",tuned or matched classical,0,0,0,0,pure quantum,80,0,7,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,qsvm_b1,logreg,acc,"MNIST and Fashion-MNIST, larger N",untuned,0,0,0,0,pure quantum,80,0,31,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,qsvm_bw,linear,acc,"MNIST and Fashion-MNIST, larger N",untuned,0,0,0,0,pure quantum,80,0,47,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,qsvm_bw,rbf,acc,"MNIST and Fashion-MNIST, larger N",untuned,0,0,0,0,pure quantum,80,0,31,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,qsvm_bw,rbf_cv,acc,"MNIST and Fashion-MNIST, larger N",tuned or matched classical,0,0,0,0,pure quantum,80,0,5,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,qsvm_bw,logreg,acc,"MNIST and Fashion-MNIST, larger N",untuned,0,0,0,0,pure quantum,80,0,49,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,qsvm_b1_cvC,linear,acc,"MNIST and Fashion-MNIST, larger N",untuned,0,0,0,0,pure quantum,80,0,31,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,qsvm_b1_cvC,rbf,acc,"MNIST and Fashion-MNIST, larger N",untuned,0,0,0,0,pure quantum,80,0,31,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,qsvm_b1_cvC,rbf_cv,acc,"MNIST and Fashion-MNIST, larger N",tuned or matched classical,0,0,0,0,pure quantum,80,0,12,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,fair/band B,qsvm_b1_cvC,logreg,acc,"MNIST and Fashion-MNIST, larger N",untuned,0,0,0,0,pure quantum,80,0,33,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,qsvm_b1,linear,acc,"MNIST and Fashion-MNIST, larger N",untuned,0,0,0,0,pure quantum,10,0,6,4,4,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,qsvm_b1,rbf,acc,"MNIST and Fashion-MNIST, larger N",untuned,0,0,0,0,pure quantum,10,0,6,1,2,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,qsvm_b1,rbf_cv,acc,"MNIST and Fashion-MNIST, larger N",tuned or matched classical,0,0,0,0,pure quantum,10,0,0,0,6,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,qsvm_b1,logreg,acc,"MNIST and Fashion-MNIST, larger N",untuned,0,0,0,0,pure quantum,10,0,6,5,4,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,qsvm_bw,linear,acc,"MNIST and Fashion-MNIST, larger N",untuned,0,0,0,0,pure quantum,10,0,7,6,0,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,qsvm_bw,rbf,acc,"MNIST and Fashion-MNIST, larger N",untuned,0,0,0,0,pure quantum,10,0,10,1,0,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,qsvm_bw,rbf_cv,acc,"MNIST and Fashion-MNIST, larger N",tuned or matched classical,0,0,0,0,pure quantum,10,0,0,0,3,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,qsvm_bw,logreg,acc,"MNIST and Fashion-MNIST, larger N",untuned,0,0,0,0,pure quantum,10,0,8,5,0,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,qsvm_b1_cvC,linear,acc,"MNIST and Fashion-MNIST, larger N",untuned,0,0,0,0,pure quantum,10,0,6,5,4,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,qsvm_b1_cvC,rbf,acc,"MNIST and Fashion-MNIST, larger N",untuned,0,0,0,0,pure quantum,10,0,6,2,2,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,qsvm_b1_cvC,rbf_cv,acc,"MNIST and Fashion-MNIST, larger N",tuned or matched classical,0,0,0,0,pure quantum,10,0,2,0,4,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,their/band A,qsvm_b1_cvC,logreg,acc,"MNIST and Fashion-MNIST, larger N",untuned,0,0,0,0,pure quantum,10,0,6,5,4,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,qsvm_b1,linear,acc,"MNIST and Fashion-MNIST, larger N",untuned,0,0,0,0,pure quantum,10,0,6,4,4,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,qsvm_b1,rbf,acc,"MNIST and Fashion-MNIST, larger N",untuned,0,0,0,0,pure quantum,10,0,6,1,2,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,qsvm_b1,rbf_cv,acc,"MNIST and Fashion-MNIST, larger N",tuned or matched classical,0,0,0,0,pure quantum,10,0,0,0,6,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,qsvm_b1,logreg,acc,"MNIST and Fashion-MNIST, larger N",untuned,0,0,0,0,pure quantum,10,0,6,5,4,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,qsvm_bw,linear,acc,"MNIST and Fashion-MNIST, larger N",untuned,0,0,0,0,pure quantum,10,0,7,6,0,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,qsvm_bw,rbf,acc,"MNIST and Fashion-MNIST, larger N",untuned,0,0,0,0,pure quantum,10,0,10,0,0,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,qsvm_bw,rbf_cv,acc,"MNIST and Fashion-MNIST, larger N",tuned or matched classical,0,0,0,0,pure quantum,10,0,0,0,4,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,qsvm_bw,logreg,acc,"MNIST and Fashion-MNIST, larger N",untuned,0,0,0,0,pure quantum,10,0,8,6,1,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,qsvm_b1_cvC,linear,acc,"MNIST and Fashion-MNIST, larger N",untuned,0,0,0,0,pure quantum,10,0,6,5,4,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,qsvm_b1_cvC,rbf,acc,"MNIST and Fashion-MNIST, larger N",untuned,0,0,0,0,pure quantum,10,0,6,3,2,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,qsvm_b1_cvC,rbf_cv,acc,"MNIST and Fashion-MNIST, larger N",tuned or matched classical,0,0,0,0,pure quantum,10,0,1,0,4,1,1,1,1
+2026-11_method_mnist_fmnist/big_comparison.csv,their/band B,qsvm_b1_cvC,logreg,acc,"MNIST and Fashion-MNIST, larger N",untuned,0,0,0,0,pure quantum,10,0,6,5,4,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,pqk_cv,rbf_cv,f1,"Hybrid study, main table",tuned or matched classical,0,0,0,0,pure quantum,6,0,1,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,pqk_cv,rbf_cv,auc,"Hybrid study, main table",tuned or matched classical,0,0,0,0,pure quantum,6,0,2,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,pqk_cv,rbf_cv,f1_cvthr,"Hybrid study, main table",tuned or matched classical,0,0,0,0,pure quantum,6,0,2,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,fid_cv,rbf_cv,f1,"Hybrid study, main table",tuned or matched classical,0,0,0,0,pure quantum,6,0,1,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,fid_cv,rbf_cv,auc,"Hybrid study, main table",tuned or matched classical,0,0,0,0,pure quantum,6,0,6,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,fid_cv,rbf_cv,f1_cvthr,"Hybrid study, main table",tuned or matched classical,0,0,0,0,pure quantum,6,0,4,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_avg,bar_cvsel,f1,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,2,0,1,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_avg,bar_cvsel,auc,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,2,1,2,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_avg,C7_avg,f1,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,0,0,2,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_avg,C7_avg,auc,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,2,0,1,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_avg,C7_avg,f1_cvthr,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,2,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_avg,C7t_avg,f1,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,0,0,2,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_avg,C7t_avg,auc,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,2,0,1,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_avg,C7t_avg,f1_cvthr,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,3,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_cka_select,bar_cvsel,f1,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,3,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_cka_select,bar_cvsel,auc,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,2,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_cka_select,C7_cka_select,f1,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,4,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_cka_select,C7_cka_select,auc,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,4,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_cka_select,C7_cka_select,f1_cvthr,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,2,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_cka_select,C7t_cka_select,f1,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,4,1,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_cka_select,C7t_cka_select,auc,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,4,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_cka_select,C7t_cka_select,f1_cvthr,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,2,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_cv_select,bar_cvsel,f1,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,3,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_cv_select,bar_cvsel,auc,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,2,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_cv_select,C7_cv_select,f1,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,2,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_cv_select,C7_cv_select,auc,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,2,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_cv_select,C7_cv_select,f1_cvthr,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,5,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_cv_select,C7t_cv_select,f1,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,2,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_cv_select,C7t_cv_select,auc,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,2,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_cv_select,C7t_cv_select,f1_cvthr,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,5,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_alignf,bar_cvsel,f1,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,3,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_alignf,bar_cvsel,auc,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,3,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_alignf,C7_alignf,f1,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,6,4,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_alignf,C7_alignf,auc,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,5,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_alignf,C7_alignf,f1_cvthr,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,5,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_alignf,C7t_alignf,f1,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,6,4,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_alignf,C7t_alignf,auc,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,6,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,H7_alignf,C7t_alignf,f1_cvthr,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,5,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_avg,bar_cvsel,f1,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,2,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_avg,bar_cvsel,auc,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,2,1,1,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_avg,C7_avg,f1,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,1,0,2,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_avg,C7_avg,auc,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,3,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_avg,C7_avg,f1_cvthr,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,3,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_avg,C7t_avg,f1,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,2,0,1,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_avg,C7t_avg,auc,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,4,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_avg,C7t_avg,f1_cvthr,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,4,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_cka_select,bar_cvsel,f1,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,3,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_cka_select,bar_cvsel,auc,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,2,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_cka_select,C7_cka_select,f1,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,4,1,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_cka_select,C7_cka_select,auc,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,5,1,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_cka_select,C7_cka_select,f1_cvthr,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,4,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_cka_select,C7t_cka_select,f1,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,4,1,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_cka_select,C7t_cka_select,auc,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,5,1,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_cka_select,C7t_cka_select,f1_cvthr,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,4,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_cv_select,bar_cvsel,f1,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,3,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_cv_select,bar_cvsel,auc,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,1,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_cv_select,C7_cv_select,f1,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,2,0,1,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_cv_select,C7_cv_select,auc,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,2,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_cv_select,C7_cv_select,f1_cvthr,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,4,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_cv_select,C7t_cv_select,f1,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,2,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_cv_select,C7t_cv_select,auc,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,2,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_cv_select,C7t_cv_select,f1_cvthr,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,4,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_alignf,bar_cvsel,f1,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,3,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_alignf,bar_cvsel,auc,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,3,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_alignf,C7_alignf,f1,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,6,4,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_alignf,C7_alignf,auc,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,6,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_alignf,C7_alignf,f1_cvthr,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,5,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_alignf,C7t_alignf,f1,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,6,4,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_alignf,C7t_alignf,auc,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,6,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_alignf,C7t_alignf,f1_cvthr,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,5,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_cvgrid,bar_cvsel,f1,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,3,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_cvgrid,bar_cvsel,auc,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,1,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_cvgrid,C7_cvgrid,f1,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,0,0,3,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_cvgrid,C7_cvgrid,auc,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,1,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,HB_cvgrid,C7_cvgrid,f1_cvthr,"Hybrid study, main table",tuned or matched classical,0,0,0,0,hybrid,6,0,4,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,fid_cv,lr_full,f1,"Hybrid study, main table",untuned,0,0,0,0,pure quantum,6,0,0,0,5,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,fid_cv,lr_full,auc,"Hybrid study, main table",untuned,0,0,0,0,pure quantum,6,0,0,0,5,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,pqk_cv,lr_full,f1,"Hybrid study, main table",untuned,0,0,0,0,pure quantum,6,0,0,0,5,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b_contrasts.csv,,pqk_cv,lr_full,auc,"Hybrid study, main table",untuned,0,0,0,0,pure quantum,6,0,0,0,5,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c1_contrasts.csv,,pqk_rule,rbf_scale,auc,"Hybrid study, C1 planted-signal controls",untuned,0,0,0,1,pure quantum,18,0,7,6,8,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c1_contrasts.csv,,pqk_rule,rbf_scale,f1,"Hybrid study, C1 planted-signal controls",untuned,0,0,0,1,pure quantum,18,0,6,6,10,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c1_contrasts.csv,,fid_rule,rbf_scale,auc,"Hybrid study, C1 planted-signal controls",untuned,0,0,0,1,pure quantum,18,0,14,7,3,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c1_contrasts.csv,,fid_rule,rbf_scale,f1,"Hybrid study, C1 planted-signal controls",untuned,0,0,0,1,pure quantum,18,0,10,7,4,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c1_contrasts.csv,,pqk_cv,rbf_cv,auc,"Hybrid study, C1 planted-signal controls",tuned or matched classical,0,0,0,1,pure quantum,18,0,16,10,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c1_contrasts.csv,,pqk_cv,rbf_cv,f1,"Hybrid study, C1 planted-signal controls",tuned or matched classical,0,0,0,1,pure quantum,18,0,18,12,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c1_contrasts.csv,,fid_cv,rbf_cv,auc,"Hybrid study, C1 planted-signal controls",tuned or matched classical,0,0,0,1,pure quantum,18,0,13,6,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c1_contrasts.csv,,fid_cv,rbf_cv,f1,"Hybrid study, C1 planted-signal controls",tuned or matched classical,0,0,0,1,pure quantum,18,0,12,5,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c1_contrasts.csv,,HB_cv_select,C7_cv_select,auc,"Hybrid study, C1 planted-signal controls",tuned or matched classical,0,0,0,1,hybrid,18,0,16,7,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c1_contrasts.csv,,HB_cv_select,C7_cv_select,f1,"Hybrid study, C1 planted-signal controls",tuned or matched classical,0,0,0,1,hybrid,18,0,17,9,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c1_contrasts.csv,,HB_cv_select,C7t_cv_select,auc,"Hybrid study, C1 planted-signal controls",tuned or matched classical,0,0,0,1,hybrid,18,0,17,6,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c1_contrasts.csv,,HB_cv_select,C7t_cv_select,f1,"Hybrid study, C1 planted-signal controls",tuned or matched classical,0,0,0,1,hybrid,18,0,17,9,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c1_contrasts.csv,,H7_cv_select,C7_cv_select,auc,"Hybrid study, C1 planted-signal controls",tuned or matched classical,0,0,0,1,hybrid,18,0,17,7,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c1_contrasts.csv,,H7_cv_select,C7_cv_select,f1,"Hybrid study, C1 planted-signal controls",tuned or matched classical,0,0,0,1,hybrid,18,0,16,8,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,,HB_cka_select,C7_cka_select,auc,"Hybrid study, C2 small training sets",tuned or matched classical,0,0,0,0,hybrid,10,0,5,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,,HB_cka_select,C7_cka_select,f1,"Hybrid study, C2 small training sets",tuned or matched classical,0,0,0,0,hybrid,10,0,9,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,,pqk_cv,rbf_cv,auc,"Hybrid study, C2 small training sets",tuned or matched classical,0,0,0,0,pure quantum,10,0,0,0,2,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,,pqk_cv,rbf_cv,f1,"Hybrid study, C2 small training sets",tuned or matched classical,0,0,0,0,pure quantum,10,0,5,0,1,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,,fid_rule,rbf_cv,auc,"Hybrid study, C2 small training sets",tuned or matched classical,0,0,0,0,pure quantum,10,0,0,0,10,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,,fid_rule,rbf_cv,f1,"Hybrid study, C2 small training sets",tuned or matched classical,0,0,0,0,pure quantum,10,0,2,0,4,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,,fid_cv,rbf_cv,auc,"Hybrid study, C2 small training sets",tuned or matched classical,0,0,0,0,pure quantum,10,0,9,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,,fid_cv,rbf_cv,f1,"Hybrid study, C2 small training sets",tuned or matched classical,0,0,0,0,pure quantum,10,0,9,2,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,,HB_cv_select,C7t_cv_select,auc,"Hybrid study, C2 small training sets",tuned or matched classical,0,0,0,0,hybrid,10,0,1,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,,HB_cv_select,C7t_cv_select,f1,"Hybrid study, C2 small training sets",tuned or matched classical,0,0,0,0,hybrid,10,0,5,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,,HB_cv_select,bar_cvsel,auc,"Hybrid study, C2 small training sets",tuned or matched classical,0,0,0,0,hybrid,10,0,2,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,,HB_cv_select,bar_cvsel,f1,"Hybrid study, C2 small training sets",tuned or matched classical,0,0,0,0,hybrid,10,0,6,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,,HB_cka_select,C7t_cka_select,auc,"Hybrid study, C2 small training sets",tuned or matched classical,0,0,0,0,hybrid,10,0,5,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,,HB_cka_select,C7t_cka_select,f1,"Hybrid study, C2 small training sets",tuned or matched classical,0,0,0,0,hybrid,10,0,9,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,,HB_alignf,C7t_alignf,auc,"Hybrid study, C2 small training sets",tuned or matched classical,0,0,0,0,hybrid,10,0,8,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c2_contrasts.csv,,HB_alignf,C7t_alignf,f1,"Hybrid study, C2 small training sets",tuned or matched classical,0,0,0,0,hybrid,10,0,10,1,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c2c_contrasts.csv,,fid_cv,rbf_cv,auc,"Hybrid study, C2c small training sets, fresh draws",tuned or matched classical,0,0,0,0,pure quantum,12,0,12,1,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c2c_contrasts.csv,,fid_cv,rbf_scale,auc,"Hybrid study, C2c small training sets, fresh draws",untuned,0,0,0,0,pure quantum,12,0,12,3,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c2c_contrasts.csv,,pqk_cv,rbf_cv,auc,"Hybrid study, C2c small training sets, fresh draws",tuned or matched classical,0,0,0,0,pure quantum,12,0,0,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv,,HB_cv_select,bar_cvsel,auc,"Hybrid study, C3 six finding labels at q 4 to 12",tuned or matched classical,0,0,0,0,hybrid,12,0,2,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv,,HB_cv_select,bar_cvsel,f1,"Hybrid study, C3 six finding labels at q 4 to 12",tuned or matched classical,0,0,0,0,hybrid,12,0,1,0,1,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv,,HB_cv_select,C7_cv_select,auc,"Hybrid study, C3 six finding labels at q 4 to 12",tuned or matched classical,0,0,0,0,hybrid,12,0,5,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv,,HB_cv_select,C7_cv_select,f1,"Hybrid study, C3 six finding labels at q 4 to 12",tuned or matched classical,0,0,0,0,hybrid,12,0,2,0,1,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv,,pqk_cv,rbf_cv,auc,"Hybrid study, C3 six finding labels at q 4 to 12",tuned or matched classical,0,0,0,0,pure quantum,12,0,2,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv,,pqk_cv,rbf_cv,f1,"Hybrid study, C3 six finding labels at q 4 to 12",tuned or matched classical,0,0,0,0,pure quantum,12,0,3,0,1,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv,,fid_rule,rbf_cv,auc,"Hybrid study, C3 six finding labels at q 4 to 12",tuned or matched classical,0,0,0,0,pure quantum,12,0,0,0,8,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv,,fid_rule,rbf_cv,f1,"Hybrid study, C3 six finding labels at q 4 to 12",tuned or matched classical,0,0,0,0,pure quantum,12,0,3,0,5,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv,,fid_cv,rbf_cv,auc,"Hybrid study, C3 six finding labels at q 4 to 12",tuned or matched classical,0,0,0,0,pure quantum,12,0,6,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv,,fid_cv,rbf_cv,f1,"Hybrid study, C3 six finding labels at q 4 to 12",tuned or matched classical,0,0,0,0,pure quantum,12,0,1,0,1,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv,,HB_cv_select,C7t_cv_select,auc,"Hybrid study, C3 six finding labels at q 4 to 12",tuned or matched classical,0,0,0,0,hybrid,12,0,4,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv,,HB_cv_select,C7t_cv_select,f1,"Hybrid study, C3 six finding labels at q 4 to 12",tuned or matched classical,0,0,0,0,hybrid,12,0,4,0,1,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv,,HB_alignf,C7_alignf,auc,"Hybrid study, C3 six finding labels at q 4 to 12",tuned or matched classical,0,0,0,0,hybrid,12,0,7,2,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv,,HB_alignf,C7_alignf,f1,"Hybrid study, C3 six finding labels at q 4 to 12",tuned or matched classical,0,0,0,0,hybrid,12,0,5,1,2,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv,,HB_alignf,C7t_alignf,auc,"Hybrid study, C3 six finding labels at q 4 to 12",tuned or matched classical,0,0,0,0,hybrid,12,0,8,2,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv,,HB_alignf,C7t_alignf,f1,"Hybrid study, C3 six finding labels at q 4 to 12",tuned or matched classical,0,0,0,0,hybrid,12,0,6,1,2,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv,,HB_cka_select,C7t_cka_select,auc,"Hybrid study, C3 six finding labels at q 4 to 12",tuned or matched classical,0,0,0,0,hybrid,12,0,8,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/c3_contrasts.csv,,HB_cka_select,C7t_cka_select,f1,"Hybrid study, C3 six finding labels at q 4 to 12",tuned or matched classical,0,0,0,0,hybrid,12,0,5,0,2,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b02_contrasts.csv,,HB_cv_select,bar_cvsel,auc,"Hybrid study, B02 six finding labels at q 64 to 256",tuned or matched classical,0,0,0,0,hybrid,12,0,6,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b02_contrasts.csv,,HB_cv_select,C7t_cv_select,auc,"Hybrid study, B02 six finding labels at q 64 to 256",tuned or matched classical,0,0,0,0,hybrid,12,0,7,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b02_contrasts.csv,,HB_alignf,C7t_alignf,auc,"Hybrid study, B02 six finding labels at q 64 to 256",tuned or matched classical,0,0,0,0,hybrid,12,0,8,1,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b02_contrasts.csv,,HB_cka_select,C7t_cka_select,auc,"Hybrid study, B02 six finding labels at q 64 to 256",tuned or matched classical,0,0,0,0,hybrid,12,0,8,3,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b02_contrasts.csv,,pqk_cv,rbf_cv,auc,"Hybrid study, B02 six finding labels at q 64 to 256",tuned or matched classical,0,0,0,0,pure quantum,12,0,5,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b02_contrasts.csv,,fid_cv,rbf_cv,auc,"Hybrid study, B02 six finding labels at q 64 to 256",tuned or matched classical,0,0,0,0,pure quantum,12,0,6,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b01b_cells.csv,registered,HB_avg,C12_avg,auc,"Hybrid study, B01b Fashion-MNIST 64 qubits",tuned or matched classical,0,0,0,0,hybrid,1,0,1,1,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b01b_cells.csv,registered,HB_cka_select,C12_cka_select,auc,"Hybrid study, B01b Fashion-MNIST 64 qubits",tuned or matched classical,0,0,0,0,hybrid,1,0,1,1,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b01b_cells.csv,beside,HB_cv_select,C12_cv_select,auc,"Hybrid study, B01b Fashion-MNIST 64 qubits",tuned or matched classical,0,0,0,0,hybrid,1,0,1,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b01b_cells.csv,beside,HB_alignf,C12_alignf,auc,"Hybrid study, B01b Fashion-MNIST 64 qubits",tuned or matched classical,0,0,0,0,hybrid,1,0,1,1,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b01b_cells.csv,registered,HB_avg,C7m_avg,auc,"Hybrid study, B01b Fashion-MNIST 64 qubits",tuned or matched classical,0,0,0,0,hybrid,1,0,0,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b01b_cells.csv,registered,HB_cka_select,C7m_cka_select,auc,"Hybrid study, B01b Fashion-MNIST 64 qubits",tuned or matched classical,0,0,0,0,hybrid,1,0,1,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b01b_cells.csv,beside,HB_cv_select,C7m_cv_select,auc,"Hybrid study, B01b Fashion-MNIST 64 qubits",tuned or matched classical,0,0,0,0,hybrid,1,0,0,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/b01b_cells.csv,beside,HB_alignf,C7m_alignf,auc,"Hybrid study, B01b Fashion-MNIST 64 qubits",tuned or matched classical,0,0,0,0,hybrid,1,0,0,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/l56b_cells.csv,arm fair,HB_alignf,C7t_alignf,auc,"Hybrid study, L56b supervised (PLS) reduction",tuned or matched classical,0,0,0,0,hybrid,6,0,6,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/l56b_cells.csv,arm fair,fid_cv,rbf_cv,auc,"Hybrid study, L56b supervised (PLS) reduction",tuned or matched classical,0,0,0,0,pure quantum,6,0,5,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/l56b_cells.csv,arm fair,pqk_cv,rbf_cv,auc,"Hybrid study, L56b supervised (PLS) reduction",tuned or matched classical,0,0,0,0,pure quantum,6,0,5,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/l56b_cells.csv,arm nan,HB_alignf,C7t_alignf,auc,"Hybrid study, L56b supervised (PLS) reduction",tuned or matched classical,0,0,0,0,hybrid,6,0,5,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/l56b_cells.csv,arm nan,fid_cv,rbf_cv,auc,"Hybrid study, L56b supervised (PLS) reduction",tuned or matched classical,0,0,0,0,pure quantum,6,0,1,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/l56b_cells.csv,arm nan,pqk_cv,rbf_cv,auc,"Hybrid study, L56b supervised (PLS) reduction",tuned or matched classical,0,0,0,0,pure quantum,6,0,1,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/l56c_cells.csv,arm rand,HB_alignf,C7t_alignf,auc,"Hybrid study, L56c random projection and PCA reduction",tuned or matched classical,0,0,0,0,hybrid,6,0,2,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/l56c_cells.csv,arm rand,fid_cv,rbf_cv,auc,"Hybrid study, L56c random projection and PCA reduction",tuned or matched classical,0,0,0,0,pure quantum,6,0,1,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/l56c_cells.csv,arm rand,pqk_cv,rbf_cv,auc,"Hybrid study, L56c random projection and PCA reduction",tuned or matched classical,0,0,0,0,pure quantum,6,0,0,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/l56c_cells.csv,arm pca,HB_alignf,C7t_alignf,auc,"Hybrid study, L56c random projection and PCA reduction",tuned or matched classical,0,0,0,0,hybrid,6,0,5,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/l56c_cells.csv,arm pca,fid_cv,rbf_cv,auc,"Hybrid study, L56c random projection and PCA reduction",tuned or matched classical,0,0,0,0,pure quantum,6,0,1,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/l56c_cells.csv,arm pca,pqk_cv,rbf_cv,auc,"Hybrid study, L56c random projection and PCA reduction",tuned or matched classical,0,0,0,0,pure quantum,6,0,3,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/l56c_cells.csv,arm pls,HB_alignf,C7t_alignf,auc,"Hybrid study, L56c random projection and PCA reduction",tuned or matched classical,0,0,0,0,hybrid,6,0,6,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/l56c_cells.csv,arm pls,fid_cv,rbf_cv,auc,"Hybrid study, L56c random projection and PCA reduction",tuned or matched classical,0,0,0,0,pure quantum,6,0,5,0,0,1,1,1,1
+2026-11_method_hybrid_kernels_pqk/l56c_cells.csv,arm pls,pqk_cv,rbf_cv,auc,"Hybrid study, L56c random projection and PCA reduction",tuned or matched classical,0,0,0,0,pure quantum,6,0,5,0,0,1,1,1,1
+2026-11_method_larger_n/S9/B_echo.csv,,quantum (tuned),rbf_tuned,auc,S9 echo cohort,tuned or matched classical,0,0,0,0,pure quantum,32,0,18,0,0,1,1,1,1
+2026-11_method_larger_n/S9/B_echo.csv,,quantum (tuned),logreg_tuned,auc,S9 echo cohort,tuned or matched classical,0,0,0,0,pure quantum,32,0,15,0,0,1,1,1,1
+2026-11_method_larger_n/S9/A_covertype.csv,,quantum (tuned),rbf_tuned,auc,S9 Covertype,tuned or matched classical,0,0,0,0,pure quantum,4,0,2,0,0,1,1,1,1
+2026-11_method_larger_n/S9/C_fairness.csv,,quantum (tuned),best classical (rbf_svm),auc,"S9 insurance, full embedding, 36,837-row pool",best tuned classical set,0,0,0,0,pure quantum,2,0,1,0,0,1,1,1,1
+2026-11_method_larger_n/comparison.csv,,qsvm_b1,rbf,f1,"Larger cohorts (PE and echo labels, N up to 8,000)",untuned,0,0,0,0,pure quantum,32,0,18,0,0,1,1,1,1
+2026-11_method_larger_n/comparison.csv,,qsvm_b1,rbf,auc,"Larger cohorts (PE and echo labels, N up to 8,000)",untuned,0,0,0,0,pure quantum,32,0,13,0,0,1,1,1,1
+2026-11_method_larger_n/comparison.csv,,qsvm_b1,linear,f1,"Larger cohorts (PE and echo labels, N up to 8,000)",untuned,0,0,0,0,pure quantum,32,0,18,0,0,1,1,1,1
+2026-11_method_larger_n/comparison.csv,,qsvm_b1,linear,auc,"Larger cohorts (PE and echo labels, N up to 8,000)",untuned,0,0,0,0,pure quantum,32,0,16,0,0,1,1,1,1
+2026-11_method_larger_n/comparison.csv,,qsvm_b1,rbf_cv,f1,"Larger cohorts (PE and echo labels, N up to 8,000)",tuned or matched classical,0,0,0,0,pure quantum,32,0,6,0,0,1,1,1,1
+2026-11_method_larger_n/comparison.csv,,qsvm_b1,rbf_cv,auc,"Larger cohorts (PE and echo labels, N up to 8,000)",tuned or matched classical,0,0,0,0,pure quantum,32,0,6,0,3,1,1,1,1
+2026-11_method_larger_n/comparison.csv,,qsvm_b1,logreg,f1,"Larger cohorts (PE and echo labels, N up to 8,000)",untuned,0,0,0,0,pure quantum,32,0,17,0,0,1,1,1,1
+2026-11_method_larger_n/comparison.csv,,qsvm_b1,logreg,auc,"Larger cohorts (PE and echo labels, N up to 8,000)",untuned,0,0,0,0,pure quantum,32,0,16,0,0,1,1,1,1
+2026-11_method_larger_n/comparison.csv,,qsvm_b0.25,rbf,f1,"Larger cohorts (PE and echo labels, N up to 8,000)",untuned,0,0,0,0,pure quantum,32,0,11,0,0,1,1,1,1
+2026-11_method_larger_n/comparison.csv,,qsvm_b0.25,rbf,auc,"Larger cohorts (PE and echo labels, N up to 8,000)",untuned,0,0,0,0,pure quantum,32,0,16,0,0,1,1,1,1
+2026-11_method_larger_n/comparison.csv,,qsvm_b0.25,linear,f1,"Larger cohorts (PE and echo labels, N up to 8,000)",untuned,0,0,0,0,pure quantum,32,0,21,0,0,1,1,1,1
+2026-11_method_larger_n/comparison.csv,,qsvm_b0.25,linear,auc,"Larger cohorts (PE and echo labels, N up to 8,000)",untuned,0,0,0,0,pure quantum,32,0,25,0,0,1,1,1,1
+2026-11_method_larger_n/comparison.csv,,qsvm_b0.25,rbf_cv,f1,"Larger cohorts (PE and echo labels, N up to 8,000)",tuned or matched classical,0,0,0,0,pure quantum,32,0,4,0,1,1,1,1,1
+2026-11_method_larger_n/comparison.csv,,qsvm_b0.25,rbf_cv,auc,"Larger cohorts (PE and echo labels, N up to 8,000)",tuned or matched classical,0,0,0,0,pure quantum,32,0,10,0,4,1,1,1,1
+2026-11_method_larger_n/comparison.csv,,qsvm_b0.25,logreg,f1,"Larger cohorts (PE and echo labels, N up to 8,000)",untuned,0,0,0,0,pure quantum,32,0,20,0,0,1,1,1,1
+2026-11_method_larger_n/comparison.csv,,qsvm_b0.25,logreg,auc,"Larger cohorts (PE and echo labels, N up to 8,000)",untuned,0,0,0,0,pure quantum,32,0,25,0,0,1,1,1,1

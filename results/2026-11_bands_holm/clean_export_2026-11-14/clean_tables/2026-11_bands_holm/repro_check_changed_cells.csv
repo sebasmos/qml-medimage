@@ -1,0 +1,10 @@
+family,model,q,qsvm,baseline,delta_mean_reported,delta_mean_refit,abs_change_delta,p_signflip_two_sided_reported,p_signflip_two_sided_refit,verdict_raw_reported,verdict_raw_refit
+C-pca-oracle,rad-dino,8,qsvm_bal_b0.25,"best classical (pca, oracle)",-0.0149106354214049,-0.0198063506053159,0.004895715183910998,0.068359375,0.025390625,not separated,behind
+outside the band families,medsiglip-v2,2,qsvm_paper_unbal,svm_linear_unbal,0.3065505167972442,0.3188994450587787,0.012348928261534498,0.00390625,0.0078125,ahead,ahead
+outside the band families,medsiglip-v2,2,qsvm_paper_unbal,svm_linear_bal,-0.1977811959643357,-0.1854322677028012,0.012348928261534498,0.001953125,0.001953125,behind,behind
+outside the band families,medsiglip-v2,2,qsvm_paper_unbal,svm_rbf_unbal,0.0181693362624538,0.0305182645239883,0.012348928261534501,0.65234375,0.40625,not separated,not separated
+outside the band families,medsiglip-v2,2,qsvm_paper_unbal,svm_rbf_bal,-0.1847850829114908,-0.1724361546499563,0.012348928261534498,0.001953125,0.001953125,behind,behind
+outside the band families,medsiglip-v2,2,qsvm_paper_unbal,svm_rbf_cv,-0.1970996472470765,-0.1847507189855421,0.012348928261534386,0.001953125,0.001953125,behind,behind
+outside the band families,medsiglip-v2,2,qsvm_paper_unbal,logreg_bal,-0.1960348220195548,-0.1836858937580203,0.012348928261534498,0.001953125,0.001953125,behind,behind
+outside the band families,medsiglip-v2,2,qsvm_paper_unbal,qsvm_bal,-0.1943331354629598,-0.1822574146569532,0.012075720806006607,0.001953125,0.001953125,behind,behind
+outside the band families,medsiglip-v2,2,qsvm_paper_unbal,qsvm_unbal,0.3065505167972442,0.3188994450587787,0.012348928261534498,0.00390625,0.0078125,ahead,ahead

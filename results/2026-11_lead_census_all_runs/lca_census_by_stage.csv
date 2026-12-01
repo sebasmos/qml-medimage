@@ -1,0 +1,13 @@
+scope,census_stage,contrasts,families,contrasts_with_p,ahead_on_mean,behind_on_mean,equal_on_mean,no_mean_stored,ahead_raw_p_lt_0_05,behind_raw_p_lt_0_05,ahead_after_holm,behind_after_holm,ahead_after_holm_and_stored_holm,interval_above_0_no_p,interval_below_0_no_p
+count 1: stored rows and every new row,stage 1,18644,714,18074,4671,13973,0,0,566,6424,105,2122,105,58,98
+count 1: stored rows and every new row,stage 2,50763,2401,47509,28326,22377,60,0,16442,9125,3258,3233,3112,472,1166
+count 1: stored rows and every new row,stage 3,9724,240,9724,2735,6989,0,0,99,4033,0,1344,0,0,0
+count 1: stored rows and every new row,stage 3c,58,7,48,58,0,0,0,48,0,48,0,48,0,0
+count 1: stored rows and every new row,stage 4,50,37,50,40,10,0,0,20,0,18,0,7,0,0
+count 1: stored rows and every new row,stored,10049,422,9857,5123,4819,75,32,2658,2129,462,353,430,40,20
+count 2: stored rows and first readings of new cells,stage 1,1508,72,1508,423,1085,0,0,51,596,1,174,1,0,0
+count 2: stored rows and first readings of new cells,stage 2,19259,1234,16838,9784,9468,7,0,5419,3715,222,1565,206,410,1010
+count 2: stored rows and first readings of new cells,stage 3,960,16,960,145,815,0,0,2,556,0,0,0,0,0
+count 2: stored rows and first readings of new cells,stage 3c,16,2,16,16,0,0,0,16,0,16,0,16,0,0
+count 2: stored rows and first readings of new cells,stage 4,32,24,32,23,9,0,0,11,0,9,0,5,0,0
+count 2: stored rows and first readings of new cells,stored,10049,422,9857,5123,4819,75,32,2658,2129,462,353,430,40,20

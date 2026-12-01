@@ -1,0 +1,4 @@
+encoder,images_in_both_groups,patients_in_both_groups,images_only_10_19,share_of_10_19_images_not_in_0_9_pct,holdout_test_rows,holdout_test_rows_patient_anywhere_in_0_9,holdout_test_rows_patient_in_a_0_9_test_set,max_symdiff_images_vs_rad_dino_per_seed,seeds_with_label_mismatch_vs_rad_dino
+medsiglip-v2,8630,8630,9243,51.71,2378,1184,170,1,0
+rad-dino,8629,8629,9243,51.72,2376,1138,151,0,0
+vit-b32-timm,8630,8630,9243,51.71,2378,1184,161,2,0

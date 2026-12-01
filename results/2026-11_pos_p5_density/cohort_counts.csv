@@ -1,0 +1,6 @@
+cell,eligible_rows,uncertain_dropped,n_train,n_val,prevalence_train,prevalence_val,n_reserve_unread,train_mean_age,train_share_PA,val_mean_age,val_share_PA,eligible_shifted_rows,n_val_in_distribution,n_val_shifted,shifted_mean_age,shifted_share_PA,train_pool_rows,rows_with_age_and_AP_or_PA,patients
+clf_Pleural_Effusion,35933,902.0,4000,4000.0,0.152,0.1435,27933.0,60.6825,0.49425,60.974,0.492,,,,,,36837,36837,36837
+clf_Cardiomegaly,36120,715.0,4000,4000.0,0.15,0.1615,28120.0,60.185,0.4945,60.8555,0.48375,,,,,,36837,36837,36837
+clf_Edema,35018,1817.0,4000,4000.0,0.08075,0.08925,27018.0,60.06325,0.49575,60.55075,0.5085,,,,,,36837,36837,36837
+shift_view_pa_to_ap,10146,,4000,,,,,55.6215,1.0,55.686,1.0,8563.0,2000.0,2000.0,57.2975,0.0,36837,36837,36837
+shift_age_adult_to_85plus,8563,,4000,,,,,57.29075,0.0,57.3995,0.0,2813.0,2000.0,2000.0,88.6165,0.0,36837,36837,36837

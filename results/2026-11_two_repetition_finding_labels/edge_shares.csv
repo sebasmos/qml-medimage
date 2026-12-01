@@ -1,0 +1,85 @@
+seeds_set,label,classifier,grid_points,axis,side,edge_value,units,picks_on_edge,share,above_0_5
+disc,all labels,r2_tuned,30,C,low,0.01,600,18,0.03,False
+disc,all labels,r2_tuned,30,C,high,100,600,162,0.27,False
+disc,all labels,r2_tuned,30,bandwidth,low,0.0625,600,103,0.17166666666666666,False
+disc,all labels,r2_tuned,30,bandwidth,high,2,600,23,0.03833333333333333,False
+disc,all labels,r2_tuned_base,20,C,low,0.01,600,23,0.03833333333333333,False
+disc,all labels,r2_tuned_base,20,C,high,100,600,66,0.11,False
+disc,all labels,r2_tuned_base,20,bandwidth,low,0.25,600,263,0.43833333333333335,False
+disc,all labels,r2_tuned_base,20,bandwidth,high,2,600,24,0.04,False
+disc,all labels,svm_rbf_cv,20,C,low,0.01,600,18,0.03,False
+disc,all labels,svm_rbf_cv,20,C,high,100,600,122,0.20333333333333334,False
+disc,all labels,svm_rbf_cv,20,bandwidth,low,"min(scale, 0.01)",600,168,0.28,False
+disc,all labels,svm_rbf_cv,20,bandwidth,high,"max(scale, 1)",600,167,0.2783333333333333,False
+disc,Atelectasis,r2_tuned,30,C,low,0.01,100,0,0.0,False
+disc,Atelectasis,r2_tuned,30,C,high,100,100,29,0.29,False
+disc,Atelectasis,r2_tuned,30,bandwidth,low,0.0625,100,11,0.11,False
+disc,Atelectasis,r2_tuned,30,bandwidth,high,2,100,3,0.03,False
+disc,Atelectasis,r2_tuned_base,20,C,low,0.01,100,0,0.0,False
+disc,Atelectasis,r2_tuned_base,20,C,high,100,100,13,0.13,False
+disc,Atelectasis,r2_tuned_base,20,bandwidth,low,0.25,100,47,0.47,False
+disc,Atelectasis,r2_tuned_base,20,bandwidth,high,2,100,3,0.03,False
+disc,Atelectasis,svm_rbf_cv,20,C,low,0.01,100,6,0.06,False
+disc,Atelectasis,svm_rbf_cv,20,C,high,100,100,17,0.17,False
+disc,Atelectasis,svm_rbf_cv,20,bandwidth,low,"min(scale, 0.01)",100,18,0.18,False
+disc,Atelectasis,svm_rbf_cv,20,bandwidth,high,"max(scale, 1)",100,24,0.24,False
+disc,Cardiomegaly,r2_tuned,30,C,low,0.01,100,1,0.01,False
+disc,Cardiomegaly,r2_tuned,30,C,high,100,100,33,0.33,False
+disc,Cardiomegaly,r2_tuned,30,bandwidth,low,0.0625,100,20,0.2,False
+disc,Cardiomegaly,r2_tuned,30,bandwidth,high,2,100,2,0.02,False
+disc,Cardiomegaly,r2_tuned_base,20,C,low,0.01,100,2,0.02,False
+disc,Cardiomegaly,r2_tuned_base,20,C,high,100,100,12,0.12,False
+disc,Cardiomegaly,r2_tuned_base,20,bandwidth,low,0.25,100,47,0.47,False
+disc,Cardiomegaly,r2_tuned_base,20,bandwidth,high,2,100,2,0.02,False
+disc,Cardiomegaly,svm_rbf_cv,20,C,low,0.01,100,2,0.02,False
+disc,Cardiomegaly,svm_rbf_cv,20,C,high,100,100,20,0.2,False
+disc,Cardiomegaly,svm_rbf_cv,20,bandwidth,low,"min(scale, 0.01)",100,28,0.28,False
+disc,Cardiomegaly,svm_rbf_cv,20,bandwidth,high,"max(scale, 1)",100,23,0.23,False
+disc,Lung Opacity,r2_tuned,30,C,low,0.01,100,0,0.0,False
+disc,Lung Opacity,r2_tuned,30,C,high,100,100,34,0.34,False
+disc,Lung Opacity,r2_tuned,30,bandwidth,low,0.0625,100,29,0.29,False
+disc,Lung Opacity,r2_tuned,30,bandwidth,high,2,100,0,0.0,False
+disc,Lung Opacity,r2_tuned_base,20,C,low,0.01,100,0,0.0,False
+disc,Lung Opacity,r2_tuned_base,20,C,high,100,100,6,0.06,False
+disc,Lung Opacity,r2_tuned_base,20,bandwidth,low,0.25,100,53,0.53,True
+disc,Lung Opacity,r2_tuned_base,20,bandwidth,high,2,100,0,0.0,False
+disc,Lung Opacity,svm_rbf_cv,20,C,low,0.01,100,3,0.03,False
+disc,Lung Opacity,svm_rbf_cv,20,C,high,100,100,28,0.28,False
+disc,Lung Opacity,svm_rbf_cv,20,bandwidth,low,"min(scale, 0.01)",100,47,0.47,False
+disc,Lung Opacity,svm_rbf_cv,20,bandwidth,high,"max(scale, 1)",100,15,0.15,False
+disc,No Finding,r2_tuned,30,C,low,0.01,100,0,0.0,False
+disc,No Finding,r2_tuned,30,C,high,100,100,31,0.31,False
+disc,No Finding,r2_tuned,30,bandwidth,low,0.0625,100,19,0.19,False
+disc,No Finding,r2_tuned,30,bandwidth,high,2,100,2,0.02,False
+disc,No Finding,r2_tuned_base,20,C,low,0.01,100,0,0.0,False
+disc,No Finding,r2_tuned_base,20,C,high,100,100,17,0.17,False
+disc,No Finding,r2_tuned_base,20,bandwidth,low,0.25,100,54,0.54,True
+disc,No Finding,r2_tuned_base,20,bandwidth,high,2,100,2,0.02,False
+disc,No Finding,svm_rbf_cv,20,C,low,0.01,100,0,0.0,False
+disc,No Finding,svm_rbf_cv,20,C,high,100,100,26,0.26,False
+disc,No Finding,svm_rbf_cv,20,bandwidth,low,"min(scale, 0.01)",100,34,0.34,False
+disc,No Finding,svm_rbf_cv,20,bandwidth,high,"max(scale, 1)",100,20,0.2,False
+disc,Pleural Effusion,r2_tuned,30,C,low,0.01,100,10,0.1,False
+disc,Pleural Effusion,r2_tuned,30,C,high,100,100,19,0.19,False
+disc,Pleural Effusion,r2_tuned,30,bandwidth,low,0.0625,100,8,0.08,False
+disc,Pleural Effusion,r2_tuned,30,bandwidth,high,2,100,5,0.05,False
+disc,Pleural Effusion,r2_tuned_base,20,C,low,0.01,100,12,0.12,False
+disc,Pleural Effusion,r2_tuned_base,20,C,high,100,100,9,0.09,False
+disc,Pleural Effusion,r2_tuned_base,20,bandwidth,low,0.25,100,28,0.28,False
+disc,Pleural Effusion,r2_tuned_base,20,bandwidth,high,2,100,6,0.06,False
+disc,Pleural Effusion,svm_rbf_cv,20,C,low,0.01,100,3,0.03,False
+disc,Pleural Effusion,svm_rbf_cv,20,C,high,100,100,21,0.21,False
+disc,Pleural Effusion,svm_rbf_cv,20,bandwidth,low,"min(scale, 0.01)",100,22,0.22,False
+disc,Pleural Effusion,svm_rbf_cv,20,bandwidth,high,"max(scale, 1)",100,43,0.43,False
+disc,Support Devices,r2_tuned,30,C,low,0.01,100,7,0.07,False
+disc,Support Devices,r2_tuned,30,C,high,100,100,16,0.16,False
+disc,Support Devices,r2_tuned,30,bandwidth,low,0.0625,100,16,0.16,False
+disc,Support Devices,r2_tuned,30,bandwidth,high,2,100,11,0.11,False
+disc,Support Devices,r2_tuned_base,20,C,low,0.01,100,9,0.09,False
+disc,Support Devices,r2_tuned_base,20,C,high,100,100,9,0.09,False
+disc,Support Devices,r2_tuned_base,20,bandwidth,low,0.25,100,34,0.34,False
+disc,Support Devices,r2_tuned_base,20,bandwidth,high,2,100,11,0.11,False
+disc,Support Devices,svm_rbf_cv,20,C,low,0.01,100,4,0.04,False
+disc,Support Devices,svm_rbf_cv,20,C,high,100,100,10,0.1,False
+disc,Support Devices,svm_rbf_cv,20,bandwidth,low,"min(scale, 0.01)",100,19,0.19,False
+disc,Support Devices,svm_rbf_cv,20,bandwidth,high,"max(scale, 1)",100,42,0.42,False

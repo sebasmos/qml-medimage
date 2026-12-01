@@ -1,0 +1,61 @@
+{
+ "cells": {
+  "fid_q12": {
+   "gain": 0.8,
+   "mean_kta_gain": 0.04565892322716047,
+   "median_kta_gain": 0.0343604851381396,
+   "median_norm": 6.249417880682423,
+   "status": "passed"
+  },
+  "fid_q4": {
+   "gain": 0.8,
+   "mean_kta_gain": 0.05753880520901035,
+   "median_kta_gain": 0.060181506034823605,
+   "median_norm": 3.249983545876204,
+   "status": "passed"
+  },
+  "fid_q64": {
+   "gain": 0.8,
+   "mean_kta_gain": 0.014243256317209975,
+   "median_kta_gain": 0.007441309716458698,
+   "median_norm": 15.60328711826454,
+   "status": "not_moved"
+  },
+  "fid_q8": {
+   "gain": 0.8,
+   "mean_kta_gain": 0.05353651577690858,
+   "median_kta_gain": 0.03735870084564065,
+   "median_norm": 4.654370641966516,
+   "status": "passed"
+  },
+  "pqk_q12": {
+   "gain": 0.8,
+   "mean_kta_gain": 0.049738904161995376,
+   "median_kta_gain": 0.043838062886138555,
+   "median_norm": 5.850115038159592,
+   "status": "passed"
+  },
+  "pqk_q4": {
+   "gain": 0.8,
+   "mean_kta_gain": 0.035888619969566375,
+   "median_kta_gain": 0.03381592617402325,
+   "median_norm": 3.333004711637826,
+   "status": "passed"
+  },
+  "pqk_q64": {
+   "gain": 0.8,
+   "mean_kta_gain": 0.04129619664851063,
+   "median_kta_gain": 0.0419507515947818,
+   "median_norm": 14.143671724465865,
+   "status": "passed"
+  },
+  "pqk_q8": {
+   "gain": 0.8,
+   "mean_kta_gain": 0.04994902747378485,
+   "median_kta_gain": 0.04336273909290135,
+   "median_norm": 4.167869385402236,
+   "status": "passed"
+  }
+ },
+ "rule": "per kernel type and q: the gain with the largest mean training-subsample alignment gain over 2 encoders x seeds 0 and 1 (tie: the smaller gain); passed if its median norm >= 0.5 and its median alignment gain >= 0.01"
+}

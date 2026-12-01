@@ -1,0 +1,64 @@
+[project]
+name = "qml-medimage"
+version = "0.1.0"
+description = "Quantum and classical kernel SVMs on medical image embeddings: validation and stress tests"
+authors = [{ name = "Sebastian Cajas", email = "sebasmos@mit.edu" }]
+dependencies = [
+    "scikit-learn==1.6.1",
+    "opt_einsum==3.4.0",
+    "qiskit==1.2.4",
+    "cuquantum==24.8.0.2",
+    "cuquantum-python==24.8.0.2",
+    "tabulate==0.9.0",
+    "numpy==2.2.6",
+    "pandas==3.0.1",
+    "pyarrow>=15.0.0",
+    "matplotlib==3.10.8",
+    "seaborn==0.13.2",
+    "sympy==1.13.1",
+    "joblib==1.4.2",
+    "setuptools==65.5.1",
+    "scipy==1.14.1",
+    "clip @ git+https://github.com/openai/CLIP.git",
+    "ftfy",
+    "regex", 
+    "tqdm"
+]
+
+classifiers = [
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Natural Language :: English",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+keywords = ["quantum machine learning", "vector embeddings", "SVM"]
+
+[project.urls]
+Repository = "https://github.com/sebasmos/qml-medimage"
+"Bug Tracker" = "https://github.com/sebasmos/qml-medimage/issues"
+
+[project.optional-dependencies]
+dev = ["ruff", "pytest>=7.0"]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["qve", "qml_exact"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_functions = ["test_*"]
+markers = [
+    "gpu: marks tests as requiring GPU (skipped without GPU access)",
+    "slow: marks tests as slow (deselect with '-m \"not slow\"')",
+]
+filterwarnings = [
+    "ignore::DeprecationWarning",
+]  

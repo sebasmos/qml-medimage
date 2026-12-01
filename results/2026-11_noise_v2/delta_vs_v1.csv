@@ -1,0 +1,129 @@
+table,key,quantity,v1,v2,delta,n_seeds_v1,n_seeds_v2
+noise_qsvm_all (mean over seeds),medsiglip-448|4|qsvm_bal_exact,test_f1_mean,0.4630662632545553,0.4837499168889245,0.020683653634369192,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|4|qsvm_bal_exact,test_f1_sd,0.09932030976059743,0.07264725206756185,-0.026673057693035573,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|4|qsvm_bal_exact,test_acc_mean,0.6409247243201078,0.6296788757697173,-0.01124584855039057,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|4|qsvm_bal_exact,auc_decision_mean,0.6309533910289044,0.6592249278805361,0.02827153685163175,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|4|qsvm_bal_exact,collapse_sum,0.0,0.0,0.0,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|4|qsvm_bal_noisy,test_f1_mean,0.47377687394665324,0.48436120436702,0.010584330420366772,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|4|qsvm_bal_noisy,test_f1_sd,0.09100708472564888,0.06072724786324321,-0.030279836862405665,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|4|qsvm_bal_noisy,test_acc_mean,0.6395123450223972,0.638082237114255,-0.0014301079081421308,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|4|qsvm_bal_noisy,auc_decision_mean,0.6331982861021551,0.6530570639364971,0.01985877783434198,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|4|qsvm_bal_noisy,collapse_sum,0.0,0.0,0.0,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|4|qsvm_bal_shots,test_f1_mean,0.4615668202764977,0.5056216082027823,0.044054787926284644,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|4|qsvm_bal_shots,test_f1_sd,0.09696413223437185,0.044053354101508686,-0.052910778132863164,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|4|qsvm_bal_shots,test_acc_mean,0.6339041945892281,0.6436844780106136,0.009780283421385483,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|4|qsvm_bal_shots,auc_decision_mean,0.6276286680367793,0.6622157644663159,0.03458709642953661,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|4|qsvm_bal_shots,collapse_sum,0.0,0.0,0.0,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|4|svm_linear_bal,test_f1_mean,0.4538656303362186,0.4990306932361366,0.04516506289991801,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|4|svm_linear_bal,test_f1_sd,0.09329800852405401,0.053748555841141236,-0.039549452682912774,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|4|svm_linear_bal,test_acc_mean,0.5890508101974967,0.607269912184283,0.018219101986786224,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|4|svm_linear_bal,auc_decision_mean,0.6205451697242805,0.6690329392688122,0.04848776954453171,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|4|svm_linear_bal,collapse_sum,0.0,0.0,0.0,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|4|svm_rbf_bal,test_f1_mean,0.477921146953405,0.4893739846613019,0.011452837707896901,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|4|svm_rbf_bal,test_f1_sd,0.08204416164396149,0.05058724963790716,-0.03145691200605433,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|4|svm_rbf_bal,test_acc_mean,0.6451264049923767,0.6451264049923767,0.0,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|4|svm_rbf_bal,auc_decision_mean,0.6380109640439693,0.6435259818617192,0.005515017817749879,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|4|svm_rbf_bal,collapse_sum,0.0,0.0,0.0,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|6|qsvm_bal_exact,test_f1_mean,0.45029865569963773,0.500356248540268,0.050057592840630216,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|6|qsvm_bal_exact,test_f1_sd,0.11428107881111524,0.06337725556473392,-0.05090382324638132,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|6|qsvm_bal_exact,test_acc_mean,0.6437317543050977,0.628296044156059,-0.015435710149038662,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|6|qsvm_bal_exact,auc_decision_mean,0.6539141699819623,0.6684272300469484,0.014513060064986094,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|6|qsvm_bal_exact,collapse_sum,0.0,0.0,0.0,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|6|qsvm_bal_noisy,test_f1_mean,0.4486674438181595,0.500985985980309,0.052318542162149484,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|6|qsvm_bal_noisy,test_f1_sd,0.11641262373817926,0.057960951485947425,-0.058451672252231836,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|6|qsvm_bal_noisy,test_acc_mean,0.6423193750073869,0.6296966043801486,-0.012622770627238267,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|6|qsvm_bal_noisy,auc_decision_mean,0.6481457913029268,0.669566764711428,0.02142097340850113,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|6|qsvm_bal_noisy,collapse_sum,0.0,0.0,0.0,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|6|qsvm_bal_shots,test_f1_mean,0.45916828644692975,0.5005974587731382,0.04142917232620846,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|6|qsvm_bal_shots,test_f1_sd,0.11265449903644659,0.05210485909589384,-0.06054963994055275,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|6|qsvm_bal_shots,test_acc_mean,0.6479334349773666,0.6254535569502062,-0.022479878027160338,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|6|qsvm_bal_shots,auc_decision_mean,0.6466283757879719,0.6614969266738314,0.014868550885859477,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|6|qsvm_bal_shots,collapse_sum,0.0,0.0,0.0,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|6|svm_linear_bal,test_f1_mean,0.4784655043877377,0.5098374007673663,0.03137189637962856,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|6|svm_linear_bal,test_f1_sd,0.0731206845434866,0.07271238692058851,-0.00040829762289808225,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|6|svm_linear_bal,test_acc_mean,0.6100710326324622,0.6311148932146698,0.02104386058220764,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|6|svm_linear_bal,auc_decision_mean,0.6407967550954994,0.678300054678809,0.03750329958330967,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|6|svm_linear_bal,collapse_sum,0.0,0.0,0.0,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|6|svm_rbf_bal,test_f1_mean,0.4742126400338195,0.5038859802924297,0.02967334025861018,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|6|svm_rbf_bal,test_f1_sd,0.09554455585419845,0.058765432916521726,-0.036779122937676725,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|6|svm_rbf_bal,test_acc_mean,0.6409483624673498,0.6297025139169592,-0.01124584855039057,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|6|svm_rbf_bal,auc_decision_mean,0.6625201903073954,0.657950660230908,-0.004569530076487416,3.0,3.0
+noise_qsvm_all (mean over seeds),medsiglip-448|6|svm_rbf_bal,collapse_sum,0.0,0.0,0.0,3.0,3.0
+noise_comparison (mean rows),4|qsvm_bal_noisy_vs_qsvm_bal_exact,delta_f1_mean,0.0107106106920979,0.0006112874780955,-0.010099323214002401,3.0,3.0
+noise_comparison (mean rows),4|qsvm_bal_noisy_vs_qsvm_bal_exact,delta_f1_min,-0.0022071307300508,-0.0226840889824315,-0.0204769582523807,3.0,3.0
+noise_comparison (mean rows),4|qsvm_bal_noisy_vs_qsvm_bal_exact,delta_f1_max,0.0177613084589829,0.0267250821467688,0.008963773687785899,3.0,3.0
+noise_comparison (mean rows),4|qsvm_bal_noisy_vs_qsvm_bal_exact,noisy_wins,2.0,1.0,-1.0,3.0,3.0
+noise_comparison (mean rows),4|qsvm_bal_noisy_vs_qsvm_bal_exact,noisy_losses,1.0,2.0,1.0,3.0,3.0
+noise_comparison (mean rows),4|qsvm_bal_noisy_vs_qsvm_bal_exact,delta_acc_mean,-0.0014123792977106,0.0084033613445377,0.0098157406422483,3.0,3.0
+noise_comparison (mean rows),4|qsvm_bal_noisy_vs_qsvm_bal_exact,delta_auc_mean,0.0022448950732508,-0.006167863944039,-0.0084127590172898,3.0,3.0
+noise_comparison (mean rows),4|qsvm_bal_noisy_vs_qsvm_bal_shots,delta_f1_mean,0.0122100536701555,-0.0212604038357624,-0.0334704575059179,3.0,3.0
+noise_comparison (mean rows),4|qsvm_bal_noisy_vs_qsvm_bal_shots,delta_f1_min,-0.0022071307300508,-0.0335158817086528,-0.031308750978602,3.0,3.0
+noise_comparison (mean rows),4|qsvm_bal_noisy_vs_qsvm_bal_shots,delta_f1_max,0.0259340659340659,-0.0022071307300508,-0.0281411966641167,3.0,3.0
+noise_comparison (mean rows),4|qsvm_bal_noisy_vs_qsvm_bal_shots,noisy_wins,2.0,0.0,-2.0,3.0,3.0
+noise_comparison (mean rows),4|qsvm_bal_noisy_vs_qsvm_bal_shots,noisy_losses,1.0,3.0,2.0,3.0,3.0
+noise_comparison (mean rows),4|qsvm_bal_noisy_vs_qsvm_bal_shots,delta_acc_mean,0.005608150433169,-0.0056022408963585,-0.0112103913295275,3.0,3.0
+noise_comparison (mean rows),4|qsvm_bal_noisy_vs_qsvm_bal_shots,delta_auc_mean,0.0055696180653757,-0.0091587005298187,-0.0147283185951944,3.0,3.0
+noise_comparison (mean rows),4|qsvm_bal_noisy_vs_svm_rbf_bal,delta_f1_mean,-0.0041442730067517,-0.0050127802942818,-0.0008685072875300997,3.0,3.0
+noise_comparison (mean rows),4|qsvm_bal_noisy_vs_svm_rbf_bal,delta_f1_min,-0.0129032258064515,-0.014503415659485,-0.0016001898530334999,3.0,3.0
+noise_comparison (mean rows),4|qsvm_bal_noisy_vs_svm_rbf_bal,delta_f1_max,0.0059649122807018,0.0059649122807018,0.0,3.0,3.0
+noise_comparison (mean rows),4|qsvm_bal_noisy_vs_svm_rbf_bal,noisy_wins,1.0,1.0,0.0,3.0,3.0
+noise_comparison (mean rows),4|qsvm_bal_noisy_vs_svm_rbf_bal,noisy_losses,2.0,2.0,0.0,3.0,3.0
+noise_comparison (mean rows),4|qsvm_bal_noisy_vs_svm_rbf_bal,delta_acc_mean,-0.0056140599699795,-0.0070441678781217,-0.0014301079081422002,3.0,3.0
+noise_comparison (mean rows),4|qsvm_bal_noisy_vs_svm_rbf_bal,delta_auc_mean,-0.0048126779418141,0.009531082074778,0.0143437600165921,3.0,3.0
+noise_comparison (mean rows),6|qsvm_bal_noisy_vs_qsvm_bal_exact,delta_f1_mean,-0.0016312118814781,0.000629737440041,0.0022609493215191,3.0,3.0
+noise_comparison (mean rows),6|qsvm_bal_noisy_vs_qsvm_bal_exact,delta_f1_min,-0.0045628130734514,-0.004944245739533,-0.0003814326660815997,3.0,3.0
+noise_comparison (mean rows),6|qsvm_bal_noisy_vs_qsvm_bal_exact,delta_f1_max,0.0006156582412696,0.0077799388719088,0.007164280630639199,3.0,3.0
+noise_comparison (mean rows),6|qsvm_bal_noisy_vs_qsvm_bal_exact,noisy_wins,1.0,1.0,0.0,3.0,3.0
+noise_comparison (mean rows),6|qsvm_bal_noisy_vs_qsvm_bal_exact,noisy_losses,2.0,2.0,0.0,3.0,3.0
+noise_comparison (mean rows),6|qsvm_bal_noisy_vs_qsvm_bal_exact,delta_acc_mean,-0.0014123792977106,0.0014005602240896,0.0028129395218002,3.0,3.0
+noise_comparison (mean rows),6|qsvm_bal_noisy_vs_qsvm_bal_exact,delta_auc_mean,-0.0057683786790353,0.0011395346644795,0.006907913343514801,3.0,3.0
+noise_comparison (mean rows),6|qsvm_bal_noisy_vs_qsvm_bal_shots,delta_f1_mean,-0.0105008426287702,0.0003885272071706,0.0108893698359408,3.0,3.0
+noise_comparison (mean rows),6|qsvm_bal_noisy_vs_qsvm_bal_shots,delta_f1_min,-0.013986013986014,-0.015880204087794,-0.0018941901017799998,3.0,3.0
+noise_comparison (mean rows),6|qsvm_bal_noisy_vs_qsvm_bal_shots,delta_f1_max,-0.0059558202586781,0.0230016059679842,0.0289574262266623,3.0,3.0
+noise_comparison (mean rows),6|qsvm_bal_noisy_vs_qsvm_bal_shots,noisy_wins,0.0,1.0,1.0,3.0,3.0
+noise_comparison (mean rows),6|qsvm_bal_noisy_vs_qsvm_bal_shots,noisy_losses,3.0,2.0,-1.0,3.0,3.0
+noise_comparison (mean rows),6|qsvm_bal_noisy_vs_qsvm_bal_shots,delta_acc_mean,-0.0056140599699795,0.0042430474299424,0.0098571073999219,3.0,3.0
+noise_comparison (mean rows),6|qsvm_bal_noisy_vs_qsvm_bal_shots,delta_auc_mean,0.001517415514955,0.0080698380375964,0.006552422522641399,3.0,3.0
+noise_comparison (mean rows),6|qsvm_bal_noisy_vs_svm_rbf_bal,delta_f1_mean,-0.0255451962156599,-0.0028999943121207,0.0226452019035392,3.0,3.0
+noise_comparison (mean rows),6|qsvm_bal_noisy_vs_svm_rbf_bal,delta_f1_min,-0.0467427309532573,-0.0038812970000808,0.0428614339531765,3.0,3.0
+noise_comparison (mean rows),6|qsvm_bal_noisy_vs_svm_rbf_bal,delta_f1_max,-0.0038812970000808,-0.0021478884361477,0.0017334085639331,3.0,3.0
+noise_comparison (mean rows),6|qsvm_bal_noisy_vs_svm_rbf_bal,noisy_wins,0.0,0.0,0.0,3.0,3.0
+noise_comparison (mean rows),6|qsvm_bal_noisy_vs_svm_rbf_bal,noisy_losses,3.0,3.0,0.0,3.0,3.0
+noise_comparison (mean rows),6|qsvm_bal_noisy_vs_svm_rbf_bal,delta_acc_mean,0.0013710125400371,-5.909536810529599e-06,-0.0013769220768476294,3.0,3.0
+noise_comparison (mean rows),6|qsvm_bal_noisy_vs_svm_rbf_bal,delta_auc_mean,-0.0143743990044685,0.0116161044805198,0.025990503484988298,3.0,3.0
+noise_kernels_stats diff (mean over seeds),medsiglip-448|4|noisy|exact,train_mean_abs,0.05427008288400123,0.052590757851163995,-0.0016793250328372353,3.0,3.0
+noise_kernels_stats diff (mean over seeds),medsiglip-448|4|noisy|exact,train_max_abs,0.15058084666666663,0.1491121445833333,-0.0014687020833333286,3.0,3.0
+noise_kernels_stats diff (mean over seeds),medsiglip-448|4|noisy|exact,train_mean_signed,-0.050710325960072,-0.0490992743656667,0.001611051594405305,3.0,3.0
+noise_kernels_stats diff (mean over seeds),medsiglip-448|4|noisy|exact,test_mean_abs,0.053741861995797606,0.05196512383356283,-0.0017767381622347742,3.0,3.0
+noise_kernels_stats diff (mean over seeds),medsiglip-448|4|noisy|shots,train_mean_abs,0.054456112162272106,0.0527599975585937,-0.0016961146036784044,3.0,3.0
+noise_kernels_stats diff (mean over seeds),medsiglip-448|4|noisy|shots,train_max_abs,0.151123046875,0.14998372395833334,-0.0011393229166666574,3.0,3.0
+noise_kernels_stats diff (mean over seeds),medsiglip-448|4|noisy|shots,train_mean_signed,-0.05071991910113819,-0.049098478618421,0.0016214404827171874,3.0,3.0
+noise_kernels_stats diff (mean over seeds),medsiglip-448|4|noisy|shots,test_mean_abs,0.0539262923650596,0.05215301951909617,-0.0017732728459634306,3.0,3.0
+noise_kernels_stats diff (mean over seeds),medsiglip-448|4|shots|exact,train_mean_abs,0.005001928802499967,0.005064142484315067,6.221368181510024e-05,3.0,3.0
+noise_kernels_stats diff (mean over seeds),medsiglip-448|4|shots|exact,train_max_abs,0.03257058020833333,0.035045021874999936,0.0024744416666666047,3.0,3.0
+noise_kernels_stats diff (mean over seeds),medsiglip-448|4|shots|exact,train_mean_signed,9.593141066207197e-06,-7.957472457185225e-07,-1.038888831192572e-05,3.0,3.0
+noise_kernels_stats diff (mean over seeds),medsiglip-448|4|shots|exact,test_mean_abs,0.004994658701720133,0.005074055422025033,7.939672030489973e-05,3.0,3.0
+noise_kernels_stats diff (mean over seeds),medsiglip-448|6|noisy|exact,train_mean_abs,0.06807077472579164,0.06359560949154423,-0.004475165234247402,3.0,3.0
+noise_kernels_stats diff (mean over seeds),medsiglip-448|6|noisy|exact,train_max_abs,0.21652231166666666,0.21695963541666666,0.000437323749999996,3.0,3.0
+noise_kernels_stats diff (mean over seeds),medsiglip-448|6|noisy|exact,train_mean_signed,-0.06582689741127813,-0.06136316062995507,0.004463736781323065,3.0,3.0
+noise_kernels_stats diff (mean over seeds),medsiglip-448|6|noisy|exact,test_mean_abs,0.06706835280867647,0.06289285909679036,-0.004175493711886108,3.0,3.0
+noise_kernels_stats diff (mean over seeds),medsiglip-448|6|noisy|shots,train_mean_abs,0.06815743916829424,0.06369617309570307,-0.004461266072591175,3.0,3.0
+noise_kernels_stats diff (mean over seeds),medsiglip-448|6|noisy|shots,train_max_abs,0.21720377604166666,0.21695963541666666,-0.000244140625,3.0,3.0
+noise_kernels_stats diff (mean over seeds),medsiglip-448|6|noisy|shots,train_mean_signed,-0.06581994435143844,-0.061378483847966236,0.004441460503472203,3.0,3.0
+noise_kernels_stats diff (mean over seeds),medsiglip-448|6|noisy|shots,test_mean_abs,0.06716992090258106,0.0630039710197353,-0.004165949882845757,3.0,3.0
+noise_kernels_stats diff (mean over seeds),medsiglip-448|6|shots|exact,train_mean_abs,0.004985911625382766,0.005009777707528567,2.386608214580057e-05,3.0,3.0
+noise_kernels_stats diff (mean over seeds),medsiglip-448|6|shots|exact,train_max_abs,0.03431216270833327,0.033478867916666565,-0.0008332947916667027,3.0,3.0
+noise_kernels_stats diff (mean over seeds),medsiglip-448|6|shots|exact,train_mean_signed,-6.953059839703446e-06,1.5323218011173813e-05,2.227627785087726e-05,3.0,3.0
+noise_kernels_stats diff (mean over seeds),medsiglip-448|6|shots|exact,test_mean_abs,0.0050098870761804,0.005049804316288566,3.991724010816641e-05,3.0,3.0
+noise_kernels_stats kernel (mean over seeds),medsiglip-448|4|exact,train_offdiag_mean,0.46270871181729323,0.44995698402882206,-0.012751727788471168,3.0,3.0
+noise_kernels_stats kernel (mean over seeds),medsiglip-448|4|exact,eff_rank_train,6.000001902372692,6.485604967092834,0.4856030647201415,3.0,3.0
+noise_kernels_stats kernel (mean over seeds),medsiglip-448|4|noisy,train_offdiag_mean,0.41199838585722115,0.4008577096631553,-0.011140676194065835,3.0,3.0
+noise_kernels_stats kernel (mean over seeds),medsiglip-448|4|noisy,eff_rank_train,8.625719584069605,9.25918715284431,0.6334675687747051,3.0,3.0
+noise_kernels_stats kernel (mean over seeds),medsiglip-448|4|shots,train_offdiag_mean,0.4627183049583594,0.44995618828157635,-0.012762116676783064,3.0,3.0
+noise_kernels_stats kernel (mean over seeds),medsiglip-448|4|shots,eff_rank_train,8.349751265872483,9.004361732155614,0.6546104662831311,3.0,3.0
+noise_kernels_stats kernel (mean over seeds),medsiglip-448|6|exact,train_offdiag_mean,0.38072648361637423,0.35732089146420215,-0.023405592152172083,3.0,3.0
+noise_kernels_stats kernel (mean over seeds),medsiglip-448|6|exact,eff_rank_train,10.811104129442809,12.509247053722072,1.6981429242792636,3.0,3.0
+noise_kernels_stats kernel (mean over seeds),medsiglip-448|6|noisy,train_offdiag_mean,0.31489958620509606,0.2959577308342471,-0.01894185537084897,3.0,3.0
+noise_kernels_stats kernel (mean over seeds),medsiglip-448|6|noisy,eff_rank_train,14.298761270062187,16.221182579385687,1.9224213093235,3.0,3.0
+noise_kernels_stats kernel (mean over seeds),medsiglip-448|6|shots,train_offdiag_mean,0.38071953055653457,0.35733621468221327,-0.023383315874321298,3.0,3.0
+noise_kernels_stats kernel (mean over seeds),medsiglip-448|6|shots,eff_rank_train,13.888056405609943,15.87690464487874,1.9888482392687976,3.0,3.0

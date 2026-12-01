@@ -1,0 +1,5 @@
+stage,job_id,job_name,partition,tasks,state,exit_code,nodes,notes
+smoke,30847433,Q10C_stk,mit_quicktest,1,COMPLETED,0:0,node1617,seed 0 cell 0 smoke test (5s; temp output removed)
+prod,30848016,Q10C_stk,mit_preemptable,8,COMPLETED,0:0,"node1314,node1390,node1408,node1709,node1805,node1921,node1924",array 0-7 (160 unit CSVs; 16s to 15m45s)
+aggregate,30849183,Q10C_agg,mit_quicktest,1,COMPLETED,0:0,node1602,44s (verdict=SAME q_gains=0 stack_changed=0/48)
+clean_export,30849184,Q10C_ce,mit_normal,1,COMPLETED,0:0,node3313,seed 0 all 8 cells from path-scoped git archive df92c4ba (1m30s; REPRODUCED)

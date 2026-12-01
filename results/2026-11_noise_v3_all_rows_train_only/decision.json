@@ -1,0 +1,48 @@
+{
+  "folder": "results/2026-11_noise_v3_all_rows_train_only",
+  "gap_id": "GAP-6b",
+  "post_hoc": true,
+  "n_units": 20,
+  "n_train_min": 1895,
+  "n_train_max": 1897,
+  "n_test_min": 237,
+  "n_test_max": 238,
+  "n_contrasts_compared": 52,
+  "n_changed": 2,
+  "folder_verdict": "CHANGED",
+  "n1_base_f1_unchanged_within_002": 2,
+  "n1_base_auc_unchanged_within_002": 2,
+  "n2_noiseless_f1_behind": 0,
+  "n2_base_f1_behind": 0,
+  "n3_base_min_affine_r2": 0.9998000023611302,
+  "total_test_rows_outside_range": 25,
+  "units_with_test_outside_minus1_1": 14,
+  "max_abs_test_angle": 1.1924115419387815,
+  "max_abs_train_angle": 1.000000238418579,
+  "changed_items": [
+    {
+      "metric": "test_auc",
+      "model": "medsiglip-448",
+      "contrast": "q_minus_rbfcv",
+      "level": "base",
+      "mode": "shots",
+      "proj": "psd",
+      "reading_t": "no detectable difference",
+      "reading": "behind",
+      "delta_mean_t": -0.01233654,
+      "delta_mean": -0.012898741351868059
+    },
+    {
+      "metric": "test_auc",
+      "model": "medsiglip-448",
+      "contrast": "q_minus_rbfcv",
+      "level": "base",
+      "mode": "shots",
+      "proj": "raw",
+      "reading_t": "no detectable difference",
+      "reading": "behind",
+      "delta_mean_t": -0.01008546,
+      "delta_mean": -0.01111134943063199
+    }
+  ]
+}

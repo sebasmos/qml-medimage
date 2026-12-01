@@ -1,0 +1,8 @@
+quantity,count,of,share,definition
+distinct_fits,100,100,1.00,"one tuned RBF fit per encoder, q and seed"
+any_edge,63,100,0.63,"C at 0.01 or 100, or gamma at 0.01 or 1"
+C_upper_edge,25,100,0.25,C = 100
+C_lower_edge,1,100,0.01,C = 0.01
+gamma_lower_edge,47,100,0.47,gamma = 0.01
+gamma_upper_edge,8,100,0.08,gamma = 1
+gamma_scale,11,100,0.1100,gamma = scale (default bandwidth)

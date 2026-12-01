@@ -1,0 +1,7 @@
+2026-11-26T05:33:00-05:00  30583261  QECN_smoke         smoke_precommit=74ab630a (landed on node1307 Zen2 non-AVX512: kernel parity pass, p2 fold detected)
+2026-11-26T05:36:38-05:00  30583415  QECN_smoke_avx512  amd_epyc_zen4 smoke on node1620 (0/80 fold diffs, max_d_auc=6.72e-06, PASS)
+2026-11-26T05:41:28-05:00  30583569  QECN_worker        amd_epyc_zen4 initial 8-shard array
+2026-11-26T05:41:29-05:00  30583570  QECN_worker        intel_xeon_gen4_5 initial 8-shard array
+2026-11-26T06:51:57-05:00  30586768  QECN_worker        amd_epyc_zen4 24-shard completion array (80/80 complete)
+2026-11-26T06:51:58-05:00  30586792  QECN_worker        intel_xeon_gen4_5 7-shard Intel-only completion array (80/80 complete)
+2026-11-26T07:58:37-05:00  30590610  QECN_agg           Aggregation on node1617 (ECHO_CROSS_NODE_REPRODUCED)

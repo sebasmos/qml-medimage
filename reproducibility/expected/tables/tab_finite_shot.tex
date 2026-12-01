@@ -1,0 +1,23 @@
+% data: data/fs_r1.csv <- results/2026-11_finite_shot_train_only/reading_R1_shot_tolerance.csv (commit c39a828f96, md5 447c9ca231260d001709b8ae2f8af22a)
+% data: data/fs_r2.csv <- results/2026-11_finite_shot_train_only/reading_R2_parity.csv (commit c39a828f96, md5 bb2794a3ff6f6b1bbea8ad1b44fd8b5c)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{Sampling noise on an ideal device: the fidelity kernel estimated from a finite number of shots per entry against the tuned RBF SVM, over 12 cells, ten seeds and twenty sampling repeats: mean difference and the cells behind, ahead and without a detectable difference after the Holm correction.}
+\label{tab:finite_shot}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{lrcccrccc}
+\toprule
+ & \multicolumn{4}{c}{\textbf{Test F$_1$}} & \multicolumn{4}{c}{\textbf{Test AUC}} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+\textbf{Shots per entry} & Mean diff. & Behind & Ahead & No diff. & Mean diff. & Behind & Ahead & No diff. \\
+\midrule
+exact kernel & \lcell{$-$\pcn{0.041}{4.1}} & \slcell{2} & \tcell{0} & 10 & \lcell{$-$\pcn{0.005}{0.5}} & \slcell{1} & \tcell{0} & 11 \\
+16,384 & \lcell{$-$\pcn{0.042}{4.2}} & \slcell{2} & \tcell{0} & 10 & \lcell{$-$\pcn{0.007}{0.7}} & \slcell{1} & \tcell{0} & 11 \\
+4,096 & \lcell{$-$\pcn{0.044}{4.4}} & \slcell{3} & \tcell{0} & 9 & \lcell{$-$\pcn{0.011}{1.1}} & \slcell{1} & \tcell{0} & 11 \\
+1,024 & \lcell{$-$\pcn{0.058}{5.8}} & \slcell{9} & \tcell{0} & 3 & \slcell{$-$\pcn{0.027}{2.7}} & \slcell{12} & \tcell{0} & 0 \\
+256 & \slcell{$-$\pcn{0.088}{8.8}} & \slcell{12} & \tcell{0} & 0 & \slcell{$-$\pcn{0.064}{6.4}} & \slcell{12} & \tcell{0} & 0 \\
+64 & \slcell{$-$\pcn{0.122}{12.2}} & \slcell{12} & \tcell{0} & 0 & \slcell{$-$\pcn{0.114}{11.4}} & \slcell{12} & \tcell{0} & 0 \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Binomial sampling of every entry; the sampled training kernel is projected to the nearest positive semidefinite matrix. Cells: two encoders; 4, 8, 12, 16 and 64 qubits, 64 qubits also with the bandwidth rule. No device noise is modelled, only the shot noise of the overlap estimate. Smallest shot count from which the difference to the exact kernel stays inside the margin set in the protocol, by cell: F$_1$ 4,096 shots in 10, 1,024 shots in 1, 256 shots in 1 cells; AUC 4,096 shots in 10, 1,024 shots in 2 cells. Red: cells behind the tuned RBF SVM; no shading: none. Proportions in percent; differences in percentage points.}
+\end{table}

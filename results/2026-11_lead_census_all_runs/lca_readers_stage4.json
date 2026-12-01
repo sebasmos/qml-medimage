@@ -1,0 +1,503 @@
+{
+ "about": "Readers of amendment 11 of the census of stored contrasts (stage 4): the replication readings of run 17, results/2026-11_candidate_leads_new_data, final at commit 551f4be2. Same layout as lca_readers_stage3.json, with one added key per reader, selection_columns (amendment 11, point 5).",
+ "readers": [
+  {
+   "id": "G11-01",
+   "file": "2026-11_candidate_leads_new_data/qrp_cells.csv",
+   "rows_in_file": 50,
+   "rows_qualify": 46,
+   "where": [
+    [
+     "reading",
+     "in",
+     [
+      "A primary",
+      "A training rows only",
+      "A stored-size construction",
+      "A stored-size construction, training rows only",
+      "B primary",
+      "B training rows only",
+      "B approximate, 20 draws"
+     ]
+    ]
+   ],
+   "order": [
+    [
+     "reading",
+     [
+      "A primary",
+      "A training rows only",
+      "A stored-size construction",
+      "A stored-size construction, training rows only",
+      "B primary",
+      "B training rows only",
+      "B approximate, 20 draws"
+     ]
+    ]
+   ],
+   "experiment": "Candidate leads on new data (run 17): the 16 candidate cells of the census refitted by their source code on draws of new patients (public cells: new splits)",
+   "line": "candidate leads on new data (run 17)",
+   "label": "{label}",
+   "label_kind": "real",
+   "encoder": "{encoder}",
+   "cell": "{cell}",
+   "variant": {
+    "t": "{scaling}",
+    "map": {
+     "source": "",
+     "train_only": "train_only"
+    },
+    "default": null
+   },
+   "protocol": "{reading}",
+   "metric": "{metric}",
+   "arm": {
+    "t": "{arm}",
+    "map": {
+     "fid_cv": "fid_cv",
+     "HB_alignf": "HB_alignf",
+     "HB_cka_select": "HB_cka_select",
+     "HB_avg": "HB_avg",
+     "H7_alignf": "H7_alignf",
+     "H7_cka_select": "H7_cka_select",
+     "q_exact": "qsvm_rule (exact)"
+    },
+    "default": null
+   },
+   "comparator": {
+    "t": "{arm}|{comparator}",
+    "map": {
+     "fid_cv|rbf_cv": "rbf_cv",
+     "HB_avg|rbf_cv": "rbf_cv",
+     "q_exact|rbf_cv": "svm_rbf_cv",
+     "HB_alignf|C7t_alignf": "C7t_alignf",
+     "HB_alignf|C7_alignf": "C7_alignf",
+     "HB_cka_select|C7t_cka_select": "C7t_cka_select",
+     "H7_cka_select|C7_cka_select": "C7_cka_select",
+     "H7_alignf|C7_alignf": "C7_alignf",
+     "HB_avg|C7t_avg": "C7t_avg"
+    },
+    "default": null
+   },
+   "models": {
+    "fid_cv": {
+     "side": "q",
+     "role": "fid_cv",
+     "kind": "pure quantum",
+     "weighted": 1,
+     "mis_scaled": 0,
+     "tuned": 1,
+     "evidence": "2026-11_candidate_leads_new_data/PREREGISTRATION.md section 3: every arm is computed by the source code imported unchanged (run_b.one_seed, run_c7m.one_seed, fs_run.run_s through fsl_run.py, run_b_public.py); qrp_common.py replaces the loader and the split only; run_b.py:121 SVC C=1 class_weight balanced; angle scale by CV"
+    },
+    "HB_alignf": {
+     "side": "q",
+     "role": "HB_alignf",
+     "kind": "hybrid",
+     "weighted": 1,
+     "mis_scaled": 0,
+     "tuned": 1,
+     "evidence": "2026-11_candidate_leads_new_data/PREREGISTRATION.md section 3: every arm is computed by the source code imported unchanged (run_b.one_seed, run_c7m.one_seed, fs_run.run_s through fsl_run.py, run_b_public.py); qrp_common.py replaces the loader and the split only; run_b.py:121 SVC C=1 class_weight balanced; alignment weights"
+    },
+    "HB_cka_select": {
+     "side": "q",
+     "role": "HB_cka_select",
+     "kind": "hybrid",
+     "weighted": 1,
+     "mis_scaled": 0,
+     "tuned": 1,
+     "evidence": "2026-11_candidate_leads_new_data/PREREGISTRATION.md section 3: every arm is computed by the source code imported unchanged (run_b.one_seed, run_c7m.one_seed, fs_run.run_s through fsl_run.py, run_b_public.py); qrp_common.py replaces the loader and the split only; run_b.py:121 SVC C=1 class_weight balanced; CKA selection"
+    },
+    "H7_alignf": {
+     "side": "q",
+     "role": "H7_alignf",
+     "kind": "hybrid",
+     "weighted": 1,
+     "mis_scaled": 0,
+     "tuned": 1,
+     "evidence": "2026-11_candidate_leads_new_data/PREREGISTRATION.md section 3: every arm is computed by the source code imported unchanged (run_b.one_seed, run_c7m.one_seed, fs_run.run_s through fsl_run.py, run_b_public.py); qrp_common.py replaces the loader and the split only; run_b.py:121 SVC C=1 class_weight balanced; alignment weights"
+    },
+    "H7_cka_select": {
+     "side": "q",
+     "role": "H7_cka_select",
+     "kind": "hybrid",
+     "weighted": 1,
+     "mis_scaled": 0,
+     "tuned": 1,
+     "evidence": "2026-11_candidate_leads_new_data/PREREGISTRATION.md section 3: every arm is computed by the source code imported unchanged (run_b.one_seed, run_c7m.one_seed, fs_run.run_s through fsl_run.py, run_b_public.py); qrp_common.py replaces the loader and the split only; run_b.py:121 SVC C=1 class_weight balanced; CKA selection"
+    },
+    "qsvm_rule (exact)": {
+     "side": "q",
+     "role": "qsvm_rule (exact)",
+     "kind": "pure quantum",
+     "weighted": 1,
+     "mis_scaled": 0,
+     "tuned": 0,
+     "evidence": "2026-11_candidate_leads_new_data/PREREGISTRATION.md section 3: every arm is computed by the source code imported unchanged (run_b.one_seed, run_c7m.one_seed, fs_run.run_s through fsl_run.py, run_b_public.py); qrp_common.py replaces the loader and the split only; 2026-11_finite_shot/fs_run.py:169 (weighted, as stage 1 file 11); C = 1 and the bandwidth rule, not tuned"
+    },
+    "rbf_cv": {
+     "side": "c",
+     "role": "rbf_cv",
+     "class": "tuned or matched classical",
+     "weighted": 1,
+     "tuned": 1,
+     "evidence": "2026-11_candidate_leads_new_data/PREREGISTRATION.md section 3: every arm is computed by the source code imported unchanged (run_b.one_seed, run_c7m.one_seed, fs_run.run_s through fsl_run.py, run_b_public.py); qrp_common.py replaces the loader and the split only; run_b.py:110-140 RBF SVM tuned by 5-fold CV AUC, class_weight balanced"
+    },
+    "C7_alignf": {
+     "side": "c",
+     "role": "C7_alignf",
+     "class": "tuned or matched classical",
+     "weighted": 1,
+     "tuned": 1,
+     "evidence": "2026-11_candidate_leads_new_data/PREREGISTRATION.md section 3: every arm is computed by the source code imported unchanged (run_b.one_seed, run_c7m.one_seed, fs_run.run_s through fsl_run.py, run_b_public.py); qrp_common.py replaces the loader and the split only; run_b.py:121 SVC C=1 balanced on the classical set C7, alignment weights"
+    },
+    "C7t_alignf": {
+     "side": "c",
+     "role": "C7t_alignf",
+     "class": "tuned or matched classical",
+     "weighted": 1,
+     "tuned": 1,
+     "evidence": "2026-11_candidate_leads_new_data/PREREGISTRATION.md section 3: every arm is computed by the source code imported unchanged (run_b.one_seed, run_c7m.one_seed, fs_run.run_s through fsl_run.py, run_b_public.py); qrp_common.py replaces the loader and the split only; run_b.py:121 SVC C=1 balanced on the tuned classical set C7t, alignment weights"
+    },
+    "C7_cka_select": {
+     "side": "c",
+     "role": "C7_cka_select",
+     "class": "tuned or matched classical",
+     "weighted": 1,
+     "tuned": 1,
+     "evidence": "2026-11_candidate_leads_new_data/PREREGISTRATION.md section 3: every arm is computed by the source code imported unchanged (run_b.one_seed, run_c7m.one_seed, fs_run.run_s through fsl_run.py, run_b_public.py); qrp_common.py replaces the loader and the split only; run_b.py:121 SVC C=1 balanced on C7, CKA selection"
+    },
+    "C7t_cka_select": {
+     "side": "c",
+     "role": "C7t_cka_select",
+     "class": "tuned or matched classical",
+     "weighted": 1,
+     "tuned": 1,
+     "evidence": "2026-11_candidate_leads_new_data/PREREGISTRATION.md section 3: every arm is computed by the source code imported unchanged (run_b.one_seed, run_c7m.one_seed, fs_run.run_s through fsl_run.py, run_b_public.py); qrp_common.py replaces the loader and the split only; run_b.py:121 SVC C=1 balanced on C7t, CKA selection"
+    },
+    "svm_rbf_cv": {
+     "side": "c",
+     "role": "tuned RBF SVM",
+     "class": "tuned or matched classical",
+     "weighted": 1,
+     "tuned": 1,
+     "evidence": "2026-11_candidate_leads_new_data/PREREGISTRATION.md section 3: every arm is computed by the source code imported unchanged (run_b.one_seed, run_c7m.one_seed, fs_run.run_s through fsl_run.py, run_b_public.py); qrp_common.py replaces the loader and the split only; 2026-11_finite_shot/fs_run.py:205 GridSearchCV C 0.01 to 100, gamma 4 values, 5 folds, F1, weighted"
+    }
+   },
+   "n": "n_draws",
+   "delta": "mean_difference",
+   "delta_sign": 1,
+   "p": "p_two_sided",
+   "p_kind": "two",
+   "lo": "boot90_lo",
+   "hi": "boot90_hi",
+   "holm_stored": "p_holm_two_sided",
+   "reading_kind": {
+    "t": "{reading}",
+    "map": {
+     "A primary": "first seed set of the run",
+     "A training rows only": "first seed set of the run",
+     "A stored-size construction": "other seeds or splits",
+     "A stored-size construction, training rows only": "other seeds or splits",
+     "B primary": "first seed set of the run",
+     "B training rows only": "first seed set of the run",
+     "B approximate, 20 draws": "other seeds or splits"
+    },
+    "default": null
+   },
+   "same_fits_as": [],
+   "same_fits_within": false,
+   "run_status": "fixed in advance",
+   "runbook_before_run": "yes",
+   "earlier_files": 0,
+   "mixed_files": 0,
+   "full_size_mimic": 0,
+   "pooled_cell": 0,
+   "commit_group": "C",
+   "selection_columns": {
+    "kind": {
+     "t": "{arm}",
+     "map": {
+      "fid_cv": "",
+      "q_exact": "",
+      "HB_avg": "plain average",
+      "HB_alignf": "weights the kernels",
+      "H7_alignf": "weights the kernels",
+      "HB_cka_select": "selects one kernel",
+      "H7_cka_select": "selects one kernel"
+     },
+     "default": null
+    },
+    "fits": "arm_fits",
+    "fits_with_a_quantum_member": "arm_fits_with_a_quantum_member",
+    "note": "amendment 11, point 5: picks and weights stored per fit by run 17 (PREREGISTRATION.md section 5), counted per cell and reading in qrp_cells.csv"
+   },
+   "note": "Families A (cells 1 to 4) and B (cells 5 to 11, 14 to 16) of run 17, every reading: arm minus the comparator of the stored lead, mean over the units the cell pools (its q and training subsamples) per draw, then over the draws; p exact two-sided sign-flip over the draws; stored Holm = p_holm_two_sided, the preregistered family (4 cells in A, 10 in B, inside one reading); interval the 90 percent bootstrap of the source tables. Pooled cells as the stored cells they test (pooled_cell 0 as for the stored rows). The columns of the strongest comparator are not read: it is the comparator of the lead in 14 cells, and in cell 5 it is the comparator of cell 6 on the same fits (duplicate check G11-D01)."
+  },
+  {
+   "id": "G11-02",
+   "file": "2026-11_candidate_leads_new_data/qrp_cells.csv",
+   "rows_in_file": 50,
+   "rows_qualify": 4,
+   "where": [
+    [
+     "reading",
+     "in",
+     [
+      "public primary",
+      "public training rows only"
+     ]
+    ]
+   ],
+   "order": [
+    [
+     "reading",
+     [
+      "public primary",
+      "public training rows only"
+     ]
+    ]
+   ],
+   "experiment": "Candidate leads on new data (run 17): the 16 candidate cells of the census refitted by their source code on draws of new patients (public cells: new splits)",
+   "line": "candidate leads on new data (run 17)",
+   "label": "{label}",
+   "label_kind": "benchmark",
+   "encoder": "{encoder}",
+   "cell": "{cell}",
+   "variant": {
+    "t": "{scaling}",
+    "map": {
+     "source": "",
+     "train_only": "train_only"
+    },
+    "default": null
+   },
+   "protocol": "{reading}",
+   "metric": "{metric}",
+   "arm": {
+    "t": "{arm}",
+    "map": {
+     "fid_cv": "fid_cv",
+     "HB_alignf": "HB_alignf",
+     "HB_cka_select": "HB_cka_select",
+     "HB_avg": "HB_avg",
+     "H7_alignf": "H7_alignf",
+     "H7_cka_select": "H7_cka_select",
+     "q_exact": "qsvm_rule (exact)"
+    },
+    "default": null
+   },
+   "comparator": {
+    "t": "{arm}|{comparator}",
+    "map": {
+     "fid_cv|rbf_cv": "rbf_cv",
+     "HB_avg|rbf_cv": "rbf_cv",
+     "q_exact|rbf_cv": "svm_rbf_cv",
+     "HB_alignf|C7t_alignf": "C7t_alignf",
+     "HB_alignf|C7_alignf": "C7_alignf",
+     "HB_cka_select|C7t_cka_select": "C7t_cka_select",
+     "H7_cka_select|C7_cka_select": "C7_cka_select",
+     "H7_alignf|C7_alignf": "C7_alignf",
+     "HB_avg|C7t_avg": "C7t_avg"
+    },
+    "default": null
+   },
+   "models": {
+    "HB_avg": {
+     "side": "q",
+     "role": "HB_avg",
+     "kind": "hybrid",
+     "weighted": 1,
+     "mis_scaled": 0,
+     "tuned": 1,
+     "evidence": "2026-11_candidate_leads_new_data/PREREGISTRATION.md section 3: every arm is computed by the source code imported unchanged (run_b.one_seed, run_c7m.one_seed, fs_run.run_s through fsl_run.py, run_b_public.py); qrp_common.py replaces the loader and the split only; run_b.py:121 SVC C=1 class_weight balanced; plain average of seven members"
+    },
+    "C7t_avg": {
+     "side": "c",
+     "role": "C7t_avg",
+     "class": "tuned or matched classical",
+     "weighted": 1,
+     "tuned": 1,
+     "evidence": "2026-11_candidate_leads_new_data/PREREGISTRATION.md section 3: every arm is computed by the source code imported unchanged (run_b.one_seed, run_c7m.one_seed, fs_run.run_s through fsl_run.py, run_b_public.py); qrp_common.py replaces the loader and the split only; run_b.py:121 SVC C=1 balanced on C7t, plain average"
+    },
+    "rbf_cv": {
+     "side": "c",
+     "role": "rbf_cv",
+     "class": "tuned or matched classical",
+     "weighted": 1,
+     "tuned": 1,
+     "evidence": "2026-11_candidate_leads_new_data/PREREGISTRATION.md section 3: every arm is computed by the source code imported unchanged (run_b.one_seed, run_c7m.one_seed, fs_run.run_s through fsl_run.py, run_b_public.py); qrp_common.py replaces the loader and the split only; run_b.py:110-140 RBF SVM tuned by 5-fold CV AUC, class_weight balanced"
+    }
+   },
+   "n": "n_draws",
+   "delta": "mean_difference",
+   "delta_sign": 1,
+   "p": "p_two_sided",
+   "p_kind": "two",
+   "lo": "boot90_lo",
+   "hi": "boot90_hi",
+   "holm_stored": "p_holm_two_sided",
+   "reading_kind": {
+    "t": "{reading}",
+    "map": {
+     "public primary": "first seed set of the run",
+     "public training rows only": "first seed set of the run"
+    },
+    "default": null
+   },
+   "same_fits_as": [],
+   "same_fits_within": false,
+   "run_status": "fixed in advance",
+   "runbook_before_run": "yes",
+   "earlier_files": 0,
+   "mixed_files": 0,
+   "full_size_mimic": 0,
+   "pooled_cell": 0,
+   "commit_group": "C",
+   "selection_columns": {
+    "kind": {
+     "t": "{arm}",
+     "map": {
+      "fid_cv": "",
+      "q_exact": "",
+      "HB_avg": "plain average",
+      "HB_alignf": "weights the kernels",
+      "H7_alignf": "weights the kernels",
+      "HB_cka_select": "selects one kernel",
+      "H7_cka_select": "selects one kernel"
+     },
+     "default": null
+    },
+    "fits": "arm_fits",
+    "fits_with_a_quantum_member": "arm_fits_with_a_quantum_member",
+    "note": "amendment 11, point 5: picks and weights stored per fit by run 17 (PREREGISTRATION.md section 5), counted per cell and reading in qrp_cells.csv"
+   },
+   "note": "Public cells 12 and 13 (DYRK1A, the 1,036 molecules of the stored table) on 100 new split seeds 1000 to 1099: new splits of the same data, never new data (PREREGISTRATION.md section 2). p: Monte Carlo sign-flip with 200,000 patterns, as the source table aggregate_b01.py and the stored reader of b01b_cells.csv; stored Holm over the two cells. The strongest comparator of cell 13 is the comparator of cell 12 on the same fits (duplicate check G11-D02)."
+  }
+ ],
+ "overrides": {},
+ "duplicate_checks": [
+  {
+   "id": "G11-D01",
+   "file": "2026-11_candidate_leads_new_data/qrp_cells.csv",
+   "where": [
+    [
+     "no",
+     "in",
+     [
+      5
+     ]
+    ]
+   ],
+   "rows": 3,
+   "original_file": "2026-11_candidate_leads_new_data/qrp_cells.csv",
+   "original_where": [
+    [
+     "no",
+     "in",
+     [
+      6
+     ]
+    ]
+   ],
+   "keys": [
+    [
+     "reading",
+     "reading"
+    ],
+    [
+     "strongest_comparator",
+     "comparator"
+    ]
+   ],
+   "delta": "mean_difference_strongest",
+   "original_delta": "mean_difference",
+   "sign": 1,
+   "rows_with_counterpart": 3,
+   "identical_expected": 3,
+   "note": "Cell 5 against its strongest comparator C7t_alignf is cell 6 (the same arm, comparator, label, encoder, q, metric and fits); no reader."
+  },
+  {
+   "id": "G11-D02",
+   "file": "2026-11_candidate_leads_new_data/qrp_cells.csv",
+   "where": [
+    [
+     "no",
+     "in",
+     [
+      13
+     ]
+    ]
+   ],
+   "rows": 2,
+   "original_file": "2026-11_candidate_leads_new_data/qrp_cells.csv",
+   "original_where": [
+    [
+     "no",
+     "in",
+     [
+      12
+     ]
+    ]
+   ],
+   "keys": [
+    [
+     "reading",
+     "reading"
+    ],
+    [
+     "strongest_comparator",
+     "comparator"
+    ]
+   ],
+   "delta": "mean_difference_strongest",
+   "original_delta": "mean_difference",
+   "sign": 1,
+   "rows_with_counterpart": 2,
+   "identical_expected": 2,
+   "note": "Cell 13 against its strongest comparator C7t_avg is cell 12 on the same fits; no reader."
+  }
+ ],
+ "covered": [
+  {
+   "file": "2026-11_candidate_leads_new_data/qrp_cells.csv",
+   "pairings": "arm_mean and comparator_mean of every row",
+   "covered_by": [
+    "G11-01",
+    "G11-02"
+   ],
+   "check": "each row also stores the paired difference"
+  }
+ ],
+ "not_read": [
+  {
+   "file": "2026-11_candidate_leads_new_data/qrp_other_comparators.csv (923 rows of role \"other classical arm of the source run\")",
+   "reason": "the arm of each cell against every other classical arm of the source run, unadjusted and descriptive by the preregistration (section 3). The rows qualify by the definition of a contrast; they are not read in amendment 11, because 7 of their 25 classical arms (gb, rf, lr_full, lap_cv, lap_med, rbf_med, rbf_bal) have no established role, class, tuning and weighting in the census, and no replication status uses them (amendment 6: another comparator belongs to the column of the strongest comparator). Put to the owner: at most 923 contrasts of count 1."
+  },
+  {
+   "file": "2026-11_candidate_leads_new_data/qrp_other_comparators.csv (55 rows of roles \"comparator of the stored lead\" and \"strongest comparator of the cell\")",
+   "reason": "the same values as qrp_cells.csv, read by G11-01 and G11-02 and checked by G11-D01 and G11-D02"
+  },
+  {
+   "file": "2026-11_candidate_leads_new_data/qrp_family_test.csv",
+   "reason": "family-level test of family B (mean share of the stored lead over the 10 cells): no cell-level contrast. It is reported beside the status of each cell of family B (amendment 11, point 4) and changes no status."
+  },
+  {
+   "file": "2026-11_candidate_leads_new_data/qrp_per_cell_draw.csv",
+   "reason": "per-draw table (one row per cell, reading and draw)"
+  },
+  {
+   "file": "2026-11_candidate_leads_new_data/qrp_picks_summary.csv",
+   "reason": "picks and weights per cell and reading; its counts of fits are the ones qrp_cells.csv repeats and the census uses (point 5)"
+  },
+  {
+   "file": "2026-11_candidate_leads_new_data/qrp_pipeline_check.csv, qrp_aggregator_check.csv, qrp_recount.csv, qrp_pool_counts.json, qrp_summary.json",
+   "reason": "checks on stored seeds, the recount, the counts of the draws and the summary of verdicts"
+  }
+ ],
+ "file_md5": {
+  "2026-11_candidate_leads_new_data/qrp_cells.csv": "57123f1183ed70cc7140de85906caf17"
+ },
+ "first_commit_unix": {
+  "2026-11_candidate_leads_new_data/qrp_cells.csv": 1795368932
+ }
+}

@@ -1,0 +1,111 @@
+array_task,job,side,units,host,cpu,openblas_coretype_setting,numpy_avx512_paths,kernels_numpy_scipy,exit
+0,29773430,cooperlake,0-2,node2516,Intel(R) Xeon(R) Gold 6448Y,(not set),as on the node,SkylakeX|SapphireRapids,0
+1,29773430,cooperlake,3-5,node2523,AMD EPYC 9474F 48-Core Processor,(not set),as on the node,SkylakeX|Cooperlake,0
+2,29773430,cooperlake,6-8,node2644,INTEL(R) XEON(R) PLATINUM 8562Y+,(not set),as on the node,SkylakeX|Cooperlake,0
+3,29773430,cooperlake,9-11,node1916,AMD EPYC 9654 96-Core Processor,(not set),as on the node,SkylakeX|Cooperlake,0
+4,29773430,cooperlake,12-14,node1916,AMD EPYC 9654 96-Core Processor,(not set),as on the node,SkylakeX|Cooperlake,0
+5,29773430,cooperlake,15-17,node2516,Intel(R) Xeon(R) Gold 6448Y,(not set),as on the node,SkylakeX|SapphireRapids,0
+6,29773430,cooperlake,18-20,node2516,Intel(R) Xeon(R) Gold 6448Y,(not set),as on the node,SkylakeX|SapphireRapids,0
+7,29773430,cooperlake,21-23,node2524,AMD EPYC 9474F 48-Core Processor,(not set),as on the node,SkylakeX|Cooperlake,0
+8,29773430,cooperlake,24-26,node3607,AMD EPYC 9474F 48-Core Processor,(not set),as on the node,SkylakeX|Cooperlake,0
+9,29773430,cooperlake,27-29,node1916,AMD EPYC 9654 96-Core Processor,(not set),as on the node,SkylakeX|Cooperlake,0
+10,29773430,cooperlake,30-32,node2518,Intel(R) Xeon(R) Gold 6448Y,(not set),as on the node,SkylakeX|SapphireRapids,0
+11,29773430,cooperlake,33-35,node2523,AMD EPYC 9474F 48-Core Processor,(not set),as on the node,SkylakeX|Cooperlake,0
+12,29773430,cooperlake,36-38,node3206,INTEL(R) XEON(R) PLATINUM 8562Y+,(not set),as on the node,SkylakeX|Cooperlake,0
+13,29773430,cooperlake,39-41,node3208,INTEL(R) XEON(R) PLATINUM 8562Y+,(not set),as on the node,SkylakeX|Cooperlake,0
+14,29773430,cooperlake,42-44,node3300,INTEL(R) XEON(R) PLATINUM 8580,(not set),as on the node,SkylakeX|Cooperlake,0
+15,29773430,cooperlake,45-47,node3404,INTEL(R) XEON(R) PLATINUM 8562Y+,(not set),as on the node,SkylakeX|Cooperlake,0
+16,29777269,cooperlake,48-50,node3600,INTEL(R) XEON(R) PLATINUM 8562Y+,(not set),as on the node,SkylakeX|Cooperlake,0
+17,29777269,cooperlake,51-53,node3600,INTEL(R) XEON(R) PLATINUM 8562Y+,(not set),as on the node,SkylakeX|Cooperlake,0
+18,29773430,cooperlake,54-56,node1911,AMD EPYC 9654 96-Core Processor,(not set),as on the node,SkylakeX|Cooperlake,0
+19,29773430,cooperlake,57-59,node1629,AMD EPYC 9474F 48-Core Processor,(not set),as on the node,SkylakeX|Cooperlake,0
+20,29773430,cooperlake,60-62,node1908,AMD EPYC 9654 96-Core Processor,(not set),as on the node,SkylakeX|Cooperlake,0
+21,29773430,cooperlake,63-65,node1913,AMD EPYC 9654 96-Core Processor,(not set),as on the node,SkylakeX|Cooperlake,0
+22,29773430,cooperlake,66-68,node1913,AMD EPYC 9654 96-Core Processor,(not set),as on the node,SkylakeX|Cooperlake,0
+23,29773430,cooperlake,69-71,node1913,AMD EPYC 9654 96-Core Processor,(not set),as on the node,SkylakeX|Cooperlake,0
+24,29773430,cooperlake,72-74,node1913,AMD EPYC 9654 96-Core Processor,(not set),as on the node,SkylakeX|Cooperlake,0
+25,29773430,cooperlake,75-77,node1913,AMD EPYC 9654 96-Core Processor,(not set),as on the node,SkylakeX|Cooperlake,0
+26,29773430,cooperlake,78-80,node1626,AMD EPYC 9474F 48-Core Processor,(not set),as on the node,SkylakeX|Cooperlake,0
+27,29773430,cooperlake,81-83,node1913,AMD EPYC 9654 96-Core Processor,(not set),as on the node,SkylakeX|Cooperlake,0
+28,29773430,cooperlake,84-86,node1913,AMD EPYC 9654 96-Core Processor,(not set),as on the node,SkylakeX|Cooperlake,0
+29,29773430,cooperlake,87-89,node1913,AMD EPYC 9654 96-Core Processor,(not set),as on the node,SkylakeX|Cooperlake,0
+30,29773430,cooperlake,90-92,node1915,AMD EPYC 9654 96-Core Processor,(not set),as on the node,SkylakeX|Cooperlake,0
+31,29773430,cooperlake,93-95,node1916,AMD EPYC 9654 96-Core Processor,(not set),as on the node,SkylakeX|Cooperlake,0
+32,29773430,cooperlake,96-98,node1916,AMD EPYC 9654 96-Core Processor,(not set),as on the node,SkylakeX|Cooperlake,0
+33,29773430,cooperlake,99-101,node1916,AMD EPYC 9654 96-Core Processor,(not set),as on the node,SkylakeX|Cooperlake,0
+34,29773430,cooperlake,102-104,node1916,AMD EPYC 9654 96-Core Processor,(not set),as on the node,SkylakeX|Cooperlake,0
+35,29773430,cooperlake,105-107,node1913,AMD EPYC 9654 96-Core Processor,(not set),as on the node,SkylakeX|Cooperlake,0
+36,29773430,cooperlake,108-110,node1915,AMD EPYC 9654 96-Core Processor,(not set),as on the node,SkylakeX|Cooperlake,0
+37,29773430,cooperlake,111-113,node2516,Intel(R) Xeon(R) Gold 6448Y,(not set),as on the node,SkylakeX|SapphireRapids,0
+38,29773430,cooperlake,114-116,node1626,AMD EPYC 9474F 48-Core Processor,(not set),as on the node,SkylakeX|Cooperlake,0
+39,29773430,cooperlake,117-119,node2524,AMD EPYC 9474F 48-Core Processor,(not set),as on the node,SkylakeX|Cooperlake,0
+40,29773430,cooperlake,120-122,node2524,AMD EPYC 9474F 48-Core Processor,(not set),as on the node,SkylakeX|Cooperlake,0
+41,29773430,cooperlake,123-125,node3600,INTEL(R) XEON(R) PLATINUM 8562Y+,(not set),as on the node,SkylakeX|Cooperlake,0
+42,29773430,cooperlake,126-128,node3600,INTEL(R) XEON(R) PLATINUM 8562Y+,(not set),as on the node,SkylakeX|Cooperlake,0
+43,29773430,cooperlake,129-131,node1911,AMD EPYC 9654 96-Core Processor,(not set),as on the node,SkylakeX|Cooperlake,0
+11,29773429,haswell,33-35,node2500,INTEL(R) XEON(R) PLATINUM 8580,Haswell,off,Haswell|Haswell,0
+12,29773429,haswell,36-38,node1907,AMD EPYC 9654 96-Core Processor,Haswell,off,Haswell|Haswell,0
+13,29773429,haswell,39-41,node1907,AMD EPYC 9654 96-Core Processor,Haswell,off,Haswell|Haswell,0
+14,29773429,haswell,42-44,node1910,AMD EPYC 9654 96-Core Processor,Haswell,off,Haswell|Haswell,0
+15,29773429,haswell,45-47,node1916,AMD EPYC 9654 96-Core Processor,Haswell,off,Haswell|Haswell,0
+16,29773429,haswell,48-50,node1916,AMD EPYC 9654 96-Core Processor,Haswell,off,Haswell|Haswell,0
+17,29773429,haswell,51-53,node1916,AMD EPYC 9654 96-Core Processor,Haswell,off,Haswell|Haswell,0
+18,29773429,haswell,54-56,node1916,AMD EPYC 9654 96-Core Processor,Haswell,off,Haswell|Haswell,0
+19,29773429,haswell,57-59,node1916,AMD EPYC 9654 96-Core Processor,Haswell,off,Haswell|Haswell,0
+20,29773429,haswell,60-62,node1628,AMD EPYC 9474F 48-Core Processor,Haswell,off,Haswell|Haswell,0
+21,29773429,haswell,63-65,node1628,AMD EPYC 9474F 48-Core Processor,Haswell,off,Haswell|Haswell,0
+33,29773429,haswell,99-101,node3100,INTEL(R) XEON(R) PLATINUM 8580,Haswell,off,Haswell|Haswell,0
+34,29773429,haswell,102-104,node1916,AMD EPYC 9654 96-Core Processor,Haswell,off,Haswell|Haswell,0
+35,29773429,haswell,105-107,node2524,AMD EPYC 9474F 48-Core Processor,Haswell,off,Haswell|Haswell,0
+36,29773429,haswell,108-110,node1907,AMD EPYC 9654 96-Core Processor,Haswell,off,Haswell|Haswell,0
+37,29773429,haswell,111-113,node1916,AMD EPYC 9654 96-Core Processor,Haswell,off,Haswell|Haswell,0
+38,29773429,haswell,114-116,node1916,AMD EPYC 9654 96-Core Processor,Haswell,off,Haswell|Haswell,0
+39,29776386,haswell,117-119,node1381,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,Haswell,off,Haswell|Haswell,0
+40,29773429,haswell,120-122,node2302,AMD EPYC 7763 64-Core Processor,Haswell,as on the node,Haswell|Haswell,0
+41,29773429,haswell,123-125,node2319,AMD EPYC 7763 64-Core Processor,Haswell,as on the node,Haswell|Haswell,0
+42,29773429,haswell,126-128,node1628,AMD EPYC 9474F 48-Core Processor,Haswell,off,Haswell|Haswell,0
+43,29773429,haswell,129-131,node1631,AMD EPYC 9474F 48-Core Processor,Haswell,off,Haswell|Haswell,0
+0,29773715,skylakex,0-2,node1911,AMD EPYC 9654 96-Core Processor,SkylakeX,as on the node,SkylakeX|SkylakeX,0
+1,29773715,skylakex,3-5,node2523,AMD EPYC 9474F 48-Core Processor,SkylakeX,as on the node,SkylakeX|SkylakeX,0
+2,29773715,skylakex,6-8,node2524,AMD EPYC 9474F 48-Core Processor,SkylakeX,as on the node,SkylakeX|SkylakeX,0
+3,29773715,skylakex,9-11,node3206,INTEL(R) XEON(R) PLATINUM 8562Y+,SkylakeX,as on the node,SkylakeX|SkylakeX,0
+4,29773715,skylakex,12-14,node3206,INTEL(R) XEON(R) PLATINUM 8562Y+,SkylakeX,as on the node,SkylakeX|SkylakeX,0
+5,29773715,skylakex,15-17,node3300,INTEL(R) XEON(R) PLATINUM 8580,SkylakeX,as on the node,SkylakeX|SkylakeX,0
+6,29773715,skylakex,18-20,node3605,AMD EPYC 9474F 48-Core Processor,SkylakeX,as on the node,SkylakeX|SkylakeX,0
+7,29773715,skylakex,21-23,node2516,Intel(R) Xeon(R) Gold 6448Y,SkylakeX,as on the node,SkylakeX|SkylakeX,0
+8,29773715,skylakex,24-26,node2518,Intel(R) Xeon(R) Gold 6448Y,SkylakeX,as on the node,SkylakeX|SkylakeX,0
+9,29773715,skylakex,27-29,node2524,AMD EPYC 9474F 48-Core Processor,SkylakeX,as on the node,SkylakeX|SkylakeX,0
+10,29773715,skylakex,30-32,node2525,AMD EPYC 9474F 48-Core Processor,SkylakeX,as on the node,SkylakeX|SkylakeX,0
+11,29773715,skylakex,33-35,node1915,AMD EPYC 9654 96-Core Processor,SkylakeX,as on the node,SkylakeX|SkylakeX,0
+12,29773715,skylakex,36-38,node1916,AMD EPYC 9654 96-Core Processor,SkylakeX,as on the node,SkylakeX|SkylakeX,0
+13,29773715,skylakex,39-41,node3613,AMD EPYC 9474F 48-Core Processor,SkylakeX,as on the node,SkylakeX|SkylakeX,0
+14,29773715,skylakex,42-44,node3613,AMD EPYC 9474F 48-Core Processor,SkylakeX,as on the node,SkylakeX|SkylakeX,0
+15,29773715,skylakex,45-47,node3613,AMD EPYC 9474F 48-Core Processor,SkylakeX,as on the node,SkylakeX|SkylakeX,0
+16,29773715,skylakex,48-50,node4104,INTEL(R) XEON(R) PLATINUM 8562Y+,SkylakeX,as on the node,SkylakeX|SkylakeX,0
+17,29773715,skylakex,51-53,node4104,INTEL(R) XEON(R) PLATINUM 8562Y+,SkylakeX,as on the node,SkylakeX|SkylakeX,0
+18,29773715,skylakex,54-56,node4105,INTEL(R) XEON(R) PLATINUM 8562Y+,SkylakeX,as on the node,SkylakeX|SkylakeX,0
+19,29773715,skylakex,57-59,node1916,AMD EPYC 9654 96-Core Processor,SkylakeX,as on the node,SkylakeX|SkylakeX,0
+20,29773715,skylakex,60-62,node4105,INTEL(R) XEON(R) PLATINUM 8562Y+,SkylakeX,as on the node,SkylakeX|SkylakeX,0
+21,29773715,skylakex,63-65,node4106,INTEL(R) XEON(R) PLATINUM 8562Y+,SkylakeX,as on the node,SkylakeX|SkylakeX,0
+22,29773715,skylakex,66-68,node1913,AMD EPYC 9654 96-Core Processor,SkylakeX,as on the node,SkylakeX|SkylakeX,0
+23,29773715,skylakex,69-71,node2516,Intel(R) Xeon(R) Gold 6448Y,SkylakeX,as on the node,SkylakeX|SkylakeX,0
+24,29773715,skylakex,72-74,node2517,Intel(R) Xeon(R) Gold 6448Y,SkylakeX,as on the node,SkylakeX|SkylakeX,0
+25,29773715,skylakex,75-77,node1626,AMD EPYC 9474F 48-Core Processor,SkylakeX,as on the node,SkylakeX|SkylakeX,0
+26,29773715,skylakex,78-80,node1916,AMD EPYC 9654 96-Core Processor,SkylakeX,as on the node,SkylakeX|SkylakeX,0
+27,29773715,skylakex,81-83,node1380,Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz,SkylakeX,as on the node,SkylakeX|SkylakeX,0
+28,29773715,skylakex,84-86,node1908,AMD EPYC 9654 96-Core Processor,SkylakeX,as on the node,SkylakeX|SkylakeX,0
+29,29773715,skylakex,87-89,node1633,INTEL(R) XEON(R) PLATINUM 8562Y+,SkylakeX,as on the node,SkylakeX|SkylakeX,0
+30,29773715,skylakex,90-92,node1902,AMD EPYC 9654 96-Core Processor,SkylakeX,as on the node,SkylakeX|SkylakeX,0
+31,29773715,skylakex,93-95,node1902,AMD EPYC 9654 96-Core Processor,SkylakeX,as on the node,SkylakeX|SkylakeX,0
+32,29773715,skylakex,96-98,node1902,AMD EPYC 9654 96-Core Processor,SkylakeX,as on the node,SkylakeX|SkylakeX,0
+33,29773715,skylakex,99-101,node1913,AMD EPYC 9654 96-Core Processor,SkylakeX,as on the node,SkylakeX|SkylakeX,0
+34,29773715,skylakex,102-104,node1916,AMD EPYC 9654 96-Core Processor,SkylakeX,as on the node,SkylakeX|SkylakeX,0
+35,29773715,skylakex,105-107,node1916,AMD EPYC 9654 96-Core Processor,SkylakeX,as on the node,SkylakeX|SkylakeX,0
+36,29773715,skylakex,108-110,node3300,INTEL(R) XEON(R) PLATINUM 8580,SkylakeX,as on the node,SkylakeX|SkylakeX,0
+37,29773715,skylakex,111-113,node3408,INTEL(R) XEON(R) PLATINUM 8562Y+,SkylakeX,as on the node,SkylakeX|SkylakeX,0
+38,29773715,skylakex,114-116,node3503,INTEL(R) XEON(R) PLATINUM 8562Y+,SkylakeX,as on the node,SkylakeX|SkylakeX,0
+39,29773715,skylakex,117-119,node1913,AMD EPYC 9654 96-Core Processor,SkylakeX,as on the node,SkylakeX|SkylakeX,0
+40,29773715,skylakex,120-122,node2525,AMD EPYC 9474F 48-Core Processor,SkylakeX,as on the node,SkylakeX|SkylakeX,0
+41,29773715,skylakex,123-125,node2809,AMD EPYC 9474F 48-Core Processor,SkylakeX,as on the node,SkylakeX|SkylakeX,0
+42,29779577,skylakex,126-128,node1709,AMD EPYC 9474F 48-Core Processor,SkylakeX,as on the node,SkylakeX|SkylakeX,0
+43,29773715,skylakex,129-131,node3206,INTEL(R) XEON(R) PLATINUM 8562Y+,SkylakeX,as on the node,SkylakeX|SkylakeX,0

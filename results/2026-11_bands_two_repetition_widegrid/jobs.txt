@@ -1,0 +1,12 @@
+Job ids of results/2026-11_bands_two_repetition_widegrid (20 Nov 2026, times EST). Names start with QFL_.
+
+29765412  QFL_d2_smoke  smoke.sbatch; node1632; running 11 minutes without a log file (node stall); cancelled by id
+29766075  QFL_d2_smoke  smoke.sbatch again, node1632 excluded; node1459; exit 0; smoke_check.csv
+29766704  QFL_ctrl      same-node control shared with results/2026-11_two_repetition_finding_labels (control.sbatch there); node1703; exit 0
+29767936  QFL_d2_test   test_analysis.sbatch: every table of analyze.py on the smoke units of one cell; exit 0
+(none)    QFL_d2        first submission of the production array (60 tasks) not made: the array of the finding-label folder had just been refused by the limit of 256 submitted jobs per user (RUNBOOK amendment 2)
+29768344  QFL_d2        run_d2.sbatch, array 0-14 (60 worker shares, 300 items, both preprocessing arms), submitted 07:35 after the push of amendment 2; 14 tasks exit 0; task 14 on node3207 without a log for 10 minutes, cancelled by id
+29770023  QFL_d2        run_d2.sbatch, array index 14 again, node3207 excluded; exit 0
+29779382  QFL_d2_agg    run_analysis.sbatch (analyze.py, all tables); exit 0
+29780264  QFL_d2_agg    run_analysis.sbatch, MODES="recount readme": recount 949 items, 0 disagree; README.md and paper_sentence.md; exit 0
+29780738  QFL_d2_agg    run_analysis.sbatch, MODES="readme": README.md and paper_sentence.md written again after wording changes in make_readme.py; time limit lowered to 15 minutes while pending; exit 0

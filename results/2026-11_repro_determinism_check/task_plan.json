@@ -1,0 +1,5173 @@
+{
+  "repro_sample_seed": 20261126,
+  "sample_frac": 0.1,
+  "det_frac": 0.05,
+  "folders": [
+    {
+      "folder": "2026-11_repro_20_original",
+      "commit": "6a2c3b60",
+      "wave": 1,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "mem": "24G",
+      "n_expected": 73
+    },
+    {
+      "folder": "2026-11_bands_disjoint_pool",
+      "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+      "wave": 1,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "mem": "32G",
+      "n_expected": 828
+    },
+    {
+      "folder": "2026-11_bands_disjoint_pool_vit",
+      "commit": "6eb5439f54aca21514526654703e4b3758cd129c",
+      "wave": 1,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "mem": "32G",
+      "n_expected": 414
+    },
+    {
+      "folder": "2026-11_scale_disjoint_pool",
+      "commit": "966587e2de0043f475709aa87950551a862de5e2",
+      "wave": 1,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "mem": "32G",
+      "n_expected": 1188
+    },
+    {
+      "folder": "2026-11_larger_n_disjoint_cpu",
+      "commit": "76d983d794fcf1e558355f7a2f1ea1989cb9a6e9",
+      "wave": 1,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "mem": "24G",
+      "n_expected": 270
+    },
+    {
+      "folder": "2026-11_finite_shot_large_q_train_only",
+      "commit": "155c0feed6601b20c287fa667475e07009007cd7",
+      "wave": 1,
+      "env": "qml-medimage",
+      "omp_mode": "auto",
+      "cpus": 4,
+      "mem": "16G",
+      "n_expected": 100
+    },
+    {
+      "folder": "2026-11_finite_shot_disjoint_pool",
+      "commit": "48614d30206b23e8166e2dc7557283dc949fc565",
+      "wave": 1,
+      "env": "qml-medimage",
+      "omp_mode": "auto",
+      "cpus": 4,
+      "mem": "16G",
+      "n_expected": 216
+    },
+    {
+      "folder": "2026-11_finite_shot_large_q_disjoint_pool",
+      "commit": "ed8102b7029e6dacd26a37145fc51374580cb8b7",
+      "wave": 1,
+      "env": "qml-medimage",
+      "omp_mode": "auto",
+      "cpus": 4,
+      "mem": "16G",
+      "n_expected": 180
+    },
+    {
+      "folder": "2026-11_pool_coverage",
+      "commit": "4781308a542c422b65c8847fc21e03c13cb850d5",
+      "wave": 1,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "mem": "32G",
+      "n_expected": 1
+    },
+    {
+      "folder": "2026-11_pool_provenance",
+      "commit": "1ac848c0e193e0b826cbd5a61a276c5e8cc6c78c",
+      "wave": 1,
+      "env": "qml-embed",
+      "omp_mode": "1",
+      "cpus": 16,
+      "mem": "32G",
+      "n_expected": 2
+    },
+    {
+      "folder": "2026-11_interpretability_disjoint_pool",
+      "commit": "e3338950",
+      "wave": 2,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "mem": "24G",
+      "n_expected": 232
+    }
+  ],
+  "n_selected_units": 355,
+  "n_det_5pct_units": 180,
+  "n_tasks": 84,
+  "n_batches": 8,
+  "batches": [
+    {
+      "batch_id": 0,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "n_tasks": 20,
+      "task_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "orig_nodes_excluded": [
+        "node1305",
+        "node1314",
+        "node1323",
+        "node1344",
+        "node1614",
+        "node1620",
+        "node1621",
+        "node1703",
+        "node1917",
+        "node2317",
+        "node2411",
+        "node2417",
+        "node2437",
+        "node2522",
+        "node2703",
+        "node3004",
+        "node3301",
+        "node3302",
+        "node3404",
+        "node3507",
+        "node3512",
+        "node3601",
+        "node3609",
+        "node3612"
+      ],
+      "exclude_arg": "node1292,node1300,node1301,node1305,node1312,node1314,node1323,node1344,node1363,node1379,node1381,node1404,node1411,node1459,node1600,node1602,node1604,node1605,node1607,node1612,node1614,node1616,node1618,node1619,node1620,node1621,node1622,node1623,node1625,node1632,node1700,node1703,node1704,node1705,node1801,node1902,node1917,node1918,node1928,node2003,node2006,node2007,node2009,node2020,node2103,node2104,node2300,node2301,node2317,node2411,node2417,node2437,node2515,node2517,node2522,node2605,node2608,node2618,node2623,node2633,node2635,node2703,node3004,node3103,node3105,node3108,node3207,node3301,node3302,node3311,node3404,node3507,node3512,node3601,node3609,node3612,node3802,node4200,node4407"
+    },
+    {
+      "batch_id": 1,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "n_tasks": 20,
+      "task_ids": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "orig_nodes_excluded": [
+        "node1377",
+        "node1380",
+        "node1384",
+        "node1390",
+        "node1412",
+        "node1609",
+        "node1614",
+        "node1620",
+        "node1907",
+        "node2026",
+        "node2100",
+        "node2414",
+        "node2418",
+        "node2516",
+        "node2523",
+        "node2702",
+        "node2803",
+        "node3201",
+        "node3205",
+        "node3612",
+        "node3614",
+        "node3809",
+        "node4411",
+        "node5500-c1"
+      ],
+      "exclude_arg": "node1292,node1300,node1301,node1312,node1363,node1377,node1379,node1380,node1381,node1384,node1390,node1404,node1411,node1412,node1459,node1600,node1602,node1604,node1605,node1607,node1609,node1612,node1614,node1616,node1618,node1619,node1620,node1622,node1623,node1625,node1632,node1700,node1704,node1705,node1801,node1902,node1907,node1918,node1928,node2003,node2006,node2007,node2009,node2020,node2026,node2100,node2103,node2104,node2300,node2301,node2414,node2418,node2515,node2516,node2517,node2523,node2605,node2608,node2618,node2623,node2633,node2635,node2702,node2803,node3103,node3105,node3108,node3201,node3205,node3207,node3311,node3612,node3614,node3802,node3809,node4200,node4407,node4411,node5500-c1"
+    },
+    {
+      "batch_id": 2,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "n_tasks": 14,
+      "task_ids": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "orig_nodes_excluded": [
+        "node1317",
+        "node1325",
+        "node1340",
+        "node1385",
+        "node1395",
+        "node1397",
+        "node1401",
+        "node1403",
+        "node1409",
+        "node1620",
+        "node1626",
+        "node1627",
+        "node1629",
+        "node1630",
+        "node1631",
+        "node1633",
+        "node1702",
+        "node1914",
+        "node2024",
+        "node2423",
+        "node2906",
+        "node3808"
+      ],
+      "exclude_arg": "node1292,node1300,node1301,node1312,node1317,node1325,node1340,node1363,node1379,node1381,node1385,node1395,node1397,node1401,node1403,node1404,node1409,node1411,node1459,node1600,node1602,node1604,node1605,node1607,node1612,node1616,node1618,node1619,node1620,node1622,node1623,node1625,node1626,node1627,node1629,node1630,node1631,node1632,node1633,node1700,node1702,node1704,node1705,node1801,node1902,node1914,node1918,node1928,node2003,node2006,node2007,node2009,node2020,node2024,node2103,node2104,node2300,node2301,node2423,node2515,node2517,node2605,node2608,node2618,node2623,node2633,node2635,node2906,node3103,node3105,node3108,node3207,node3311,node3802,node3808,node4200,node4407"
+    },
+    {
+      "batch_id": 3,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "n_tasks": 13,
+      "task_ids": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66
+      ],
+      "orig_nodes_excluded": [
+        "node2024",
+        "node2026",
+        "node2027",
+        "node2303",
+        "node2307",
+        "node2315",
+        "node2423",
+        "node2500",
+        "node2514",
+        "node2520",
+        "node2522",
+        "node2642",
+        "node2702",
+        "node2902",
+        "node3809",
+        "node4108",
+        "node4201",
+        "node4202",
+        "node4301",
+        "node4508",
+        "node4700",
+        "node4706",
+        "node5101",
+        "node5105"
+      ],
+      "exclude_arg": "node1292,node1300,node1301,node1312,node1363,node1379,node1381,node1404,node1411,node1459,node1600,node1602,node1604,node1605,node1607,node1612,node1616,node1618,node1619,node1622,node1623,node1625,node1632,node1700,node1704,node1705,node1801,node1902,node1918,node1928,node2003,node2006,node2007,node2009,node2020,node2024,node2026,node2027,node2103,node2104,node2300,node2301,node2303,node2307,node2315,node2423,node2500,node2514,node2515,node2517,node2520,node2522,node2605,node2608,node2618,node2623,node2633,node2635,node2642,node2702,node2902,node3103,node3105,node3108,node3207,node3311,node3802,node3809,node4108,node4200,node4201,node4202,node4301,node4407,node4508,node4700,node4706,node5101,node5105"
+    },
+    {
+      "batch_id": 4,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "n_tasks": 2,
+      "task_ids": [
+        67,
+        68
+      ],
+      "orig_nodes_excluded": [
+        "node5500-c1",
+        "node5601-c1",
+        "node5700-c1"
+      ],
+      "exclude_arg": "node1292,node1300,node1301,node1312,node1363,node1379,node1381,node1404,node1411,node1459,node1600,node1602,node1604,node1605,node1607,node1612,node1616,node1618,node1619,node1622,node1623,node1625,node1632,node1700,node1704,node1705,node1801,node1902,node1918,node1928,node2003,node2006,node2007,node2009,node2020,node2103,node2104,node2300,node2301,node2515,node2517,node2605,node2608,node2618,node2623,node2633,node2635,node3103,node3105,node3108,node3207,node3311,node3802,node4200,node4407,node5500-c1,node5601-c1,node5700-c1"
+    },
+    {
+      "batch_id": 5,
+      "env": "qml-medimage",
+      "omp_mode": "auto",
+      "cpus": 4,
+      "n_tasks": 13,
+      "task_ids": [
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81
+      ],
+      "orig_nodes_excluded": [
+        "node1293",
+        "node1295",
+        "node1324",
+        "node1325",
+        "node1334",
+        "node1337",
+        "node1340",
+        "node1385",
+        "node1402",
+        "node1610",
+        "node1614",
+        "node1620",
+        "node1621",
+        "node1802",
+        "node1803",
+        "node1914",
+        "node1919",
+        "node2017",
+        "node2303",
+        "node2315",
+        "node2414",
+        "node2519",
+        "node2900"
+      ],
+      "exclude_arg": "node1292,node1293,node1295,node1300,node1301,node1312,node1324,node1325,node1334,node1337,node1340,node1363,node1379,node1381,node1385,node1402,node1404,node1411,node1459,node1600,node1602,node1604,node1605,node1607,node1610,node1612,node1614,node1616,node1618,node1619,node1620,node1621,node1622,node1623,node1625,node1632,node1700,node1704,node1705,node1801,node1802,node1803,node1902,node1914,node1918,node1919,node1928,node2003,node2006,node2007,node2009,node2017,node2020,node2103,node2104,node2300,node2301,node2303,node2315,node2414,node2515,node2517,node2519,node2605,node2608,node2618,node2623,node2633,node2635,node2900,node3103,node3105,node3108,node3207,node3311,node3802,node4200,node4407"
+    },
+    {
+      "batch_id": 6,
+      "env": "qml-medimage",
+      "omp_mode": "auto",
+      "cpus": 4,
+      "n_tasks": 1,
+      "task_ids": [
+        82
+      ],
+      "orig_nodes_excluded": [
+        "node2423",
+        "node2601"
+      ],
+      "exclude_arg": "node1292,node1300,node1301,node1312,node1363,node1379,node1381,node1404,node1411,node1459,node1600,node1602,node1604,node1605,node1607,node1612,node1616,node1618,node1619,node1622,node1623,node1625,node1632,node1700,node1704,node1705,node1801,node1902,node1918,node1928,node2003,node2006,node2007,node2009,node2020,node2103,node2104,node2300,node2301,node2423,node2515,node2517,node2601,node2605,node2608,node2618,node2623,node2633,node2635,node3103,node3105,node3108,node3207,node3311,node3802,node4200,node4407"
+    },
+    {
+      "batch_id": 7,
+      "env": "qml-embed",
+      "omp_mode": "1",
+      "cpus": 16,
+      "n_tasks": 1,
+      "task_ids": [
+        83
+      ],
+      "orig_nodes_excluded": [
+        "node1620"
+      ],
+      "exclude_arg": "node1292,node1300,node1301,node1312,node1363,node1379,node1381,node1404,node1411,node1459,node1600,node1602,node1604,node1605,node1607,node1612,node1616,node1618,node1619,node1620,node1622,node1623,node1625,node1632,node1700,node1704,node1705,node1801,node1902,node1918,node1928,node2003,node2006,node2007,node2009,node2020,node2103,node2104,node2300,node2301,node2515,node2517,node2605,node2608,node2618,node2623,node2633,node2635,node3103,node3105,node3108,node3207,node3311,node3802,node4200,node4407"
+    }
+  ],
+  "tasks": [
+    {
+      "task_id": 0,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 710,
+      "orig_nodes": [
+        "node1314",
+        "node1344",
+        "node1703",
+        "node1917"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_medsiglip-v2_q3_k00",
+          "is_det_5pct": 0,
+          "orig_node": "node1314",
+          "expected_files": [
+            "cell_train_only_medsiglip-v2_q3_k00.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_medsiglip-v2_q4_k01",
+          "is_det_5pct": 1,
+          "orig_node": "node1314",
+          "expected_files": [
+            "cell_train_only_medsiglip-v2_q4_k01.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_medsiglip-v2_q9_k01",
+          "is_det_5pct": 1,
+          "orig_node": "node1314",
+          "expected_files": [
+            "cell_train_only_medsiglip-v2_q9_k01.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_transductive_medsiglip-v2_q11_k00",
+          "is_det_5pct": 0,
+          "orig_node": "node1314",
+          "expected_files": [
+            "cell_transductive_medsiglip-v2_q11_k00.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_transductive_medsiglip-v2_q11_k01",
+          "is_det_5pct": 0,
+          "orig_node": "node1314",
+          "expected_files": [
+            "cell_transductive_medsiglip-v2_q11_k01.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_transductive_medsiglip-v2_q8_k02",
+          "is_det_5pct": 0,
+          "orig_node": "node1314",
+          "expected_files": [
+            "cell_transductive_medsiglip-v2_q8_k02.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_transductive_medsiglip-v2_q9_k00",
+          "is_det_5pct": 1,
+          "orig_node": "node1314",
+          "expected_files": [
+            "cell_transductive_medsiglip-v2_q9_k00.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_transductive_medsiglip-v2_q9_k02",
+          "is_det_5pct": 1,
+          "orig_node": "node1314",
+          "expected_files": [
+            "cell_transductive_medsiglip-v2_q9_k02.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_transductive_medsiglip-v2_q2_k00",
+          "is_det_5pct": 1,
+          "orig_node": "node1344",
+          "expected_files": [
+            "cell_transductive_medsiglip-v2_q2_k00.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "full_medsiglip-v2_k13",
+          "is_det_5pct": 0,
+          "orig_node": "node1703",
+          "expected_files": [
+            "full_medsiglip-v2_k13.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "full_medsiglip-v2_k14",
+          "is_det_5pct": 0,
+          "orig_node": "node1703",
+          "expected_files": [
+            "full_medsiglip-v2_k14.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_medsiglip-v2_q11_k03",
+          "is_det_5pct": 0,
+          "orig_node": "node1917",
+          "expected_files": [
+            "cell_train_only_medsiglip-v2_q11_k03.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_medsiglip-v2_q11_k05",
+          "is_det_5pct": 0,
+          "orig_node": "node1917",
+          "expected_files": [
+            "cell_train_only_medsiglip-v2_q11_k05.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_medsiglip-v2_q12_k04",
+          "is_det_5pct": 1,
+          "orig_node": "node1917",
+          "expected_files": [
+            "cell_train_only_medsiglip-v2_q12_k04.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_medsiglip-v2_q5_k05",
+          "is_det_5pct": 0,
+          "orig_node": "node1917",
+          "expected_files": [
+            "cell_train_only_medsiglip-v2_q5_k05.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 1,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 720,
+      "orig_nodes": [
+        "node1917",
+        "node2317",
+        "node2411"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_transductive_medsiglip-v2_q2_k05",
+          "is_det_5pct": 1,
+          "orig_node": "node1917",
+          "expected_files": [
+            "cell_transductive_medsiglip-v2_q2_k05.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_medsiglip-v2_q10_k09",
+          "is_det_5pct": 1,
+          "orig_node": "node2317",
+          "expected_files": [
+            "cell_train_only_medsiglip-v2_q10_k09.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_medsiglip-v2_q12_k10",
+          "is_det_5pct": 0,
+          "orig_node": "node2317",
+          "expected_files": [
+            "cell_train_only_medsiglip-v2_q12_k10.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_medsiglip-v2_q2_k06",
+          "is_det_5pct": 0,
+          "orig_node": "node2317",
+          "expected_files": [
+            "cell_train_only_medsiglip-v2_q2_k06.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_medsiglip-v2_q8_k10",
+          "is_det_5pct": 1,
+          "orig_node": "node2317",
+          "expected_files": [
+            "cell_train_only_medsiglip-v2_q8_k10.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_transductive_medsiglip-v2_q12_k07",
+          "is_det_5pct": 1,
+          "orig_node": "node2317",
+          "expected_files": [
+            "cell_transductive_medsiglip-v2_q12_k07.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_transductive_medsiglip-v2_q2_k07",
+          "is_det_5pct": 0,
+          "orig_node": "node2317",
+          "expected_files": [
+            "cell_transductive_medsiglip-v2_q2_k07.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_transductive_medsiglip-v2_q3_k07",
+          "is_det_5pct": 0,
+          "orig_node": "node2317",
+          "expected_files": [
+            "cell_transductive_medsiglip-v2_q3_k07.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_transductive_medsiglip-v2_q3_k08",
+          "is_det_5pct": 0,
+          "orig_node": "node2317",
+          "expected_files": [
+            "cell_transductive_medsiglip-v2_q3_k08.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_transductive_medsiglip-v2_q5_k10",
+          "is_det_5pct": 1,
+          "orig_node": "node2317",
+          "expected_files": [
+            "cell_transductive_medsiglip-v2_q5_k10.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_transductive_medsiglip-v2_q8_k07",
+          "is_det_5pct": 0,
+          "orig_node": "node2317",
+          "expected_files": [
+            "cell_transductive_medsiglip-v2_q8_k07.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_transductive_medsiglip-v2_q8_k09",
+          "is_det_5pct": 1,
+          "orig_node": "node2317",
+          "expected_files": [
+            "cell_transductive_medsiglip-v2_q8_k09.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_medsiglip-v2_q10_k14",
+          "is_det_5pct": 1,
+          "orig_node": "node2411",
+          "expected_files": [
+            "cell_train_only_medsiglip-v2_q10_k14.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_medsiglip-v2_q11_k15",
+          "is_det_5pct": 0,
+          "orig_node": "node2411",
+          "expected_files": [
+            "cell_train_only_medsiglip-v2_q11_k15.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_medsiglip-v2_q4_k14",
+          "is_det_5pct": 1,
+          "orig_node": "node2411",
+          "expected_files": [
+            "cell_train_only_medsiglip-v2_q4_k14.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_medsiglip-v2_q4_k17",
+          "is_det_5pct": 0,
+          "orig_node": "node2411",
+          "expected_files": [
+            "cell_train_only_medsiglip-v2_q4_k17.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 2,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 720,
+      "orig_nodes": [
+        "node2411",
+        "node2417",
+        "node2437"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_medsiglip-v2_q6_k17",
+          "is_det_5pct": 1,
+          "orig_node": "node2411",
+          "expected_files": [
+            "cell_train_only_medsiglip-v2_q6_k17.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_medsiglip-v2_q8_k16",
+          "is_det_5pct": 1,
+          "orig_node": "node2411",
+          "expected_files": [
+            "cell_train_only_medsiglip-v2_q8_k16.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_medsiglip-v2_q9_k12",
+          "is_det_5pct": 1,
+          "orig_node": "node2411",
+          "expected_files": [
+            "cell_train_only_medsiglip-v2_q9_k12.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_medsiglip-v2_q9_k16",
+          "is_det_5pct": 1,
+          "orig_node": "node2411",
+          "expected_files": [
+            "cell_train_only_medsiglip-v2_q9_k16.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_transductive_medsiglip-v2_q4_k17",
+          "is_det_5pct": 0,
+          "orig_node": "node2411",
+          "expected_files": [
+            "cell_transductive_medsiglip-v2_q4_k17.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_transductive_medsiglip-v2_q6_k14",
+          "is_det_5pct": 0,
+          "orig_node": "node2411",
+          "expected_files": [
+            "cell_transductive_medsiglip-v2_q6_k14.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_rad-dino_q11_k01",
+          "is_det_5pct": 1,
+          "orig_node": "node2417",
+          "expected_files": [
+            "cell_train_only_rad-dino_q11_k01.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_rad-dino_q3_k00",
+          "is_det_5pct": 1,
+          "orig_node": "node2417",
+          "expected_files": [
+            "cell_train_only_rad-dino_q3_k00.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_rad-dino_q5_k00",
+          "is_det_5pct": 0,
+          "orig_node": "node2417",
+          "expected_files": [
+            "cell_train_only_rad-dino_q5_k00.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_transductive_rad-dino_q12_k00",
+          "is_det_5pct": 0,
+          "orig_node": "node2417",
+          "expected_files": [
+            "cell_transductive_rad-dino_q12_k00.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_transductive_rad-dino_q2_k01",
+          "is_det_5pct": 0,
+          "orig_node": "node2417",
+          "expected_files": [
+            "cell_transductive_rad-dino_q2_k01.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_transductive_rad-dino_q8_k01",
+          "is_det_5pct": 1,
+          "orig_node": "node2417",
+          "expected_files": [
+            "cell_transductive_rad-dino_q8_k01.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_transductive_rad-dino_q9_k00",
+          "is_det_5pct": 1,
+          "orig_node": "node2417",
+          "expected_files": [
+            "cell_transductive_rad-dino_q9_k00.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_rad-dino_q11_k08",
+          "is_det_5pct": 1,
+          "orig_node": "node2437",
+          "expected_files": [
+            "cell_train_only_rad-dino_q11_k08.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_rad-dino_q12_k11",
+          "is_det_5pct": 0,
+          "orig_node": "node2437",
+          "expected_files": [
+            "cell_train_only_rad-dino_q12_k11.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 3,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 720,
+      "orig_nodes": [
+        "node2437",
+        "node2522"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_rad-dino_q2_k04",
+          "is_det_5pct": 1,
+          "orig_node": "node2437",
+          "expected_files": [
+            "cell_train_only_rad-dino_q2_k04.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_rad-dino_q2_k08",
+          "is_det_5pct": 0,
+          "orig_node": "node2437",
+          "expected_files": [
+            "cell_train_only_rad-dino_q2_k08.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_rad-dino_q3_k10",
+          "is_det_5pct": 1,
+          "orig_node": "node2437",
+          "expected_files": [
+            "cell_train_only_rad-dino_q3_k10.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_rad-dino_q4_k11",
+          "is_det_5pct": 0,
+          "orig_node": "node2437",
+          "expected_files": [
+            "cell_train_only_rad-dino_q4_k11.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_rad-dino_q5_k05",
+          "is_det_5pct": 1,
+          "orig_node": "node2437",
+          "expected_files": [
+            "cell_train_only_rad-dino_q5_k05.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_rad-dino_q6_k04",
+          "is_det_5pct": 0,
+          "orig_node": "node2437",
+          "expected_files": [
+            "cell_train_only_rad-dino_q6_k04.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_rad-dino_q6_k10",
+          "is_det_5pct": 0,
+          "orig_node": "node2437",
+          "expected_files": [
+            "cell_train_only_rad-dino_q6_k10.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_rad-dino_q8_k04",
+          "is_det_5pct": 1,
+          "orig_node": "node2437",
+          "expected_files": [
+            "cell_train_only_rad-dino_q8_k04.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_rad-dino_q9_k04",
+          "is_det_5pct": 0,
+          "orig_node": "node2437",
+          "expected_files": [
+            "cell_train_only_rad-dino_q9_k04.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_rad-dino_q9_k09",
+          "is_det_5pct": 1,
+          "orig_node": "node2437",
+          "expected_files": [
+            "cell_train_only_rad-dino_q9_k09.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_transductive_rad-dino_q10_k04",
+          "is_det_5pct": 0,
+          "orig_node": "node2437",
+          "expected_files": [
+            "cell_transductive_rad-dino_q10_k04.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_transductive_rad-dino_q10_k07",
+          "is_det_5pct": 0,
+          "orig_node": "node2437",
+          "expected_files": [
+            "cell_transductive_rad-dino_q10_k07.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_transductive_rad-dino_q12_k09",
+          "is_det_5pct": 0,
+          "orig_node": "node2437",
+          "expected_files": [
+            "cell_transductive_rad-dino_q12_k09.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_transductive_rad-dino_q3_k09",
+          "is_det_5pct": 1,
+          "orig_node": "node2437",
+          "expected_files": [
+            "cell_transductive_rad-dino_q3_k09.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_rad-dino_q11_k12",
+          "is_det_5pct": 1,
+          "orig_node": "node2522",
+          "expected_files": [
+            "cell_train_only_rad-dino_q11_k12.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_rad-dino_q4_k14",
+          "is_det_5pct": 1,
+          "orig_node": "node2522",
+          "expected_files": [
+            "cell_train_only_rad-dino_q4_k14.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 4,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 720,
+      "orig_nodes": [
+        "node2522",
+        "node2703",
+        "node3004"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_rad-dino_q5_k13",
+          "is_det_5pct": 1,
+          "orig_node": "node2522",
+          "expected_files": [
+            "cell_train_only_rad-dino_q5_k13.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_rad-dino_q8_k12",
+          "is_det_5pct": 1,
+          "orig_node": "node2522",
+          "expected_files": [
+            "cell_train_only_rad-dino_q8_k12.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_rad-dino_q9_k12",
+          "is_det_5pct": 0,
+          "orig_node": "node2522",
+          "expected_files": [
+            "cell_train_only_rad-dino_q9_k12.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_transductive_rad-dino_q10_k12",
+          "is_det_5pct": 0,
+          "orig_node": "node2522",
+          "expected_files": [
+            "cell_transductive_rad-dino_q10_k12.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_transductive_rad-dino_q11_k12",
+          "is_det_5pct": 1,
+          "orig_node": "node2522",
+          "expected_files": [
+            "cell_transductive_rad-dino_q11_k12.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_transductive_rad-dino_q2_k13",
+          "is_det_5pct": 1,
+          "orig_node": "node2522",
+          "expected_files": [
+            "cell_transductive_rad-dino_q2_k13.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_transductive_rad-dino_q4_k14",
+          "is_det_5pct": 1,
+          "orig_node": "node2522",
+          "expected_files": [
+            "cell_transductive_rad-dino_q4_k14.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_rad-dino_q4_k17",
+          "is_det_5pct": 0,
+          "orig_node": "node2703",
+          "expected_files": [
+            "cell_train_only_rad-dino_q4_k17.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_rad-dino_q6_k17",
+          "is_det_5pct": 0,
+          "orig_node": "node2703",
+          "expected_files": [
+            "cell_train_only_rad-dino_q6_k17.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_rad-dino_q9_k17",
+          "is_det_5pct": 1,
+          "orig_node": "node2703",
+          "expected_files": [
+            "cell_train_only_rad-dino_q9_k17.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_transductive_rad-dino_q11_k17",
+          "is_det_5pct": 0,
+          "orig_node": "node2703",
+          "expected_files": [
+            "cell_transductive_rad-dino_q11_k17.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_transductive_medsiglip-v2_q16_k11",
+          "is_det_5pct": 0,
+          "orig_node": "node3004",
+          "expected_files": [
+            "cell_transductive_medsiglip-v2_q16_k11.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 5,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 630,
+      "orig_nodes": [
+        "node3301"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_medsiglip-v2_q16_k15",
+          "is_det_5pct": 0,
+          "orig_node": "node3301",
+          "expected_files": [
+            "cell_train_only_medsiglip-v2_q16_k15.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_transductive_medsiglip-v2_q16_k14",
+          "is_det_5pct": 1,
+          "orig_node": "node3301",
+          "expected_files": [
+            "cell_transductive_medsiglip-v2_q16_k14.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 6,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 420,
+      "orig_nodes": [
+        "node3302"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_medsiglip-v2_q16_k16",
+          "is_det_5pct": 1,
+          "orig_node": "node3302",
+          "expected_files": [
+            "cell_train_only_medsiglip-v2_q16_k16.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 7,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 420,
+      "orig_nodes": [
+        "node3404"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_medsiglip-v2_q16_k17",
+          "is_det_5pct": 1,
+          "orig_node": "node3404",
+          "expected_files": [
+            "cell_train_only_medsiglip-v2_q16_k17.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 8,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 630,
+      "orig_nodes": [
+        "node3507",
+        "node3512"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_transductive_rad-dino_q16_k04",
+          "is_det_5pct": 1,
+          "orig_node": "node3507",
+          "expected_files": [
+            "cell_transductive_rad-dino_q16_k04.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_train_only_rad-dino_q16_k08",
+          "is_det_5pct": 0,
+          "orig_node": "node3512",
+          "expected_files": [
+            "cell_train_only_rad-dino_q16_k08.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 9,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 630,
+      "orig_nodes": [
+        "node3601",
+        "node3609"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_transductive_rad-dino_q16_k09",
+          "is_det_5pct": 1,
+          "orig_node": "node3601",
+          "expected_files": [
+            "cell_transductive_rad-dino_q16_k09.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_transductive_rad-dino_q16_k13",
+          "is_det_5pct": 0,
+          "orig_node": "node3609",
+          "expected_files": [
+            "cell_transductive_rad-dino_q16_k13.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 10,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 720,
+      "orig_nodes": [
+        "node1614",
+        "node1620",
+        "node3612"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool",
+          "commit": "15bf4350e347b7d81e743a2f350ba72a3977ba67",
+          "unit_id": "cell_transductive_rad-dino_q16_k15",
+          "is_det_5pct": 0,
+          "orig_node": "node3612",
+          "expected_files": [
+            "cell_transductive_rad-dino_q16_k15.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_vit",
+          "commit": "6eb5439f54aca21514526654703e4b3758cd129c",
+          "unit_id": "cell_train_only_vit-patch32-cls_q12_k06",
+          "is_det_5pct": 0,
+          "orig_node": "node1614",
+          "expected_files": [
+            "cell_train_only_vit-patch32-cls_q12_k06.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_vit",
+          "commit": "6eb5439f54aca21514526654703e4b3758cd129c",
+          "unit_id": "cell_train_only_vit-patch32-cls_q5_k08",
+          "is_det_5pct": 1,
+          "orig_node": "node1614",
+          "expected_files": [
+            "cell_train_only_vit-patch32-cls_q5_k08.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_vit",
+          "commit": "6eb5439f54aca21514526654703e4b3758cd129c",
+          "unit_id": "cell_train_only_vit-patch32-cls_q8_k08",
+          "is_det_5pct": 1,
+          "orig_node": "node1614",
+          "expected_files": [
+            "cell_train_only_vit-patch32-cls_q8_k08.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_vit",
+          "commit": "6eb5439f54aca21514526654703e4b3758cd129c",
+          "unit_id": "cell_transductive_vit-patch32-cls_q4_k07",
+          "is_det_5pct": 1,
+          "orig_node": "node1614",
+          "expected_files": [
+            "cell_transductive_vit-patch32-cls_q4_k07.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_vit",
+          "commit": "6eb5439f54aca21514526654703e4b3758cd129c",
+          "unit_id": "cell_transductive_vit-patch32-cls_q6_k08",
+          "is_det_5pct": 1,
+          "orig_node": "node1614",
+          "expected_files": [
+            "cell_transductive_vit-patch32-cls_q6_k08.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_vit",
+          "commit": "6eb5439f54aca21514526654703e4b3758cd129c",
+          "unit_id": "cell_train_only_vit-patch32-cls_q10_k00",
+          "is_det_5pct": 0,
+          "orig_node": "node1620",
+          "expected_files": [
+            "cell_train_only_vit-patch32-cls_q10_k00.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_vit",
+          "commit": "6eb5439f54aca21514526654703e4b3758cd129c",
+          "unit_id": "cell_train_only_vit-patch32-cls_q10_k13",
+          "is_det_5pct": 0,
+          "orig_node": "node1620",
+          "expected_files": [
+            "cell_train_only_vit-patch32-cls_q10_k13.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_vit",
+          "commit": "6eb5439f54aca21514526654703e4b3758cd129c",
+          "unit_id": "cell_train_only_vit-patch32-cls_q12_k01",
+          "is_det_5pct": 1,
+          "orig_node": "node1620",
+          "expected_files": [
+            "cell_train_only_vit-patch32-cls_q12_k01.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_vit",
+          "commit": "6eb5439f54aca21514526654703e4b3758cd129c",
+          "unit_id": "cell_train_only_vit-patch32-cls_q12_k04",
+          "is_det_5pct": 1,
+          "orig_node": "node1620",
+          "expected_files": [
+            "cell_train_only_vit-patch32-cls_q12_k04.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_vit",
+          "commit": "6eb5439f54aca21514526654703e4b3758cd129c",
+          "unit_id": "cell_train_only_vit-patch32-cls_q12_k15",
+          "is_det_5pct": 1,
+          "orig_node": "node1620",
+          "expected_files": [
+            "cell_train_only_vit-patch32-cls_q12_k15.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 11,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 420,
+      "orig_nodes": [
+        "node1620"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_vit",
+          "commit": "6eb5439f54aca21514526654703e4b3758cd129c",
+          "unit_id": "cell_train_only_vit-patch32-cls_q16_k01",
+          "is_det_5pct": 0,
+          "orig_node": "node1620",
+          "expected_files": [
+            "cell_train_only_vit-patch32-cls_q16_k01.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_vit",
+          "commit": "6eb5439f54aca21514526654703e4b3758cd129c",
+          "unit_id": "cell_train_only_vit-patch32-cls_q16_k03",
+          "is_det_5pct": 0,
+          "orig_node": "node1620",
+          "expected_files": [
+            "cell_train_only_vit-patch32-cls_q16_k03.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 12,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 420,
+      "orig_nodes": [
+        "node1620"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_vit",
+          "commit": "6eb5439f54aca21514526654703e4b3758cd129c",
+          "unit_id": "cell_train_only_vit-patch32-cls_q16_k08",
+          "is_det_5pct": 1,
+          "orig_node": "node1620",
+          "expected_files": [
+            "cell_train_only_vit-patch32-cls_q16_k08.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 13,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 720,
+      "orig_nodes": [
+        "node1620"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_vit",
+          "commit": "6eb5439f54aca21514526654703e4b3758cd129c",
+          "unit_id": "cell_train_only_vit-patch32-cls_q16_k09",
+          "is_det_5pct": 1,
+          "orig_node": "node1620",
+          "expected_files": [
+            "cell_train_only_vit-patch32-cls_q16_k09.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_vit",
+          "commit": "6eb5439f54aca21514526654703e4b3758cd129c",
+          "unit_id": "cell_train_only_vit-patch32-cls_q2_k12",
+          "is_det_5pct": 0,
+          "orig_node": "node1620",
+          "expected_files": [
+            "cell_train_only_vit-patch32-cls_q2_k12.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_vit",
+          "commit": "6eb5439f54aca21514526654703e4b3758cd129c",
+          "unit_id": "cell_train_only_vit-patch32-cls_q2_k15",
+          "is_det_5pct": 0,
+          "orig_node": "node1620",
+          "expected_files": [
+            "cell_train_only_vit-patch32-cls_q2_k15.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_vit",
+          "commit": "6eb5439f54aca21514526654703e4b3758cd129c",
+          "unit_id": "cell_train_only_vit-patch32-cls_q2_k17",
+          "is_det_5pct": 1,
+          "orig_node": "node1620",
+          "expected_files": [
+            "cell_train_only_vit-patch32-cls_q2_k17.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_vit",
+          "commit": "6eb5439f54aca21514526654703e4b3758cd129c",
+          "unit_id": "cell_train_only_vit-patch32-cls_q3_k01",
+          "is_det_5pct": 0,
+          "orig_node": "node1620",
+          "expected_files": [
+            "cell_train_only_vit-patch32-cls_q3_k01.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_vit",
+          "commit": "6eb5439f54aca21514526654703e4b3758cd129c",
+          "unit_id": "cell_train_only_vit-patch32-cls_q4_k13",
+          "is_det_5pct": 1,
+          "orig_node": "node1620",
+          "expected_files": [
+            "cell_train_only_vit-patch32-cls_q4_k13.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_vit",
+          "commit": "6eb5439f54aca21514526654703e4b3758cd129c",
+          "unit_id": "cell_train_only_vit-patch32-cls_q5_k05",
+          "is_det_5pct": 0,
+          "orig_node": "node1620",
+          "expected_files": [
+            "cell_train_only_vit-patch32-cls_q5_k05.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_vit",
+          "commit": "6eb5439f54aca21514526654703e4b3758cd129c",
+          "unit_id": "cell_train_only_vit-patch32-cls_q6_k02",
+          "is_det_5pct": 0,
+          "orig_node": "node1620",
+          "expected_files": [
+            "cell_train_only_vit-patch32-cls_q6_k02.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_vit",
+          "commit": "6eb5439f54aca21514526654703e4b3758cd129c",
+          "unit_id": "cell_train_only_vit-patch32-cls_q6_k15",
+          "is_det_5pct": 0,
+          "orig_node": "node1620",
+          "expected_files": [
+            "cell_train_only_vit-patch32-cls_q6_k15.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 14,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 630,
+      "orig_nodes": [
+        "node1620"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_vit",
+          "commit": "6eb5439f54aca21514526654703e4b3758cd129c",
+          "unit_id": "cell_train_only_vit-patch32-cls_q6_k17",
+          "is_det_5pct": 1,
+          "orig_node": "node1620",
+          "expected_files": [
+            "cell_train_only_vit-patch32-cls_q6_k17.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_vit",
+          "commit": "6eb5439f54aca21514526654703e4b3758cd129c",
+          "unit_id": "cell_train_only_vit-patch32-cls_q9_k15",
+          "is_det_5pct": 0,
+          "orig_node": "node1620",
+          "expected_files": [
+            "cell_train_only_vit-patch32-cls_q9_k15.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_vit",
+          "commit": "6eb5439f54aca21514526654703e4b3758cd129c",
+          "unit_id": "cell_train_only_vit-patch32-cls_q9_k16",
+          "is_det_5pct": 0,
+          "orig_node": "node1620",
+          "expected_files": [
+            "cell_train_only_vit-patch32-cls_q9_k16.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_vit",
+          "commit": "6eb5439f54aca21514526654703e4b3758cd129c",
+          "unit_id": "cell_transductive_vit-patch32-cls_q10_k12",
+          "is_det_5pct": 1,
+          "orig_node": "node1620",
+          "expected_files": [
+            "cell_transductive_vit-patch32-cls_q10_k12.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_vit",
+          "commit": "6eb5439f54aca21514526654703e4b3758cd129c",
+          "unit_id": "cell_transductive_vit-patch32-cls_q12_k02",
+          "is_det_5pct": 0,
+          "orig_node": "node1620",
+          "expected_files": [
+            "cell_transductive_vit-patch32-cls_q12_k02.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_vit",
+          "commit": "6eb5439f54aca21514526654703e4b3758cd129c",
+          "unit_id": "cell_transductive_vit-patch32-cls_q16_k01",
+          "is_det_5pct": 1,
+          "orig_node": "node1620",
+          "expected_files": [
+            "cell_transductive_vit-patch32-cls_q16_k01.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 15,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 630,
+      "orig_nodes": [
+        "node1620"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_vit",
+          "commit": "6eb5439f54aca21514526654703e4b3758cd129c",
+          "unit_id": "cell_transductive_vit-patch32-cls_q16_k07",
+          "is_det_5pct": 0,
+          "orig_node": "node1620",
+          "expected_files": [
+            "cell_transductive_vit-patch32-cls_q16_k07.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_vit",
+          "commit": "6eb5439f54aca21514526654703e4b3758cd129c",
+          "unit_id": "cell_transductive_vit-patch32-cls_q16_k10",
+          "is_det_5pct": 1,
+          "orig_node": "node1620",
+          "expected_files": [
+            "cell_transductive_vit-patch32-cls_q16_k10.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 16,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 720,
+      "orig_nodes": [
+        "node1620"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_vit",
+          "commit": "6eb5439f54aca21514526654703e4b3758cd129c",
+          "unit_id": "cell_transductive_vit-patch32-cls_q16_k12",
+          "is_det_5pct": 1,
+          "orig_node": "node1620",
+          "expected_files": [
+            "cell_transductive_vit-patch32-cls_q16_k12.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_vit",
+          "commit": "6eb5439f54aca21514526654703e4b3758cd129c",
+          "unit_id": "cell_transductive_vit-patch32-cls_q2_k02",
+          "is_det_5pct": 1,
+          "orig_node": "node1620",
+          "expected_files": [
+            "cell_transductive_vit-patch32-cls_q2_k02.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_vit",
+          "commit": "6eb5439f54aca21514526654703e4b3758cd129c",
+          "unit_id": "cell_transductive_vit-patch32-cls_q2_k04",
+          "is_det_5pct": 1,
+          "orig_node": "node1620",
+          "expected_files": [
+            "cell_transductive_vit-patch32-cls_q2_k04.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_vit",
+          "commit": "6eb5439f54aca21514526654703e4b3758cd129c",
+          "unit_id": "cell_transductive_vit-patch32-cls_q2_k05",
+          "is_det_5pct": 0,
+          "orig_node": "node1620",
+          "expected_files": [
+            "cell_transductive_vit-patch32-cls_q2_k05.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_vit",
+          "commit": "6eb5439f54aca21514526654703e4b3758cd129c",
+          "unit_id": "cell_transductive_vit-patch32-cls_q2_k12",
+          "is_det_5pct": 0,
+          "orig_node": "node1620",
+          "expected_files": [
+            "cell_transductive_vit-patch32-cls_q2_k12.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_vit",
+          "commit": "6eb5439f54aca21514526654703e4b3758cd129c",
+          "unit_id": "cell_transductive_vit-patch32-cls_q3_k13",
+          "is_det_5pct": 1,
+          "orig_node": "node1620",
+          "expected_files": [
+            "cell_transductive_vit-patch32-cls_q3_k13.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_vit",
+          "commit": "6eb5439f54aca21514526654703e4b3758cd129c",
+          "unit_id": "cell_transductive_vit-patch32-cls_q6_k14",
+          "is_det_5pct": 0,
+          "orig_node": "node1620",
+          "expected_files": [
+            "cell_transductive_vit-patch32-cls_q6_k14.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_vit",
+          "commit": "6eb5439f54aca21514526654703e4b3758cd129c",
+          "unit_id": "cell_transductive_vit-patch32-cls_q8_k14",
+          "is_det_5pct": 0,
+          "orig_node": "node1620",
+          "expected_files": [
+            "cell_transductive_vit-patch32-cls_q8_k14.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 17,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 300,
+      "orig_nodes": [
+        "node1620",
+        "node1621"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_bands_disjoint_pool_vit",
+          "commit": "6eb5439f54aca21514526654703e4b3758cd129c",
+          "unit_id": "cell_transductive_vit-patch32-cls_q9_k01",
+          "is_det_5pct": 1,
+          "orig_node": "node1620",
+          "expected_files": [
+            "cell_transductive_vit-patch32-cls_q9_k01.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_vit",
+          "commit": "6eb5439f54aca21514526654703e4b3758cd129c",
+          "unit_id": "full_vit-patch32-cls_k03",
+          "is_det_5pct": 1,
+          "orig_node": "node1620",
+          "expected_files": [
+            "full_vit-patch32-cls_k03.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_vit",
+          "commit": "6eb5439f54aca21514526654703e4b3758cd129c",
+          "unit_id": "full_vit-patch32-cls_k07",
+          "is_det_5pct": 0,
+          "orig_node": "node1620",
+          "expected_files": [
+            "full_vit-patch32-cls_k07.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_bands_disjoint_pool_vit",
+          "commit": "6eb5439f54aca21514526654703e4b3758cd129c",
+          "unit_id": "cell_transductive_vit-patch32-cls_q12_k17",
+          "is_det_5pct": 0,
+          "orig_node": "node1621",
+          "expected_files": [
+            "cell_transductive_vit-patch32-cls_q12_k17.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 18,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 1060,
+      "orig_nodes": [
+        "node1305"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_interpretability_disjoint_pool",
+          "commit": "e3338950",
+          "unit_id": "C__original_20__medsiglip-v2__q16__i19",
+          "is_det_5pct": 1,
+          "orig_node": "node1305",
+          "expected_files": [
+            "C__original_20__medsiglip-v2__q16__i19.json"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 19,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 1800,
+      "orig_nodes": [
+        "node1323"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_interpretability_disjoint_pool",
+          "commit": "e3338950",
+          "unit_id": "C__groups_18__medsiglip-v2__q12__i05",
+          "is_det_5pct": 1,
+          "orig_node": "node1323",
+          "expected_files": [
+            "C__groups_18__medsiglip-v2__q12__i05.json"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 20,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 548,
+      "orig_nodes": [
+        "node1384"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_interpretability_disjoint_pool",
+          "commit": "e3338950",
+          "unit_id": "C__original_20__medsiglip-v2__q08__i13",
+          "is_det_5pct": 1,
+          "orig_node": "node1384",
+          "expected_files": [
+            "C__original_20__medsiglip-v2__q08__i13.json"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 21,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 1800,
+      "orig_nodes": [
+        "node1390"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_interpretability_disjoint_pool",
+          "commit": "e3338950",
+          "unit_id": "C__groups_18__medsiglip-v2__q12__i02",
+          "is_det_5pct": 1,
+          "orig_node": "node1390",
+          "expected_files": [
+            "C__groups_18__medsiglip-v2__q12__i02.json"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 22,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 725,
+      "orig_nodes": [
+        "node1390"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_interpretability_disjoint_pool",
+          "commit": "e3338950",
+          "unit_id": "C__groups_18__medsiglip-v2__q16__i03",
+          "is_det_5pct": 0,
+          "orig_node": "node1390",
+          "expected_files": [
+            "C__groups_18__medsiglip-v2__q16__i03.json"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 23,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 900,
+      "orig_nodes": [
+        "node1390"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_interpretability_disjoint_pool",
+          "commit": "e3338950",
+          "unit_id": "C__groups_18__rad-dino__q12__i03",
+          "is_det_5pct": 0,
+          "orig_node": "node1390",
+          "expected_files": [
+            "C__groups_18__rad-dino__q12__i03.json"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 24,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 454,
+      "orig_nodes": [
+        "node1620",
+        "node1907"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_interpretability_disjoint_pool",
+          "commit": "e3338950",
+          "unit_id": "C__original_20__rad-dino__q08__i00",
+          "is_det_5pct": 0,
+          "orig_node": "node1620",
+          "expected_files": [
+            "C__original_20__rad-dino__q08__i00.json"
+          ]
+        },
+        {
+          "folder": "2026-11_interpretability_disjoint_pool",
+          "commit": "e3338950",
+          "unit_id": "C__groups_18__medsiglip-v2__q16__i12",
+          "is_det_5pct": 0,
+          "orig_node": "node1907",
+          "expected_files": [
+            "C__groups_18__medsiglip-v2__q16__i12.json"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 25,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 648,
+      "orig_nodes": [
+        "node1907"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_interpretability_disjoint_pool",
+          "commit": "e3338950",
+          "unit_id": "C__groups_18__rad-dino__q16__i12",
+          "is_det_5pct": 1,
+          "orig_node": "node1907",
+          "expected_files": [
+            "C__groups_18__rad-dino__q16__i12.json"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 26,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 167,
+      "orig_nodes": [
+        "node2026"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_interpretability_disjoint_pool",
+          "commit": "e3338950",
+          "unit_id": "C__groups_18__medsiglip-v2__q08__i04",
+          "is_det_5pct": 0,
+          "orig_node": "node2026",
+          "expected_files": [
+            "C__groups_18__medsiglip-v2__q08__i04.json"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 27,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 998,
+      "orig_nodes": [
+        "node2026"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_interpretability_disjoint_pool",
+          "commit": "e3338950",
+          "unit_id": "C__groups_18__medsiglip-v2__q12__i04",
+          "is_det_5pct": 1,
+          "orig_node": "node2026",
+          "expected_files": [
+            "C__groups_18__medsiglip-v2__q12__i04.json"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 28,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 739,
+      "orig_nodes": [
+        "node2100"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_interpretability_disjoint_pool",
+          "commit": "e3338950",
+          "unit_id": "C__groups_18__medsiglip-v2__q08__i09",
+          "is_det_5pct": 1,
+          "orig_node": "node2100",
+          "expected_files": [
+            "C__groups_18__medsiglip-v2__q08__i09.json"
+          ]
+        },
+        {
+          "folder": "2026-11_interpretability_disjoint_pool",
+          "commit": "e3338950",
+          "unit_id": "C__groups_18__rad-dino__q08__i08",
+          "is_det_5pct": 0,
+          "orig_node": "node2100",
+          "expected_files": [
+            "C__groups_18__rad-dino__q08__i08.json"
+          ]
+        },
+        {
+          "folder": "2026-11_interpretability_disjoint_pool",
+          "commit": "e3338950",
+          "unit_id": "C__groups_18__rad-dino__q08__i09",
+          "is_det_5pct": 0,
+          "orig_node": "node2100",
+          "expected_files": [
+            "C__groups_18__rad-dino__q08__i09.json"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 29,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 1800,
+      "orig_nodes": [
+        "node2418"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_interpretability_disjoint_pool",
+          "commit": "e3338950",
+          "unit_id": "C__original_20__rad-dino__q12__i04",
+          "is_det_5pct": 1,
+          "orig_node": "node2418",
+          "expected_files": [
+            "C__original_20__rad-dino__q12__i04.json"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 30,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 282,
+      "orig_nodes": [
+        "node2523"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_interpretability_disjoint_pool",
+          "commit": "e3338950",
+          "unit_id": "C__groups_18__medsiglip-v2__q16__i15",
+          "is_det_5pct": 0,
+          "orig_node": "node2523",
+          "expected_files": [
+            "C__groups_18__medsiglip-v2__q16__i15.json"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 31,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 609,
+      "orig_nodes": [
+        "node2803"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_interpretability_disjoint_pool",
+          "commit": "e3338950",
+          "unit_id": "C__groups_18__rad-dino__q12__i16",
+          "is_det_5pct": 0,
+          "orig_node": "node2803",
+          "expected_files": [
+            "C__groups_18__rad-dino__q12__i16.json"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 32,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 673,
+      "orig_nodes": [
+        "node2803",
+        "node3201"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_interpretability_disjoint_pool",
+          "commit": "e3338950",
+          "unit_id": "C__original_20__rad-dino__q08__i06",
+          "is_det_5pct": 1,
+          "orig_node": "node2803",
+          "expected_files": [
+            "C__original_20__rad-dino__q08__i06.json"
+          ]
+        },
+        {
+          "folder": "2026-11_interpretability_disjoint_pool",
+          "commit": "e3338950",
+          "unit_id": "C__original_20__medsiglip-v2__q16__i00",
+          "is_det_5pct": 0,
+          "orig_node": "node3201",
+          "expected_files": [
+            "C__original_20__medsiglip-v2__q16__i00.json"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 33,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 1334,
+      "orig_nodes": [
+        "node3201"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_interpretability_disjoint_pool",
+          "commit": "e3338950",
+          "unit_id": "C__original_20__rad-dino__q12__i00",
+          "is_det_5pct": 1,
+          "orig_node": "node3201",
+          "expected_files": [
+            "C__original_20__rad-dino__q12__i00.json"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 34,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 739,
+      "orig_nodes": [
+        "node3201",
+        "node3205",
+        "node3809"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_interpretability_disjoint_pool",
+          "commit": "e3338950",
+          "unit_id": "C__original_20__rad-dino__q16__i00",
+          "is_det_5pct": 0,
+          "orig_node": "node3201",
+          "expected_files": [
+            "C__original_20__rad-dino__q16__i00.json"
+          ]
+        },
+        {
+          "folder": "2026-11_interpretability_disjoint_pool",
+          "commit": "e3338950",
+          "unit_id": "C__groups_18__rad-dino__q08__i17",
+          "is_det_5pct": 1,
+          "orig_node": "node3205",
+          "expected_files": [
+            "C__groups_18__rad-dino__q08__i17.json"
+          ]
+        },
+        {
+          "folder": "2026-11_interpretability_disjoint_pool",
+          "commit": "e3338950",
+          "unit_id": "C__original_20__rad-dino__q08__i10",
+          "is_det_5pct": 1,
+          "orig_node": "node3809",
+          "expected_files": [
+            "C__original_20__rad-dino__q08__i10.json"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 35,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 479,
+      "orig_nodes": [
+        "node1377",
+        "node1380",
+        "node4411"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_interpretability_disjoint_pool",
+          "commit": "e3338950",
+          "unit_id": "C__original_20__medsiglip-v2__q08__i11",
+          "is_det_5pct": 0,
+          "orig_node": "node4411",
+          "expected_files": [
+            "C__original_20__medsiglip-v2__q08__i11.json"
+          ]
+        },
+        {
+          "folder": "2026-11_larger_n_disjoint_cpu",
+          "commit": "76d983d794fcf1e558355f7a2f1ea1989cb9a6e9",
+          "unit_id": "s5_disjoint_train__rad-dino__q08__N02000__d01",
+          "is_det_5pct": 1,
+          "orig_node": "node1377",
+          "expected_files": [
+            "s5_disjoint_train__rad-dino__q08__N02000__d01.json"
+          ]
+        },
+        {
+          "folder": "2026-11_larger_n_disjoint_cpu",
+          "commit": "76d983d794fcf1e558355f7a2f1ea1989cb9a6e9",
+          "unit_id": "s5_disjoint_train__medsiglip-v2__q08__N02000__d16",
+          "is_det_5pct": 1,
+          "orig_node": "node1380",
+          "expected_files": [
+            "s5_disjoint_train__medsiglip-v2__q08__N02000__d16.json"
+          ]
+        },
+        {
+          "folder": "2026-11_larger_n_disjoint_cpu",
+          "commit": "76d983d794fcf1e558355f7a2f1ea1989cb9a6e9",
+          "unit_id": "s5_disjoint_train__medsiglip-v2__q12__N04000__d00",
+          "is_det_5pct": 0,
+          "orig_node": "node1380",
+          "expected_files": [
+            "s5_disjoint_train__medsiglip-v2__q12__N04000__d00.json"
+          ]
+        },
+        {
+          "folder": "2026-11_larger_n_disjoint_cpu",
+          "commit": "76d983d794fcf1e558355f7a2f1ea1989cb9a6e9",
+          "unit_id": "s5_disjoint_train__medsiglip-v2__q16__N04000__d03",
+          "is_det_5pct": 0,
+          "orig_node": "node1380",
+          "expected_files": [
+            "s5_disjoint_train__medsiglip-v2__q16__N04000__d03.json"
+          ]
+        },
+        {
+          "folder": "2026-11_larger_n_disjoint_cpu",
+          "commit": "76d983d794fcf1e558355f7a2f1ea1989cb9a6e9",
+          "unit_id": "s5_disjoint_train__rad-dino__q16__N02000__d00",
+          "is_det_5pct": 1,
+          "orig_node": "node1380",
+          "expected_files": [
+            "s5_disjoint_train__rad-dino__q16__N02000__d00.json"
+          ]
+        },
+        {
+          "folder": "2026-11_larger_n_disjoint_cpu",
+          "commit": "76d983d794fcf1e558355f7a2f1ea1989cb9a6e9",
+          "unit_id": "s5_disjoint_train__rad-dino__q16__N02000__d01",
+          "is_det_5pct": 0,
+          "orig_node": "node1380",
+          "expected_files": [
+            "s5_disjoint_train__rad-dino__q16__N02000__d01.json"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 36,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 676,
+      "orig_nodes": [
+        "node1390",
+        "node1412",
+        "node1609",
+        "node1614",
+        "node1620"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_larger_n_disjoint_cpu",
+          "commit": "76d983d794fcf1e558355f7a2f1ea1989cb9a6e9",
+          "unit_id": "cpu_uncertainty_16k__medsiglip-v2__q08__N16000__d00",
+          "is_det_5pct": 1,
+          "orig_node": "node1390",
+          "expected_files": [
+            "cpu_uncertainty_16k__medsiglip-v2__q08__N16000__d00.json"
+          ]
+        },
+        {
+          "folder": "2026-11_larger_n_disjoint_cpu",
+          "commit": "76d983d794fcf1e558355f7a2f1ea1989cb9a6e9",
+          "unit_id": "s5_disjoint_train__medsiglip-v2__q08__N16000__d01",
+          "is_det_5pct": 0,
+          "orig_node": "node1412",
+          "expected_files": [
+            "s5_disjoint_train__medsiglip-v2__q08__N16000__d01.json"
+          ]
+        },
+        {
+          "folder": "2026-11_larger_n_disjoint_cpu",
+          "commit": "76d983d794fcf1e558355f7a2f1ea1989cb9a6e9",
+          "unit_id": "disjoint_blocks_16k__medsiglip-v2__q08__N16000__d01",
+          "is_det_5pct": 1,
+          "orig_node": "node1609",
+          "expected_files": [
+            "disjoint_blocks_16k__medsiglip-v2__q08__N16000__d01.json"
+          ]
+        },
+        {
+          "folder": "2026-11_larger_n_disjoint_cpu",
+          "commit": "76d983d794fcf1e558355f7a2f1ea1989cb9a6e9",
+          "unit_id": "s5_disjoint_train__medsiglip-v2__q16__N04000__d00",
+          "is_det_5pct": 0,
+          "orig_node": "node1614",
+          "expected_files": [
+            "s5_disjoint_train__medsiglip-v2__q16__N04000__d00.json"
+          ]
+        },
+        {
+          "folder": "2026-11_larger_n_disjoint_cpu",
+          "commit": "76d983d794fcf1e558355f7a2f1ea1989cb9a6e9",
+          "unit_id": "cpu_uncertainty_16k__medsiglip-v2__q16__N16000__d02",
+          "is_det_5pct": 0,
+          "orig_node": "node1620",
+          "expected_files": [
+            "cpu_uncertainty_16k__medsiglip-v2__q16__N16000__d02.json"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 37,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 705,
+      "orig_nodes": [
+        "node1620",
+        "node1907"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_larger_n_disjoint_cpu",
+          "commit": "76d983d794fcf1e558355f7a2f1ea1989cb9a6e9",
+          "unit_id": "disjoint_blocks_16k__rad-dino__q08__N16000__d00",
+          "is_det_5pct": 1,
+          "orig_node": "node1620",
+          "expected_files": [
+            "disjoint_blocks_16k__rad-dino__q08__N16000__d00.json"
+          ]
+        },
+        {
+          "folder": "2026-11_larger_n_disjoint_cpu",
+          "commit": "76d983d794fcf1e558355f7a2f1ea1989cb9a6e9",
+          "unit_id": "s5_disjoint_train__medsiglip-v2__q12__N16000__d01",
+          "is_det_5pct": 0,
+          "orig_node": "node1620",
+          "expected_files": [
+            "s5_disjoint_train__medsiglip-v2__q12__N16000__d01.json"
+          ]
+        },
+        {
+          "folder": "2026-11_larger_n_disjoint_cpu",
+          "commit": "76d983d794fcf1e558355f7a2f1ea1989cb9a6e9",
+          "unit_id": "s5_disjoint_train__medsiglip-v2__q16__N04000__d02",
+          "is_det_5pct": 1,
+          "orig_node": "node1620",
+          "expected_files": [
+            "s5_disjoint_train__medsiglip-v2__q16__N04000__d02.json"
+          ]
+        },
+        {
+          "folder": "2026-11_larger_n_disjoint_cpu",
+          "commit": "76d983d794fcf1e558355f7a2f1ea1989cb9a6e9",
+          "unit_id": "s5_disjoint_train__rad-dino__q12__N04000__d08",
+          "is_det_5pct": 1,
+          "orig_node": "node1620",
+          "expected_files": [
+            "s5_disjoint_train__rad-dino__q12__N04000__d08.json"
+          ]
+        },
+        {
+          "folder": "2026-11_larger_n_disjoint_cpu",
+          "commit": "76d983d794fcf1e558355f7a2f1ea1989cb9a6e9",
+          "unit_id": "cpu_uncertainty_16k__rad-dino__q16__N16000__d03",
+          "is_det_5pct": 1,
+          "orig_node": "node1907",
+          "expected_files": [
+            "cpu_uncertainty_16k__rad-dino__q16__N16000__d03.json"
+          ]
+        },
+        {
+          "folder": "2026-11_larger_n_disjoint_cpu",
+          "commit": "76d983d794fcf1e558355f7a2f1ea1989cb9a6e9",
+          "unit_id": "s5_disjoint_train__medsiglip-v2__q12__N02000__d01",
+          "is_det_5pct": 0,
+          "orig_node": "node1907",
+          "expected_files": [
+            "s5_disjoint_train__medsiglip-v2__q12__N02000__d01.json"
+          ]
+        },
+        {
+          "folder": "2026-11_larger_n_disjoint_cpu",
+          "commit": "76d983d794fcf1e558355f7a2f1ea1989cb9a6e9",
+          "unit_id": "s5_disjoint_train__rad-dino__q12__N02000__d12",
+          "is_det_5pct": 0,
+          "orig_node": "node1907",
+          "expected_files": [
+            "s5_disjoint_train__rad-dino__q12__N02000__d12.json"
+          ]
+        },
+        {
+          "folder": "2026-11_larger_n_disjoint_cpu",
+          "commit": "76d983d794fcf1e558355f7a2f1ea1989cb9a6e9",
+          "unit_id": "s5_disjoint_train__rad-dino__q16__N02000__d13",
+          "is_det_5pct": 1,
+          "orig_node": "node1907",
+          "expected_files": [
+            "s5_disjoint_train__rad-dino__q16__N02000__d13.json"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 38,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 443,
+      "orig_nodes": [
+        "node1907",
+        "node2414",
+        "node2516",
+        "node2702",
+        "node3612",
+        "node3614"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_larger_n_disjoint_cpu",
+          "commit": "76d983d794fcf1e558355f7a2f1ea1989cb9a6e9",
+          "unit_id": "s5_disjoint_train__rad-dino__q16__N16000__d01",
+          "is_det_5pct": 0,
+          "orig_node": "node1907",
+          "expected_files": [
+            "s5_disjoint_train__rad-dino__q16__N16000__d01.json"
+          ]
+        },
+        {
+          "folder": "2026-11_larger_n_disjoint_cpu",
+          "commit": "76d983d794fcf1e558355f7a2f1ea1989cb9a6e9",
+          "unit_id": "s5_disjoint_train__rad-dino__q12__N02000__d14",
+          "is_det_5pct": 1,
+          "orig_node": "node2414",
+          "expected_files": [
+            "s5_disjoint_train__rad-dino__q12__N02000__d14.json"
+          ]
+        },
+        {
+          "folder": "2026-11_larger_n_disjoint_cpu",
+          "commit": "76d983d794fcf1e558355f7a2f1ea1989cb9a6e9",
+          "unit_id": "s5_disjoint_train__rad-dino__q16__N04000__d06",
+          "is_det_5pct": 0,
+          "orig_node": "node2516",
+          "expected_files": [
+            "s5_disjoint_train__rad-dino__q16__N04000__d06.json"
+          ]
+        },
+        {
+          "folder": "2026-11_larger_n_disjoint_cpu",
+          "commit": "76d983d794fcf1e558355f7a2f1ea1989cb9a6e9",
+          "unit_id": "s5_disjoint_train__rad-dino__q08__N02000__d12",
+          "is_det_5pct": 0,
+          "orig_node": "node2702",
+          "expected_files": [
+            "s5_disjoint_train__rad-dino__q08__N02000__d12.json"
+          ]
+        },
+        {
+          "folder": "2026-11_larger_n_disjoint_cpu",
+          "commit": "76d983d794fcf1e558355f7a2f1ea1989cb9a6e9",
+          "unit_id": "s5_disjoint_train__rad-dino__q12__N02000__d17",
+          "is_det_5pct": 0,
+          "orig_node": "node3612",
+          "expected_files": [
+            "s5_disjoint_train__rad-dino__q12__N02000__d17.json"
+          ]
+        },
+        {
+          "folder": "2026-11_larger_n_disjoint_cpu",
+          "commit": "76d983d794fcf1e558355f7a2f1ea1989cb9a6e9",
+          "unit_id": "cpu_uncertainty_16k__medsiglip-v2__q08__N16000__d04",
+          "is_det_5pct": 1,
+          "orig_node": "node3614",
+          "expected_files": [
+            "cpu_uncertainty_16k__medsiglip-v2__q08__N16000__d04.json"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 39,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 402,
+      "orig_nodes": [
+        "node5500-c1"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_larger_n_disjoint_cpu",
+          "commit": "76d983d794fcf1e558355f7a2f1ea1989cb9a6e9",
+          "unit_id": "cpu_uncertainty_16k__medsiglip-v2__q16__N16000__d00",
+          "is_det_5pct": 1,
+          "orig_node": "node5500-c1",
+          "expected_files": [
+            "cpu_uncertainty_16k__medsiglip-v2__q16__N16000__d00.json"
+          ]
+        },
+        {
+          "folder": "2026-11_larger_n_disjoint_cpu",
+          "commit": "76d983d794fcf1e558355f7a2f1ea1989cb9a6e9",
+          "unit_id": "s5_disjoint_train__medsiglip-v2__q12__N04000__d05",
+          "is_det_5pct": 1,
+          "orig_node": "node5500-c1",
+          "expected_files": [
+            "s5_disjoint_train__medsiglip-v2__q12__N04000__d05.json"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 40,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 400,
+      "orig_nodes": [
+        "node1340"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_pool_coverage",
+          "commit": "4781308a542c422b65c8847fc21e03c13cb850d5",
+          "unit_id": "part_full",
+          "is_det_5pct": 1,
+          "orig_node": "node1340",
+          "expected_files": [
+            "part_full.json"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 41,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 600,
+      "orig_nodes": [
+        "node1397"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_repro_20_original",
+          "commit": "6a2c3b60",
+          "unit_id": "part_025",
+          "is_det_5pct": 0,
+          "orig_node": "node1397",
+          "expected_files": [
+            "part_025.json"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 42,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 1200,
+      "orig_nodes": [
+        "node1403"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_repro_20_original",
+          "commit": "6a2c3b60",
+          "unit_id": "part_051",
+          "is_det_5pct": 1,
+          "orig_node": "node1403",
+          "expected_files": [
+            "part_051.json"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 43,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 660,
+      "orig_nodes": [
+        "node1620",
+        "node1702"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_repro_20_original",
+          "commit": "6a2c3b60",
+          "unit_id": "part_072",
+          "is_det_5pct": 1,
+          "orig_node": "node1620",
+          "expected_files": [
+            "part_072.json"
+          ]
+        },
+        {
+          "folder": "2026-11_repro_20_original",
+          "commit": "6a2c3b60",
+          "unit_id": "part_027",
+          "is_det_5pct": 0,
+          "orig_node": "node1702",
+          "expected_files": [
+            "part_027.json"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 44,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 1200,
+      "orig_nodes": [
+        "node1702"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_repro_20_original",
+          "commit": "6a2c3b60",
+          "unit_id": "part_066",
+          "is_det_5pct": 1,
+          "orig_node": "node1702",
+          "expected_files": [
+            "part_066.json"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 45,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 600,
+      "orig_nodes": [
+        "node2423"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_repro_20_original",
+          "commit": "6a2c3b60",
+          "unit_id": "part_058",
+          "is_det_5pct": 0,
+          "orig_node": "node2423",
+          "expected_files": [
+            "part_058.json"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 46,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 600,
+      "orig_nodes": [
+        "node2906"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_repro_20_original",
+          "commit": "6a2c3b60",
+          "unit_id": "part_007",
+          "is_det_5pct": 0,
+          "orig_node": "node2906",
+          "expected_files": [
+            "part_007.json"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 47,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 1200,
+      "orig_nodes": [
+        "node3808"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_repro_20_original",
+          "commit": "6a2c3b60",
+          "unit_id": "part_013",
+          "is_det_5pct": 1,
+          "orig_node": "node3808",
+          "expected_files": [
+            "part_013.json"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 48,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 720,
+      "orig_nodes": [
+        "node1317",
+        "node1325",
+        "node1340",
+        "node1385"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__rad-dino__q32__k13",
+          "is_det_5pct": 0,
+          "orig_node": "node1317",
+          "expected_files": [
+            "unit_transductive__rad-dino__q32__k13.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__rad-dino__q256__k00",
+          "is_det_5pct": 1,
+          "orig_node": "node1325",
+          "expected_files": [
+            "unit_train_only__rad-dino__q256__k00.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__rad-dino__q256__k07",
+          "is_det_5pct": 1,
+          "orig_node": "node1325",
+          "expected_files": [
+            "unit_train_only__rad-dino__q256__k07.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__rad-dino__q28__k00",
+          "is_det_5pct": 1,
+          "orig_node": "node1340",
+          "expected_files": [
+            "unit_transductive__rad-dino__q28__k00.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__rad-dino__q28__k03",
+          "is_det_5pct": 1,
+          "orig_node": "node1340",
+          "expected_files": [
+            "unit_transductive__rad-dino__q28__k03.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__vit-patch32-cls__q24__k00",
+          "is_det_5pct": 0,
+          "orig_node": "node1385",
+          "expected_files": [
+            "unit_train_only__vit-patch32-cls__q24__k00.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__vit-patch32-cls__q24__k08",
+          "is_det_5pct": 1,
+          "orig_node": "node1385",
+          "expected_files": [
+            "unit_train_only__vit-patch32-cls__q24__k08.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 49,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 680,
+      "orig_nodes": [
+        "node1385",
+        "node1395",
+        "node1401",
+        "node1409"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__vit-patch32-cls__q24__k11",
+          "is_det_5pct": 0,
+          "orig_node": "node1385",
+          "expected_files": [
+            "unit_train_only__vit-patch32-cls__q24__k11.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__vit-patch32-cls__q24__k17",
+          "is_det_5pct": 0,
+          "orig_node": "node1385",
+          "expected_files": [
+            "unit_train_only__vit-patch32-cls__q24__k17.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__vit-patch32-cls__qfull__k00",
+          "is_det_5pct": 1,
+          "orig_node": "node1395",
+          "expected_files": [
+            "unit_transductive__vit-patch32-cls__qfull__k00.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__vit-patch32-cls__q20__k03",
+          "is_det_5pct": 0,
+          "orig_node": "node1401",
+          "expected_files": [
+            "unit_train_only__vit-patch32-cls__q20__k03.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__vit-patch32-cls__q20__k13",
+          "is_det_5pct": 1,
+          "orig_node": "node1401",
+          "expected_files": [
+            "unit_train_only__vit-patch32-cls__q20__k13.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__vit-patch32-cls__q64__k07",
+          "is_det_5pct": 0,
+          "orig_node": "node1401",
+          "expected_files": [
+            "unit_train_only__vit-patch32-cls__q64__k07.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__vit-patch32-cls__q64__k15",
+          "is_det_5pct": 0,
+          "orig_node": "node1401",
+          "expected_files": [
+            "unit_train_only__vit-patch32-cls__q64__k15.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__vit-patch32-cls__q28__k17",
+          "is_det_5pct": 0,
+          "orig_node": "node1409",
+          "expected_files": [
+            "unit_train_only__vit-patch32-cls__q28__k17.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 50,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 680,
+      "orig_nodes": [
+        "node1409",
+        "node1620"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__vit-patch32-cls__q128__k07",
+          "is_det_5pct": 1,
+          "orig_node": "node1409",
+          "expected_files": [
+            "unit_transductive__vit-patch32-cls__q128__k07.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__vit-patch32-cls__q128__k08",
+          "is_det_5pct": 0,
+          "orig_node": "node1409",
+          "expected_files": [
+            "unit_transductive__vit-patch32-cls__q128__k08.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__vit-patch32-cls__q128__k17",
+          "is_det_5pct": 0,
+          "orig_node": "node1409",
+          "expected_files": [
+            "unit_transductive__vit-patch32-cls__q128__k17.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__vit-patch32-cls__qfull__k06",
+          "is_det_5pct": 1,
+          "orig_node": "node1620",
+          "expected_files": [
+            "unit_train_only__vit-patch32-cls__qfull__k06.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 51,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 675,
+      "orig_nodes": [
+        "node1626",
+        "node1627",
+        "node1629"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__medsiglip-448__q32__k06",
+          "is_det_5pct": 1,
+          "orig_node": "node1626",
+          "expected_files": [
+            "unit_train_only__medsiglip-448__q32__k06.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__vit-patch32-cls__q96__k05",
+          "is_det_5pct": 1,
+          "orig_node": "node1626",
+          "expected_files": [
+            "unit_train_only__vit-patch32-cls__q96__k05.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__vit-patch32-cls__q96__k07",
+          "is_det_5pct": 1,
+          "orig_node": "node1626",
+          "expected_files": [
+            "unit_train_only__vit-patch32-cls__q96__k07.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__medsiglip-448__q48__k02",
+          "is_det_5pct": 1,
+          "orig_node": "node1627",
+          "expected_files": [
+            "unit_train_only__medsiglip-448__q48__k02.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__medsiglip-448__q48__k04",
+          "is_det_5pct": 0,
+          "orig_node": "node1627",
+          "expected_files": [
+            "unit_train_only__medsiglip-448__q48__k04.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__medsiglip-448__q64__k03",
+          "is_det_5pct": 0,
+          "orig_node": "node1627",
+          "expected_files": [
+            "unit_train_only__medsiglip-448__q64__k03.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__medsiglip-448__q64__k06",
+          "is_det_5pct": 1,
+          "orig_node": "node1627",
+          "expected_files": [
+            "unit_train_only__medsiglip-448__q64__k06.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__medsiglip-448__q64__k12",
+          "is_det_5pct": 0,
+          "orig_node": "node1627",
+          "expected_files": [
+            "unit_train_only__medsiglip-448__q64__k12.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__medsiglip-448__q96__k13",
+          "is_det_5pct": 1,
+          "orig_node": "node1629",
+          "expected_files": [
+            "unit_train_only__medsiglip-448__q96__k13.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 52,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 610,
+      "orig_nodes": [
+        "node1630",
+        "node1631",
+        "node1633"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__medsiglip-448__q128__k05",
+          "is_det_5pct": 0,
+          "orig_node": "node1630",
+          "expected_files": [
+            "unit_train_only__medsiglip-448__q128__k05.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__medsiglip-448__q128__k10",
+          "is_det_5pct": 1,
+          "orig_node": "node1630",
+          "expected_files": [
+            "unit_train_only__medsiglip-448__q128__k10.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__rad-dino__q96__k12",
+          "is_det_5pct": 1,
+          "orig_node": "node1631",
+          "expected_files": [
+            "unit_train_only__rad-dino__q96__k12.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__rad-dino__q96__k15",
+          "is_det_5pct": 0,
+          "orig_node": "node1631",
+          "expected_files": [
+            "unit_train_only__rad-dino__q96__k15.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__rad-dino__qfull__k05",
+          "is_det_5pct": 0,
+          "orig_node": "node1633",
+          "expected_files": [
+            "unit_train_only__rad-dino__qfull__k05.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__rad-dino__q32__k00",
+          "is_det_5pct": 0,
+          "orig_node": "node1633",
+          "expected_files": [
+            "unit_transductive__rad-dino__q32__k00.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 53,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 750,
+      "orig_nodes": [
+        "node1914",
+        "node2024"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__rad-dino__qfull__k09",
+          "is_det_5pct": 1,
+          "orig_node": "node1914",
+          "expected_files": [
+            "unit_train_only__rad-dino__qfull__k09.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__rad-dino__qfull__k13",
+          "is_det_5pct": 0,
+          "orig_node": "node1914",
+          "expected_files": [
+            "unit_train_only__rad-dino__qfull__k13.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__vit-patch32-cls__q32__k00",
+          "is_det_5pct": 1,
+          "orig_node": "node1914",
+          "expected_files": [
+            "unit_train_only__vit-patch32-cls__q32__k00.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__vit-patch32-cls__q32__k04",
+          "is_det_5pct": 1,
+          "orig_node": "node1914",
+          "expected_files": [
+            "unit_train_only__vit-patch32-cls__q32__k04.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__vit-patch32-cls__q32__k16",
+          "is_det_5pct": 0,
+          "orig_node": "node1914",
+          "expected_files": [
+            "unit_train_only__vit-patch32-cls__q32__k16.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__medsiglip-448__q20__k10",
+          "is_det_5pct": 0,
+          "orig_node": "node2024",
+          "expected_files": [
+            "unit_train_only__medsiglip-448__q20__k10.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 54,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 720,
+      "orig_nodes": [
+        "node2024",
+        "node2026",
+        "node2027",
+        "node2303",
+        "node2307"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__medsiglip-448__q20__k13",
+          "is_det_5pct": 0,
+          "orig_node": "node2024",
+          "expected_files": [
+            "unit_train_only__medsiglip-448__q20__k13.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__medsiglip-448__q24__k06",
+          "is_det_5pct": 1,
+          "orig_node": "node2024",
+          "expected_files": [
+            "unit_train_only__medsiglip-448__q24__k06.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__medsiglip-448__q256__k08",
+          "is_det_5pct": 0,
+          "orig_node": "node2026",
+          "expected_files": [
+            "unit_train_only__medsiglip-448__q256__k08.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__medsiglip-448__q20__k03",
+          "is_det_5pct": 0,
+          "orig_node": "node2027",
+          "expected_files": [
+            "unit_transductive__medsiglip-448__q20__k03.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__rad-dino__q48__k00",
+          "is_det_5pct": 1,
+          "orig_node": "node2027",
+          "expected_files": [
+            "unit_transductive__rad-dino__q48__k00.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__medsiglip-448__q28__k10",
+          "is_det_5pct": 0,
+          "orig_node": "node2303",
+          "expected_files": [
+            "unit_train_only__medsiglip-448__q28__k10.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__medsiglip-448__q28__k17",
+          "is_det_5pct": 0,
+          "orig_node": "node2303",
+          "expected_files": [
+            "unit_train_only__medsiglip-448__q28__k17.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__medsiglip-448__q24__k01",
+          "is_det_5pct": 0,
+          "orig_node": "node2307",
+          "expected_files": [
+            "unit_transductive__medsiglip-448__q24__k01.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__medsiglip-448__q24__k07",
+          "is_det_5pct": 0,
+          "orig_node": "node2307",
+          "expected_files": [
+            "unit_transductive__medsiglip-448__q24__k07.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__medsiglip-448__q24__k09",
+          "is_det_5pct": 0,
+          "orig_node": "node2307",
+          "expected_files": [
+            "unit_transductive__medsiglip-448__q24__k09.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__medsiglip-448__q24__k11",
+          "is_det_5pct": 1,
+          "orig_node": "node2307",
+          "expected_files": [
+            "unit_transductive__medsiglip-448__q24__k11.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__medsiglip-448__q24__k12",
+          "is_det_5pct": 0,
+          "orig_node": "node2307",
+          "expected_files": [
+            "unit_transductive__medsiglip-448__q24__k12.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 55,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 675,
+      "orig_nodes": [
+        "node2307",
+        "node2315",
+        "node2423"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__medsiglip-448__q24__k15",
+          "is_det_5pct": 1,
+          "orig_node": "node2307",
+          "expected_files": [
+            "unit_transductive__medsiglip-448__q24__k15.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__rad-dino__q64__k00",
+          "is_det_5pct": 1,
+          "orig_node": "node2307",
+          "expected_files": [
+            "unit_transductive__rad-dino__q64__k00.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__rad-dino__q64__k08",
+          "is_det_5pct": 1,
+          "orig_node": "node2307",
+          "expected_files": [
+            "unit_transductive__rad-dino__q64__k08.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__rad-dino__q128__k00",
+          "is_det_5pct": 0,
+          "orig_node": "node2315",
+          "expected_files": [
+            "unit_transductive__rad-dino__q128__k00.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__rad-dino__q128__k05",
+          "is_det_5pct": 0,
+          "orig_node": "node2315",
+          "expected_files": [
+            "unit_transductive__rad-dino__q128__k05.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__rad-dino__q96__k01",
+          "is_det_5pct": 0,
+          "orig_node": "node2315",
+          "expected_files": [
+            "unit_transductive__rad-dino__q96__k01.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__rad-dino__q96__k08",
+          "is_det_5pct": 1,
+          "orig_node": "node2315",
+          "expected_files": [
+            "unit_transductive__rad-dino__q96__k08.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__medsiglip-448__q28__k02",
+          "is_det_5pct": 1,
+          "orig_node": "node2423",
+          "expected_files": [
+            "unit_transductive__medsiglip-448__q28__k02.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 56,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 675,
+      "orig_nodes": [
+        "node2423",
+        "node2500"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__rad-dino__q256__k00",
+          "is_det_5pct": 1,
+          "orig_node": "node2423",
+          "expected_files": [
+            "unit_transductive__rad-dino__q256__k00.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__rad-dino__q256__k14",
+          "is_det_5pct": 0,
+          "orig_node": "node2423",
+          "expected_files": [
+            "unit_transductive__rad-dino__q256__k14.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__rad-dino__q256__k16",
+          "is_det_5pct": 0,
+          "orig_node": "node2423",
+          "expected_files": [
+            "unit_transductive__rad-dino__q256__k16.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__medsiglip-448__q32__k05",
+          "is_det_5pct": 0,
+          "orig_node": "node2500",
+          "expected_files": [
+            "unit_transductive__medsiglip-448__q32__k05.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__medsiglip-448__q32__k16",
+          "is_det_5pct": 1,
+          "orig_node": "node2500",
+          "expected_files": [
+            "unit_transductive__medsiglip-448__q32__k16.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__rad-dino__q24__k07",
+          "is_det_5pct": 1,
+          "orig_node": "node2500",
+          "expected_files": [
+            "unit_transductive__rad-dino__q24__k07.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__rad-dino__q24__k16",
+          "is_det_5pct": 1,
+          "orig_node": "node2500",
+          "expected_files": [
+            "unit_transductive__rad-dino__q24__k16.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 57,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 680,
+      "orig_nodes": [
+        "node2514",
+        "node2520",
+        "node2522"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__rad-dino__q512__k01",
+          "is_det_5pct": 1,
+          "orig_node": "node2514",
+          "expected_files": [
+            "unit_train_only__rad-dino__q512__k01.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__medsiglip-448__q48__k14",
+          "is_det_5pct": 0,
+          "orig_node": "node2514",
+          "expected_files": [
+            "unit_transductive__medsiglip-448__q48__k14.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__medsiglip-448__q64__k03",
+          "is_det_5pct": 0,
+          "orig_node": "node2520",
+          "expected_files": [
+            "unit_transductive__medsiglip-448__q64__k03.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__rad-dino__q128__k05",
+          "is_det_5pct": 0,
+          "orig_node": "node2522",
+          "expected_files": [
+            "unit_train_only__rad-dino__q128__k05.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__rad-dino__q128__k17",
+          "is_det_5pct": 0,
+          "orig_node": "node2522",
+          "expected_files": [
+            "unit_train_only__rad-dino__q128__k17.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__medsiglip-448__q96__k00",
+          "is_det_5pct": 1,
+          "orig_node": "node2522",
+          "expected_files": [
+            "unit_transductive__medsiglip-448__q96__k00.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 58,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 615,
+      "orig_nodes": [
+        "node2522"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__medsiglip-448__q96__k08",
+          "is_det_5pct": 1,
+          "orig_node": "node2522",
+          "expected_files": [
+            "unit_transductive__medsiglip-448__q96__k08.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__medsiglip-448__q96__k15",
+          "is_det_5pct": 0,
+          "orig_node": "node2522",
+          "expected_files": [
+            "unit_transductive__medsiglip-448__q96__k15.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__rad-dino__q512__k09",
+          "is_det_5pct": 0,
+          "orig_node": "node2522",
+          "expected_files": [
+            "unit_transductive__rad-dino__q512__k09.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__rad-dino__q512__k13",
+          "is_det_5pct": 1,
+          "orig_node": "node2522",
+          "expected_files": [
+            "unit_transductive__rad-dino__q512__k13.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 59,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 640,
+      "orig_nodes": [
+        "node2642"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__medsiglip-448__q512__k01",
+          "is_det_5pct": 1,
+          "orig_node": "node2642",
+          "expected_files": [
+            "unit_train_only__medsiglip-448__q512__k01.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__medsiglip-448__q512__k10",
+          "is_det_5pct": 1,
+          "orig_node": "node2642",
+          "expected_files": [
+            "unit_train_only__medsiglip-448__q512__k10.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 60,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 660,
+      "orig_nodes": [
+        "node2642"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__medsiglip-448__q512__k12",
+          "is_det_5pct": 1,
+          "orig_node": "node2642",
+          "expected_files": [
+            "unit_train_only__medsiglip-448__q512__k12.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__rad-dino__q512__k16",
+          "is_det_5pct": 0,
+          "orig_node": "node2642",
+          "expected_files": [
+            "unit_train_only__rad-dino__q512__k16.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__medsiglip-448__q256__k13",
+          "is_det_5pct": 1,
+          "orig_node": "node2642",
+          "expected_files": [
+            "unit_transductive__medsiglip-448__q256__k13.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 61,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 660,
+      "orig_nodes": [
+        "node2642"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__medsiglip-448__q256__k14",
+          "is_det_5pct": 1,
+          "orig_node": "node2642",
+          "expected_files": [
+            "unit_transductive__medsiglip-448__q256__k14.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__medsiglip-448__q512__k06",
+          "is_det_5pct": 0,
+          "orig_node": "node2642",
+          "expected_files": [
+            "unit_transductive__medsiglip-448__q512__k06.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__medsiglip-448__q512__k10",
+          "is_det_5pct": 1,
+          "orig_node": "node2642",
+          "expected_files": [
+            "unit_transductive__medsiglip-448__q512__k10.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 62,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 500,
+      "orig_nodes": [
+        "node2702",
+        "node2902"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__vit-patch32-cls__q512__k07",
+          "is_det_5pct": 0,
+          "orig_node": "node2702",
+          "expected_files": [
+            "unit_train_only__vit-patch32-cls__q512__k07.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__vit-patch32-cls__q256__k11",
+          "is_det_5pct": 1,
+          "orig_node": "node2702",
+          "expected_files": [
+            "unit_transductive__vit-patch32-cls__q256__k11.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__rad-dino__qfull__k15",
+          "is_det_5pct": 0,
+          "orig_node": "node2902",
+          "expected_files": [
+            "unit_train_only__rad-dino__qfull__k15.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 63,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 640,
+      "orig_nodes": [
+        "node2902",
+        "node3809"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__rad-dino__qfull__k17",
+          "is_det_5pct": 1,
+          "orig_node": "node2902",
+          "expected_files": [
+            "unit_train_only__rad-dino__qfull__k17.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__vit-patch32-cls__q512__k09",
+          "is_det_5pct": 1,
+          "orig_node": "node3809",
+          "expected_files": [
+            "unit_transductive__vit-patch32-cls__q512__k09.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 64,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 705,
+      "orig_nodes": [
+        "node4108",
+        "node4201",
+        "node4202"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__vit-patch32-cls__q256__k05",
+          "is_det_5pct": 1,
+          "orig_node": "node4108",
+          "expected_files": [
+            "unit_train_only__vit-patch32-cls__q256__k05.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__medsiglip-448__qfull__k00",
+          "is_det_5pct": 1,
+          "orig_node": "node4201",
+          "expected_files": [
+            "unit_transductive__medsiglip-448__qfull__k00.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__medsiglip-448__qfull__k03",
+          "is_det_5pct": 0,
+          "orig_node": "node4201",
+          "expected_files": [
+            "unit_transductive__medsiglip-448__qfull__k03.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__vit-patch32-cls__q20__k13",
+          "is_det_5pct": 0,
+          "orig_node": "node4202",
+          "expected_files": [
+            "unit_transductive__vit-patch32-cls__q20__k13.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 65,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 680,
+      "orig_nodes": [
+        "node4301",
+        "node4508",
+        "node4700",
+        "node4706"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__medsiglip-448__qfull__k17",
+          "is_det_5pct": 1,
+          "orig_node": "node4301",
+          "expected_files": [
+            "unit_transductive__medsiglip-448__qfull__k17.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__rad-dino__q24__k06",
+          "is_det_5pct": 1,
+          "orig_node": "node4508",
+          "expected_files": [
+            "unit_train_only__rad-dino__q24__k06.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__rad-dino__q24__k10",
+          "is_det_5pct": 0,
+          "orig_node": "node4508",
+          "expected_files": [
+            "unit_train_only__rad-dino__q24__k10.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__rad-dino__q28__k03",
+          "is_det_5pct": 0,
+          "orig_node": "node4700",
+          "expected_files": [
+            "unit_train_only__rad-dino__q28__k03.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__rad-dino__q28__k15",
+          "is_det_5pct": 0,
+          "orig_node": "node4700",
+          "expected_files": [
+            "unit_train_only__rad-dino__q28__k15.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__rad-dino__q28__k16",
+          "is_det_5pct": 1,
+          "orig_node": "node4700",
+          "expected_files": [
+            "unit_train_only__rad-dino__q28__k16.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__rad-dino__q32__k11",
+          "is_det_5pct": 0,
+          "orig_node": "node4706",
+          "expected_files": [
+            "unit_train_only__rad-dino__q32__k11.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 66,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 630,
+      "orig_nodes": [
+        "node4706",
+        "node5101",
+        "node5105"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__rad-dino__q32__k13",
+          "is_det_5pct": 1,
+          "orig_node": "node4706",
+          "expected_files": [
+            "unit_train_only__rad-dino__q32__k13.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__rad-dino__q48__k03",
+          "is_det_5pct": 0,
+          "orig_node": "node5101",
+          "expected_files": [
+            "unit_train_only__rad-dino__q48__k03.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_train_only__rad-dino__q48__k05",
+          "is_det_5pct": 1,
+          "orig_node": "node5101",
+          "expected_files": [
+            "unit_train_only__rad-dino__q48__k05.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__vit-patch32-cls__q24__k03",
+          "is_det_5pct": 1,
+          "orig_node": "node5101",
+          "expected_files": [
+            "unit_transductive__vit-patch32-cls__q24__k03.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__vit-patch32-cls__q24__k08",
+          "is_det_5pct": 1,
+          "orig_node": "node5101",
+          "expected_files": [
+            "unit_transductive__vit-patch32-cls__q24__k08.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__vit-patch32-cls__q24__k17",
+          "is_det_5pct": 1,
+          "orig_node": "node5101",
+          "expected_files": [
+            "unit_transductive__vit-patch32-cls__q24__k17.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__vit-patch32-cls__q96__k09",
+          "is_det_5pct": 0,
+          "orig_node": "node5105",
+          "expected_files": [
+            "unit_transductive__vit-patch32-cls__q96__k09.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__vit-patch32-cls__q96__k17",
+          "is_det_5pct": 1,
+          "orig_node": "node5105",
+          "expected_files": [
+            "unit_transductive__vit-patch32-cls__q96__k17.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 67,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 725,
+      "orig_nodes": [
+        "node5500-c1",
+        "node5601-c1",
+        "node5700-c1"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__vit-patch32-cls__qfull__k12",
+          "is_det_5pct": 1,
+          "orig_node": "node5500-c1",
+          "expected_files": [
+            "unit_transductive__vit-patch32-cls__qfull__k12.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__vit-patch32-cls__q28__k14",
+          "is_det_5pct": 1,
+          "orig_node": "node5601-c1",
+          "expected_files": [
+            "unit_transductive__vit-patch32-cls__q28__k14.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__vit-patch32-cls__q28__k15",
+          "is_det_5pct": 0,
+          "orig_node": "node5601-c1",
+          "expected_files": [
+            "unit_transductive__vit-patch32-cls__q28__k15.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__vit-patch32-cls__q32__k05",
+          "is_det_5pct": 0,
+          "orig_node": "node5601-c1",
+          "expected_files": [
+            "unit_transductive__vit-patch32-cls__q32__k05.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__vit-patch32-cls__q32__k08",
+          "is_det_5pct": 1,
+          "orig_node": "node5601-c1",
+          "expected_files": [
+            "unit_transductive__vit-patch32-cls__q32__k08.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__vit-patch32-cls__q48__k02",
+          "is_det_5pct": 0,
+          "orig_node": "node5700-c1",
+          "expected_files": [
+            "unit_transductive__vit-patch32-cls__q48__k02.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__vit-patch32-cls__q48__k15",
+          "is_det_5pct": 0,
+          "orig_node": "node5700-c1",
+          "expected_files": [
+            "unit_transductive__vit-patch32-cls__q48__k15.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__vit-patch32-cls__q48__k16",
+          "is_det_5pct": 0,
+          "orig_node": "node5700-c1",
+          "expected_files": [
+            "unit_transductive__vit-patch32-cls__q48__k16.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 68,
+      "env": "qml-medimage",
+      "omp_mode": "1",
+      "cpus": 8,
+      "est_sec": 135,
+      "orig_nodes": [
+        "node5700-c1"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__vit-patch32-cls__q64__k11",
+          "is_det_5pct": 0,
+          "orig_node": "node5700-c1",
+          "expected_files": [
+            "unit_transductive__vit-patch32-cls__q64__k11.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_scale_disjoint_pool",
+          "commit": "966587e2de0043f475709aa87950551a862de5e2",
+          "unit_id": "unit_transductive__vit-patch32-cls__q64__k16",
+          "is_det_5pct": 1,
+          "orig_node": "node5700-c1",
+          "expected_files": [
+            "unit_transductive__vit-patch32-cls__q64__k16.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 69,
+      "env": "qml-medimage",
+      "omp_mode": "auto",
+      "cpus": 4,
+      "est_sec": 660,
+      "orig_nodes": [
+        "node1325",
+        "node1334"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_finite_shot_disjoint_pool",
+          "commit": "48614d30206b23e8166e2dc7557283dc949fc565",
+          "unit_id": "medsiglip-v2_q12_b1_s3",
+          "is_det_5pct": 0,
+          "orig_node": "node1325",
+          "expected_files": [
+            "S_medsiglip-v2_q12_b1_s3.csv",
+            "K_medsiglip-v2_q12_b1_s3.csv",
+            "R_medsiglip-v2_q12_b1_s3.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_finite_shot_disjoint_pool",
+          "commit": "48614d30206b23e8166e2dc7557283dc949fc565",
+          "unit_id": "rad-dino_q64_b1_s2",
+          "is_det_5pct": 0,
+          "orig_node": "node1325",
+          "expected_files": [
+            "S_rad-dino_q64_b1_s2.csv",
+            "K_rad-dino_q64_b1_s2.csv",
+            "R_rad-dino_q64_b1_s2.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_finite_shot_disjoint_pool",
+          "commit": "48614d30206b23e8166e2dc7557283dc949fc565",
+          "unit_id": "medsiglip-v2_q4_b1_s4",
+          "is_det_5pct": 1,
+          "orig_node": "node1334",
+          "expected_files": [
+            "S_medsiglip-v2_q4_b1_s4.csv",
+            "K_medsiglip-v2_q4_b1_s4.csv",
+            "R_medsiglip-v2_q4_b1_s4.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_finite_shot_disjoint_pool",
+          "commit": "48614d30206b23e8166e2dc7557283dc949fc565",
+          "unit_id": "rad-dino_q64_b1_s4",
+          "is_det_5pct": 1,
+          "orig_node": "node1334",
+          "expected_files": [
+            "S_rad-dino_q64_b1_s4.csv",
+            "K_rad-dino_q64_b1_s4.csv",
+            "R_rad-dino_q64_b1_s4.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 70,
+      "env": "qml-medimage",
+      "omp_mode": "auto",
+      "cpus": 4,
+      "est_sec": 550,
+      "orig_nodes": [
+        "node1337",
+        "node1340",
+        "node1385"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_finite_shot_disjoint_pool",
+          "commit": "48614d30206b23e8166e2dc7557283dc949fc565",
+          "unit_id": "rad-dino_q12_b1_s5",
+          "is_det_5pct": 1,
+          "orig_node": "node1337",
+          "expected_files": [
+            "S_rad-dino_q12_b1_s5.csv",
+            "K_rad-dino_q12_b1_s5.csv",
+            "R_rad-dino_q12_b1_s5.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_finite_shot_disjoint_pool",
+          "commit": "48614d30206b23e8166e2dc7557283dc949fc565",
+          "unit_id": "medsiglip-v2_q64_b1_s7",
+          "is_det_5pct": 1,
+          "orig_node": "node1340",
+          "expected_files": [
+            "S_medsiglip-v2_q64_b1_s7.csv",
+            "K_medsiglip-v2_q64_b1_s7.csv",
+            "R_medsiglip-v2_q64_b1_s7.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_finite_shot_disjoint_pool",
+          "commit": "48614d30206b23e8166e2dc7557283dc949fc565",
+          "unit_id": "medsiglip-v2_q12_b1_s16",
+          "is_det_5pct": 0,
+          "orig_node": "node1385",
+          "expected_files": [
+            "S_medsiglip-v2_q12_b1_s16.csv",
+            "K_medsiglip-v2_q12_b1_s16.csv",
+            "R_medsiglip-v2_q12_b1_s16.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 71,
+      "env": "qml-medimage",
+      "omp_mode": "auto",
+      "cpus": 4,
+      "est_sec": 660,
+      "orig_nodes": [
+        "node1385"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_finite_shot_disjoint_pool",
+          "commit": "48614d30206b23e8166e2dc7557283dc949fc565",
+          "unit_id": "medsiglip-v2_q12_b1_s17",
+          "is_det_5pct": 1,
+          "orig_node": "node1385",
+          "expected_files": [
+            "S_medsiglip-v2_q12_b1_s17.csv",
+            "K_medsiglip-v2_q12_b1_s17.csv",
+            "R_medsiglip-v2_q12_b1_s17.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_finite_shot_disjoint_pool",
+          "commit": "48614d30206b23e8166e2dc7557283dc949fc565",
+          "unit_id": "medsiglip-v2_q64_b1_s15",
+          "is_det_5pct": 1,
+          "orig_node": "node1385",
+          "expected_files": [
+            "S_medsiglip-v2_q64_b1_s15.csv",
+            "K_medsiglip-v2_q64_b1_s15.csv",
+            "R_medsiglip-v2_q64_b1_s15.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_finite_shot_disjoint_pool",
+          "commit": "48614d30206b23e8166e2dc7557283dc949fc565",
+          "unit_id": "rad-dino_q12_b1_s16",
+          "is_det_5pct": 1,
+          "orig_node": "node1385",
+          "expected_files": [
+            "S_rad-dino_q12_b1_s16.csv",
+            "K_rad-dino_q12_b1_s16.csv",
+            "R_rad-dino_q12_b1_s16.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 72,
+      "env": "qml-medimage",
+      "omp_mode": "auto",
+      "cpus": 4,
+      "est_sec": 660,
+      "orig_nodes": [
+        "node1402",
+        "node1610",
+        "node1620",
+        "node1621"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_finite_shot_disjoint_pool",
+          "commit": "48614d30206b23e8166e2dc7557283dc949fc565",
+          "unit_id": "rad-dino_q8_b1_s1",
+          "is_det_5pct": 0,
+          "orig_node": "node1402",
+          "expected_files": [
+            "S_rad-dino_q8_b1_s1.csv",
+            "K_rad-dino_q8_b1_s1.csv",
+            "R_rad-dino_q8_b1_s1.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_finite_shot_disjoint_pool",
+          "commit": "48614d30206b23e8166e2dc7557283dc949fc565",
+          "unit_id": "medsiglip-v2_q64_b1_s11",
+          "is_det_5pct": 0,
+          "orig_node": "node1610",
+          "expected_files": [
+            "S_medsiglip-v2_q64_b1_s11.csv",
+            "K_medsiglip-v2_q64_b1_s11.csv",
+            "R_medsiglip-v2_q64_b1_s11.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_finite_shot_disjoint_pool",
+          "commit": "48614d30206b23e8166e2dc7557283dc949fc565",
+          "unit_id": "medsiglip-v2_q4_b1_s8",
+          "is_det_5pct": 0,
+          "orig_node": "node1620",
+          "expected_files": [
+            "S_medsiglip-v2_q4_b1_s8.csv",
+            "K_medsiglip-v2_q4_b1_s8.csv",
+            "R_medsiglip-v2_q4_b1_s8.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_finite_shot_disjoint_pool",
+          "commit": "48614d30206b23e8166e2dc7557283dc949fc565",
+          "unit_id": "rad-dino_q64_brule_s4",
+          "is_det_5pct": 0,
+          "orig_node": "node1620",
+          "expected_files": [
+            "S_rad-dino_q64_brule_s4.csv",
+            "K_rad-dino_q64_brule_s4.csv",
+            "R_rad-dino_q64_brule_s4.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_finite_shot_disjoint_pool",
+          "commit": "48614d30206b23e8166e2dc7557283dc949fc565",
+          "unit_id": "medsiglip-v2_q12_b1_s11",
+          "is_det_5pct": 1,
+          "orig_node": "node1621",
+          "expected_files": [
+            "S_medsiglip-v2_q12_b1_s11.csv",
+            "K_medsiglip-v2_q12_b1_s11.csv",
+            "R_medsiglip-v2_q12_b1_s11.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 73,
+      "env": "qml-medimage",
+      "omp_mode": "auto",
+      "cpus": 4,
+      "est_sec": 550,
+      "orig_nodes": [
+        "node1621",
+        "node1803"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_finite_shot_disjoint_pool",
+          "commit": "48614d30206b23e8166e2dc7557283dc949fc565",
+          "unit_id": "rad-dino_q4_b1_s10",
+          "is_det_5pct": 0,
+          "orig_node": "node1621",
+          "expected_files": [
+            "S_rad-dino_q4_b1_s10.csv",
+            "K_rad-dino_q4_b1_s10.csv",
+            "R_rad-dino_q4_b1_s10.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_finite_shot_disjoint_pool",
+          "commit": "48614d30206b23e8166e2dc7557283dc949fc565",
+          "unit_id": "medsiglip-v2_q64_brule_s16",
+          "is_det_5pct": 1,
+          "orig_node": "node1803",
+          "expected_files": [
+            "S_medsiglip-v2_q64_brule_s16.csv",
+            "K_medsiglip-v2_q64_brule_s16.csv",
+            "R_medsiglip-v2_q64_brule_s16.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_finite_shot_disjoint_pool",
+          "commit": "48614d30206b23e8166e2dc7557283dc949fc565",
+          "unit_id": "rad-dino_q16_b1_s15",
+          "is_det_5pct": 1,
+          "orig_node": "node1803",
+          "expected_files": [
+            "S_rad-dino_q16_b1_s15.csv",
+            "K_rad-dino_q16_b1_s15.csv",
+            "R_rad-dino_q16_b1_s15.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 74,
+      "env": "qml-medimage",
+      "omp_mode": "auto",
+      "cpus": 4,
+      "est_sec": 550,
+      "orig_nodes": [
+        "node1919",
+        "node2017"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_finite_shot_disjoint_pool",
+          "commit": "48614d30206b23e8166e2dc7557283dc949fc565",
+          "unit_id": "rad-dino_q16_b1_s11",
+          "is_det_5pct": 1,
+          "orig_node": "node1919",
+          "expected_files": [
+            "S_rad-dino_q16_b1_s11.csv",
+            "K_rad-dino_q16_b1_s11.csv",
+            "R_rad-dino_q16_b1_s11.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_finite_shot_disjoint_pool",
+          "commit": "48614d30206b23e8166e2dc7557283dc949fc565",
+          "unit_id": "rad-dino_q64_brule_s11",
+          "is_det_5pct": 0,
+          "orig_node": "node1919",
+          "expected_files": [
+            "S_rad-dino_q64_brule_s11.csv",
+            "K_rad-dino_q64_brule_s11.csv",
+            "R_rad-dino_q64_brule_s11.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_finite_shot_disjoint_pool",
+          "commit": "48614d30206b23e8166e2dc7557283dc949fc565",
+          "unit_id": "rad-dino_q64_brule_s9",
+          "is_det_5pct": 0,
+          "orig_node": "node1919",
+          "expected_files": [
+            "S_rad-dino_q64_brule_s9.csv",
+            "K_rad-dino_q64_brule_s9.csv",
+            "R_rad-dino_q64_brule_s9.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_finite_shot_disjoint_pool",
+          "commit": "48614d30206b23e8166e2dc7557283dc949fc565",
+          "unit_id": "medsiglip-v2_q64_brule_s12",
+          "is_det_5pct": 0,
+          "orig_node": "node2017",
+          "expected_files": [
+            "S_medsiglip-v2_q64_brule_s12.csv",
+            "K_medsiglip-v2_q64_brule_s12.csv",
+            "R_medsiglip-v2_q64_brule_s12.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 75,
+      "env": "qml-medimage",
+      "omp_mode": "auto",
+      "cpus": 4,
+      "est_sec": 630,
+      "orig_nodes": [
+        "node1385"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_finite_shot_large_q_disjoint_pool",
+          "commit": "ed8102b7029e6dacd26a37145fc51374580cb8b7",
+          "unit_id": "rad-dino_qfull_brule_s2",
+          "is_det_5pct": 0,
+          "orig_node": "node1385",
+          "expected_files": [
+            "S_rad-dino_qfull_brule_s2.csv",
+            "K_rad-dino_qfull_brule_s2.csv",
+            "R_rad-dino_qfull_brule_s2.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_finite_shot_large_q_disjoint_pool",
+          "commit": "ed8102b7029e6dacd26a37145fc51374580cb8b7",
+          "unit_id": "rad-dino_qfull_brule_s9",
+          "is_det_5pct": 1,
+          "orig_node": "node1385",
+          "expected_files": [
+            "S_rad-dino_qfull_brule_s9.csv",
+            "K_rad-dino_qfull_brule_s9.csv",
+            "R_rad-dino_qfull_brule_s9.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 76,
+      "env": "qml-medimage",
+      "omp_mode": "auto",
+      "cpus": 4,
+      "est_sec": 550,
+      "orig_nodes": [
+        "node1614",
+        "node1620"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_finite_shot_large_q_disjoint_pool",
+          "commit": "ed8102b7029e6dacd26a37145fc51374580cb8b7",
+          "unit_id": "rad-dino_q256_brule_s9",
+          "is_det_5pct": 1,
+          "orig_node": "node1614",
+          "expected_files": [
+            "S_rad-dino_q256_brule_s9.csv",
+            "K_rad-dino_q256_brule_s9.csv",
+            "R_rad-dino_q256_brule_s9.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_finite_shot_large_q_disjoint_pool",
+          "commit": "ed8102b7029e6dacd26a37145fc51374580cb8b7",
+          "unit_id": "medsiglip-v2_q96_brule_s1",
+          "is_det_5pct": 1,
+          "orig_node": "node1620",
+          "expected_files": [
+            "S_medsiglip-v2_q96_brule_s1.csv",
+            "K_medsiglip-v2_q96_brule_s1.csv",
+            "R_medsiglip-v2_q96_brule_s1.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_finite_shot_large_q_disjoint_pool",
+          "commit": "ed8102b7029e6dacd26a37145fc51374580cb8b7",
+          "unit_id": "rad-dino_q128_brule_s12",
+          "is_det_5pct": 0,
+          "orig_node": "node1620",
+          "expected_files": [
+            "S_rad-dino_q128_brule_s12.csv",
+            "K_rad-dino_q128_brule_s12.csv",
+            "R_rad-dino_q128_brule_s12.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 77,
+      "env": "qml-medimage",
+      "omp_mode": "auto",
+      "cpus": 4,
+      "est_sec": 660,
+      "orig_nodes": [
+        "node1620",
+        "node1621",
+        "node1802"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_finite_shot_large_q_disjoint_pool",
+          "commit": "ed8102b7029e6dacd26a37145fc51374580cb8b7",
+          "unit_id": "rad-dino_q256_brule_s17",
+          "is_det_5pct": 1,
+          "orig_node": "node1620",
+          "expected_files": [
+            "S_rad-dino_q256_brule_s17.csv",
+            "K_rad-dino_q256_brule_s17.csv",
+            "R_rad-dino_q256_brule_s17.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_finite_shot_large_q_disjoint_pool",
+          "commit": "ed8102b7029e6dacd26a37145fc51374580cb8b7",
+          "unit_id": "rad-dino_q96_brule_s12",
+          "is_det_5pct": 0,
+          "orig_node": "node1620",
+          "expected_files": [
+            "S_rad-dino_q96_brule_s12.csv",
+            "K_rad-dino_q96_brule_s12.csv",
+            "R_rad-dino_q96_brule_s12.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_finite_shot_large_q_disjoint_pool",
+          "commit": "ed8102b7029e6dacd26a37145fc51374580cb8b7",
+          "unit_id": "rad-dino_q256_brule_s1",
+          "is_det_5pct": 0,
+          "orig_node": "node1621",
+          "expected_files": [
+            "S_rad-dino_q256_brule_s1.csv",
+            "K_rad-dino_q256_brule_s1.csv",
+            "R_rad-dino_q256_brule_s1.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_finite_shot_large_q_disjoint_pool",
+          "commit": "ed8102b7029e6dacd26a37145fc51374580cb8b7",
+          "unit_id": "medsiglip-v2_q512_brule_s0",
+          "is_det_5pct": 1,
+          "orig_node": "node1802",
+          "expected_files": [
+            "S_medsiglip-v2_q512_brule_s0.csv",
+            "K_medsiglip-v2_q512_brule_s0.csv",
+            "R_medsiglip-v2_q512_brule_s0.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 78,
+      "env": "qml-medimage",
+      "omp_mode": "auto",
+      "cpus": 4,
+      "est_sec": 750,
+      "orig_nodes": [
+        "node1802",
+        "node2315"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_finite_shot_large_q_disjoint_pool",
+          "commit": "ed8102b7029e6dacd26a37145fc51374580cb8b7",
+          "unit_id": "medsiglip-v2_q512_brule_s11",
+          "is_det_5pct": 0,
+          "orig_node": "node1802",
+          "expected_files": [
+            "S_medsiglip-v2_q512_brule_s11.csv",
+            "K_medsiglip-v2_q512_brule_s11.csv",
+            "R_medsiglip-v2_q512_brule_s11.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_finite_shot_large_q_disjoint_pool",
+          "commit": "ed8102b7029e6dacd26a37145fc51374580cb8b7",
+          "unit_id": "medsiglip-v2_q512_brule_s6",
+          "is_det_5pct": 1,
+          "orig_node": "node1802",
+          "expected_files": [
+            "S_medsiglip-v2_q512_brule_s6.csv",
+            "K_medsiglip-v2_q512_brule_s6.csv",
+            "R_medsiglip-v2_q512_brule_s6.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_finite_shot_large_q_disjoint_pool",
+          "commit": "ed8102b7029e6dacd26a37145fc51374580cb8b7",
+          "unit_id": "medsiglip-v2_qfull_brule_s3",
+          "is_det_5pct": 1,
+          "orig_node": "node2315",
+          "expected_files": [
+            "S_medsiglip-v2_qfull_brule_s3.csv",
+            "K_medsiglip-v2_qfull_brule_s3.csv",
+            "R_medsiglip-v2_qfull_brule_s3.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 79,
+      "env": "qml-medimage",
+      "omp_mode": "auto",
+      "cpus": 4,
+      "est_sec": 660,
+      "orig_nodes": [
+        "node2414",
+        "node2519",
+        "node2900"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_finite_shot_large_q_disjoint_pool",
+          "commit": "ed8102b7029e6dacd26a37145fc51374580cb8b7",
+          "unit_id": "medsiglip-v2_q256_brule_s11",
+          "is_det_5pct": 0,
+          "orig_node": "node2414",
+          "expected_files": [
+            "S_medsiglip-v2_q256_brule_s11.csv",
+            "K_medsiglip-v2_q256_brule_s11.csv",
+            "R_medsiglip-v2_q256_brule_s11.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_finite_shot_large_q_disjoint_pool",
+          "commit": "ed8102b7029e6dacd26a37145fc51374580cb8b7",
+          "unit_id": "medsiglip-v2_q256_brule_s6",
+          "is_det_5pct": 0,
+          "orig_node": "node2414",
+          "expected_files": [
+            "S_medsiglip-v2_q256_brule_s6.csv",
+            "K_medsiglip-v2_q256_brule_s6.csv",
+            "R_medsiglip-v2_q256_brule_s6.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_finite_shot_large_q_disjoint_pool",
+          "commit": "ed8102b7029e6dacd26a37145fc51374580cb8b7",
+          "unit_id": "rad-dino_q512_brule_s4",
+          "is_det_5pct": 0,
+          "orig_node": "node2519",
+          "expected_files": [
+            "S_rad-dino_q512_brule_s4.csv",
+            "K_rad-dino_q512_brule_s4.csv",
+            "R_rad-dino_q512_brule_s4.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_finite_shot_large_q_disjoint_pool",
+          "commit": "ed8102b7029e6dacd26a37145fc51374580cb8b7",
+          "unit_id": "rad-dino_q512_brule_s8",
+          "is_det_5pct": 1,
+          "orig_node": "node2519",
+          "expected_files": [
+            "S_rad-dino_q512_brule_s8.csv",
+            "K_rad-dino_q512_brule_s8.csv",
+            "R_rad-dino_q512_brule_s8.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_finite_shot_large_q_disjoint_pool",
+          "commit": "ed8102b7029e6dacd26a37145fc51374580cb8b7",
+          "unit_id": "medsiglip-v2_q96_brule_s14",
+          "is_det_5pct": 0,
+          "orig_node": "node2900",
+          "expected_files": [
+            "S_medsiglip-v2_q96_brule_s14.csv",
+            "K_medsiglip-v2_q96_brule_s14.csv",
+            "R_medsiglip-v2_q96_brule_s14.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 80,
+      "env": "qml-medimage",
+      "omp_mode": "auto",
+      "cpus": 4,
+      "est_sec": 750,
+      "orig_nodes": [
+        "node1293",
+        "node1295",
+        "node1324",
+        "node2900"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_finite_shot_large_q_disjoint_pool",
+          "commit": "ed8102b7029e6dacd26a37145fc51374580cb8b7",
+          "unit_id": "medsiglip-v2_q96_brule_s6",
+          "is_det_5pct": 1,
+          "orig_node": "node2900",
+          "expected_files": [
+            "S_medsiglip-v2_q96_brule_s6.csv",
+            "K_medsiglip-v2_q96_brule_s6.csv",
+            "R_medsiglip-v2_q96_brule_s6.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_finite_shot_large_q_train_only",
+          "commit": "155c0feed6601b20c287fa667475e07009007cd7",
+          "unit_id": "rad-dino_qfull_brule_s0",
+          "is_det_5pct": 0,
+          "orig_node": "node1293",
+          "expected_files": [
+            "S_rad-dino_qfull_brule_s0.csv",
+            "K_rad-dino_qfull_brule_s0.csv",
+            "R_rad-dino_qfull_brule_s0.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_finite_shot_large_q_train_only",
+          "commit": "155c0feed6601b20c287fa667475e07009007cd7",
+          "unit_id": "rad-dino_q512_brule_s5",
+          "is_det_5pct": 0,
+          "orig_node": "node1295",
+          "expected_files": [
+            "S_rad-dino_q512_brule_s5.csv",
+            "K_rad-dino_q512_brule_s5.csv",
+            "R_rad-dino_q512_brule_s5.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_finite_shot_large_q_train_only",
+          "commit": "155c0feed6601b20c287fa667475e07009007cd7",
+          "unit_id": "medsiglip-v2_qfull_brule_s0",
+          "is_det_5pct": 0,
+          "orig_node": "node1324",
+          "expected_files": [
+            "S_medsiglip-v2_qfull_brule_s0.csv",
+            "K_medsiglip-v2_qfull_brule_s0.csv",
+            "R_medsiglip-v2_qfull_brule_s0.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 81,
+      "env": "qml-medimage",
+      "omp_mode": "auto",
+      "cpus": 4,
+      "est_sec": 660,
+      "orig_nodes": [
+        "node1334",
+        "node1340",
+        "node1914",
+        "node2303"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_finite_shot_large_q_train_only",
+          "commit": "155c0feed6601b20c287fa667475e07009007cd7",
+          "unit_id": "rad-dino_q128_brule_s0",
+          "is_det_5pct": 0,
+          "orig_node": "node1334",
+          "expected_files": [
+            "S_rad-dino_q128_brule_s0.csv",
+            "K_rad-dino_q128_brule_s0.csv",
+            "R_rad-dino_q128_brule_s0.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_finite_shot_large_q_train_only",
+          "commit": "155c0feed6601b20c287fa667475e07009007cd7",
+          "unit_id": "rad-dino_q96_brule_s1",
+          "is_det_5pct": 1,
+          "orig_node": "node1340",
+          "expected_files": [
+            "S_rad-dino_q96_brule_s1.csv",
+            "K_rad-dino_q96_brule_s1.csv",
+            "R_rad-dino_q96_brule_s1.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_finite_shot_large_q_train_only",
+          "commit": "155c0feed6601b20c287fa667475e07009007cd7",
+          "unit_id": "rad-dino_q512_brule_s2",
+          "is_det_5pct": 1,
+          "orig_node": "node1914",
+          "expected_files": [
+            "S_rad-dino_q512_brule_s2.csv",
+            "K_rad-dino_q512_brule_s2.csv",
+            "R_rad-dino_q512_brule_s2.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_finite_shot_large_q_train_only",
+          "commit": "155c0feed6601b20c287fa667475e07009007cd7",
+          "unit_id": "medsiglip-v2_q128_brule_s1",
+          "is_det_5pct": 0,
+          "orig_node": "node2303",
+          "expected_files": [
+            "S_medsiglip-v2_q128_brule_s1.csv",
+            "K_medsiglip-v2_q128_brule_s1.csv",
+            "R_medsiglip-v2_q128_brule_s1.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 82,
+      "env": "qml-medimage",
+      "omp_mode": "auto",
+      "cpus": 4,
+      "est_sec": 660,
+      "orig_nodes": [
+        "node2423",
+        "node2601"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_finite_shot_large_q_train_only",
+          "commit": "155c0feed6601b20c287fa667475e07009007cd7",
+          "unit_id": "medsiglip-v2_q128_brule_s4",
+          "is_det_5pct": 1,
+          "orig_node": "node2423",
+          "expected_files": [
+            "S_medsiglip-v2_q128_brule_s4.csv",
+            "K_medsiglip-v2_q128_brule_s4.csv",
+            "R_medsiglip-v2_q128_brule_s4.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_finite_shot_large_q_train_only",
+          "commit": "155c0feed6601b20c287fa667475e07009007cd7",
+          "unit_id": "medsiglip-v2_q512_brule_s5",
+          "is_det_5pct": 1,
+          "orig_node": "node2423",
+          "expected_files": [
+            "S_medsiglip-v2_q512_brule_s5.csv",
+            "K_medsiglip-v2_q512_brule_s5.csv",
+            "R_medsiglip-v2_q512_brule_s5.csv"
+          ]
+        },
+        {
+          "folder": "2026-11_finite_shot_large_q_train_only",
+          "commit": "155c0feed6601b20c287fa667475e07009007cd7",
+          "unit_id": "medsiglip-v2_q96_brule_s7",
+          "is_det_5pct": 1,
+          "orig_node": "node2601",
+          "expected_files": [
+            "S_medsiglip-v2_q96_brule_s7.csv",
+            "K_medsiglip-v2_q96_brule_s7.csv",
+            "R_medsiglip-v2_q96_brule_s7.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 83,
+      "env": "qml-embed",
+      "omp_mode": "1",
+      "cpus": 16,
+      "est_sec": 720,
+      "orig_nodes": [
+        "node1620"
+      ],
+      "units": [
+        {
+          "folder": "2026-11_pool_provenance",
+          "commit": "1ac848c0e193e0b826cbd5a61a276c5e8cc6c78c",
+          "unit_id": "rad-dino",
+          "is_det_5pct": 1,
+          "orig_node": "node1620",
+          "expected_files": [
+            "prov_rad-dino.json",
+            "prov_rad-dino.csv",
+            "pool_image_check.json"
+          ]
+        }
+      ]
+    }
+  ]
+}

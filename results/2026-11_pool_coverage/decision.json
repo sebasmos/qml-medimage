@@ -1,0 +1,81 @@
+{
+  "experiment": "2026-11_pool_coverage",
+  "status": "post_hoc",
+  "source_part_file": "parts/part_full.json",
+  "elapsed_sec": 176.11,
+  "primary_definition": "S0_notebook_all_views",
+  "primary": {
+    "n_eligible_patients": 50118,
+    "n_pool_total": 42837,
+    "n_in_pool_eligible": 42837,
+    "n_pool_not_in_eligible": 0,
+    "n_outside_pool_eligible": 7281,
+    "pool_coverage_share": 0.854723,
+    "total_private_share": 0.324793,
+    "in_pool_reconstructed_private_share": 0.31809,
+    "in_pool_stored_y_private_share": 0.31809,
+    "outside_private_share": 0.364236,
+    "outside_any_jpg_n": 7270,
+    "outside_any_jpg_share": 0.998489,
+    "outside_frontal_jpg_n": 6364,
+    "outside_frontal_jpg_share": 0.874056,
+    "exp_d_threshold_11850_met": false,
+    "max_disjoint_subsets_2370": 3
+  },
+  "strictest_operational_S3_frontal_chexpert_jpg": {
+    "n_eligible_patients": 49201,
+    "n_in_pool_eligible": 42837,
+    "n_pool_not_in_eligible": 0,
+    "n_outside_pool_eligible": 6364,
+    "pool_coverage_share": 0.870653,
+    "total_private_share": 0.323164,
+    "outside_private_share": 0.357322,
+    "outside_def_jpg_n": 6364,
+    "exp_d_threshold_11850_met": false,
+    "max_disjoint_subsets_2370": 2
+  },
+  "pool_jpg_check": {
+    "pool_rows": 42837,
+    "pool_exact_dicom_jpg_found_n": 42837,
+    "pool_exact_dicom_jpg_missing_n": 0,
+    "pool_exact_dicom_jpg_found_share": 1.0,
+    "pool_images_exist_for_exp_c": true,
+    "pool_images_100pct_present": true,
+    "img_root": "/orcd/pool/006/lceli_shared/data/mimic-cxr-images/files/mimic-cxr-jpg/2.0.0/files"
+  },
+  "pool_label_agreement_with_mimiciv31": {
+    "S0_file_order_rate": 1.0,
+    "S7_chrono_first_rate": 0.955226,
+    "S5_study_matched_rate": 0.964138,
+    "S6_inside_adm_rate": 0.964912
+  },
+  "sensitivity_range": {
+    "n_definitions": 11,
+    "outside_eligible_min": 1665,
+    "outside_eligible_max": 7281,
+    "outside_def_jpg_min": 1665,
+    "outside_def_jpg_max": 7270,
+    "pool_coverage_share_min": 0.854723,
+    "pool_coverage_share_max": 0.932987,
+    "definitions_meeting_11850": [],
+    "definitions_below_11850": [
+      "S0_notebook_all_views",
+      "S1_frontal_ap_pa",
+      "S2_frontal_chexpert",
+      "S3_frontal_chexpert_jpg",
+      "S4_all_views_jpg",
+      "S5_study_matched_adm_all_views",
+      "S6_inside_adm_all_views",
+      "S6f_inside_adm_frontal_jpg",
+      "S7_chrono_first_adm_all_views",
+      "S8_all_views_chexpert_clean",
+      "S9_consistent_insurance_all_views"
+    ],
+    "s1_frontal_outside_jpg_n": 6364,
+    "s4_all_views_jpg_outside_jpg_n": 7270,
+    "s5_study_matched_outside_jpg_n": 7013,
+    "s6_inside_adm_outside_jpg_n": 1938,
+    "s6f_inside_adm_frontal_jpg_outside_jpg_n": 1665
+  },
+  "dua_checks_passed": true
+}

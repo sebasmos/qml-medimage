@@ -1,0 +1,5 @@
+2026-11-14 20:30:44 smoke 29135523
+2026-11-14 20:36:02 smoke 29135784
+2026-11-14 21:01:42 smoke 29137754 (29135784 cancelled: no log output for 12 minutes on node4207)
+2026-11-14 21:09:55 prod 29138586
+2026-11-14 21:58:53 gate read from prod 29138586: screened out, stage 2 not run

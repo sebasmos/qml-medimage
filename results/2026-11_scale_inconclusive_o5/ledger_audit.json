@@ -1,0 +1,10 @@
+{
+  "ledger_file": "results/2026-11_main_analysis_ledger/numbers_for_paper_extended.csv",
+  "row_id": "T2C-rule-20s",
+  "where_printed": "07_scale.tex L25; 10_limitations.tex L36: 10 further seeds replication and pooled inconclusive count",
+  "value_today": "s10-19 same picture; 11 of 33 cells inconclusive with all 20 seeds (15 eq, 7 lower, 11 inconcl)",
+  "value_18_groups": "Split-half (9+9 disjoint groups): 0 direct contradictions across all 33 cells; 4/33 inconclusive on full 18",
+  "difference": "-7 inconclusive cells on 18 disjoint groups (4/33 vs 11/33 on 20 subsets)",
+  "ledger_lists_11_cells_side_by_side": false,
+  "finding": "Ledger row T2C-rule-20s reports only the aggregate inconclusive counts (11/33 on s20 vs 4/33 on g18) and does not tabulate the 11 individual inconclusive cells side by side. This O5 audit supplies the complete 11-cell and 33-cell side-by-side tables."
+}

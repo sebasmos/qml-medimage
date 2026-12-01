@@ -1,0 +1,208 @@
+{
+  "experiment": "2026-11_trained_circuit_t07d_train_only",
+  "post_hoc": true,
+  "design": "s20",
+  "amendment2_fid64_initialized_in_t07d": true,
+  "validity_ok": false,
+  "validity_entries_per_check": [
+    140,
+    140
+  ],
+  "stageA_artefact_TO": "not_grid_artefact",
+  "stageA_artefact_T": "not_grid_artefact",
+  "stageA_artefact_verdict": "SAME",
+  "stageA_T200w_vs_Uw_TO": {
+    "ahead": 0,
+    "tied": 15,
+    "behind": 1
+  },
+  "stageA_T200w_vs_Uw_T": {
+    "ahead": 0,
+    "tied": 13,
+    "behind": 3
+  },
+  "stageA_T200w_vs_rbf_TO": {
+    "ahead": 0,
+    "tied": 14,
+    "behind": 2
+  },
+  "stageA_T200w_vs_rbf_T": {
+    "ahead": 0,
+    "tied": 14,
+    "behind": 2
+  },
+  "stageB_reading_id_TO": 3,
+  "stageB_reading_id_T": 3,
+  "stageB_reading_verdict": "SAME",
+  "stageB_T800w_vs_Uw_TO": {
+    "ahead": 0,
+    "tied": 14,
+    "behind": 2
+  },
+  "stageB_T800w_vs_Uw_T": {
+    "ahead": 0,
+    "tied": 14,
+    "behind": 2
+  },
+  "stageB_T800w_vs_rbf_TO": {
+    "ahead": 0,
+    "tied": 15,
+    "behind": 1
+  },
+  "stageB_T800w_vs_rbf_T": {
+    "ahead": 0,
+    "tied": 15,
+    "behind": 1
+  },
+  "strict_14cell_subset": {
+    "stageA_T200w_vs_Uw_TO": {
+      "ahead": 0,
+      "tied": 14,
+      "behind": 0
+    },
+    "stageA_T200w_vs_rbf_TO": {
+      "ahead": 0,
+      "tied": 14,
+      "behind": 0
+    },
+    "stageB_T800w_vs_Uw_TO": {
+      "ahead": 0,
+      "tied": 13,
+      "behind": 1
+    },
+    "stageB_T800w_vs_rbf_TO": {
+      "ahead": 0,
+      "tied": 14,
+      "behind": 0
+    }
+  },
+  "stageB_stop_rule_fired_TO": 157,
+  "stageB_stop_rule_fired_T": 158,
+  "stageB_converged_cells_TO": 8,
+  "stageA_primary_changed": 2,
+  "stageB_primary_changed": 6,
+  "all_cells_changed": 10,
+  "overall_verdict": "CHANGED",
+  "changed_cells_detail": [
+    {
+      "stage": "A",
+      "contrast": "fidT200w minus fidUw",
+      "is_primary": true,
+      "model": "medsiglip-448-v2",
+      "cell": "q64",
+      "mean_T": -0.0244199305079463,
+      "cls_T": "behind",
+      "mean_TO": -0.0244179916704498,
+      "cls_TO": "tied",
+      "p_holm_TO": 0.0639888118128835
+    },
+    {
+      "stage": "A",
+      "contrast": "fidT200w minus fidUw",
+      "is_primary": true,
+      "model": "rad-dino",
+      "cell": "q8",
+      "mean_T": -0.009738257325085,
+      "cls_T": "behind",
+      "mean_TO": -0.0063773001147396,
+      "cls_TO": "tied",
+      "p_holm_TO": 0.1156933192025229
+    },
+    {
+      "stage": "A",
+      "contrast": "fidT200w minus fid_cv",
+      "is_primary": false,
+      "model": "medsiglip-448-v2",
+      "cell": "q64",
+      "mean_T": -0.0278897899207011,
+      "cls_T": "behind",
+      "mean_TO": -0.0239790440329227,
+      "cls_TO": "tied",
+      "p_holm_TO": 0.0692602430232381
+    },
+    {
+      "stage": "A",
+      "contrast": "fidT200n minus fidUn",
+      "is_primary": false,
+      "model": "medsiglip-448-v2",
+      "cell": "q64",
+      "mean_T": -0.0244199305079463,
+      "cls_T": "behind",
+      "mean_TO": -0.0244179916704498,
+      "cls_TO": "tied",
+      "p_holm_TO": 0.0639888118128835
+    },
+    {
+      "stage": "B",
+      "contrast": "fidT800w minus fidUw",
+      "is_primary": true,
+      "model": "medsiglip-448-v2",
+      "cell": "q64",
+      "mean_T": -0.0212606316550376,
+      "cls_T": "tied",
+      "mean_TO": -0.0249281996198032,
+      "cls_TO": "behind",
+      "p_holm_TO": 0.0480880758230725
+    },
+    {
+      "stage": "B",
+      "contrast": "fidT800w minus fidUw",
+      "is_primary": true,
+      "model": "rad-dino",
+      "cell": "q8",
+      "mean_T": -0.0085689986009761,
+      "cls_T": "behind",
+      "mean_TO": -0.0078218389821407,
+      "cls_TO": "tied",
+      "p_holm_TO": 0.171000960963166
+    },
+    {
+      "stage": "B",
+      "contrast": "fidT800w minus fidUw",
+      "is_primary": true,
+      "model": "rad-dino",
+      "cell": "q12",
+      "mean_T": -0.0075383635992718,
+      "cls_T": "tied",
+      "mean_TO": -0.0062819149559319,
+      "cls_TO": "behind",
+      "p_holm_TO": 0.0480880758230725
+    },
+    {
+      "stage": "B",
+      "contrast": "fidT800w minus fidUw",
+      "is_primary": true,
+      "model": "rad-dino",
+      "cell": "q64",
+      "mean_T": -0.0254745950768576,
+      "cls_T": "behind",
+      "mean_TO": -0.0331215669785977,
+      "cls_TO": "tied",
+      "p_holm_TO": 0.1582771348588861
+    },
+    {
+      "stage": "B",
+      "contrast": "fidT800w minus rbf_cv",
+      "is_primary": true,
+      "model": "medsiglip-448-v2",
+      "cell": "q64",
+      "mean_T": -0.0237616213821558,
+      "cls_T": "tied",
+      "mean_TO": -0.0260423864588631,
+      "cls_TO": "behind",
+      "p_holm_TO": 0.0452442382233327
+    },
+    {
+      "stage": "B",
+      "contrast": "fidT800w minus rbf_cv",
+      "is_primary": true,
+      "model": "rad-dino",
+      "cell": "q64",
+      "mean_T": -0.0266138648279403,
+      "cls_T": "behind",
+      "mean_TO": -0.0342109401545992,
+      "cls_TO": "tied",
+      "p_holm_TO": 0.1282139674232205
+    }
+  ]
+}

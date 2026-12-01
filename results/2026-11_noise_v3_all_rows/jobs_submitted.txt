@@ -1,0 +1,7 @@
+2026-11-20 07:31:54 production submitted at commit fcf061ce after the relay push of fcf061ce
+2026-11-20 07:31:54 array 20-29,50-59 levels base: one job per unit (kernel entries, then fits) 29768143
+2026-11-20 07:50:43 unit 27 (29768143_27) sat on node1705 (RUNNING 9:48 node1705) without a log file (the batch script never started), cancelled by job id; submitted again as 29769142 with node1702 and node1705 excluded
+2026-11-20 11:02:25 aggregation and recount (QSEC_nza_agg): 29781811
+2026-11-20 11:04:00 README wording extended (AUC change at the base level spelled out; no statistic or table changed); aggregation and recount run again: 29781917
+2026-11-20 15:40:54 follow-up tables added after the results were seen (verdicts with one replicate per seed, F1 and AUC), no simulation (QSEC_nza_followup): 29809739
+2026-11-20 16:37:58 follow-up job 29809739 finished (node2507): tables followup_single_replicate_cells.csv and followup_single_replicate_counts.csv and the README section added after the results were seen

@@ -1,0 +1,49 @@
+{
+  "export_commit": "09a0a170",
+  "n_units_checked": 71,
+  "n_different_nodes": 71,
+  "prod_nodes": [
+    "node1339",
+    "node1610",
+    "node1630",
+    "node1805",
+    "node1912",
+    "node1917",
+    "node1920",
+    "node1926",
+    "node2010",
+    "node2013",
+    "node2109",
+    "node2302",
+    "node2319"
+  ],
+  "clean_nodes": [
+    "node2503",
+    "node3112"
+  ],
+  "tolerance": 0.0042,
+  "mean_abs_diffs": {
+    "abs_diff_f1_qsvm": 0.00011821877255967834,
+    "abs_diff_f1_rbf": 3.72485343841972e-05,
+    "abs_diff_f1_lin": 0.00012445946692045073,
+    "abs_diff_auc_qsvm": 3.5552653064950826e-05,
+    "abs_diff_auc_rbf": 3.318152393326638e-05,
+    "abs_diff_delta_rbf": 0.00015546730694387554,
+    "abs_diff_delta_lin": 0.00024267823948012908
+  },
+  "max_abs_diffs": {
+    "abs_diff_f1_qsvm": 0.008393532851737162,
+    "abs_diff_f1_rbf": 0.002644645941278001,
+    "abs_diff_f1_lin": 0.008836622151352003,
+    "abs_diff_auc_qsvm": 0.0002525252525251709,
+    "abs_diff_auc_rbf": 0.0002525252525252819,
+    "abs_diff_delta_rbf": 0.008393532851737162,
+    "abs_diff_delta_lin": 0.008836622151352003,
+    "abs_diff_g_rbf_to_q": 3.6825973916965182e-06,
+    "abs_diff_eff_rank": 0.0011571940219141652
+  },
+  "max_mean_abs_diff": 0.00024267823948012908,
+  "substituted_verdict_changes": 0,
+  "verdict_changes_detail": [],
+  "verdict": "REPRODUCED"
+}

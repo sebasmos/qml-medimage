@@ -1,0 +1,10 @@
+scope,rule,rows_with_a_complemented_p,of_these_with_stored_p_equal_to_1,behind_raw_p_lt_0_05,behind_after_holm,ahead_after_holm,behind_after_holm_among_these_rows
+stored rows (11 Nov 2026),exact relation: 2 x (1 - p + step of the test) (used by the complete version),35,1,2129,353,462,2
+stored rows (11 Nov 2026),"stored expression: 2 x (1 - p), and 1 when the stored p is 1 (b01b_cells.csv: always 1)",35,1,2127,351,462,0
+stored rows (11 Nov 2026),letter of amendment 3: 2 x (1 - p),35,1,2129,353,462,2
+count 1: stored rows and every new row,exact relation: 2 x (1 - p + step of the test) (used by the complete version),1141,589,21711,7052,3891,448
+count 1: stored rows and every new row,"stored expression: 2 x (1 - p), and 1 when the stored p is 1 (b01b_cells.csv: always 1)",1141,589,21124,6711,3891,107
+count 1: stored rows and every new row,letter of amendment 3: 2 x (1 - p),1141,589,21713,7351,3893,747
+count 2: stored rows and first readings of new cells,exact relation: 2 x (1 - p + step of the test) (used by the complete version),912,463,6996,2092,710,410
+count 2: stored rows and first readings of new cells,"stored expression: 2 x (1 - p), and 1 when the stored p is 1 (b01b_cells.csv: always 1)",912,463,6535,1785,710,103
+count 2: stored rows and first readings of new cells,letter of amendment 3: 2 x (1 - p),912,463,6998,2292,712,610

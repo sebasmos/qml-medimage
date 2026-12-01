@@ -1,0 +1,9 @@
+QCM_smoke 29193415 (array 0-4, smoke test, five units, output under /orcd/pool/005/sebasmos/qcm_comparators_work/smoke, not used in any result)
+QCM_run 29196141 (array 0-39, production)
+QCM_run 29196141: tasks 27, 28, 29 (node2103) and 30, 31 (node2300) requeued by id after 10 minutes without a log file; task 0 (node1459) requeued by id (first kernel ridge arm about 100 times slower than on the other nodes, no unit finished); the three nodes excluded for these six tasks
+QCM_run 29196141: tasks 28 and 29 requeued by id a second time after 10 minutes without a log file on node2104; that node excluded for them
+QCM_run 29196141: all 40 tasks completed (exit 0), 200 units, last task ended 15 Nov 2026 12:59 EST
+QCM_agg 29214880 (aggregation, README, checksums)
+QCM_agg 29215518 (aggregation run again after the descriptive additions of RUNBOOK amendment 2; final aggregates, README and checksums)
+QCP_cmptest 29248096 (test of the revised cmp_aggregate.py and cmp_readme.py of RUNBOOK amendment 3, output outside this folder)
+QCP_cmpagg 29248617 (cmp_agg.sbatch after RUNBOOK amendment 3: seed counts with a tie tolerance, README wording, descriptive additions; checksums)

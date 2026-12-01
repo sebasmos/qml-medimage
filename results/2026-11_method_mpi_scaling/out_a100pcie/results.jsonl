@@ -1,0 +1,1 @@
+{"tag": "a100pcie_q128_n200_g1", "q": 128, "n": 200, "pairs": 19900, "ranks": 1, "host": "node3903", "gpu": "NVIDIA A100 80GB PCIe", "exp_s": 0.159, "operand_s": 101.329, "path_s": 1.364, "contract_s": 246.491, "gather_s": 0.001, "total_s": 349.344, "per_rank_pairs": [19900]}

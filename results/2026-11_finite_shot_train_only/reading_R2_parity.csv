@@ -1,0 +1,23 @@
+metric,level,n_cells,behind_holm,ahead_holm,no_difference_holm,behind_raw_p05,ahead_raw_p05,mean_delta_over_cells,min_delta,max_delta,cells_behind
+test_f1,exact,12,2,0,10,3,0,-0.0410289,-0.231641,0.00765169,rad-dino q64 1; medsiglip-v2 q64 1
+test_f1,psd_64,12,12,0,0,12,0,-0.121769,-0.217715,-0.0877941,rad-dino q4 1; rad-dino q8 1; rad-dino q12 1; rad-dino q16 1; rad-dino q64 1; rad-dino q64 1/sqrt(q/16); medsiglip-v2 q4 1; medsiglip-v2 q8 1; medsiglip-v2 q12 1; medsiglip-v2 q16 1; medsiglip-v2 q64 1; medsiglip-v2 q64 1/sqrt(q/16)
+test_f1,psd_256,12,12,0,0,12,0,-0.0883496,-0.230571,-0.0575215,rad-dino q4 1; rad-dino q8 1; rad-dino q12 1; rad-dino q16 1; rad-dino q64 1; rad-dino q64 1/sqrt(q/16); medsiglip-v2 q4 1; medsiglip-v2 q8 1; medsiglip-v2 q12 1; medsiglip-v2 q16 1; medsiglip-v2 q64 1; medsiglip-v2 q64 1/sqrt(q/16)
+test_f1,psd_1024,12,9,0,3,12,0,-0.0578984,-0.23148,-0.0169475,rad-dino q4 1; rad-dino q8 1; rad-dino q12 1; rad-dino q16 1; rad-dino q64 1; rad-dino q64 1/sqrt(q/16); medsiglip-v2 q16 1; medsiglip-v2 q64 1; medsiglip-v2 q64 1/sqrt(q/16)
+test_f1,psd_4096,12,3,0,9,5,0,-0.0441739,-0.232135,0.000916314,rad-dino q64 1; medsiglip-v2 q16 1; medsiglip-v2 q64 1
+test_f1,psd_16384,12,2,0,10,4,0,-0.04183,-0.232994,0.00620119,rad-dino q64 1; medsiglip-v2 q64 1
+test_f1,raw_64,12,12,0,0,12,0,-0.0809094,-0.217733,-0.0450195,rad-dino q4 1; rad-dino q8 1; rad-dino q12 1; rad-dino q16 1; rad-dino q64 1; rad-dino q64 1/sqrt(q/16); medsiglip-v2 q4 1; medsiglip-v2 q8 1; medsiglip-v2 q12 1; medsiglip-v2 q16 1; medsiglip-v2 q64 1; medsiglip-v2 q64 1/sqrt(q/16)
+test_f1,raw_256,12,12,0,0,12,0,-0.0665495,-0.23066,-0.0288323,rad-dino q4 1; rad-dino q8 1; rad-dino q12 1; rad-dino q16 1; rad-dino q64 1; rad-dino q64 1/sqrt(q/16); medsiglip-v2 q4 1; medsiglip-v2 q8 1; medsiglip-v2 q12 1; medsiglip-v2 q16 1; medsiglip-v2 q64 1; medsiglip-v2 q64 1/sqrt(q/16)
+test_f1,raw_1024,12,6,0,6,8,0,-0.0517981,-0.23148,-0.00759026,rad-dino q16 1; rad-dino q64 1; rad-dino q64 1/sqrt(q/16); medsiglip-v2 q16 1; medsiglip-v2 q64 1; medsiglip-v2 q64 1/sqrt(q/16)
+test_f1,raw_4096,12,3,0,9,4,0,-0.0431296,-0.231952,0.00296197,rad-dino q64 1; medsiglip-v2 q16 1; medsiglip-v2 q64 1
+test_f1,raw_16384,12,2,0,10,4,0,-0.041672,-0.232982,0.00737949,rad-dino q64 1; medsiglip-v2 q64 1
+test_auc,exact,12,1,0,11,4,0,-0.00493069,-0.0169458,0.00514378,medsiglip-v2 q16 1
+test_auc,psd_64,12,12,0,0,12,0,-0.113844,-0.131212,-0.0617265,rad-dino q4 1; rad-dino q8 1; rad-dino q12 1; rad-dino q16 1; rad-dino q64 1; rad-dino q64 1/sqrt(q/16); medsiglip-v2 q4 1; medsiglip-v2 q8 1; medsiglip-v2 q12 1; medsiglip-v2 q16 1; medsiglip-v2 q64 1; medsiglip-v2 q64 1/sqrt(q/16)
+test_auc,psd_256,12,12,0,0,12,0,-0.0641655,-0.0765679,-0.0275873,rad-dino q4 1; rad-dino q8 1; rad-dino q12 1; rad-dino q16 1; rad-dino q64 1; rad-dino q64 1/sqrt(q/16); medsiglip-v2 q4 1; medsiglip-v2 q8 1; medsiglip-v2 q12 1; medsiglip-v2 q16 1; medsiglip-v2 q64 1; medsiglip-v2 q64 1/sqrt(q/16)
+test_auc,psd_1024,12,12,0,0,12,0,-0.0265355,-0.0334316,-0.0134504,rad-dino q4 1; rad-dino q8 1; rad-dino q12 1; rad-dino q16 1; rad-dino q64 1; rad-dino q64 1/sqrt(q/16); medsiglip-v2 q4 1; medsiglip-v2 q8 1; medsiglip-v2 q12 1; medsiglip-v2 q16 1; medsiglip-v2 q64 1; medsiglip-v2 q64 1/sqrt(q/16)
+test_auc,psd_4096,12,1,0,11,7,0,-0.0111929,-0.0224259,-0.00565639,medsiglip-v2 q16 1
+test_auc,psd_16384,12,1,0,11,4,0,-0.00677541,-0.0187223,0.00172154,medsiglip-v2 q16 1
+test_auc,raw_64,12,12,0,0,12,0,-0.0725468,-0.0899815,-0.0617159,rad-dino q4 1; rad-dino q8 1; rad-dino q12 1; rad-dino q16 1; rad-dino q64 1; rad-dino q64 1/sqrt(q/16); medsiglip-v2 q4 1; medsiglip-v2 q8 1; medsiglip-v2 q12 1; medsiglip-v2 q16 1; medsiglip-v2 q64 1; medsiglip-v2 q64 1/sqrt(q/16)
+test_auc,raw_256,12,12,0,0,12,0,-0.0436854,-0.0557051,-0.0275924,rad-dino q4 1; rad-dino q8 1; rad-dino q12 1; rad-dino q16 1; rad-dino q64 1; rad-dino q64 1/sqrt(q/16); medsiglip-v2 q4 1; medsiglip-v2 q8 1; medsiglip-v2 q12 1; medsiglip-v2 q16 1; medsiglip-v2 q64 1; medsiglip-v2 q64 1/sqrt(q/16)
+test_auc,raw_1024,12,12,0,0,12,0,-0.021351,-0.0299276,-0.0134467,rad-dino q4 1; rad-dino q8 1; rad-dino q12 1; rad-dino q16 1; rad-dino q64 1; rad-dino q64 1/sqrt(q/16); medsiglip-v2 q4 1; medsiglip-v2 q8 1; medsiglip-v2 q12 1; medsiglip-v2 q16 1; medsiglip-v2 q64 1; medsiglip-v2 q64 1/sqrt(q/16)
+test_auc,raw_4096,12,1,0,11,5,0,-0.0101129,-0.0218076,-0.00327811,medsiglip-v2 q16 1
+test_auc,raw_16384,12,1,0,11,4,0,-0.00652273,-0.0186181,0.00223413,medsiglip-v2 q16 1

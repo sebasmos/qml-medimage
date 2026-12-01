@@ -1,0 +1,32 @@
+# Jobs of results/2026-11_candidate_leads_new_data (run 17). Job id, name, what it ran. Times EST.
+# Nodes excluded from every job after the first ones: work/qrp_candidates/exclude_nodes.txt (the list of the job file of
+# results/2026-11_favourable_regime_large_q and the nodes below that accepted a job and wrote no log).
+QRP_draws earlier draft  21 Nov morning: step 0 of an earlier draft of qrp_draws.py (before the second design); its output was moved to work/qrp_candidates/old_drafts_2026-11-21_1039/ and is not used
+30066908  QRP_draws  22 Nov 09:05: step 0; on node1602 for ten minutes without a log, ended by its job id; node1602 excluded
+30067614  QRP_draws  step 0 (qrp_pool_counts.json, draws), completed on node1621
+30067767  QRP_unit   WHAT=check --array=0,1,5,6,7 mit_quicktest: 5, 6, 7 completed; 0 and 1 reached the 15-minute limit on node1612 without a log; node1612 excluded
+30067773  QRP_unit   WHAT=check --array=2-4,8-10: completed
+30069178  QRP_unit   WHAT=check --array=0,1 again: completed (node1609)
+30069519  QRP_agg    STEP=check; on node1619 for thirteen minutes without a log, ended by its job id; node1619 excluded
+30070155  QRP_agg    STEP=check: qrp_pipeline_check.csv, qrp_aggregator_check.csv (node1608)
+30070250  QRP_unit   WHAT=check --array=8,9 --nodelist=node1408 OUTSUFFIX=_on1408: the replacement units at 128 and 256 qubits on the CPU type of the unmodified run (section 7); identical to it
+30070251  QRP_unit   WHAT=check --array=2,3 --nodelist=node1633 OUTSUFFIX=_on1633: the unmodified units at 128 and 256 qubits on the CPU type of the replacement run (section 7); identical to it
+30070624  QRP_unit   WHAT=prod --array=0-149%45 (the first 150 of the 200 jobs; the submit limit of 256 jobs per user on mit_preemptable), excluded nodes of work/qrp_candidates/exclude_nodes.txt: production (22 Nov, after commit c56ce664)
+30071017  QRP_unit   WHAT=prod --array=150-190%20: production jobs 150 to 190 (submit limit), same excluded nodes
+30071250  QRP_unit   WHAT=prod --array=191-199: the last 9 production jobs, same excluded nodes
+  2026-11-22 10:24 to 10:25: 30071017_159, _164, _169, _174, _179, _184, _189 and 30071250_194, _199 (F_C20_S_d11 to d19) FAILED: the source decoded draw numbers 10 to 19 to another cell (deviation 1 of PREREGISTRATION.md)
+  2026-11-22 10:50: own job 30071017_154 (F_C20_S_d10) ended by its job id after 26 minutes on the wrong cell (deviation 1)
+30072864  QRP_fixtest  --nodelist=node1315: F_C20_S_d0 with the changed qrp_run.py into work/qrp_candidates/parts_fixtest; identical to the stored part file in all 23 columns
+30072949  QRP_unit   WHAT=prod --array=154,159,...,199: F_C20_S_d10 to d19 again with the code of commit b42625e6 (deviation 1)
+  30072949_194 (F_C20_S_d18): first run on node1620 10:51:57 wrote its part file (code b42625e6) and was preempted at 10:52:10 before it exited; the requeued run (node1315) found the unit present and skipped it, so its log, which the requeue rewrote, shows no fit
+  2026-11-22 11:16: 30070624_22, _23 (node3105) and _44, _45, _46 (node2007) reached the one-hour limit without a log; 30070624_25 (S_B7_S_d5, node1338, AMD EPYC 7352) reached it after 16 of its 20 units; node2007 and node3105 excluded
+30074227  QRP_unit   WHAT=prod --array=22,23,25,44,45,46 --time=02:00:00: the six jobs again (resume from their stored units)
+  2026-11-22 11:24: 30070624_63, _64 (node1616), _65 (node1622), _69 (node3103), _70 to _73 (node3105) reached the one-hour limit without a log; _27 and _32 (0 of 3 units) and _30 (9 of 20) reached it on node1404; the four nodes excluded
+30074481  QRP_unit   WHAT=prod --array=27,30,32,63,64,65,69,70,71,72,73 --time=02:00:00: these eleven jobs again (resume from their stored units)
+  2026-11-22 11:32: own jobs 30070624_80, _81, _84, _89, _100 and 30071017_152, _153 ended by their job ids after 52 to 60 minutes without a log and without a running batch step (sstat empty), on node1300, node1301, node1312, node1622, node1918 and node2007; node1300, node1301, node1312 and node1918 excluded
+30074556  QRP_unit   WHAT=prod --array=80,81,84,89,100,152,153 --time=02:00:00: these seven jobs again
+  2026-11-22 11:29: 30071250_191 (L_C20_S_d18_ra_Cardiomegaly) reached the one-hour limit on node1704 with 0 of 3 units (85 CPU minutes in 55 minutes of wall time); node1704 excluded
+30075894  QRP_unit   WHAT=prod --array=191 --time=02:00:00: this job again
+30079286  QRP_agg    STEP=tables: tables, verdicts, README and sentences, once, with all 1,500 units present
+30079515  QRP_recount  the independent recount (qrp_recount.py, written without reading qrp_aggregate.py) of every verdict, compared with qrp_cells.csv and qrp_family_test.csv
+  recount 30079515: qrp_recount.csv against qrp_cells.csv and qrp_family_test.csv: 50 of 50 cell rows agree on draws, mean difference, one- and two-sided p and both Holm-adjusted p; 100 of 100 verdicts and words agree (stored-lead and strongest-comparator rows; the main table keeps the word and the verdict in separate columns); 6 of 6 family tests agree on draws, mean share, p and statement

@@ -1,0 +1,9 @@
+seeds_set,classifier,grid,grid_points,axis,side,edge_value,units,picks_on_edge,share
+disc,r2_tuned,ext,30,C,low,0.01,150,0,0.0
+disc,r2_tuned,ext,30,C,high,100.0,150,63,0.42
+disc,r2_tuned,ext,30,beta,low,0.0625,150,47,0.31333333333333335
+disc,r2_tuned,ext,30,beta,high,2.0,150,0,0.0
+disc,r2_tuned_base,base,20,C,low,0.01,150,0,0.0
+disc,r2_tuned_base,base,20,C,high,100.0,150,17,0.11333333333333333
+disc,r2_tuned_base,base,20,beta,low,0.25,150,100,0.6666666666666666
+disc,r2_tuned_base,base,20,beta,high,2.0,150,0,0.0

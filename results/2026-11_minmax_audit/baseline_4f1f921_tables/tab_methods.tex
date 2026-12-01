@@ -1,0 +1,42 @@
+% src: results/2026-11_method_trained_kernel/summary.md
+% src: results/2026-11_method_geometry_guided/summary.md
+% src: results/2026-11_method_reopen_dead_ends/summary.md
+% src: results/2026-11_method_stacking_diversity/summary.md
+% src: results/2026-11_method_subgroup_behaviour/summary.md
+% data: data/n1_summary.md <- results/2026-11_method_reopen_dead_ends/summary.md (commit 1f8ee70fb5, md5 6c5ce357f52b728f3a1905379f5ebc56)
+% data: data/n2_summary.md <- results/2026-11_method_stacking_diversity/summary.md (commit a7e8d8ecbe, md5 ab635cfbbe073bd7767ea6300519bcd5)
+% data: data/n4_summary.md <- results/2026-11_method_subgroup_behaviour/summary.md (commit 180c99534a, md5 098e368a89d54a28336ec6299aaab991)
+% data: data/s1_summary.md <- results/2026-11_method_trained_kernel/summary.md (commit f5e081fbe6, md5 45aa9a3813f6d0aaf525ad0d5aacc591)
+% data: data/s2_summary.md <- results/2026-11_method_geometry_guided/summary.md (commit de03e6702f, md5 90b31a947b5c2ced389c432e143e467c)
+\begin{sidewaystable}[!htbp]
+\centering\footnotesize
+\caption{Methods tested to improve on the fixed balanced QSVM: mean test F1 over the cells each method ran on, against the same-cell classical baselines.}
+\label{tab:methods}
+\setlength{\tabcolsep}{2.5pt}\renewcommand{\arraystretch}{1.15}
+\fit{\begin{tabular}{llccccccccrl}
+\toprule
+\multirow{2}{*}{\textbf{Group}} & \multirow{2}{*}{\textbf{Method (variant)}} & \multirow{2}{*}{\textbf{Cells}} & \multicolumn{4}{c}{\textbf{Mean test F1}} & \multirow{2}{*}{\textbf{\shortstack{$\Delta$ vs\\best}}} & \multicolumn{3}{c}{\textbf{Tests at $p<0.05$}} & \multirow{2}{*}{\textbf{Result}} \\
+\cmidrule(lr){4-7}\cmidrule(lr){9-11}
+ & & & Method & Linear & RBF & \shortstack{QSVM\\$\beta{=}1$} & & Wins & Losses & Of & \\
+\midrule
+Trained & Trained kernel (alignment) & 8 & \pcn{0.539}{53.9} & \pcn{0.535}{53.5} & \pcn{0.539}{53.9} & \pcn{0.536}{53.6} & \tcell{\pcn{0.000}{0.0}} & \tcell{3} & \tcell{2} & \tcell{40} & \tcell{tie} \\
+\midrule
+Selected & Selected kernel, rule A & 10 & \pcn{0.530}{53.0} & \pcn{0.534}{53.4} & \pcn{0.537}{53.7} & \pcn{0.532}{53.2} & \tcell{$-$\pcn{0.007}{0.7}} & \tcell{0} & \tcell{1} & \tcell{30} & \tcell{tie} \\
+ & Selected kernel, rule B & 10 & \pcn{0.532}{53.2} & \pcn{0.534}{53.4} & \pcn{0.537}{53.7} & \pcn{0.532}{53.2} & \tcell{$-$\pcn{0.005}{0.5}} & \tcell{0} & \tcell{0} & \tcell{30} & \tcell{tie} \\
+ & Selected kernel, rule C & 10 & \pcn{0.532}{53.2} & \pcn{0.534}{53.4} & \pcn{0.537}{53.7} & \pcn{0.532}{53.2} & \tcell{$-$\pcn{0.006}{0.6}} & \tcell{0} & \tcell{0} & \tcell{30} & \tcell{tie} \\
+\midrule
+Reopened & Angle scale $\beta$ & 6 & \pcn{0.521}{52.1} & \pcn{0.520}{52.0} & \pcn{0.521}{52.1} & \pcn{0.523}{52.3} & \tcell{$-$\pcn{0.001}{0.1}} & \tcell{2} & \tcell{7} & \tcell{48} & \tcell{tie} \\
+ & Repeated blocks & 6 & \pcn{0.517}{51.7} & \pcn{0.520}{52.0} & \pcn{0.521}{52.1} & \pcn{0.523}{52.3} & \tcell{$-$\pcn{0.004}{0.4}} & \tcell{2} & \tcell{4} & \tcell{24} & \tcell{tie} \\
+ & Projected kernel & 6 & \pcn{0.518}{51.8} & \pcn{0.520}{52.0} & \pcn{0.521}{52.1} & \pcn{0.523}{52.3} & \tcell{$-$\pcn{0.003}{0.3}} & \tcell{0} & \tcell{128} & \tcell{144} & \tcell{tie (Bloch-vector variant)} \\
+ & Three-DOF map & 6 & \pcn{0.550}{55.0} & \pcn{0.555}{55.5} & \pcn{0.558}{55.8} & \pcn{0.523}{52.3} & \tcell{$-$\pcn{0.008}{0.8}} & \tcell{0} & \tcell{2} & \tcell{12} & \tcell{tie} \\
+ & Dense encoding & 6 & \pcn{0.521}{52.1} & \pcn{0.543}{54.3} & \pcn{0.547}{54.7} & \pcn{0.523}{52.3} & \lcell{$-$\pcn{0.026}{2.6}} & \lcell{0} & \lcell{10} & \lcell{12} & \lcell{below baselines} \\
+\midrule
+Stacking & Stack + QSVM $\beta=1$ & 8 & \pcn{0.539}{53.9} & \pcn{0.535}{53.5} & \pcn{0.538}{53.8} & \pcn{0.536}{53.6} & \tcell{+\pcn{0.001}{0.1}} & \tcell{0} & \tcell{0} & \tcell{8} & \tcell{tie (vs stack)} \\
+ & Stack + QSVM $\beta=\frac14$ & 8 & \pcn{0.540}{54.0} & \pcn{0.535}{53.5} & \pcn{0.538}{53.8} & \pcn{0.536}{53.6} & \tcell{+\pcn{0.002}{0.2}} & \tcell{0} & \tcell{1} & \tcell{8} & \tcell{tie (vs stack)} \\
+ & Stack + RBF $\times4$ & 8 & \pcn{0.540}{54.0} & \pcn{0.535}{53.5} & \pcn{0.538}{53.8} & \pcn{0.536}{53.6} & \tcell{+\pcn{0.002}{0.2}} & \tcell{0} & \tcell{0} & \tcell{8} & \tcell{tie (vs stack)} \\
+\midrule
+Subgroups & Subgroup behaviour (worst-group AUC gap) & 6 & \pcn{0.533}{53.3} & \pcn{0.532}{53.2} & \pcn{0.534}{53.4} & \pcn{0.533}{53.3} & \tcell{$-$\pcn{0.001}{0.1}} & \tcell{0} & \tcell{0} & \tcell{12} & \tcell{0 of 12 cells} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Groups: trained kernel, geometry-selected kernel, reopened variants, stacking, subgroup behaviour. Linear and RBF: balanced SVMs on the same features (cross-validated RBF for the trained and the selected kernel). Tests: paired tests at $p<0.05$ against those baselines (reopened variants: one-sided, all variants, same-feature linear and RBF; stacking: against the classical stack; subgroups: cells set in the protocol). The rows of the reopened variants show the variant with the best mean F1. For the projected kernel the row is the Bloch-vector variant, while 125 of the 128 losses belong to the variants built from Z expectations alone, which are below both baselines. \tieswatch{}\,no gain over the baselines\quad \colorbox{lossred}{\strut\ \ }\,below the baselines. Proportions in percent; differences in percentage points.}
+\end{sidewaystable}

@@ -1,0 +1,21 @@
+id,component,test,result
+T01,Projected-kernel Bloch vectors of the product-state circuit,"test_pqk_mps.py: against the statevector simulator, 1 to 10 qubits, finite at 256","Pass, 1.6e-15"
+T02,"Matrix-product-state simulator (norms, fidelity Gram, Bloch vectors; ZZ and hardware-efficient circuits)",test_mps_general.py: against the exact simulator up to 10 qubits,"Pass, 1.2e-14"
+T03,GPU against CPU kernels,test_gpu_vs_cpu.py and test_mps_general.py gpu on a GPU node,"Pass (3 Nov): GPU against CPU kernels to 2.5e-12 relative up to 256 qubits, simulator to 7.9e-14; the repository suite on a GPU node gives 88 passed, 2 failed (both fail on main), 4 skipped (a data file)"
+T04,Feature maps of the public-data replication,test_q2sar_kernels.py: against independently built qiskit circuits,"Pass, 1.1e-15"
+T05,Two-qubit reduced-state features,"test_pair_features.py: against Pauli strings, the one-qubit code and qiskit partial traces","Pass, 6.7e-16"
+T06,"Median-calibrated kernels, search tie-breaking, exponential footing",test_new_controls.py (synthetic data),Pass
+T07,"Exact sign-flip p, Holm, bootstrap interval",test_new_controls.py: against scipy's exact permutation test and a step-down reference; equal in three aggregators; 88 percent coverage; 4.8 percent false positives under the null,Pass
+T08,Every cited number against the files,check_readme_claims.py (116 claims) and fill_readme.py --check (all macros resolve),Pass
+T09,Aggregation is reproducible,aggregate_b.py rerun on 3 Nov: every table identical,Pass
+T10,Pipeline reproduces stored values,"Recomputation in H1, H2 and E1 (6,800, 6,800 and 240 values)","Pass, except near-tie exceptions (B20)"
+T11,No fitted step uses test rows or test labels,Independent audit by code reading; MinMax on train plus test features is label-free and disclosed,Pass; empirical check in N1
+T12,No patient in both training and test rows of a split,patient_overlap.py: no seed file repeats a patient,"Pass, 0 of 40 files"
+T13,Negative control: the pipeline returns chance on permuted labels,Control N1 (240 runs),"Done (3 Nov): no leakage detected, p-values calibrated (35 methods at chance, largest z 1.08; 2.0 percent of 148 contrasts below p 0.05, none after Holm)"
+T14,Positive control at 4 to 12 qubits,C1 planted-signal control,Done; capped by the AUC ceiling
+T15,Positive control at 64 to 256 qubits,Control P1,"Done (3 Nov): detects a planted projected-kernel advantage of +0.0026 / +0.0044 AUC at 64 to 256 qubits, RBF-planted control within 0.001; the real-data intervals end below the planted edge, so an advantage of that size is excluded for the projected kernel, narrowly"
+T16,Grid truncation of the tuned kernels,E1 (projected kernel of the product-state circuit) and E2 (entangling circuits),Done (3 Nov): three more octaves of angle scale change the tuned projected kernels of the entangling circuits by at most 0.0001 AUC; the lower-bound caveat is replaced by the measurement
+T17,Effect of the transductive MinMax step,Control L1,"Done (3 Nov): not immaterial by the rule: one of 12 contrasts moves by 0.0025 (tuned fidelity kernel minus tuned RBF, MedSigLIP, 64 qubits, +0.0010 to -0.0016); every quantum-minus-RBF contrast is non-positive without the transductive step"
+T18,Repository pytest suite,tests/ on a login node and on a GPU node,"Pass (3 Nov): GPU against CPU kernels to 2.5e-12 relative up to 256 qubits, simulator to 7.9e-14; the repository suite on a GPU node gives 88 passed, 2 failed (both fail on main), 4 skipped (a data file)"
+T19,Hamiltonian-evolution circuit of the matrix-product-state simulator (F1),"test_mps_fam.py: against qiskit statevectors, 4 to 10 qubits, 1 to 3 repetitions, CPU and GPU; a bond dimension below the exact one reports a discarded weight","Pass, 2.2e-14 (CPU), 9.5e-14 (GPU)"
+T20,XGBoost comparator (XGB1),"run_xgb.py asserts that the q-feature and whole-embedding sets are on the same rows; its pairing with the stored B results is by (encoder, q, seed)","Pass (3 Nov): the baseline means in the XGB1 tables equal those of B for the same cells (28 cells, largest difference 0.00007, rounding)"

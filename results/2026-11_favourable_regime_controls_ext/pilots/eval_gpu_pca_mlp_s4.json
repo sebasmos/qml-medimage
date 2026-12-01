@@ -1,0 +1,58 @@
+{
+  "stage": "pca_mlp_s4",
+  "pilot_type": "gpu",
+  "label_a": "orcd_cpu",
+  "label_b": "brev_gpu",
+  "n_expected": 20,
+  "n_compared": 20,
+  "missing_a": [],
+  "missing_b": [],
+  "complete": true,
+  "n_same_hyperparams": 11,
+  "score_tolerance": 0.0042,
+  "max_score_diff_overall": 0.054118346714243204,
+  "max_score_diff_by_metric": {
+    "cv_acc": 0.0031759477850300533,
+    "acc": 0.050632911392405,
+    "bacc": 0.051367911085779316,
+    "f1": 0.054118346714243204,
+    "auc": 0.01738387004844677
+  },
+  "passed": false,
+  "hosts_a": [
+    "orcd:node1336",
+    "orcd:node1917",
+    "orcd:node2427",
+    "orcd:node3008",
+    "orcd:node3009",
+    "orcd:node3203",
+    "orcd:node3205",
+    "orcd:node3208",
+    "orcd:node3302",
+    "orcd:node3403",
+    "orcd:node3409",
+    "orcd:node3503",
+    "orcd:node3616",
+    "orcd:node4002",
+    "orcd:node4006",
+    "orcd:node4414",
+    "orcd:node4415",
+    "orcd:node5200"
+  ],
+  "hosts_b": [
+    "mit-critical-data-1:brev-pzwlliwrl"
+  ],
+  "backends_a": [
+    "cpu_sklearn"
+  ],
+  "backends_b": [
+    "gpu_fp64"
+  ],
+  "total_wall_s_a": 255240.48,
+  "total_wall_s_b": 111035.46,
+  "total_cpu_hours_a": 1134.4021,
+  "total_cpu_hours_b": 30.8432,
+  "total_gpu_hours_b": 30.8432,
+  "est_380u_cpu_hours_a": 21553.64,
+  "est_380u_gpu_hours_b": 586.02
+}

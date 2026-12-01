@@ -1,0 +1,56 @@
+{
+  "export_commit": "8eeaf68d5f56688a7254d75db65b927419c9723c",
+  "check_seed": 0,
+  "passed_cells": {
+    "fid": [
+      4,
+      8,
+      12
+    ],
+    "pqk": [
+      4,
+      8,
+      12,
+      64
+    ]
+  },
+  "n_runs_checked": 8,
+  "n_different_nodes": 8,
+  "prod_nodes": [
+    "node1317",
+    "node1323",
+    "node1326",
+    "node1345",
+    "node1911",
+    "node2302"
+  ],
+  "clean_nodes": [
+    "node1314",
+    "node1339"
+  ],
+  "tolerance": 0.0042,
+  "mean_abs_diffs": {
+    "abs_diff_fidT": 0.0009817891092991915,
+    "abs_diff_fidU": 7.014590347925731e-05,
+    "abs_diff_fidT_minus_fidU": 0.0010519350127784488,
+    "abs_diff_fidT_minus_rbf_cv": 0.0009817891092991915,
+    "abs_diff_pqkT": 0.0014979742201127605,
+    "abs_diff_pqkU": 6.306792827878716e-05,
+    "abs_diff_pqkT_minus_pqkU": 0.001476993833921511,
+    "abs_diff_pqkT_minus_rbf_cv": 0.0014979742201127605
+  },
+  "max_abs_diffs": {
+    "abs_diff_fidT": 0.005471380471380516,
+    "abs_diff_fidU": 0.0002525252525252819,
+    "abs_diff_fidT_minus_fidU": 0.005639730639730778,
+    "abs_diff_fidT_minus_rbf_cv": 0.005471380471380516,
+    "abs_diff_pqkT": 0.008534136546184734,
+    "abs_diff_pqkU": 0.00016835016835026195,
+    "abs_diff_pqkT_minus_pqkU": 0.00845046854082998,
+    "abs_diff_pqkT_minus_rbf_cv": 0.008534136546184734
+  },
+  "max_mean_abs_diff": 0.0014979742201127605,
+  "substituted_verdict_changes": 0,
+  "verdict_changes_detail": [],
+  "verdict": "REPRODUCED"
+}

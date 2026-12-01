@@ -1,0 +1,19 @@
+model,q,source,dimension_of_the_reduced_features,n_units,n_train_min,n_train_max,n_train_mean,n_test_min,n_test_max
+medsiglip-448-v2,4,stored qubit count,4,20,1895,1897,1896.15,237,238
+medsiglip-448-v2,6,stored qubit count,6,20,1895,1897,1896.15,237,238
+medsiglip-448-v2,8,stored qubit count,8,20,1895,1897,1896.15,237,238
+medsiglip-448-v2,11,stored qubit count,11,20,1895,1897,1896.15,237,238
+medsiglip-448-v2,16,stored qubit count,16,20,1895,1897,1896.15,237,238
+medsiglip-448-v2,20,this run,20,20,1895,1897,1896.15,237,238
+medsiglip-448-v2,24,this run,24,20,1895,1897,1896.15,237,238
+medsiglip-448-v2,28,this run,28,20,1895,1897,1896.15,237,238
+medsiglip-448-v2,32,this run,32,20,1895,1897,1896.15,237,238
+rad-dino,4,stored qubit count,4,20,1895,1897,1896.1,237,238
+rad-dino,6,stored qubit count,6,20,1895,1897,1896.1,237,238
+rad-dino,8,stored qubit count,8,20,1895,1897,1896.1,237,238
+rad-dino,11,stored qubit count,11,20,1895,1897,1896.1,237,238
+rad-dino,16,stored qubit count,16,20,1895,1897,1896.1,237,238
+rad-dino,20,this run,20,20,1895,1897,1896.1,237,238
+rad-dino,24,this run,24,20,1895,1897,1896.1,237,238
+rad-dino,28,this run,28,20,1895,1897,1896.1,237,238
+rad-dino,32,this run,32,20,1895,1897,1896.1,237,238

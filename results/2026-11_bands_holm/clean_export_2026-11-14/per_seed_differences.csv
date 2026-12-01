@@ -1,0 +1,5 @@
+arm,file,kind,rows,rows_differing_test_f1,share_differing_test_f1,max_abs_diff_test_f1,rows_differing_test_auc,rows_test_auc_moved_above_0_001,max_abs_diff_test_auc,rows_differing_hyperparams
+disc,2026-11_bands_holm/refit_rerun_v2/all_results.csv,"rerun cells (bands A, B)",3190,21,0.0065830721003134795,0.016545601291364065,1085,179,0.30257086354647345,41
+disc,2026-11_bands_holm/refit_best_classical/all_results.csv,best-classical cells (band C),520,43,0.08269230769230769,0.04274179888205076,126,23,0.045223146105549006,12
+holdout,2026-11_bands_holdout/rerun_v2_holdout/all_results.csv,"rerun cells (bands A, B)",3190,31,0.009717868338557993,0.022510822510822426,939,154,0.2285714285714286,38
+holdout,2026-11_bands_holdout/best_classical_holdout/all_results_classical.csv,best-classical cells (band C),400,41,0.1025,0.025910931174089158,108,29,0.011891709538669026,19

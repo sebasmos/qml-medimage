@@ -1,0 +1,4 @@
+band,headline_families,R1_all,R2_all,replicates,family_verdicts_disc,family_verdicts_hold
+A,A,True,True,True,ahead,ahead
+B,B1 B2 B3,True,True,True,not separated not separated not separated,not separated not separated not separated
+C,C-pooled,False,True,False,behind,behind

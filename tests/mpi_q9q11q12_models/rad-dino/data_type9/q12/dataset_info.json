@@ -1,0 +1,45 @@
+{
+  "experiment": {
+    "type": "QSVM",
+    "date": "2026-04-07 20:33:27",
+    "qubits": 12
+  },
+  "data": {
+    "source_path": "/orcd/pool/006/lceli_shared/DATASET/qml-mimic-cxr-embeddings/rad-dino-embeddings/20-seeds/seed_0/data_type9_n2370_seed0_rad_dino.parquet",
+    "source_filename": "data_type9_n2370_seed0_rad_dino.parquet"
+  },
+  "output": {
+    "path": "/orcd/pool/005/sebasmos/code/QML-MedImage/tests/mpi_q9q11q12_models/rad-dino/data_type9/q12"
+  },
+  "seed": 0,
+  "qubits": 12,
+  "samples": {
+    "total": 2370,
+    "train": 1896,
+    "val": 237,
+    "test": 237,
+    "split_ratio": "80/10/10"
+  },
+  "features": {
+    "original": 768,
+    "after_pca": 12
+  },
+  "classes": [
+    "Medicaid_Medicare",
+    "Private"
+  ],
+  "class_distribution": {
+    "train": {
+      "Medicaid_Medicare": 1319,
+      "Private": 577
+    },
+    "val": {
+      "Medicaid_Medicare": 165,
+      "Private": 72
+    },
+    "test": {
+      "Medicaid_Medicare": 165,
+      "Private": 72
+    }
+  }
+}

@@ -1,0 +1,5 @@
+scope,version,rows,rows_left_out,contrasts,families,cells,ahead_on_mean,behind_on_mean,ahead_after_holm,cells_ahead_after_holm,behind_after_holm,cells_behind_after_holm
+count 1: stored rows and every new row,V1 all stored contrasts,as counted,0,89288,3821,31824,40953,48168,3891,1977,7052,3809
+count 1: stored rows and every new row,V1 all stored contrasts,without the rows counted only because a stored pick differs while every stored test score is equal,18,89270,3821,31824,40937,48166,3882,1977,7052,3809
+count 2: stored rows and first readings of new cells,V1 all stored contrasts,as counted,0,31824,1770,31824,15514,16196,710,710,2092,2092
+count 2: stored rows and first readings of new cells,V1 all stored contrasts,without the rows counted only because a stored pick differs while every stored test score is equal,0,31824,1770,31824,15514,16196,710,710,2092,2092

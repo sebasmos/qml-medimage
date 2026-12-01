@@ -1,0 +1,8 @@
+check,value,expected,agree
+rows rebuilt from the 24 source files,10049,10049,1
+families rebuilt,422,422,1
+source files read,24,24,1
+rows of the stored advantages_cells.csv,10049,10049,1
+same columns in the same order as the stored table,1,1,1
+"rows that differ from the stored table (every column, read back from CSV)",0,0,1
+md5 of the rebuilt CSV text equals the md5 of the stored file,1,1,1

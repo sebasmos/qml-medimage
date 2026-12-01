@@ -1,0 +1,30 @@
+{
+  "experiment": "2026-11_method_trained_kernel_train_only",
+  "export_commit": "66d0060b3955a74a35ed1da68c7f76c0005e4bf0",
+  "units_checked": 18,
+  "total_units": 180,
+  "fraction_checked": 0.1,
+  "prod_nodes": [
+    "node1309",
+    "node1314",
+    "node1323",
+    "node1324",
+    "node1366",
+    "node1378",
+    "node1412",
+    "node1621",
+    "node1702"
+  ],
+  "clean_nodes": [
+    "node1342",
+    "node1397"
+  ],
+  "strictly_disjoint_nodes": true,
+  "mean_abs_diff_f1": 0.0,
+  "max_abs_diff_f1": 0.0,
+  "mean_abs_diff_auc": 1.400100965027863e-05,
+  "max_abs_diff_auc": 8.417508417513098e-05,
+  "tolerance_f1_auc": 0.0042,
+  "substituted_holm_mismatches": 0,
+  "verdict": "REPRODUCED"
+}

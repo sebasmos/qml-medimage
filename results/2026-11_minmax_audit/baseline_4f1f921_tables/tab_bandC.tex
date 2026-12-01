@@ -1,0 +1,25 @@
+% src: results/2026-11_method_best_classical/ (comparison.csv; selection = cv, qsvm = qsvm_bal)
+% src: copied to data/r1_comparison.csv when the job finishes
+% data: data/r1_comparison.csv <- results/2026-11_method_best_classical/comparison.csv (commit 07b105f5d4, md5 6237c30c28c404f31c898b350d2f3e27)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{Band C, best tuned classical model (logistic regression, RBF SVM, random forest, gradient boosting, MLP; each CV-tuned, best chosen by CV F1 on the training split) against the balanced QSVM ($C=1$, untuned).}
+\label{tab:bandC}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{llcccrccrcccr}
+\toprule
+\multirow{2}{*}{\textbf{Encoder}} & \multirow{2}{*}{\textbf{$q$}} & \multirow{2}{*}{\textbf{QSVM F1}} & \multicolumn{3}{c}{\textbf{PCA-$q$ features}} & \multicolumn{3}{c}{\textbf{Full embedding}} & \multicolumn{4}{c}{\textbf{Pooled (strictest)}} \\
+\cmidrule(lr){4-6}\cmidrule(lr){7-9}\cmidrule(lr){10-13}
+ & & & Best classical & $\Delta$ F1 & $p$ & Best classical & $\Delta$ F1 & $p$ & Best classical & $\Delta$ F1 & W/T/L & $p$ \\
+\midrule
+\multirow{3}{*}{MedSigLIP v2} & 4 & \pcn{0.506}{50.6} & \pcn{0.496}{49.6} & \scell{+\pcn{0.010}{1.0}} & \scell{0.035} & \pcn{0.584}{58.4} & \slcell{$-$\pcn{0.078}{7.8}} & \slcell{0.002} & \pcn{0.584}{58.4} & \slcell{$-$\pcn{0.078}{7.8}} & \slcell{0/0/10} & \slcell{0.002} \\
+ & 8 & \pcn{0.523}{52.3} & \pcn{0.533}{53.3} & \lcell{$-$\pcn{0.011}{1.1}} & \lcell{0.203} & \pcn{0.584}{58.4} & \slcell{$-$\pcn{0.061}{6.1}} & \slcell{0.002} & \pcn{0.584}{58.4} & \slcell{$-$\pcn{0.061}{6.1}} & \slcell{0/0/10} & \slcell{0.002} \\
+ & 16 & \pcn{0.550}{55.0} & \pcn{0.566}{56.6} & \lcell{$-$\pcn{0.016}{1.6}} & \lcell{0.102} & \pcn{0.584}{58.4} & \slcell{$-$\pcn{0.034}{3.4}} & \slcell{0.020} & \pcn{0.572}{57.2} & \lcell{$-$\pcn{0.023}{2.3}} & \lcell{3/0/7} & \lcell{0.102} \\
+\midrule
+\multirow{3}{*}{RAD-DINO} & 4 & \pcn{0.522}{52.2} & \pcn{0.523}{52.3} & \lcell{$-$\pcn{0.001}{0.1}} & \lcell{0.754} & \pcn{0.565}{56.5} & \slcell{$-$\pcn{0.043}{4.3}} & \slcell{0.004} & \pcn{0.565}{56.5} & \slcell{$-$\pcn{0.043}{4.3}} & \slcell{1/0/9} & \slcell{0.004} \\
+ & 8 & \pcn{0.539}{53.9} & \pcn{0.528}{52.8} & \scell{+\pcn{0.011}{1.1}} & \scell{0.047} & \pcn{0.565}{56.5} & \slcell{$-$\pcn{0.026}{2.6}} & \slcell{0.029} & \pcn{0.565}{56.5} & \slcell{$-$\pcn{0.026}{2.6}} & \slcell{2/0/8} & \slcell{0.029} \\
+ & 16 & \pcn{0.557}{55.7} & \pcn{0.550}{55.0} & \wcell{+\pcn{0.007}{0.7}} & \wcell{0.486} & \pcn{0.565}{56.5} & \lcell{$-$\pcn{0.008}{0.8}} & \lcell{0.531} & \pcn{0.565}{56.5} & \lcell{$-$\pcn{0.008}{0.8}} & \lcell{4/1/5} & \lcell{0.531} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{\keyall{} Cells at $\beta=1$ (6 of the 12 cells of the family), first run of this grid; the family-level numbers of the main text come from the refit and include $\beta=\frac14$. The QSVM is not tuned, the classical models are, which favours the classical side. Proportions in percent; differences in percentage points.}
+\end{table}

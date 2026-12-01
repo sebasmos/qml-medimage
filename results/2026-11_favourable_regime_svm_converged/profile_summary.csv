@@ -1,0 +1,10 @@
+unit,host,cpus,limit_sec,same_rows_as_stored,quantum_svm_cv_fits_at_cap,quantum_svm_stored_cv_fits_at_cap,quantum_svm_same_pick_as_stored,quantum_svm_absdiff_test_acc_vs_stored,linear_svm_cv_fits_at_cap,linear_svm_stored_cv_fits_at_cap,linear_svm_same_pick_as_stored,linear_svm_absdiff_test_acc_vs_stored,rbf_svm_cv_fits_at_cap,rbf_svm_stored_cv_fits_at_cap,rbf_svm_same_pick_as_stored,rbf_svm_absdiff_cv_acc_vs_stored,rbf_svm_absdiff_test_acc_vs_stored,fits_at_cap_run_with_no_cap,ended_with_no_cap,not_ended_within_limit,seconds_median,seconds_max,iterations_median,iterations_max,iterations_max_over_the_stored_cap
+medsiglip-448-v2_bsp_r2_q11_s3,node1911,32,3600.0,1,0,0,1,0.0,0,0,1,0.0,30,32,1,1.1102230246251565e-16,0.0,30,30,0,200.0,564.3,219939139,611790815,12.2
+medsiglip-448-v2_bsp_r2_q16_s4,node1914,32,3600.0,1,0,0,1,1.1102230246251565e-16,0,0,1,0.0,20,21,1,0.0,0.0,20,20,0,181.5,866.0,158939411,977504699,19.6
+medsiglip-448-v2_bsp_r2_q4_s9,node1900,32,3600.0,1,0,0,1,0.0,0,0,1,0.0,23,25,1,0.0,1.1102230246251565e-16,23,23,0,24.3,64.2,76017080,186864372,3.7
+medsiglip-448-v2_bsp_r2_q8_s1,node1901,32,3600.0,1,0,0,1,0.0,0,0,1,0.0,28,31,1,1.1102230246251565e-16,1.1102230246251565e-16,28,28,0,119.4,509.1,222541180,819520241,16.4
+rad-dino_bsp_r2_q11_s14,node2631,32,3600.0,1,0,0,1,0.0,0,0,1,0.0,30,31,1,0.0,0.0,30,30,0,166.0,585.1,187523327,682674948,13.7
+rad-dino_bsp_r2_q16_s2,node2643,32,3600.0,1,0,0,1,1.1102230246251565e-16,0,0,1,0.0,29,30,1,0.0,1.1102230246251565e-16,29,29,0,125.6,720.3,130576611,782057837,15.6
+rad-dino_bsp_r2_q4_s15,node2003,32,3600.0,1,0,0,1,0.0,0,0,1,0.0,3,10,1,0.0,0.0,3,3,0,21.0,27.6,61413249,74862009,1.5
+rad-dino_bsp_r2_q8_s15,node2006,32,3600.0,1,0,0,1,1.1102230246251565e-16,0,0,1,0.0,27,31,1,0.0,0.0,27,27,0,87.8,378.7,134961107,432105291,8.6
+all units,,,,,,,,,,,,,,,,,,190,190,0,120.5,866.0,145467888,977504699,19.6

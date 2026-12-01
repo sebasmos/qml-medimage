@@ -1,0 +1,23 @@
+% src: results/2026-11_method_mpi_scaling/ (r7b_summary.csv, r7b_timings.csv; the authors' single-GPU benchmark script, unchanged, one data pair)
+% data: data/r7b_summary.csv <- results/2026-11_method_mpi_scaling/r7b_summary.csv (commit c2213cb3cf, md5 8dcff344fbfd19f1978932cd80ff8bf6)
+% data: data/r7b_timings.csv <- results/2026-11_method_mpi_scaling/r7b_timings.csv (commit c2213cb3cf, md5 f86655163fab91394e9973bf6cea720b)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{The single-pair benchmark of \citet{chen2025cutn} on five GPU types: time of one pair (circuit and expression, operands, path search with autotune, contraction) at 128, 256, 784 and 4096 qubits, the contraction alone, and the exponent of the time against the number of qubits $q$ over $q=64$ to 784.}
+\label{tab:gputypes}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{lrrrrrrrr}
+\toprule
+\textbf{GPU} & \multicolumn{4}{c}{Time of one pair, s} & \multicolumn{2}{c}{Contraction only, s} & \multicolumn{2}{c}{Exponent of time against $q$} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+ & $q=128$ & 256 & 784 & 4096 & $q=128$ & 784 & total & contraction \\
+\midrule
+H200 & 1.12 & 2.41 & 11.0 & 215 & 0.014 & 0.081 & 1.20 & 0.81 \\
+L40S & 1.18 & 2.40 & 10.8 & 202 & 0.027 & 0.169 & 1.20 & 0.90 \\
+H100 (80 GB, HBM3) & 1.62 & 3.31 & 14.8 & 279 & 0.025 & 0.123 & 1.19 & 0.77 \\
+A100 (80 GB, PCIe) & 1.81 & 3.60 & 16.1 & 475 & 0.033 & 0.158 & 1.19 & 0.76 \\
+RTX A6000 & 1.89 & 3.95 & 17.6 & 298 & 0.037 & 0.227 & 1.19 & 0.90 \\
+\bottomrule
+\end{tabular}}
+\tablelegend{An exponent below 2 means the growth is slower than quadratic. For one pair the path search with autotune is 94 to 96 percent of the total at 784 qubits and 99 percent at 4096 (the contraction is what a kernel matrix repeats for every pair).}
+\end{table}

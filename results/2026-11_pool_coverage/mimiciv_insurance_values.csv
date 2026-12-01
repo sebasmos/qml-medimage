@@ -1,0 +1,10 @@
+mimiciv_version,raw_insurance_value,admissions_rows,admissions_row_share,unique_patients_with_value
+3.1,Medicare,244576,0.447918,91245
+3.1,Private,173399,0.317564,92343
+3.1,Medicaid,104229,0.190886,43260
+3.1,Other,14006,0.025651,9034
+3.1,MISSING,9355,0.017133,8224
+3.1,No charge,463,0.000848,285
+2.2,Other,229341,0.531829,116468
+2.2,Medicare,160560,0.372329,59980
+2.2,Medicaid,41330,0.095842,18249

@@ -1,0 +1,9 @@
+1663ab03a27271e283af88927c6716a5  all_results.csv
+5050241b76cff71b70c99c3563982d91  comparison.csv
+f0a7c3f21453d802b96475dcbb2c1e18  kernel_scores.csv
+11ec10bf5c0be361487ea335d0014edf  paired_stats.csv
+42f511247550e5bbf33861f0a711bec6  parts_checksums.md5
+c8d1f7e78a47f3761b340eba69b09e14  run.py
+87ad99dc1513f23cfa27a536c5cc8b07  run_method_geometry_guided.sbatch
+a36d499414948d1139020d8cdad107ca  selection.csv
+90b31a947b5c2ced389c432e143e467c  summary.md

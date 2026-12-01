@@ -1,0 +1,32 @@
+exclusion,source_file,quantum_arm,comparator,contrasts,families,contrasts_with_p,ahead_on_mean,behind_on_mean,equal_on_mean,no_mean_stored,ahead_raw_p_lt_0_05,behind_raw_p_lt_0_05,ahead_after_holm,behind_after_holm,ahead_after_holm_and_stored_holm,interval_above_0_no_p,interval_below_0_no_p
+mis-scaled kernel arm,all,all,all,132,12,132,50,82,0,0,43,55,43,43,43,0,0
+mixed-weight contrast,all,all,all,330,14,330,154,176,0,0,154,175,22,43,22,0,0
+both mis-scaled and mixed-weight,all,all,all,66,6,66,22,44,0,0,22,43,22,43,22,0,0
+removed in V2 (either),all,all,all,396,20,396,182,214,0,0,175,187,43,43,43,0,0
+experiments on the earlier embedding files,all,all,all,105,5,105,50,55,0,0,1,2,0,0,0,0,0
+"of these, rows on the mixed MedSigLIP files",all,all,all,45,5,45,19,26,0,0,0,1,0,0,0,0,0
+removed in V2 (either),2026-11_rerun_v2/comparison.csv,qsvm_unbal,svm_linear_bal,33,1,33,0,33,0,0,0,33,0,0,0,0,0
+removed in V2 (either),2026-11_rerun_v2/comparison.csv,qsvm_unbal,svm_rbf_bal,33,1,33,0,33,0,0,0,33,0,0,0,0,0
+removed in V2 (either),2026-11_rerun_v2/comparison.csv,qsvm_unbal,svm_rbf_cv,33,1,33,0,33,0,0,0,33,0,0,0,0,0
+removed in V2 (either),2026-11_rerun_v2/comparison.csv,qsvm_unbal,logreg_bal,33,1,33,0,33,0,0,0,33,0,0,0,0,0
+removed in V2 (either),2026-11_rerun_v2/comparison.csv,qsvm_bal,svm_linear_unbal,33,1,33,33,0,0,0,33,0,0,0,0,0,0
+removed in V2 (either),2026-11_rerun_v2/comparison.csv,qsvm_bal,svm_rbf_unbal,33,1,33,33,0,0,0,33,0,0,0,0,0,0
+removed in V2 (either),2026-11_rerun_v2/comparison.csv,qsvm_bal_b0.25,svm_linear_unbal,33,1,33,33,0,0,0,33,0,0,0,0,0,0
+removed in V2 (either),2026-11_rerun_v2/comparison.csv,qsvm_bal_b0.25,svm_rbf_unbal,33,1,33,33,0,0,0,33,0,0,0,0,0,0
+removed in V2 (either),2026-11_rerun_v2/comparison.csv,qsvm_paper_unbal,svm_linear_unbal,11,1,11,11,0,0,0,11,0,11,0,11,0,0
+removed in V2 (either),2026-11_rerun_v2/comparison.csv,qsvm_paper_unbal,svm_linear_bal,11,1,11,0,11,0,0,0,11,0,11,0,0,0
+removed in V2 (either),2026-11_rerun_v2/comparison.csv,qsvm_paper_unbal,svm_rbf_unbal,11,1,11,11,0,0,0,10,0,10,0,10,0,0
+removed in V2 (either),2026-11_rerun_v2/comparison.csv,qsvm_paper_unbal,svm_rbf_bal,11,1,11,0,11,0,0,0,10,0,10,0,0,0
+removed in V2 (either),2026-11_rerun_v2/comparison.csv,qsvm_paper_unbal,svm_rbf_cv,11,1,11,0,11,0,0,0,11,0,11,0,0,0
+removed in V2 (either),2026-11_rerun_v2/comparison.csv,qsvm_paper_unbal,logreg_bal,11,1,11,0,11,0,0,0,11,0,11,0,0,0
+removed in V2 (either),2026-11_rerun_v2/comparison.csv,qsvm_paper_bal,svm_linear_unbal,11,1,11,11,0,0,0,11,0,11,0,11,0,0
+removed in V2 (either),2026-11_rerun_v2/comparison.csv,qsvm_paper_bal,svm_linear_bal,11,1,11,0,11,0,0,0,4,0,0,0,0,0
+removed in V2 (either),2026-11_rerun_v2/comparison.csv,qsvm_paper_bal,svm_rbf_unbal,11,1,11,11,0,0,0,11,0,11,0,11,0,0
+removed in V2 (either),2026-11_rerun_v2/comparison.csv,qsvm_paper_bal,svm_rbf_bal,11,1,11,4,7,0,0,0,2,0,0,0,0,0
+removed in V2 (either),2026-11_rerun_v2/comparison.csv,qsvm_paper_bal,svm_rbf_cv,11,1,11,2,9,0,0,0,4,0,0,0,0,0
+removed in V2 (either),2026-11_rerun_v2/comparison.csv,qsvm_paper_bal,logreg_bal,11,1,11,0,11,0,0,0,2,0,0,0,0,0
+experiments on the earlier embedding files,2026-11_tier3_labels/labels_comparison.csv,qsvm_bal,linear_bal,30,1,30,20,10,0,0,0,0,0,0,0,0,0
+experiments on the earlier embedding files,2026-11_tier3_labels/labels_comparison.csv,qsvm_bal,rbf_bal,30,1,30,10,20,0,0,0,0,0,0,0,0,0
+experiments on the earlier embedding files,2026-11_tier3_labels/tier3_comparison.csv,qsvm_tuned,rbf_tuned,15,1,15,5,10,0,0,1,0,0,0,0,0,0
+experiments on the earlier embedding files,2026-11_tier3_labels/tier3_comparison.csv,qsvm_tuned,linear_tuned,15,1,15,8,7,0,0,0,1,0,0,0,0,0
+experiments on the earlier embedding files,2026-11_tier3_labels/tier3_comparison.csv,qsvm_tuned,logreg_tuned,15,1,15,7,8,0,0,0,1,0,0,0,0,0

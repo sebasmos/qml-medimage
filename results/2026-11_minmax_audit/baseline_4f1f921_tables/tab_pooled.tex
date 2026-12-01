@@ -1,0 +1,18 @@
+% data: data/x12_mimic_summary.csv <- results/2026-11_pooling/mimic_summary.csv (commit 298f0b4a5f, md5 3c4586ba775142be46067956e7818dea)
+% data: data/x12_pooled.csv <- results/2026-11_pooling/pooled.csv (commit 298f0b4a5f, md5 268217c8849acf39c352c7bbf3ec589e)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{One pooled difference across independent datasets (random-effects estimate, quantum kernel SVM minus RBF SVM, in units of the metric of each dataset): pooled mean, its 95 percent interval with the plain variance and with the variance corrected for overlapping training sets, the 95 percent prediction interval, the heterogeneity $I^2$, and whether the corrected interval lies inside $\pm0.02$.}
+\label{tab:pooled}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{>{\raggedright\arraybackslash}p{0.15\linewidth}>{\raggedright\arraybackslash}p{0.11\linewidth}rrcccccc}
+\toprule
+\textbf{Comparator} & \textbf{Datasets} & $k$ & \shortstack{Pooled\\diff.} & 95\% interval & \shortstack{95\% interval,\\corrected} & \shortstack{Unweighted\\95\% interval} & \shortstack{Prediction\\interval} & $I^2$, \% & \shortstack{Inside\\$\pm0.02$} \\
+\midrule
+class-weighted RBF, default C (primary) & ten public tabular datasets & 10 & \tcell{$-$\pcn{0.0008}{0.08}} & [$-$\pcn{0.0024}{0.24}, +\pcn{0.0009}{0.09}] & [$-$\pcn{0.0030}{0.30}, +\pcn{0.0014}{0.14}] & [$-$\pcn{0.0042}{0.42}, +\pcn{0.0042}{0.42}] & [$-$\pcn{0.0030}{0.30}, +\pcn{0.0014}{0.14}] & 5 & \tcell{yes} \\
+\midrule
+tuned RBF (sensitivity) & ten public tabular datasets & 10 & \tcell{$-$\pcn{0.0021}{0.21}} & [$-$\pcn{0.0104}{1.04}, +\pcn{0.0062}{0.62}] & [$-$\pcn{0.0121}{1.21}, +\pcn{0.0051}{0.51}] & [$-$\pcn{0.0062}{0.62}, +\pcn{0.0065}{0.65}] & [$-$\pcn{0.0241}{2.41}, +\pcn{0.0171}{1.71}] & 83 & \tcell{yes} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{An analysis of saved per-seed results, no model was fitted. Only the ten datasets that share no data are pooled. The corrected variance is that of Nadeau and Bengio for resampled training sets. The unweighted interval is a $t$ interval over the ten dataset means; one dataset has zero variance between seeds, which narrows the weighted intervals. No shading: tie at the margin \pts{0.02}{2} set in the protocol. Proportions in percent; differences in percentage points.}
+\end{table}

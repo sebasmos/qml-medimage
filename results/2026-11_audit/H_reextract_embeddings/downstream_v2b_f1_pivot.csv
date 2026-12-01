@@ -1,0 +1,10 @@
+seed,,,0,0,0
+source,,,new:pooler,stored,stored_matched
+encoder,clf,q,,,
+siglip384,qsvm_raw_bal,4,0.4675,0.5478,0.557
+siglip384,qsvm_raw_bal,8,0.5207,0.559,0.5486
+siglip384,qsvm_raw_bal,16,0.4634,0.5059,0.535
+siglip384,svm_linear_full_bal,full,0.4304,0.5276,0.5
+siglip384,svm_linear_pca_bal,4,0.4505,0.5389,0.568
+siglip384,svm_linear_pca_bal,8,0.5222,0.5714,0.5799
+siglip384,svm_linear_pca_bal,16,0.4912,0.5714,0.5904

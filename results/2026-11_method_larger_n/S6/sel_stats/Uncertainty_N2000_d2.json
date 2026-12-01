@@ -1,0 +1,1 @@
+{"method": "Uncertainty", "N_planned": 2000, "draw": 2, "n_selected": 2000, "private": 0.2865, "has_pathology": 0.49, "entropy_pctile": 0.63399682384559, "pool_private": 0.3180769335179303, "pool_has_pathology": 0.4901593506528762}

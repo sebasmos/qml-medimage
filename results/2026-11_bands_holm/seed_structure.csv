@@ -1,0 +1,10 @@
+encoder,group,n_seed_files,rows_min,rows_max,rows_total,rows_dropped_missing,distinct_images,distinct_patients,max_repeated_patients_within_seed,max_repeated_images_within_seed,pair_image_overlap_min,pair_image_overlap_mean,pair_image_overlap_max,pair_image_overlap_pct_mean,pair_patient_overlap_mean,positives_min,positives_max,positive_share_mean,test_rows_min,test_rows_max,test_rows_total,distinct_test_patients,test_patients_in_test_of_2plus_seeds,test_rows_whose_patient_is_in_another_seed_file,test_rows_whose_patient_is_in_another_seed_file_pct
+medsiglip-v2,seeds_0_9,10,2369,2372,23708,0,17935,17935,0,0,132,151.7,180,6.4,151.7,709,735,0.3041,237,238,2377,2308,66,1080,45.44
+medsiglip-v2,seeds_10_19,10,2370,2372,23710,0,17873,17873,0,0,130,152.8,176,6.44,152.8,706,728,0.3031,237,238,2378,2307,68,1089,45.79
+medsiglip-v2,seeds_0_19,20,2369,2372,47418,0,27178,27178,0,0,118,151.6,180,6.39,151.6,706,735,0.3036,237,238,4755,4455,277,3446,72.47
+rad-dino,seeds_0_9,10,2369,2372,23706,0,17933,17933,0,0,132,151.7,180,6.4,151.7,709,735,0.3041,237,238,2376,2320,55,1092,45.96
+rad-dino,seeds_10_19,10,2370,2372,23708,0,17872,17872,0,0,130,152.8,176,6.44,152.8,706,728,0.3031,237,238,2376,2325,51,1077,45.33
+rad-dino,seeds_0_19,20,2369,2372,47414,0,27176,27176,0,0,118,151.5,180,6.39,151.5,706,735,0.3036,237,238,4752,4498,246,3392,71.38
+vit-b32-timm,seeds_0_9,10,2369,2372,23710,0,17935,17935,0,0,132,151.8,180,6.4,151.8,709,735,0.304,237,238,2379,2305,70,1082,45.48
+vit-b32-timm,seeds_10_19,10,2370,2372,23710,0,17873,17873,0,0,130,152.8,176,6.44,152.8,706,728,0.3031,237,238,2378,2307,68,1089,45.79
+vit-b32-timm,seeds_0_19,20,2369,2372,47420,0,27178,27178,0,0,118,151.6,180,6.39,151.6,706,735,0.3036,237,238,4757,4460,275,3440,72.31

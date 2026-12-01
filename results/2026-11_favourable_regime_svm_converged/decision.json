@@ -1,0 +1,704 @@
+{
+ "post_hoc": true,
+ "complete": true,
+ "units": 200,
+ "units_expected": 200,
+ "wall_clock_limit_per_fit_seconds": 7200.0,
+ "rule": "section 6 of RUNBOOK.md (the rule of the comparators runbook): favourable = mean D above 0 and adjusted p (12 x p) below 0.05; both encoders; seeds 0 to 9 and 10 to 19; lead ratio at least 0.5",
+ "outcome": "LEAD SURVIVES (gain kept)",
+ "outcome_selection_B_sensitivity": "LEAD SURVIVES (gain kept)",
+ "verdict_selection_A": {
+  "ahead_of_the_svm_comparators": {
+   "s0-9": true,
+   "s10-19": true
+  },
+  "ahead_of_the_other_comparators": {
+   "s0-9": true,
+   "s10-19": true
+  },
+  "not_ahead": [],
+  "cells": {
+   "medsiglip-448-v2 s0-9 RBF SVM, no cap": {
+    "reading": "ahead",
+    "lead": 0.04308442364287485,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "medsiglip-448-v2 s0-9 linear SVM, no cap": {
+    "reading": "ahead",
+    "lead": 0.2553682232386625,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "medsiglip-448-v2 s0-9 RBF kernel ridge (comparators run)": {
+    "reading": "ahead",
+    "lead": 0.055111512959614174,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "medsiglip-448-v2 s0-9 retuned perceptron (comparators run)": {
+    "reading": "ahead",
+    "lead": 0.028014041059461738,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "medsiglip-448-v2 s0-9 retuned gradient boosting (comparators run)": {
+    "reading": "ahead",
+    "lead": 0.06579158245576706,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "medsiglip-448-v2 s0-9 best classical model of the enlarged set with the SVMs fitted with no cap": {
+    "reading": "ahead",
+    "lead": 0.027426869481969974,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "rad-dino s0-9 RBF SVM, no cap": {
+    "reading": "ahead",
+    "lead": 0.02331312271744145,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "rad-dino s0-9 linear SVM, no cap": {
+    "reading": "ahead",
+    "lead": 0.24829415310427966,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "rad-dino s0-9 RBF kernel ridge (comparators run)": {
+    "reading": "ahead",
+    "lead": 0.039728043115980625,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "rad-dino s0-9 retuned perceptron (comparators run)": {
+    "reading": "ahead",
+    "lead": 0.018088855795482806,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "rad-dino s0-9 retuned gradient boosting (comparators run)": {
+    "reading": "ahead",
+    "lead": 0.057397085416445094,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "rad-dino s0-9 best classical model of the enlarged set with the SVMs fitted with no cap": {
+    "reading": "ahead",
+    "lead": 0.01649186256781201,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "medsiglip-448-v2 s10-19 RBF SVM, no cap": {
+    "reading": "ahead",
+    "lead": 0.033133354607665866,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "medsiglip-448-v2 s10-19 linear SVM, no cap": {
+    "reading": "ahead",
+    "lead": 0.2567627557352055,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "medsiglip-448-v2 s10-19 RBF kernel ridge (comparators run)": {
+    "reading": "ahead",
+    "lead": 0.04423501045988019,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "medsiglip-448-v2 s10-19 retuned perceptron (comparators run)": {
+    "reading": "ahead",
+    "lead": 0.020099280218416525,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "medsiglip-448-v2 s10-19 retuned gradient boosting (comparators run)": {
+    "reading": "ahead",
+    "lead": 0.06325320001418291,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "medsiglip-448-v2 s10-19 best classical model of the enlarged set with the SVMs fitted with no cap": {
+    "reading": "ahead",
+    "lead": 0.019090522284863343,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "rad-dino s10-19 RBF SVM, no cap": {
+    "reading": "ahead",
+    "lead": 0.022479878027160328,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "rad-dino s10-19 linear SVM, no cap": {
+    "reading": "ahead",
+    "lead": 0.2607290004609439,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "rad-dino s10-19 RBF kernel ridge (comparators run)": {
+    "reading": "ahead",
+    "lead": 0.04006488671417942,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "rad-dino s10-19 retuned perceptron (comparators run)": {
+    "reading": "ahead",
+    "lead": 0.01313370917987453,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "rad-dino s10-19 retuned gradient boosting (comparators run)": {
+    "reading": "ahead",
+    "lead": 0.06061270077651319,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "rad-dino s10-19 best classical model of the enlarged set with the SVMs fitted with no cap": {
+    "reading": "ahead",
+    "lead": 0.011451618622132443,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   }
+  },
+  "lead_20_seeds": {
+   "medsiglip-448-v2": {
+    "RBF SVM, no cap": {
+     "lead": 0.03810888912527036,
+     "p_adjusted": 2.288818359375e-05,
+     "seeds_ahead": 20
+    },
+    "linear SVM, no cap": {
+     "lead": 0.256065489486934,
+     "p_adjusted": 2.288818359375e-05,
+     "seeds_ahead": 20
+    },
+    "RBF kernel ridge (comparators run)": {
+     "lead": 0.04967326170974718,
+     "p_adjusted": 2.288818359375e-05,
+     "seeds_ahead": 20
+    },
+    "retuned perceptron (comparators run)": {
+     "lead": 0.02405666063893913,
+     "p_adjusted": 2.288818359375e-05,
+     "seeds_ahead": 20
+    },
+    "retuned gradient boosting (comparators run)": {
+     "lead": 0.06452239123497498,
+     "p_adjusted": 2.288818359375e-05,
+     "seeds_ahead": 20
+    },
+    "best classical model of the enlarged set with the SVMs fitted with no cap": {
+     "lead": 0.02325869588341666,
+     "p_adjusted": 2.288818359375e-05,
+     "seeds_ahead": 20
+    }
+   },
+   "rad-dino": {
+    "RBF SVM, no cap": {
+     "lead": 0.022896500372300888,
+     "p_adjusted": 2.288818359375e-05,
+     "seeds_ahead": 20
+    },
+    "linear SVM, no cap": {
+     "lead": 0.2545115767826118,
+     "p_adjusted": 2.288818359375e-05,
+     "seeds_ahead": 20
+    },
+    "RBF kernel ridge (comparators run)": {
+     "lead": 0.03989646491508002,
+     "p_adjusted": 2.288818359375e-05,
+     "seeds_ahead": 20
+    },
+    "retuned perceptron (comparators run)": {
+     "lead": 0.015611282487678669,
+     "p_adjusted": 2.288818359375e-05,
+     "seeds_ahead": 20
+    },
+    "retuned gradient boosting (comparators run)": {
+     "lead": 0.05900489309647914,
+     "p_adjusted": 2.288818359375e-05,
+     "seeds_ahead": 20
+    },
+    "best classical model of the enlarged set with the SVMs fitted with no cap": {
+     "lead": 0.013971740594972226,
+     "p_adjusted": 2.288818359375e-05,
+     "seeds_ahead": 20
+    }
+   }
+  },
+  "lead_ratios": {
+   "medsiglip-448-v2": {
+    "lead_over_the_best_classical_model": 0.02325869588341666,
+    "lead_original_run": 0.0323887529695423,
+    "ratio_to_the_original_lead": 0.7181102620804403
+   },
+   "rad-dino": {
+    "lead_over_the_best_classical_model": 0.013971740594972226,
+    "lead_original_run": 0.0199019607843137,
+    "ratio_to_the_original_lead": 0.702028345166093
+   }
+  },
+  "outcome": "LEAD SURVIVES (gain kept)"
+ },
+ "verdict_selection_B": {
+  "ahead_of_the_svm_comparators": {
+   "s0-9": true,
+   "s10-19": true
+  },
+  "ahead_of_the_other_comparators": {
+   "s0-9": true,
+   "s10-19": true
+  },
+  "not_ahead": [],
+  "cells": {
+   "medsiglip-448-v2 s0-9 RBF SVM, no cap": {
+    "reading": "ahead",
+    "lead": 0.04308442364287485,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "medsiglip-448-v2 s0-9 linear SVM, no cap": {
+    "reading": "ahead",
+    "lead": 0.2553682232386625,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "medsiglip-448-v2 s0-9 RBF kernel ridge (comparators run)": {
+    "reading": "ahead",
+    "lead": 0.055111512959614174,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "medsiglip-448-v2 s0-9 retuned perceptron (comparators run)": {
+    "reading": "ahead",
+    "lead": 0.028014041059461738,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "medsiglip-448-v2 s0-9 retuned gradient boosting (comparators run)": {
+    "reading": "ahead",
+    "lead": 0.06579158245576706,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "medsiglip-448-v2 s0-9 best classical model of the enlarged set with the SVMs fitted with no cap": {
+    "reading": "ahead",
+    "lead": 0.027426869481969974,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "rad-dino s0-9 RBF SVM, no cap": {
+    "reading": "ahead",
+    "lead": 0.02331312271744145,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "rad-dino s0-9 linear SVM, no cap": {
+    "reading": "ahead",
+    "lead": 0.24829415310427966,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "rad-dino s0-9 RBF kernel ridge (comparators run)": {
+    "reading": "ahead",
+    "lead": 0.039728043115980625,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "rad-dino s0-9 retuned perceptron (comparators run)": {
+    "reading": "ahead",
+    "lead": 0.018088855795482806,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "rad-dino s0-9 retuned gradient boosting (comparators run)": {
+    "reading": "ahead",
+    "lead": 0.057397085416445094,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "rad-dino s0-9 best classical model of the enlarged set with the SVMs fitted with no cap": {
+    "reading": "ahead",
+    "lead": 0.01649186256781201,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "medsiglip-448-v2 s10-19 RBF SVM, no cap": {
+    "reading": "ahead",
+    "lead": 0.033133354607665866,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "medsiglip-448-v2 s10-19 linear SVM, no cap": {
+    "reading": "ahead",
+    "lead": 0.2567627557352055,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "medsiglip-448-v2 s10-19 RBF kernel ridge (comparators run)": {
+    "reading": "ahead",
+    "lead": 0.04423501045988019,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "medsiglip-448-v2 s10-19 retuned perceptron (comparators run)": {
+    "reading": "ahead",
+    "lead": 0.020099280218416525,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "medsiglip-448-v2 s10-19 retuned gradient boosting (comparators run)": {
+    "reading": "ahead",
+    "lead": 0.06325320001418291,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "medsiglip-448-v2 s10-19 best classical model of the enlarged set with the SVMs fitted with no cap": {
+    "reading": "ahead",
+    "lead": 0.019090522284863343,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "rad-dino s10-19 RBF SVM, no cap": {
+    "reading": "ahead",
+    "lead": 0.022479878027160328,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "rad-dino s10-19 linear SVM, no cap": {
+    "reading": "ahead",
+    "lead": 0.2607290004609439,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "rad-dino s10-19 RBF kernel ridge (comparators run)": {
+    "reading": "ahead",
+    "lead": 0.04006488671417942,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "rad-dino s10-19 retuned perceptron (comparators run)": {
+    "reading": "ahead",
+    "lead": 0.01313370917987453,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "rad-dino s10-19 retuned gradient boosting (comparators run)": {
+    "reading": "ahead",
+    "lead": 0.06061270077651319,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   },
+   "rad-dino s10-19 best classical model of the enlarged set with the SVMs fitted with no cap": {
+    "reading": "ahead",
+    "lead": 0.011451618622132443,
+    "p_adjusted": 0.0234375,
+    "seeds_ahead": 10,
+    "seeds_tied": 0,
+    "seeds_behind": 0
+   }
+  },
+  "lead_20_seeds": {
+   "medsiglip-448-v2": {
+    "RBF SVM, no cap": {
+     "lead": 0.03810888912527036,
+     "p_adjusted": 2.288818359375e-05,
+     "seeds_ahead": 20
+    },
+    "linear SVM, no cap": {
+     "lead": 0.256065489486934,
+     "p_adjusted": 2.288818359375e-05,
+     "seeds_ahead": 20
+    },
+    "RBF kernel ridge (comparators run)": {
+     "lead": 0.04967326170974718,
+     "p_adjusted": 2.288818359375e-05,
+     "seeds_ahead": 20
+    },
+    "retuned perceptron (comparators run)": {
+     "lead": 0.02405666063893913,
+     "p_adjusted": 2.288818359375e-05,
+     "seeds_ahead": 20
+    },
+    "retuned gradient boosting (comparators run)": {
+     "lead": 0.06452239123497498,
+     "p_adjusted": 2.288818359375e-05,
+     "seeds_ahead": 20
+    },
+    "best classical model of the enlarged set with the SVMs fitted with no cap": {
+     "lead": 0.02325869588341666,
+     "p_adjusted": 2.288818359375e-05,
+     "seeds_ahead": 20
+    }
+   },
+   "rad-dino": {
+    "RBF SVM, no cap": {
+     "lead": 0.022896500372300888,
+     "p_adjusted": 2.288818359375e-05,
+     "seeds_ahead": 20
+    },
+    "linear SVM, no cap": {
+     "lead": 0.2545115767826118,
+     "p_adjusted": 2.288818359375e-05,
+     "seeds_ahead": 20
+    },
+    "RBF kernel ridge (comparators run)": {
+     "lead": 0.03989646491508002,
+     "p_adjusted": 2.288818359375e-05,
+     "seeds_ahead": 20
+    },
+    "retuned perceptron (comparators run)": {
+     "lead": 0.015611282487678669,
+     "p_adjusted": 2.288818359375e-05,
+     "seeds_ahead": 20
+    },
+    "retuned gradient boosting (comparators run)": {
+     "lead": 0.05900489309647914,
+     "p_adjusted": 2.288818359375e-05,
+     "seeds_ahead": 20
+    },
+    "best classical model of the enlarged set with the SVMs fitted with no cap": {
+     "lead": 0.013971740594972226,
+     "p_adjusted": 2.288818359375e-05,
+     "seeds_ahead": 20
+    }
+   }
+  },
+  "lead_ratios": {
+   "medsiglip-448-v2": {
+    "lead_over_the_best_classical_model": 0.02325869588341666,
+    "lead_original_run": 0.0323887529695423,
+    "ratio_to_the_original_lead": 0.7181102620804403
+   },
+   "rad-dino": {
+    "lead_over_the_best_classical_model": 0.013971740594972226,
+    "lead_original_run": 0.0199019607843137,
+    "ratio_to_the_original_lead": 0.702028345166093
+   }
+  },
+  "outcome": "LEAD SURVIVES (gain kept)"
+ },
+ "the_two_selections_are_the_same_in_every_unit": true,
+ "cap_counts_both_encoders": {
+  "q": {
+   "scope": "both encoders",
+   "n_units": 200,
+   "grid_points": 15,
+   "cv_fits": 15000,
+   "iteration_cap_of_the_stored_run": 50000000,
+   "stored_cv_fits_at_the_cap": 0,
+   "stored_units_with_a_cv_fit_at_the_cap": 0,
+   "stored_scored_fits_at_the_cap": 0,
+   "stored_cv_fits_at_the_cap_by_C": "0;0;0;0;0;0;0;0;0;0;0;0;0;0;0",
+   "this_run_cv_fits_at_the_cap": 0,
+   "this_run_units_with_a_cv_fit_at_the_cap": 0,
+   "this_run_scored_fits_at_the_cap": 0,
+   "this_run_cv_fits_at_the_cap_by_C": "0;0;0;0;0;0;0;0;0;0;0;0;0;0;0",
+   "this_run_units_with_the_stored_counts_by_C": 200,
+   "no_cap_cv_fits_run": 15000,
+   "no_cap_cv_fits_ended_within_the_limit": 15000,
+   "no_cap_cv_fits_not_ended_within_the_limit": 0,
+   "no_cap_cv_fits_not_ended_by_C": "0;0;0;0;0;0;0;0;0;0;0;0;0;0;0",
+   "fits_at_the_cap_that_ended_with_no_cap": 0,
+   "fits_at_the_cap_that_did_not_end_with_no_cap": 0,
+   "no_cap_scored_fits_ended_within_the_limit": 200,
+   "largest_iteration_count_of_a_fit_with_no_cap": 167426,
+   "longest_fit_with_no_cap_seconds": 0.282,
+   "fits_below_the_cap": 15000,
+   "units_with_a_fit_below_the_cap_whose_accuracy_differs_with_no_cap": 0,
+   "fits_below_the_cap_largest_accuracy_difference_with_no_cap": 0.0,
+   "fits_below_the_cap_with_another_iteration_count_with_no_cap": 0,
+   "units_whose_pick_changes_with_no_cap": 0,
+   "selection_B_grid_points_removed": 0,
+   "selection_B_units_with_another_pick_than_A": 0
+  },
+  "rbf": {
+   "scope": "both encoders",
+   "n_units": 200,
+   "grid_points": 180,
+   "cv_fits": 180000,
+   "iteration_cap_of_the_stored_run": 50000000,
+   "stored_cv_fits_at_the_cap": 3266,
+   "stored_units_with_a_cv_fit_at_the_cap": 185,
+   "stored_scored_fits_at_the_cap": 1,
+   "stored_cv_fits_at_the_cap_by_C": "0;0;0;0;0;0;0;0;0;0;0;0;38;1378;1850",
+   "this_run_cv_fits_at_the_cap": 3250,
+   "this_run_units_with_a_cv_fit_at_the_cap": 182,
+   "this_run_scored_fits_at_the_cap": 1,
+   "this_run_cv_fits_at_the_cap_by_C": "0;0;0;0;0;0;0;0;0;0;0;0;36;1377;1837",
+   "this_run_units_with_the_stored_counts_by_C": 97,
+   "no_cap_cv_fits_run": 180000,
+   "no_cap_cv_fits_ended_within_the_limit": 180000,
+   "no_cap_cv_fits_not_ended_within_the_limit": 0,
+   "no_cap_cv_fits_not_ended_by_C": "0;0;0;0;0;0;0;0;0;0;0;0;0;0;0",
+   "fits_at_the_cap_that_ended_with_no_cap": 3250,
+   "fits_at_the_cap_that_did_not_end_with_no_cap": 0,
+   "no_cap_scored_fits_ended_within_the_limit": 200,
+   "largest_iteration_count_of_a_fit_with_no_cap": 1005482504,
+   "longest_fit_with_no_cap_seconds": 1221.89,
+   "fits_below_the_cap": 176750,
+   "units_with_a_fit_below_the_cap_whose_accuracy_differs_with_no_cap": 0,
+   "fits_below_the_cap_largest_accuracy_difference_with_no_cap": 0.0,
+   "fits_below_the_cap_with_another_iteration_count_with_no_cap": 0,
+   "units_whose_pick_changes_with_no_cap": 1,
+   "selection_B_grid_points_removed": 0,
+   "selection_B_units_with_another_pick_than_A": 0
+  },
+  "lin": {
+   "scope": "both encoders",
+   "n_units": 200,
+   "grid_points": 13,
+   "cv_fits": 13000,
+   "iteration_cap_of_the_stored_run": 20000,
+   "stored_cv_fits_at_the_cap": 0,
+   "stored_units_with_a_cv_fit_at_the_cap": 0,
+   "stored_scored_fits_at_the_cap": 0,
+   "stored_cv_fits_at_the_cap_by_C": "0;0;0;0;0;0;0;0;0;0;0;0;0",
+   "this_run_cv_fits_at_the_cap": 0,
+   "this_run_units_with_a_cv_fit_at_the_cap": 0,
+   "this_run_scored_fits_at_the_cap": 0,
+   "this_run_cv_fits_at_the_cap_by_C": "0;0;0;0;0;0;0;0;0;0;0;0;0",
+   "this_run_units_with_the_stored_counts_by_C": 200,
+   "no_cap_cv_fits_run": 13000,
+   "no_cap_cv_fits_ended_within_the_limit": 13000,
+   "no_cap_cv_fits_not_ended_within_the_limit": 0,
+   "no_cap_cv_fits_not_ended_by_C": "0;0;0;0;0;0;0;0;0;0;0;0;0",
+   "fits_at_the_cap_that_ended_with_no_cap": 0,
+   "fits_at_the_cap_that_did_not_end_with_no_cap": 0,
+   "no_cap_scored_fits_ended_within_the_limit": 200,
+   "largest_iteration_count_of_a_fit_with_no_cap": 7,
+   "longest_fit_with_no_cap_seconds": 0.078,
+   "fits_below_the_cap": 13000,
+   "units_with_a_fit_below_the_cap_whose_accuracy_differs_with_no_cap": 0,
+   "fits_below_the_cap_largest_accuracy_difference_with_no_cap": 0.0,
+   "fits_below_the_cap_with_another_iteration_count_with_no_cap": 0,
+   "units_whose_pick_changes_with_no_cap": 0,
+   "selection_B_grid_points_removed": 0,
+   "selection_B_units_with_another_pick_than_A": 0
+  }
+ },
+ "every_fit_with_no_cap_ended_within_the_limit": true,
+ "quantum_svm_with_no_cap_equals_the_stored_quantum_svm_units": 199,
+ "linear_svm_with_no_cap_equals_the_stored_linear_svm_units": 200,
+ "rbf_svm_with_no_cap_equals_the_stored_rbf_svm_units": 169,
+ "lead_original_run": {
+  "medsiglip-448-v2": 0.0323887529695423,
+  "rad-dino": 0.0199019607843137
+ },
+ "lead_ratio_floor": 0.5,
+ "tie_tolerance_of_the_seed_counts": 1e-12,
+ "best_classical_pick_counts_selection_A": {
+  "pca:mlp_retuned": 113,
+  "pca:svm_rbf": 62,
+  "pca:svm_rbf_no_cap": 25
+ },
+ "best_classical_pick_counts_comparators_run": {
+  "pca:mlp_retuned": 114,
+  "pca:svm_rbf": 86
+ },
+ "code_versions": 1,
+ "hosts": 55,
+ "fit_step_seconds_per_unit": {
+  "median": 285.45,
+  "max": 1598.3,
+  "sum_hours": 20.51075,
+  "cpu_hours_allocated": 328.172
+ }
+}

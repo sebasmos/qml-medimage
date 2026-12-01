@@ -1,0 +1,46 @@
+check,value,expected,passed
+"units present, issue 55",80,80,True
+"all metrics finite, issue 55",1,1,True
+"runs with no positive prediction or F1 = 0, issue 55",0,,
+"units present, issue 56",80,80,True
+"all metrics finite, issue 56",1,1,True
+"runs with no positive prediction or F1 = 0, issue 56",0,,
+"units present, issue 57",80,80,True
+"all metrics finite, issue 57",1,1,True
+"runs with no positive prediction or F1 = 0, issue 57",0,,
+i55 q beta 1 vs rerun_v2 qsvm_bal: largest absolute F1 difference of a cell mean,0.0,<= 0.005,True
+i55 q beta 1 vs rerun_v2 qsvm_bal: runs compared / differing by more than 1e-9 / largest run difference,80 / 0 / 0.0000,,
+i55 q beta 0.25 vs rerun_v2 qsvm_bal_b0.25: largest absolute F1 difference of a cell mean,0.0007953372594257102,<= 0.005,True
+i55 q beta 0.25 vs rerun_v2 qsvm_bal_b0.25: runs compared / differing by more than 1e-9 / largest run difference,80 / 3 / 0.0080,,
+i55 rbf vs rerun_v2 svm_rbf_bal: largest absolute F1 difference of a cell mean,0.0003484056653789702,<= 0.005,True
+i55 rbf vs rerun_v2 svm_rbf_bal: runs compared / differing by more than 1e-9 / largest run difference,80 / 3 / 0.0035,,
+i55 lin (precomputed) vs rerun_v2 svm_linear_bal: largest absolute F1 difference of a cell mean,0.0006036773358574221,<= 0.005,True
+i55 lin (precomputed) vs rerun_v2 svm_linear_bal: runs compared / differing by more than 1e-9 / largest run difference,80 / 5 / 0.0034,,
+i55 svm_linear_bal vs rerun_v2 svm_linear_bal: largest absolute F1 difference of a cell mean,0.0006036773358574221,<= 0.005,True
+i55 svm_linear_bal vs rerun_v2 svm_linear_bal: runs compared / differing by more than 1e-9 / largest run difference,80 / 5 / 0.0034,,
+i55 svm_rbf_cv vs rerun_v2 svm_rbf_cv: largest absolute F1 difference of a cell mean,0.0017058078533488397,<= 0.005,True
+i55 svm_rbf_cv vs rerun_v2 svm_rbf_cv: runs compared / differing by more than 1e-9 / largest run difference,80 / 5 / 0.0138,,
+i56 pca q vs rerun_v2 qsvm_bal: largest absolute F1 difference of a cell mean,0.0,<= 0.005,True
+i56 pca q vs rerun_v2 qsvm_bal: runs compared / differing by more than 1e-9 / largest run difference,80 / 0 / 0.0000,,
+i56 pca rbf vs rerun_v2 svm_rbf_bal: largest absolute F1 difference of a cell mean,0.0003484056653789702,<= 0.005,True
+i56 pca rbf vs rerun_v2 svm_rbf_bal: runs compared / differing by more than 1e-9 / largest run difference,80 / 3 / 0.0035,,
+i56 pca svm_rbf_cv vs rerun_v2 svm_rbf_cv: largest absolute F1 difference of a cell mean,0.0017058078533488397,<= 0.005,True
+i56 pca svm_rbf_cv vs rerun_v2 svm_rbf_cv: runs compared / differing by more than 1e-9 / largest run difference,80 / 4 / 0.0138,,
+i57 q_b1 vs rerun_v2 qsvm_bal: largest absolute F1 difference of a cell mean,0.0,<= 0.005,True
+i57 q_b1 vs rerun_v2 qsvm_bal: runs compared / differing by more than 1e-9 / largest run difference,80 / 0 / 0.0000,,
+i57 rbf vs rerun_v2 svm_rbf_bal: largest absolute F1 difference of a cell mean,0.0003484056653789702,<= 0.005,True
+i57 rbf vs rerun_v2 svm_rbf_bal: runs compared / differing by more than 1e-9 / largest run difference,80 / 3 / 0.0035,,
+i57 svm_rbf_cv vs rerun_v2 svm_rbf_cv: largest absolute F1 difference of a cell mean,0.0017058078533488397,<= 0.005,True
+i57 svm_rbf_cv vs rerun_v2 svm_rbf_cv: runs compared / differing by more than 1e-9 / largest run difference,80 / 4 / 0.0138,,
+quantum SVM at beta 1 computed in each issue: largest absolute F1 difference of a cell mean between issues (amendment 2),0.0,<= 0.005,True
+quantum SVM at beta 1 computed in each issue: units compared / differing by more than 1e-9 / largest run difference,80 / 0 / 0.0000,,
+balanced RBF computed in each issue: largest absolute F1 difference of a cell mean between issues (amendment 2),0.0,<= 0.005,True
+balanced RBF computed in each issue: units compared / differing by more than 1e-9 / largest run difference,80 / 0 / 0.0000,,
+linear kernel computed in each issue: largest absolute F1 difference of a cell mean between issues (amendment 2),0.00035279578236702136,<= 0.005,True
+linear kernel computed in each issue: units compared / differing by more than 1e-9 / largest run difference,80 / 4 / 0.0034,,
+svm_linear_bal (bar) computed in each issue: largest absolute F1 difference of a cell mean between issues (amendment 2),0.00035279578236702136,<= 0.005,True
+svm_linear_bal (bar) computed in each issue: units compared / differing by more than 1e-9 / largest run difference,80 / 4 / 0.0034,,
+svm_rbf_cv (bar) computed in each issue: largest absolute F1 difference of a cell mean between issues (amendment 2),0.00033504419731966717,<= 0.005,True
+svm_rbf_cv (bar) computed in each issue: units compared / differing by more than 1e-9 / largest run difference,80 / 1 / 0.0034,,
+"rule as first written, replaced by amendment 2: the bar identical across the issues, largest absolute F1 difference of a run",0.0034083162917518672,<= 1e-9,False
+issue 57: largest absolute difference of the MPS and the statevector training Gram at the selected bandwidths,1.0000000050247593e-08,<= 1e-7,True

@@ -1,0 +1,130 @@
+{
+  "gap_id": "GAP-10a",
+  "experiment": "2026-11_method_data_matched_entanglement_train_only",
+  "role": "post_hoc_unclipped_train_only_minmax_refit",
+  "experiment_verdict": "SAME",
+  "n_criterion_cells": 12,
+  "n_criterion_met_to": 0,
+  "n_criterion_met_t": 0,
+  "criterion_cells_to": [
+    {
+      "q": 6,
+      "beta": 1.0,
+      "family": "G1",
+      "medsiglip_ok": false,
+      "rad_dino_ok": false,
+      "met": false
+    },
+    {
+      "q": 6,
+      "beta": 1.0,
+      "family": "G2",
+      "medsiglip_ok": false,
+      "rad_dino_ok": false,
+      "met": false
+    },
+    {
+      "q": 6,
+      "beta": 0.5,
+      "family": "G1",
+      "medsiglip_ok": false,
+      "rad_dino_ok": false,
+      "met": false
+    },
+    {
+      "q": 6,
+      "beta": 0.5,
+      "family": "G2",
+      "medsiglip_ok": false,
+      "rad_dino_ok": false,
+      "met": false
+    },
+    {
+      "q": 8,
+      "beta": 1.0,
+      "family": "G1",
+      "medsiglip_ok": false,
+      "rad_dino_ok": false,
+      "met": false
+    },
+    {
+      "q": 8,
+      "beta": 1.0,
+      "family": "G2",
+      "medsiglip_ok": false,
+      "rad_dino_ok": false,
+      "met": false
+    },
+    {
+      "q": 8,
+      "beta": 0.5,
+      "family": "G1",
+      "medsiglip_ok": false,
+      "rad_dino_ok": false,
+      "met": false
+    },
+    {
+      "q": 8,
+      "beta": 0.5,
+      "family": "G2",
+      "medsiglip_ok": false,
+      "rad_dino_ok": false,
+      "met": false
+    },
+    {
+      "q": 11,
+      "beta": 1.0,
+      "family": "G1",
+      "medsiglip_ok": false,
+      "rad_dino_ok": false,
+      "met": false
+    },
+    {
+      "q": 11,
+      "beta": 1.0,
+      "family": "G2",
+      "medsiglip_ok": false,
+      "rad_dino_ok": false,
+      "met": false
+    },
+    {
+      "q": 11,
+      "beta": 0.5,
+      "family": "G1",
+      "medsiglip_ok": false,
+      "rad_dino_ok": false,
+      "met": false
+    },
+    {
+      "q": 11,
+      "beta": 0.5,
+      "family": "G2",
+      "medsiglip_ok": false,
+      "rad_dino_ok": false,
+      "met": false
+    }
+  ],
+  "n_comparison_rows": 228,
+  "n_cell_verdict_same": 228,
+  "n_cell_verdict_changed": 0,
+  "to_verdict_counts": {
+    "not separated": 223,
+    "ahead": 5
+  },
+  "t_verdict_counts": {
+    "not separated": 223,
+    "ahead": 5
+  },
+  "changed_cells": [],
+  "max_abs_delta_g1_g2_vs_g0_to": 0.007203730057386282,
+  "max_abs_delta_g1_g2_vs_g0_t": 0.006397360220079418,
+  "max_abs_diff_delta_to_minus_t": 0.00415407226788278,
+  "stored_t_recompute_max_diff": 9.93129189996722e-17,
+  "unclipped_audit": {
+    "n_units": 60,
+    "units_with_test_rows_outside_range": 42,
+    "total_test_rows_outside_range": 74,
+    "max_abs_test_angle": 1.1924115419387815,
+    "max_abs_train_angle": 1.000000238418579
+  }
+}

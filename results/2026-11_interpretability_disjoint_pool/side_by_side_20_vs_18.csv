@@ -1,0 +1,19 @@
+item,value_20_subsets,value_18_groups,difference_18_minus_20,same_verdict_20_vs_18
+S8_R1_medsiglip-v2,3 of 3 (supported; mean=0.9881),3 of 3 (supported; mean=0.9921),0.003922,True
+S8_R1_rad-dino,3 of 3 (supported; mean=0.9910),3 of 3 (supported; mean=0.9980),0.006993,True
+S8_R3_medsiglip-v2,3 of 3 (supported; mean=0.3575),3 of 3 (supported; mean=0.3743),0.016766,True
+S8_R3_rad-dino,3 of 3 (supported; mean=0.3294),3 of 3 (supported; mean=0.3652),0.035723,True
+S8_R4_medsiglip-v2,3 of 3 (supported; mean=0.6045),3 of 3 (supported; mean=0.6191),0.014664,True
+S8_R4_rad-dino,3 of 3 (supported; mean=0.7569),3 of 3 (supported; mean=0.6602),-0.096688,True
+S8_R7_medsiglip-v2,0 of 3 (not supported; mean=0.0033),0 of 3 (not supported; mean=0.0040),0.00067,True
+S8_R7_rad-dino,0 of 3 (not supported; mean=-0.0002),0 of 3 (not supported; mean=0.0017),0.001908,True
+S8_R8_medsiglip-v2,0 of 3 (not supported; mean=-0.0003),0 of 3 (not supported; mean=-0.0004),-0.0001,True
+S8_R8_rad-dino,0 of 3 (not supported; mean=-0.0001),0 of 3 (not supported; mean=-0.0003),-0.000184,True
+S8_R5_medsiglip-v2,2 of 3 (mixed; mean=-0.1865),1 of 3 (mixed; mean=-0.0803),0.10622,True
+S8_R5_rad-dino,1 of 3 (mixed; mean=-0.1248),2 of 3 (mixed; mean=-0.1699),-0.045088,True
+S8_R6_medsiglip-v2,0 of 3 (not supported; mean=-0.0161),0 of 3 (not supported; mean=-0.0056),0.010442,True
+S8_R6_rad-dino,0 of 3 (not supported; mean=0.0297),0 of 3 (not supported; mean=0.0309),0.001176,True
+S8_R2_medsiglip-v2,0 of 1 (not supported; mean=0.9999),0 of 1 (not supported; mean=1.0000),0.000111,True
+S8_R2_rad-dino,0 of 1 (not supported; mean=1.0000),0 of 1 (not supported; mean=1.0000),-7e-06,True
+AUC_quantum_minus_age_mean_over_6cells,-0.0516 (range -0.0739 to -0.0360; 6/6 CIs < 0),-0.0433 (range -0.0627 to -0.0226; 6/6 CIs < 0),0.008333,True
+AUC_nocx_minus_quantum_mean_over_6cells,+0.0002 (range -0.0004 to +0.0010),+0.0004 (range -0.0012 to +0.0025),0.000142,True

@@ -1,0 +1,217 @@
+block,version,label_class,comparator_class,kernel_kind,contrasts,families,contrasts_with_p,ahead_on_mean,behind_on_mean,equal_on_mean,no_mean_stored,ahead_raw_p_lt_0_05,behind_raw_p_lt_0_05,ahead_after_holm,behind_after_holm,ahead_after_holm_and_stored_holm,interval_above_0_no_p,interval_below_0_no_p
+"pairings stored as means only, every pairing",V1,engineered,all,pure quantum,3064,190,0,2675,388,1,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V1,engineered,tuned or matched classical,pure quantum,184,46,0,183,1,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V1,engineered,"tuned, matched or best",pure quantum,184,46,0,183,1,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V1,engineered,untuned,pure quantum,2880,144,0,2492,387,1,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V1,permuted,all,hybrid,144,144,0,65,79,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V1,permuted,all,pure quantum,160,160,0,69,91,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V1,permuted,best tuned classical set,hybrid,9,9,0,3,6,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V1,permuted,best tuned classical set,pure quantum,10,10,0,4,6,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V1,permuted,tuned or matched classical,hybrid,90,90,0,32,58,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V1,permuted,tuned or matched classical,pure quantum,100,100,0,37,63,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V1,permuted,"tuned, matched or best",hybrid,99,99,0,35,64,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V1,permuted,"tuned, matched or best",pure quantum,110,110,0,41,69,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V1,permuted,untuned,hybrid,27,27,0,21,6,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V1,permuted,untuned,pure quantum,30,30,0,19,11,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V1,permuted,"untuned, unweighted",hybrid,18,18,0,9,9,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V1,permuted,"untuned, unweighted",pure quantum,20,20,0,9,11,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V1,public,all,hybrid,471,351,0,284,187,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V1,public,all,pure quantum,3825,1211,0,1593,1886,346,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V1,public,tuned or matched classical,hybrid,270,198,0,113,157,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V1,public,tuned or matched classical,pure quantum,2229,731,0,869,1255,105,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V1,public,"tuned, matched or best",hybrid,270,198,0,113,157,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V1,public,"tuned, matched or best",pure quantum,2229,731,0,869,1255,105,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V1,public,untuned,pure quantum,540,36,0,300,126,114,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V1,public,"untuned, unweighted",hybrid,201,153,0,171,30,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V1,public,"untuned, unweighted",pure quantum,1056,444,0,424,505,127,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V1,real,all,hybrid,4396,394,0,2498,1856,42,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V1,real,all,pure quantum,57675,3415,0,20584,37023,68,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V1,real,best tuned classical set,hybrid,176,15,0,74,101,1,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V1,real,best tuned classical set,pure quantum,414,50,0,69,345,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V1,real,tuned or matched classical,hybrid,3092,283,0,1596,1464,32,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V1,real,tuned or matched classical,pure quantum,24759,1574,0,6766,17964,29,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V1,real,"tuned, matched or best",hybrid,3268,298,0,1670,1565,33,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V1,real,"tuned, matched or best",pure quantum,25173,1624,0,6835,18309,29,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V1,real,untuned,hybrid,752,64,0,452,291,9,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V1,real,untuned,pure quantum,29052,1471,0,11850,17191,11,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V1,real,"untuned, unweighted",hybrid,376,32,0,376,0,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V1,real,"untuned, unweighted",pure quantum,3450,320,0,1899,1523,28,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V1,all,all,all,69735,5649,0,27768,41510,457,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V1,engineered,all,pure quantum,2200,150,0,1936,264,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V1,engineered,tuned or matched classical,pure quantum,40,6,0,40,0,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V1,engineered,"tuned, matched or best",pure quantum,40,6,0,40,0,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V1,engineered,untuned,pure quantum,2160,144,0,1896,264,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V1,permuted,all,hybrid,144,144,0,65,79,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V1,permuted,all,pure quantum,160,160,0,69,91,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V1,permuted,best tuned classical set,hybrid,9,9,0,3,6,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V1,permuted,best tuned classical set,pure quantum,10,10,0,4,6,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V1,permuted,tuned or matched classical,hybrid,90,90,0,32,58,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V1,permuted,tuned or matched classical,pure quantum,100,100,0,37,63,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V1,permuted,"tuned, matched or best",hybrid,99,99,0,35,64,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V1,permuted,"tuned, matched or best",pure quantum,110,110,0,41,69,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V1,permuted,untuned,hybrid,27,27,0,21,6,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V1,permuted,untuned,pure quantum,30,30,0,19,11,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V1,permuted,"untuned, unweighted",hybrid,18,18,0,9,9,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V1,permuted,"untuned, unweighted",pure quantum,20,20,0,9,11,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V1,public,all,hybrid,429,309,0,244,185,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V1,public,all,pure quantum,3033,959,0,1175,1512,346,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V1,public,tuned or matched classical,hybrid,270,198,0,113,157,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V1,public,tuned or matched classical,pure quantum,1581,623,0,501,975,105,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V1,public,"tuned, matched or best",hybrid,270,198,0,113,157,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V1,public,"tuned, matched or best",pure quantum,1581,623,0,501,975,105,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V1,public,untuned,pure quantum,540,36,0,300,126,114,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V1,public,"untuned, unweighted",hybrid,159,111,0,131,28,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V1,public,"untuned, unweighted",pure quantum,912,300,0,374,411,127,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V1,real,all,hybrid,4384,394,0,2489,1853,42,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V1,real,all,pure quantum,28816,2073,0,10291,18478,47,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V1,real,best tuned classical set,hybrid,176,15,0,74,101,1,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V1,real,best tuned classical set,pure quantum,378,44,0,66,312,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V1,real,tuned or matched classical,hybrid,3080,283,0,1587,1461,32,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V1,real,tuned or matched classical,pure quantum,12426,959,0,3549,8851,26,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V1,real,"tuned, matched or best",hybrid,3256,298,0,1661,1562,33,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V1,real,"tuned, matched or best",pure quantum,12804,1003,0,3615,9163,26,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V1,real,untuned,hybrid,752,64,0,452,291,9,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V1,real,untuned,pure quantum,13928,916,0,5475,8445,8,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V1,real,"untuned, unweighted",hybrid,376,32,0,376,0,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V1,real,"untuned, unweighted",pure quantum,2084,154,0,1201,870,13,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V1,all,all,all,39166,4081,0,16269,22462,435,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V2,engineered,all,pure quantum,2978,170,0,2590,387,1,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V2,engineered,tuned or matched classical,pure quantum,98,26,0,98,0,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V2,engineered,"tuned, matched or best",pure quantum,98,26,0,98,0,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V2,engineered,untuned,pure quantum,2880,144,0,2492,387,1,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V2,permuted,all,hybrid,126,126,0,56,70,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V2,permuted,all,pure quantum,140,140,0,60,80,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V2,permuted,best tuned classical set,hybrid,9,9,0,3,6,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V2,permuted,best tuned classical set,pure quantum,10,10,0,4,6,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V2,permuted,tuned or matched classical,hybrid,90,90,0,32,58,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V2,permuted,tuned or matched classical,pure quantum,100,100,0,37,63,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V2,permuted,"tuned, matched or best",hybrid,99,99,0,35,64,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V2,permuted,"tuned, matched or best",pure quantum,110,110,0,41,69,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V2,permuted,untuned,hybrid,27,27,0,21,6,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V2,permuted,untuned,pure quantum,30,30,0,19,11,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V2,public,all,hybrid,471,351,0,284,187,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V2,public,all,pure quantum,3825,1211,0,1593,1886,346,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V2,public,tuned or matched classical,hybrid,270,198,0,113,157,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V2,public,tuned or matched classical,pure quantum,2229,731,0,869,1255,105,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V2,public,"tuned, matched or best",hybrid,270,198,0,113,157,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V2,public,"tuned, matched or best",pure quantum,2229,731,0,869,1255,105,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V2,public,untuned,pure quantum,540,36,0,300,126,114,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V2,public,"untuned, unweighted",hybrid,201,153,0,171,30,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V2,public,"untuned, unweighted",pure quantum,1056,444,0,424,505,127,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V2,real,all,hybrid,4020,362,0,2122,1856,42,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V2,real,all,pure quantum,35240,2288,0,13336,21843,61,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V2,real,best tuned classical set,hybrid,176,15,0,74,101,1,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V2,real,best tuned classical set,pure quantum,414,50,0,69,345,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V2,real,tuned or matched classical,hybrid,3092,283,0,1596,1464,32,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V2,real,tuned or matched classical,pure quantum,17330,1246,0,5467,11834,29,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V2,real,"tuned, matched or best",hybrid,3268,298,0,1670,1565,33,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V2,real,"tuned, matched or best",pure quantum,17744,1296,0,5536,12179,29,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V2,real,untuned,hybrid,752,64,0,452,291,9,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V2,real,untuned,pure quantum,17012,950,0,7529,9472,11,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V2,real,"untuned, unweighted",pure quantum,484,42,0,271,192,21,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V2,all,all,all,46800,4432,0,20041,26309,450,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V2,engineered,all,pure quantum,2180,147,0,1916,264,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V2,engineered,tuned or matched classical,pure quantum,20,3,0,20,0,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V2,engineered,"tuned, matched or best",pure quantum,20,3,0,20,0,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V2,engineered,untuned,pure quantum,2160,144,0,1896,264,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V2,permuted,all,hybrid,126,126,0,56,70,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V2,permuted,all,pure quantum,140,140,0,60,80,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V2,permuted,best tuned classical set,hybrid,9,9,0,3,6,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V2,permuted,best tuned classical set,pure quantum,10,10,0,4,6,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V2,permuted,tuned or matched classical,hybrid,90,90,0,32,58,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V2,permuted,tuned or matched classical,pure quantum,100,100,0,37,63,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V2,permuted,"tuned, matched or best",hybrid,99,99,0,35,64,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V2,permuted,"tuned, matched or best",pure quantum,110,110,0,41,69,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V2,permuted,untuned,hybrid,27,27,0,21,6,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V2,permuted,untuned,pure quantum,30,30,0,19,11,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V2,public,all,hybrid,429,309,0,244,185,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V2,public,all,pure quantum,3033,959,0,1175,1512,346,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V2,public,tuned or matched classical,hybrid,270,198,0,113,157,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V2,public,tuned or matched classical,pure quantum,1581,623,0,501,975,105,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V2,public,"tuned, matched or best",hybrid,270,198,0,113,157,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V2,public,"tuned, matched or best",pure quantum,1581,623,0,501,975,105,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V2,public,untuned,pure quantum,540,36,0,300,126,114,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V2,public,"untuned, unweighted",hybrid,159,111,0,131,28,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V2,public,"untuned, unweighted",pure quantum,912,300,0,374,411,127,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V2,real,all,hybrid,4008,362,0,2113,1853,42,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V2,real,all,pure quantum,18631,1467,0,6626,11965,40,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V2,real,best tuned classical set,hybrid,176,15,0,74,101,1,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V2,real,best tuned classical set,pure quantum,378,44,0,66,312,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V2,real,tuned or matched classical,hybrid,3080,283,0,1587,1461,32,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V2,real,tuned or matched classical,pure quantum,9616,811,0,2937,6653,26,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V2,real,"tuned, matched or best",hybrid,3256,298,0,1661,1562,33,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V2,real,"tuned, matched or best",pure quantum,9994,855,0,3003,6965,26,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V2,real,untuned,hybrid,752,64,0,452,291,9,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V2,real,untuned,pure quantum,8367,592,0,3474,4885,8,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V2,real,"untuned, unweighted",pure quantum,270,20,0,149,115,6,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V2,all,all,all,28547,3402,0,12190,15929,428,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V3,engineered,all,pure quantum,1538,98,0,1341,196,1,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V3,engineered,tuned or matched classical,pure quantum,98,26,0,98,0,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V3,engineered,"tuned, matched or best",pure quantum,98,26,0,98,0,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V3,engineered,untuned,pure quantum,1440,72,0,1243,196,1,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V3,permuted,all,hybrid,126,126,0,56,70,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V3,permuted,all,pure quantum,140,140,0,60,80,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V3,permuted,best tuned classical set,hybrid,9,9,0,3,6,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V3,permuted,best tuned classical set,pure quantum,10,10,0,4,6,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V3,permuted,tuned or matched classical,hybrid,90,90,0,32,58,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V3,permuted,tuned or matched classical,pure quantum,100,100,0,37,63,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V3,permuted,"tuned, matched or best",hybrid,99,99,0,35,64,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V3,permuted,"tuned, matched or best",pure quantum,110,110,0,41,69,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V3,permuted,untuned,hybrid,27,27,0,21,6,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V3,permuted,untuned,pure quantum,30,30,0,19,11,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V3,public,all,hybrid,471,351,0,284,187,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V3,public,all,pure quantum,3825,1211,0,1593,1886,346,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V3,public,tuned or matched classical,hybrid,270,198,0,113,157,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V3,public,tuned or matched classical,pure quantum,2229,731,0,869,1255,105,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V3,public,"tuned, matched or best",hybrid,270,198,0,113,157,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V3,public,"tuned, matched or best",pure quantum,2229,731,0,869,1255,105,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V3,public,untuned,pure quantum,540,36,0,300,126,114,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V3,public,"untuned, unweighted",hybrid,201,153,0,171,30,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V3,public,"untuned, unweighted",pure quantum,1056,444,0,424,505,127,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V3,real,all,hybrid,4020,362,0,2122,1856,42,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V3,real,all,pure quantum,32287,2165,0,11994,20234,59,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V3,real,best tuned classical set,hybrid,176,15,0,74,101,1,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V3,real,best tuned classical set,pure quantum,414,50,0,69,345,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V3,real,tuned or matched classical,hybrid,3092,283,0,1596,1464,32,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V3,real,tuned or matched classical,pure quantum,17240,1240,0,5428,11783,29,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V3,real,"tuned, matched or best",hybrid,3268,298,0,1670,1565,33,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V3,real,"tuned, matched or best",pure quantum,17654,1290,0,5497,12128,29,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V3,real,untuned,hybrid,752,64,0,452,291,9,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V3,real,untuned,pure quantum,14149,833,0,6226,7914,9,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V3,real,"untuned, unweighted",pure quantum,484,42,0,271,192,21,0,0,0,0,0,0,0,0
+"pairings stored as means only, every pairing",V3,all,all,all,42407,4237,0,17450,24509,448,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V3,engineered,all,pure quantum,740,75,0,667,73,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V3,engineered,tuned or matched classical,pure quantum,20,3,0,20,0,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V3,engineered,"tuned, matched or best",pure quantum,20,3,0,20,0,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V3,engineered,untuned,pure quantum,720,72,0,647,73,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V3,permuted,all,hybrid,126,126,0,56,70,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V3,permuted,all,pure quantum,140,140,0,60,80,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V3,permuted,best tuned classical set,hybrid,9,9,0,3,6,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V3,permuted,best tuned classical set,pure quantum,10,10,0,4,6,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V3,permuted,tuned or matched classical,hybrid,90,90,0,32,58,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V3,permuted,tuned or matched classical,pure quantum,100,100,0,37,63,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V3,permuted,"tuned, matched or best",hybrid,99,99,0,35,64,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V3,permuted,"tuned, matched or best",pure quantum,110,110,0,41,69,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V3,permuted,untuned,hybrid,27,27,0,21,6,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V3,permuted,untuned,pure quantum,30,30,0,19,11,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V3,public,all,hybrid,429,309,0,244,185,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V3,public,all,pure quantum,3033,959,0,1175,1512,346,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V3,public,tuned or matched classical,hybrid,270,198,0,113,157,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V3,public,tuned or matched classical,pure quantum,1581,623,0,501,975,105,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V3,public,"tuned, matched or best",hybrid,270,198,0,113,157,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V3,public,"tuned, matched or best",pure quantum,1581,623,0,501,975,105,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V3,public,untuned,pure quantum,540,36,0,300,126,114,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V3,public,"untuned, unweighted",hybrid,159,111,0,131,28,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V3,public,"untuned, unweighted",pure quantum,912,300,0,374,411,127,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V3,real,all,hybrid,4008,362,0,2113,1853,42,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V3,real,all,pure quantum,15924,1352,0,5392,10494,38,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V3,real,best tuned classical set,hybrid,176,15,0,74,101,1,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V3,real,best tuned classical set,pure quantum,378,44,0,66,312,0,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V3,real,tuned or matched classical,hybrid,3080,283,0,1587,1461,32,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V3,real,tuned or matched classical,pure quantum,9526,805,0,2898,6602,26,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V3,real,"tuned, matched or best",hybrid,3256,298,0,1661,1562,33,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V3,real,"tuned, matched or best",pure quantum,9904,849,0,2964,6914,26,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V3,real,untuned,hybrid,752,64,0,452,291,9,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V3,real,untuned,pure quantum,5750,483,0,2279,3465,6,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V3,real,"untuned, unweighted",pure quantum,270,20,0,149,115,6,0,0,0,0,0,0,0,0
+"pairings stored as means only, on cells that no paired row reads",V3,all,all,all,24400,3215,0,9707,14267,426,0,0,0,0,0,0,0,0

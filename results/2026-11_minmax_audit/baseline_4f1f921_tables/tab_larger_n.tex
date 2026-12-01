@@ -1,0 +1,25 @@
+% src: results/2026-11_method_larger_n/ (summary.md, comparison_pooled.csv)
+% data: data/n5_comparison_pooled.csv <- results/2026-11_method_larger_n/comparison_pooled.csv (commit 51d984d603, md5 3e02a1c51ef5720e8bca4d526ee978a8)
+% data: data/n5_summary.md <- results/2026-11_method_larger_n/summary.md (commit 51d984d603, md5 f11e6797e38e7cca7c1769a7fc47e34b)
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{Ten times more data: mean test F$_1$ of the positive class for 2,000 to 20,000 training studies (20,000 CheXpert-labelled MIMIC-CXR studies, two encoders at $q=8$ and 16, ten random draws per size, pooled over the four settings) for pleural effusion (Band A, untuned models) and support devices (Band B, class-weighted models), and the QSVM minus RBF and minus linear.}
+\label{tab:larger_n}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{lrrrrrrr}
+\toprule
+\textbf{Band} & \textbf{Training studies} & Linear & Logistic & RBF & \textbf{QSVM} & QSVM $-$ RBF & QSVM $-$ linear \\
+\midrule
+A & 2,000 & \pcn{0.633}{63.3} & \pcn{0.631}{63.1} & \pcn{0.632}{63.2} & \pcn{0.630}{63.0} & \lcell{$-$\pcn{0.001}{0.1}} & \lcell{$-$\pcn{0.003}{0.3}} \\
+A & 5,000 & \pcn{0.631}{63.1} & \pcn{0.632}{63.2} & \pcn{0.633}{63.3} & \pcn{0.632}{63.2} & \lcell{$-$\pcn{0.001}{0.1}} & \wcell{+\pcn{0.001}{0.1}} \\
+A & 10,000 & \pcn{0.625}{62.5} & \pcn{0.623}{62.3} & \pcn{0.628}{62.8} & \pcn{0.628}{62.8} & \wcell{\pcn{0.000}{0.0}} & \wcell{+\pcn{0.003}{0.3}} \\
+A & 20,000 & \pcn{0.635}{63.5} & \pcn{0.635}{63.5} & \pcn{0.639}{63.9} & \pcn{0.639}{63.9} & \wcell{+\pcn{0.001}{0.1}} & \wcell{+\pcn{0.004}{0.4}} \\
+\midrule
+B & 2,000 & \pcn{0.722}{72.2} & \pcn{0.717}{71.7} & \pcn{0.723}{72.3} & \pcn{0.725}{72.5} & \wcell{+\pcn{0.002}{0.2}} & \wcell{+\pcn{0.003}{0.3}} \\
+B & 5,000 & \pcn{0.705}{70.5} & \pcn{0.705}{70.5} & \pcn{0.713}{71.3} & \pcn{0.714}{71.4} & \wcell{+\pcn{0.001}{0.1}} & \wcell{+\pcn{0.009}{0.9}} \\
+B & 10,000 & \pcn{0.703}{70.3} & \pcn{0.702}{70.2} & \pcn{0.708}{70.8} & \pcn{0.708}{70.8} & \wcell{+\pcn{0.001}{0.1}} & \wcell{+\pcn{0.006}{0.6}} \\
+B & 20,000 & \pcn{0.706}{70.6} & \pcn{0.707}{70.7} & \pcn{0.713}{71.3} & \pcn{0.715}{71.5} & \wcell{+\pcn{0.001}{0.1}} & \wcell{+\pcn{0.009}{0.9}} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{The insurance label exists only for the smaller cohort, so these are other labels. The differences are the paired differences of the draws, not differences of the rounded means. The settings share draws, so per-size intervals are optimistic; the difference to the RBF stays within \pts{0.002}{0.2} at every size and the QSVM is at most about one F$_1$ point ahead of the linear models at 20,000 studies. Proportions in percent; differences in percentage points.}
+\end{table}

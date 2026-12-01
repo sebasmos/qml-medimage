@@ -1,0 +1,10 @@
+draw:0 medsiglip-448 4
+draw:0 medsiglip-448 6
+draw:0 medsiglip-448 8
+draw:0 medsiglip-448 11
+draw:0 medsiglip-448 16
+draw:0 rad-dino 4
+draw:0 rad-dino 6
+draw:0 rad-dino 8
+draw:0 rad-dino 11
+draw:0 rad-dino 16

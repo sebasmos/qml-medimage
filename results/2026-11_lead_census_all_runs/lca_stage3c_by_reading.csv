@@ -1,0 +1,8 @@
+reader,protocol,quantum_arm,comparator,reading_class,contrasts,without_p,ahead_on_mean,behind_on_mean,ahead_after_holm,behind_after_holm,ahead_by_the_bound_stored_in_the_folder,behind_by_the_bound_stored_in_the_folder
+G10-01,"large-q run, seeds 0 to 9","quantum SVM, tuned, no iteration cap","best classical model (19 candidates: fully enlarged set, CV pick)",first reading,8,0,8,0,8,0,8,0
+G10-01,"large-q run, seeds 10 to 19","quantum SVM, tuned, no iteration cap","best classical model (19 candidates: fully enlarged set, CV pick)",repeat reading,8,0,8,0,8,0,8,0
+G10-01,"large-q run, seeds 0 to 19 pooled","quantum SVM, tuned, no iteration cap","best classical model (19 candidates: fully enlarged set, CV pick)",repeat reading,8,0,8,0,8,0,8,0
+G10-01,"large-q run, seeds 0 to 9","quantum SVM, tuned, no iteration cap","tuned RBF SVM, no iteration cap",first reading,8,0,8,0,8,0,8,0
+G10-01,"large-q run, seeds 10 to 19","quantum SVM, tuned, no iteration cap","tuned RBF SVM, no iteration cap",repeat reading,8,0,8,0,8,0,8,0
+G10-01,"large-q run, seeds 0 to 19 pooled","quantum SVM, tuned, no iteration cap","tuned RBF SVM, no iteration cap",repeat reading,8,0,8,0,8,0,8,0
+G10-02,"stage 4 check of the large-q run, 4 units per cell (seeds 0, 1, 10, 11)","quantum SVM, tuned, no iteration cap","best classical model (20 candidates: fully enlarged set and the stage-4 perceptron, CV pick)",repeat reading,10,10,10,0,0,0,0,0

@@ -1,0 +1,161 @@
+{
+  "folder": "results/2026-11_method_chexpert_insurance_train_only",
+  "gap_id": "GAP-3",
+  "post_hoc": true,
+  "n_units": 160,
+  "n_rows_all_results": 1440,
+  "folder_verdict": "SAME",
+  "any_pooled_bandA_changed": false,
+  "stored_t_recompute_max_diff": 9.93129189996722e-17,
+  "units_with_test_outside_minus1_1": 111,
+  "units_with_zero_outside_range": 49,
+  "zero_outside_det_identical_rows": "389/392",
+  "zero_outside_det_max_abs_diff": 0.020886615515771534,
+  "mean_test_rows_outside_per_unit": 1.45,
+  "max_abs_test_angle": 1.4241501092910769,
+  "primary_checks": [
+    {
+      "check": "Band A replication vs svm_linear_unbal (>8/16 cells)",
+      "to": "no replication (6/16)",
+      "t": "no replication (6/16)",
+      "verdict_to": "no replication",
+      "verdict_t": "no replication",
+      "status": "SAME"
+    },
+    {
+      "check": "Band A vs svm_rbf_unbal (>8/16 cells)",
+      "to": "replicates (10/16)",
+      "t": "replicates (12/16)",
+      "verdict_to": "replicates",
+      "verdict_t": "replicates",
+      "status": "SAME"
+    },
+    {
+      "check": "Pooled ALL Band A: qsvm_unbal vs svm_linear_unbal (test_f1)",
+      "to": "no difference (delta=-0.0077, p=0.4395)",
+      "t": "no difference (delta=-0.0065, p=0.5254)",
+      "verdict_to": "no difference",
+      "verdict_t": "no difference",
+      "status": "SAME",
+      "in_folder_rule": false
+    },
+    {
+      "check": "Pooled ALL Band A: qsvm_unbal vs svm_rbf_unbal (test_f1)",
+      "to": "ahead (delta=+0.0083, p=0.0469)",
+      "t": "ahead (delta=+0.0089, p=0.0293)",
+      "verdict_to": "ahead",
+      "verdict_t": "ahead",
+      "status": "SAME",
+      "in_folder_rule": false
+    },
+    {
+      "check": "Pooled ALL Band B: qsvm_bal vs svm_linear_bal (test_f1)",
+      "to": "no difference (delta=-0.0123, p=0.2031)",
+      "t": "no difference (delta=-0.0130, p=0.1953)",
+      "verdict_to": "no difference",
+      "verdict_t": "no difference",
+      "status": "SAME",
+      "in_folder_rule": true
+    },
+    {
+      "check": "Pooled ALL Band B: qsvm_bal vs svm_rbf_bal (test_f1)",
+      "to": "no difference (delta=+0.0055, p=0.2109)",
+      "t": "no difference (delta=+0.0040, p=0.3906)",
+      "verdict_to": "no difference",
+      "verdict_t": "no difference",
+      "status": "SAME",
+      "in_folder_rule": true
+    },
+    {
+      "check": "Pooled ALL Band B: qsvm_bal vs svm_rbf_cv (test_f1)",
+      "to": "no difference (delta=+0.0087, p=0.9551)",
+      "t": "no difference (delta=+0.0066, p=0.9629)",
+      "verdict_to": "no difference",
+      "verdict_t": "no difference",
+      "status": "SAME",
+      "in_folder_rule": true
+    },
+    {
+      "check": "Pooled ALL Band B: qsvm_bal vs logreg_bal (test_f1)",
+      "to": "no difference (delta=-0.0166, p=0.1055)",
+      "t": "no difference (delta=-0.0171, p=0.1113)",
+      "verdict_to": "no difference",
+      "verdict_t": "no difference",
+      "status": "SAME",
+      "in_folder_rule": true
+    },
+    {
+      "check": "Pooled ALL Band B: qsvm_bal_b0.25 vs svm_linear_bal (test_f1)",
+      "to": "no difference (delta=+0.0006, p=0.8672)",
+      "t": "no difference (delta=+0.0003, p=0.9355)",
+      "verdict_to": "no difference",
+      "verdict_t": "no difference",
+      "status": "SAME",
+      "in_folder_rule": true
+    },
+    {
+      "check": "Pooled ALL Band B: qsvm_bal_b0.25 vs svm_rbf_bal (test_f1)",
+      "to": "no difference (delta=+0.0184, p=0.0723)",
+      "t": "no difference (delta=+0.0172, p=0.0918)",
+      "verdict_to": "no difference",
+      "verdict_t": "no difference",
+      "status": "SAME",
+      "in_folder_rule": true
+    },
+    {
+      "check": "Pooled ALL Band B: qsvm_bal_b0.25 vs svm_rbf_cv (test_f1)",
+      "to": "no difference (delta=+0.0216, p=0.9180)",
+      "t": "no difference (delta=+0.0199, p=0.9277)",
+      "verdict_to": "no difference",
+      "verdict_t": "no difference",
+      "status": "SAME",
+      "in_folder_rule": true
+    },
+    {
+      "check": "Pooled ALL Band B: qsvm_bal_b0.25 vs logreg_bal (test_f1)",
+      "to": "no difference (delta=-0.0037, p=0.4355)",
+      "t": "no difference (delta=-0.0038, p=0.4277)",
+      "verdict_to": "no difference",
+      "verdict_t": "no difference",
+      "status": "SAME",
+      "in_folder_rule": true
+    },
+    {
+      "check": "tab_datasets 90% CI vs +-0.02 F1: medsiglip",
+      "to": "inconclusive (+0.0006 [-0.0857, +0.1156])",
+      "t": "inconclusive (-0.0044 [-0.0914, +0.1116])",
+      "verdict_to": "inconclusive",
+      "verdict_t": "inconclusive",
+      "status": "SAME",
+      "in_folder_rule": true
+    },
+    {
+      "check": "tab_datasets 90% CI vs +-0.02 F1: rad-dino",
+      "to": "inconclusive (-0.0062 [-0.1086, +0.1226])",
+      "t": "inconclusive (-0.0079 [-0.1106, +0.1214])",
+      "verdict_to": "inconclusive",
+      "verdict_t": "inconclusive",
+      "status": "SAME",
+      "in_folder_rule": true
+    },
+    {
+      "check": "tab_datasets 90% CI vs +-0.02 F1: vit-b32-timm",
+      "to": "inconclusive (+0.0155 [-0.0728, +0.1386])",
+      "t": "inconclusive (+0.0141 [-0.0745, +0.1369])",
+      "verdict_to": "inconclusive",
+      "verdict_t": "inconclusive",
+      "status": "SAME",
+      "in_folder_rule": true
+    },
+    {
+      "check": "tab_datasets 90% CI vs +-0.02 F1: xraysiglip",
+      "to": "inconclusive (+0.0249 [-0.0765, +0.1565])",
+      "t": "inconclusive (+0.0246 [-0.0770, +0.1566])",
+      "verdict_to": "inconclusive",
+      "verdict_t": "inconclusive",
+      "status": "SAME",
+      "in_folder_rule": true
+    }
+  ],
+  "clean_export_verdict": "REPRODUCED"
+}

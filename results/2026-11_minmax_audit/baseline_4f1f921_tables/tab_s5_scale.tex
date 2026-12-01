@@ -1,0 +1,26 @@
+% data: data/s5_primary.csv <- results/2026-11_method_larger_n/S5/primary.csv (commit 87fb95b1ce, md5 52509ad97c7400fe330de41f098e7fc5)
+\begin{sidewaystable}[!htbp]
+\centering\footnotesize
+\caption{More training data, up to the full pool: difference in test AUC between the tuned quantum kernel SVM and the tuned RBF SVM at the largest training size (36,837 rows for the chest radiographs, fixed test set of 6,000 rows; the full training split for the public datasets), at the number of qubits chosen by cross-validation.}
+\label{tab:s5_scale}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.0}
+\fit{\begin{tabular}{llrrcrrcc}
+\toprule
+\textbf{Label or dataset} & \textbf{Encoder} & $q$ & Diff. in AUC & 90\% interval & Holm $p$, advantage & Holm $p$, equivalence & Advantage & Equivalent \\
+\midrule
+Insurance & RAD-DINO & 16 & \tcell{+\pcn{0.0014}{0.14}} & [+\pcn{0.0004}{0.04}, +\pcn{0.0025}{0.25}] & 1.000 & 0.003 & \tcell{no} & \tcell{yes} \\
+Insurance & MedSigLIP & 16 & \tcell{$-$\pcn{0.0003}{0.03}} & [$-$\pcn{0.0011}{0.11}, +\pcn{0.0005}{0.05}] & 1.000 & 0.003 & \tcell{no} & \tcell{yes} \\
+Pleural effusion & RAD-DINO & 16 & \tcell{$-$\pcn{0.0004}{0.04}} & [$-$\pcn{0.0019}{0.19}, +\pcn{0.0013}{0.13}] & 1.000 & 0.003 & \tcell{no} & \tcell{yes} \\
+Pleural effusion & MedSigLIP & 16 & \tcell{$-$\pcn{0.0011}{0.11}} & [$-$\pcn{0.0018}{0.18}, $-$\pcn{0.0004}{0.04}] & 1.000 & 0.003 & \tcell{no} & \tcell{yes} \\
+Support devices & RAD-DINO & 16 & \tcell{$-$\pcn{0.0004}{0.04}} & [$-$\pcn{0.0013}{0.13}, +\pcn{0.0007}{0.07}] & 1.000 & 0.003 & \tcell{no} & \tcell{yes} \\
+Support devices & MedSigLIP & 16 & \tcell{$-$\pcn{0.0003}{0.03}} & [$-$\pcn{0.0006}{0.06}, \pcn{0.0000}{0.00}] & 1.000 & 0.003 & \tcell{no} & \tcell{yes} \\
+\midrule
+MNIST parity &  & 16 & \tcell{$-$\pcn{0.0004}{0.04}} & [$-$\pcn{0.0009}{0.09}, +\pcn{0.0001}{0.01}] & 1.000 & 0.002 & \tcell{no} & \tcell{yes} \\
+Fashion-MNIST parity &  & 12 & \tcell{$-$\pcn{0.0006}{0.06}} & [$-$\pcn{0.0008}{0.08}, $-$\pcn{0.0004}{0.04}] & 1.000 & 0.002 & \tcell{no} & \tcell{yes} \\
+Covertype (class 2) &  & 12 & \tcell{$-$\pcn{0.0008}{0.08}} & [$-$\pcn{0.0021}{0.21}, +\pcn{0.0004}{0.04}] & 1.000 & 0.002 & \tcell{no} & \tcell{yes} \\
+HIGGS &  & 16 & \tcell{$-$\pcn{0.0017}{0.17}} & [$-$\pcn{0.0030}{0.30}, $-$\pcn{0.0003}{0.03}] & 1.000 & 0.002 & \tcell{no} & \tcell{yes} \\
+Adult &  & 16 & \tcell{$-$\pcn{0.0005}{0.05}} & [$-$\pcn{0.0014}{0.14}, +\pcn{0.0005}{0.05}] & 1.000 & 0.002 & \tcell{no} & \tcell{yes} \\
+\bottomrule
+\end{tabular}}
+\tablelegend{Advantage: the one-sided bootstrap test of a difference above $+\pcn{0.005}{0.5}$ \ptsw{AUC}, Holm-adjusted within the family (six medical and five public contrasts). Equivalent: the 90\% interval inside $\pm$\ptsu{0.005}{0.5}{AUC}, likewise adjusted; the margin was set in the protocol. No shading: equivalent. Proportions in percent; differences in percentage points.}
+\end{sidewaystable}

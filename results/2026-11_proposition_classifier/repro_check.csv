@@ -1,0 +1,9 @@
+column,reference_column,reference,n_matched,n_equal,max_abs_diff
+Q_c1_test_f1,qsvm_bal_test_f1,results/2026-11_scale_v3/scale_all.csv (train_only),480,477,0.0031
+Q_c1_test_auc,qsvm_bal_test_auc,results/2026-11_scale_v3/scale_all.csv (train_only),480,372,0.00017
+Q_cv_test_f1,qcv_test_f1,results/2026-11_scale_v3/scale_all.csv (train_only),480,477,0.00397
+Q_cv_test_auc,qcv_test_auc,results/2026-11_scale_v3/scale_all.csv (train_only),480,385,0.00276
+Q_cv_C,qcv_C,results/2026-11_scale_v3/scale_all.csv (train_only),480,479,0.9
+rbfcv_test_f1,rbfcv_test_f1,results/2026-11_scale_v3/scale_all.csv (train_only),480,475,0.0146
+rbfcv_test_auc,rbfcv_test_auc,results/2026-11_scale_v3/scale_all.csv (train_only),480,340,0.0348
+rbfbal_test_f1,rbf_bal_test_f1,results/2026-11_scale_v3/scale_all.csv (train_only),480,476,0.00868

@@ -1,0 +1,12 @@
+item,clips,studies,patients,note
+source,525328.0,7251.0,4585.0,all clips with a stored embedding
+cohort (study inside an admission),245790.0,3437.0,2369.0,"hf_any 1659; af 1348; hf_sub systolic 705, diastolic only 873; with at least 8 clips 3380"
+train,146163.0,2033.0,1421.0,"hf_any 995; af 805; hf_sub systolic 424, diastolic only 525; with at least 8 clips 1998"
+validation,50738.0,735.0,474.0,"hf_any 341; af 273; hf_sub systolic 154, diastolic only 163; with at least 8 clips 718"
+test (not read by the gate),48889.0,669.0,474.0,"hf_any 323; af 270; hf_sub systolic 127, diastolic only 185; with at least 8 clips 664"
+clips per study,,3437.0,,"median 76, 5th percentile 21, 95th percentile 103, minimum 1"
+split and cohort identical to the P1 screen,,,,True
+inner folds (training patients),,2033.0,1421.0,"studies per fold 661, 694, 678"
+clip PCA (training clips),146163.0,,,"variance share of 3 components 0.896, of 16 0.963, of 64 0.990"
+pseudo-views (4 global clip groups),245790.0,3437.0,,"clip share per group 0.174, 0.353, 0.213, 0.261; studies with an empty slot (filled with the training mean) 130, 50, 154, 101"
+unordered elements (4 groups per study),,3380.0,,studies dropped for fewer than 8 clips 57; median size of the smallest group 11

@@ -1,0 +1,46 @@
+model,candidate,n_units,picked_stored_set,picked_enlarged_set
+both encoders,pca:logreg,200,0,0
+both encoders,pca:svm_rbf,200,152,86
+both encoders,pca:rf,200,0,0
+both encoders,pca:hgb,200,0,0
+both encoders,pca:mlp,200,45,0
+both encoders,full:logreg,200,0,0
+both encoders,full:svm_rbf,200,0,0
+both encoders,full:rf,200,0,0
+both encoders,full:hgb,200,0,0
+both encoders,full:mlp,200,3,0
+both encoders,pca:krr_rbf,200,0,0
+both encoders,pca:mlp_retuned,200,0,114
+both encoders,pca:hgb_retuned,200,0,0
+both encoders,full:mlp_retuned,200,0,0
+both encoders,full:hgb_retuned,200,0,0
+medsiglip-448-v2,pca:logreg,100,0,0
+medsiglip-448-v2,pca:svm_rbf,100,74,38
+medsiglip-448-v2,pca:rf,100,0,0
+medsiglip-448-v2,pca:hgb,100,0,0
+medsiglip-448-v2,pca:mlp,100,23,0
+medsiglip-448-v2,full:logreg,100,0,0
+medsiglip-448-v2,full:svm_rbf,100,0,0
+medsiglip-448-v2,full:rf,100,0,0
+medsiglip-448-v2,full:hgb,100,0,0
+medsiglip-448-v2,full:mlp,100,3,0
+medsiglip-448-v2,pca:krr_rbf,100,0,0
+medsiglip-448-v2,pca:mlp_retuned,100,0,62
+medsiglip-448-v2,pca:hgb_retuned,100,0,0
+medsiglip-448-v2,full:mlp_retuned,100,0,0
+medsiglip-448-v2,full:hgb_retuned,100,0,0
+rad-dino,pca:logreg,100,0,0
+rad-dino,pca:svm_rbf,100,78,48
+rad-dino,pca:rf,100,0,0
+rad-dino,pca:hgb,100,0,0
+rad-dino,pca:mlp,100,22,0
+rad-dino,full:logreg,100,0,0
+rad-dino,full:svm_rbf,100,0,0
+rad-dino,full:rf,100,0,0
+rad-dino,full:hgb,100,0,0
+rad-dino,full:mlp,100,0,0
+rad-dino,pca:krr_rbf,100,0,0
+rad-dino,pca:mlp_retuned,100,0,52
+rad-dino,pca:hgb_retuned,100,0,0
+rad-dino,full:mlp_retuned,100,0,0
+rad-dino,full:hgb_retuned,100,0,0

@@ -1,0 +1,76 @@
+{
+  "status": "COMPLETE",
+  "role": "post hoc",
+  "units_expected": 828,
+  "units_loaded": 828,
+  "partition": {
+    "shuffle_seed": 20261125,
+    "pool_rows": 42837,
+    "pool_unique_patients": 42837,
+    "pool_pos_count": 13626,
+    "pool_pos_rate": 0.31809,
+    "n_subsets": 18,
+    "subset_size": 2370,
+    "assigned_patients": 42660,
+    "unused_patients": 177,
+    "pairwise_pairs_checked": 153,
+    "max_pairwise_patient_overlap": 0,
+    "total_pairwise_patient_overlap": 0,
+    "subset_pos_rate_min": 0.304641,
+    "subset_pos_rate_mean": 0.318097,
+    "subset_pos_rate_max": 0.32827,
+    "encoders": [
+      "medsiglip-v2",
+      "rad-dino"
+    ],
+    "medsiglip_dim": 1152,
+    "raddino_dim": 768
+  },
+  "primary_arm": "train_only",
+  "primary_metric": "f1",
+  "primary_families": [
+    "A",
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "C-pooled",
+    "D-b1",
+    "T-rbf",
+    "T-pool"
+  ],
+  "outcome": "PARTLY",
+  "n_matched_primary_11": 9,
+  "n_total_primary_11": 11,
+  "changed_families": [
+    {
+      "family": "D-b1",
+      "holm_group": "TunedQ_head",
+      "disjoint_verdict": "ahead",
+      "stored_s0_9_verdict": "not separated",
+      "stored_s10_19_verdict": "not separated",
+      "mean_delta": 0.003399,
+      "boot_lo90": 0.001444,
+      "boot_hi90": 0.005525,
+      "p_holm": 0.02034
+    },
+    {
+      "family": "T-rbf",
+      "holm_group": "TunedQ_head",
+      "disjoint_verdict": "ahead",
+      "stored_s0_9_verdict": "behind",
+      "stored_s10_19_verdict": "not separated",
+      "mean_delta": 0.001672,
+      "boot_lo90": 0.000774,
+      "boot_hi90": 0.00259,
+      "p_holm": 0.02034
+    }
+  ],
+  "transductive_f1_matched_primary_11": 9,
+  "transductive_f1_changed_families": [
+    "D-b1",
+    "T-rbf"
+  ]
+}

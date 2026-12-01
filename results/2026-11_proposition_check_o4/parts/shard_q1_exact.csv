@@ -1,0 +1,9 @@
+q,reference,regime,n_pairs,max_abs_dK,max_abs_dlnK,passed
+1,direct_statevector,eta=0.25,64,1.3322676295501878e-15,1.4155343563970746e-15,True
+1,direct_statevector,eta=0.5,64,1.3322676295501878e-15,1.4779844015322396e-15,True
+1,direct_statevector,eta=1.0,64,1.1102230246251565e-15,2.5757174171303632e-14,True
+1,mpmath_50dps,eta=0.25_full,16,2.562186574017744e-15,5.551115123125783e-17,True
+1,mpmath_50dps,eta=0.25_smallD1e-5,16,6.565928356572215e-15,2.5849394142282115e-26,True
+1,mpmath_50dps,eta=0.5_full,16,7.91033905045424e-16,5.551115123125783e-17,True
+1,adjoint_grad_fd,eta=0.25_mp50_fd,1,2.220446049250313e-16,0.0,True
+1,degenerate_Q0,u_eq_uprime_and_beta0,12,0.0,0.0,True

@@ -1,0 +1,5 @@
+label,unit,host,host_stored,quantum_points_shared,quantum_points_with_a_stopped_fit,quantum_points_differing_cv_f1,max_abs_diff_cv_f1,quantum_points_differing_test_f1,max_abs_diff_test_f1,max_abs_diff_test_auc,rbf_pick_equal,rbf_abs_diff_cv_f1,rbf_abs_diff_test_f1,fold_signature_equal,pca_candidates_compared,pca_candidates_differing_test_f1,pca_max_abs_diff_test_f1,pca_max_abs_diff_cv_f1
+Atelectasis,rad-dino_q4_s0,node2630,node2630,30,0,0,0.0,0,0.0,0.0,True,0.0,0.0,True,4,0,0.0,0.0
+Atelectasis,rad-dino_q4_s1,node2630,node2630,30,0,0,0.0,0,0.0,0.0,True,0.0,0.0,True,4,0,0.0,0.0
+Atelectasis,rad-dino_q8_s0,node2630,node2630,30,0,0,0.0,0,0.0,0.0,True,0.0,0.0,True,4,0,0.0,0.0
+Atelectasis,rad-dino_q8_s1,node2630,node2630,30,0,0,0.0,0,0.0,0.0,True,0.0,0.0,True,4,0,0.0,0.0

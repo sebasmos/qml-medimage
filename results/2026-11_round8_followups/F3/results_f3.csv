@@ -1,0 +1,3 @@
+draw,status,n_exact,n_production,overlap_share_exact_vs_production,rows_differing_from_production,passes_098,n_fast_cpu,overlap_share_exact_vs_fast_same_gradients,rows_differing_exact_vs_fast,overlap_share_fast_cpu_vs_production,shortcut_used_per_class,exact_nnls_seconds_per_class
+0,finished,16000,16000,0.6775625,5159,False,16000,1.0,0,0.6775625,"[True, True]","[14925.082239151001, 10907.998564243317]"
+1,finished,16000,16000,0.7038125,4739,False,16000,1.0,0,0.7038125,"[True, True]","[11188.020969867706, 6187.807123422623]"
